@@ -30,7 +30,7 @@ export function EmptyQueue({ focus, onStarted }: { focus: Target; onStarted: () 
         action={
           <div className="flex flex-col gap-2">
             <Button size="lg" loading={start.isPending} onClick={begin}>Add 10 words</Button>
-            <Link to="/triage"><Button size="lg" variant="secondary" className="w-full">Triage Free Words</Button></Link>
+            <Link to="/triage"><Button size="lg" variant="secondary" className="w-full">Check new words</Button></Link>
           </div>
         }
       />
@@ -38,8 +38,8 @@ export function EmptyQueue({ focus, onStarted }: { focus: Target; onStarted: () 
   return (
     <EmptyState
       title={remaining > 0 ? "Queue clear." : "Nothing due. Go outside and use it."}
-      body={remaining > 0 ? `${remaining.toLocaleString()} words are still waiting to be sorted.` : undefined}
-      action={remaining > 0 ? <Button size="lg" onClick={() => nav("/triage")}>Triage 30 Free Words</Button> : <Button variant="secondary" onClick={() => nav("/scenarios")}>Try a scenario</Button>}
+      body={remaining > 0 ? `${remaining.toLocaleString()} words are still waiting for a quick check.` : undefined}
+      action={remaining > 0 ? <Button size="lg" onClick={() => nav("/triage")}>Check 30 new words</Button> : <Button variant="secondary" onClick={() => nav("/scenarios")}>Try a scenario</Button>}
     />
   );
 }

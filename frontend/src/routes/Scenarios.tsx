@@ -67,7 +67,7 @@ export default function Scenarios() {
   if (data) orderScenarios(data.items, settings.phase).filter((s) => ctxFilter === "all" || s.context === ctxFilter).forEach((s) => (groups[s.context] ??= []).push(s));
     return (
     <Page>
-      <PageHead title="Scenarios" sub="Real situations with a real person on the other side. A wrong line gets a repair turn, not a fail screen." />
+      <PageHead title="Scenarios" sub="Practise short conversations with a real person on the other side. A wrong line gets a repair turn, not a fail screen. A1 is beginner level." />
       <Segmented
         label="Filter scenarios" className="mb-6" value={ctxFilter} onChange={setCtxFilter}
         options={[{ value: "all", label: "All" }, ...contextOrder(settings.phase).map((c) => ({ value: c, label: name[c] ?? c }))]}

@@ -5,10 +5,10 @@ import { useContrast, useProgress } from "@/api/hooks";
 import { useFocus } from "@/hooks/useFocus";
 
 const D = [
-  { to: "decoder", icon: SearchIcon, title: "Decoder", pitch: "Read words you've never seen.", meta: "10 items · ~3 min" },
-  { to: "minefield", icon: ShieldAlert, title: "Minefield", pitch: "Spot the false friend before it spots you.", meta: "10 items · ~3 min" },
-  { to: "spot", icon: Ear, title: "Spot the language", pitch: "ES, CA or IT? By ear.", meta: "10 items · ~3 min" },
-  { to: "contrast", icon: Shuffle, title: "Contrast", pitch: "Your mix-ups, untangled.", meta: "Unlocks after your first sibling mix-up." },
+  { to: "decoder", icon: SearchIcon, title: "Decoder", pitch: "Apply a sound rule to read a word you have never seen.", meta: "10 items · ~3 min" },
+  { to: "minefield", icon: ShieldAlert, title: "Minefield", pitch: "Real word or false friend? Catch the traps that look familiar.", meta: "10 items · ~3 min" },
+  { to: "spot", icon: Ear, title: "Spot the language", pitch: "Hear a word and say whether it is Spanish, Catalan or Italian.", meta: "10 items · ~3 min" },
+  { to: "contrast", icon: Shuffle, title: "Contrast", pitch: "Practice the pairs you keep mixing up between languages.", meta: "Unlocks once you mix up two languages in review." },
 ];
 export default function Drills() {
   const { data } = useProgress();
@@ -17,7 +17,7 @@ export default function Drills() {
   const hasInterference = contrast.data?.unlocked ?? (data?.interference.length ?? 0) > 0;
   return (
     <Page wide>
-      <PageHead title="Drills" sub="Generated from the content. No streaks, just reps." />
+      <PageHead title="Practice" sub="Short 3-minute exercises for when review is done. Pick whichever you feel like." />
       <div className="grid gap-3 lg:grid-cols-2">
         {D.map((d) => {
           const off = d.to === "contrast";

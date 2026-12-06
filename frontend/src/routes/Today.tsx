@@ -11,6 +11,7 @@ import { Skeleton } from "@/components/ui/Skeleton";
 import { useFocus } from "@/hooks/useFocus";
 import { useHotkeys } from "@/hooks/useHotkeys";
 import { SignatureA } from "@/features/shell/SignatureA";
+import { Welcome } from "@/features/onboarding/Welcome";
 import { plural } from "@/lib/plural";
 import { nextScenario } from "@/lib/scenarioOrder";
 import type { Target } from "@/api/types";
@@ -80,7 +81,7 @@ export default function Today() {
   const head = <PageHead overline={`${dateStr} · ${settings.phase === "spain" ? "SPAIN" : "ITALY"} PHASE`} title={greeting(focus, date)} />;
 
   if (loading) return <Page>{head}<Skeleton className="h-40 w-full" /><div className="mt-3 grid grid-cols-2 gap-3"><Skeleton className="h-24" /><Skeleton className="h-24" /></div></Page>;
-  if (firstRun) return <Page>{head}<SignatureA lang={focus} /></Page>;
+  if (firstRun) return <Page>{head}<Welcome /><SignatureA lang={focus} caption="Here is where you start" /></Page>;
 
   const mins = Math.max(1, Math.round((ready * 15) / 60));
   const maxF = Math.max(1, ...(s?.forecast.slice(0, 7).map((f) => f.due) ?? [1]));
@@ -91,7 +92,7 @@ export default function Today() {
         {ready > 0 ? (
           <section className="rounded-xl border border-border bg-surface p-5">
             <div className="flex items-baseline justify-between gap-3">
-              <div className="flex items-baseline gap-2"><Stat n={due} label="due" /><span className="text-faint">·</span><Stat n={fresh} label="new" /></div>
+              <div className="flex items-baseline gap-2"><Stat n={due} label="to review" /><span className="text-faint">·</span><Stat n={fresh} label="new" /></div>
               <span className="tnum text-sm text-muted">~{mins} min</span>
             </div>
             <div className="mt-3 flex h-6 items-end gap-1.5" aria-label="Reviews due over the next 7 days">
@@ -100,11 +101,11 @@ export default function Today() {
               ))}
               <span className="ml-2 self-center text-xs whitespace-nowrap text-muted">next 7 days</span>
             </div>
-            <Button size="lg" className="mt-4 w-full" onClick={() => nav("/study")}>Start review <Kbd className="ml-auto border-transparent bg-black/20 text-accent-on"><CornerDownLeft size={11} /></Kbd></Button>
+            <Button size="lg" className="mt-4 w-full" onClick={() => nav("/study")}>Start today's review <Kbd className="ml-auto border-transparent bg-black/20 text-accent-on"><CornerDownLeft size={11} /></Kbd></Button>
           </section>
         ) : remaining > 0 ? (
           <section className="rounded-xl border border-border bg-surface p-5">
-            <EmptyState title="Queue clear. Your next words are waiting." body={`${remaining.toLocaleString()} words haven't been sorted yet. Thirty takes about two minutes.`} action={<Button size="lg" onClick={() => nav("/triage")}><Inbox size={16} />Triage 30 Free Words</Button>} />
+            <EmptyState title="Review done. Time for new words." body={`${remaining.toLocaleString()} words are still unchecked. Look at 30 and say which ones you already know. It takes about two minutes.`} action={<Button size="lg" onClick={() => nav("/triage")}><Inbox size={16} />Check 30 new words</Button>} />
           </section>
         ) : (
           <section className="rounded-xl border border-border bg-surface p-5">
@@ -123,21 +124,22 @@ export default function Today() {
             <Inbox size={22} className="text-sea" />
             <div>
               <div className="tnum word text-[28px] leading-8" style={{ fontVariationSettings: '"opsz" 96' }}>{remaining.toLocaleString()}</div>
-              <div className="flex items-center gap-1 text-sm text-muted">to sort <Kbd>T</Kbd></div>
+              <div className="flex items-center gap-1 text-sm text-muted">words to check <Kbd>T</Kbd></div>
             </div>
           </Link>
         </div>
       </div>
 
-      <Overline className="mt-8">Continue</Overline>
+      <Overline className="mt-8">Also today</Overline>
+      <p className="-mt-1 mb-2 text-sm text-muted">Optional, when you have a few spare minutes.</p>
       <div className="rounded-lg border border-border bg-surface px-4">
-        {next && <Row to={`/scenarios/${next.id}`} emoji={next.emoji} title={next.titleEn} meta="new" />}
+        {next && <Row to={`/scenarios/${next.id}`} emoji={next.emoji} title={next.titleEn} meta="conversation" />}
         {pack && <Row to={`/pack/${pack.id}`} emoji={pack.emoji} title={`Pack: ${pack.titleEn}`} meta={`${pack.conceptCount} words`} />}
       </div>
 
       {rule && (
         <>
-          <Overline className="mt-8">Rule of the day</Overline>
+          <Overline className="mt-8">Pattern of the day</Overline>
           <Link to={`/lab/rules/${rule.id}`} className="flex items-center gap-3 rounded-lg border border-border bg-surface p-4 hover:bg-surface-2/50">
             <span className="min-w-0 flex-1 font-mono text-[14px] leading-5 font-medium truncate text-sea-text">{rule.title}</span>
             {rule.coverage > 0 && <span className="tnum text-sm text-muted">{plural(rule.coverage, "word")}</span>}

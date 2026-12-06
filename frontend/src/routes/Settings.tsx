@@ -58,6 +58,7 @@ export default function Settings() {
   return (
     <Page>
       <PageHead title="Settings" />
+      <p className="mb-4 px-1 text-sm text-muted">Phase decides which language leads: Spain puts Spanish and Catalan first, Italy puts Italian first.</p>
       <Group title="Phase focus">
         <div className="p-4">
           <Segmented className="w-full" label="Phase" value={s.phase} onChange={setPhase} options={[{ value: "spain", label: "Spain" }, { value: "italy", label: "Italy" }]} />
@@ -83,7 +84,7 @@ export default function Settings() {
       </Group>
       <Group title="Learning">
         <Row label="Register"><Segmented label="Register" value={s.registerDefault} onChange={(v) => update({ registerDefault: v })} options={[{ value: "formal", label: "Formal" }, { value: "informal", label: "Informal" }]} /></Row>
-        <Row label="New cards per day">
+        <Row label="New cards per day" hint="New words added to review each day">
           <div className="flex items-center gap-3">
             <button aria-label="Fewer" onClick={() => update({ dailyNewLimit: Math.max(5, s.dailyNewLimit - 5) })} className="grid size-8 place-items-center rounded-md bg-surface-2"><Minus size={15} /></button>
             <span className="tnum w-8 text-center font-semibold">{s.dailyNewLimit}</span>

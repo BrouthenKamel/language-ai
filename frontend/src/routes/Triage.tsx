@@ -48,8 +48,8 @@ function SwipeCard({ c, revealed, onReveal, onVerdict, lang }: { c: ConceptSumma
         onTap={() => !revealed && onReveal()}
         className="relative flex h-[340px] cursor-grab touch-pan-y flex-col rounded-xl border border-border bg-surface p-5 shadow-e1 active:cursor-grabbing"
       >
-        <motion.span style={{ opacity: obvious }} className="absolute top-5 left-5 rounded-md border-2 border-olive px-2 py-0.5 text-sm font-bold tracking-wide text-olive-text uppercase">Obvious</motion.span>
-        <motion.span style={{ opacity: learn }} className="absolute top-5 right-5 rounded-md border-2 border-accent px-2 py-0.5 text-sm font-bold tracking-wide text-accent-text uppercase">Learn</motion.span>
+        <motion.span style={{ opacity: obvious }} className="absolute top-5 left-5 rounded-md border-2 border-olive px-2 py-0.5 text-sm font-bold tracking-wide text-olive-text uppercase">I knew it</motion.span>
+        <motion.span style={{ opacity: learn }} className="absolute top-5 right-5 rounded-md border-2 border-accent px-2 py-0.5 text-sm font-bold tracking-wide text-accent-text uppercase">New to me</motion.span>
         <div className="flex items-center justify-between"><span className="text-2xl" aria-hidden>{revealed ? c.emoji : ""}</span><TransferBadge transfer={c.transfer[lang]} score /></div>
         <div className="flex flex-1 flex-col items-center justify-center text-center">
           <Word as="h1" lang={lang} lemma={f.lemma} article={f.article} className="text-[40px] leading-[44px] font-medium tracking-[-0.02em]" />
@@ -121,7 +121,7 @@ export default function Triage() {
   const fire = (d: 1 | -1) => window.dispatchEvent(new CustomEvent("triage-fling", { detail: d }));
   useHotkeys({ ArrowRight: () => fire(1), k: () => fire(1), ArrowLeft: () => fire(-1), j: () => fire(-1), " ": () => (revealed ? undefined : reveal()), u: undo, z: undo, Escape: () => nav("/") });
 
-  const header = <FocusHeader onClose={() => nav("/")} title={`Free Words · ${focus.toUpperCase()}`} right={<span className="tnum ml-auto text-sm text-muted">{stack ? stack.length : "…"} left</span>} />;
+  const header = <FocusHeader onClose={() => nav("/")} title={`Word check · ${NAME[focus]}`} right={<span className="tnum ml-auto text-sm text-muted">{stack ? stack.length : "…"} left</span>} />;
   if (q.isError) return <div className="min-h-dvh">{header}<ErrorState onRetry={() => void q.refetch()} /></div>;
   if (!stack) return <div className="min-h-dvh">{header}<div className="mx-auto max-w-[420px] px-5 pt-6"><Skeleton className="h-[340px] w-full" /></div></div>;
   if (!current) {
@@ -141,7 +141,7 @@ export default function Triage() {
           {topVia && k.length > 0 && <p className="mb-5 text-ink-2">Your {NAME[topVia]} has done a lot of the work.</p>}
           <SignatureA lang={focus} cta={false} caption="After this batch" delta={k.length ? `+${k.length} words confirmed.` : undefined} />
           <div className="mt-5 flex gap-2">
-            {l > 0 && <Link to="/study" className="flex-1"><Button size="lg" className="w-full">Study the {l} new {l === 1 ? "word" : "words"}</Button></Link>}
+            {l > 0 && <Link to="/study" className="flex-1"><Button size="lg" className="w-full">Start learning the {l} new {l === 1 ? "word" : "words"}</Button></Link>}
             {remaining > 0 ? <Button size="lg" variant={l > 0 ? "secondary" : "primary"} className="flex-1" onClick={more}>30 more</Button> : <Link to="/" className="flex-1"><Button size="lg" variant="secondary" className="w-full">Today</Button></Link>}
           </div>
         </div>
@@ -152,17 +152,18 @@ export default function Triage() {
     <div className="flex min-h-dvh flex-col">
       {header}
       <div className="mx-auto flex w-full max-w-[420px] flex-1 flex-col px-5 pt-4">
-        <div className="mb-3 h-5 text-center text-sm text-olive-text" aria-live="polite">{tick}</div>
+        <p className="mb-3 min-h-5 text-center text-sm text-muted" aria-live="polite">{tick ? <span className="text-olive-text">{tick}</span> : hist.length < 3 ? "Could you read this word without studying? Check the meaning, then say if it was obvious." : "\u00a0"}</p>
         <AnimatePresence mode="wait">
           <motion.div key={current.id} initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.2 }}>
             <SwipeCard c={current} revealed={revealed} onReveal={reveal} onVerdict={verdict} lang={focus} />
           </motion.div>
         </AnimatePresence>
         <div className="mt-auto grid grid-cols-2 gap-3 pt-6 pb-[max(20px,env(safe-area-inset-bottom))] lg:mt-8 lg:mb-auto">
-          <Button size="lg" variant="secondary" onClick={() => fire(-1)}>← Surprised me</Button>
-          <Button size="lg" onClick={() => fire(1)}>Obvious →</Button>
+          <Button size="lg" variant="secondary" onClick={() => fire(-1)}>← New to me</Button>
+          <Button size="lg" onClick={() => fire(1)}>I knew it →</Button>
         </div>
-        <button onClick={undo} disabled={!hist.length} className="mx-auto mb-4 text-sm text-muted hover:text-ink disabled:opacity-0">Undo <Kbd>U</Kbd></button>
+        <button onClick={undo} disabled={!hist.length} className="mx-auto mb-1 text-sm text-muted hover:text-ink disabled:opacity-0">Undo <Kbd>U</Kbd></button>
+        <p className="mx-auto mb-4 max-w-[34ch] text-center text-xs text-muted">The badge shows how much the word looks like French, English or Arabic. Words you knew count as free; the rest are saved for you to learn.</p>
       </div>
     </div>
   );

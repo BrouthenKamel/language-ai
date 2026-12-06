@@ -4,16 +4,16 @@ import { Page, PageHead } from "@/components/ui/Page";
 import { SECONDARY, SETTINGS_NAV } from "@/features/shell/nav";
 
 const BLURB: Record<string, string> = {
-  "/lab": "Sound rules, false friends, Arabic loans, divergences",
-  "/drills": "Decoder, minefield, spot the language",
-  "/progress": "What you can read, what you mix up",
-  "/settings": "Phase, audio, display",
+  "/lab": "Why words look alike: sound rules, false friends, Arabic loans",
+  "/drills": "Short 3-minute exercises to sharpen what you know",
+  "/progress": "How much you can read, and what you mix up",
+  "/settings": "Spain or Italy, daily limit, audio, display",
 };
 export default function More() {
   const items = [...SECONDARY, SETTINGS_NAV];
   return (
     <Page>
-      <PageHead title="More" />
+      <PageHead title="More" sub="Tools beyond the daily loop of Today, Study and Scenarios." />
       <div className="overflow-hidden rounded-lg border border-border bg-surface">
         {items.map((n) => (
           <Link key={n.to} to={n.to} className="flex min-h-[56px] items-center gap-3 border-b border-border px-4 py-3 last:border-b-0 hover:bg-surface-2">

@@ -30,7 +30,7 @@ export default function Progress() {
   const fmax = Math.max(1, ...st.forecast.map((x) => x.due));
   return (
     <Page wide>
-      <PageHead title="Progress" right={<Segmented label="Language" value={lang} onChange={setLang} options={targets.map((t) => ({ value: t, label: t.toUpperCase() }))} />} />
+      <PageHead title="Progress" sub="Readable means words you can understand at sight, from what you already know or have learned." right={<Segmented label="Language" value={lang} onChange={setLang} options={targets.map((t) => ({ value: t, label: t.toUpperCase() }))} />} />
       <div className="lg:grid lg:grid-cols-[1fr_1fr] lg:gap-6">
         <div className="min-w-0">
           <section className="flex items-center gap-5 rounded-xl border border-border bg-surface p-5">
