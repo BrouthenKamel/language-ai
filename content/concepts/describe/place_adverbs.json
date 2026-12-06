@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "describe.here",
+      "emoji": "📍",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -81,6 +82,7 @@
     },
     {
       "id": "describe.there",
+      "emoji": "👉",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -164,6 +166,7 @@
     },
     {
       "id": "describe.near",
+      "emoji": "🧲",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -248,6 +251,7 @@
     },
     {
       "id": "describe.far",
+      "emoji": "🧭",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -322,6 +326,7 @@
     },
     {
       "id": "describe.inside",
+      "emoji": "🏠",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -394,6 +399,7 @@
     },
     {
       "id": "describe.outside",
+      "emoji": "🌳",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -466,6 +472,7 @@
     },
     {
       "id": "describe.behind",
+      "emoji": "🔙",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -541,6 +548,7 @@
     },
     {
       "id": "describe.in_front",
+      "emoji": "🚶",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -616,6 +624,7 @@
     },
     {
       "id": "describe.up",
+      "emoji": "🔼",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -693,6 +702,7 @@
     },
     {
       "id": "describe.down",
+      "emoji": "🔽",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -770,6 +780,7 @@
     },
     {
       "id": "describe.everywhere",
+      "emoji": "🌐",
       "subtheme": "place_adverbs",
       "pos": "adv",
       "cefr": "A2",

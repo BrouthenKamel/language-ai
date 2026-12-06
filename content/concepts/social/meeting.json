@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "social.nice_to_meet_you",
+      "emoji": "😊",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A1",
@@ -97,6 +98,7 @@
     },
     {
       "id": "social.where_are_you_from",
+      "emoji": "🧳",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A1",
@@ -192,6 +194,7 @@
     },
     {
       "id": "social.my_name_is",
+      "emoji": "📛",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A1",
@@ -276,6 +279,7 @@
     },
     {
       "id": "social.and_you",
+      "emoji": "🔄",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A1",
@@ -357,6 +361,7 @@
     },
     {
       "id": "social.how_do_you_know_each_other",
+      "emoji": "🤔",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A2",
@@ -443,6 +448,7 @@
     },
     {
       "id": "social.what_do_you_do",
+      "emoji": "💼",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A2",
@@ -524,6 +530,7 @@
     },
     {
       "id": "social.let_me_introduce_you",
+      "emoji": "🫱",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A2",
@@ -604,6 +611,7 @@
     },
     {
       "id": "social.what_is_your_name",
+      "emoji": "❓",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A1",
@@ -679,6 +687,7 @@
     },
     {
       "id": "social.its_a_pleasure",
+      "emoji": "🙇",
       "subtheme": "meeting",
       "pos": "phrase",
       "cefr": "A2",

@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "social.flirt",
+      "emoji": "😉",
       "subtheme": "dating",
       "pos": "verb",
       "cefr": "B1",
@@ -74,6 +75,7 @@
     },
     {
       "id": "social.go_on_a_date",
+      "emoji": "🍷",
       "subtheme": "dating",
       "pos": "phrase",
       "cefr": "A2",
@@ -140,6 +142,7 @@
     },
     {
       "id": "social.boyfriend",
+      "emoji": "👦",
       "subtheme": "dating",
       "pos": "noun",
       "cefr": "A1",
@@ -221,6 +224,7 @@
     },
     {
       "id": "social.break_up",
+      "emoji": "💔",
       "subtheme": "dating",
       "pos": "phrase",
       "cefr": "B1",
@@ -299,6 +303,7 @@
     },
     {
       "id": "social.crush",
+      "emoji": "😍",
       "subtheme": "dating",
       "pos": "phrase",
       "cefr": "A2",
@@ -365,6 +370,7 @@
     },
     {
       "id": "social.first_date",
+      "emoji": "🌹",
       "subtheme": "dating",
       "pos": "phrase",
       "cefr": "A2",
@@ -445,6 +451,7 @@
     },
     {
       "id": "social.kiss",
+      "emoji": "💋",
       "subtheme": "dating",
       "pos": "noun",
       "cefr": "A1",
@@ -532,6 +539,7 @@
     },
     {
       "id": "social.i_like_you",
+      "emoji": "🥰",
       "subtheme": "dating",
       "pos": "phrase",
       "cefr": "A2",
@@ -598,6 +606,7 @@
     },
     {
       "id": "social.romantic",
+      "emoji": "💕",
       "subtheme": "dating",
       "pos": "adj",
       "cefr": "A2",
@@ -664,6 +673,7 @@
     },
     {
       "id": "social.love_at_first_sight",
+      "emoji": "💘",
       "subtheme": "dating",
       "pos": "phrase",
       "cefr": "B1",
