@@ -1,8 +1,8 @@
 # Pont: a language-transfer lab
 
-[![Pont on mobile: a concept page showing what you already know](docs/walkthrough/04-concept.png)](docs/WALKTHROUGH.md)
+[![Pont on mobile: a concept page showing what you already know](docs/product/walkthrough/04-concept.png)](docs/product/WALKTHROUGH.md)
 
-**New here?** Read the [illustrated walkthrough](docs/WALKTHROUGH.md) or watch the [1-minute tour](frontend/public/onboarding/tour.mp4). Regenerate the screenshots and video with `cd frontend && pnpm walkthrough`.
+**New here?** Read the [illustrated walkthrough](docs/product/WALKTHROUGH.md) or watch the [1-minute tour](frontend/public/onboarding/tour.mp4). Regenerate the screenshots and video with `cd frontend && pnpm walkthrough`.
 
 **Pont** ("bridge" in French and Catalan) is for adults who already speak several languages. It teaches **Castilian Spanish, Catalan and Italian** by building on what you already know: **French, English and Modern Standard Arabic**.
 
@@ -74,31 +74,26 @@ backend/          FastAPI · SQLAlchemy 2 (async) · Alembic · FSRS · ElevenLa
   app/services/      pure domain logic: transfer scoring, grading, queueing, drills, seeding, TTS
   tests/             pytest against real Postgres
 frontend/         React 19 · TypeScript (strict) · Vite · Tailwind v4 · TanStack Query · React Router 7 · PWA
-  src/api/           typed client matching docs/API_CONTRACT.md
+  src/api/           typed client matching docs/engineering/API_CONTRACT.md
   src/features/      concept, study and shell feature modules
   src/routes/        one file per screen
   e2e/               Playwright journeys
-docs/             API_CONTRACT.md · DESIGN_SPEC.md · CONTENT_GUIDE.md · DECISIONS.md · reviews/
+docs/             product/ · engineering/ · content/ · ROADMAP.md (index: docs/README.md)
 ```
 
 - **Data flow.** Content is authored as JSON and validated against `content_schema`. On every API start, `app.cli seed` upserts it into Postgres and precomputes transfer scores and rule coverage. User state (cards, reviews, triage, scenario runs, settings) lives in separate tables keyed by `user_id`, so a reseed never loses progress.
-- **Audio.** The client asks for `/api/v1/audio?ref=c:food.oil:es`. The server only synthesizes content it knows, never arbitrary text. Clips are cached on a volume by `sha256(text|lang|voice|model)`, and a monthly character budget (`TTS_MONTHLY_CHAR_BUDGET`) is enforced in the DB. Autoplay never spends budget. When there's no clip, the browser's `speechSynthesis` speaks instead.
-- **Voices.** Castilian Spanish, Central Catalan and standard Italian native voices (see `docs/DECISIONS.md`).
+- **Audio.** The client asks for `/api/v1/audio?ref=c:food.oil:es`. The server only synthesizes content it knows, never arbitrary text. Clips are cached on a volume by `sha256(text|lang|voice|model)`, and a monthly character budget (`TTS_MONTHLY_CHAR_BUDGET`) is enforced in the DB. Autoplay never spends budget. If a clip can't be produced (budget, credits, error) the app shows an error; there is no device-voice fallback.
+- **Voices.** Castilian Spanish, Central Catalan and standard Italian native voices (see `docs/engineering/DECISIONS.md`).
 
 ## Adding content
 
-1. Read `docs/CONTENT_GUIDE.md` and copy the shape of `docs/examples/concept_example.json`.
+1. Read `docs/content/GUIDE.md` and copy the shape of `docs/content/examples/concept_example.json`.
 2. Add or extend `content/concepts/<theme>/<subtheme>.json`.
 3. Run `make validate` until there are 0 errors, then `make seed`.
 
 ## Docs
 
-| File | What |
-|---|---|
-| `docs/API_CONTRACT.md` | The frozen API both sides implement |
-| `docs/DESIGN_SPEC.md` | Design system, screens, signature moments |
-| `docs/DECISIONS.md` | Decision log |
-| `docs/MORNING_REPORT.md` | Build report: what was built and verified, known gaps |
+See [docs/README.md](docs/README.md) for the index (product, engineering, content, roadmap).
 
 ## Deploying (Railway or any Docker PaaS)
 

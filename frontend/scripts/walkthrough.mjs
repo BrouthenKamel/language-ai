@@ -7,7 +7,7 @@
  *   WALKTHROUGH_URL=http://localhost:5173 pnpm walkthrough   # reuse a running `pnpm dev:mock`
  *
  * Outputs (relative to the repo root):
- *   docs/walkthrough/*.png                       screenshots
+ *   docs/product/walkthrough/*.png                       screenshots
  *   frontend/public/onboarding/tour.{mp4,webm}   tour video (H.264 / VP9, no audio)
  *   frontend/public/onboarding/tour-poster.jpg   poster frame
  *
@@ -24,7 +24,7 @@ import { chromium } from "playwright";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const FE = join(ROOT, "frontend");
-const SHOTS = join(ROOT, "docs/walkthrough");
+const SHOTS = join(ROOT, "docs/product/walkthrough");
 const MEDIA = join(FE, "public/onboarding");
 const only = (process.argv.find((a) => a.startsWith("--only=")) ?? "").slice(7);
 const MAX_KB = 250;
