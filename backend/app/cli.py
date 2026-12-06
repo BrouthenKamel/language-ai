@@ -71,6 +71,20 @@ async def run_prewarm(pack: str, langs: list[str], dry_run: bool) -> None:
         await tts.provider.aclose()
 
 
+async def run_reset_user(user_id: int = 1) -> dict[str, int]:
+    """Delete one user's learning state (cards, reviews, triage, runs, settings)."""
+    from sqlalchemy import delete
+
+    tables = (m.SrsReview, m.SrsCard, m.TriageDecision, m.ScenarioRun, m.UserSettings)
+    counts: dict[str, int] = {}
+    async with get_sessionmaker()() as session:
+        for model in tables:
+            res = await session.execute(delete(model).where(model.user_id == user_id))
+            counts[model.__tablename__] = int(res.rowcount or 0)  # type: ignore[attr-defined]
+        await session.commit()
+    return counts
+
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     parser = argparse.ArgumentParser(prog="app.cli")
@@ -81,12 +95,15 @@ def main() -> None:
     p_audio.add_argument("--pack", default="first_72h")
     p_audio.add_argument("--langs", default="es,ca,it")
     p_audio.add_argument("--dry-run", action="store_true")
+    sub.add_parser("reset-user", help="delete SRS/triage/scenario/settings data for user 1")
     args = parser.parse_args()
 
     async def go() -> None:
         try:
             if args.cmd == "seed":
                 print(await run_seed(args.strict))
+            elif args.cmd == "reset-user":
+                print(await run_reset_user())
             else:
                 await run_prewarm(args.pack, args.langs.split(","), args.dry_run)
         finally:

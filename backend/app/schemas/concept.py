@@ -123,3 +123,15 @@ class ConceptDetail(ConceptSummary):
 class ConceptList(CamelModel):
     items: list[ConceptSummary]
     total: int
+
+
+class ScenarioRef(CamelModel):
+    id: str
+    title_en: str
+    emoji: str
+    context: str
+    cefr: str
+
+
+class ConceptScenarios(CamelModel):
+    items: list[ScenarioRef]

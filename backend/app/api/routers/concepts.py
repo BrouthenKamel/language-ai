@@ -6,9 +6,10 @@ from fastapi import APIRouter, HTTPException, Query
 from sqlalchemy import func, select
 
 from app.api.deps import Session
+from app.db import models as m
 from app.schemas.common import Target, TransferLabel
-from app.schemas.concept import ConceptDetail, ConceptList
-from app.services import browse, views
+from app.schemas.concept import ConceptDetail, ConceptList, ConceptScenarios, ScenarioRef
+from app.services import browse, scenario_concepts, views
 from app.services.user_settings import get_user_settings
 
 router = APIRouter(tags=["concepts"])
@@ -41,3 +42,31 @@ async def concept_detail(concept_id: str, session: Session) -> ConceptDetail:
     if not found:
         raise HTTPException(404, f"unknown concept '{concept_id}'")
     return found[0]
+
+
+@router.get("/concepts/{concept_id}/scenarios", response_model=ConceptScenarios)
+async def concept_scenarios(concept_id: str, session: Session) -> ConceptScenarios:
+    forms = (
+        await session.execute(
+            select(m.Form.lang, m.Form.lemma, m.Form.alt).where(
+                m.Form.concept_id == concept_id, m.Form.lang.in_(["es", "ca", "it"])
+            )
+        )
+    ).all()
+    if not forms and await session.get(m.Concept, concept_id) is None:
+        raise HTTPException(404, f"unknown concept '{concept_id}'")
+    keys = {
+        lang: scenario_concepts.lemma_keys(lemma, list(alt or [])) for lang, lemma, alt in forms
+    }
+    rows = (
+        (await session.execute(select(m.Scenario).order_by(m.Scenario.cefr, m.Scenario.id)))
+        .scalars()
+        .all()
+    )
+    return ConceptScenarios(
+        items=[
+            ScenarioRef(id=s.id, title_en=s.title_en, emoji=s.emoji, context=s.context, cefr=s.cefr)
+            for s in rows
+            if scenario_concepts.concept_in_scenario(s.document, keys)
+        ]
+    )

@@ -30,6 +30,11 @@ class Verdict:
 def with_article(lemma: str, article: str | None) -> str:
     if not article:
         return lemma
+    low = lemma.lower()
+    if low.startswith(article.lower() + " ") or (
+        article.endswith(("'", "’")) and low.startswith(article.lower())
+    ):
+        return lemma
     return f"{article}{lemma}" if article.endswith(("'", "’")) else f"{article} {lemma}"
 
 

@@ -10,25 +10,45 @@ from app.schemas.common import TARGETS
 from app.services.browse import progress_counts
 
 USER_ID = 1
+LABELS = ("free", "bridge", "new", "trap")
+
+
+def pct(x: float) -> int:
+    """Round half up (22.5 -> 23), so every screen shows the same integer."""
+    return int(x + 0.5)
 
 
 async def build_progress(session: AsyncSession) -> ps.Progress:
     total = await session.scalar(select(func.count()).select_from(m.Concept)) or 0
-    free = dict(
-        (
-            await session.execute(
-                select(m.Form.lang, func.count())
-                .where(m.Form.transfer_label == "free", m.Form.lang.in_(TARGETS))
-                .group_by(m.Form.lang)
-            )
-        ).all()
-    )
+    label_counts: dict[str, dict[str, int]] = {t: {} for t in TARGETS}
+    via_counts: dict[str, dict[str, int]] = {t: {} for t in TARGETS}
+    for lang, label, via, cnt in (
+        await session.execute(
+            select(m.Form.lang, m.Form.transfer_label, m.Form.transfer_via, func.count())
+            .where(m.Form.lang.in_(TARGETS))
+            .group_by(m.Form.lang, m.Form.transfer_label, m.Form.transfer_via)
+        )
+    ).all():
+        label = label or "new"
+        label_counts[lang][label] = label_counts[lang].get(label, 0) + cnt
+        if label in ("free", "bridge") and via:
+            via_counts[lang][via] = via_counts[lang].get(via, 0) + cnt
     prog = await progress_counts(session)
     by_lang = {}
     for t in TARGETS:
         sums = [sum(v[i] for (_, lang), v in prog.items() if lang == t) for i in range(3)]
+        lc = label_counts[t]
+        raw = {k: (100 * lc.get(k, 0) / total if total else 0.0) for k in LABELS}
         by_lang[t] = ps.LangProgress(
-            free_words_pct=round(100 * free.get(t, 0) / total, 1) if total else 0.0,
+            free_words_pct=pct(raw["free"]), free_words_pct_raw=round(raw["free"], 2),
+            bridge_words_pct=pct(raw["bridge"]), bridge_words_pct_raw=round(raw["bridge"], 2),
+            readable_pct=pct(raw["free"] + raw["bridge"]),
+            new_words_pct=pct(raw["new"]), trap_words_pct=pct(raw["trap"]),
+            counts=ps.LabelCounts(
+                free=lc.get("free", 0), bridge=lc.get("bridge", 0), new=lc.get("new", 0),
+                trap=lc.get("trap", 0), total=total,
+            ),
+            via_counts=dict(sorted(via_counts[t].items(), key=lambda kv: (-kv[1], kv[0]))),
             studied_count=sums[0], known_count=sums[1], mature_count=sums[2],
         )  # fmt: skip
 

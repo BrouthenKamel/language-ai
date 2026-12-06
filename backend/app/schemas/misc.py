@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from typing import Literal
 
+from pydantic import Field
+
 from app.schemas.common import CamelModel, Lang, Target
 from app.schemas.concept import ConceptSummary, Etymology, FalseFriend
 
@@ -26,6 +28,12 @@ class RuleExampleOut(CamelModel):
     exception: bool
 
 
+class RuleExampleLite(CamelModel):
+    source: str
+    target: str
+    gloss_en: str
+
+
 class RuleOut(CamelModel):
     id: str
     title: str
@@ -36,6 +44,7 @@ class RuleOut(CamelModel):
     explanation_md: str
     examples: list[RuleExampleOut]
     coverage: int
+    example: RuleExampleLite | None = None
 
 
 class RuleDetail(RuleOut):
@@ -53,6 +62,10 @@ class FalseFriendList(CamelModel):
 class LoanItem(CamelModel):
     concept: ConceptSummary
     etymology: Etymology
+    etymologies: list[Etymology] = Field(default_factory=list)
+    kept: dict[Target, bool] = Field(default_factory=dict)
+    kept_langs: list[Target] = Field(default_factory=list)
+    also_in: list[ConceptSummary] = Field(default_factory=list)
 
 
 class LoanList(CamelModel):
@@ -71,6 +84,10 @@ class DivergenceList(CamelModel):
 class TriageNext(CamelModel):
     items: list[ConceptSummary]
     remaining: int
+    total: int = 0
+    known_count: int = 0
+    learn_count: int = 0
+    remaining_by_label: dict[str, int] = Field(default_factory=dict)
 
 
 class TriageIn(CamelModel):

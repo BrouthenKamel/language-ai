@@ -8,8 +8,20 @@ async def test_decoder_shape_and_determinism(client) -> None:  # type: ignore[no
     b = (await client.get("/drills/decoder?lang=es&n=5&seed=7")).json()["items"]
     assert a == b and len(a) == 5
     for it in a:
-        assert set(it) == {"ruleId", "ruleTitle", "explanationMd", "fromLang", "source",
-                           "glossEn", "answer", "options"}  # fmt: skip
+        assert {
+            "ruleId",
+            "ruleTitle",
+            "explanationMd",
+            "fromLang",
+            "source",
+            "glossEn",
+            "answer",
+            "options",
+            "unlockCount",
+            "block",
+            "optionKinds",
+            "split",
+        } <= set(it)
         assert len(it["options"]) == 4 and it["answer"] in it["options"]
         assert len(set(it["options"])) == 4
     assert (await client.get("/drills/decoder?lang=ca&n=3")).json() == {"items": []}

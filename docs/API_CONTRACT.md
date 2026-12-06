@@ -187,3 +187,134 @@ For each target form `t` of a concept:
 ### Settings and flags
 - `GET /settings` returns `Settings`. `PUT /settings` takes a partial `Settings` and returns `Settings`.
 - `POST /flags` `{targetType:"concept"|"example"|"scenario"|"false_friend"|"rule", targetId:string, message:string}` returns `{id:number}`.
+
+
+## v1.1 changes
+
+All changes are backward compatible unless marked **(changed)**. Field names are camelCase on the wire. Critique ids (P0-n / P1-n / bug #n) refer to `docs/DESIGN_CRITIQUE.md`.
+
+### Today / stats (P0-1, P0-2, bug 1)
+`GET /srs/stats?lang=` gains an optional `lang` (default: `focusLang`) used for the "available" numbers below. Existing fields are unchanged; `newToday` still means "new cards first reviewed today" (what was *done*).
+
+New fields on the `Stats` object:
+```ts
+{ dueNow: number;            // cards of `lang` with state != new and due <= now (siblings buried, see queue rules)
+  newAvailable: number;      // new cards of `lang` that can be introduced right now (after staging, bury and the daily cap)
+  dailyNewLimit: number;     // the user's setting
+  introducedToday: number;   // same value as newToday (alias with a clearer name)
+  estimatedMinutes: number;  // ceil((dueNow + newAvailable) * 15 / 60)
+  totalCards: number;        // all srs cards for `lang`
+  triagedCount: number;      // triage decisions for `lang`
+  untriagedRemaining: number;// concepts with neither a triage decision nor a card for `lang`
+  todayState: "first_run" | "queue_ready" | "triage_left" | "all_clear" }
+```
+`todayState`: `first_run` = `totalCards == 0 && triagedCount == 0`; else `queue_ready` if `dueNow + newAvailable > 0`; else `triage_left` if `untriagedRemaining > 0`; else `all_clear`. Today's review card reads `{dueNow} due · {newAvailable} new`; the tab badge uses `dueNow + newAvailable`. `GET /srs/queue` `dueCount` / `newCount` equal `dueNow` / `newAvailable`.
+
+### Card staging and queue rules (P0-3, bug 8, bug 19)
+Cards are still created three per concept (idempotent `POST /srs/cards`, unchanged), but the **queue** applies these rules:
+- A `new` `listen` or `produce` card is eligible only if the concept's `recognize` card (same lang) has a review rated >= 3 (Good) that happened on an **earlier local day** (so the earliest is tomorrow). `recognize` cards are always eligible.
+- At most **one card per concept** appears in a queue response (due cards win over new; then the earliest due; then kind order recognize, listen, produce).
+- A card is buried for the rest of the day if a card of a *different kind* of the same concept was reviewed today.
+- `produce` cards are skipped when the normalised EN gloss equals the target lemma (bug 19, e.g. "no").
+- Order: new and review alternate 1 new : 3 due when both exist; no two consecutive items share a concept.
+- `newCount` / `newAvailable` count new cards after staging and the `dailyNewLimit - introducedToday` cap (so a limit of 15 means 15 words).
+
+`QueueItem` gains `intervals: Record<"1"|"2"|"3"|"4", number>`: the seconds until the next due date for each rating (FSRS preview), for the rating bar ("<1m / 6m / 2d / 8d").
+`Queue` gains `newAvailable` (= `newCount`) and `dueNow` (= `dueCount`).
+
+### Check / interference (P0-6, bug 4)
+`POST /srs/check` response:
+- `expected` is `article + lemma` exactly once (never "el el formulario"; an article already present in the lemma is not repeated). New: `expectedLemma: string` (no article) and `expectedArticle: string|null`.
+- `sibling` (when verdict is `sibling`) is `{lang: Target, form: string, article: string|null, display: string, note: string|null}`. `lang` is the language whose form the user actually typed, `form` is that lemma without article, `display` is article + lemma (once). `note` is the note of the `divergent` / `false_friend` / `partial_cognate` link whose `{a, b}` equals `{card.lang, sibling.lang}`, or `null` when none exists (the frontend then writes "{SiblingName}: {given} · {FocusName}: {expected}.").
+- `GET /progress` `interference[].expected` / `.given` are lemmas without articles (unchanged).
+
+### Progress / Signature A (P0-11, bug 11)
+`GET /progress` `byLang[lang]` **(changed)**: `freeWordsPct` is now an **integer** (rounded, half up) so Today and Progress show the same number. New fields:
+```ts
+{ freeWordsPct: number;        // integer, % of all concepts whose form in this lang is label "free" (>= 75)
+  freeWordsPctRaw: number;     // unrounded float
+  bridgeWordsPct: number;      // integer, % labelled "bridge" (45..74)
+  bridgeWordsPctRaw: number;
+  readablePct: number;         // integer, round(freeRaw + bridgeRaw): "reachable with one rule or anchor"
+  newWordsPct: number;         // integer, label "new"
+  trapWordsPct: number;        // integer, label "trap"
+  counts: { free: number; bridge: number; new: number; trap: number; total: number };
+  viaCounts: Record<string, number>; } // words per `via` language (fr/en/ar/es/ca/it/...), over free + bridge words
+```
+The contribution bars use `viaCounts` ("{n} words"). Percentages are of the total number of concepts (`counts.total`). Rounding of the parts can differ from `readablePct` by 1; show `readablePct` for the combined number.
+
+### Triage counters (P0-8, bug 6)
+`GET /triage/next` response gains:
+```ts
+{ remaining: number;           // unchanged: untriaged, uncarded concepts for lang
+  total: number;               // all concepts
+  knownCount: number;          // decisions with verdict "known" for lang
+  learnCount: number;          // decisions with verdict "learn" for lang
+  remainingByLabel: { free: number; bridge: number; new: number; trap: number } }
+```
+"Inbox zero." is only valid when `remaining == 0`. The frontend counts `known` verdicts itself for the "10 more words you already had" interstitial.
+
+### Scenarios (P0-4, P0-5, bug 2, P1-14, P1-21)
+- `GET /scenarios/{id}` adds, at the top level:
+  - `conceptIds: string[]`: concepts whose lemma (any scenario language, article stripped, accent- and case-insensitive, whole-word/phrase match) appears in a key phrase or in node text/choices. Key-phrase matches come first, then by `freq` desc, then id; at most 30.
+  - `keyConceptIds: string[]`: the subset of `conceptIds` found in the key phrases (same order). Use this for "Study key phrases" / "Add {n} to study".
+  - `outcomeEn: {success?: string, partial?: string, fail?: string}`: the English line of the first terminal node for each outcome that exists in the script (the scenario's own ending). Fall back to the generic headlines from the critique when a key is missing.
+  - Each terminal node (`choices` empty) also has `outcome` (already) and gets `endingEn` equal to its `en`.
+- `GET /scenarios?context=` optional filter (`spain|barcelona|italy`). **(changed)** default order is now by phase: for `settings.phase == "spain"` the contexts sort `spain, barcelona, italy`; for `italy` they sort `italy, spain, barcelona`; within a context by `cefr`, then `id`. `ScenarioSummary` adds `conceptCount: number` (length of `keyConceptIds`).
+- `GET /concepts/{id}/scenarios` returns `{items: {id, titleEn, emoji, context, cefr}[]}`: scenarios whose text contains the concept (same matching as `conceptIds`). Used for "IN SCENARIOS".
+- `POST /scenarios/{id}/runs` is unchanged; the frontend should call it automatically on reaching the ending.
+
+### Decoder (P0-10, signature moment D, bug 10)
+`GET /drills/decoder?lang=&n=&seed=` **(changed)**:
+- Items come in **rule blocks** of 3 or 4 consecutive items with the same `ruleId` (n=10 gives 3 blocks: 4, 3, 3). The block order is shuffled by `seed`.
+- `options` (4 entries, shuffled) are: the answer, plus 3 plausible distractors for the **same source word**: a sibling form of the same concept (e.g. CA *reclamació*), half-applied rule forms (accent removed or moved, ending swapped, another rule applied) and the unchanged source word (when it differs from the answer). No unrelated random words. Generated distractors are within 3 characters (or 30%) of the answer's length.
+- New item fields:
+  ```ts
+  { unlockCount: number;      // concepts the rule matches in lang that are neither triaged "known" nor carded
+    block: { index: number; position: number; size: number };  // 0-based block index and position inside the block
+    optionKinds: ("answer"|"sibling"|"half_rule"|"wrong_rule"|"accent"|"unchanged")[];  // parallel to options
+    split: { sourceStem: string; sourceTail: string; answerStem: string; answerTail: string } }  // for the "réclama|tion → reclama|ción" visual
+  ```
+  Existing fields (`ruleId, ruleTitle, explanationMd, fromLang, source, glossEn, answer, options`) are unchanged.
+
+### Spot (P1-29)
+`SpotItem` gains `tellSpan: {start: number, end: number} | null`: the character range of `text` that triggered `tell` (giveaway letters to highlight).
+
+### Contrast drill (P1-27)
+`GET /drills/contrast?lang=&n=10&seed=` returns `{unlocked: boolean, items: ContrastItem[]}`:
+```ts
+ContrastItem { conceptId: string; glossEn: string; emoji: string|null;
+  options: {lang: Target, lemma: string, article: string|null, display: string}[];  // exactly 2, shuffled: [focus form, sibling form]
+  answerLang: Target;       // = lang
+  note: string|null;        // the divergent/false-friend note for the pair
+  source: "interference" | "divergent" }
+```
+`unlocked` is true when at least one interference review exists (`srs_review.interference_lang` not null) for `lang`. Items come from the user's interference pairs first, then from `divergent` links in themes where the user has cards. When locked, `items` is `[]`.
+
+### Study summary (P1-26)
+`GET /srs/summary?since=<ISO datetime>&lang=` (default `since` = start of the local day) returns:
+```ts
+{ since: string; reviewed: number; again: number; hard: number; good: number; easy: number;
+  newIntroduced: number;   // cards first reviewed since `since`
+  interference: {expectedLang: Target, givenLang: Target, conceptId: string, expected: string, given: string}[];  // lemmas without articles
+  bridges: {via: string, count: number}[];       // top 3 transfer `via` among the concepts reviewed
+  rules: {ruleId: string, title: string, count: number}[] }  // top 3 rules among those concepts
+```
+This lets the summary survive leaving and resuming the same day.
+
+### Lab: rules (bug 12, P1-31)
+`GET /rules` / `GET /rules/{id}`: `coverage` is now computed by *ending agreement*: a rule explains a concept when its pattern matches the source form and either the rewritten word equals the target form (accent-insensitive) or the target ends with the rewritten ending (and is >= 60% similar). Word-initial rules (`^ll -> pl`) compare the beginning instead. Rules that still show 0 (`en_ism_es`, `fr_ct_it`) have no matching concept in the content, so hide coverage when it is 0. Rules with 0 coverage are rare; hide coverage when it is 0. `RuleOut` gains `example: {source, target, glossEn} | null` (the first non-exception example) for the row sub-line. The seeder recomputes coverage and `rule_concept` on start.
+
+### Lab: Al-Andalus loans (P1-32, bug 13)
+`GET /loans` **(changed)**: items are deduped by Arabic etymon and sorted: kept by all three targets first, then `freq` desc, then id.
+```ts
+LoanItem { concept: ConceptSummary;      // representative concept for the etymon: shortest Spanish lemma (hasta over hasta luego), then freq desc
+  etymology: Etymology;                  // its main Arabic etymology (most langs), contains form (transliteration), formNative, gloss
+  etymologies: Etymology[];              // all Arabic etymologies of the concept (e.g. naranja es+it nāranj, ca turunja)
+  kept: Record<Target, boolean>;         // true iff that target is in `langs` of any Arabic etymology (confidence high|medium) of the concept
+  keptLangs: Target[];
+  alsoIn: ConceptSummary[] }             // other concepts sharing the same etymon (hasta luego, hasta mañana), not repeated as rows
+```
+
+### Misc
+- `GET /srs/queue` and `GET /srs/stats` accept `lang`; unknown values are 422 as before.

@@ -5,6 +5,7 @@ Pure functions over plain dataclasses so the maths is unit-testable without a da
 
 from __future__ import annotations
 
+import re
 from collections.abc import Sequence
 from dataclasses import dataclass
 
@@ -123,9 +124,38 @@ def transfer_for_concept(
 
 
 def rule_explains(concept: Concept, rule: SoundRule) -> bool:
-    """True if the rule maps the concept's from-form onto its to-form (and changes it)."""
+    """True if the rule maps the concept's from-form onto its to-form (and changes it).
+
+    Exact: the rewritten word equals the target. Ending agreement: the pattern matches the
+    source, the rewrite really changes it, and the target ends with the rewritten segment
+    (from the match onwards) while being similar overall (so ``-ism -> -ismo`` explains
+    *tourism / turismo*).
+    """
     if rule.from_lang not in ALL_LANGS or rule.to_lang not in ALL_LANGS:
         return False
     src = concept.forms[rule.from_lang].lemma
-    produced = norm(rule.apply(src))
-    return produced == norm(concept.forms[rule.to_lang].lemma) and produced != norm(src)
+    hit = re.search(rule.pattern, src.lower())
+    if not hit:
+        return False
+    rewritten = rule.apply(src)
+    produced, plain_src = norm(rewritten), norm(src)
+    if produced == plain_src:
+        return False
+    target = norm(concept.forms[rule.to_lang].lemma)
+    if produced == target:
+        return True
+    if rule.pattern.startswith("^"):  # word-initial rule: the rewritten beginning must agree
+        head = norm(rewritten[: hit.end() + len(rewritten) - len(src)])
+        return (
+            len(head) >= 2
+            and head != norm(src[: hit.end()])
+            and target.startswith(head)
+            and similarity(produced, target) >= 0.6
+        )
+    segment = norm(rewritten[hit.start() :])
+    return (
+        len(segment) >= 2
+        and segment != norm(src[hit.start() :])
+        and target.endswith(segment)
+        and similarity(produced, target) >= 0.6
+    )

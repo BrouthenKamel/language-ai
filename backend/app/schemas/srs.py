@@ -23,12 +23,15 @@ class QueueItem(CamelModel):
     lang: Target
     state: str
     concept: ConceptDetail
+    intervals: dict[str, int] = Field(default_factory=dict)
 
 
 class Queue(CamelModel):
     items: list[QueueItem]
     due_count: int
     new_count: int
+    due_now: int = 0
+    new_available: int = 0
 
 
 class CheckIn(CamelModel):
@@ -39,11 +42,16 @@ class CheckIn(CamelModel):
 class SiblingHit(CamelModel):
     lang: Target
     form: str
+    article: str | None = None
+    display: str = ""
+    note: str | None = None
 
 
 class CheckOut(CamelModel):
     verdict: Literal["exact", "accent", "close", "wrong", "sibling"]
     expected: str
+    expected_lemma: str = ""
+    expected_article: str | None = None
     accepted: list[str]
     sibling: SiblingHit | None
     suggested_rating: Literal[1, 2, 3, 4]
@@ -84,6 +92,15 @@ class ForecastDay(CamelModel):
 
 class Stats(CamelModel):
     due_today: int
+    due_now: int = 0
+    new_available: int = 0
+    daily_new_limit: int = 0
+    introduced_today: int = 0
+    estimated_minutes: int = 0
+    total_cards: int = 0
+    triaged_count: int = 0
+    untriaged_remaining: int = 0
+    today_state: Literal["first_run", "queue_ready", "triage_left", "all_clear"] = "first_run"
     new_today: int
     reviews_today: int
     streak_days: int
@@ -91,3 +108,35 @@ class Stats(CamelModel):
     by_lang: dict[Target, LangStats]
     heatmap: list[HeatDay]
     forecast: list[ForecastDay]
+
+
+class SummaryInterference(CamelModel):
+    expected_lang: Target
+    given_lang: Target
+    concept_id: str
+    expected: str
+    given: str
+
+
+class ViaCount(CamelModel):
+    via: str
+    count: int
+
+
+class RuleCount(CamelModel):
+    rule_id: str
+    title: str
+    count: int
+
+
+class Summary(CamelModel):
+    since: str
+    reviewed: int
+    again: int
+    hard: int
+    good: int
+    easy: int
+    new_introduced: int
+    interference: list[SummaryInterference]
+    bridges: list[ViaCount]
+    rules: list[RuleCount]

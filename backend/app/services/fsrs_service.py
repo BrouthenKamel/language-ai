@@ -49,3 +49,9 @@ def apply_review(row: SrsCard, rating: int, now: datetime | None = None) -> str:
     if row.first_reviewed_at is None:
         row.first_reviewed_at = now
     return before
+
+
+def preview_due(row: SrsCard, rating: int, now: datetime) -> datetime:
+    """Due date the card would get for ``rating`` (does not modify ``row``)."""
+    card, _log = scheduler.review_card(to_fsrs(row), Rating(rating), review_datetime=now)
+    return card.due

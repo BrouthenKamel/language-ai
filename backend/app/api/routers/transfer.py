@@ -7,9 +7,10 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.api.deps import Session
 from app.db import models as m
 from app.schemas import misc
-from app.schemas.common import Target
+from app.schemas.common import TARGETS, Target
 from app.schemas.concept import Etymology
 from app.services import browse, views
+from app.services.textutil import fold
 
 router = APIRouter(tags=["transfer"])
 
@@ -26,6 +27,14 @@ async def _rules(session: AsyncSession, rule_id: str | None = None) -> list[misc
             category=r.category, reliability=r.reliability,  # type: ignore[arg-type]
             explanation_md=r.explanation_md, coverage=r.coverage,
             examples=[misc.RuleExampleOut.model_validate(e) for e in r.examples],
+            example=next(
+                (
+                    misc.RuleExampleLite(source=e.source, target=e.target, gloss_en=e.gloss_en)
+                    for e in r.examples
+                    if not e.exception
+                ),
+                None,
+            ),
         )
         for r in (await session.execute(q)).scalars()
     ]  # fmt: skip
@@ -81,15 +90,40 @@ async def loans(session: Session) -> misc.LoanList:
         .scalars()
         .all()
     )
-    summaries = {
-        s.id: s
-        for s in await views.summaries(session, list(dict.fromkeys(r.concept_id for r in rows)))
-    }
+    by_concept: dict[str, list[m.Etymology]] = {}
+    for r in rows:
+        by_concept.setdefault(r.concept_id, []).append(r)
+    summaries = {s.id: s for s in await views.summaries(session, list(by_concept))}
+    # main etymology = the one covering most targets; group concepts sharing the same etymon
+    groups: dict[str, list[str]] = {}
+    main: dict[str, m.Etymology] = {}
+    for cid, ets in by_concept.items():
+        if cid not in summaries:
+            continue
+        main[cid] = max(ets, key=lambda e: (len([x for x in e.langs if x in TARGETS]), -e.position))
+        groups.setdefault(fold(main[cid].form), []).append(cid)
+
+    def kept_of(cid: str) -> dict[str, bool]:
+        langs = {x for e in by_concept[cid] for x in e.langs}
+        return {t: t in langs for t in TARGETS}
+
+    items = []
+    for cids in groups.values():
+        rep = min(cids, key=lambda c: (len(summaries[c].forms["es"].lemma), -summaries[c].freq, c))
+        kept = kept_of(rep)
+        items.append((sum(kept.values()), summaries[rep].freq, rep, kept, cids))
+    items.sort(key=lambda t: (-t[0], -t[1], t[2]))
     return misc.LoanList(
         items=[
-            misc.LoanItem(concept=summaries[r.concept_id], etymology=Etymology.model_validate(r))
-            for r in rows
-            if r.concept_id in summaries
+            misc.LoanItem(
+                concept=summaries[rep],
+                etymology=Etymology.model_validate(main[rep]),
+                etymologies=[Etymology.model_validate(e) for e in by_concept[rep]],
+                kept=kept,  # type: ignore[arg-type]
+                kept_langs=[t for t in TARGETS if kept[t]],  # type: ignore[misc]
+                also_in=[summaries[c] for c in sorted(cids) if c != rep],
+            )
+            for _, _, rep, kept, cids in items
         ]
     )
 

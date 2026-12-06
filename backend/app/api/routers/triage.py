@@ -3,14 +3,14 @@ from __future__ import annotations
 from typing import Annotated
 
 from fastapi import APIRouter, HTTPException, Query
-from sqlalchemy import exists, func, select
+from sqlalchemy import func, select
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 
 from app.api.deps import Session
 from app.db import models as m
 from app.schemas.common import Ok, Target
 from app.schemas.misc import TriageIn, TriageNext
-from app.services import srs_queue, views
+from app.services import srs_queue, triage, views
 from app.services.user_settings import get_user_settings
 
 router = APIRouter(prefix="/triage", tags=["triage"])
@@ -24,20 +24,10 @@ async def next_items(
     limit: Annotated[int, Query(ge=1, le=200)] = 30,
 ) -> TriageNext:
     lang = lang or (await get_user_settings(session)).focus_lang
-    pending = (
-        ~exists().where(
-            m.TriageDecision.concept_id == m.Concept.id,
-            m.TriageDecision.user_id == USER_ID,
-            m.TriageDecision.lang == lang,
-        )
-    ) & (
-        ~exists().where(
-            m.SrsCard.concept_id == m.Concept.id,
-            m.SrsCard.user_id == USER_ID,
-            m.SrsCard.lang == lang,
-        )
-    )
-    remaining = await session.scalar(select(func.count()).select_from(m.Concept).where(pending))
+    pending = triage.pending_clause(lang)
+    remaining = await triage.remaining_count(session, lang)
+    counts = await triage.decision_counts(session, lang)
+    total = await session.scalar(select(func.count()).select_from(m.Concept)) or 0
     ids = (
         (
             await session.execute(
@@ -51,7 +41,14 @@ async def next_items(
         .scalars()
         .all()
     )
-    return TriageNext(items=await views.summaries(session, ids), remaining=remaining or 0)
+    return TriageNext(
+        items=await views.summaries(session, ids),
+        remaining=remaining,
+        total=total,
+        known_count=counts["known"],
+        learn_count=counts["learn"],
+        remaining_by_label=await triage.remaining_by_label(session, lang),
+    )
 
 
 @router.post("", response_model=Ok)

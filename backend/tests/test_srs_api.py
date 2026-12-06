@@ -49,9 +49,9 @@ async def test_queue_daily_limit_and_interleave(client) -> None:  # type: ignore
     for cid in ("food.bread", "food.milk", "food.cheese"):
         await learn(client, cid)
     q = (await client.get("/srs/queue?lang=es")).json()
-    assert q["newCount"] == 4 and q["dueCount"] == 0
+    assert q["newCount"] == 3 and q["dueCount"] == 0  # staging: recognize cards only
     seq = [i["concept"]["id"] for i in q["items"]]
-    assert len(seq) == 4 and all(a != b for a, b in itertools.pairwise(seq))
+    assert len(seq) == 3 and all(a != b for a, b in itertools.pairwise(seq))
     assert q["items"][0]["concept"]["forms"]["es"]["lemma"]
 
     # reviewing a new card consumes the daily allowance
@@ -60,7 +60,7 @@ async def test_queue_daily_limit_and_interleave(client) -> None:  # type: ignore
         "/srs/review", json={"cardId": item["cardId"], "rating": 3, "durationMs": 900}
     )
     q2 = (await client.get("/srs/queue?lang=es")).json()
-    assert q2["newCount"] == 3
+    assert q2["newCount"] == 2
 
 
 async def test_queue_due_first_and_review_updates_due(client, session) -> None:  # type: ignore[no-untyped-def]
@@ -96,11 +96,17 @@ async def test_review_unknown_card_404_and_interference(client) -> None:  # type
     ).status_code == 404
     await learn(client, "food.oil")
     q = (await client.get("/srs/queue?lang=es")).json()
-    card = next(i for i in q["items"] if i["kind"] == "produce")
+    card = next(i for i in q["items"] if i["kind"] == "recognize")
     chk = (
         await client.post("/srs/check", json={"cardId": card["cardId"], "answer": "olio"})
     ).json()
-    assert chk["verdict"] == "sibling" and chk["sibling"] == {"lang": "it", "form": "olio"}
+    assert chk["verdict"] == "sibling" and chk["sibling"] == {
+        "lang": "it",
+        "form": "olio",
+        "article": "l'",
+        "display": "l'olio",
+        "note": None,
+    }
     assert chk["suggestedRating"] == 1 and chk["expected"] == "el aceite"
     await client.post(
         "/srs/review",

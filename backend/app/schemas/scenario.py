@@ -23,6 +23,7 @@ class ScenarioSummary(CamelModel):
     cefr: str
     npc_role_en: str
     node_count: int
+    concept_count: int = 0
     last_run: LastRun | None
 
 

@@ -34,3 +34,11 @@ async def minefield(
 @router.get("/spot", response_model=ds.SpotList)
 async def spot(session: Session, n: N = 10, seed: Seed = None) -> ds.SpotList:
     return ds.SpotList(items=await drills.spot(session, n, seed))
+
+
+@router.get("/contrast", response_model=ds.ContrastList)
+async def contrast(
+    session: Session, lang: Target | None = None, n: N = 10, seed: Seed = None
+) -> ds.ContrastList:
+    lang = lang or (await get_user_settings(session)).focus_lang
+    return await drills.contrast(session, lang, n, seed)
