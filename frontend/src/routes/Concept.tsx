@@ -174,7 +174,7 @@ export default function Concept() {
   const themeObj = meta.data?.themes.find((t) => t.id === c.theme);
   const themeTitle = themeObj?.title.en ?? c.theme;
   const subTitle = themeObj?.subthemes.find((x) => x.id === c.subtheme)?.title ?? c.subtheme;
-  const heroFF = c.falseFriends.filter((ff) => ff.lang === focus);
+  const heroFF = c.falseFriends.filter((ff) => ff.lang === focus).sort((a, b) => b.severity - a.severity);
   const sibFF = c.falseFriends.filter((ff) => ff.lang !== focus);
   const actions = status || triagedAs ? (
     <div className="flex items-center justify-between gap-3">
@@ -191,7 +191,7 @@ export default function Concept() {
   return (
     <Page wide className="relative pb-28 lg:pb-0">
       <div ref={pageRef} className="pointer-events-none absolute inset-0" aria-hidden />
-      <LoanLine show={stage.line && !!morph} container={pageRef} />
+      <LoanLine show={stage.line && !!morph} container={pageRef} layoutKey={`${focus}:${targets.join(",")}`} />
       <div className="mb-3 flex items-center gap-2 text-sm text-muted">
         <span className="flex min-w-0 items-center gap-2 lg:hidden"><Link to={`/theme/${c.theme}`} className="truncate hover:text-ink">{themeTitle}</Link><span>›</span><span className="truncate">{subTitle}</span></span>
         <button onClick={() => setMenu(true)} aria-label="More" className="ml-auto grid size-10 place-items-center rounded-md hover:bg-surface-2"><Ellipsis size={20} /></button>
@@ -216,7 +216,7 @@ export default function Concept() {
               <span lang="en" className="text-sm">— {c.glossEn}</span>
             </div>
           </header>
-          {heroFF.map((ff) => <FalseFriendCallout key={ff.id} ff={ff} />)}
+          {heroFF.map((ff) => <FalseFriendCallout key={ff.id} ff={ff} focus={focus} />)}
           <section>
             <Strip c={c} focus={focus} targets={targets} traps={sibFF} />
             {div && (
