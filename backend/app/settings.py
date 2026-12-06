@@ -32,8 +32,19 @@ class AppSettings(BaseSettings):
         """Hosted Postgres (Railway, Render, Heroku) hands out postgres:// or postgresql:// URLs."""
         for prefix in ("postgres://", "postgresql://"):
             if v.startswith(prefix):
-                return "postgresql+asyncpg://" + v[len(prefix) :]
-        return v
+                v = "postgresql+asyncpg://" + v[len(prefix) :]
+        # Neon/Supabase URLs carry libpq params that asyncpg rejects: sslmode -> ssl, drop the rest
+        base, _, query = v.partition("?")
+        if not query:
+            return v
+        params = []
+        for pair in query.split("&"):
+            key, _, val = pair.partition("=")
+            if key == "sslmode":
+                params.append(f"ssl={val}")
+            elif key not in ("channel_binding", "options"):
+                params.append(pair)
+        return base + ("?" + "&".join(params) if params else "")
 
     @property
     def tts_available(self) -> bool:

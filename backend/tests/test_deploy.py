@@ -17,6 +17,10 @@ from app.settings import AppSettings
         ("postgresql://u:p@h:5432/d", "postgresql+asyncpg://u:p@h:5432/d"),
         ("postgres://u:p@h/d", "postgresql+asyncpg://u:p@h/d"),
         ("postgresql+asyncpg://u:p@h/d", "postgresql+asyncpg://u:p@h/d"),
+        (
+            "postgresql://u:p@ep-x.neon.tech/d?sslmode=require&channel_binding=require",
+            "postgresql+asyncpg://u:p@ep-x.neon.tech/d?ssl=require",
+        ),
     ],
 )
 def test_database_url_normalised_to_asyncpg(given: str, expected: str) -> None:
