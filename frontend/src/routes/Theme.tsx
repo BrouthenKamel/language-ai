@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router";
+import { Link, useParams } from "react-router";
 import { useTheme } from "@/api/hooks";
 import type { Target, TransferLabel } from "@/api/types";
 import { Flip } from "@/components/ui/Flip";
@@ -14,7 +14,6 @@ import { ConceptRows, LABELS } from "@/features/concept/ConceptList";
 import { useFocus } from "@/hooks/useFocus";
 import { useHotkeys } from "@/hooks/useHotkeys";
 import { useUpdateSettings } from "@/api/hooks";
-import { Button } from "@/components/ui/Button";
 
 const COLORS: Record<TransferLabel, string> = { free: "var(--olive)", bridge: "var(--sea)", new: "var(--surface-3)", trap: "var(--danger)" };
 const TXT: Record<Target, string> = { es: "var(--lang-es)", ca: "var(--lang-ca)", it: "var(--lang-it)" };
@@ -24,7 +23,6 @@ export default function Theme() {
   const { data, isLoading, isError, refetch } = useTheme(id);
   const { focus, targets } = useFocus();
   const setS = useUpdateSettings();
-  const nav = useNavigate();
   const [label, setLabel] = useState<TransferLabel | null>(null);
   const [sub, setSub] = useState<string | null>(null);
   useHotkeys(Object.fromEntries(targets.map((t, i) => [String(i + 1), () => setS.mutate({ focusLang: t })])));
@@ -40,7 +38,6 @@ export default function Theme() {
   if (isError) return <Page><ErrorState onRetry={() => void refetch()} /></Page>;
   if (isLoading || !data) return <Page wide><Skeleton className="mb-3 h-3 w-20" /><Skeleton className="mb-6 h-9 w-1/2" />{Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="mb-2 h-[52px]" />)}</Page>;
   const t = data.theme;
-  const untriaged = (sid: string) => concepts.some((c) => c.subtheme === sid && !c.triaged[focus] && !c.study[focus]);
 
   return (
     <Page wide>
@@ -69,7 +66,6 @@ export default function Theme() {
                   <div className="mb-1 flex items-baseline gap-2">
                     <h2 className="text-xl leading-7 font-semibold">{s.title}</h2>
                     <span className="tnum text-sm text-muted">{rows.length}</span>
-                    {untriaged(s.id) && <Button variant="ghost" size="sm" className="ml-auto" onClick={() => nav("/triage")}>Check these words</Button>}
                   </div>
                   <ConceptRows items={rows} focus={focus} targets={targets} headerTop={si === 0 ? "top-[104px]" : false} />
                 </section>

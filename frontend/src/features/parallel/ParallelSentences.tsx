@@ -4,11 +4,12 @@ import { InfoChip } from "@/components/ui/Chip";
 import { LangDot } from "@/components/ui/LangDot";
 import { Sentence } from "@/features/concept/ExampleCard";
 import { cn } from "@/lib/cn";
-import { isTargetLang, sortLangs } from "@/lib/parallel";
+import { useLangOrder } from "@/hooks/useLangOrder";
+import { isTargetLang } from "@/lib/parallel";
 
 /** Each example as an aligned stack: one line per selected language, the target word marked in ES/CA/IT. Audio for targets only. */
 export function ParallelSentences({ examples, langs }: { examples: Example[]; langs: Lang[] }) {
-  const shown = sortLangs(langs);
+  const shown = useLangOrder(langs);
   return (
     <div className="space-y-3">
       {examples.map((ex) => (

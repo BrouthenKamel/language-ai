@@ -57,3 +57,11 @@ export function linkBetween<T extends PairLink>(links: T[], x: Lang, y: Lang): T
 export function otherPairs<T extends PairLink>(links: T[], langs: Lang[], anchor: Lang | null): T[] {
   return links.filter((l) => langs.includes(l.a) && langs.includes(l.b) && l.a !== anchor && l.b !== anchor);
 }
+
+/** Mobile column/stack order: learning languages first (in the given phase order), then known languages. */
+export function targetsFirst(langs: Lang[], targets: Lang[]): Lang[] {
+  const t = targets.filter((x) => langs.includes(x));
+  const rest = sortLangs(langs).filter((x) => !t.includes(x));
+  const extraTargets = rest.filter(isTargetLang);
+  return [...t, ...extraTargets, ...rest.filter((x) => !isTargetLang(x))];
+}

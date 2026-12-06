@@ -95,5 +95,9 @@ async def test_flags(client) -> None:  # type: ignore[no-untyped-def]
         "/flags", json={"targetType": "concept", "targetId": "food.oil", "message": "typo"}
     )
     assert r.status_code == 200 and r.json()["id"] > 0
+    g = await client.post(
+        "/flags", json={"targetType": "general", "targetId": "app", "message": "general issue"}
+    )
+    assert g.status_code == 200 and g.json()["id"] > 0
     bad = await client.post("/flags", json={"targetType": "nope", "targetId": "x", "message": "m"})
     assert bad.status_code == 422
