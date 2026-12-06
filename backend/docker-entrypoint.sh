@@ -2,6 +2,13 @@
 # wait for the database -> migrate -> seed content -> start the server
 set -e
 
+if [ -z "${DATABASE_URL:-}" ]; then
+  echo "FATAL: DATABASE_URL is not set on this service." >&2
+  echo "On Railway: app service > Variables > New Variable > DATABASE_URL = \${{Postgres.DATABASE_URL}}" >&2
+  echo "(use the exact name of your Postgres service in place of 'Postgres'), then redeploy." >&2
+  exit 1
+fi
+
 python - <<'PY'
 import asyncio, os, sys, time
 import asyncpg
