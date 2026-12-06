@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/Button";
 import { InfoChip } from "@/components/ui/Chip";
 import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
 import { Page, PageHead } from "@/components/ui/Page";
+import { Flag } from "@/components/ui/Flag";
 import { Skeleton } from "@/components/ui/Skeleton";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { ConceptRow } from "@/features/concept/ConceptRow";
@@ -30,9 +31,9 @@ export default function Pack() {
     });
   return (
     <Page className="pb-24 lg:pb-0">
-      <PageHead overline="Pack" title={<>{pack.emoji} {pack.titleEn}</>} sub={pack.descriptionEn} />
+      <PageHead overline="Pack" title={<>{pack.context !== "all" && <Flag lang={pack.context} size={24} className="mr-2 align-[-1px]" />}{pack.emoji} {pack.titleEn}</>} sub={pack.descriptionEn} />
       <div className="mb-4 flex flex-wrap items-center gap-2">
-        <InfoChip tone="sea">{pack.context === "all" ? "Everywhere" : pack.context.toUpperCase()}</InfoChip>
+        <InfoChip tone="sea">{pack.context !== "all" && <Flag lang={pack.context} size={14} className="mr-1.5" />}{pack.context === "all" ? "Everywhere" : pack.context.toUpperCase()}</InfoChip>
         <span className="tnum text-sm text-muted">{pack.conceptCount} words</span>
         <div className="ml-auto hidden gap-2 lg:flex">
           <Button variant="secondary" onClick={() => nav("/triage")}>Triage first</Button>

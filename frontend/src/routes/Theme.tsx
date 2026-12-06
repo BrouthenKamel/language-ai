@@ -47,7 +47,7 @@ export default function Theme() {
       <div className="lg:grid lg:grid-cols-[1fr_280px] lg:gap-8">
         <div className="min-w-0">
           <div className="mb-2 text-xs font-semibold tracking-[0.06em] text-muted uppercase">Theme</div>
-          <h1 className="word text-[28px] leading-[34px] font-[550] tracking-[-0.015em] lg:text-[34px] lg:leading-10" style={{ fontVariationSettings: '"opsz" 48, "SOFT" 30' }}>{t.emoji} {t.title.en}</h1>
+          <h1 className="word text-[28px] leading-[34px] font-[550] tracking-[-0.015em] lg:text-[34px] lg:leading-10" style={{ fontVariationSettings: '"opsz" 48, "SOFT" 30' }}><span aria-hidden className="mr-2.5 inline-flex size-10 items-center justify-center rounded-lg bg-surface-2 align-[2px] text-2xl leading-none">{t.emoji ?? "·"}</span>{t.title.en}</h1>
           <p className="mt-2 flex flex-wrap gap-x-1 text-sm">
             {targets.map((l, i) => (<Flip as="span" key={l}>{i > 0 && <span className="text-faint"> · </span>}<span lang={l} className="text-ink-2"><LangDot lang={l} code={false} size={6} className="mr-1.5" />{t.title[l]}</span></Flip>))}
           </p>
