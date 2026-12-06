@@ -1,8 +1,8 @@
-import { useNavigate, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import { useCreateCards, usePack } from "@/api/hooks";
 import { Button } from "@/components/ui/Button";
 import { InfoChip } from "@/components/ui/Chip";
-import { ErrorState } from "@/components/ui/EmptyState";
+import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
 import { Page, PageHead } from "@/components/ui/Page";
 import { Skeleton } from "@/components/ui/Skeleton";
 import { AudioButton } from "@/components/ui/AudioButton";
@@ -12,12 +12,15 @@ import { useToast } from "@/features/shell/Toasts";
 
 export default function Pack() {
   const { id = "" } = useParams();
-  const { data, isLoading, isError, refetch } = usePack(id);
+  const { data, isLoading, isError, error, refetch } = usePack(id);
   const { focus, targets } = useFocus();
   const create = useCreateCards();
   const nav = useNavigate();
   const toast = useToast();
-  if (isError) return <Page><ErrorState onRetry={() => void refetch()} /></Page>;
+  if (isError) {
+    const nf = (error as { status?: number } | null)?.status === 404;
+    return <Page>{nf ? <EmptyState title="This pack wandered off." body="Back to Explore." action={<Link to="/explore"><Button variant="secondary">Explore</Button></Link>} /> : <ErrorState onRetry={() => void refetch()} />}</Page>;
+  }
   if (isLoading || !data) return <Page><Skeleton className="mb-6 h-12 w-2/3" />{Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="mb-2 h-[52px]" />)}</Page>;
   const { pack, concepts } = data;
   const study = () =>

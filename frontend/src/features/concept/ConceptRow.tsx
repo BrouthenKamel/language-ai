@@ -2,6 +2,8 @@ import { Link } from "react-router";
 import type { ConceptSummary, Target } from "@/api/types";
 import { DiffWord } from "@/components/ui/DiffWord";
 import { TransferBadge } from "@/components/ui/TransferBadge";
+import { Flip } from "@/components/ui/Flip";
+import { LangDot } from "@/components/ui/LangDot";
 import { Word } from "@/components/ui/Word";
 import { cn } from "@/lib/cn";
 
@@ -19,35 +21,64 @@ function StateRing({ c, focus }: { c: ConceptSummary; focus: Target }) {
   );
 }
 
+/** Grid columns shared by the desktop row and its caption header. */
+export const rowGrid = (sibCount: number) => `28px minmax(140px,1.3fr) ${"minmax(90px,1fr) ".repeat(sibCount)}minmax(120px,1.3fr) 88px 14px`;
+
+export function ConceptRowsHeader({ focus, targets, top = "top-14" }: { focus: Target; targets: Target[]; top?: string }) {
+  const cols = [focus, ...targets.filter((t) => t !== focus)];
+  return (
+    <div className={cn("sticky z-[5] hidden items-center gap-3 border-b border-border bg-paper/92 px-3 py-2 text-[11px] font-semibold tracking-[0.06em] text-muted uppercase backdrop-blur-md lg:grid", top)} style={{ gridTemplateColumns: rowGrid(cols.length - 1) }} aria-hidden>
+      <span />
+      {cols.map((t) => <LangDot key={t} lang={t} size={6} />)}
+      <span>Meaning</span>
+      <span /><span />
+    </div>
+  );
+}
+
 export function ConceptRow({ c, focus, targets, selected, trailing }: { c: ConceptSummary; focus: Target; targets: Target[]; selected?: boolean; trailing?: React.ReactNode }) {
   const f = c.forms[focus];
   const sibs = targets.filter((t) => t !== focus);
+  const differing = sibs.filter((t) => c.forms[t].lemma.toLowerCase() !== f.lemma.toLowerCase());
+  const sel = cn(
+    "relative border-b border-border transition-colors duration-[120ms] last:border-b-0 hover:bg-surface-2",
+    selected && "bg-surface-3 before:absolute before:inset-y-1 before:left-0 before:w-0.5 before:bg-accent",
+  );
   return (
-    <Link
-      to={`/concept/${c.id}`}
-      data-row
-      className={cn(
-        "relative flex items-center gap-3 border-b border-border px-1 py-2.5 transition-colors duration-[120ms] last:border-b-0 hover:bg-surface-2 lg:h-[52px] lg:px-3 lg:py-0",
-        selected && "bg-surface-3 before:absolute before:inset-y-1 before:left-0 before:w-0.5 before:bg-accent",
-      )}
-    >
-      <span className="w-7 shrink-0 text-center text-xl" aria-hidden>{c.emoji ?? "·"}</span>
-      <div className="min-w-0 flex-1 lg:flex lg:items-baseline lg:gap-5">
-        <Word lang={focus} lemma={f.lemma} article={f.article} className="block truncate text-[19px] leading-[26px] lg:w-44 lg:shrink-0 lg:text-xl" />
-        <div className="flex items-baseline gap-2 truncate text-sm text-ink-2 lg:gap-5">
-          {sibs.map((t, i) => (
-            <span key={t} className="truncate lg:w-32 lg:shrink-0">
-              {i > 0 && <span className="mr-2 text-faint lg:hidden">·</span>}
-              <DiffWord lang={t} lemma={c.forms[t].lemma} article={null} reference={f.lemma} showChip={false} className="text-sm lg:text-[15px]" />
-            </span>
-          ))}
-          <span className="truncate text-muted">— <span lang="en">{c.glossEn}</span></span>
+    <Link to={`/concept/${c.id}`} data-row className={sel}>
+      {/* mobile: three lines */}
+      <div className="flex min-h-16 items-center gap-3 px-1 py-2 lg:hidden">
+        <span className="w-7 shrink-0 text-center text-xl" aria-hidden>{c.emoji ?? "·"}</span>
+        <div className="min-w-0 flex-1">
+          <div className="flex items-center gap-2">
+            <Word lang={focus} lemma={f.lemma} article={f.article} className="min-w-0 flex-1 truncate text-[19px] leading-[26px]" />
+          </div>
+          <div lang="en" className="truncate text-sm text-ink-2">{c.glossEn}</div>
+          {differing.length > 0 && (
+            <div className="word truncate text-[13px] text-muted">
+              {differing.map((t, i) => (
+                <span key={t}>{i > 0 && " · "}<LangDot lang={t} size={6} className="mr-1 align-middle" /><span lang={t}>{c.forms[t].lemma}</span></span>
+              ))}
+            </div>
+          )}
         </div>
+        {trailing}
+        <TransferBadge transfer={c.transfer[focus]} compact />
+        <StateRing c={c} focus={focus} />
       </div>
-      {trailing}
-      <TransferBadge transfer={c.transfer[focus]} compact className="lg:hidden" />
-      <TransferBadge transfer={c.transfer[focus]} className="hidden lg:inline-flex" />
-      <StateRing c={c} focus={focus} />
+      {/* desktop: columns */}
+      <div className="hidden min-h-[52px] items-center gap-3 px-3 lg:grid" style={{ gridTemplateColumns: rowGrid(sibs.length) }}>
+        <span className="text-center text-xl" aria-hidden>{c.emoji ?? "·"}</span>
+        <Word lang={focus} lemma={f.lemma} article={f.article} className="truncate text-xl" />
+        {sibs.map((t) => (
+          <Flip as="span" key={t} className="truncate">
+            <DiffWord lang={t} lemma={c.forms[t].lemma} article={null} reference={f.lemma} showChip={false} className="text-[15px] text-ink-2" />
+          </Flip>
+        ))}
+        <span lang="en" className="line-clamp-2 text-sm text-ink-2">{c.glossEn}</span>
+        <span className="flex items-center gap-1">{trailing}<TransferBadge transfer={c.transfer[focus]} /></span>
+        <StateRing c={c} focus={focus} />
+      </div>
     </Link>
   );
 }

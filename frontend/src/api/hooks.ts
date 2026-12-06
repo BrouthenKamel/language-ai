@@ -6,6 +6,7 @@ import type {
   ConceptDetail,
   ConceptList,
   ConceptSummary,
+  ContrastItem,
   DecoderItem,
   DivergenceItem,
   FalseFriend,
@@ -27,6 +28,7 @@ import type {
   Settings,
   SpotItem,
   SrsStats,
+  SrsSummary,
   Target,
   ThemeSummary,
   Verdict,
@@ -167,6 +169,18 @@ export const useQueue = (lang?: Target, limit = 50) =>
     refetchOnWindowFocus: false,
   });
 
+/** Cheap queue peek: how many cards are due / new-available right now. */
+export const useQueueCounts = (lang?: Target) =>
+  useQuery({
+    queryKey: ["queue", "counts", lang ?? "all"],
+    queryFn: async () => {
+      const q = await api.get<Queue>("/srs/queue", { lang, limit: 1 });
+      return { dueCount: q.dueCount, newCount: q.newCount };
+    },
+    staleTime: 0,
+  });
+
+
 export const useCheckAnswer = () =>
   useMutation({ mutationFn: (v: { cardId: number; answer: string }) => api.post<CheckResult>("/srs/check", v) });
 
@@ -209,6 +223,23 @@ export const useCreateCards = () => {
     },
   });
 };
+
+/** Add the 10 highest-frequency First-72-hours concepts as cards. */
+export function useStartFirst72() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (lang: Target) => {
+      const { concepts } = await api.get<{ pack: Pack; concepts: ConceptSummary[] }>("/packs/first_72h");
+      const ids = [...concepts].sort((a, b) => b.freq - a.freq).slice(0, 10).map((c) => c.id);
+      return api.post<{ created: number }>("/srs/cards", { conceptIds: ids, lang });
+    },
+    onSuccess: () => {
+      void qc.invalidateQueries({ queryKey: ["queue"] });
+      void qc.invalidateQueries({ queryKey: qk.stats });
+      void qc.invalidateQueries({ queryKey: qk.progress });
+    },
+  });
+}
 
 export const useSrsStats = () =>
   useQuery({ queryKey: qk.stats, queryFn: () => api.get<SrsStats>("/srs/stats"), staleTime: 30_000 });
@@ -278,3 +309,26 @@ export const useFlag = () => useMutation({ mutationFn: (b: FlagBody) => api.post
 
 export const fetchAudio = (ref: string, generate: boolean) =>
   api.get<AudioResult>("/audio", { ref, generate });
+
+export const useContrast = (lang: Target, n = 10) =>
+  useQuery({
+    queryKey: ["contrast", lang, n],
+    queryFn: () => api.get<{ unlocked: boolean; items: ContrastItem[] }>("/drills/contrast", { lang, n }),
+    staleTime: Infinity,
+    refetchOnWindowFocus: false,
+  });
+
+export const useConceptScenarios = (id: string | undefined) =>
+  useQuery({
+    queryKey: ["concept-scenarios", id],
+    queryFn: () => api.get<{ items: { id: string; titleEn: string; emoji: string; context: string; cefr: string }[] }>(`/concepts/${id}/scenarios`),
+    enabled: !!id,
+    ...stale,
+  });
+
+export const useSrsSummary = (since: string | undefined, lang: Target) =>
+  useQuery({
+    queryKey: ["srs-summary", since, lang],
+    queryFn: () => api.get<SrsSummary>("/srs/summary", { since, lang }),
+    enabled: !!since,
+  });

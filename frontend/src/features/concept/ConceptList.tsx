@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
 import type { ConceptSummary, Target, TransferLabel } from "@/api/types";
 import { useHotkeys } from "@/hooks/useHotkeys";
-import { ConceptRow } from "./ConceptRow";
+import { ConceptRow, ConceptRowsHeader } from "./ConceptRow";
 
 /** Rows with j/k/arrow selection and Enter to open. */
-export function ConceptRows({ items, focus, targets }: { items: ConceptSummary[]; focus: Target; targets: Target[] }) {
+export function ConceptRows({ items, focus, targets, headerTop }: { items: ConceptSummary[]; focus: Target; targets: Target[]; headerTop?: string | false }) {
   const nav = useNavigate();
   const [sel, setSel] = useState(-1);
   useEffect(() => setSel(-1), [items]);
@@ -16,6 +16,7 @@ export function ConceptRows({ items, focus, targets }: { items: ConceptSummary[]
   });
   return (
     <div>
+      {headerTop !== false && <ConceptRowsHeader focus={focus} targets={targets} top={headerTop} />}
       {items.map((c, i) => <ConceptRow key={c.id} c={c} focus={focus} targets={targets} selected={i === sel} />)}
     </div>
   );

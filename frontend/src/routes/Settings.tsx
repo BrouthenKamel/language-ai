@@ -1,7 +1,9 @@
 import { ArrowDown, ArrowUp, Minus, Plus } from "lucide-react";
 import { useMeta } from "@/api/hooks";
-import type { Known, Settings as S, Target } from "@/api/types";
+import type { Known, Target } from "@/api/types";
 import { LangDot } from "@/components/ui/LangDot";
+import { Flip } from "@/components/ui/Flip";
+import { usePhaseSwitch } from "@/hooks/usePhaseSwitch";
 import { Page, PageHead } from "@/components/ui/Page";
 import { Segmented } from "@/components/ui/Segmented";
 import { useSettings } from "@/hooks/useSettings";
@@ -52,10 +54,7 @@ export default function Settings() {
     if (on && s.visibleTargets.length === 1) return toast("Keep at least one language visible");
     update({ visibleTargets: on ? s.visibleTargets.filter((x) => x !== t) : [...s.visibleTargets, t] });
   };
-  const setPhase = (phase: S["phase"]) => {
-    update({ phase, focusLang: phase === "spain" ? "es" : "it" });
-    toast(phase === "italy" ? "Benvenuto in Italia. Italian leads now." : "Bienvenido a España. Spanish leads now.");
-  };
+  const setPhase = usePhaseSwitch();
   return (
     <Page>
       <PageHead title="Settings" />
@@ -63,7 +62,7 @@ export default function Settings() {
         <div className="p-4">
           <Segmented className="w-full" label="Phase" value={s.phase} onChange={setPhase} options={[{ value: "spain", label: "Spain" }, { value: "italy", label: "Italy" }]} />
           <p className="mt-3 flex items-center gap-3 text-sm text-muted">Order:
-            {order.map((t, i) => <span key={t} className={cn("font-semibold", i === 2 && "opacity-50")}><LangDot lang={t} code={false} className="mr-1" />{i === 2 ? t : t.toUpperCase()}</span>)}
+            {order.map((t, i) => <Flip as="span" key={t} dim={i === 2} className="font-semibold"><LangDot lang={t} code={false} className="mr-1" />{t.toUpperCase()}</Flip>)}
           </p>
         </div>
         <Row label="Focus language"><Segmented label="Focus language" value={s.focusLang} onChange={(v) => update({ focusLang: v })} options={order.map((t) => ({ value: t, label: t.toUpperCase() }))} /></Row>

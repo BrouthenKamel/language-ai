@@ -24,7 +24,7 @@ export function DiffWord({
   if (divergent) {
     return (
       <span className="inline-flex flex-col items-start gap-1">
-        <span lang={lang} className={cn("word", className)}>{art}<span className={TXT[lang]}>{lemma}</span></span>
+        <span lang={lang} className={cn("word", className)}>{art}{lemma}</span>
         {showChip && <InfoChip tone="sea" className="h-5 text-[11px]">different root</InfoChip>}
       </span>
     );

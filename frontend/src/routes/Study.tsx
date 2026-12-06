@@ -1,26 +1,30 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 import { AnimatePresence, motion } from "motion/react";
 import { useCheckAnswer, useQueue, useReview } from "@/api/hooks";
 import type { CheckResult, ConceptDetail, QueueItem, Rating, Target } from "@/api/types";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { Button } from "@/components/ui/Button";
-import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
+import { ErrorState } from "@/components/ui/EmptyState";
 import { Kbd } from "@/components/ui/Kbd";
-import { CornerDownLeft } from "lucide-react";
+import { CornerDownLeft, RotateCcw, Turtle } from "lucide-react";
 import { LangDot } from "@/components/ui/LangDot";
 import { Sheet } from "@/components/ui/Sheet";
 import { Skeleton } from "@/components/ui/Skeleton";
-import { StatTile } from "@/components/ui/StatTile";
 import { Word } from "@/components/ui/Word";
 import { Arch } from "@/components/ui/Icons";
 import { FocusHeader } from "@/features/study/FocusHeader";
 import { RatingBar } from "@/features/study/RatingBar";
 import { InterferenceExplainer, VerdictPanel } from "@/features/study/Verdict";
 import { Sentence } from "@/features/concept/ExampleCard";
+import { arabicLoan, loanMorph } from "@/lib/loan";
+import { cn } from "@/lib/cn";
 import { useAudio } from "@/hooks/useAudio";
 import { useFocus } from "@/hooks/useFocus";
 import { useHotkeys } from "@/hooks/useHotkeys";
+import { EmptyQueue } from "@/features/study/EmptyQueue";
+import { Summary } from "@/features/study/Summary";
+import { clearSession, loadSession, saveSession, type Result } from "@/features/study/session";
 
 const ACCENTS: Record<Target, string[]> = {
   es: ["á", "é", "í", "ó", "ú", "ñ", "ü", "¿", "¡"],
@@ -29,15 +33,15 @@ const ACCENTS: Record<Target, string[]> = {
 };
 const NAME: Record<Target, string> = { es: "Spanish", ca: "Catalan", it: "Italian" };
 
-interface Result { cardId: number; conceptId: string; word: string; rating: Rating; kind: string; interference?: { given: string; expected: string; lang: Target }; isNew: boolean }
-
 function MiniBridge({ c, lang }: { c: ConceptDetail; lang: Target }) {
   const via = c.transfer[lang].via;
   if (!via || via === "es" || via === "ca" || via === "it") return null;
   const f = c.forms[via];
+  const morph = via === "ar" ? loanMorph(arabicLoan(c.etymology, lang), c.forms[lang].lemma) : null;
   return (
-    <p className="flex items-center justify-center gap-2 text-sm text-ink-2">
-      <LangDot lang={via} /> <Word lang={via} lemma={f.lemma} vocalized={f.vocalized} className={via === "ar" ? "text-lg" : "text-[15px]"} /> <Arch size={12} className="text-sea" /> <span lang={lang} className="word">{c.forms[lang].lemma}</span>
+    <p className={cn("flex items-center justify-center gap-2 text-sm text-ink-2", via === "ar" && "mx-auto w-fit border-l-2 border-saffron pl-2")}>
+      <LangDot lang={via} /> <Word lang={via} lemma={f.lemma} vocalized={f.vocalized} className={via === "ar" ? "text-lg" : "text-[15px]"} /> <Arch size={12} className="text-sea" />
+      <Word lang={lang} lemma={c.forms[lang].lemma} mark={morph ? { len: morph.prefix.length, on: true } : undefined} />
     </p>
   );
 }
@@ -55,7 +59,7 @@ function Reveal({ c, lang }: { c: ConceptDetail; lang: Target }) {
   );
 }
 
-function Card({ item, onRate, autoplay }: { item: QueueItem; onRate: (r: Rating, extra?: { answer?: string; interferenceLang?: Target; interference?: Result["interference"] }) => void; autoplay: boolean }) {
+function Card({ item, onRate, autoplay }: { item: QueueItem; onRate: (r: Rating, extra?: { answer?: string; interferenceLang?: Target; interference?: { given: string; expected: string; lang: Target } }) => void; autoplay: boolean }) {
   const { concept: c, lang, kind } = item;
   const f = c.forms[lang];
   const [revealed, setRevealed] = useState(false);
@@ -75,9 +79,9 @@ function Card({ item, onRate, autoplay }: { item: QueueItem; onRate: (r: Rating,
   const done = kind === "produce" ? !!res : revealed;
   const suggested = res?.suggestedRating;
   const finish = useCallback((r: Rating) => {
-    onRate(r, res ? { answer, interferenceLang: res.verdict === "sibling" ? res.sibling?.lang : undefined, interference: res.verdict === "sibling" && res.sibling ? { given: res.sibling.form, expected: res.expected, lang: res.sibling.lang } : undefined } : undefined);
+    onRate(r, res ? { answer, interferenceLang: res.verdict === "sibling" ? res.sibling?.lang : undefined, interference: res.verdict === "sibling" && res.sibling ? { given: c.forms[res.sibling.lang].lemma, expected: f.lemma, lang: res.sibling.lang } : undefined } : undefined);
     if ("vibrate" in navigator && r > 1) navigator.vibrate(8);
-  }, [onRate, res, answer]);
+  }, [onRate, res, answer, c.forms, f.lemma]);
 
   const submit = () => {
     if (!answer.trim() || check.isPending) return;
@@ -113,7 +117,11 @@ function Card({ item, onRate, autoplay }: { item: QueueItem; onRate: (r: Rating,
         {kind === "listen" && (
           <>
             <div className="flex justify-center"><AudioButton audioRef={ref} lang={lang} text={f.lemma} label={`${f.lemma}, ${lang}`} size="xl" /></div>
-            <p className="mt-3 text-sm text-muted">What does it mean? <Kbd>R</Kbd> replay <Kbd>S</Kbd> slow</p>
+            <p className="mt-3 text-sm text-muted">What does it mean?</p>
+            <div className="mt-3 flex justify-center gap-2">
+              <Button variant="secondary" className="h-11 rounded-md" onClick={() => void audio.play(ref, { lang, text: f.lemma })}><RotateCcw size={16} />Replay<Kbd>R</Kbd></Button>
+              <Button variant="secondary" className="h-11 rounded-md" onClick={() => { audio.setSpeed(0.75); void audio.play(ref, { lang, text: f.lemma }); }}><Turtle size={16} />0.75× Slow<Kbd>S</Kbd></Button>
+            </div>
             {revealed && (
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="mt-6 space-y-2">
                 <Word as="h1" lang={lang} lemma={f.lemma} article={f.article} className="text-[40px] leading-[44px] font-medium" />
@@ -149,8 +157,8 @@ function Card({ item, onRate, autoplay }: { item: QueueItem; onRate: (r: Rating,
         )}
       </div>
       <div className="pb-[max(16px,env(safe-area-inset-bottom))]">
-        {done ? <RatingBar onRate={finish} suggested={suggested} /> : kind === "produce" ? (
-          <Button size="lg" className="w-full" onClick={submit} loading={check.isPending} disabled={!answer.trim()}>Check <Kbd className="ml-1 border-current/30 bg-transparent text-accent-on"><CornerDownLeft size={11} /></Kbd></Button>
+        {done ? <RatingBar onRate={finish} suggested={suggested} intervals={item.intervals} /> : kind === "produce" ? (
+          <Button size="lg" className="w-full" onClick={submit} loading={check.isPending} disabled={!answer.trim()}>Check <Kbd className="ml-1 border-transparent bg-black/20 text-accent-on"><CornerDownLeft size={11} /></Kbd></Button>
         ) : (
           <Button size="lg" variant="secondary" className="w-full" onClick={() => setRevealed(true)}>Show <Kbd className="ml-1">Space</Kbd></Button>
         )}
@@ -168,23 +176,29 @@ export default function Study() {
   const { settings } = useFocus();
   const [items, setItems] = useState<QueueItem[] | null>(null);
   const [idx, setIdx] = useState(0);
-  const [results, setResults] = useState<Result[]>([]);
+  const [results, setResults] = useState<Result[]>(() => loadSession().results);
   const [leave, setLeave] = useState(false);
   const t0 = useRef(Date.now());
-  const started = useRef(Date.now());
+  const started = useRef(loadSession().startedAt);
   const audio = useAudio();
 
   useEffect(() => {
-    if (q.data && items === null) { setItems(q.data.items); started.current = Date.now(); t0.current = Date.now(); }
+    if (q.data && items === null) { setItems(q.data.items); t0.current = Date.now(); }
   }, [q.data, items]);
+  useEffect(() => { saveSession(results, started.current); }, [results]);
 
-  const rate = useCallback((r: Rating, extra?: { answer?: string; interferenceLang?: Target; interference?: Result["interference"] }) => {
+  const rate = useCallback((r: Rating, extra?: { answer?: string; interferenceLang?: Target; interference?: { given: string; expected: string; lang: Target } }) => {
     if (!items) return;
     const it = items[idx];
     if (!it) return;
     audio.stop();
     review.mutate({ cardId: it.cardId, rating: r, durationMs: Date.now() - t0.current, answer: extra?.answer, interferenceLang: extra?.interferenceLang });
-    setResults((x) => [...x, { cardId: it.cardId, conceptId: it.concept.id, word: it.concept.forms[it.lang].lemma, rating: r, kind: it.kind, interference: extra?.interference, isNew: it.state === "new" }]);
+    const tr = it.concept.transfer[it.lang];
+    setResults((x) => [...x, {
+      cardId: it.cardId, conceptId: it.concept.id, word: it.concept.forms[it.lang].lemma, rating: r, kind: it.kind,
+      interference: extra?.interference ? { ...extra.interference, focus: it.lang } : undefined,
+      isNew: it.state === "new", via: tr.via, rule: it.concept.ruleMatches.find((m) => m.ruleId === tr.ruleId)?.title ?? null,
+    }]);
     setIdx((i) => i + 1);
     t0.current = Date.now();
   }, [items, idx, review, audio]);
@@ -195,34 +209,10 @@ export default function Study() {
 
   if (q.isError) return <div className="min-h-dvh">{header}<ErrorState onRetry={() => void q.refetch()} /></div>;
   if (!items) return <div className="min-h-dvh">{header}<div className="mx-auto max-w-[560px] space-y-4 px-5 pt-16"><Skeleton className="mx-auto h-14 w-3/5" /><Skeleton className="mx-auto h-14 w-14 rounded-full" /></div></div>;
-  if (items.length === 0) return <div className="min-h-dvh"><FocusHeader onClose={() => nav("/")} /><EmptyState title="Nothing due." body="Go outside and use it." action={<Link to="/triage"><Button>Triage Free Words</Button></Link>} /></div>;
+  if (items.length === 0) return <div className="min-h-dvh"><FocusHeader onClose={() => nav("/")} /><EmptyQueue focus={focus} onStarted={() => { setItems(null); setIdx(0); void q.refetch(); }} /></div>;
 
   if (idx >= items.length) {
-    const mins = Math.max(1, Math.round((Date.now() - started.current) / 60000));
-    const good = results.filter((r) => r.rating >= 2).length;
-    const mix = results.filter((r) => r.interference);
-    const hard = results.filter((r) => r.rating === 1 && !r.interference);
-    return (
-      <div className="min-h-dvh">
-        <FocusHeader onClose={() => nav("/")} />
-        <div className="mx-auto max-w-[560px] px-5 pt-4 pb-10">
-          <h1 className="word text-[34px] leading-10 font-[550]" style={{ fontVariationSettings: '"opsz" 48' }}>Hecho.</h1>
-          <p className="mt-1 text-muted">{results.length} cards in {mins} min</p>
-          {mix[0]?.interference && <p className="mt-2 text-ink-2">You confused <em>{mix[0].interference.given}</em> and <em>{mix[0].interference.expected}</em>{mix.length > 1 ? ` ${mix.length} times` : ""}. We&apos;ve made a card for that.</p>}
-          <div className="mt-6 grid grid-cols-3 gap-3">
-            <StatTile label="Retention" value={`${Math.round((100 * good) / Math.max(1, results.length))}%`} />
-            <StatTile label="New" value={results.filter((r) => r.isNew).length} />
-            <StatTile label="Mix-ups" value={mix.length} />
-          </div>
-          {mix.length > 0 && (<><h2 className="mt-8 mb-2 text-xs font-semibold tracking-[0.06em] text-muted uppercase">Mix-ups</h2><ul className="space-y-1.5">{mix.map((m) => (<li key={m.cardId} className="flex items-center gap-2 text-[17px]"><LangDot lang={focus} /><span lang={focus} className="word">{m.interference?.expected}</span><span className="text-faint">⇄</span><LangDot lang={m.interference!.lang} /><span lang={m.interference?.lang} className="word">{m.interference?.given}</span></li>))}</ul></>)}
-          {hard.length > 0 && (<><h2 className="mt-8 mb-2 text-xs font-semibold tracking-[0.06em] text-muted uppercase">Struggled</h2><ul className="divide-y divide-border rounded-lg border border-border bg-surface">{hard.map((h) => (<li key={h.cardId}><Link to={`/concept/${h.conceptId}`} className="word flex px-4 py-3 text-lg" lang={focus}>{h.word}</Link></li>))}</ul></>)}
-          <div className="mt-8 flex gap-2">
-            <Button size="lg" variant="secondary" className="flex-1" onClick={() => nav("/")}>Done</Button>
-            <Button size="lg" className="flex-1" onClick={() => { setItems(null); setIdx(0); setResults([]); void q.refetch(); }}>10 more</Button>
-          </div>
-        </div>
-      </div>
-    );
+    return <Summary results={results} startedAt={started.current} focus={focus} onMore={() => { clearSession(); setResults([]); started.current = Date.now(); setItems(null); setIdx(0); void q.refetch(); }} />;
   }
   const item = items[idx]!;
   return (

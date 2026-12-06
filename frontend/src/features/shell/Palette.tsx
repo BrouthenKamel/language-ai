@@ -2,10 +2,12 @@ import { useEffect, useState } from "react";
 import { Command } from "cmdk";
 import { useNavigate } from "react-router";
 import { AnimatePresence, motion } from "motion/react";
-import { Moon, Play, Search, Volume2 } from "lucide-react";
-import { useMeta, useSearch } from "@/api/hooks";
+import { Compass, Moon, Play, Search, Volume2 } from "lucide-react";
+import { useConcept, useMeta, useSearch } from "@/api/hooks";
 import { ALL_LANGS, type Lang } from "@/api/types";
 import { useSettings } from "@/hooks/useSettings";
+import { LangDot } from "@/components/ui/LangDot";
+import { usePhaseSwitch } from "@/hooks/usePhaseSwitch";
 import { useHotkeys } from "@/hooks/useHotkeys";
 import { NAV } from "./nav";
 import { useToast } from "./Toasts";
@@ -25,6 +27,7 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
   const nav = useNavigate();
   const toast = useToast();
   const { settings, update } = useSettings();
+  const switchPhase = usePhaseSwitch();
   const [q, setQ] = useState("");
   const dq = useDebounced(q, 120);
   const search = useSearch(dq);
@@ -67,7 +70,8 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
                   value={q}
                   onValueChange={setQ}
                   placeholder="Search any word in any language, or jump to…"
-                  className="h-14 flex-1 bg-transparent text-[16px] outline-none focus-visible:outline-none placeholder:text-muted"
+                  style={{ outline: "none" }}
+                  className="h-14 flex-1 bg-transparent text-[16px] placeholder:text-muted"
                 />
                 <kbd className="font-mono text-[11px] text-muted">esc</kbd>
               </div>
@@ -84,7 +88,7 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
                           {h.matched}
                         </span>
                         <span className="rounded bg-surface-2 px-1.5 font-mono text-[10px] text-muted">{LANG_NAME[h.lang]}</span>
-                        <span className="ml-auto truncate text-[13px] text-muted">{h.glossEn}</span>
+                        {h.lang === "fr" || h.lang === "en" || h.lang === "ar" ? <HitBridge id={h.conceptId} fallback={h.glossEn} /> : <span className="ml-auto truncate text-[13px] text-muted">{h.glossEn}</span>}
                       </Item>
                     ))}
                   </Command.Group>
@@ -107,6 +111,9 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
                     <Command.Group heading="Actions" className={GROUP}>
                       <Item value="a-study" onSelect={() => go("/study")}>
                         <Play size={16} className="text-accent" /> Start studying
+                      </Item>
+                      <Item value="a-phase" onSelect={() => { switchPhase(settings.phase === "spain" ? "italy" : "spain"); onClose(); }}>
+                        <Compass size={16} className="text-muted" /> {settings.phase === "spain" ? "Switch to Italy phase" : "Switch to Spain phase"}
                       </Item>
                       <Item
                         value="a-theme"
@@ -155,6 +162,18 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
 
 const GROUP =
   "[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:pb-1.5 [&_[cmdk-group-heading]]:text-[11px] [&_[cmdk-group-heading]]:font-semibold [&_[cmdk-group-heading]]:tracking-[0.12em] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:text-muted";
+
+/** "→ aceite · oli · olio": what a known-language hit bridges to. */
+function HitBridge({ id, fallback }: { id: string; fallback: string }) {
+  const { data } = useConcept(id);
+  if (!data) return <span className="ml-auto truncate text-[13px] text-muted">{fallback}</span>;
+  return (
+    <span className="ml-auto flex min-w-0 items-center gap-1.5 truncate text-[13px] text-ink-2">
+      <span aria-hidden>→</span>
+      {(["es", "ca", "it"] as const).map((t) => <span key={t} className="flex items-center gap-1"><LangDot lang={t} code={false} size={6} /><span lang={t} className="word">{data.forms[t].lemma}</span></span>)}
+    </span>
+  );
+}
 
 function Item({ children, value, onSelect }: { children: React.ReactNode; value: string; onSelect: () => void }) {
   return (

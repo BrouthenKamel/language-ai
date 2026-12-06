@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { diffForms, similarity } from "./diff";
+import { alignTyped, diffForms, similarity } from "./diff";
 
 const join = (a: string, b: string) =>
   diffForms(a, b)
@@ -30,5 +30,17 @@ describe("diffForms", () => {
     expect(similarity("oli", "oli")).toBe(1);
     expect(similarity("oli", "olio")).toBeGreaterThan(0.6);
     expect(similarity("aceite", "olio")).toBeLessThan(0.5);
+  });
+});
+
+describe("alignTyped", () => {
+  it("marks a missing final letter", () => {
+    const r = alignTyped("caf", "café");
+    expect(r.filter((x) => x.op === "missing").map((x) => x.ch).join("")).toBe("é");
+    expect(r.filter((x) => x.op === "extra")).toHaveLength(0);
+  });
+  it("marks an extra letter", () => {
+    const r = alignTyped("cafee", "cafe");
+    expect(r.filter((x) => x.op === "extra")).toHaveLength(1);
   });
 });

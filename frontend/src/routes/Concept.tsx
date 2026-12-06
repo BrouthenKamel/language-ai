@@ -1,12 +1,14 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { motion, useReducedMotion } from "motion/react";
 import { Link, useNavigate, useParams } from "react-router";
-import { ChevronLeft, ChevronRight, Ellipsis, GitFork } from "lucide-react";
-import { useConcept, useFlag, useSettingsQuery, useTriage } from "@/api/hooks";
-import type { ConceptDetail, Target } from "@/api/types";
+import { ChevronLeft, ChevronRight, Ellipsis, GitFork, TriangleAlert } from "lucide-react";
+import { useConcept, useConceptScenarios, useFlag, useMeta, useSettingsQuery, useTriage } from "@/api/hooks";
+import type { ConceptDetail, FalseFriend, Target } from "@/api/types";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { Button } from "@/components/ui/Button";
 import { DiffWord } from "@/components/ui/DiffWord";
 import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
+import { Flip } from "@/components/ui/Flip";
 import { Kbd } from "@/components/ui/Kbd";
 import { LangDot } from "@/components/ui/LangDot";
 import { Overline, Page } from "@/components/ui/Page";
@@ -16,6 +18,8 @@ import { TransferBadge } from "@/components/ui/TransferBadge";
 import { Word } from "@/components/ui/Word";
 import { BridgePanel } from "@/features/concept/BridgePanel";
 import { EtymologyCard } from "@/features/concept/EtymologyCard";
+import { LoanLine, useLoanStage } from "@/features/concept/LoanConnector";
+import { arabicLoan, loanMorph } from "@/lib/loan";
 import { ExampleCard } from "@/features/concept/ExampleCard";
 import { FalseFriendCallout } from "@/features/concept/FalseFriendCallout";
 import { useToast } from "@/features/shell/Toasts";
@@ -26,7 +30,16 @@ import { cn } from "@/lib/cn";
 
 const POS_GENDER = (c: ConceptDetail, l: Target) => c.forms[l].gender;
 
-function Strip({ c, focus, targets }: { c: ConceptDetail; focus: Target; targets: Target[] }) {
+function SiblingTrap({ ff }: { ff: FalseFriend }) {
+  return (
+    <p className="flex items-start gap-1.5 text-[13px] text-ink-2">
+      <TriangleAlert size={14} className="mt-0.5 shrink-0 text-danger" aria-hidden />
+      <span>Trap: {ff.lang.toUpperCase()} <em lang={ff.lang} className="word">{ff.word}</em> = {ff.realMeaningEn}</span>
+    </p>
+  );
+}
+
+function Strip({ c, focus, targets, traps }: { c: ConceptDetail; focus: Target; targets: Target[]; traps: FalseFriend[] }) {
   const sibs = targets.filter((t) => t !== focus);
   return (
     <>
@@ -35,14 +48,17 @@ function Strip({ c, focus, targets }: { c: ConceptDetail; focus: Target; targets
         {sibs.map((t) => {
           const f = c.forms[t];
           return (
-            <div key={t} className="flex items-center gap-3 border-b border-border px-4 py-3 last:border-b-0">
-              <LangDot lang={t} className="w-9" />
-              <DiffWord lang={t} lemma={f.lemma} article={f.article} reference={c.forms[focus].lemma} className="text-[26px] leading-8" />
-              <span className="ml-auto flex items-center gap-2">
-                {f.ipa && <span className="font-mono text-[13px] whitespace-nowrap text-muted">/{f.ipa}/</span>}
-                <AudioButton audioRef={`c:${c.id}:${t}`} lang={t} text={f.lemma} label={`${f.lemma}, ${t}`} size="compact" />
-              </span>
-            </div>
+            <Flip key={t} className="border-b border-border px-4 py-3 last:border-b-0">
+              <div className="flex items-center gap-3">
+                <LangDot lang={t} className="w-9" />
+                <DiffWord lang={t} lemma={f.lemma} article={f.article} reference={c.forms[focus].lemma} showChip={false} className="text-[26px] leading-8" />
+                <span className="ml-auto flex items-center gap-2">
+                  {f.ipa && <span className="font-mono text-[13px] whitespace-nowrap text-muted">/{f.ipa}/</span>}
+                  <AudioButton audioRef={`c:${c.id}:${t}`} lang={t} text={f.lemma} label={`${f.lemma}, ${t}`} size="compact" />
+                </span>
+              </div>
+              {traps.filter((ff) => ff.lang === t).map((ff) => <div key={ff.id} className="mt-1.5 pl-12"><SiblingTrap ff={ff} /></div>)}
+            </Flip>
           );
         })}
       </div>
@@ -51,12 +67,13 @@ function Strip({ c, focus, targets }: { c: ConceptDetail; focus: Target; targets
         {targets.map((t, i) => {
           const f = c.forms[t];
           return (
-            <div key={t} className={cn("border-l border-border p-4 first:border-l-0", t === focus ? "border-t-2" : "border-t-2 border-t-transparent", i === 2 && targets.length === 3 && "opacity-70 transition hover:opacity-100")} style={t === focus ? { borderTopColor: `var(--lang-${t})` } : undefined}>
+            <Flip key={t} dim={i === 2 && targets.length === 3} className={cn("border-l border-border p-4 first:border-l-0", t === focus ? "border-t-2" : "border-t-2 border-t-transparent")} style={t === focus ? { borderTopColor: `var(--lang-${t})` } : undefined}>
               <div className="mb-2 flex items-center justify-between"><LangDot lang={t} /><AudioButton audioRef={`c:${c.id}:${t}`} lang={t} text={f.lemma} label={`${f.lemma}, ${t}`} size="compact" /></div>
-              <DiffWord lang={t} lemma={f.lemma} article={f.article} reference={c.forms[focus].lemma} isReference={t === focus} className="text-[30px] leading-9" />
+              <DiffWord lang={t} lemma={f.lemma} article={f.article} reference={c.forms[focus].lemma} isReference={t === focus} showChip={false} className="text-[30px] leading-9" />
               {f.ipa && <div className="mt-1 font-mono text-[13px] text-muted">/{f.ipa}/</div>}
               <div className="mt-3"><TransferBadge transfer={c.transfer[t]} score /></div>
-            </div>
+              {traps.filter((ff) => ff.lang === t).map((ff) => <div key={ff.id} className="mt-2"><SiblingTrap ff={ff} /></div>)}
+            </Flip>
           );
         })}
       </div>
@@ -76,6 +93,26 @@ function FlagSheet({ open, onClose, id }: { open: boolean; onClose: () => void; 
   );
 }
 
+function Scenarios({ items }: { items: { id: string; titleEn: string; emoji: string; context: string; cefr: string }[] }) {
+  if (!items.length) return null;
+  return (
+    <section>
+      <Overline>In scenarios</Overline>
+      <ul className="divide-y divide-border rounded-lg border border-border bg-surface">
+        {items.map((s) => (
+          <li key={s.id}>
+            <Link to={`/scenarios/${s.id}`} className="flex items-center gap-3 px-4 py-2.5 hover:bg-surface-2">
+              <span aria-hidden className="text-xl">{s.emoji}</span>
+              <span className="min-w-0 flex-1 truncate text-[15px] font-medium">{s.titleEn}</span>
+              <span className="text-sm text-muted capitalize">{s.context}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export default function Concept() {
   const { id } = useParams();
   const { data: c, isLoading, isError, error, refetch } = useConcept(id);
@@ -88,6 +125,14 @@ export default function Concept() {
   const [menu, setMenu] = useState(false);
   const [openAll, setOpenAll] = useState(false);
   const sq = useSettingsQuery();
+  const meta = useMeta();
+  const scen = useConceptScenarios(c?.id);
+  const reduce = useReducedMotion();
+  const pageRef = useRef<HTMLDivElement>(null);
+  const loanE = c ? arabicLoan(c.etymology, focus) : undefined;
+  const morph = c ? loanMorph(loanE, c.forms[focus].lemma) : null;
+  const stage = useLoanStage(c?.id ?? "", !!morph);
+  const etyCards = c ? c.etymology.map((e) => <EtymologyCard key={e.form} e={e} concept={c} targets={targets} loan={morph && e === loanE ? { morph, stage, lemma: c.forms[focus].lemma } : undefined} />) : null;
 
   useHotkeys({
     " ": () => c && void audio.play(`c:${c.id}:${focus}`, { lang: focus, text: c.forms[focus].lemma }),
@@ -126,6 +171,11 @@ export default function Concept() {
   const div = c.links.find((l) => l.type === "divergent" && l.note);
   const vocal = sq.data?.showArabicVocalized ?? settings.showArabicVocalized;
   const examples = [...c.examples].sort((a, b) => (a.register === settings.registerDefault ? -1 : 0) - (b.register === settings.registerDefault ? -1 : 0));
+  const themeObj = meta.data?.themes.find((t) => t.id === c.theme);
+  const themeTitle = themeObj?.title.en ?? c.theme;
+  const subTitle = themeObj?.subthemes.find((x) => x.id === c.subtheme)?.title ?? c.subtheme;
+  const heroFF = c.falseFriends.filter((ff) => ff.lang === focus);
+  const sibFF = c.falseFriends.filter((ff) => ff.lang !== focus);
   const actions = status || triagedAs ? (
     <div className="flex items-center justify-between gap-3">
       <span className="text-sm text-muted">{triagedAs === "known" && !status ? "Marked known" : status ? `In ${status.state === "new" ? "your queue" : "review"}` : ""}</span>
@@ -133,15 +183,17 @@ export default function Concept() {
     </div>
   ) : (
     <div className="flex gap-2">
-      <Button size="lg" className="flex-1 lg:h-10" loading={triage.isPending} onClick={() => decide("learn")}>Learn this <Kbd className="ml-1 border-current/30 bg-transparent text-accent-on">L</Kbd></Button>
+      <Button size="lg" className="flex-1 lg:h-10" loading={triage.isPending} onClick={() => decide("learn")}>Learn this <Kbd className="ml-1 border-transparent bg-black/20 text-accent-on">L</Kbd></Button>
       <Button size="lg" variant="secondary" className="flex-1 lg:h-10" onClick={() => decide("known")}>I know it <Kbd className="ml-1">K</Kbd></Button>
     </div>
   );
 
   return (
-    <Page wide className="pb-28 lg:pb-0">
+    <Page wide className="relative pb-28 lg:pb-0">
+      <div ref={pageRef} className="pointer-events-none absolute inset-0" aria-hidden />
+      <LoanLine show={stage.line && !!morph} container={pageRef} />
       <div className="mb-3 flex items-center gap-2 text-sm text-muted">
-        <Link to={`/theme/${c.theme}`} className="hover:text-ink">{c.theme}</Link><span>›</span><span className="capitalize">{c.subtheme}</span>
+        <span className="flex min-w-0 items-center gap-2 lg:hidden"><Link to={`/theme/${c.theme}`} className="truncate hover:text-ink">{themeTitle}</Link><span>›</span><span className="truncate">{subTitle}</span></span>
         <button onClick={() => setMenu(true)} aria-label="More" className="ml-auto grid size-10 place-items-center rounded-md hover:bg-surface-2"><Ellipsis size={20} /></button>
       </div>
       <div className="lg:grid lg:grid-cols-[7fr_5fr] lg:gap-6">
@@ -154,7 +206,7 @@ export default function Concept() {
             </div>
             <div className="flex items-center gap-4">
               <h1 className="word text-[48px] leading-[52px] font-medium tracking-[-0.02em] lg:text-[64px] lg:leading-[68px]" style={{ fontVariationSettings: '"opsz" 96, "SOFT" 30' }}>
-                <Word lang={focus} lemma={f.lemma} article={f.article} />
+                <motion.span key={focus} initial={{ opacity: reduce ? 1 : 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.2 }}><Word lang={focus} lemma={f.lemma} article={f.article} mark={morph ? { len: morph.prefix.length, on: stage.on, anchor: "hero-prefix" } : undefined} /></motion.span>
               </h1>
               <AudioButton audioRef={`c:${c.id}:${focus}`} lang={focus} text={f.lemma} label={`${f.lemma}, ${focus}`} size="lg" />
             </div>
@@ -164,16 +216,16 @@ export default function Concept() {
               <span lang="en" className="text-sm">— {c.glossEn}</span>
             </div>
           </header>
-          {c.falseFriends.map((ff) => <FalseFriendCallout key={ff.id} ff={ff} />)}
+          {heroFF.map((ff) => <FalseFriendCallout key={ff.id} ff={ff} />)}
           <section>
-            <Strip c={c} focus={focus} targets={targets} />
+            <Strip c={c} focus={focus} targets={targets} traps={sibFF} />
             {div && (
               <p className="mt-2 flex items-start gap-2 text-sm text-sea-text"><GitFork size={15} className="mt-0.5 shrink-0" />{div.note}</p>
             )}
           </section>
           <div className="lg:hidden space-y-6">
             <BridgePanel c={c} focus={focus} targets={targets} vocalized={vocal} />
-            {c.etymology.map((e) => <EtymologyCard key={e.form} e={e} concept={c} targets={targets} />)}
+            {etyCards}
           </div>
           <section>
             <Overline>In use</Overline>
@@ -184,14 +236,16 @@ export default function Concept() {
           {c.note && (
             <section className="lg:hidden"><Overline>Note</Overline><p className="max-w-[680px] text-ink-2">{c.note}</p></section>
           )}
+          <div className="lg:hidden"><Scenarios items={scen.data?.items ?? []} /></div>
           <nav className="flex items-center justify-between border-t border-border pt-4 text-sm">
             {c.siblings.prev ? <Link to={`/concept/${c.siblings.prev}`} className="inline-flex items-center gap-1 text-ink-2 hover:text-ink"><ChevronLeft size={16} />prev <Kbd>←</Kbd></Link> : <span />}
             {c.siblings.next ? <Link to={`/concept/${c.siblings.next}`} className="inline-flex items-center gap-1 text-ink-2 hover:text-ink">next <Kbd>→</Kbd><ChevronRight size={16} /></Link> : <span />}
           </nav>
         </div>
         <aside className="mt-6 hidden space-y-6 lg:mt-0 lg:block">
+          <div className="sticky top-[72px] z-10 bg-paper pb-1">{actions}<button onClick={() => setFlag(true)} className="mt-2 text-sm text-muted hover:text-ink">Report issue <Kbd>F</Kbd></button></div>
           <BridgePanel c={c} focus={focus} targets={targets} vocalized={vocal} />
-          {c.etymology.map((e) => <EtymologyCard key={e.form} e={e} concept={c} targets={targets} />)}
+          {etyCards}
           {c.ruleMatches.length > 0 && (
             <section>
               <Overline>Rules that explain this</Overline>
@@ -201,7 +255,7 @@ export default function Concept() {
             </section>
           )}
           {c.note && <section><Overline>Note</Overline><p className="text-ink-2">{c.note}</p></section>}
-          <div className="sticky top-20">{actions}<button onClick={() => setFlag(true)} className="mt-3 text-sm text-muted hover:text-ink">Report issue <Kbd>F</Kbd></button></div>
+          <Scenarios items={scen.data?.items ?? []} />
         </aside>
       </div>
       <div className="fixed inset-x-0 bottom-[calc(64px+env(safe-area-inset-bottom))] z-20 border-t border-border bg-surface/92 p-3 backdrop-blur-md lg:hidden">{actions}</div>

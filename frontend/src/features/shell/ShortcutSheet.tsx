@@ -25,9 +25,12 @@ const GROUPS: { title: string; rows: [string[], string][] }[] = [
   {
     title: "Triage & concepts",
     rows: [
-      [["←"], "Known / previous"],
-      [["→"], "Learn / next"],
-      [["Z"], "Undo"],
+      [["→", "K"], "Obvious (known)"],
+      [["←", "J"], "Surprised me (learn)"],
+      [["U"], "Undo"],
+      [["L"], "Learn this concept"],
+      [["K"], "I know it (concept)"],
+      [["⇧", "P"], "Switch phase (Spain / Italy)"],
     ],
   },
 ];
