@@ -60,6 +60,16 @@ async def test_provider_error_refunds(client, provider) -> None:  # type: ignore
     assert (await client.get("/meta")).json()["tts"]["usedThisMonth"] == 0
 
 
+async def test_provider_quota_exhausted_is_reported(client, provider) -> None:  # type: ignore[no-untyped-def]
+    req = httpx.Request("POST", "https://api.elevenlabs.io/v1/text-to-speech/x")
+    provider.exc = httpx.HTTPStatusError(
+        "quota", request=req, response=httpx.Response(401, request=req)
+    )
+    r = (await client.get(f"/audio?ref={OIL}&generate=true")).json()
+    assert r["reason"] == "quota" and r["url"] is None
+    assert (await client.get("/meta")).json()["tts"]["usedThisMonth"] == 0
+
+
 async def test_known_langs_and_bad_refs(client, provider) -> None:  # type: ignore[no-untyped-def]
     r = (await client.get("/audio?ref=c:food.oil:fr&generate=true")).json()
     assert r["reason"] == "disabled" and r["url"] is None and r["text"] == "l'huile"

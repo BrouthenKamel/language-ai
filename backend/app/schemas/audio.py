@@ -10,4 +10,4 @@ class AudioOut(CamelModel):
     text: str
     lang: Lang
     cached: bool
-    reason: Literal["budget", "disabled", "error", "not_cached"] | None = None
+    reason: Literal["budget", "quota", "disabled", "error", "not_cached"] | None = None
