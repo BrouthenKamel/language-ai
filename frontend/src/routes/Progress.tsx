@@ -26,6 +26,7 @@ export default function Progress() {
   const st = s.data;
   const free = Math.round(d.freeWordsPct);
   const readable = d.readablePct ?? free + Math.round(d.bridgeWordsPct ?? 0);
+  const weekReviews = [...st.heatmap].sort((a, b) => a.date.localeCompare(b.date)).slice(-7).reduce((n, h) => n + h.count, 0);
   const max = Math.max(1, ...st.heatmap.map((h) => h.count));
   const fmax = Math.max(1, ...st.forecast.map((x) => x.due));
   return (
@@ -38,7 +39,7 @@ export default function Progress() {
             <div><p className="text-[17px] leading-6">of {NAME[lang]} you can read at sight.{readable > free && <> <strong className="tnum font-semibold text-sea-text">{readable}%</strong> with one rule or anchor.</>}</p><p className="tnum mt-1 text-sm text-muted">{d.knownCount} known · {d.studiedCount} learning · {d.matureCount} mature</p></div>
           </section>
           <div className="mt-3 grid grid-cols-3 gap-3">
-            <StatTile label="Streak" value={st.streakDays} sub="days" />
+            <StatTile label="Reviews" value={weekReviews} sub="this week" />
             <StatTile label="Retention" value={st.retention30d === null ? "–" : `${Math.round(st.retention30d * 100)}%`} sub={st.retention30d === null ? "after 10 reviews" : "30 days"} />
             <StatTile label="Due" value={st.dueToday} sub="today" />
           </div>

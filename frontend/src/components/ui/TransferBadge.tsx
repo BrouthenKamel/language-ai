@@ -4,7 +4,7 @@ import { cn } from "@/lib/cn";
 import { Arch } from "./Icons";
 
 const CFG: Record<TransferLabel, { cls: string; text: string }> = {
-  free: { cls: "bg-olive-tint text-olive-text", text: "Free" },
+  free: { cls: "bg-olive-tint text-olive-text", text: "Readable" },
   bridge: { cls: "bg-sea-tint text-sea-text", text: "Bridge" },
   new: { cls: "bg-surface-2 text-muted", text: "New" },
   trap: { cls: "bg-danger-tint text-danger border border-danger", text: "Trap" },

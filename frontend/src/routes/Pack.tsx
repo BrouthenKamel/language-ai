@@ -36,7 +36,7 @@ export default function Pack() {
         <InfoChip tone="sea">{pack.context !== "all" && <Flag lang={pack.context} size={14} className="mr-1.5" />}{pack.context === "all" ? "Everywhere" : pack.context.toUpperCase()}</InfoChip>
         <span className="tnum text-sm text-muted">{pack.conceptCount} words</span>
         <div className="ml-auto hidden gap-2 lg:flex">
-          <Button variant="secondary" onClick={() => nav("/triage")}>Triage first</Button>
+          <Button variant="secondary" onClick={() => nav("/triage")}>Word check first</Button>
           <Button loading={create.isPending} onClick={study}>Study this pack</Button>
         </div>
       </div>
@@ -49,7 +49,7 @@ export default function Pack() {
         ))}
       </div>
       <div className="fixed inset-x-0 bottom-[calc(64px+env(safe-area-inset-bottom))] z-20 flex gap-2 border-t border-border bg-surface/92 p-3 backdrop-blur-md lg:hidden">
-        <Button variant="secondary" size="lg" onClick={() => nav("/triage")}>Triage first</Button>
+        <Button variant="secondary" size="lg" onClick={() => nav("/triage")}>Word check first</Button>
         <Button size="lg" className="flex-1" loading={create.isPending} onClick={study}>Study this pack</Button>
       </div>
     </Page>

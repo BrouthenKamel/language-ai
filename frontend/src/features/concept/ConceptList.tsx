@@ -23,5 +23,5 @@ export function ConceptRows({ items, focus, targets, headerTop }: { items: Conce
 }
 
 export const LABELS: { v: TransferLabel; t: string }[] = [
-  { v: "free", t: "Free" }, { v: "bridge", t: "Bridge" }, { v: "new", t: "New" }, { v: "trap", t: "Trap" },
+  { v: "free", t: "Readable" }, { v: "bridge", t: "Bridge" }, { v: "new", t: "New" }, { v: "trap", t: "Trap" },
 ];

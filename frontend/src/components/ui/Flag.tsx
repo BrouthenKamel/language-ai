@@ -52,7 +52,7 @@ export function Flag({ lang, size = 18, label, className }: { lang: Lang; size?:
         style={{ width: size, height: h, fontSize: Math.max(9, Math.round(h * 0.82)) }}
         className={cn("inline-flex shrink-0 items-center justify-center rounded-[3px] border border-lang-known bg-surface-2 leading-none font-semibold text-lang-known select-none", className)}
       >
-        <span lang="ar" className="-translate-y-px">ع</span>
+        <span className="-translate-y-px">ع</span>
       </span>
     );
   }

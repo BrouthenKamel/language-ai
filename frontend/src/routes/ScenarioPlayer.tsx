@@ -19,6 +19,7 @@ import { useHotkeys } from "@/hooks/useHotkeys";
 import { cn } from "@/lib/cn";
 import { nextScenario } from "@/lib/scenarioOrder";
 import { useToast } from "@/features/shell/Toasts";
+import { useLeave } from "@/hooks/useLeave";
 
 interface Turn { node: ScenarioNode; choice?: ScenarioChoice; repair?: boolean }
 const Q: Record<Quality, { chip: string; border: string; tone: "olive" | "saffron" | "muted" }> = {
@@ -28,7 +29,6 @@ const Q: Record<Quality, { chip: string; border: string; tone: "olive" | "saffro
 };
 
 function Player({ s, lang }: { s: Scenario; lang: Target }) {
-  const nav = useNavigate();
   const audio = useAudio();
   const { settings } = useFocus();
   const byId = useMemo(() => new Map(s.nodes.map((n) => [n.id, n])), [s]);
@@ -68,7 +68,7 @@ function Player({ s, lang }: { s: Scenario; lang: Target }) {
 
   return (
     <>
-      <FocusHeaderDots s={s} progress={progress} nav={nav} />
+      <FocusHeaderDots s={s} progress={progress} />
       <div className="mx-auto flex min-h-[calc(100dvh-56px)] w-full max-w-[560px] flex-col px-5">
         <div className="flex-1 space-y-3 pb-4">
           {turns.map((t, i) => (
@@ -107,8 +107,9 @@ function Player({ s, lang }: { s: Scenario; lang: Target }) {
   );
 }
 
-function FocusHeaderDots({ s, progress, nav }: { s: Scenario; progress: number; nav: (to: string) => void }) {
-  return <FocusHeader onClose={() => nav(`/scenarios/${s.id}`)} pct={Math.min(100, progress * 100)} title={s.titleEn} fullBar />;
+function FocusHeaderDots({ s, progress }: { s: Scenario; progress: number }) {
+  const leave = useLeave();
+  return <FocusHeader onClose={() => leave(`/scenarios/${s.id}`)} pct={Math.min(100, progress * 100)} title={s.titleEn} fullBar />;
 }
 
 const HEAD: Record<"success" | "partial" | "fail", string> = {
@@ -120,6 +121,7 @@ const HEAD: Record<"success" | "partial" | "fail", string> = {
 /** Ending screen: auto-saves the run once, then hands off to the next step. */
 function Ending({ s, lang, turns, outcome, onReplay }: { s: Scenario; lang: Target; turns: Turn[]; outcome: "success" | "partial" | "fail"; onReplay: () => void }) {
   const nav = useNavigate();
+  const leave = useLeave();
   const toast = useToast();
   const { settings } = useFocus();
   const run = useScenarioRun(s.id);
@@ -146,7 +148,7 @@ function Ending({ s, lang, turns, outcome, onReplay }: { s: Scenario; lang: Targ
     cards.mutate({ conceptIds: ids, lang }, { onSuccess: (r) => { toast(`${r.created} cards added`, "success"); nav("/study"); }, onError: () => toast("Couldn't add cards. Try again.", "error") });
   return (
     <div>
-      <FocusHeader onClose={() => nav("/scenarios")} title={s.titleEn} />
+      <FocusHeader onClose={() => leave("/scenarios")} title={s.titleEn} />
       <div className="mx-auto max-w-[560px] px-5 pt-4 pb-12 text-center">
         <h1 className="word text-[28px] leading-[34px] font-[550]">{head}</h1>
         <div className="my-6 flex justify-center"><ProgressRing pct={score} size={120} color={col} label={`Score ${score}`}><span className="tnum word text-4xl">{score}</span></ProgressRing></div>
