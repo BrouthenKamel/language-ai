@@ -124,3 +124,25 @@ def test_loader_handles_missing_and_invalid(tmp_path) -> None:  # type: ignore[n
     (tmp_path / "rules.json").write_text("{not json")
     bad = load_content(tmp_path)
     assert bad.rules == [] and len(bad.errors) == 1
+
+
+async def test_parallel_rows_and_contrast_filters(client) -> None:  # type: ignore[no-untyped-def]
+    r = (await client.get("/parallel?limit=100")).json()
+    assert r["total"] == 9 and len(r["items"]) == 9
+    oil = next(i for i in r["items"] if i["id"] == "food.oil")
+    assert set(oil["forms"]) == {"en", "fr", "ar", "es", "ca", "it"}
+    assert oil["forms"]["es"]["article"] and "ipa" in oil["forms"]["es"]
+    assert oil["arabicLoan"] is True and oil["targetsDiverge"] is True
+    assert any(lk["type"] == "loan" for lk in oil["links"])
+    ff = (await client.get("/parallel?contrast=false_friend")).json()
+    assert "people.embarrassed" in {i["id"] for i in ff["items"]}
+    assert ff["total"] == len(ff["items"])
+    loans = (await client.get("/parallel?contrast=arabic_loan")).json()
+    assert [i["id"] for i in loans["items"]] == ["food.oil"]
+    div = (await client.get("/parallel?contrast=diverge")).json()
+    assert div["items"] and all(i["targetsDiverge"] for i in div["items"])
+    q = (await client.get("/parallel?q=aceite")).json()
+    assert [i["id"] for i in q["items"]] == ["food.oil"]
+    th = (await client.get("/parallel?theme=food&limit=2&offset=1")).json()
+    assert th["total"] == 4 and len(th["items"]) == 2
+    assert (await client.get("/parallel?contrast=bogus")).status_code == 422

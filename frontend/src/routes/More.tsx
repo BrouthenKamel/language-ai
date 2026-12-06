@@ -5,6 +5,7 @@ import { SECONDARY, SETTINGS_NAV } from "@/features/shell/nav";
 
 const BLURB: Record<string, string> = {
   "/lab": "Why words look alike: sound rules, false friends, Arabic loans",
+  "/parallel": "Six languages side by side: compare what you know with what you learn",
   "/drills": "Short 3-minute exercises to sharpen what you know",
   "/progress": "How much you can read, and what you mix up",
   "/settings": "Spain or Italy, daily limit, audio, display",

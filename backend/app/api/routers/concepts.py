@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import APIRouter, HTTPException, Query
 from sqlalchemy import func, select
@@ -8,8 +8,14 @@ from sqlalchemy import func, select
 from app.api.deps import Session
 from app.db import models as m
 from app.schemas.common import Target, TransferLabel
-from app.schemas.concept import ConceptDetail, ConceptList, ConceptScenarios, ScenarioRef
-from app.services import browse, scenario_concepts, views
+from app.schemas.concept import (
+    ConceptDetail,
+    ConceptList,
+    ConceptScenarios,
+    ParallelList,
+    ScenarioRef,
+)
+from app.services import browse, parallel, scenario_concepts, views
 from app.services.user_settings import get_user_settings
 
 router = APIRouter(tags=["concepts"])
@@ -34,6 +40,22 @@ async def list_concepts(
     total = await session.scalar(select(func.count()).select_from(base.order_by(None).subquery()))
     ids = (await session.execute(base.limit(limit).offset(offset))).scalars().all()
     return ConceptList(items=await views.summaries(session, ids), total=total or 0)
+
+
+@router.get("/parallel", response_model=ParallelList)
+async def parallel_list(
+    session: Session,
+    theme: str | None = None,
+    subtheme: str | None = None,
+    q: Annotated[str | None, Query(max_length=100)] = None,
+    contrast: Literal["all", "diverge", "false_friend", "arabic_loan"] = "all",
+    limit: Annotated[int, Query(ge=1, le=500)] = 100,
+    offset: Annotated[int, Query(ge=0)] = 0,
+) -> ParallelList:
+    """All six forms per concept (plus link/contrast flags) for the parallel table."""
+    return await parallel.parallel_rows(
+        session, theme=theme, subtheme=subtheme, q=q, contrast=contrast, limit=limit, offset=offset
+    )
 
 
 @router.get("/concepts/{concept_id}", response_model=ConceptDetail)

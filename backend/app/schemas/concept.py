@@ -135,3 +135,33 @@ class ScenarioRef(CamelModel):
 
 class ConceptScenarios(CamelModel):
     items: list[ScenarioRef]
+
+
+class ParallelForm(FormLite):
+    ipa: str | None = None
+    vocalized: str | None = None
+
+
+class ParallelLink(CamelModel):
+    a: Lang
+    b: Lang
+    type: Literal["cognate", "partial_cognate", "loan", "false_friend", "calque", "divergent"]
+
+
+class ParallelRow(CamelModel):
+    id: str
+    theme: str
+    subtheme: str
+    pos: str
+    emoji: str | None
+    gloss_en: str
+    forms: dict[Lang, ParallelForm]
+    links: list[ParallelLink]
+    false_friend_langs: list[Target]
+    arabic_loan: bool
+    targets_diverge: bool
+
+
+class ParallelList(CamelModel):
+    items: list[ParallelRow]
+    total: int
