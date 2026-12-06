@@ -23,8 +23,8 @@ async function onlyKind(request: APIRequestContext, keep: "recognize" | "produce
 
 test("Triage: 3 learn + 2 known → Study queue has cards", async ({ page, request }) => {
   await page.goto("/triage");
-  const learn = page.getByRole("button", { name: /Surprised me/ });
-  const known = page.getByRole("button", { name: /Obvious/ });
+  const learn = page.getByRole("button", { name: /New to me/ });
+  const known = page.getByRole("button", { name: /I knew it/ });
   const verdicts = ["learn", "learn", "learn", "known", "known"] as const;
   for (const v of verdicts) {
     // card must be revealed first ("tap or press Space to check")

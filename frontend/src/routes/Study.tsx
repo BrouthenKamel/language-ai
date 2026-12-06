@@ -111,6 +111,7 @@ function Card({ item, onRate, autoplay }: { item: QueueItem; onRate: (r: Rating,
             </div>
             <div className="mt-4 flex justify-center"><AudioButton audioRef={ref} lang={lang} text={f.lemma} label={`${f.lemma}, ${lang}`} size="lg" /></div>
             {f.ipa && <p className="mt-2 font-mono text-[13px] text-muted">/{f.ipa}/</p>}
+            {!revealed && <p className="mt-4 text-sm text-muted">What does it mean? Think first, then show.</p>}
             {revealed && <Reveal c={c} lang={lang} />}
           </>
         )}

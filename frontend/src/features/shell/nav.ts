@@ -15,13 +15,13 @@ export const PRIMARY: NavItem[] = [
   { to: "/scenarios", label: "Scenarios", icon: MessagesSquare, key: "c", match: (p) => p.startsWith("/scenarios") },
 ];
 export const SECONDARY: NavItem[] = [
-  { to: "/lab", label: "Transfer Lab", icon: FlaskConical, key: "l", match: (p) => p.startsWith("/lab") },
-  { to: "/drills", label: "Drills", icon: TargetIcon, key: "d", match: (p) => p.startsWith("/drills") },
+  { to: "/lab", label: "Patterns", icon: FlaskConical, key: "l", match: (p) => p.startsWith("/lab") },
+  { to: "/drills", label: "Practice", icon: TargetIcon, key: "d", match: (p) => p.startsWith("/drills") },
   { to: "/progress", label: "Progress", icon: TrendingUp, key: "p", match: (p) => p.startsWith("/progress") },
 ];
 export const SETTINGS_NAV: NavItem = { to: "/settings", label: "Settings", icon: Settings, key: ",", match: (p) => p.startsWith("/settings") };
 export const MORE_NAV: NavItem = { to: "/more", label: "More", icon: Ellipsis, match: (p) => /^\/(more|lab|drills|progress|settings)/.test(p) };
-export const NAV: NavItem[] = [...PRIMARY, ...SECONDARY, { to: "/triage", label: "Triage Free Words", icon: Layers, key: "f", match: (p) => p.startsWith("/triage") }, SETTINGS_NAV];
+export const NAV: NavItem[] = [...PRIMARY, ...SECONDARY, { to: "/triage", label: "Word check", icon: Layers, key: "f", match: (p) => p.startsWith("/triage") }, SETTINGS_NAV];
 
 /** Routes that run in full-focus mode (no tab bar or sidebar). */
 export const isFocusRoute = (p: string) => p === "/study" || p === "/triage" || /^\/scenarios\/[^/]+\/play$/.test(p) || /^\/drills\/[^/]+$/.test(p);

@@ -162,7 +162,7 @@ export default function Lab() {
   const cur = isRule ? "rules" : section;
   return (
     <Page>
-      {isRule ? <Link to="/lab/rules" className="mb-3 inline-block text-sm text-muted hover:text-ink">‹ Sound rules</Link> : <PageHead overline="Transfer Lab" title="How the languages connect" />}
+      {isRule ? <Link to="/lab/rules" className="mb-3 inline-block text-sm text-muted hover:text-ink">‹ Sound rules</Link> : <PageHead overline="Patterns" title="How the languages connect" sub="The rules behind the shortcuts: sound changes, false friends and Arabic loans. Open one to see every word it explains." />}
       {!isRule && <Tabs cur={cur} />}
       {isRule ? <RulePage id={id} /> : cur === "false-friends" ? <FalseFriends /> : cur === "loans" ? <Loans /> : cur === "divergences" ? <Divergences /> : <Rules />}
     </Page>

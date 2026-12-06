@@ -16,6 +16,8 @@ export function fmtInterval(sec: number): string {
 
 export function RatingBar({ onRate, suggested, intervals }: { onRate: (r: Rating) => void; suggested?: Rating; intervals?: Partial<Record<Rating, number>> }) {
   return (
+    <div>
+    <p className="mb-2 text-center text-sm text-muted">How well did you recall it? The time shows when it returns.</p>
     <div className="grid grid-cols-4 gap-2" role="group" aria-label="Rate your recall">
       {R.map((x) => (
         <button
@@ -28,6 +30,8 @@ export function RatingBar({ onRate, suggested, intervals }: { onRate: (r: Rating
           <span className="keyhint font-mono text-[11px] font-medium text-muted">{x.r}</span>
         </button>
       ))}
+    </div>
+    <p className="mt-2 text-center text-xs text-muted">Again: forgot · Hard: with effort · Good: recalled · Easy: instantly</p>
     </div>
   );
 }
