@@ -32,7 +32,7 @@ export function ParallelMatrix({
           return (
             <li key={l} className={cn("min-w-0 border-b border-border bg-surface p-4 last:border-b-0 lg:border-b-0", isAnchor && "bg-surface-2")}>
               <div className="mb-2 flex items-center gap-2">
-                <LangDot lang={l} />
+                <LangDot variant="flag" lang={l} />
                 {isAnchor && <span className="text-[11px] font-semibold tracking-[0.06em] text-muted uppercase">anchor</span>}
                 {isTargetLang(l) && (
                   <AudioButton audioRef={`c:${c.id}:${l}`} lang={l} text={f.lemma} label={`${f.lemma}, ${l}`} size="compact" className="ml-auto" />
@@ -58,7 +58,7 @@ export function ParallelMatrix({
         <ul className="mt-3 flex flex-wrap gap-2" aria-label="Other links between selected languages">
           {pairs.map((p, i) => (
             <li key={i} className="inline-flex items-center gap-1.5 text-[13px] text-ink-2">
-              <LangDot lang={p.a} code /> <span aria-hidden className="text-faint">↔</span> <LangDot lang={p.b} code />
+              <LangDot variant="flag" lang={p.a} code /> <span aria-hidden className="text-faint">↔</span> <LangDot variant="flag" lang={p.b} code />
               <LinkBadge type={p.type} />
             </li>
           ))}

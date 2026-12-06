@@ -14,7 +14,7 @@ function Chip({ lang, on, onClick }: { lang: Lang; on: boolean; onClick: () => v
         on ? "border-border-strong bg-surface text-ink shadow-e1" : "border-transparent bg-surface-2 text-faint hover:bg-surface-3",
       )}
     >
-      <LangDot lang={lang} />
+      <LangDot variant="flag" lang={lang} />
     </button>
   );
 }

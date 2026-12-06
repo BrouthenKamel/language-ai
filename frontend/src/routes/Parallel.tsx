@@ -149,7 +149,7 @@ export default function Parallel() {
                   <tr className="border-b border-border bg-surface-2">
                     <th scope="col" className="sticky left-0 z-[2] border-r border-border bg-surface-2 px-3 py-2 text-xs font-semibold tracking-[0.06em] text-muted uppercase">Meaning</th>
                     {langs.map((l) => (
-                      <th key={l} scope="col" className={cn("px-3 py-2", l === "ar" && "text-right")}><LangDot lang={l} /></th>
+                      <th key={l} scope="col" className={cn("px-3 py-2", l === "ar" && "text-right")}><LangDot variant="flag" lang={l} /></th>
                     ))}
                   </tr>
                 </thead>

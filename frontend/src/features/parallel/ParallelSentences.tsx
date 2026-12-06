@@ -16,7 +16,7 @@ export function ParallelSentences({ examples, langs }: { examples: Example[]; la
           <ul>
             {shown.map((l) => (
               <li key={l} className="flex items-start gap-3 border-b border-border py-2.5 last:border-b-0">
-                <LangDot lang={l} className="mt-2 w-10 shrink-0" />
+                <LangDot variant="flag" lang={l} className="mt-2 w-10 shrink-0" />
                 <span
                   lang={l}
                   dir={l === "ar" ? "rtl" : undefined}
