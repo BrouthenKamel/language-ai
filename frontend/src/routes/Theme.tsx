@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router";
 import { useTheme } from "@/api/hooks";
 import type { Target, TransferLabel } from "@/api/types";
+import { Flip } from "@/components/ui/Flip";
 import { FilterChip } from "@/components/ui/Chip";
 import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
 import { Page } from "@/components/ui/Page";
@@ -48,19 +49,19 @@ export default function Theme() {
           <div className="mb-2 text-xs font-semibold tracking-[0.06em] text-muted uppercase">Theme</div>
           <h1 className="word text-[28px] leading-[34px] font-[550] tracking-[-0.015em] lg:text-[34px] lg:leading-10" style={{ fontVariationSettings: '"opsz" 48, "SOFT" 30' }}>{t.emoji} {t.title.en}</h1>
           <p className="mt-2 flex flex-wrap gap-x-1 text-sm">
-            {targets.map((l, i) => (<span key={l}>{i > 0 && <span className="text-faint"> · </span>}<span lang={l} style={{ color: TXT[l] }}>{t.title[l]}</span></span>))}
+            {targets.map((l, i) => (<Flip as="span" key={l}>{i > 0 && <span className="text-faint"> · </span>}<span lang={l} className="text-ink-2"><LangDot lang={l} code={false} size={6} className="mr-1.5" />{t.title[l]}</span></Flip>))}
           </p>
           <div className="sticky top-14 z-[5] -mx-5 mt-5 mb-2 flex h-12 items-center gap-2 overflow-x-auto bg-paper/92 px-5 backdrop-blur-md no-scrollbar lg:mx-0 lg:px-0">
             <FilterChip on={!sub} onClick={() => setSub(null)}>All</FilterChip>
             {t.subthemes.map((s) => <FilterChip key={s.id} on={sub === s.id} onClick={() => setSub(sub === s.id ? null : s.id)}>{s.title}</FilterChip>)}
             <span className="mx-1 h-4 w-px shrink-0 bg-border" />
-            {LABELS.map((l) => <FilterChip key={l.v} on={label === l.v} onClick={() => setLabel(label === l.v ? null : l.v)}>{l.t}</FilterChip>)}
+            {LABELS.map((l) => <FilterChip key={l.v} on={label === l.v} onClick={() => setLabel(label === l.v ? null : l.v)}>{l.t} <span className="tnum">{dist[l.v]}</span></FilterChip>)}
             <Segmented className="ml-auto hidden shrink-0 lg:inline-flex" label="Language" value={focus} onChange={(v) => setS.mutate({ focusLang: v })} options={targets.map((l) => ({ value: l, label: l.toUpperCase() }))} />
           </div>
           {shown.length === 0 ? (
             <EmptyState title={label === "trap" ? `No traps in ${t.title.en}. Rare, enjoy it.` : "Nothing matches."} body="Try another filter." />
           ) : (
-            t.subthemes.filter((s) => !sub || s.id === sub).map((s) => {
+            t.subthemes.filter((s) => !sub || s.id === sub).map((s, si) => {
               const rows = shown.filter((c) => c.subtheme === s.id);
               if (!rows.length) return null;
               return (
@@ -70,7 +71,7 @@ export default function Theme() {
                     <span className="tnum text-sm text-muted">{rows.length}</span>
                     {untriaged(s.id) && <Button variant="ghost" size="sm" className="ml-auto" onClick={() => nav("/triage")}>Triage these</Button>}
                   </div>
-                  <ConceptRows items={rows} focus={focus} targets={targets} />
+                  <ConceptRows items={rows} focus={focus} targets={targets} headerTop={si === 0 ? "top-[104px]" : false} />
                 </section>
               );
             })

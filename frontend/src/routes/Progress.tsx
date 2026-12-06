@@ -24,6 +24,8 @@ export default function Progress() {
   if (!p.data || !s.data) return <Page><Skeleton className="mb-4 h-10 w-1/2" /><Skeleton className="h-48" /></Page>;
   const d = p.data.byLang[lang];
   const st = s.data;
+  const free = Math.round(d.freeWordsPct);
+  const readable = d.readablePct ?? free + Math.round(d.bridgeWordsPct ?? 0);
   const max = Math.max(1, ...st.heatmap.map((h) => h.count));
   const fmax = Math.max(1, ...st.forecast.map((x) => x.due));
   return (
@@ -32,25 +34,25 @@ export default function Progress() {
       <div className="lg:grid lg:grid-cols-[1fr_1fr] lg:gap-6">
         <div className="min-w-0">
           <section className="flex items-center gap-5 rounded-xl border border-border bg-surface p-5">
-            <ProgressRing pct={d.freeWordsPct} size={120} label={`${d.freeWordsPct}% of ${NAME[lang]} readable`}><span className="tnum word text-[40px] leading-none">{d.freeWordsPct}<span className="text-xl">%</span></span></ProgressRing>
-            <div><p className="text-[17px] leading-6">of {NAME[lang]} you can already read.</p><p className="tnum mt-1 text-sm text-muted">{d.knownCount} known · {d.studiedCount} learning · {d.matureCount} mature</p></div>
+            <ProgressRing pct={free} extra={Math.max(0, readable - free)} size={120} label={`${free}% of ${NAME[lang]} readable at sight${readable > free ? `, ${readable}% with one rule or anchor` : ""}`}><span className="tnum word text-[40px] leading-none">{free}<span className="text-xl">%</span></span></ProgressRing>
+            <div><p className="text-[17px] leading-6">of {NAME[lang]} you can read at sight.{readable > free && <> <strong className="tnum font-semibold text-sea-text">{readable}%</strong> with one rule or anchor.</>}</p><p className="tnum mt-1 text-sm text-muted">{d.knownCount} known · {d.studiedCount} learning · {d.matureCount} mature</p></div>
           </section>
           <div className="mt-3 grid grid-cols-3 gap-3">
             <StatTile label="Streak" value={st.streakDays} sub="days" />
-            <StatTile label="Retention" value={st.retention30d === null ? "–" : `${Math.round(st.retention30d * 100)}%`} sub="30 days" />
+            <StatTile label="Retention" value={st.retention30d === null ? "–" : `${Math.round(st.retention30d * 100)}%`} sub={st.retention30d === null ? "after 10 reviews" : "30 days"} />
             <StatTile label="Due" value={st.dueToday} sub="today" />
           </div>
           <Overline className="mt-8">Activity</Overline>
-          <div className="overflow-x-auto rounded-lg border border-border bg-surface p-4 no-scrollbar">
-            <div className="grid grid-flow-col grid-rows-7 gap-[3px]" style={{ gridAutoColumns: "11px" }} role="img" aria-label="Reviews in the last 120 days">
-              {st.heatmap.map((h) => <span key={h.date} title={`${h.date} · ${h.count} reviews`} className="size-[11px] rounded-[2px]" style={{ background: HEAT[h.count === 0 ? 0 : Math.min(4, Math.ceil((h.count / max) * 4))] }} />)}
+          <div className="rounded-lg border border-border bg-surface p-4">
+            <div className="grid grid-flow-col grid-rows-7 gap-[3px]" style={{ gridTemplateColumns: "repeat(18, minmax(0, 1fr))" }} role="img" aria-label="Reviews in the last 120 days">
+              {st.heatmap.map((h) => <span key={h.date} title={`${h.date} · ${h.count} reviews`} className="aspect-square w-full rounded-[2px]" style={{ background: HEAT[h.count === 0 ? 0 : Math.min(4, Math.ceil((h.count / max) * 4))] }} />)}
             </div>
           </div>
           <Overline className="mt-8">Next 14 days</Overline>
           <div className="flex h-20 items-end gap-1.5 rounded-lg border border-border bg-surface p-4">{st.forecast.map((x, i) => <div key={x.date} title={`${x.date} · ${x.due}`} className="flex-1 rounded-[2px]" style={{ height: `${Math.max(6, (x.due / fmax) * 100)}%`, background: i === 0 ? "var(--accent)" : "var(--surface-3)" }} />)}</div>
         </div>
         <div className="min-w-0">
-          <Overline className="mt-8 lg:mt-0">Sibling mix-ups</Overline>
+          <div className="mt-8 flex items-baseline justify-between lg:mt-0"><Overline>Sibling mix-ups</Overline>{p.data.interference.length > 0 && <Link to="/drills/contrast" className="text-sm font-semibold text-accent-text hover:underline">Drill these</Link>}</div>
           {p.data.interference.length === 0 ? <EmptyState title="No sibling mix-ups yet." body="Give it a week of Catalan." /> : (
             <ul className="divide-y divide-border overflow-hidden rounded-lg border border-border bg-surface">
               {p.data.interference.map((x) => (
@@ -61,12 +63,14 @@ export default function Progress() {
             </ul>
           )}
           <Overline className="mt-8">By theme</Overline>
+          {!p.data.byTheme.some((t) => targets.some((l) => t.studiedPct[l] > 0)) ? <p className="rounded-lg border border-border bg-surface p-4 text-sm text-muted">Study a theme to see it here.</p> : (
           <ul className="space-y-3 rounded-lg border border-border bg-surface p-4">
             {p.data.byTheme.map((t) => { const th = meta.data?.themes.find((x) => x.id === t.themeId); return (
               <li key={t.themeId}><div className="mb-1 flex items-center gap-2 text-sm"><span>{th?.emoji}</span><span className="font-medium">{th?.title.en ?? t.themeId}</span><span className="tnum ml-auto text-muted">{targets.map((l) => `${l} ${t.studiedPct[l]}`).join("  ")}</span></div>
                 <div className="space-y-1">{targets.map((l) => <div key={l} className="h-[3px] rounded-full bg-surface-3"><div className="h-full rounded-full" style={{ width: `${t.studiedPct[l]}%`, background: `var(--lang-${l})` }} /></div>)}</div></li>
             ); })}
           </ul>
+          )}
         </div>
       </div>
     </Page>

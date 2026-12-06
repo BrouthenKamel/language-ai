@@ -4,7 +4,6 @@ import { ErrorState } from "@/components/ui/EmptyState";
 import { Page, PageHead, Overline } from "@/components/ui/Page";
 import { Skeleton } from "@/components/ui/Skeleton";
 import { useFocus } from "@/hooks/useFocus";
-import { LangDot } from "@/components/ui/LangDot";
 import type { Target } from "@/api/types";
 
 const BAR: Record<Target, string> = { es: "var(--lang-es)", ca: "var(--lang-ca)", it: "var(--lang-it)" };
@@ -17,7 +16,7 @@ export default function Explore() {
     <Page wide>
       <PageHead title="Explore" sub={data ? `${data.counts.concepts.toLocaleString("en")} words · ${data.themes.length} themes` : " "} />
       <Overline>Packs</Overline>
-      <div className="no-scrollbar -mx-5 mb-8 flex gap-3 overflow-x-auto px-5 lg:mx-0 lg:px-0">
+      <div className="no-scrollbar -mx-5 mb-8 flex gap-3 overflow-x-auto px-5 lg:mx-0 lg:px-0 lg:[mask-image:linear-gradient(to_left,transparent,#000_48px)]">
         {data
           ? data.packs.map((p) => (
               <Link key={p.id} to={`/pack/${p.id}`} className="flex h-28 w-[200px] shrink-0 flex-col justify-between rounded-lg border border-border bg-surface p-4 hover:bg-surface-2/50 lg:h-[120px] lg:w-[240px]">
@@ -46,7 +45,7 @@ export default function Explore() {
                     return (
                       <div key={l} className="flex items-center gap-2">
                         <div className="h-[3px] flex-1 rounded-full bg-surface-3"><div className="h-full rounded-full" style={{ width: `${pct}%`, background: BAR[l] }} /></div>
-                        {l === focus && <LangDot lang={l} size={6} />}
+                        <span className="w-6 text-[11px] font-semibold tracking-[0.06em] text-muted uppercase">{l}</span>
                       </div>
                     );
                   })}

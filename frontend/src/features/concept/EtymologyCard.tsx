@@ -3,8 +3,10 @@ import type { ConceptDetail, Etymology, Target } from "@/api/types";
 import { TARGETS } from "@/api/types";
 import { LangDot } from "@/components/ui/LangDot";
 import { Star8 } from "@/components/ui/Icons";
+import type { LoanMorph } from "@/lib/loan";
+import { LoanCopy, LoanEquation, type LoanStage } from "./LoanConnector";
 
-export function EtymologyCard({ e, concept, targets }: { e: Etymology; concept: ConceptDetail; targets: Target[] }) {
+export function EtymologyCard({ e, concept, targets, loan }: { e: Etymology; concept: ConceptDetail; targets: Target[]; loan?: { morph: LoanMorph; stage: LoanStage; lemma: string } }) {
   if (e.confidence === "low") return null;
   const isAr = e.sourceLang === "ar";
   if (isAr) {
@@ -20,11 +22,23 @@ export function EtymologyCard({ e, concept, targets }: { e: Etymology; concept: 
             <div className="word text-[26px] leading-8" lang={hero}>
               {concept.forms[hero].lemma}
             </div>
-            <div className="mt-1 text-[13px] text-ink-2 italic">{e.form}</div>
+            <div className="mt-1 text-[13px] text-ink-2 italic">
+              {loan ? (
+                <>
+                  <span className="loan-hl" data-on={loan.stage.on} data-anchor="ar-article">{loan.morph.articleTranslit}</span>{e.form.slice(loan.morph.articleTranslit.length)}
+                </>
+              ) : e.form}
+            </div>
           </div>
-          <span className="text-xl text-saffron-text" aria-hidden>←</span>
+          {!loan && <span className="text-xl text-saffron-text" aria-hidden>←</span>}
           <div lang="ar" dir="rtl" className="font-arabic text-[28px] leading-[44px]">{e.formNative}</div>
         </div>
+        {loan && (
+          <div className="mt-3 border-t border-saffron/30 pt-3">
+            <LoanEquation morph={loan.morph} on={loan.stage.on} className="text-[15px] text-ink" />
+            <LoanCopy morph={loan.morph} lemma={loan.lemma} show={loan.stage.copy} />
+          </div>
+        )}
         <ul className="mt-3 space-y-1 text-sm">
           {TARGETS.map((t) => (
             <li key={t} className="flex items-center gap-2">

@@ -19,7 +19,7 @@ export function FalseFriendCallout({ ff, compact }: { ff: FalseFriend; compact?:
       </p>
       {!compact && (
         <div className="mt-3 space-y-1 text-[15px]">
-          <p lang={ff.lang} className="word text-muted line-through">{ff.trapSentence}</p>
+          <p lang={ff.lang} className="word text-ink-2 line-through">{ff.trapSentence}</p>
           <p lang={ff.lang} className="word">{ff.correctSentence}</p>
         </div>
       )}

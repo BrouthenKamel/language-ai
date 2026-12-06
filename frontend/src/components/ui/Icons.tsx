@@ -22,3 +22,13 @@ export function Wordmark({ className }: { className?: string }) {
     </span>
   );
 }
+
+/** Static bridge glyph (arch, two piers, deck line) used in empty states. */
+export function BridgeGlyph({ width = 40, className }: { width?: number; className?: string }) {
+  return (
+    <svg width={width} height={(width * 24) / 40} viewBox="0 0 40 24" fill="none" className={className} aria-hidden>
+      <path d="M6 18C6 8 12.5 3 20 3s14 5 14 15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+      <path d="M6 18v4M34 18v4M2 18h36" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+    </svg>
+  );
+}

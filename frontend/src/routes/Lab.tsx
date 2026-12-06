@@ -1,7 +1,8 @@
+import { plural } from "@/lib/plural";
 import { Link, useNavigate, useParams } from "react-router";
 import { GitFork } from "lucide-react";
 import { useDivergences, useFalseFriends, useLoans, useRule, useRules } from "@/api/hooks";
-import type { Target } from "@/api/types";
+import type { Rule, Target } from "@/api/types";
 import { InfoChip } from "@/components/ui/Chip";
 import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
 import { LangDot } from "@/components/ui/LangDot";
@@ -29,6 +30,21 @@ function Tabs({ cur }: { cur: string }) {
   );
 }
 
+const DOTS: Record<string, number> = { high: 5, medium: 3, low: 2 };
+function Reliability({ level }: { level: string }) {
+  const n = DOTS[level] ?? 3;
+  return (
+    <span role="img" aria-label={`${level} reliability`} className="flex gap-0.5">
+      {Array.from({ length: 5 }, (_, i) => <span key={i} className={cn("size-1.5 rounded-full", i < n ? "bg-ink-2" : "bg-surface-3")} />)}
+    </span>
+  );
+}
+function ExampleLine({ r }: { r: Rule }) {
+  const e = r.example ?? r.examples.find((x) => !x.exception);
+  if (!e) return null;
+  return <div className="text-[13px] text-muted"><span lang={r.fromLang}>{e.source}</span> → <span lang={r.toLang}>{e.target}</span></div>;
+}
+
 function Rules() {
   const { data, isError, refetch } = useRules();
   if (isError) return <ErrorState onRetry={() => void refetch()} />;
@@ -42,8 +58,14 @@ function Rules() {
           <div className="divide-y divide-border overflow-hidden rounded-lg border border-border bg-surface">
             {data.items.filter((r) => r.category === c).map((r) => (
               <Link key={r.id} to={`/lab/rules/${r.id}`} className="flex items-center gap-3 px-4 py-3 hover:bg-surface-2">
-                <div className="min-w-0 flex-1"><div className="font-mono text-[15px] font-medium text-sea-text">{r.fromLang} {r.title}</div><div className="text-sm text-muted">{r.reliability} reliability</div></div>
-                <span className="tnum text-sm text-muted">explains {r.coverage} words</span>
+                <div className="min-w-0 flex-1">
+                  <div className="font-mono text-[15px] font-medium truncate text-sea-text">{r.title}</div>
+                  {(r.example ?? r.examples.find((e) => !e.exception)) && <ExampleLine r={r} />}
+                </div>
+                <div className="flex flex-col items-end gap-1">
+                  <Reliability level={r.reliability} />
+                  {r.coverage > 0 && <span className="tnum text-xs text-muted">explains {plural(r.coverage, "word")}</span>}
+                </div>
               </Link>
             ))}
           </div>
@@ -93,15 +115,23 @@ function Loans() {
       <div className="mb-6 rounded-lg bg-saffron-tint p-5">
         <div className="flex items-center gap-2 text-saffron-text"><Star8 /><span className="text-xs font-semibold tracking-[0.06em] uppercase">Al-Andalus layer</span></div>
         <h2 className="word mt-2 text-2xl">Your Arabic, hiding in plain Spanish.</h2>
-        <p className="tnum mt-1 text-sm text-ink-2">{data.items.length} words you half-know through Arabic.</p>
+        <p className="tnum mt-1 text-sm text-ink-2">{plural(data.items.length, "word")} you half-know through Arabic.</p>
       </div>
       <p className="mb-2 flex items-center gap-2 text-xs text-muted"><span className="size-2.5 rounded-full bg-lang-es" /> kept the Arabic <span className="ml-2 size-2.5 rounded-full border-[1.5px] border-lang-known" /> kept Latin · dots are ES, CA, IT</p>
       <div className="divide-y divide-border overflow-hidden rounded-lg border border-border bg-surface">
-        {data.items.map(({ concept: c, etymology: e }) => (
+        {data.items.map(({ concept: c, etymology: e, kept, alsoIn }) => (
           <Link key={c.id} to={`/concept/${c.id}`} className="flex items-center gap-4 px-4 py-3 hover:bg-surface-2">
-            <span lang={c.forms.es.lemma ? "es" : "en"} className="word text-[22px]">{c.forms.es.lemma}</span>
-            <span className="flex gap-1.5">{T.map((t) => <span key={t} title={`${t}: ${e.langs.includes(t) ? "kept Arabic" : "kept Latin"}`} className={cn("size-2.5 rounded-full border-[1.5px]", e.langs.includes(t) ? `border-transparent bg-lang-${t}` : "border-lang-known")} />)}</span>
-            <span lang="ar" dir="rtl" className="font-arabic ml-auto text-2xl">{e.formNative}</span>
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center gap-3">
+                <span lang="es" className="word text-[22px]">{c.forms.es.lemma}</span>
+                <span className="flex gap-1.5">{T.map((t) => { const k = kept ? kept[t] : e.langs.includes(t); return <span key={t} title={`${t}: ${k ? "kept Arabic" : "kept Latin"}`} className={cn("size-2.5 rounded-full border-[1.5px]", k ? `border-transparent bg-lang-${t}` : "border-lang-known")} />; })}</span>
+              </div>
+              {alsoIn && alsoIn.length > 0 && <div className="mt-0.5 text-[13px] text-muted">also in: {alsoIn.map((x) => x.forms.es.lemma).join(", ")}</div>}
+            </div>
+            <div className="text-right">
+              <span lang="ar" dir="rtl" className="font-arabic block text-2xl">{e.formNative}</span>
+              <span className="block text-[13px] text-muted">{e.form}{e.gloss ? ` · ${e.gloss}` : c.glossEn ? ` · ${c.glossEn}` : ""}</span>
+            </div>
           </Link>
         ))}
       </div>

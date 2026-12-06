@@ -1,5 +1,9 @@
 import { Link, useNavigate, useParams } from "react-router";
+import { useState } from "react";
 import { useScenario, useScenarios } from "@/api/hooks";
+import { Segmented } from "@/components/ui/Segmented";
+import { WordsYoullMeet } from "@/features/scenario/WordsYoullMeet";
+import { contextOrder, orderScenarios } from "@/lib/scenarioOrder";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { Button } from "@/components/ui/Button";
 import { InfoChip } from "@/components/ui/Chip";
@@ -11,6 +15,8 @@ import { Skeleton } from "@/components/ui/Skeleton";
 import { useFocus } from "@/hooks/useFocus";
 import type { Target } from "@/api/types";
 
+const name: Record<string, string> = { spain: "Spain", barcelona: "Barcelona", italy: "Italy" };
+
 function Briefing({ id }: { id: string }) {
   const { data: s, isError, refetch } = useScenario(id);
   const nav = useNavigate();
@@ -18,15 +24,21 @@ function Briefing({ id }: { id: string }) {
   if (isError) return <Page><ErrorState onRetry={() => void refetch()} /></Page>;
   if (!s) return <Page><Skeleton className="mb-4 h-10 w-2/3" /><Skeleton className="h-40" /></Page>;
   const lang: Target = s.langs.includes(focus) ? focus : (s.langs[0] ?? "es");
+  const go = () => nav(`/scenarios/${s.id}/play`);
+  const toPhrases = () => document.getElementById("key-phrases")?.scrollIntoView({ behavior: "smooth" });
   return (
-    <Page>
+    <Page className="pb-32 lg:pb-0">
       <div className="mb-3 text-4xl">{s.emoji}</div>
       <PageHead overline={`Scenario · ${s.cefr}`} title={s.titleEn} />
-      <p className="word -mt-3 mb-6 text-[18px] leading-7 text-ink-2 italic">{s.settingEn}</p>
+      <div className="-mt-2 mb-6 hidden gap-2 lg:flex">
+        <Button size="lg" onClick={go}>Start</Button>
+        <Button size="lg" variant="secondary" onClick={toPhrases}>Study key phrases</Button>
+      </div>
+      <p className="-mt-3 mb-6 text-[18px] leading-7 text-ink-2 lg:mt-0">{s.settingEn}</p>
       <h2 className="text-base font-semibold">Goal</h2>
       <p className="mb-6 text-ink-2">{s.goalEn}</p>
       <div className="mb-6 rounded-lg bg-saffron-tint p-4 text-sm text-ink-2"><div className="mb-1 text-xs font-semibold tracking-[0.06em] text-saffron-text uppercase">Culture note</div>{s.cultureNoteEn}</div>
-      <Overline>Key phrases</Overline>
+      <div id="key-phrases"><Overline>Key phrases</Overline></div>
       <ul className="mb-8 divide-y divide-border rounded-lg border border-border bg-surface">
         {s.keyPhrases.map((k, i) => (
           <li key={i} className="flex items-center gap-3 px-4 py-3">
@@ -35,7 +47,11 @@ function Briefing({ id }: { id: string }) {
           </li>
         ))}
       </ul>
-      <Button size="lg" className="w-full" onClick={() => nav(`/scenarios/${s.id}/play`)}>Start</Button>
+      <WordsYoullMeet ids={s.conceptIds ?? []} lang={lang} />
+      <div className="fixed inset-x-0 bottom-[calc(64px+env(safe-area-inset-bottom))] z-20 flex gap-2 border-t border-border bg-surface/92 p-3 backdrop-blur-md lg:hidden">
+        <Button size="lg" variant="secondary" onClick={toPhrases}>Study key phrases</Button>
+        <Button size="lg" className="flex-1" onClick={go}>Start</Button>
+      </div>
     </Page>
   );
 }
@@ -43,14 +59,19 @@ function Briefing({ id }: { id: string }) {
 export default function Scenarios() {
   const { id } = useParams();
   const { data, isError, refetch } = useScenarios();
+  const { settings } = useFocus();
+  const [ctxFilter, setCtxFilter] = useState("all");
   if (id) return <Briefing id={id} />;
   if (isError) return <Page><ErrorState onRetry={() => void refetch()} /></Page>;
   const groups: Record<string, typeof data extends undefined ? never : NonNullable<typeof data>["items"]> = {};
-  data?.items.forEach((s) => (groups[s.context] ??= []).push(s));
-  const name: Record<string, string> = { spain: "Spain", barcelona: "Barcelona", italy: "Italy" };
-  return (
+  if (data) orderScenarios(data.items, settings.phase).filter((s) => ctxFilter === "all" || s.context === ctxFilter).forEach((s) => (groups[s.context] ??= []).push(s));
+    return (
     <Page>
       <PageHead title="Scenarios" sub="Real situations with a real person on the other side. A wrong line gets a repair turn, not a fail screen." />
+      <Segmented
+        label="Filter scenarios" className="mb-6" value={ctxFilter} onChange={setCtxFilter}
+        options={[{ value: "all", label: "All" }, ...contextOrder(settings.phase).map((c) => ({ value: c, label: name[c] ?? c }))]}
+      />
       {!data && <Skeleton className="h-24" />}
       {Object.entries(groups).map(([ctx, items]) => (
         <section key={ctx} className="mb-8">

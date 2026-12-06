@@ -26,7 +26,7 @@ export function TransferBadge({ transfer, score, compact, className }: { transfe
     >
       <Icon l={transfer.label} />
       {!compact && c.text}
-      {score && !compact && <span className="tnum font-medium opacity-70">· {transfer.score}</span>}
+      {score && !compact && <span className="tnum font-medium">· {transfer.score}</span>}
       {compact && <span className="sr-only">{c.text}</span>}
     </span>
   );

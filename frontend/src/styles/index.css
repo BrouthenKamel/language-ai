@@ -156,3 +156,14 @@ body {
   to { opacity: 1; transform: none; }
 }
 .page-in { animation: page-in var(--dur-2) var(--ease-out); }
+
+/* Signature B: Arabic article highlight wipe (left to right, 200ms). */
+.loan-hl {
+  background-image: linear-gradient(color-mix(in oklab, var(--saffron) 38%, transparent), color-mix(in oklab, var(--saffron) 38%, transparent));
+  background-repeat: no-repeat;
+  background-size: 0 100%;
+  transition: background-size 200ms var(--ease-out);
+  border-radius: 3px;
+}
+.loan-hl[data-on="true"] { background-size: 100% 100%; }
+@media (prefers-reduced-motion: reduce) { .loan-hl { transition: none; } }

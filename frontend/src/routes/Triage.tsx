@@ -20,6 +20,7 @@ import { useFocus } from "@/hooks/useFocus";
 import { useHotkeys } from "@/hooks/useHotkeys";
 
 const THRESH = 96;
+const NAME = { es: "Spanish", ca: "Catalan", it: "Italian", fr: "French", en: "English", ar: "Arabic" } as const;
 
 function SwipeCard({ c, revealed, onReveal, onVerdict, lang }: { c: ConceptSummary; revealed: boolean; onReveal: () => void; onVerdict: (v: "known" | "learn") => void; lang: "es" | "ca" | "it" }) {
   const x = useMotionValue(0);
@@ -49,7 +50,7 @@ function SwipeCard({ c, revealed, onReveal, onVerdict, lang }: { c: ConceptSumma
       >
         <motion.span style={{ opacity: obvious }} className="absolute top-5 left-5 rounded-md border-2 border-olive px-2 py-0.5 text-sm font-bold tracking-wide text-olive-text uppercase">Obvious</motion.span>
         <motion.span style={{ opacity: learn }} className="absolute top-5 right-5 rounded-md border-2 border-accent px-2 py-0.5 text-sm font-bold tracking-wide text-accent-text uppercase">Learn</motion.span>
-        <div className="flex items-center justify-between"><span className="text-2xl" aria-hidden>{c.emoji}</span><TransferBadge transfer={c.transfer[lang]} score /></div>
+        <div className="flex items-center justify-between"><span className="text-2xl" aria-hidden>{revealed ? c.emoji : ""}</span><TransferBadge transfer={c.transfer[lang]} score /></div>
         <div className="flex flex-1 flex-col items-center justify-center text-center">
           <Word as="h1" lang={lang} lemma={f.lemma} article={f.article} className="text-[40px] leading-[44px] font-medium tracking-[-0.02em]" />
           {!revealed && <p className="mt-5 text-sm text-muted">tap or press <Kbd>Space</Kbd> to check</p>}
@@ -57,7 +58,7 @@ function SwipeCard({ c, revealed, onReveal, onVerdict, lang }: { c: ConceptSumma
             <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.32 }} className="mt-5 space-y-2">
               <p lang="en" className="text-lg font-semibold">{c.glossEn}</p>
               {viaForm && via && (
-                <p className="flex items-center justify-center gap-2 text-ink-2"><LangDot lang={via} /><Word lang={via} lemma={viaForm.lemma} className={via === "ar" ? "text-xl" : "text-base"} /><Arch size={12} className="text-sea" /></p>
+                <p className="flex items-center justify-center gap-2 text-ink-2"><LangDot lang={via} /><Word lang={via} lemma={viaForm.lemma} className={via === "ar" ? "text-xl" : "text-base"} /><Arch size={12} className="text-sea" /><span lang={lang} className="word text-base">{f.lemma}</span></p>
               )}
               <div className="flex justify-center"><AudioButton audioRef={`c:${c.id}:${lang}`} lang={lang} text={f.lemma} label={`${f.lemma}, ${lang}`} size="compact" /></div>
             </motion.div>
@@ -78,7 +79,7 @@ export default function Triage() {
   const { settings } = useFocus();
   const [stack, setStack] = useState<ConceptSummary[] | null>(null);
   const [revealed, setRevealed] = useState(false);
-  const [, setDone] = useState(0);
+  const knownRun = useRef(0);
   const [hist, setHist] = useState<{ c: ConceptSummary; v: "known" | "learn" }[]>([]);
   const [tick, setTick] = useState<string | null>(null);
 
@@ -93,10 +94,13 @@ export default function Triage() {
     setHist((h) => [...h, { c: current, v }]);
     setStack((s) => (s ? s.slice(1) : s));
     setRevealed(false);
-    setDone((d) => {
-      if ((d + 1) % 10 === 0) { setTick(`${d + 1} more ${focus === "es" ? "Spanish" : focus === "ca" ? "Catalan" : "Italian"} words you already had.`); window.setTimeout(() => setTick(null), 1200); }
-      return d + 1;
-    });
+    if (v === "known") {
+      knownRun.current += 1;
+      if (knownRun.current % 10 === 0) {
+        setTick(`${knownRun.current} more ${NAME[focus]} words you already had.`);
+        window.setTimeout(() => setTick(null), 1600);
+      }
+    }
   }, [current, triage, focus, audio]);
 
   const undo = useCallback(() => {
@@ -104,7 +108,7 @@ export default function Triage() {
     if (!last) return;
     setHist((h) => h.slice(0, -1));
     setStack((s) => (s ? [last.c, ...s] : s));
-    setDone((d) => Math.max(0, d - 1));
+    if (last.v === "known") knownRun.current = Math.max(0, knownRun.current - 1);
     setRevealed(false);
     toast("Undone. Choose again.");
   }, [hist, toast]);
@@ -121,14 +125,25 @@ export default function Triage() {
   if (q.isError) return <div className="min-h-dvh">{header}<ErrorState onRetry={() => void q.refetch()} /></div>;
   if (!stack) return <div className="min-h-dvh">{header}<div className="mx-auto max-w-[420px] px-5 pt-6"><Skeleton className="h-[340px] w-full" /></div></div>;
   if (!current) {
+    const k = hist.filter((h) => h.v === "known");
+    const l = hist.length - k.length;
+    const remaining = q.data?.remaining ?? 0;
+    const vias = new Map<string, number>();
+    for (const h of k) { const v = h.c.transfer[focus].via; if (v) vias.set(v, (vias.get(v) ?? 0) + 1); }
+    const topVia = [...vias.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] as keyof typeof NAME | undefined;
+    const more = () => { setHist([]); void q.refetch().then((r) => setStack(r.data?.items ?? [])); };
     return (
       <div className="min-h-dvh">
         <FocusHeader onClose={() => nav("/")} />
         <div className="mx-auto max-w-[560px] px-5 pt-2 pb-10">
-          <h1 className="word mb-4 text-[28px] leading-[34px] font-[550]">Inbox zero.</h1>
-          <p className="mb-5 text-ink-2">Your French has done a lot of the work.</p>
-          <SignatureA lang={focus} cta={false} />
-          <div className="mt-5 flex gap-2"><Link to="/study" className="flex-1"><Button size="lg" className="w-full">Study what&apos;s new</Button></Link><Link to="/" className="flex-1"><Button size="lg" variant="secondary" className="w-full">Today</Button></Link></div>
+          <h1 className="word mb-2 text-[28px] leading-[34px] font-[550]">{remaining === 0 ? "Inbox zero." : "Batch done."}</h1>
+          <p className="mb-1 text-ink-2">{k.length} you already had · {l} to learn.</p>
+          {topVia && k.length > 0 && <p className="mb-5 text-ink-2">Your {NAME[topVia]} has done a lot of the work.</p>}
+          <SignatureA lang={focus} cta={false} caption="After this batch" delta={k.length ? `+${k.length} words confirmed.` : undefined} />
+          <div className="mt-5 flex gap-2">
+            {l > 0 && <Link to="/study" className="flex-1"><Button size="lg" className="w-full">Study the {l} new {l === 1 ? "word" : "words"}</Button></Link>}
+            {remaining > 0 ? <Button size="lg" variant={l > 0 ? "secondary" : "primary"} className="flex-1" onClick={more}>30 more</Button> : <Link to="/" className="flex-1"><Button size="lg" variant="secondary" className="w-full">Today</Button></Link>}
+          </div>
         </div>
       </div>
     );

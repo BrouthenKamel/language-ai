@@ -186,6 +186,8 @@ export interface Rule {
   explanationMd: string;
   examples: RuleExample[];
   coverage: number;
+  /** v1.1: first non-exception example */
+  example?: { source: string; target: string; glossEn: string } | null;
 }
 export interface RuleDetail extends Rule {
   concepts: ConceptSummary[];
@@ -193,6 +195,11 @@ export interface RuleDetail extends Rule {
 export interface LoanItem {
   concept: ConceptSummary;
   etymology: Etymology;
+  /** v1.1 */
+  etymologies?: Etymology[];
+  kept?: Record<Target, boolean>;
+  keptLangs?: Target[];
+  alsoIn?: ConceptSummary[];
 }
 export interface DivergenceItem {
   concept: ConceptSummary;
@@ -207,11 +214,15 @@ export interface QueueItem {
   lang: Target;
   state: string;
   concept: ConceptDetail;
+  /** Preview of the next interval per rating, in seconds (optional: v1.1). */
+  intervals?: Partial<Record<1 | 2 | 3 | 4, number>>; // JSON keys "1".."4"
 }
 export interface Queue {
   items: QueueItem[];
   dueCount: number;
   newCount: number;
+  dueNow?: number;
+  newAvailable?: number;
 }
 export type CheckVerdict = "exact" | "accent" | "close" | "wrong" | "sibling";
 export type Rating = 1 | 2 | 3 | 4;
@@ -219,7 +230,10 @@ export interface CheckResult {
   verdict: CheckVerdict;
   expected: string;
   accepted: string[];
-  sibling: { lang: Target; form: string } | null;
+  /** v1.1: lemma/article split and sibling note */
+  expectedLemma?: string;
+  expectedArticle?: string | null;
+  sibling: { lang: Target; form: string; article?: string | null; display?: string; note?: string | null } | null;
   suggestedRating: Rating;
 }
 export interface ReviewBody {
@@ -244,9 +258,32 @@ export interface SrsStats {
   byLang: Record<Target, { total: number; new: number; learning: number; review: number; mature: number }>;
   heatmap: { date: string; count: number }[];
   forecast: { date: string; due: number }[];
+  /** v1.1 */
+  dueNow?: number;
+  newAvailable?: number;
+  dailyNewLimit?: number;
+  introducedToday?: number;
+  estimatedMinutes?: number;
+  totalCards?: number;
+  triagedCount?: number;
+  untriagedRemaining?: number;
+  todayState?: "first_run" | "queue_ready" | "triage_left" | "all_clear";
+}
+export interface LangProgress {
+  freeWordsPct: number;
+  knownCount: number;
+  studiedCount: number;
+  matureCount: number;
+  /** v1.1 */
+  bridgeWordsPct?: number;
+  readablePct?: number;
+  newWordsPct?: number;
+  trapWordsPct?: number;
+  counts?: { free: number; bridge: number; new: number; trap: number; total: number };
+  viaCounts?: Record<string, number>;
 }
 export interface Progress {
-  byLang: Record<Target, { freeWordsPct: number; knownCount: number; studiedCount: number; matureCount: number }>;
+  byLang: Record<Target, LangProgress>;
   interference: {
     expectedLang: Target;
     givenLang: Target;
@@ -267,6 +304,11 @@ export interface DecoderItem {
   glossEn: string;
   answer: string;
   options: string[];
+  /** v1.1 */
+  unlockCount?: number;
+  block?: { index: number; position: number; size: number };
+  optionKinds?: ("answer" | "sibling" | "half_rule" | "wrong_rule" | "accent" | "unchanged")[];
+  split?: { sourceStem: string; sourceTail: string; answerStem: string; answerTail: string };
 }
 export interface MinefieldItem {
   falseFriend: FalseFriend;
@@ -280,6 +322,29 @@ export interface SpotItem {
   text: string;
   options: Target[];
   tell: string;
+  /** v1.1: giveaway letters in `text` */
+  tellSpan?: { start: number; end: number } | null;
+}
+export interface ContrastItem {
+  conceptId: string;
+  glossEn: string;
+  emoji: string | null;
+  options: { lang: Target; lemma: string; article: string | null; display: string }[];
+  answerLang: Target;
+  note: string | null;
+  source: "interference" | "divergent";
+}
+export interface SrsSummary {
+  since: string;
+  reviewed: number;
+  again: number;
+  hard: number;
+  good: number;
+  easy: number;
+  newIntroduced: number;
+  interference: { expectedLang: Target; givenLang: Target; conceptId: string; expected: string; given: string }[];
+  bridges: { via: string; count: number }[];
+  rules: { ruleId: string; title: string; count: number }[];
 }
 
 export type Quality = "best" | "ok" | "wrong";
@@ -293,6 +358,7 @@ export interface ScenarioListItem {
   cefr: string;
   npcRoleEn: string;
   nodeCount: number;
+  conceptCount?: number;
   lastRun: { outcome: string; finishedAt: string; score: number } | null;
 }
 export interface ScenarioChoice {
@@ -309,6 +375,7 @@ export interface ScenarioNode {
   en: string;
   choices?: ScenarioChoice[];
   outcome?: "success" | "partial" | "fail";
+  endingEn?: string;
 }
 export interface Scenario {
   id: string;
@@ -326,6 +393,9 @@ export interface Scenario {
   keyPhrases: { text: Partial<Record<Lang, string>>; en: string }[];
   start: string;
   nodes: ScenarioNode[];
+  /** v1.1 */
+  conceptIds?: string[];
+  outcomeEn?: Partial<Record<"success" | "partial" | "fail", string>>;
 }
 export interface ScenarioRunBody {
   lang: Target;
