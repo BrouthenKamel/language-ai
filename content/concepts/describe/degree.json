@@ -21,7 +21,7 @@
           "lemma": "très"
         },
         "ar": {
-          "lemma": "جدًّا",
+          "lemma": "جدا",
           "vocalized": "جِدًّا"
         },
         "es": {
@@ -178,7 +178,7 @@
           "lemma": "assez"
         },
         "ar": {
-          "lemma": "كافٍ",
+          "lemma": "كاف",
           "vocalized": "كَافٍ"
         },
         "es": {
@@ -259,7 +259,7 @@
           "lemma": "un peu"
         },
         "ar": {
-          "lemma": "قليلًا",
+          "lemma": "قليلا",
           "vocalized": "قَلِيلًا"
         },
         "es": {
@@ -575,7 +575,7 @@
           "lemma": "presque"
         },
         "ar": {
-          "lemma": "تقريبًا",
+          "lemma": "تقريبا",
           "vocalized": "تَقْرِيبًا"
         },
         "es": {
@@ -584,7 +584,7 @@
         },
         "ca": {
           "lemma": "gairebé",
-          "ipa": "ɡɜjɾəˈbe"
+          "ipa": "ɡəjɾəˈβe"
         },
         "it": {
           "lemma": "quasi",
@@ -662,7 +662,7 @@
         },
         "ca": {
           "lemma": "només",
-          "ipa": "nˈomɛs",
+          "ipa": "nuˈmɛs",
           "alt": [
             "solament"
           ]
@@ -813,7 +813,7 @@
           "lemma": "complètement"
         },
         "ar": {
-          "lemma": "تمامًا",
+          "lemma": "تماما",
           "vocalized": "تَمَامًا"
         },
         "es": {
@@ -825,7 +825,7 @@
         },
         "ca": {
           "lemma": "completament",
-          "ipa": "kompletəmˈen",
+          "ipa": "kumpletəˈmen",
           "alt": [
             "del tot"
           ]

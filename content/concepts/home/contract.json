@@ -292,7 +292,7 @@
           "lemma": "signer"
         },
         "ar": {
-          "lemma": "وقّع",
+          "lemma": "وقع",
           "vocalized": "وَقَّعَ"
         },
         "es": {
@@ -471,7 +471,7 @@
           "gender": "m",
           "article": "l'",
           "plural": "avaladors",
-          "ipa": "əβəlɐˈðo"
+          "ipa": "əβəlaˈðo"
         },
         "it": {
           "lemma": "garante",
@@ -596,7 +596,7 @@
             "fr": "Prends des photos maintenant, c'est pour le dépôt après.",
             "ar": "التقط صوراً الآن، فهي لاسترداد الوديعة لاحقاً.",
             "es": "Haz fotos ahora, es para la [fianza] después.",
-            "ca": "Fes fotos ara, és per a la [fiança] després.",
+            "ca": "Fes fotos ara, és per a l'[inventari] després.",
             "it": "Fai delle foto ora, servono per la [cauzione] dopo."
           }
         }

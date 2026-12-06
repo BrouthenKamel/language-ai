@@ -627,7 +627,7 @@
           "ipa": "ˈpostɾe"
         },
         "ca": {
-          "lemma": "postres",
+          "lemma": "postre",
           "gender": "m",
           "article": "el",
           "plural": "postres",
@@ -674,7 +674,7 @@
             "fr": "Je suis trop rassasié pour le dessert, merci.",
             "ar": "أنا ممتلئ جدًا لتناول الحلوى، شكرًا.",
             "es": "Estoy demasiado lleno para el [postre], gracias.",
-            "ca": "Estic massa tip per al [postres], gràcies.",
+            "ca": "Estic massa tip per al [postre], gràcies.",
             "it": "Sono troppo pieno per il [dolce], grazie."
           }
         }
@@ -716,7 +716,7 @@
           "gender": "f",
           "article": "la",
           "plural": "paelles",
-          "ipa": "paˈeʎə"
+          "ipa": "pəˈeʎə"
         },
         "it": {
           "lemma": "paella",
@@ -876,7 +876,7 @@
           "gender": "f",
           "article": "la",
           "plural": "sopes",
-          "ipa": "ˈsopə"
+          "ipa": "ˈsɔpə"
         },
         "it": {
           "lemma": "zuppa",
@@ -964,7 +964,7 @@
           "gender": "f",
           "article": "l'",
           "plural": "amanides",
-          "ipa": "əmaˈniðə"
+          "ipa": "əmənˈiðə"
         },
         "it": {
           "lemma": "insalata",

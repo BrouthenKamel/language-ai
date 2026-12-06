@@ -492,7 +492,7 @@
         },
         "ar": {
           "lemma": "قاد",
-          "vocalized": "يَقُودُ"
+          "vocalized": "قَادَ"
         },
         "es": {
           "lemma": "conducir",
@@ -926,7 +926,7 @@
           "article": "le"
         },
         "ar": {
-          "lemma": "دوّار",
+          "lemma": "دوار",
           "vocalized": "دَوَّار",
           "gender": "m"
         },

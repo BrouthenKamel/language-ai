@@ -446,7 +446,7 @@
             "fr": "Je peux me couper les cheveux la semaine prochaine ?",
             "ar": "هل يمكنني قص شعري الأسبوع القادم؟",
             "es": "¿Puedo cortarme el [pelo] la semana que viene?",
-            "ca": "Puc tallar-me els [cabells] la setmana queve?",
+            "ca": "Puc tallar-me els [cabells] la setmana que ve?",
             "it": "Posso tagliarmi i [capelli] la settimana prossima?"
           }
         }
@@ -752,7 +752,7 @@
           "lemma": "bouclé"
         },
         "ar": {
-          "lemma": "مجعّد",
+          "lemma": "مجعد",
           "vocalized": "مُجَعَّد"
         },
         "es": {

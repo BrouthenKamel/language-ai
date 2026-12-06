@@ -109,7 +109,7 @@
           "lemma": "passer un examen"
         },
         "ar": {
-          "lemma": "أدى امتحانًا",
+          "lemma": "أدى امتحانا",
           "vocalized": "أَدَّى اِمْتِحَانًا"
         },
         "es": {
@@ -602,7 +602,7 @@
           "gender": "f",
           "article": "la",
           "plural": "recuperacions",
-          "ipa": "ɾəkuːpəɾəˈsio"
+          "ipa": "ɾəkupəɾəˈsiu"
         },
         "it": {
           "lemma": "recupero",

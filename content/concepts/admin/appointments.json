@@ -571,7 +571,7 @@
           "lemma": "arriver en avance"
         },
         "ar": {
-          "lemma": "الوصول مبكرًا",
+          "lemma": "الوصول مبكرا",
           "vocalized": "اَلْوُصُول مُبَكِّرًا"
         },
         "es": {
@@ -655,7 +655,7 @@
           "gender": "m",
           "article": "el",
           "plural": "números d'expedient",
-          "ipa": "ˈnumərɔ dəkspəˈðjen"
+          "ipa": "ˈnuməru dəkspəˈðjen"
         },
         "it": {
           "lemma": "numero di pratica",

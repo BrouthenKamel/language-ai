@@ -167,7 +167,7 @@
           "gender": "f",
           "article": "l'",
           "plural": "ofertes de feina",
-          "ipa": "uˈfɛɾtə ðə ˈfɛjnə"
+          "ipa": "ufɛɾtə ðə ˈfɛjnə"
         },
         "it": {
           "lemma": "offerta di lavoro",
@@ -343,7 +343,7 @@
           "article": "le"
         },
         "ar": {
-          "lemma": "تَدْرِيب",
+          "lemma": "تدريب",
           "vocalized": "تَدْرِيب",
           "gender": "m"
         },
@@ -514,7 +514,7 @@
           "lemma": "postuler"
         },
         "ar": {
-          "lemma": "تقدّم لوظيفة",
+          "lemma": "تقدم لوظيفة",
           "vocalized": "تَقَدَّمَ لِوَظِيفَة"
         },
         "es": {

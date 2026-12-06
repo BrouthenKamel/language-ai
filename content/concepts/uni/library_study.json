@@ -552,7 +552,7 @@
             "fr": "Il vaut mieux réviser chaque semaine, pas tout la veille.",
             "ar": "من الأفضل أن تراجع كل أسبوع، لا كل شيء في الليلة الأخيرة.",
             "es": "Es mejor [repasar] cada semana, no todo la noche antes.",
-            "ca": "És millor [repassar] cada setmana, no tot la nit abans.",
+            "ca": "És millor [repassar] cada setmana, no tota la nit abans.",
             "it": "È meglio [ripassare] ogni settimana, non tutto all'ultimo."
           }
         }
@@ -831,7 +831,7 @@
           ]
         },
         "ar": {
-          "lemma": "سلّم",
+          "lemma": "سلم",
           "vocalized": "سَلَّمَ"
         },
         "es": {
@@ -870,7 +870,7 @@
             "fr": "Je le rends demain matin.",
             "ar": "سأسلّمه صباح الغد.",
             "es": "Lo [entrego] mañana por la mañana.",
-            "ca": "El [lliuro] demà al matí.",
+            "ca": "Ho [lliuro] demà al matí.",
             "it": "Lo [consegno] domani mattina."
           }
         },

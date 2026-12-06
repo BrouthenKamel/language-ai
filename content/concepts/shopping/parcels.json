@@ -88,7 +88,7 @@
             "fr": "Le colis est trop grand pour la boîte aux lettres.",
             "ar": "الطرد أكبر من صندوق البريد.",
             "es": "El [paquete] es demasiado grande para el buzón.",
-            "ca": "El [paquet] és massa gran per al bústia.",
+            "ca": "El [paquet] és massa gran per a la bústia.",
             "it": "Il [pacco] è troppo grande per la cassetta della posta."
           }
         }
@@ -354,7 +354,7 @@
           "plural": "suivis"
         },
         "ar": {
-          "lemma": "تتبّع",
+          "lemma": "تتبع",
           "vocalized": "تَتَبُّع",
           "gender": "m"
         },
@@ -440,8 +440,8 @@
           "plural": "livreurs"
         },
         "ar": {
-          "lemma": "ساعي البريد",
-          "vocalized": "سَاعِي البَرِيد",
+          "lemma": "عامل التوصيل",
+          "vocalized": "عَامِل التَّوْصِيل",
           "gender": "m"
         },
         "es": {

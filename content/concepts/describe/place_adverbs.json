@@ -418,7 +418,7 @@
         },
         "ca": {
           "lemma": "fora",
-          "ipa": "fˈoɾə"
+          "ipa": "ˈfɔɾə"
         },
         "it": {
           "lemma": "fuori",
@@ -718,8 +718,8 @@
           "ipa": "abˈaxo"
         },
         "ca": {
-          "lemma": "avall",
-          "ipa": "əβˈaʎ",
+          "lemma": "a baix",
+          "ipa": "ə ˈbaʃ",
           "alt": [
             "a baix"
           ]
@@ -751,7 +751,7 @@
             "fr": "Les toilettes sont en bas, à côté de la réception.",
             "ar": "دورات المياه في الأسفل، بجانب الاستقبال.",
             "es": "Los baños están [abajo], al lado de la recepción.",
-            "ca": "Els lavabos són [avall], al costat de la recepció.",
+            "ca": "Els lavabos són [a baix], al costat de la recepció.",
             "it": "I bagni sono [giù], accanto alla reception."
           }
         },
@@ -762,7 +762,7 @@
             "fr": "Descends, je t'attends dans la rue !",
             "ar": "انزل إلى الأسفل، أنا أنتظرك في الشارع!",
             "es": "¡Baja [abajo], que te espero en la calle!",
-            "ca": "Baixa [avall], que t'espero al carrer!",
+            "ca": "Espera'm [a baix], que ja baixo!",
             "it": "Scendi [giù], ti aspetto in strada!"
           }
         }

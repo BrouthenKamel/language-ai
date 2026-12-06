@@ -296,7 +296,7 @@
           "lemma": "bientôt"
         },
         "ar": {
-          "lemma": "قريبًا",
+          "lemma": "قريبا",
           "vocalized": "قَرِيبًا"
         },
         "es": {
@@ -377,7 +377,7 @@
           "lemma": "jamais"
         },
         "ar": {
-          "lemma": "أبدًا",
+          "lemma": "أبدا",
           "vocalized": "أَبَدًا"
         },
         "es": {
@@ -460,7 +460,7 @@
           "lemma": "toujours"
         },
         "ar": {
-          "lemma": "دائمًا",
+          "lemma": "دائما",
           "vocalized": "دَائِمًا"
         },
         "es": {
@@ -532,7 +532,7 @@
           "lemma": "parfois"
         },
         "ar": {
-          "lemma": "أحيانًا",
+          "lemma": "أحيانا",
           "vocalized": "أَحْيَانًا"
         },
         "es": {

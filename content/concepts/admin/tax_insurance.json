@@ -66,7 +66,7 @@
             "fr": "Il me faut mon numéro fiscal pour ouvrir le compte.",
             "ar": "أحتاج رقمي الضريبي لفتح الحساب.",
             "es": "En el banco me han pedido el [NIE] para abrir la cuenta.",
-            "ca": "Al banc m'han demanat el [NIE] per obrir el compte.",
+            "ca": "Al banc m'han demanat el [NIF] per obrir el compte.",
             "it": "Mi serve il [codice fiscale] per aprire il conto."
           }
         },

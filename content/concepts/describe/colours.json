@@ -177,7 +177,7 @@
             "fr": "Tu peux me passer le sac bleu, s'il te plaît ?",
             "ar": "هل يمكنك أن تناولني الحقيبة الزرقاء، من فضلك؟",
             "es": "¿Me pasas la bolsa [azul], por favor?",
-            "ca": "M'hi passes la bossa [blava], si us plau?",
+            "ca": "Em passes la bossa [blava], si us plau?",
             "it": "Mi passi la borsa [blu], per favore?"
           }
         }
@@ -212,7 +212,7 @@
         },
         "ca": {
           "lemma": "verd",
-          "ipa": "bˈeɾt",
+          "ipa": "ˈbɛɾt",
           "alt": [
             "verda"
           ]

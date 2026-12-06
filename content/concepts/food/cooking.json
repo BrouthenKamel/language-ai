@@ -22,8 +22,8 @@
           "lemma": "cuisiner"
         },
         "ar": {
-          "lemma": "يطبخ",
-          "vocalized": "يَطْبُخُ"
+          "lemma": "طبخ",
+          "vocalized": "طَبَخَ"
         },
         "es": {
           "lemma": "cocinar",
@@ -116,8 +116,8 @@
           "lemma": "frire"
         },
         "ar": {
-          "lemma": "يقلي",
-          "vocalized": "يَقْلِي"
+          "lemma": "قلى",
+          "vocalized": "قَلَى"
         },
         "es": {
           "lemma": "freír",
@@ -210,8 +210,8 @@
           "lemma": "bouillir"
         },
         "ar": {
-          "lemma": "يغلي",
-          "vocalized": "يَغْلِي"
+          "lemma": "غلى",
+          "vocalized": "غَلَى"
         },
         "es": {
           "lemma": "hervir",
@@ -289,8 +289,8 @@
           "lemma": "cuire au four"
         },
         "ar": {
-          "lemma": "يخبز",
-          "vocalized": "يَخْبِزُ"
+          "lemma": "خبز",
+          "vocalized": "خَبَزَ"
         },
         "es": {
           "lemma": "hornear",
@@ -1027,8 +1027,8 @@
           "lemma": "couper"
         },
         "ar": {
-          "lemma": "يقطع",
-          "vocalized": "يُقَطِّعُ"
+          "lemma": "قطع",
+          "vocalized": "قَطَعَ"
         },
         "es": {
           "lemma": "cortar",
@@ -1105,8 +1105,8 @@
           "lemma": "remuer"
         },
         "ar": {
-          "lemma": "يقلب",
-          "vocalized": "يُقَلِّبُ"
+          "lemma": "قلب",
+          "vocalized": "قَلَبَ"
         },
         "es": {
           "lemma": "remover",

@@ -208,7 +208,7 @@
           "lemma": "à pied"
         },
         "ar": {
-          "lemma": "مشيًا",
+          "lemma": "مشيا",
           "vocalized": "مَشْيًا"
         },
         "es": {
@@ -550,7 +550,7 @@
           "article": "le"
         },
         "ar": {
-          "lemma": "ماشٍ",
+          "lemma": "ماش",
           "vocalized": "مَاشٍ",
           "gender": "m"
         },
@@ -725,7 +725,7 @@
         },
         "ar": {
           "lemma": "مشى",
-          "vocalized": "يَمْشِي"
+          "vocalized": "مَشَى"
         },
         "es": {
           "lemma": "caminar",

@@ -247,7 +247,7 @@
           "lemma": "tout droit"
         },
         "ar": {
-          "lemma": "مستقيماً",
+          "lemma": "مستقيما",
           "vocalized": "مُسْتَقِيمًا"
         },
         "es": {
@@ -581,7 +581,7 @@
           "lemma": "en face"
         },
         "ar": {
-          "lemma": "مُقَابِل",
+          "lemma": "مقابل",
           "vocalized": "مُقَابِلَ"
         },
         "es": {
@@ -696,7 +696,7 @@
             "fr": "L'entrée du métro est à côté du cinéma.",
             "ar": "مدخل المترو بجانب السينما.",
             "es": "La entrada del metro está [al lado de] el cine.",
-            "ca": "L'entrada del metro és [al costat de] el cinema.",
+            "ca": "L'entrada del metro és [al costat del] cinema.",
             "it": "L'ingresso della metro è [accanto a] il cinema."
           }
         }

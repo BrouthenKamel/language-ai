@@ -376,7 +376,7 @@
             "fr": "Vous avez ce manteau dans une taille plus petite ?",
             "ar": "هل لديكم هذا المعطف بمقاس أصغر أيضًا؟",
             "es": "¿Tiene este abrigo en una [talla más pequeña]?",
-            "ca": "Té aquest abric en una [talla més petita]?",
+            "ca": "Té aquest abric en una [talla més gran]?",
             "it": "Ce l'ha questo cappotto in una [taglia più piccola]?"
           }
         }
@@ -905,7 +905,7 @@
           "gender": "m",
           "article": "el",
           "plural": "números",
-          "ipa": "ˈnumərə"
+          "ipa": "ˈnuməru"
         },
         "it": {
           "lemma": "numero",

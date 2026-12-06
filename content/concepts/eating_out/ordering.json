@@ -120,7 +120,7 @@
         },
         "ca": {
           "lemma": "Voldria…",
-          "ipa": "βolˈdɾiə"
+          "ipa": "bulˈdɾiə"
         },
         "it": {
           "lemma": "Vorrei…",
@@ -259,7 +259,7 @@
           "lemma": "Autre chose ?"
         },
         "ar": {
-          "lemma": "هل تريد شيئًا آخر؟",
+          "lemma": "هل تريد شيئا آخر؟",
           "vocalized": "هَلْ تُرِيدُ شَيْئًا آخَرَ؟"
         },
         "es": {
@@ -544,7 +544,7 @@
           "lemma": "Excusez-moi !"
         },
         "ar": {
-          "lemma": "عفوًا!",
+          "lemma": "عفوا!",
           "vocalized": "عَفْوًا!"
         },
         "es": {
@@ -699,7 +699,7 @@
         },
         "ca": {
           "lemma": "vegetarià",
-          "ipa": "bəʒətəˈɾjà"
+          "ipa": "bəʒətəˈɾja"
         },
         "it": {
           "lemma": "vegetariano",

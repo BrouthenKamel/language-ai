@@ -194,7 +194,7 @@
         },
         "ar": {
           "lemma": "ختم",
-          "vocalized": "يَخْتِمُ",
+          "vocalized": "خَتَمَ",
           "alt": [
             "يختم التذكرة"
           ]
@@ -566,7 +566,7 @@
             "fr": "Passe ta carte devant le tourniquet.",
             "ar": "مرّر بطاقتك على البوابة.",
             "es": "Pasa la [tarjeta] por el torno.",
-            "ca": "Passa la [targeta] pel torn.",
+            "ca": "Passa la [targeta] pel lector.",
             "it": "Passa la [tessera] sul tornello."
           }
         },

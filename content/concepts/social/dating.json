@@ -20,8 +20,8 @@
           "register": "informal"
         },
         "ar": {
-          "lemma": "يغازل",
-          "vocalized": "يُغَازِلُ"
+          "lemma": "غازل",
+          "vocalized": "غَازَلَ"
         },
         "es": {
           "lemma": "Ligar",
@@ -172,11 +172,11 @@
           "ipa": "ˈnoβjo"
         },
         "ca": {
-          "lemma": "Nòvio",
+          "lemma": "Nuvi",
           "gender": "m",
           "article": "el",
           "plural": "nòvios",
-          "ipa": "ˈnɔβiu"
+          "ipa": "ˈnuvi"
         },
         "it": {
           "lemma": "Fidanzato",
@@ -202,7 +202,7 @@
             "fr": "C'est mon copain, Julien.",
             "ar": "هذا صديقي، جورج.",
             "es": "Este es mi [novio], Jorge.",
-            "ca": "Aquest és el meu [nòvio], en Jordi.",
+            "ca": "Aquest és el meu [nuvi], en Jordi.",
             "it": "Questo è il mio [fidanzato], Giorgio."
           }
         },
@@ -213,7 +213,7 @@
             "fr": "Vous êtes ensemble ? C'est ton copain ?",
             "ar": "هل أنتما معاً؟ هل هو صديقك؟",
             "es": "¿Estáis juntos? ¿Es tu [novio]?",
-            "ca": "Esteu junts? És el teu [nòvio]?",
+            "ca": "Esteu junts? És el teu [nuvi]?",
             "it": "State insieme? È il tuo [fidanzato]?"
           }
         }
@@ -547,8 +547,8 @@
           "lemma": "Je t'aime bien"
         },
         "ar": {
-          "lemma": "أعجبتني",
-          "vocalized": "أَعْجَبْتَنِي"
+          "lemma": "أنت تعجبني",
+          "vocalized": "أَنْتَ تُعْجِبُنِي"
         },
         "es": {
           "lemma": "Me gustas",

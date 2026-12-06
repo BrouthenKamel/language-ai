@@ -20,7 +20,7 @@
           "lemma": "parler"
         },
         "ar": {
-          "lemma": "تكلّم",
+          "lemma": "تكلم",
           "vocalized": "تَكَلَّمَ"
         },
         "es": {
@@ -490,7 +490,7 @@
           "lemma": "répéter"
         },
         "ar": {
-          "lemma": "كرّر",
+          "lemma": "كرر",
           "vocalized": "كَرَّرَ"
         },
         "es": {
@@ -638,7 +638,7 @@
             "fr": "Tu peux me réexpliquer ? Je suis toujours perdu.",
             "ar": "هل يمكنك أن تشرح لي ذلك مرة أخرى؟ ما زلت تائهًا.",
             "es": "¿Me lo [explicas] otra vez? Sigo perdido.",
-            "ca": "Me'n [explicar] una altra vegada? Encara estic perdut.",
+            "ca": "Pots [explicar-m'ho] una altra vegada? Encara estic perdut.",
             "it": "Me lo [spieghi] di nuovo? Sono ancora perso."
           }
         }
@@ -853,7 +853,7 @@
           ]
         },
         "ar": {
-          "lemma": "اتّصل",
+          "lemma": "اتصل",
           "vocalized": "اِتَّصَلَ"
         },
         "es": {

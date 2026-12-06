@@ -22,7 +22,7 @@
           "lemma": "nettoyer"
         },
         "ar": {
-          "lemma": "نظّف",
+          "lemma": "نظف",
           "vocalized": "نَظَّفَ"
         },
         "es": {
@@ -65,7 +65,7 @@
             "fr": "Je nettoie la cuisine si tu fais le sol.",
             "ar": "سأنظف المطبخ إذا نظفت الأرض.",
             "es": "Yo [limpio] la cocina si tú barres el suelo.",
-            "ca": "Jo [neteja] la cuina si tu fas el terra.",
+            "ca": "Jo [netejo] la cuina si tu fas el terra.",
             "it": "Io [pulisco] la cucina se tu lavi il pavimento."
           }
         }
@@ -89,7 +89,7 @@
           "lemma": "ranger"
         },
         "ar": {
-          "lemma": "رتّب",
+          "lemma": "رتب",
           "vocalized": "رَتَّبَ"
         },
         "es": {
@@ -494,7 +494,7 @@
           "gender": "m",
           "article": "el",
           "plural": "reciclatges",
-          "ipa": "rəsiˈklɐdʒə"
+          "ipa": "rəsiˈkladʒə"
         },
         "it": {
           "lemma": "riciclaggio",

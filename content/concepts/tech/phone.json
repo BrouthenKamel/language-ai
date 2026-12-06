@@ -368,7 +368,7 @@
             "fr": "Je n'ai que 3 Go de données mobiles par mois.",
             "ar": "ليس لدي سوى ثلاثة غيغابايت من البيانات شهريًا.",
             "es": "Solo tengo tres giga de [datos móviles] al mes.",
-            "ca": "Només tinc tres giga de [dades mòbils] al mes.",
+            "ca": "Només tinc tres gigues de [dades mòbils] al mes.",
             "it": "Ho solo tre giga di [dati mobili] al mese."
           }
         }
@@ -392,8 +392,8 @@
           "lemma": "recharger"
         },
         "ar": {
-          "lemma": "يشحن الرصيد",
-          "vocalized": "يَشْحَنُ الرَّصِيد"
+          "lemma": "شحن الرصيد",
+          "vocalized": "شَحَنَ الرَّصِيدَ"
         },
         "es": {
           "lemma": "recargar",

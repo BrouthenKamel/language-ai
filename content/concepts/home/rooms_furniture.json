@@ -443,7 +443,7 @@
             "fr": "On regarde des films dans le salon.",
             "ar": "نشاهد الأفلام في غرفة الجلوس.",
             "es": "Vemos pelis en el [salón].",
-            "ca": "Mirem pel·lis a la [sala d'estar].",
+            "ca": "Mirem pel·lícules a la [sala d'estar].",
             "it": "Guardiamo i film in [soggiorno]."
           }
         }
@@ -1246,10 +1246,10 @@
             "es"
           ],
           "source_lang": "ar",
-          "form": "al-khizāna",
-          "form_native": "الخزانة",
+          "form": "al-jizāna",
+          "form_native": "الجزانة",
           "gloss": "storeroom, cupboard",
-          "note": "Arabic loan: al- + khizāna (storeroom). Same al- pattern as alcoba and almohada.",
+          "note": "Arabic loan: al- + jizāna (storeroom), source of Spanish alacena. Same al- pattern as alcoba and almohada.",
           "confidence": "medium"
         }
       ],
@@ -1263,8 +1263,8 @@
           "article": "le"
         },
         "ar": {
-          "lemma": "خزانة",
-          "vocalized": "خِزَانَة",
+          "lemma": "مخزن الطعام",
+          "vocalized": "مَخْزَن الطَّعَام",
           "gender": "f"
         },
         "es": {

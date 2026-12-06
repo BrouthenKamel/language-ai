@@ -100,7 +100,7 @@
           "lemma": "Bien, merci"
         },
         "ar": {
-          "lemma": "بخير، شكراً",
+          "lemma": "بخير، شكرا",
           "vocalized": "بِخَيْرٍ، شُكْرًا"
         },
         "es": {
@@ -489,7 +489,7 @@
           "lemma": "Bonne journée !"
         },
         "ar": {
-          "lemma": "أتمنى لك يوماً سعيداً",
+          "lemma": "أتمنى لك يوما سعيدا",
           "vocalized": "أَتَمَنَّى لَكَ يَوْمًا سَعِيدًا"
         },
         "es": {
@@ -541,7 +541,7 @@
             "fr": "La boulangère a souri : « Bonne journée ! »",
             "ar": "ابتسمت الخبازة: أتمنى لك يوماً سعيداً.",
             "es": "La panadera sonrió: [¡Que te vaya bien]!",
-            "ca": "La forner va somriure: [Que vagi bé]!",
+            "ca": "El forner va somriure: [Que vagi bé]!",
             "it": "Il fornaio sorrise: [Buona giornata]!"
           }
         }

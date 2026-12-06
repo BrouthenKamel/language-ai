@@ -157,7 +157,7 @@
             "fr": "Le billet d'entrée est-il inclus dans la visite ?",
             "ar": "هل تذكرة الدخول مشمولة في الجولة؟",
             "es": "¿La [entrada] está incluida en la visita?",
-            "ca": "La [entrada] està inclosa en la visita?",
+            "ca": "L'[entrada] està inclosa en la visita?",
             "it": "Il [biglietto] è incluso nella visita?"
           }
         }
@@ -258,7 +258,7 @@
         },
         "ca": {
           "lemma": "horari d'obertura",
-          "ipa": "uˈɾaɾi dobəɾˈtuɾə"
+          "ipa": "uˈɾaɾi dubəɾˈtuɾə"
         },
         "it": {
           "lemma": "orario di apertura",

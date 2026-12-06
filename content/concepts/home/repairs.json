@@ -329,7 +329,7 @@
             "fr": "Tu peux réparer le robinet ? Il goutte tout le temps.",
             "ar": "هل تستطيع إصلاح الصنبور؟ إنه يقطر باستمرار.",
             "es": "¿Puedes [reparar] el grifo? Gotea siempre.",
-            "ca": "Pots [reparar] el aixeta? Degota sempre.",
+            "ca": "Pots [reparar] l'aixeta? Degota sempre.",
             "it": "Puoi [riparare] il rubinetto? Gocciola sempre."
           }
         }
@@ -404,7 +404,7 @@
             "fr": "La serrure est cassée, on ne peut pas fermer la porte.",
             "ar": "القفل مكسور، لا نستطيع إغلاق الباب.",
             "es": "La cerradura está [rota], no podemos cerrar la puerta.",
-            "ca": "La pany està [trencat], no podem tancar la porta.",
+            "ca": "El pany està [trencat], no podem tancar la porta.",
             "it": "La serratura è [rotta], non possiamo chiudere la porta."
           }
         }

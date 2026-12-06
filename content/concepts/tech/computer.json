@@ -37,7 +37,7 @@
           "gender": "m",
           "article": "l'",
           "plural": "ordinadors",
-          "ipa": "oɾðinəˈðaɾ"
+          "ipa": "uɾðinəˈðaɾ"
         },
         "it": {
           "lemma": "computer",
@@ -410,7 +410,7 @@
           "plural": "adaptateurs"
         },
         "ar": {
-          "lemma": "محوّل كهربائي",
+          "lemma": "محول كهربائي",
           "vocalized": "مُحَوِّل كَهْرَبَائِيّ",
           "gender": "m"
         },
@@ -754,7 +754,7 @@
         },
         "ar": {
           "lemma": "حفظ",
-          "vocalized": "حَفَظَ"
+          "vocalized": "حَفِظَ"
         },
         "es": {
           "lemma": "guardar",
@@ -913,7 +913,7 @@
           "lemma": "mettre à jour"
         },
         "ar": {
-          "lemma": "حدّث",
+          "lemma": "حدث",
           "vocalized": "حَدَّثَ"
         },
         "es": {

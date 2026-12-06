@@ -108,7 +108,7 @@
           "lemma": "penser"
         },
         "ar": {
-          "lemma": "فكّر",
+          "lemma": "فكر",
           "vocalized": "فَكَّرَ"
         },
         "es": {
@@ -366,7 +366,7 @@
           "lemma": "préférer"
         },
         "ar": {
-          "lemma": "فضّل",
+          "lemma": "فضل",
           "vocalized": "فَضَّلَ"
         },
         "es": {
@@ -540,7 +540,7 @@
           "note": "In French 'importer' is import (goods); for matter use 'ça ne fait rien' or 'peu importe'."
         },
         "ar": {
-          "lemma": "اهتمّ",
+          "lemma": "اهتم",
           "vocalized": "اِهْتَمَّ"
         },
         "es": {
@@ -710,7 +710,7 @@
           "lemma": "s'ennuyer"
         },
         "ar": {
-          "lemma": "مَلّ",
+          "lemma": "مل",
           "vocalized": "مَلَّ"
         },
         "es": {
@@ -1144,7 +1144,7 @@
           "lemma": "apprendre"
         },
         "ar": {
-          "lemma": "تعلّم",
+          "lemma": "تعلم",
           "vocalized": "تَعَلَّمَ"
         },
         "es": {
@@ -1231,7 +1231,7 @@
           "lemma": "enseigner"
         },
         "ar": {
-          "lemma": "علّم",
+          "lemma": "علم",
           "vocalized": "عَلَّمَ"
         },
         "es": {
@@ -1404,7 +1404,7 @@
           ]
         },
         "ar": {
-          "lemma": "تذكّر",
+          "lemma": "تذكر",
           "vocalized": "تَذَكَّرَ"
         },
         "es": {
