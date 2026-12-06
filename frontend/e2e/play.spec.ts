@@ -29,9 +29,9 @@ test("Scenario: play es_cafe_morning to an ending and see the score", async ({ p
   await expect(page.getByRole("img", { name: /^Score \d+/ })).toHaveAccessibleName("Score 100");
 });
 
-// DESIGN_CRITIQUE P0-5: the run should be POSTed automatically when the ending is reached.
-// Today it is only saved on "Save & next" (frontend/src/routes/ScenarioPlayer.tsx), see docs/QA_REPORT.md BUG-3.
-test("Scenario: run is persisted automatically at the ending (QA_REPORT BUG-3 / DESIGN_CRITIQUE P0-5)", async ({ page, request }) => {
+// Known gap: the run should be POSTed automatically when the ending is reached.
+// Today it is only saved on "Save & next" (frontend/src/routes/ScenarioPlayer.tsx).
+test("Scenario: run is persisted automatically at the ending", async ({ page, request }) => {
   const sc = await (await request.get(`${API}/scenarios/es_cafe_morning`)).json();
   await page.goto("/scenarios/es_cafe_morning");
   await page.getByRole("button", { name: "Start" }).click();

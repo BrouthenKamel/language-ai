@@ -120,6 +120,9 @@ For each target form `t` of a concept:
 - `GET /concepts/{id}` returns `ConceptDetail` (404 if unknown)
 - `GET /search?q=&limit=20` returns `{items: {conceptId, lang: Lang, matched: string, glossEn, emoji, theme}[]}`. Search is accent-insensitive and harakat-insensitive (Arabic diacritics are stripped), over lemma, alt and gloss in all 6 languages. Prefix matches rank first, then substring matches.
 
+### Parallel view
+- `GET /parallel?theme=&subtheme=&q=&contrast=all|diverge|false_friend|arabic_loan&limit=100&offset=0` returns rows with all six forms (`lemma, article, gender, ipa, vocalized`), `links`, `falseFriendLangs`, `arabicLoan` and `targetsDiverge` (ES/CA/IT lemmas differ after accent folding). Powers the `/parallel` table.
+
 ### Transfer views
 - `GET /rules` returns `{items: {id, title, fromLang, toLang, category, reliability, explanationMd, examples:{source,target,glossEn,exception}[], coverage:number}[]}`. `coverage` is how many concept forms the rule explains.
 - `GET /rules/{id}` returns the same object plus `concepts: ConceptSummary[]` (the concepts it explains).
@@ -176,22 +179,22 @@ For each target form `t` of a concept:
 - `POST /scenarios/{id}/runs` `{lang:Target, path:string[], qualities:("best"|"ok"|"wrong")[], outcome:"success"|"partial"|"fail"}` returns `{id:number, score:number}`. Score = round(100 × mean(best=1, ok=0.6, wrong=0)).
 
 ### Audio (ElevenLabs, cached, with a budget)
-- `GET /audio?ref=<ref>&generate=true|false` returns `{url: string|null, text: string, lang: Target|Lang, cached: boolean, reason: null|"budget"|"disabled"|"error"|"not_cached"}`
+- `GET /audio?ref=<ref>&generate=true|false` returns `{url: string|null, text: string, lang: Target|Lang, cached: boolean, reason: null|"budget"|"quota"|"disabled"|"error"|"not_cached"}`
   - Refs: `c:<conceptId>:<lang>` (the lemma; for nouns, article + lemma is spoken), `x:<exampleId>:<lang>`, `n:<scenarioId>:<nodeId>:<lang>`, `k:<scenarioId>:<keyPhraseIdx>:<lang>`, `f:<falseFriendId>:trap|correct`. The server resolves the text itself, so arbitrary text is never synthesized.
   - `url` points at `/media/audio/<aa>/<bb>/<hash>.mp3`, served by nginx from the shared volume (and by FastAPI StaticFiles in dev).
-  - With `generate=false`, the server only returns cached audio and never spends budget. The frontend falls back to `speechSynthesis` with the right BCP-47 code (`es-ES`, `ca-ES`, `it-IT`, `fr-FR`, `en-GB`, `ar-SA`) whenever `url` is null.
+  - With `generate=false`, the server only returns cached audio and never spends budget. The frontend always requests with `generate=true` and shows an error toast for any non-null `reason`; there is no browser-voice fallback.
 - Voices and models: es `UOIqAnmS11Reiei1Ytkc` (female) / `t9LRTh3y1ioN00e9wsNh` (male); ca `22wGiua3VrViwSfoX1vU` / `Qf6wJh7xW5d5QXlxHMqf`; it `gfKKsLN1k0oYYN9n2dXX` / `W71zT1VwIFFx3mMGH2uZ`. Model `eleven_flash_v2_5` for es/it, `eleven_v4_turbo` for ca. Always send `language_code`. Output `mp3_44100_64`. Scenario nodes use the voice that matches `npc_voice`; narrator nodes use the other gender.
 - Budget: `TTS_MONTHLY_CHAR_BUDGET` (env, default 15000). Characters are counted per calendar month in the `tts_usage` table. When the budget is exceeded, the server returns `url:null, reason:"budget"`.
-- Only `es`, `ca` and `it` are sent to ElevenLabs. Known languages always use the browser voice (`url:null, reason:"disabled"`).
+- Only `es`, `ca` and `it` are sent to ElevenLabs. Known languages (en, fr, ar) have no audio (`url:null, reason:"disabled"`). `reason:"quota"` means ElevenLabs rejected the request (HTTP 401/402/403/429: key invalid or credits exhausted); characters are refunded on any failure.
 
 ### Settings and flags
 - `GET /settings` returns `Settings`. `PUT /settings` takes a partial `Settings` and returns `Settings`.
-- `POST /flags` `{targetType:"concept"|"example"|"scenario"|"false_friend"|"rule", targetId:string, message:string}` returns `{id:number}`.
+- `POST /flags` `{targetType:"concept"|"example"|"scenario"|"false_friend"|"rule"|"general", targetId:string, message:string}` returns `{id:number}`.
 
 
 ## v1.1 changes
 
-All changes are backward compatible unless marked **(changed)**. Field names are camelCase on the wire. Critique ids (P0-n / P1-n / bug #n) refer to `docs/DESIGN_CRITIQUE.md`.
+All changes are backward compatible unless marked **(changed)**. Field names are camelCase on the wire. Labels such as P0-n / bug #n are historical review ids, kept only for cross-reference.
 
 ### Today / stats (P0-1, P0-2, bug 1)
 `GET /srs/stats?lang=` gains an optional `lang` (default: `focusLang`) used for the "available" numbers below. Existing fields are unchanged; `newToday` still means "new cards first reviewed today" (what was *done*).

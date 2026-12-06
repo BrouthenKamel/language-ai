@@ -11,7 +11,7 @@ async function onlyKind(request: APIRequestContext, keep: "recognize" | "produce
   const r = await request.post(`${API}/srs/cards`, { data: { conceptIds: ["food.oil"], lang: "es" } });
   expect(r.ok()).toBeTruthy();
   const initial = await queue(request);
-  // card staging (DESIGN_CRITIQUE P0-3): produce/listen cards are not available immediately
+  // card staging: produce/listen cards are not available immediately
   test.fixme(!initial.some((i) => i.kind === keep), `no '${keep}' card is available right after learning (card staging)`);
   for (const it of initial) {
     if (it.kind === keep) continue;
@@ -38,7 +38,7 @@ test("Triage: 3 learn + 2 known → Study queue has cards", async ({ page, reque
   await expect(page.getByText("25 left")).toBeVisible();
 
   const q = await queue(request);
-  // card staging (DESIGN_CRITIQUE P0-3) may reduce this to the recognize cards only: 3 ≤ n ≤ 9
+  // card staging may reduce this to the recognize cards only: 3 ≤ n ≤ 9
   expect(q.length).toBeGreaterThanOrEqual(3);
   expect(q.length).toBeLessThanOrEqual(9);
   await page.goto("/study");

@@ -3,7 +3,7 @@ import { expect, test, API } from "./fixtures";
 import fs from "node:fs";
 
 /**
- * a11y pass: serious/critical axe violations. Known issues are listed in docs/QA_REPORT.md;
+ * a11y pass: serious/critical axe violations. Set A11Y_STRICT=1 to fail on them;
  * set A11Y_STRICT=1 to make them fail the run. Results are written to test-results/a11y.json.
  */
 const pages = [

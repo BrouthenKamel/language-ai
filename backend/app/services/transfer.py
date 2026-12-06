@@ -1,4 +1,4 @@
-"""Transfer score (see docs/API_CONTRACT.md, "Transfer score").
+"""Transfer score (see docs/engineering/API_CONTRACT.md, "Transfer score").
 
 Pure functions over plain dataclasses so the maths is unit-testable without a database.
 """

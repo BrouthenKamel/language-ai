@@ -2,7 +2,7 @@
 
 A guided tour of Pont for new users and for anyone evaluating the product. Every screenshot below is generated from the app's mock data by `cd frontend && pnpm walkthrough`, so this page can be refreshed whenever the UI changes.
 
-[![Watch the 1-minute tour](../frontend/public/onboarding/tour-poster.jpg)](../frontend/public/onboarding/tour.mp4)
+[![Watch the 1-minute tour](../../frontend/public/onboarding/tour-poster.jpg)](../../frontend/public/onboarding/tour.mp4)
 
 *Click the poster to play the 1-minute tour (mp4, no sound). Inside the app it also lives on the first-run Today screen and under Settings, "Watch the 1-minute tour".*
 
@@ -141,4 +141,4 @@ pnpm walkthrough                 # screenshots and the tour video
 pnpm walkthrough -- --only=shots # or --only=video
 ```
 
-The script starts a mock dev server on a free port (or reuses the one in `WALKTHROUGH_URL`), drives it with Playwright, and writes `docs/walkthrough/*.png` and `frontend/public/onboarding/tour.{mp4,webm}` plus `tour-poster.jpg`. The first-run Welcome state comes from a mock-only flag (`localStorage["pont-mock-firstrun"]="1"`). Audio is never requested from ElevenLabs.
+The script starts a mock dev server on a free port (or reuses the one in `WALKTHROUGH_URL`), drives it with Playwright, and writes `docs/product/walkthrough/*.png` and `frontend/public/onboarding/tour.{mp4,webm}` plus `tour-poster.jpg`. The first-run Welcome state comes from a mock-only flag (`localStorage["pont-mock-firstrun"]="1"`). Audio is never requested from ElevenLabs.

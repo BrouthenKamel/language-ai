@@ -1,4 +1,4 @@
-"""v1.1 backend changes (docs/API_CONTRACT.md, "v1.1 changes")."""
+"""v1.1 backend changes (docs/engineering/API_CONTRACT.md, "v1.1 changes")."""
 
 from __future__ import annotations
 

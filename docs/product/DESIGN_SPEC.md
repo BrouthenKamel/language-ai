@@ -1,7 +1,7 @@
 # Pont: Design Spec v1
 
 Owner: product design. Implementers: frontend engineers. Status: **frozen for M1–M3**. Change it only through a PR to this file.
-Read alongside: `docs/API_CONTRACT.md` (data), `docs/examples/*.json` (real content).
+Read alongside: `docs/engineering/API_CONTRACT.md` (data), `docs/content/examples/*.json` (real content).
 Target: a 390px mobile PWA first, then desktop at ≥1024px. Light and warm-dark themes. WCAG AA throughout.
 
 The feel in one line: **a beautiful dictionary that thinks like Linear.** Warm paper, serif words, quiet chrome, very fast, and keyboard-first on desktop. It never shouts, never shows a mascot, and never puts a streak guilt-trip on screen.
@@ -14,7 +14,7 @@ The feel in one line: **a beautiful dictionary that thinks like Linear.** Warm p
 2. **Siblings, not strangers.** ES, CA and IT appear together as three surface forms of one Romance core, in a fixed visual order set by the phase (Spain: es·ca·it; Italy: it·es·ca). Where they agree, the forms stay calm. Where they diverge, the differing letters are marked. A false friend is the only thing allowed to look loud.
 3. **Calm density.** Dense like a good dictionary, never cramped. One serif display word per view. Everything else is small, sans and muted until it is needed. Use colour only for meaning (language, transfer label, verdict), never for decoration.
 4. **Never punish, always repair.** No red X screens, no lives, no "wrong!" sound. A wrong answer becomes a diagnosis ("that's the Italian form"), and a wrong scenario choice becomes a repair turn. The copy explains. It doesn't scold.
-5. **Instant or honest.** Interactions respond in under 100ms. Anything slower shows a skeleton with the final geometry, so nothing shifts on load. Audio always plays: if premium audio is missing, the browser voice speaks and the UI says so quietly.
+5. **Instant or honest.** Interactions respond in under 100ms. Anything slower shows a skeleton with the final geometry, so nothing shifts on load. Audio is always an ElevenLabs native voice. There is no device-voice fallback: if a clip can't be produced the UI says why (budget, credits or error) in a toast.
 6. **Hands-free on mobile, keys-first on desktop.** Mobile is used standing up in a bar or at the questura: thumb-reach targets, 44px minimum, primary actions in the bottom 40% of the screen. Desktop: every action has a key, and `?` shows them all.
 7. **Adults, not players.** No XP, gems, confetti or mascots. Progress is shown as real linguistic facts ("you read 61% of Spanish already"). Delight comes from insight, not reward animation.
 
@@ -38,7 +38,7 @@ The feel in one line: **a beautiful dictionary that thinks like Linear.** Warm p
 - Triage done: "Inbox zero. Your French has done a lot of the work."
 - Empty search: "Nothing for "{q}" in six languages. Check the spelling, or try the French."
 - Offline: "Offline. Cached audio and your queue still work."
-- Audio budget hit: "Premium voice budget used for {month}. Using your device voice until the 1st."
+- Audio budget hit: "Monthly audio budget used for {month}. Audio is unavailable until the 1st."
 - Generic error: "Something broke on our side. Your progress is safe." + [Retry]
 - 404 concept: "This word wandered off. Back to {theme}."
 - Scenario wrong choice header: "Hmm. Let's see how they react."
@@ -221,7 +221,7 @@ Haptics: on mobile, `navigator.vibrate(8)` on rating, triage verdict and choice 
 └──────────────────────────────────┘
 ```
 - Tab bar: `--surface` at 92% opacity with `backdrop-filter: blur(12px)` and a 1px top border. Icons are 22px Lucide at stroke 1.75; labels are 11px/14px Inter 500. Active tab: icon and label in `--ink`, with a 2px×16px `--accent` bar above the icon. Inactive tabs use `--muted`.
-- Tabs: **Today** (`sun`), **Explore** (`library`), **Study** (`layers`, with a due-count badge: a 16px saffron-tint pill with saffron-text number, hidden when 0), **Scenarios** (`messages-square`), **More** (`ellipsis`). More opens a page listing Transfer Lab, Drills, Progress, Settings and Report issue.
+- Tabs: **Today** (`sun`), **Explore** (`library`), **Study** (`layers`, with a due-count badge: a 16px saffron-tint pill with saffron-text number, hidden when 0), **Scenarios** (`messages-square`), **More** (`ellipsis`). More opens a page listing Patterns (formerly Transfer Lab), Parallel, Practice (formerly Drills), Progress, Settings and Report issue.
 - During study sessions, triage and the scenario player, the **tab bar hides** (full-focus mode) and the header shows a close ✕ plus a thin progress bar.
 
 ### 4.3 Desktop shell (≥1024)
@@ -277,7 +277,6 @@ Every interactive component has: rest, hover (desktop only), pressed, focus-visi
 - `idle`: `volume-2` icon in `--ink-2`, `--surface-2` background.
 - `loading` (fetching `/audio`, or generating >300ms): 2px `--accent` arc spinning around the ring. The icon stays.
 - `playing`: background `--accent-tint`, a 3-bar equaliser in `--accent-text`. Click to stop.
-- `fallback-voice`: same as playing, plus a 6px `--saffron` dot at the top-right and a tooltip/aria "Device voice (premium audio not cached)". After the first fallback in a session, show a toast once: "Using your device voice for Catalan."
 - `error`: `volume-x` in `--muted`. Tooltip: "Audio unavailable".
 
 Long-press (mobile) or `Shift+click` plays at 0.75×. A 0.75× indicator shows as a 10px "¾" glyph under the button. Keyboard: `Space` plays the focused or primary audio, `Shift+Space` plays slow.
@@ -320,7 +319,7 @@ Emoji 20px, then the focus-target word in `word` style, siblings in `small` `--i
 
 **Skeleton.** `--surface-2` blocks with exact final geometry and the same radii. Shimmer: a linear-gradient sweep, 1.4s infinite (off under reduced motion). Show only after 150ms (prevents flashes).
 
-**CommandPalette (⌘K / Ctrl K, or `/`).** Centred modal, 640px wide, top 15vh, `--e-2`, `--r-xl`. On mobile it is a full-screen sheet opened from the header search icon. Input: 52px tall, 18px text, placeholder "Search 6 languages, or type a command…". Results are grouped: Words (ConceptRow compact, with the matched form and its LangDot, so "huile" shows a FR dot and lands on food.oil), Themes, Scenarios, Rules, Commands ("Start review", "Switch to Italy phase", "Toggle dark mode", "Triage Free Words"). ↑/↓ move, Enter opens, ⌘Enter opens in the background, Esc closes. Debounce 120ms. Arabic input is right-aligned automatically when the first strong character is RTL (`dir="auto"`).
+**CommandPalette (⌘K / Ctrl K, or `/`).** Centred modal, 640px wide, top 15vh, `--e-2`, `--r-xl`. On mobile it is a full-screen sheet opened from the header search icon. Input: 52px tall, 18px text, placeholder "Search 6 languages, or type a command…". Results are grouped: Words (ConceptRow compact, with the matched form and its LangDot, so "huile" shows a FR dot and lands on food.oil), Themes, Scenarios, Rules, Commands ("Start review", "Switch to Italy phase", "Toggle dark mode", "Word check"). ↑/↓ move, Enter opens, ⌘Enter opens in the background, Esc closes. Debounce 120ms. Arabic input is right-aligned automatically when the first strong character is RTL (`dir="auto"`).
 
 **ShortcutSheet (`?`).** Dialog with a two-column table of KeyHint and description, grouped Global / Lists / Concept / Study / Scenario.
 
@@ -369,7 +368,7 @@ MOBILE                                 DESKTOP (720 column)
 - Review card: primary CTA, full width, 52px. The minutes estimate is cards × 15s, rounded. The forecast mini-bars are 7 bars, 24px tall, `--surface-3`, with today in `--accent`.
 - Readable tile: a 40px ProgressRing in `--olive` with `freeWordsPct` for the focus target. Tap opens Progress.
 - Rule of the day: deterministic, hash(date) over the rules list.
-- Empty (0 due, 0 new): the review card turns into an EmptyState line (§2), and "Triage Free Words" becomes the primary button.
+- Empty (0 due, 0 new): the review card turns into an EmptyState line (§2), and "Word check" becomes the primary button.
 - First run (nothing studied, nothing triaged): show only the **Signature moment A** card (§7) with "Start with Free Words" as primary and "Browse the 72-hour pack" as secondary.
 - Keys: `Enter` start review, `t` triage, `r` rule of the day.
 
@@ -389,13 +388,13 @@ Mobile: a 2-column grid (gap 12px). Desktop: auto-fill. Keyboard: arrow keys mov
 
 ### 6.3 Theme page
 Header: overline "THEME", h1 (EN title), then the title in all three targets on one line, each in its lang colour, small, separated by " · ". Below that, a sticky filter bar (48px, `--paper` at 92% with blur): subtheme chips (scrollable) plus a label filter (Free / Bridge / New / Trap chips) plus the language Segmented control on desktop.
-Body: sections per subtheme, each with an h2 and count, then ConceptRows. Section header action: "Triage these" (ghost) when untriaged items exist.
+Body: sections per subtheme, each with an h2 and count, then ConceptRows. Section header action: "Check these words" (ghost) when untriaged items exist.
 Desktop adds a right rail (280px, sticky): per-language ProgressRings (40px) and the label distribution as a 100% stacked bar (free olive / bridge sea / new surface-3 / trap danger) with counts.
 Keys: `f` focus filter, `1/2/3` switch language, `j/k`, `Enter`, `x` select a row (bulk "Add to study").
 Empty filter: "No traps in Food. Rare, enjoy it."
 
 ### 6.4 Pack page
-Same as Theme, without subtheme sections. Header adds context chip ("Madrid" / "Barcelona" / "Italy") and two CTAs: primary "Study this pack" (POST `/srs/cards` for all, then start a session filtered to them) and secondary "Triage first". Each row shows an AudioButton (pack audio is pre-generated) at the left of the gloss. A sticky bottom bar on mobile carries the primary CTA.
+Same as Theme, without subtheme sections. Header adds context chip ("Madrid" / "Barcelona" / "Italy") and two CTAs: primary "Study this pack" (POST `/srs/cards` for all, then start a session filtered to them) and secondary "Word check first". Each row shows an AudioButton (pack audio is pre-generated) at the left of the gloss. A sticky bottom bar on mobile carries the primary CTA.
 
 ### 6.5 Concept page (the hero)
 
@@ -537,7 +536,7 @@ after reveal (cross-fade + height, 320ms):
 ```
 The typed word is never struck through: it is a correct Italian word and we say so. The two rows animate in sequence (the second 120ms after the first). Rating defaults to Again (1). The review is posted with `interferenceLang`. Desktop keys: `Enter` accepts the suggested rating and continues; `1–4` override.
 
-**Listen:** a large 96px AudioButton in the centre that autoplays (cached or the device voice). `r` replays and `s` plays slow. "Show" reveals the word, IPA, meaning and bridge, then the rating bar.
+**Listen:** a large 96px AudioButton in the centre that autoplays (cached or generated by ElevenLabs). `r` replays and `s` plays slow. "Show" reveals the word, IPA, meaning and bridge, then the rating bar.
 
 **Session summary:**
 ```
@@ -554,9 +553,9 @@ The typed word is never struck through: it is a correct Italian word and we say 
 │ [ Done ]   [ 10 more ]       │
 └──────────────────────────────┘
 ```
-Empty queue on entry: EmptyState "Nothing due. Go outside and use it." plus "Triage Free Words".
+Empty queue on entry: EmptyState "Nothing due. Go outside and use it." plus "Word check".
 
-### 6.7 Triage: "Free Words"
+### 6.7 Word check (formerly Triage: "Free Words")
 Purpose: clear easy words fast. Source: `/triage/next`. Full focus mode.
 ```
 ┌──────────────────────────────┐
@@ -620,8 +619,8 @@ Purpose: clear easy words fast. Source: `/triage/next`. Full focus mode.
 - Narrator nodes: centred, italic Inter 14px `--muted`, no bubble, with thin rules on both sides.
 - **Ending screen:** outcome headline (success: "Done. You got your café con leche." / partial: "You got there, with a detour." / fail: "That one got away. Try a different line?"). A score as a 120px ProgressRing (olive ≥80, saffron 50–79, muted <50, never red). The path recap as a row of dots coloured by quality, each tappable to see the line. **Key phrases** list with AudioButtons and a "Add all to study" button. Culture note. CTAs: "Replay" (secondary), "Next scenario" (primary).
 
-### 6.9 Drills hub and drills
-**Hub:** h1 "Drills", then 4 cards in a list (mobile) or 2×2 grid (desktop). Each card: icon, title, one-line pitch, the language Segmented control and "10 items · ~3 min".
+### 6.9 Practice hub and drills
+**Hub:** h1 "Practice", then 4 cards in a list (mobile) or 2×2 grid (desktop). Each card: icon, title, one-line pitch, the language Segmented control and "10 items · ~3 min".
 - Decoder: "Read words you've never seen."
 - Minefield: "Spot the false friend before it spots you."
 - Spot the language: "ES, CA or IT? By ear."
@@ -635,7 +634,7 @@ All drills share a shell: full focus, progress bar, an item card, an answer area
 
 **Spot the language:** a 96px AudioButton autoplays. Three big language buttons (ES / CA / IT, LangDot + code + name, 64px tall). Keys 1/2/3. After the answer: the text appears, with the `tell` as a sea-tint line ("`·l` and `ny` → Catalan") and the giveaway letters highlighted in the language colour.
 
-### 6.10 Transfer Lab
+### 6.10 Patterns (formerly Transfer Lab)
 Hub with 4 sections (cards on mobile; a tabs row on desktop): Sound rules · False friends · Al-Andalus · Divergences.
 
 - **Rules index:** a list grouped by `category`. Row: the rule in mono (`fr -té → es -dad`), title, reliability as a 5-dot meter (olive), coverage "explains 34 words". Search filter at the top.
@@ -653,7 +652,7 @@ Hub with 4 sections (cards on mobile; a tabs row on desktop): Sound rules · Fal
 │ │ of Spanish you can already   │ │
 │ │ read. 412 known · 230 learning│ │
 │ └──────────────────────────────┘ │
-│ [StatTile streak][retention][due]│  3 tiles (2+1 on mobile)
+│ [StatTile reviews this week][retention][due]│  3 tiles (2+1 on mobile)
 │ ACTIVITY  heatmap 18×7           │
 │ NEXT 14 DAYS  forecast bars      │
 │ SIBLING MIX-UPS                  │
@@ -670,7 +669,7 @@ Grouped list (iOS-like rows, 52px, `--surface` card groups with `--r-lg`):
 - **Phase focus:** a large Segmented control "Spain · Italy", with the live order preview "ES · CA · it" beneath. The change animates the sidebar/phase chips.
 - Focus language, visible targets (3 toggles; at least one required), known order (draggable list FR/EN/AR with grips; keyboard: Alt+↑/↓).
 - Register default (Formal / Informal), daily new limit (stepper 5–50, step 5), theme (System/Light/Dark).
-- Audio: autoplay, premium audio for sentences, **TTS budget meter**: a 6px bar (`--sea` fill on `--surface-3`; turns `--warn` at ≥80% and `--danger` at 100%) with "8,420 / 15,000 characters this month · resets 1 Jan". Copy beneath: "Autoplay only uses cached audio. It never spends budget."
+- Audio: autoplay, **TTS budget meter**: a 6px bar (`--sea` fill on `--surface-3`; turns `--warn` at ≥80% and `--danger` at 100%) with "8,420 / 15,000 characters this month · resets 1 Jan". Copy beneath: "Autoplay only uses cached audio. It never spends budget."
 - Display: show IPA, show Arabic vowels (with a live preview: زَيْت vs زيت).
 - About: content counts, version, Report issue.
 Changes save on change (PUT, optimistic) and show a toast "Saved" only on error recovery. Silent success.
@@ -724,7 +723,7 @@ Run on 390×844 and 1440×900, in both light and dark, before every milestone sc
 - [ ] Dark mode: no pure black or white. Shadows are swapped for surface steps. Tints come from the dark set. Images and emoji are not inverted.
 - [ ] DiffWord: the reference form is never highlighted. Divergent pairs (ratio > 0.6) show the chip, not letter noise.
 - [ ] No red on wrong answers in Study or Scenarios (only Again-button text and trap/false-friend elements use `--danger`).
-- [ ] AudioButton shows the saffron fallback dot when the device voice is used. The equaliser stops when audio ends or on navigation.
+- [ ] The AudioButton equaliser stops when audio ends or on navigation, and a failed clip shows an error toast.
 - [ ] Every list has an empty state with copy from §2 (or in that voice). Every fetch has an error state with Retry.
 - [ ] Keyboard pass: complete a study session, a triage batch and a scenario with keys only. `?` lists every binding that works.
 - [ ] Reduced motion pass: toggle the OS setting, then confirm no transforms, count-ups or loops remain.

@@ -60,7 +60,7 @@ def build(root: Path) -> Path:
             json.dumps({"schema_version": 1, "theme": theme, "concepts": concepts}), "utf-8"
         )
 
-    golden = json.loads((REPO / "docs/examples/concept_example.json").read_text())
+    golden = json.loads((REPO / "docs/content/examples/concept_example.json").read_text())
     write("food", "golden", golden["concepts"])
     write("food", "extra", [
         concept("food.bread", food_sub, en="bread", fr="pain", es="pan", ca="pa", it="pane",
@@ -126,5 +126,5 @@ def build(root: Path) -> Path:
 
     sc_dir = root / "scenarios"
     sc_dir.mkdir(exist_ok=True)
-    shutil.copy(REPO / "docs/examples/scenario_example.json", sc_dir / "es_cafe_morning.json")
+    shutil.copy(REPO / "docs/content/examples/scenario_example.json", sc_dir / "es_cafe_morning.json")
     return root
