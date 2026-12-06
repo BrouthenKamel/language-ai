@@ -198,7 +198,8 @@ export const handlers = [
       text = getDetail(cid ?? "")?.examples[Number(ix)]?.text[lg] ?? text;
     }
     if (!(["es", "ca", "it"] as string[]).includes(lg)) lg = (l as Lang) ?? "es";
-    return j({ url: null, text, lang: lg, cached: false, reason: ["es", "ca", "it"].includes(lg) ? "not_cached" : "disabled" });
+    // mock mode has no ElevenLabs: serve a 0.1 s silent clip so the player path is exercised offline
+    return j({ url: SILENT_WAV, text, lang: lg, cached: true, reason: null });
   }),
   http.get(`${B}/settings`, () => j(state.settings)),
   http.put(`${B}/settings`, async ({ request }) => {
@@ -208,3 +209,5 @@ export const handlers = [
   http.post(`${B}/flags`, () => j({ id: 1 })),
 ];
 void summarize;
+const SILENT_WAV =
+  "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";

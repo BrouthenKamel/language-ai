@@ -64,9 +64,12 @@ class FakeProvider:
     def __init__(self) -> None:
         self.calls: list[tuple[str, str, str, str]] = []
         self.fail = False
+        self.exc: Exception | None = None
 
     async def synthesize(self, text: str, lang: str, voice_id: str, model_id: str) -> bytes:
         self.calls.append((text, lang, voice_id, model_id))
+        if self.exc:
+            raise self.exc
         if self.fail:
             raise RuntimeError("boom")
         return b"ID3fake-mp3"

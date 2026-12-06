@@ -161,10 +161,14 @@ class TtsService:
                     data = await self.provider.synthesize(spec.text, spec.lang, voice, model)
                     if not data:
                         raise RuntimeError("empty audio")
-                except Exception:
+                except Exception as exc:
                     log.exception("tts synthesis failed for %s", spec.ref)
                     await self._refund(session, chars)
-                    return out(None, False, "error")
+                    # 401/402/403/429 from ElevenLabs = bad key, exhausted credits or rate limit
+                    status = (
+                        exc.response.status_code if isinstance(exc, httpx.HTTPStatusError) else 0
+                    )
+                    return out(None, False, "quota" if status in (401, 402, 403, 429) else "error")
                 path.parent.mkdir(parents=True, exist_ok=True)
                 tmp = path.with_suffix(f".{os.getpid()}.tmp")
                 tmp.write_bytes(data)

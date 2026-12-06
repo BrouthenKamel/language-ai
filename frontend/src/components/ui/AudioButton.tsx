@@ -12,13 +12,11 @@ export function AudioButton({
   const playing = a.playing === audioRef;
   const loading = a.loading === audioRef;
   const px = SIZE[size];
-  const fb = playing && a.fallback === audioRef;
   return (
     <button
       type="button"
       aria-label={`Play ${label}`}
       aria-pressed={playing}
-      title={fb ? "Device voice (premium audio not cached)" : undefined}
       onClick={(e) => {
         e.stopPropagation();
         if (playing) return a.stop();
@@ -48,7 +46,6 @@ export function AudioButton({
       ) : (
         <Volume2 size={px >= 56 ? 24 : px >= 40 ? 18 : 16} />
       )}
-      {fb && <span className="absolute top-0 right-0 size-1.5 rounded-full bg-saffron" />}
     </button>
   );
 }

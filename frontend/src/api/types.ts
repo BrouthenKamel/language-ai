@@ -409,7 +409,7 @@ export interface AudioResult {
   text: string;
   lang: Lang;
   cached: boolean;
-  reason: null | "budget" | "disabled" | "error" | "not_cached";
+  reason: null | "budget" | "quota" | "disabled" | "error" | "not_cached";
 }
 
 export interface FlagBody {

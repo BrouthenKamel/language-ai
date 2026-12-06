@@ -93,14 +93,13 @@ export default function Settings() {
         <Row label="Theme"><Segmented label="Theme" value={s.theme} onChange={(v) => update({ theme: v })} options={[{ value: "system", label: "System" }, { value: "light", label: "Light" }, { value: "dark", label: "Dark" }]} /></Row>
       </Group>
       <Group title="Audio">
-        <Row label="Autoplay" hint="Words play in the native voice (small budget use). Sentences autoplay only with premium audio. Never a wrong-accent device voice."><Toggle on={s.autoplayAudio} onChange={(v) => update({ autoplayAudio: v })} label="Autoplay" /></Row>
-        <Row label="Premium audio for sentences" hint="Otherwise sentences use your device voice"><Toggle on={s.premiumAudioForSentences} onChange={(v) => update({ premiumAudioForSentences: v })} label="Premium audio for sentences" /></Row>
+        <Row label="Autoplay" hint="Plays each new word or line in the native ElevenLabs voice. Clips are cached, so only the first play uses credits."><Toggle on={s.autoplayAudio} onChange={(v) => update({ autoplayAudio: v })} label="Autoplay" /></Row>
         <div className="px-4 py-3">
           <div className="mb-2 flex items-baseline justify-between"><span className="font-medium">Premium voice budget</span><span className="tnum text-sm text-muted">{tts ? `${tts.usedThisMonth.toLocaleString("en")} / ${tts.monthlyBudget.toLocaleString("en")} characters` : "…"}</span></div>
           <div className="h-1.5 rounded-full bg-surface-3" role="progressbar" aria-valuenow={Math.round(pct)} aria-valuemin={0} aria-valuemax={100} aria-label="Premium voice budget used">
             <div className="h-full rounded-full transition-all duration-[600ms]" style={{ width: `${pct}%`, background: pct >= 100 ? "var(--danger)" : pct >= 80 ? "var(--warn)" : "var(--sea)" }} />
           </div>
-          <p className="mt-2 text-sm text-muted">This month, resets on the 1st. {tts?.provider === "none" && "Premium voice is off; your device voice is used."}</p>
+          <p className="mt-2 text-sm text-muted">This month, resets on the 1st. {tts?.provider === "none" && "ElevenLabs isn't configured on the server, so audio is unavailable."}</p>
         </div>
       </Group>
       <Group title="Display">
