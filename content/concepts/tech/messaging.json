@@ -10,35 +10,82 @@
       "freq": 5,
       "emoji": "💬",
       "gloss_en": "message (text)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "In Spain a text or WhatsApp is 'un mensaje'. In Barcelona use 'missatge', never 'mensaje'. In Italy, 'messaggio' for a text, and people also say 'un WhatsApp'.",
       "forms": {
-        "en": {"lemma": "message"},
-        "fr": {"lemma": "message", "gender": "m", "article": "le", "plural": "messages"},
-        "ar": {"lemma": "رسالة", "vocalized": "رِسَالَة", "gender": "f"},
-        "es": {"lemma": "mensaje", "gender": "m", "article": "el", "plural": "mensajes", "ipa": "menˈsaxe"},
-        "ca": {"lemma": "missatge", "gender": "m", "article": "el", "plural": "missatges", "ipa": "miˈzadʒə"},
-        "it": {"lemma": "messaggio", "gender": "m", "article": "il", "plural": "messaggi", "ipa": "mesˈsadʒːo"}
+        "en": {
+          "lemma": "message"
+        },
+        "fr": {
+          "lemma": "message",
+          "gender": "m",
+          "article": "le",
+          "plural": "messages"
+        },
+        "ar": {
+          "lemma": "رسالة",
+          "vocalized": "رِسَالَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "mensaje",
+          "gender": "m",
+          "article": "el",
+          "plural": "mensajes",
+          "ipa": "menˈsaxe"
+        },
+        "ca": {
+          "lemma": "missatge",
+          "gender": "m",
+          "article": "el",
+          "plural": "missatges",
+          "ipa": "miˈzadʒə"
+        },
+        "it": {
+          "lemma": "messaggio",
+          "gender": "m",
+          "article": "il",
+          "plural": "messaggi",
+          "ipa": "mesˈsadʒːo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "mensaje ~ missatge: both come from the same Old French word 'message', but the forms differ. Don't mix them."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "mensaje ~ messaggio."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "mensaje ~ missatge: both come from the same Old French word 'message', but the forms differ. Don't mix them."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "mensaje ~ messaggio."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Send me a message when you get home.",
-          "fr": "Envoie-moi un message quand tu rentres.",
-          "ar": "أرسل لي رسالة عندما تصل إلى البيت.",
-          "es": "Mándame un [mensaje] cuando llegues.",
-          "ca": "Envia'm un [missatge] quan arribis.",
-          "it": "Mandami un [messaggio] quando arrivi."}},
-        {"register": "neutral", "text": {
-          "en": "I got your message, I'll call you later.",
-          "fr": "J'ai reçu ton message, je t'appelle plus tard.",
-          "ar": "وصلتني رسالتك، سأتصل بك لاحقًا.",
-          "es": "He recibido tu [mensaje], te llamo luego.",
-          "ca": "He rebut el teu [missatge], et truco després.",
-          "it": "Ho ricevuto il tuo [messaggio], ti chiamo dopo."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Send me a message when you get home.",
+            "fr": "Envoie-moi un message quand tu rentres.",
+            "ar": "أرسل لي رسالة عندما تصل إلى البيت.",
+            "es": "Mándame un [mensaje] cuando llegues.",
+            "ca": "Envia'm un [missatge] quan arribis.",
+            "it": "Mandami un [messaggio] quando arrivi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I got your message, I'll call you later.",
+            "fr": "J'ai reçu ton message, je t'appelle plus tard.",
+            "ar": "وصلتني رسالتك، سأتصل بك لاحقًا.",
+            "es": "He recibido tu [mensaje], te llamo luego.",
+            "ca": "He rebut el teu [missatge], et truco després.",
+            "it": "Ho ricevuto il tuo [messaggio], ti chiamo dopo."
+          }
+        }
       ]
     },
     {
@@ -51,75 +98,88 @@
       "gloss_en": "voice note (a recorded voice message)",
       "note": "On WhatsApp, Spaniards say 'mandar un audio' and Italians 'mandare un vocale'. Hold the microphone button to record one. Don't use 'audio' for a voice note in Italy.",
       "forms": {
-        "en": {"lemma": "voice note"},
-        "fr": {"lemma": "message vocal", "gender": "m", "article": "le", "plural": "messages vocaux"},
-        "ar": {"lemma": "رسالة صوتية", "vocalized": "رِسَالَة صَوْتِيَّة", "gender": "f"},
-        "es": {"lemma": "audio", "gender": "m", "article": "el", "plural": "audios", "ipa": "ˈauðjo", "alt": ["nota de voz"]},
-        "ca": {"lemma": "àudio", "gender": "m", "article": "l'", "plural": "àudios", "ipa": "ˈawðiu", "alt": ["missatge de veu"]},
-        "it": {"lemma": "vocale", "gender": "m", "article": "il", "plural": "vocali", "ipa": "ˈvɔːkale", "alt": ["messaggio vocale"]}
+        "en": {
+          "lemma": "voice note"
+        },
+        "fr": {
+          "lemma": "message vocal",
+          "gender": "m",
+          "article": "le",
+          "plural": "messages vocaux"
+        },
+        "ar": {
+          "lemma": "رسالة صوتية",
+          "vocalized": "رِسَالَة صَوْتِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "audio",
+          "gender": "m",
+          "article": "el",
+          "plural": "audios",
+          "ipa": "ˈauðjo",
+          "alt": [
+            "nota de voz"
+          ]
+        },
+        "ca": {
+          "lemma": "àudio",
+          "gender": "m",
+          "article": "l'",
+          "plural": "àudios",
+          "ipa": "ˈawðiu",
+          "alt": [
+            "missatge de veu"
+          ]
+        },
+        "it": {
+          "lemma": "vocale",
+          "gender": "m",
+          "article": "il",
+          "plural": "vocali",
+          "ipa": "ˈvɔːkale",
+          "alt": [
+            "messaggio vocale"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'audio' is a voice note; Italians say 'vocale'. In Italy 'audio' means any sound file."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "audio ~ àudio."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'audio' is a voice note; Italians say 'vocale'. In Italy 'audio' means any sound file."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "audio ~ àudio."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Sorry, I'll send you a voice note, I can't type now.",
-          "fr": "Désolé, je t'envoie un message vocal, je ne peux pas écrire.",
-          "ar": "معذرة، سأرسل لك رسالة صوتية، لا أستطيع الكتابة الآن.",
-          "es": "Te mando un [audio], que ahora no puedo escribir.",
-          "ca": "T'envio un [àudio], que ara no puc escriure.",
-          "it": "Ti mando un [vocale], adesso non posso scrivere."}},
-        {"register": "neutral", "text": {
-          "en": "Did you listen to my voice note?",
-          "fr": "Tu as écouté mon message vocal ?",
-          "ar": "هل استمعت إلى رسالتي الصوتية؟",
-          "es": "¿Has escuchado mi [audio]?",
-          "ca": "Has escoltat el meu [àudio]?",
-          "it": "Hai ascoltato il mio [vocale]?"}}
-      ]
-    },
-    {
-      "id": "tech.call_verb",
-      "subtheme": "messaging",
-      "pos": "verb",
-      "cefr": "A1",
-      "freq": 5,
-      "emoji": "📞",
-      "gloss_en": "to call (on the phone)",
-      "packs": ["first_72h"],
-      "note": "Divergent verbs: Spanish 'llamar' (also 'call' someone by name, 'me llamo'), Catalan 'trucar' for phoning (never 'llamar'; 'cridar' means shout), Italian 'chiamare' (also to name), French 'appeler'.",
-      "forms": {
-        "en": {"lemma": "call"},
-        "fr": {"lemma": "appeler"},
-        "ar": {"lemma": "اتصل", "vocalized": "اِتَّصَلَ"},
-        "es": {"lemma": "llamar", "ipa": "ʎaˈmaɾ"},
-        "ca": {"lemma": "trucar", "ipa": "truˈka"},
-        "it": {"lemma": "chiamare", "ipa": "kjaˈmaːre"}
-      },
-      "etymology": [
-        {"langs": ["es", "it"], "source_lang": "la", "form": "clamare", "gloss": "to shout, call out", "confidence": "high"}
-      ],
-      "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "llamar vs trucar. Catalan speakers say 'truca'm' for 'call me'; the Spanish 'llámame' is a trap."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "llamar ~ chiamare, both from Latin clamare."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "llamar vs appeler: no shared root. French 'appeler' also means to name someone."}
-      ],
-      "examples": [
-        {"register": "informal", "text": {
-          "en": "I'll call you when I'm downstairs.",
-          "fr": "Je t'appelle quand je suis en bas.",
-          "ar": "سأتصل بك عندما أكون في الأسفل.",
-          "es": "Te [llamo] cuando esté abajo.",
-          "ca": "Et [trucaré] quan sigui a baix.",
-          "it": "Ti [chiamo] quando sono giù."}},
-        {"register": "formal", "text": {
-          "en": "Please call the office before you come.",
-          "fr": "Veuillez appeler le bureau avant de venir.",
-          "ar": "يرجى الاتصال بالمكتب قبل الحضور.",
-          "es": "Por favor, [llame] a la oficina antes de venir.",
-          "ca": "Si us plau, [truqui] l'oficina abans de venir.",
-          "it": "Per favore, [chiami] l'ufficio prima di venire."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Sorry, I'll send you a voice note, I can't type now.",
+            "fr": "Désolé, je t'envoie un message vocal, je ne peux pas écrire.",
+            "ar": "معذرة، سأرسل لك رسالة صوتية، لا أستطيع الكتابة الآن.",
+            "es": "Te mando un [audio], que ahora no puedo escribir.",
+            "ca": "T'envio un [àudio], que ara no puc escriure.",
+            "it": "Ti mando un [vocale], adesso non posso scrivere."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Did you listen to my voice note?",
+            "fr": "Tu as écouté mon message vocal ?",
+            "ar": "هل استمعت إلى رسالتي الصوتية؟",
+            "es": "¿Has escuchado mi [audio]?",
+            "ca": "Has escoltat el meu [àudio]?",
+            "it": "Hai ascoltato il mio [vocale]?"
+          }
+        }
       ]
     },
     {
@@ -132,32 +192,69 @@
       "gloss_en": "to answer a call",
       "note": "In Spain people say 'coger el teléfono' informally. In Catalan 'agafar' (take) is natural for picking up. Italians say 'rispondere'. French says 'décrocher' (take off the hook), a leftover from landline days.",
       "forms": {
-        "en": {"lemma": "answer (a call)"},
-        "fr": {"lemma": "décrocher"},
-        "ar": {"lemma": "ردّ", "vocalized": "رَدَّ"},
-        "es": {"lemma": "contestar", "ipa": "kontesˈtaɾ"},
-        "ca": {"lemma": "agafar", "ipa": "əɣəˈfa", "alt": ["contestar"]},
-        "it": {"lemma": "rispondere al telefono", "ipa": "risˈpondere"}
+        "en": {
+          "lemma": "answer (a call)"
+        },
+        "fr": {
+          "lemma": "décrocher"
+        },
+        "ar": {
+          "lemma": "ردّ",
+          "vocalized": "رَدَّ"
+        },
+        "es": {
+          "lemma": "contestar",
+          "ipa": "kontesˈtaɾ"
+        },
+        "ca": {
+          "lemma": "agafar",
+          "ipa": "əɣəˈfa",
+          "alt": [
+            "contestar"
+          ]
+        },
+        "it": {
+          "lemma": "rispondere al telefono",
+          "ipa": "risˈpondere"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "contestar (es) vs agafar (ca) for picking up a call. In Catalan 'agafar el telèfon' is the everyday phrase."},
-        {"a": "it", "b": "fr", "type": "divergent", "note": "rispondere vs décrocher. Don't say 'décrocher' in Italian."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "contestar (es) vs agafar (ca) for picking up a call. In Catalan 'agafar el telèfon' is the everyday phrase."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "rispondere vs décrocher. Don't say 'décrocher' in Italian."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Don't answer that call, it's probably spam.",
-          "fr": "Ne décroche pas, c'est sûrement du spam.",
-          "ar": "لا تردّ على هذه المكالمة، فهي غالبًا دعاية.",
-          "es": "No [contestes] esa llamada, seguro que es spam.",
-          "ca": "No [agafis] aquesta trucada, segur que és spam.",
-          "it": "Non [rispondere] a quella chiamata, sarà spam."}},
-        {"register": "neutral", "text": {
-          "en": "I can't answer right now, I'm driving.",
-          "fr": "Je ne peux pas décrocher maintenant, je conduis.",
-          "ar": "لا أستطيع الرد الآن، أنا أقود السيارة.",
-          "es": "No puedo [contestar] ahora, estoy conduciendo.",
-          "ca": "No puc [agafar] ara, estic conduint.",
-          "it": "Adesso non posso [rispondere], sto guidando."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't answer that call, it's probably spam.",
+            "fr": "Ne décroche pas, c'est sûrement du spam.",
+            "ar": "لا تردّ على هذه المكالمة، فهي غالبًا دعاية.",
+            "es": "No [contestes] esa llamada, seguro que es spam.",
+            "ca": "No [agafis] aquesta trucada, segur que és spam.",
+            "it": "Non [rispondere] a quella chiamata, sarà spam."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I can't answer right now, I'm driving.",
+            "fr": "Je ne peux pas décrocher maintenant, je conduis.",
+            "ar": "لا أستطيع الرد الآن، أنا أقود السيارة.",
+            "es": "No puedo [contestar] ahora, estoy conduciendo.",
+            "ca": "No puc [agafar] ara, estic conduint.",
+            "it": "Adesso non posso [rispondere], sto guidando."
+          }
+        }
       ]
     },
     {
@@ -170,32 +267,66 @@
       "gloss_en": "to hang up (a phone call)",
       "note": "'Colgar' in Spain and 'penjar' in Catalan both also mean to hang (a coat, a picture). Italians say 'riattaccare'.",
       "forms": {
-        "en": {"lemma": "hang up"},
-        "fr": {"lemma": "raccrocher"},
-        "ar": {"lemma": "أنهى", "vocalized": "أَنْهَى"},
-        "es": {"lemma": "colgar", "ipa": "kolˈɣaɾ"},
-        "ca": {"lemma": "penjar", "ipa": "pənˈʒa"},
-        "it": {"lemma": "riattaccare", "ipa": "rjattakˈkaːre"}
+        "en": {
+          "lemma": "hang up"
+        },
+        "fr": {
+          "lemma": "raccrocher"
+        },
+        "ar": {
+          "lemma": "أنهى",
+          "vocalized": "أَنْهَى"
+        },
+        "es": {
+          "lemma": "colgar",
+          "ipa": "kolˈɣaɾ"
+        },
+        "ca": {
+          "lemma": "penjar",
+          "ipa": "pənˈʒa"
+        },
+        "it": {
+          "lemma": "riattaccare",
+          "ipa": "rjattakˈkaːre"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "colgar vs penjar. Use 'penjar el telèfon' in Catalan, never 'colgar el telèfon'."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "colgar vs raccrocher. The French one is literally 'hang back on the hook'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "colgar vs penjar. Use 'penjar el telèfon' in Catalan, never 'colgar el telèfon'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "colgar vs raccrocher. The French one is literally 'hang back on the hook'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Hang up, I'll call you back in five minutes.",
-          "fr": "Raccroche, je te rappelle dans cinq minutes.",
-          "ar": "أغلق، سأتصل بك بعد خمس دقائق.",
-          "es": "[Cuelga], que te llamo en cinco minutos.",
-          "ca": "[Penja], que et torno a trucar d'aquí cinc minuts.",
-          "it": "[Riattacca], ti richiamo tra cinque minuti."}},
-        {"register": "neutral", "text": {
-          "en": "The call dropped, so I hung up.",
-          "fr": "L'appel a été coupé, alors j'ai raccroché.",
-          "ar": "انقطعت المكالمة، فأنهيتها.",
-          "es": "Se cortó la llamada, así que [colgué].",
-          "ca": "La trucada es va tallar, així que vaig [penjar].",
-          "it": "La chiamata è caduta, così ho [riattaccato]."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hang up, I'll call you back in five minutes.",
+            "fr": "Raccroche, je te rappelle dans cinq minutes.",
+            "ar": "أغلق، سأتصل بك بعد خمس دقائق.",
+            "es": "[Cuelga], que te llamo en cinco minutos.",
+            "ca": "[Penja], que et torno a trucar d'aquí cinc minuts.",
+            "it": "[Riattacca], ti richiamo tra cinque minuti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The call dropped, so I hung up.",
+            "fr": "L'appel a été coupé, alors j'ai raccroché.",
+            "ar": "انقطعت المكالمة، فأنهيتها.",
+            "es": "Se cortó la llamada, así que [colgué].",
+            "ca": "La trucada es va tallar, així que vaig [penjar].",
+            "it": "La chiamata è caduta, così ho [riattaccato]."
+          }
+        }
       ]
     },
     {
@@ -208,32 +339,79 @@
       "gloss_en": "missed call",
       "note": "A missed call from an unknown number is often a scam. Don't call back unfamiliar international numbers.",
       "forms": {
-        "en": {"lemma": "missed call"},
-        "fr": {"lemma": "appel manqué", "gender": "m", "article": "un", "plural": "appels manqués"},
-        "ar": {"lemma": "مكالمة فائتة", "vocalized": "مُكَالَمَة فَائِتَة", "gender": "f"},
-        "es": {"lemma": "llamada perdida", "gender": "f", "article": "la", "plural": "llamadas perdidas", "ipa": "ʎaˈmaða peɾˈðiða"},
-        "ca": {"lemma": "trucada perduda", "gender": "f", "article": "la", "plural": "trucades perdudes", "ipa": "truˈkaðə pərˈðudə"},
-        "it": {"lemma": "chiamata persa", "gender": "f", "article": "la", "plural": "chiamate perse", "ipa": "kjaˈmata ˈpɛrsa"}
+        "en": {
+          "lemma": "missed call"
+        },
+        "fr": {
+          "lemma": "appel manqué",
+          "gender": "m",
+          "article": "un",
+          "plural": "appels manqués"
+        },
+        "ar": {
+          "lemma": "مكالمة فائتة",
+          "vocalized": "مُكَالَمَة فَائِتَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "llamada perdida",
+          "gender": "f",
+          "article": "la",
+          "plural": "llamadas perdidas",
+          "ipa": "ʎaˈmaða peɾˈðiða"
+        },
+        "ca": {
+          "lemma": "trucada perduda",
+          "gender": "f",
+          "article": "la",
+          "plural": "trucades perdudes",
+          "ipa": "truˈkaðə pərˈðudə"
+        },
+        "it": {
+          "lemma": "chiamata persa",
+          "gender": "f",
+          "article": "la",
+          "plural": "chiamate perse",
+          "ipa": "kjaˈmata ˈpɛrsa"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "perdida ~ persa: both come from Latin perdere, 'to lose'."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "llamada perdida vs appel manqué: different images. 'Manqué' means missed, like a shot."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "perdida ~ persa: both come from Latin perdere, 'to lose'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "llamada perdida vs appel manqué: different images. 'Manqué' means missed, like a shot."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I had a missed call from you last night.",
-          "fr": "J'ai eu un appel manqué de toi hier soir.",
-          "ar": "كانت لديّ مكالمة فائتة منك البارحة.",
-          "es": "Anoche tuve una [llamada perdida] tuya.",
-          "ca": "Ahir a la nit vaig tenir una [trucada perduda] teva.",
-          "it": "Ieri sera ho avuto una [chiamata persa] da te."}},
-        {"register": "neutral", "text": {
-          "en": "I see three missed calls from an unknown number.",
-          "fr": "Je vois trois appels manqués d'un numéro inconnu.",
-          "ar": "أرى ثلاث مكالمات فائتة من رقم مجهول.",
-          "es": "Tengo tres [llamadas perdidas] de un número desconocido.",
-          "ca": "Tinc tres [trucades perdudes] d'un número desconegut.",
-          "it": "Ho tre [chiamate perse] da un numero sconosciuto."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I had a missed call from you last night.",
+            "fr": "J'ai eu un appel manqué de toi hier soir.",
+            "ar": "كانت لديّ مكالمة فائتة منك البارحة.",
+            "es": "Anoche tuve una [llamada perdida] tuya.",
+            "ca": "Ahir a la nit vaig tenir una [trucada perduda] teva.",
+            "it": "Ieri sera ho avuto una [chiamata persa] da te."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I see three missed calls from an unknown number.",
+            "fr": "Je vois trois appels manqués d'un numéro inconnu.",
+            "ar": "أرى ثلاث مكالمات فائتة من رقم مجهول.",
+            "es": "Tengo tres [llamadas perdidas] de un número desconocido.",
+            "ca": "Tinc tres [trucades perdudes] d'un número desconegut.",
+            "it": "Ho tre [chiamate perse] da un numero sconosciuto."
+          }
+        }
       ]
     },
     {
@@ -246,70 +424,72 @@
       "gloss_en": "to send",
       "note": "Spain: 'enviar' (formal, written) and 'mandar' (everyday, 'mándame un mensaje'). Italy: 'mandare' is the everyday verb; 'inviare' is formal.",
       "forms": {
-        "en": {"lemma": "send"},
-        "fr": {"lemma": "envoyer"},
-        "ar": {"lemma": "أرسل", "vocalized": "أَرْسَلَ"},
-        "es": {"lemma": "enviar", "ipa": "embiˈaɾ", "alt": ["mandar"]},
-        "ca": {"lemma": "enviar", "ipa": "əmˈbiaɾ"},
-        "it": {"lemma": "mandare", "ipa": "manˈdaːre", "alt": ["inviare"]}
+        "en": {
+          "lemma": "send"
+        },
+        "fr": {
+          "lemma": "envoyer"
+        },
+        "ar": {
+          "lemma": "أرسل",
+          "vocalized": "أَرْسَلَ"
+        },
+        "es": {
+          "lemma": "enviar",
+          "ipa": "embiˈaɾ",
+          "alt": [
+            "mandar"
+          ]
+        },
+        "ca": {
+          "lemma": "enviar",
+          "ipa": "əmˈbiaɾ"
+        },
+        "it": {
+          "lemma": "mandare",
+          "ipa": "manˈdaːre",
+          "alt": [
+            "inviare"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "partial_cognate", "note": "enviar ~ inviare. In Italy you'll hear 'mandare' far more often."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "enviar ~ envoyer, both from Latin inviare."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "enviar ~ inviare. In Italy you'll hear 'mandare' far more often."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "enviar ~ envoyer, both from Latin inviare."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Send me the address, I'll come over.",
-          "fr": "Envoie-moi l'adresse, j'arrive.",
-          "ar": "أرسل لي العنوان، وسآتي.",
-          "es": "[Mándame] la dirección y voy.",
-          "ca": "[Envia'm] l'adreça i vinc.",
-          "it": "[Mandami] l'indirizzo e vengo."}},
-        {"register": "neutral", "text": {
-          "en": "Did you send the documents by email?",
-          "fr": "Tu as envoyé les documents par mail ?",
-          "ar": "هل أرسلت الوثائق عبر البريد الإلكتروني؟",
-          "es": "¿Has [enviado] los documentos por correo?",
-          "ca": "Has [enviat] els documents per correu?",
-          "it": "Hai [mandato] i documenti per email?"}}
-      ]
-    },
-    {
-      "id": "tech.reply",
-      "subtheme": "messaging",
-      "pos": "verb",
-      "cefr": "A1",
-      "freq": 4,
-      "emoji": "↩️",
-      "gloss_en": "to reply",
-      "note": "All four target words share the same root, so they're easy to recognise. Use 'rispondere' in Italian for both replying to a message and answering a call.",
-      "forms": {
-        "en": {"lemma": "reply"},
-        "fr": {"lemma": "répondre"},
-        "ar": {"lemma": "أجاب", "vocalized": "أَجَابَ"},
-        "es": {"lemma": "responder", "ipa": "respondeɾ"},
-        "ca": {"lemma": "respondre", "ipa": "rəsˈpondə"},
-        "it": {"lemma": "rispondere", "ipa": "risˈpondere"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "responder ~ respondre."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "responder ~ répondre, both from Latin respondere."}
-      ],
-      "examples": [
-        {"register": "informal", "text": {
-          "en": "Please reply when you see this.",
-          "fr": "Réponds quand tu vois ça, s'il te plaît.",
-          "ar": "أجب عندما ترى هذا من فضلك.",
-          "es": "[Responde] cuando puedas, por favor.",
-          "ca": "[Respon] quan puguis, si us plau.",
-          "it": "[Rispondi] quando puoi, per favore."}},
-        {"register": "neutral", "text": {
-          "en": "I haven't had time to reply to her message.",
-          "fr": "Je n'ai pas eu le temps de répondre à son message.",
-          "ar": "لم أجد الوقت للرد على رسالتها.",
-          "es": "No he tenido tiempo de [responder] a su mensaje.",
-          "ca": "No he tingut temps de [respondre] al seu missatge.",
-          "it": "Non ho avuto tempo di [rispondere] al suo messaggio."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Send me the address, I'll come over.",
+            "fr": "Envoie-moi l'adresse, j'arrive.",
+            "ar": "أرسل لي العنوان، وسآتي.",
+            "es": "[Mándame] la dirección y voy.",
+            "ca": "[Envia'm] l'adreça i vinc.",
+            "it": "[Mandami] l'indirizzo e vengo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Did you send the documents by email?",
+            "fr": "Tu as envoyé les documents par mail ?",
+            "ar": "هل أرسلت الوثائق عبر البريد الإلكتروني؟",
+            "es": "¿Has [enviado] los documentos por correo?",
+            "ca": "Has [enviat] els documents per correu?",
+            "it": "Hai [mandato] i documenti per email?"
+          }
+        }
       ]
     },
     {
@@ -322,32 +502,93 @@
       "gloss_en": "email",
       "note": "In France 'un mail' is common in speech and 'courriel' is the official word. Spain and Catalonia say 'correo electrónico' or 'email' / 'correu electrònic'. Italians say 'la mail' or 'l'email'.",
       "forms": {
-        "en": {"lemma": "email"},
-        "fr": {"lemma": "courriel", "gender": "m", "article": "le", "plural": "courriels", "alt": ["mail"]},
-        "ar": {"lemma": "بريد إلكتروني", "vocalized": "بَرِيد إِلِكْتُرُونِيّ", "gender": "m"},
-        "es": {"lemma": "correo electrónico", "gender": "m", "article": "el", "plural": "correos electrónicos", "ipa": "koˈreo elekˈtɾoniko", "alt": ["email", "correo"]},
-        "ca": {"lemma": "correu electrònic", "gender": "m", "article": "el", "plural": "correus electrònics", "ipa": "kuˈrɛw əlɛkˈtɾɔnik", "alt": ["email"]},
-        "it": {"lemma": "email", "gender": "f", "article": "l'", "plural": "email", "ipa": "ˈimeil", "alt": ["mail", "posta elettronica"]}
+        "en": {
+          "lemma": "email"
+        },
+        "fr": {
+          "lemma": "courriel",
+          "gender": "m",
+          "article": "le",
+          "plural": "courriels",
+          "alt": [
+            "mail"
+          ]
+        },
+        "ar": {
+          "lemma": "بريد إلكتروني",
+          "vocalized": "بَرِيد إِلِكْتُرُونِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "correo electrónico",
+          "gender": "m",
+          "article": "el",
+          "plural": "correos electrónicos",
+          "ipa": "koˈreo elekˈtɾoniko",
+          "alt": [
+            "email",
+            "correo"
+          ]
+        },
+        "ca": {
+          "lemma": "correu electrònic",
+          "gender": "m",
+          "article": "el",
+          "plural": "correus electrònics",
+          "ipa": "kuˈrɛw əlɛkˈtɾɔnik",
+          "alt": [
+            "email"
+          ]
+        },
+        "it": {
+          "lemma": "email",
+          "gender": "f",
+          "article": "l'",
+          "plural": "email",
+          "ipa": "ˈimeil",
+          "alt": [
+            "mail",
+            "posta elettronica"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'courriel' is a coined word; Spanish just uses 'email' or 'correo'. Don't say 'courrier' for email."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "correo ~ correu, both from Latin 'cursus' via 'correr'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'courriel' is a coined word; Spanish just uses 'email' or 'correo'. Don't say 'courrier' for email."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "correo ~ correu, both from Latin 'cursus' via 'correr'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Did you get my email?",
-          "fr": "Tu as reçu mon mail ?",
-          "ar": "هل وصلك بريدي الإلكتروني؟",
-          "es": "¿Te ha llegado mi [correo]?",
-          "ca": "T'ha arribat el meu [correu]?",
-          "it": "Ti è arrivata la mia [email]?"}},
-        {"register": "formal", "text": {
-          "en": "Could you send me the form by email?",
-          "fr": "Pourriez-vous m'envoyer le formulaire par courriel ?",
-          "ar": "هل يمكنك أن ترسل لي الاستمارة عبر البريد الإلكتروني؟",
-          "es": "¿Me puede enviar el formulario por [correo electrónico]?",
-          "ca": "Em pot enviar el formulari per [correu electrònic]?",
-          "it": "Mi può inviare il modulo via [email]?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did you get my email?",
+            "fr": "Tu as reçu mon mail ?",
+            "ar": "هل وصلك بريدي الإلكتروني؟",
+            "es": "¿Te ha llegado mi [correo]?",
+            "ca": "T'ha arribat el meu [correu]?",
+            "it": "Ti è arrivata la mia [email]?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you send me the form by email?",
+            "fr": "Pourriez-vous m'envoyer le formulaire par courriel ?",
+            "ar": "هل يمكنك أن ترسل لي الاستمارة عبر البريد الإلكتروني؟",
+            "es": "¿Me puede enviar el formulario por [correo electrónico]?",
+            "ca": "Em pot enviar el formulari per [correu electrònic]?",
+            "it": "Mi può inviare il modulo via [email]?"
+          }
+        }
       ]
     },
     {
@@ -360,32 +601,79 @@
       "gloss_en": "video call",
       "note": "Check that you have Wi-Fi or enough data before a long video call. In Catalan 'videotrucada' follows the 'trucar' verb.",
       "forms": {
-        "en": {"lemma": "video call"},
-        "fr": {"lemma": "appel vidéo", "gender": "m", "article": "un", "plural": "appels vidéo"},
-        "ar": {"lemma": "مكالمة فيديو", "vocalized": "مُكَالَمَة فِيدْيُو", "gender": "f"},
-        "es": {"lemma": "videollamada", "gender": "f", "article": "la", "plural": "videollamadas", "ipa": "biðeoʎaˈmaða"},
-        "ca": {"lemma": "videotrucada", "gender": "f", "article": "la", "plural": "videotrucades", "ipa": "bidɛutɾuˈkaðə"},
-        "it": {"lemma": "videochiamata", "gender": "f", "article": "la", "plural": "videochiamate", "ipa": "videokjaˈmata"}
+        "en": {
+          "lemma": "video call"
+        },
+        "fr": {
+          "lemma": "appel vidéo",
+          "gender": "m",
+          "article": "un",
+          "plural": "appels vidéo"
+        },
+        "ar": {
+          "lemma": "مكالمة فيديو",
+          "vocalized": "مُكَالَمَة فِيدْيُو",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "videollamada",
+          "gender": "f",
+          "article": "la",
+          "plural": "videollamadas",
+          "ipa": "biðeoʎaˈmaða"
+        },
+        "ca": {
+          "lemma": "videotrucada",
+          "gender": "f",
+          "article": "la",
+          "plural": "videotrucades",
+          "ipa": "bidɛutɾuˈkaðə"
+        },
+        "it": {
+          "lemma": "videochiamata",
+          "gender": "f",
+          "article": "la",
+          "plural": "videochiamate",
+          "ipa": "videokjaˈmata"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "videollamada ~ videochiamata, the same structure as llamada/chiamata."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French says 'appel vidéo' with the adjective after the noun."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "videollamada ~ videochiamata, the same structure as llamada/chiamata."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French says 'appel vidéo' with the adjective after the noun."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Shall we do a video call tonight?",
-          "fr": "On fait un appel vidéo ce soir ?",
-          "ar": "هل نجري مكالمة فيديو الليلة؟",
-          "es": "¿Hacemos una [videollamada] esta noche?",
-          "ca": "Fem una [videotrucada] aquesta nit?",
-          "it": "Facciamo una [videochiamata] stasera?"}},
-        {"register": "neutral", "text": {
-          "en": "The video call dropped twice, the Wi-Fi is bad.",
-          "fr": "L'appel vidéo a coupé deux fois, le wifi est mauvais.",
-          "ar": "انقطعت مكالمة الفيديو مرتين، فالواي فاي ضعيف.",
-          "es": "La [videollamada] se cortó dos veces, el wifi va mal.",
-          "ca": "La [videotrucada] es va tallar dues vegades, el wifi va malament.",
-          "it": "La [videochiamata] è caduta due volte, il wi-fi va male."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we do a video call tonight?",
+            "fr": "On fait un appel vidéo ce soir ?",
+            "ar": "هل نجري مكالمة فيديو الليلة؟",
+            "es": "¿Hacemos una [videollamada] esta noche?",
+            "ca": "Fem una [videotrucada] aquesta nit?",
+            "it": "Facciamo una [videochiamata] stasera?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The video call dropped twice, the Wi-Fi is bad.",
+            "fr": "L'appel vidéo a coupé deux fois, le wifi est mauvais.",
+            "ar": "انقطعت مكالمة الفيديو مرتين، فالواي فاي ضعيف.",
+            "es": "La [videollamada] se cortó dos veces, el wifi va mal.",
+            "ca": "La [videotrucada] es va tallar dues vegades, el wifi va malament.",
+            "it": "La [videochiamata] è caduta due volte, il wi-fi va male."
+          }
+        }
       ]
     },
     {
@@ -398,32 +686,66 @@
       "gloss_en": "to delete",
       "note": "Catalan uses 'esborrar', not 'borrar'. Italians say 'cancellare' (also 'cancel' an appointment). Spain: 'borrar'.",
       "forms": {
-        "en": {"lemma": "delete"},
-        "fr": {"lemma": "supprimer"},
-        "ar": {"lemma": "حذف", "vocalized": "حَذَفَ"},
-        "es": {"lemma": "borrar", "ipa": "boˈraɾ"},
-        "ca": {"lemma": "esborrar", "ipa": "əzβuˈɾa"},
-        "it": {"lemma": "cancellare", "ipa": "kantʃelˈlaːre"}
+        "en": {
+          "lemma": "delete"
+        },
+        "fr": {
+          "lemma": "supprimer"
+        },
+        "ar": {
+          "lemma": "حذف",
+          "vocalized": "حَذَفَ"
+        },
+        "es": {
+          "lemma": "borrar",
+          "ipa": "boˈraɾ"
+        },
+        "ca": {
+          "lemma": "esborrar",
+          "ipa": "əzβuˈɾa"
+        },
+        "it": {
+          "lemma": "cancellare",
+          "ipa": "kantʃelˈlaːre"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "borrar ~ esborrar, the same root with a Catalan prefix."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "borrar vs cancellare. Italians don't use 'borrare' for deleting data."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "borrar ~ esborrar, the same root with a Catalan prefix."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "borrar vs cancellare. Italians don't use 'borrare' for deleting data."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Delete the photos, my phone is full.",
-          "fr": "Supprime les photos, mon téléphone est plein.",
-          "ar": "احذف الصور، فهاتفي ممتلئ.",
-          "es": "[Borra] las fotos, que el móvil está lleno.",
-          "ca": "[Esborra] les fotos, que el mòbil està ple.",
-          "it": "[Cancella] le foto, il telefono è pieno."}},
-        {"register": "neutral", "text": {
-          "en": "I accidentally deleted the message.",
-          "fr": "J'ai supprimé le message par erreur.",
-          "ar": "حذفت الرسالة بالخطأ.",
-          "es": "Sin querer [borré] el mensaje.",
-          "ca": "Sense voler, he [esborrat] el missatge.",
-          "it": "Ho [cancellato] per sbaglio il messaggio."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Delete the photos, my phone is full.",
+            "fr": "Supprime les photos, mon téléphone est plein.",
+            "ar": "احذف الصور، فهاتفي ممتلئ.",
+            "es": "[Borra] las fotos, que el móvil está lleno.",
+            "ca": "[Esborra] les fotos, que el mòbil està ple.",
+            "it": "[Cancella] le foto, il telefono è pieno."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I accidentally deleted the message.",
+            "fr": "J'ai supprimé le message par erreur.",
+            "ar": "حذفت الرسالة بالخطأ.",
+            "es": "Sin querer [borré] el mensaje.",
+            "ca": "Sense voler, he [esborrat] el missatge.",
+            "it": "Ho [cancellato] per sbaglio il messaggio."
+          }
+        }
       ]
     },
     {
@@ -436,32 +758,79 @@
       "gloss_en": "notification",
       "note": "To turn them off: 'desactivar las notificaciones' (es), 'desactivar les notificacions' (ca), 'disattivare le notifiche' (it). In Italian 'notifica' can also be an official notice served by a court or office.",
       "forms": {
-        "en": {"lemma": "notification"},
-        "fr": {"lemma": "notification", "gender": "f", "article": "la", "plural": "notifications"},
-        "ar": {"lemma": "إشعار", "vocalized": "إِشْعَار", "gender": "m"},
-        "es": {"lemma": "notificación", "gender": "f", "article": "la", "plural": "notificaciones", "ipa": "notifikaˈθjon"},
-        "ca": {"lemma": "notificació", "gender": "f", "article": "la", "plural": "notificacions", "ipa": "nutifikəˈsiɔ"},
-        "it": {"lemma": "notifica", "gender": "f", "article": "la", "plural": "notifiche", "ipa": "noˈtiːfika"}
+        "en": {
+          "lemma": "notification"
+        },
+        "fr": {
+          "lemma": "notification",
+          "gender": "f",
+          "article": "la",
+          "plural": "notifications"
+        },
+        "ar": {
+          "lemma": "إشعار",
+          "vocalized": "إِشْعَار",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "notificación",
+          "gender": "f",
+          "article": "la",
+          "plural": "notificaciones",
+          "ipa": "notifikaˈθjon"
+        },
+        "ca": {
+          "lemma": "notificació",
+          "gender": "f",
+          "article": "la",
+          "plural": "notificacions",
+          "ipa": "nutifikəˈsiɔ"
+        },
+        "it": {
+          "lemma": "notifica",
+          "gender": "f",
+          "article": "la",
+          "plural": "notifiche",
+          "ipa": "noˈtiːfika"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "notificación ~ notification."},
-        {"a": "es", "b": "it", "type": "partial_cognate", "note": "notificación ~ notifica. Italian 'notifica' is the word for a phone notification too."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "notificación ~ notification."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "notificación ~ notifica. Italian 'notifica' is the word for a phone notification too."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Turn off the notifications, they're driving me crazy.",
-          "fr": "Désactive les notifications, elles me rendent folle.",
-          "ar": "أوقف الإشعارات، فهي تجننني.",
-          "es": "Quita las [notificaciones], me vuelven loca.",
-          "ca": "Desactiva les [notificacions], em tornen boja.",
-          "it": "Disattiva le [notifiche], mi fanno impazzire."}},
-        {"register": "neutral", "text": {
-          "en": "I didn't see the notification from the bank.",
-          "fr": "Je n'ai pas vu la notification de la banque.",
-          "ar": "لم أرَ الإشعار الذي أرسله البنك.",
-          "es": "No vi la [notificación] del banco.",
-          "ca": "No vaig veure la [notificació] del banc.",
-          "it": "Non ho visto la [notifica] della banca."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Turn off the notifications, they're driving me crazy.",
+            "fr": "Désactive les notifications, elles me rendent folle.",
+            "ar": "أوقف الإشعارات، فهي تجننني.",
+            "es": "Quita las [notificaciones], me vuelven loca.",
+            "ca": "Desactiva les [notificacions], em tornen boja.",
+            "it": "Disattiva le [notifiche], mi fanno impazzire."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I didn't see the notification from the bank.",
+            "fr": "Je n'ai pas vu la notification de la banque.",
+            "ar": "لم أرَ الإشعار الذي أرسله البنك.",
+            "es": "No vi la [notificación] del banco.",
+            "ca": "No vaig veure la [notificació] del banc.",
+            "it": "Non ho visto la [notifica] della banca."
+          }
+        }
       ]
     }
   ]

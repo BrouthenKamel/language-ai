@@ -13,32 +13,78 @@
       "packs": [],
       "note": "Every Spanish or Italian town has a main square where people meet for an aperitivo or a paseo. 'Plaça' in Catalan is the same word as Spanish 'plaza', just spelled the Catalan way.",
       "forms": {
-        "en": {"lemma": "square"},
-        "fr": {"lemma": "place", "gender": "f", "article": "la"},
-        "ar": {"lemma": "ساحة", "vocalized": "سَاحَة", "gender": "f"},
-        "es": {"lemma": "plaza", "gender": "f", "article": "la", "plural": "plazas", "ipa": "ˈplaθa"},
-        "ca": {"lemma": "plaça", "gender": "f", "article": "la", "plural": "places", "ipa": "ˈplasə"},
-        "it": {"lemma": "piazza", "gender": "f", "article": "la", "plural": "piazze", "ipa": "ˈpjattsa"}
+        "en": {
+          "lemma": "square"
+        },
+        "fr": {
+          "lemma": "place",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "ساحة",
+          "vocalized": "سَاحَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "plaza",
+          "gender": "f",
+          "article": "la",
+          "plural": "plazas",
+          "ipa": "ˈplaθa"
+        },
+        "ca": {
+          "lemma": "plaça",
+          "gender": "f",
+          "article": "la",
+          "plural": "places",
+          "ipa": "ˈplasə"
+        },
+        "it": {
+          "lemma": "piazza",
+          "gender": "f",
+          "article": "la",
+          "plural": "piazze",
+          "ipa": "ˈpjattsa"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "plaza / plaça: same word, Catalan spelling."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "plaza ~ place. Same root, so the French 'place' helps you recognise it."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "plaza / plaça: same word, Catalan spelling."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "plaza ~ place. Same root, so the French 'place' helps you recognise it."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Let's meet in the main square at six.",
-          "fr": "On se retrouve sur la place principale à six heures.",
-          "ar": "لنلتقِ في الساحة الرئيسية عند السادسة.",
-          "es": "Quedamos en la [plaza] mayor a las seis.",
-          "ca": "Quedem a la [plaça] major a les sis.",
-          "it": "Ci vediamo in [piazza] principale alle sei."}},
-        {"register": "informal", "text": {
-          "en": "After work we always sit on the square for a drink.",
-          "fr": "Après le travail, on s'assoit toujours sur la place pour boire un verre.",
-          "ar": "بعد العمل نجلس دائماً في الساحة لنشرب شيئاً.",
-          "es": "Después del trabajo siempre nos sentamos en la [plaza] a tomar algo.",
-          "ca": "Després de la feina sempre ens asseiem a la [plaça] a fer alguna cosa.",
-          "it": "Dopo il lavoro ci sediamo sempre in [piazza] a bere qualcosa."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's meet in the main square at six.",
+            "fr": "On se retrouve sur la place principale à six heures.",
+            "ar": "لنلتقِ في الساحة الرئيسية عند السادسة.",
+            "es": "Quedamos en la [plaza] mayor a las seis.",
+            "ca": "Quedem a la [plaça] major a les sis.",
+            "it": "Ci vediamo in [piazza] principale alle sei."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "After work we always sit on the square for a drink.",
+            "fr": "Après le travail, on s'assoit toujours sur la place pour boire un verre.",
+            "ar": "بعد العمل نجلس دائماً في الساحة لنشرب شيئاً.",
+            "es": "Después del trabajo siempre nos sentamos en la [plaza] a tomar algo.",
+            "ca": "Després de la feina sempre ens asseiem a la [plaça] a fer alguna cosa.",
+            "it": "Dopo il lavoro ci sediamo sempre in [piazza] a bere qualcosa."
+          }
+        }
       ]
     },
     {
@@ -49,35 +95,84 @@
       "freq": 5,
       "emoji": "🛣️",
       "gloss_en": "street",
-      "packs": ["first_72h", "flat_hunt"],
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
       "note": "Addresses use 'calle' (es), 'carrer' (ca), 'via' (it). In Italy 'via' is the standard address word; in Barcelona the street sign says 'Carrer'.",
       "forms": {
-        "en": {"lemma": "street"},
-        "fr": {"lemma": "rue", "gender": "f", "article": "la"},
-        "ar": {"lemma": "شارع", "vocalized": "شَارِع", "gender": "m"},
-        "es": {"lemma": "calle", "gender": "f", "article": "la", "plural": "calles", "ipa": "ˈkaʎe"},
-        "ca": {"lemma": "carrer", "gender": "m", "article": "el", "plural": "carrers", "ipa": "kəˈɾe"},
-        "it": {"lemma": "via", "gender": "f", "article": "la", "plural": "vie", "ipa": "ˈvia"}
+        "en": {
+          "lemma": "street"
+        },
+        "fr": {
+          "lemma": "rue",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "شارع",
+          "vocalized": "شَارِع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "calle",
+          "gender": "f",
+          "article": "la",
+          "plural": "calles",
+          "ipa": "ˈkaʎe"
+        },
+        "ca": {
+          "lemma": "carrer",
+          "gender": "m",
+          "article": "el",
+          "plural": "carrers",
+          "ipa": "kəˈɾe"
+        },
+        "it": {
+          "lemma": "via",
+          "gender": "f",
+          "article": "la",
+          "plural": "vie",
+          "ipa": "ˈvia"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish calle and Catalan carrer are different words. Don't say 'calle' in Catalan, and don't write 'carrer' in a Spanish address."},
-        {"a": "ca", "b": "it", "type": "divergent", "note": "Catalan carrer and Italian via do not share a root. Italian 'via' also appears in phrases like 'via libera'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish calle and Catalan carrer are different words. Don't say 'calle' in Catalan, and don't write 'carrer' in a Spanish address."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "divergent",
+          "note": "Catalan carrer and Italian via do not share a root. Italian 'via' also appears in phrases like 'via libera'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I live on Mayor Street, number four.",
-          "fr": "J'habite rue Mayor, au numéro quatre.",
-          "ar": "أسكن في شارع المايور رقم أربعة.",
-          "es": "Vivo en la [calle] Mayor, número cuatro.",
-          "ca": "Visc al [carrer] de Balmes, número quatre.",
-          "it": "Abito in [via] Roma, numero quattro."}},
-        {"register": "formal", "text": {
-          "en": "Could you confirm the name of the street on the form?",
-          "fr": "Pourriez-vous confirmer le nom de la rue sur le formulaire ?",
-          "ar": "هل يمكنك تأكيد اسم الشارع في الاستمارة؟",
-          "es": "¿Puede confirmar el nombre de la [calle] en el formulario?",
-          "ca": "Pot confirmar el nom del [carrer] al formulari?",
-          "it": "Può confermare il nome della [via] sul modulo?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I live on Mayor Street, number four.",
+            "fr": "J'habite rue Mayor, au numéro quatre.",
+            "ar": "أسكن في شارع المايور رقم أربعة.",
+            "es": "Vivo en la [calle] Mayor, número cuatro.",
+            "ca": "Visc al [carrer] de Balmes, número quatre.",
+            "it": "Abito in [via] Roma, numero quattro."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you confirm the name of the street on the form?",
+            "fr": "Pourriez-vous confirmer le nom de la rue sur le formulaire ?",
+            "ar": "هل يمكنك تأكيد اسم الشارع في الاستمارة؟",
+            "es": "¿Puede confirmar el nombre de la [calle] en el formulario?",
+            "ca": "Pot confirmar el nom del [carrer] al formulari?",
+            "it": "Può confermare il nome della [via] sul modulo?"
+          }
+        }
       ]
     },
     {
@@ -91,25 +186,67 @@
       "packs": [],
       "note": "An Italian 'viale' is usually a tree-lined boulevard, often on the edge of the old town.",
       "forms": {
-        "en": {"lemma": "avenue"},
-        "fr": {"lemma": "avenue", "gender": "f", "article": "l'"},
-        "ar": {"lemma": "جادة", "vocalized": "جَادَّة", "gender": "f"},
-        "es": {"lemma": "avenida", "gender": "f", "article": "la", "plural": "avenidas", "ipa": "aβeˈniða"},
-        "ca": {"lemma": "avinguda", "gender": "f", "article": "l'", "plural": "avingudes", "ipa": "əβiŋˈɡuðə"},
-        "it": {"lemma": "viale", "gender": "m", "article": "il", "plural": "viali", "ipa": "viˈa:le"}
+        "en": {
+          "lemma": "avenue"
+        },
+        "fr": {
+          "lemma": "avenue",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "جادة",
+          "vocalized": "جَادَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "avenida",
+          "gender": "f",
+          "article": "la",
+          "plural": "avenidas",
+          "ipa": "aβeˈniða"
+        },
+        "ca": {
+          "lemma": "avinguda",
+          "gender": "f",
+          "article": "l'",
+          "plural": "avingudes",
+          "ipa": "əβiŋˈɡuðə"
+        },
+        "it": {
+          "lemma": "viale",
+          "gender": "m",
+          "article": "il",
+          "plural": "viali",
+          "ipa": "viˈa:le"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "avenida / avinguda: same root."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian viale comes from 'via' (road). Spanish avenida is a different word."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "avenida / avinguda: same root."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian viale comes from 'via' (road). Spanish avenida is a different word."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The office is on Constitution Avenue.",
-          "fr": "Le bureau se trouve sur l'avenue de la Constitution.",
-          "ar": "المكتب يقع في جادة الدستور.",
-          "es": "La oficina está en la [avenida] de la Constitución.",
-          "ca": "L'oficina és a l'[avinguda] de la Constitució.",
-          "it": "L'ufficio è sul [viale] della Costituzione."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The office is on Constitution Avenue.",
+            "fr": "Le bureau se trouve sur l'avenue de la Constitution.",
+            "ar": "المكتب يقع في جادة الدستور.",
+            "es": "La oficina está en la [avenida] de la Constitución.",
+            "ca": "L'oficina és a l'[avinguda] de la Constitució.",
+            "it": "L'ufficio è sul [viale] della Costituzione."
+          }
+        }
       ]
     },
     {
@@ -120,35 +257,84 @@
       "freq": 4,
       "emoji": "🏙️",
       "gloss_en": "city centre (downtown)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "'El centro' in Spain usually means the old centre, not the shopping mall (that is 'el centro comercial'). In Barcelona 'el centre' is the same idea.",
       "forms": {
-        "en": {"lemma": "city centre"},
-        "fr": {"lemma": "centre-ville", "gender": "m", "article": "le"},
-        "ar": {"lemma": "وسط المدينة", "vocalized": "وَسَط الْمَدِينَة", "gender": "m"},
-        "es": {"lemma": "centro", "gender": "m", "article": "el", "plural": "centros", "ipa": "ˈθentɾo", "alt": ["centro de la ciudad"]},
-        "ca": {"lemma": "centre", "gender": "m", "article": "el", "plural": "centres", "ipa": "ˈsɛntɾə"},
-        "it": {"lemma": "centro", "gender": "m", "article": "il", "plural": "centri", "ipa": "ˈtʃɛntro"}
+        "en": {
+          "lemma": "city centre"
+        },
+        "fr": {
+          "lemma": "centre-ville",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "وسط المدينة",
+          "vocalized": "وَسَط الْمَدِينَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "centro",
+          "gender": "m",
+          "article": "el",
+          "plural": "centros",
+          "ipa": "ˈθentɾo",
+          "alt": [
+            "centro de la ciudad"
+          ]
+        },
+        "ca": {
+          "lemma": "centre",
+          "gender": "m",
+          "article": "el",
+          "plural": "centres",
+          "ipa": "ˈsɛntɾə"
+        },
+        "it": {
+          "lemma": "centro",
+          "gender": "m",
+          "article": "il",
+          "plural": "centri",
+          "ipa": "ˈtʃɛntro"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "centro is the same word in both."},
-        {"a": "ca", "b": "es", "type": "cognate", "note": "centre / centro. Same root, different spelling."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "centro is the same word in both."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "cognate",
+          "note": "centre / centro. Same root, different spelling."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Let's meet in the city centre at seven, in front of the theatre.",
-          "fr": "On se retrouve au centre-ville à sept heures, devant le théâtre.",
-          "ar": "لنلتقِ في وسط المدينة الساعة السابعة أمام المسرح.",
-          "es": "Quedamos en el [centro] a las siete, delante del teatro.",
-          "ca": "Quedem al [centre] a les set, davant del teatre.",
-          "it": "Ci vediamo in [centro] alle sette, davanti al teatro."}},
-        {"register": "informal", "text": {
-          "en": "Do you want to go downtown for a coffee after class?",
-          "fr": "Tu veux aller au centre-ville prendre un café après le cours ?",
-          "ar": "هل تريد أن نذهب إلى وسط المدينة لنشرب قهوة بعد المحاضرة؟",
-          "es": "¿Te apetece ir al [centro] a tomar un café después de clase?",
-          "ca": "Vols anar al [centre] a fer un cafè després de classe?",
-          "it": "Vuoi andare in [centro] a prendere un caffè dopo lezione?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's meet in the city centre at seven, in front of the theatre.",
+            "fr": "On se retrouve au centre-ville à sept heures, devant le théâtre.",
+            "ar": "لنلتقِ في وسط المدينة الساعة السابعة أمام المسرح.",
+            "es": "Quedamos en el [centro] a las siete, delante del teatro.",
+            "ca": "Quedem al [centre] a les set, davant del teatre.",
+            "it": "Ci vediamo in [centro] alle sette, davanti al teatro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you want to go downtown for a coffee after class?",
+            "fr": "Tu veux aller au centre-ville prendre un café après le cours ?",
+            "ar": "هل تريد أن نذهب إلى وسط المدينة لنشرب قهوة بعد المحاضرة؟",
+            "es": "¿Te apetece ir al [centro] a tomar un café después de clase?",
+            "ca": "Vols anar al [centre] a fer un cafè després de classe?",
+            "it": "Vuoi andare in [centro] a prendere un caffè dopo lezione?"
+          }
+        }
       ]
     },
     {
@@ -159,35 +345,81 @@
       "freq": 4,
       "emoji": "🧺",
       "gloss_en": "market (food market, covered market)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish and Catalan cities have covered food halls, like the Boqueria in Barcelona. Go in the morning; the stalls close early afternoon.",
       "forms": {
-        "en": {"lemma": "market"},
-        "fr": {"lemma": "marché", "gender": "m", "article": "le"},
-        "ar": {"lemma": "سوق", "vocalized": "سُوق", "gender": "m"},
-        "es": {"lemma": "mercado", "gender": "m", "article": "el", "plural": "mercados", "ipa": "meɾˈkaðo"},
-        "ca": {"lemma": "mercat", "gender": "m", "article": "el", "plural": "mercats", "ipa": "məɾˈkat"},
-        "it": {"lemma": "mercato", "gender": "m", "article": "il", "plural": "mercati", "ipa": "merˈkato"}
+        "en": {
+          "lemma": "market"
+        },
+        "fr": {
+          "lemma": "marché",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "سوق",
+          "vocalized": "سُوق",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "mercado",
+          "gender": "m",
+          "article": "el",
+          "plural": "mercados",
+          "ipa": "meɾˈkaðo"
+        },
+        "ca": {
+          "lemma": "mercat",
+          "gender": "m",
+          "article": "el",
+          "plural": "mercats",
+          "ipa": "məɾˈkat"
+        },
+        "it": {
+          "lemma": "mercato",
+          "gender": "m",
+          "article": "il",
+          "plural": "mercati",
+          "ipa": "merˈkato"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "mercado / mercat. Both come from Latin mercatus."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "mercado ~ marché. Same Latin root, very different look: the French word is the one to remember."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "mercado / mercat. Both come from Latin mercatus."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "mercado ~ marché. Same Latin root, very different look: the French word is the one to remember."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I buy vegetables at the market on Saturdays.",
-          "fr": "J'achète les légumes au marché le samedi.",
-          "ar": "أشتري الخضروات من السوق كل سبت.",
-          "es": "Compro las verduras en el [mercado] los sábados.",
-          "ca": "Compro la verdura al [mercat] els dissabtes.",
-          "it": "Compro la verdura al [mercato] ogni sabato."}},
-        {"register": "informal", "text": {
-          "en": "The fish stall at the market is the best in the city.",
-          "fr": "Le stand de poisson du marché est le meilleur de la ville.",
-          "ar": "محل الأسماك في السوق هو الأفضل في المدينة.",
-          "es": "La pescadería del [mercado] es la mejor de la ciudad.",
-          "ca": "La peixateria del [mercat] és la millor de la ciutat.",
-          "it": "La pescheria del [mercato] è la migliore della città."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I buy vegetables at the market on Saturdays.",
+            "fr": "J'achète les légumes au marché le samedi.",
+            "ar": "أشتري الخضروات من السوق كل سبت.",
+            "es": "Compro las verduras en el [mercado] los sábados.",
+            "ca": "Compro la verdura al [mercat] els dissabtes.",
+            "it": "Compro la verdura al [mercato] ogni sabato."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The fish stall at the market is the best in the city.",
+            "fr": "Le stand de poisson du marché est le meilleur de la ville.",
+            "ar": "محل الأسماك في السوق هو الأفضل في المدينة.",
+            "es": "La pescadería del [mercado] es la mejor de la ciudad.",
+            "ca": "La peixateria del [mercat] és la millor de la ciutat.",
+            "it": "La pescheria del [mercato] è la migliore della città."
+          }
+        }
       ]
     },
     {
@@ -201,32 +433,78 @@
       "packs": [],
       "note": "Churches are often open for visitors in the morning and sometimes close at lunchtime. Opening times in Spain and Italy are not always reliable.",
       "forms": {
-        "en": {"lemma": "church"},
-        "fr": {"lemma": "église", "gender": "f", "article": "l'"},
-        "ar": {"lemma": "كنيسة", "vocalized": "كَنِيسَة", "gender": "f"},
-        "es": {"lemma": "iglesia", "gender": "f", "article": "la", "plural": "iglesias", "ipa": "iˈɣlesja"},
-        "ca": {"lemma": "església", "gender": "f", "article": "l'", "plural": "esglésies", "ipa": "əɡˈlɛzjə"},
-        "it": {"lemma": "chiesa", "gender": "f", "article": "la", "plural": "chiese", "ipa": "ˈkjɛːza"}
+        "en": {
+          "lemma": "church"
+        },
+        "fr": {
+          "lemma": "église",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "كنيسة",
+          "vocalized": "كَنِيسَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "iglesia",
+          "gender": "f",
+          "article": "la",
+          "plural": "iglesias",
+          "ipa": "iˈɣlesja"
+        },
+        "ca": {
+          "lemma": "església",
+          "gender": "f",
+          "article": "l'",
+          "plural": "esglésies",
+          "ipa": "əɡˈlɛzjə"
+        },
+        "it": {
+          "lemma": "chiesa",
+          "gender": "f",
+          "article": "la",
+          "plural": "chiese",
+          "ipa": "ˈkjɛːza"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "iglesia / església: both from Latin ecclesia."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "iglesia / chiesa: same Latin root, but the Italian has lost the Spanish 'l'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "iglesia / església: both from Latin ecclesia."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "iglesia / chiesa: same Latin root, but the Italian has lost the Spanish 'l'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The church in our neighbourhood is very beautiful.",
-          "fr": "L'église de notre quartier est très belle.",
-          "ar": "الكنيسة في حيّنا جميلة جداً.",
-          "es": "La [iglesia] de nuestro barrio es muy bonita.",
-          "ca": "L'[església] del nostre barri és molt bonica.",
-          "it": "La [chiesa] del nostro quartiere è molto bella."}},
-        {"register": "neutral", "text": {
-          "en": "The bells of the church ring every hour.",
-          "fr": "Les cloches de l'église sonnent toutes les heures.",
-          "ar": "أجراس الكنيسة تدق كل ساعة.",
-          "es": "Las campanas de la [iglesia] suenan cada hora.",
-          "ca": "Les campanes de l'[església] sonen cada hora.",
-          "it": "Le campane della [chiesa] suonano ogni ora."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The church in our neighbourhood is very beautiful.",
+            "fr": "L'église de notre quartier est très belle.",
+            "ar": "الكنيسة في حيّنا جميلة جداً.",
+            "es": "La [iglesia] de nuestro barrio es muy bonita.",
+            "ca": "L'[església] del nostre barri és molt bonica.",
+            "it": "La [chiesa] del nostro quartiere è molto bella."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bells of the church ring every hour.",
+            "fr": "Les cloches de l'église sonnent toutes les heures.",
+            "ar": "أجراس الكنيسة تدق كل ساعة.",
+            "es": "Las campanas de la [iglesia] suenan cada hora.",
+            "ca": "Les campanes de l'[església] sonen cada hora.",
+            "it": "Le campane della [chiesa] suonano ogni ora."
+          }
+        }
       ]
     },
     {
@@ -240,35 +518,90 @@
       "packs": [],
       "note": "Spanish 'parque' came from French 'parc'. Parks are where people walk dogs, play and sit on Sunday afternoons.",
       "forms": {
-        "en": {"lemma": "park"},
-        "fr": {"lemma": "parc", "gender": "m", "article": "le"},
-        "ar": {"lemma": "حديقة عامة", "vocalized": "حَدِيقَة عَامَّة", "gender": "f"},
-        "es": {"lemma": "parque", "gender": "m", "article": "el", "plural": "parques", "ipa": "ˈpaɾke"},
-        "ca": {"lemma": "parc", "gender": "m", "article": "el", "plural": "parcs", "ipa": "paɾk"},
-        "it": {"lemma": "parco", "gender": "m", "article": "il", "plural": "parchi", "ipa": "ˈparko"}
+        "en": {
+          "lemma": "park"
+        },
+        "fr": {
+          "lemma": "parc",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "حديقة عامة",
+          "vocalized": "حَدِيقَة عَامَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "parque",
+          "gender": "m",
+          "article": "el",
+          "plural": "parques",
+          "ipa": "ˈpaɾke"
+        },
+        "ca": {
+          "lemma": "parc",
+          "gender": "m",
+          "article": "el",
+          "plural": "parcs",
+          "ipa": "paɾk"
+        },
+        "it": {
+          "lemma": "parco",
+          "gender": "m",
+          "article": "il",
+          "plural": "parchi",
+          "ipa": "ˈparko"
+        }
       },
       "etymology": [
-        {"langs": ["es"], "source_lang": "fr", "form": "parc", "gloss": "enclosed park", "note": "Borrowed from French into Spanish.", "confidence": "medium"}
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "fr",
+          "form": "parc",
+          "gloss": "enclosed park",
+          "note": "Borrowed from French into Spanish.",
+          "confidence": "medium"
+        }
       ],
       "links": [
-        {"a": "es", "b": "fr", "type": "loan", "note": "parque is borrowed from French parc. The French word is almost the same, so the link is easy."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "parque / parc: the same word."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "loan",
+          "note": "parque is borrowed from French parc. The French word is almost the same, so the link is easy."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "parque / parc: the same word."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "On Sundays we walk in the park with the kids.",
-          "fr": "Le dimanche, on se promène dans le parc avec les enfants.",
-          "ar": "نتنزه في الحديقة يوم الأحد مع الأطفال.",
-          "es": "Los domingos paseamos por el [parque] con los niños.",
-          "ca": "Els diumenges passegem pel [parc] amb els nens.",
-          "it": "La domenica passeggiamo nel [parco] con i bambini."}},
-        {"register": "informal", "text": {
-          "en": "Let's have a picnic in the park if the weather is nice.",
-          "fr": "On fait un pique-nique au parc si il fait beau.",
-          "ar": "لنأكل في الحديقة إذا كان الطقس جميلاً.",
-          "es": "Hagamos un picnic en el [parque] si hace buen tiempo.",
-          "ca": "Fem un pícnic al [parc] si fa bon temps.",
-          "it": "Facciamo un picnic nel [parco] se fa bel tempo."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "On Sundays we walk in the park with the kids.",
+            "fr": "Le dimanche, on se promène dans le parc avec les enfants.",
+            "ar": "نتنزه في الحديقة يوم الأحد مع الأطفال.",
+            "es": "Los domingos paseamos por el [parque] con los niños.",
+            "ca": "Els diumenges passegem pel [parc] amb els nens.",
+            "it": "La domenica passeggiamo nel [parco] con i bambini."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's have a picnic in the park if the weather is nice.",
+            "fr": "On fait un pique-nique au parc si il fait beau.",
+            "ar": "لنأكل في الحديقة إذا كان الطقس جميلاً.",
+            "es": "Hagamos un picnic en el [parque] si hace buen tiempo.",
+            "ca": "Fem un pícnic al [parc] si fa bon temps.",
+            "it": "Facciamo un picnic nel [parco] se fa bel tempo."
+          }
+        }
       ]
     },
     {
@@ -276,38 +609,84 @@
       "subtheme": "places",
       "pos": "noun",
       "cefr": "A1",
-      "freq": 3,
+      "freq": 4,
       "emoji": "🏛️",
       "gloss_en": "museum",
       "packs": [],
       "note": "Many museums in Barcelona and Madrid are free on certain days or evenings. Check the website before you go.",
       "forms": {
-        "en": {"lemma": "museum"},
-        "fr": {"lemma": "musée", "gender": "m", "article": "le"},
-        "ar": {"lemma": "متحف", "vocalized": "مَتْحَف", "gender": "m"},
-        "es": {"lemma": "museo", "gender": "m", "article": "el", "plural": "museos", "ipa": "muˈseo"},
-        "ca": {"lemma": "museu", "gender": "m", "article": "el", "plural": "museus", "ipa": "muˈzɛu"},
-        "it": {"lemma": "museo", "gender": "m", "article": "il", "plural": "musei", "ipa": "muˈzɛːo"}
+        "en": {
+          "lemma": "museum"
+        },
+        "fr": {
+          "lemma": "musée",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "متحف",
+          "vocalized": "مَتْحَف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "museo",
+          "gender": "m",
+          "article": "el",
+          "plural": "museos",
+          "ipa": "muˈseo"
+        },
+        "ca": {
+          "lemma": "museu",
+          "gender": "m",
+          "article": "el",
+          "plural": "museus",
+          "ipa": "muˈzɛu"
+        },
+        "it": {
+          "lemma": "museo",
+          "gender": "m",
+          "article": "il",
+          "plural": "musei",
+          "ipa": "muˈzɛːo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "museo / museu: same word, Catalan spelling."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "museo is identical in Spanish and Italian."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "museo / museu: same word, Catalan spelling."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "museo is identical in Spanish and Italian."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "This weekend we're visiting the modern art museum.",
-          "fr": "Ce week-end, on visite le musée d'art moderne.",
-          "ar": "سنزور هذا الأسبوع متحف الفن الحديث.",
-          "es": "Este fin de semana visitamos el [museo] de arte moderno.",
-          "ca": "Aquest cap de setmana visitem el [museu] d'art modern.",
-          "it": "Questo fine settimana visitiamo il [museo] d'arte moderna."}},
-        {"register": "informal", "text": {
-          "en": "Is the museum free on Sunday mornings?",
-          "fr": "Le musée est-il gratuit le dimanche matin ?",
-          "ar": "هل المتحف مجاني صباح يوم الأحد؟",
-          "es": "¿El [museo] es gratis los domingos por la mañana?",
-          "ca": "El [museu] és gratuït els diumenges al matí?",
-          "it": "Il [museo] è gratis la domenica mattina?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This weekend we're visiting the modern art museum.",
+            "fr": "Ce week-end, on visite le musée d'art moderne.",
+            "ar": "سنزور هذا الأسبوع متحف الفن الحديث.",
+            "es": "Este fin de semana visitamos el [museo] de arte moderno.",
+            "ca": "Aquest cap de setmana visitem el [museu] d'art modern.",
+            "it": "Questo fine settimana visitiamo il [museo] d'arte moderna."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is the museum free on Sunday mornings?",
+            "fr": "Le musée est-il gratuit le dimanche matin ?",
+            "ar": "هل المتحف مجاني صباح يوم الأحد؟",
+            "es": "¿El [museo] es gratis los domingos por la mañana?",
+            "ca": "El [museu] és gratuït els diumenges al matí?",
+            "it": "Il [museo] è gratis la domenica mattina?"
+          }
+        }
       ]
     },
     {
@@ -321,32 +700,78 @@
       "packs": [],
       "note": "In Spain people say 'el cine' (short form). In Catalan and Italian the full word 'cinema' is used.",
       "forms": {
-        "en": {"lemma": "cinema"},
-        "fr": {"lemma": "cinéma", "gender": "m", "article": "le"},
-        "ar": {"lemma": "سينما", "vocalized": "سِينِمَا", "gender": "f"},
-        "es": {"lemma": "cine", "gender": "m", "article": "el", "plural": "cines", "ipa": "ˈθine"},
-        "ca": {"lemma": "cinema", "gender": "m", "article": "el", "plural": "cinemes", "ipa": "siˈnɛmə"},
-        "it": {"lemma": "cinema", "gender": "m", "article": "il", "plural": "cinema", "ipa": "ˈtʃinema"}
+        "en": {
+          "lemma": "cinema"
+        },
+        "fr": {
+          "lemma": "cinéma",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "سينما",
+          "vocalized": "سِينِمَا",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "cine",
+          "gender": "m",
+          "article": "el",
+          "plural": "cines",
+          "ipa": "ˈθine"
+        },
+        "ca": {
+          "lemma": "cinema",
+          "gender": "m",
+          "article": "el",
+          "plural": "cinemes",
+          "ipa": "siˈnɛmə"
+        },
+        "it": {
+          "lemma": "cinema",
+          "gender": "m",
+          "article": "il",
+          "plural": "cinema",
+          "ipa": "ˈtʃinema"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "cine is the short form of Spanish 'cinematógrafo'. Catalan and Italian keep 'cinema'."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "cine ~ cinéma: same word, French spelling."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "cine is the short form of Spanish 'cinematógrafo'. Catalan and Italian keep 'cinema'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cine ~ cinéma: same word, French spelling."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Let's go to the cinema on Friday, are you in?",
-          "fr": "On va au cinéma vendredi, tu viens ?",
-          "ar": "هل نذهب إلى السينما يوم الجمعة؟",
-          "es": "¿Vamos al [cine] el viernes, te apuntas?",
-          "ca": "Anem al [cinema] divendres, t'hi apuntes?",
-          "it": "Andiamo al [cinema] venerdì, ti unisci?"}},
-        {"register": "neutral", "text": {
-          "en": "The cinema in the centre shows films in the original language.",
-          "fr": "Le cinéma du centre projette des films en version originale.",
-          "ar": "السينما في وسط المدينة تعرض الأفلام باللغة الأصلية.",
-          "es": "El [cine] del centro proyecta películas en versión original.",
-          "ca": "El [cinema] del centre projecta pel·lícules en versió original.",
-          "it": "Il [cinema] del centro proietta film in versione originale."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's go to the cinema on Friday, are you in?",
+            "fr": "On va au cinéma vendredi, tu viens ?",
+            "ar": "هل نذهب إلى السينما يوم الجمعة؟",
+            "es": "¿Vamos al [cine] el viernes, te apuntas?",
+            "ca": "Anem al [cinema] divendres, t'hi apuntes?",
+            "it": "Andiamo al [cinema] venerdì, ti unisci?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The cinema in the centre shows films in the original language.",
+            "fr": "Le cinéma du centre projette des films en version originale.",
+            "ar": "السينما في وسط المدينة تعرض الأفلام باللغة الأصلية.",
+            "es": "El [cine] del centro proyecta películas en versión original.",
+            "ca": "El [cinema] del centre projecta pel·lícules en versió original.",
+            "it": "Il [cinema] del centro proietta film in versione originale."
+          }
+        }
       ]
     },
     {
@@ -354,31 +779,73 @@
       "subtheme": "places",
       "pos": "noun",
       "cefr": "A2",
-      "freq": 2,
+      "freq": 3,
       "emoji": "🎭",
       "gloss_en": "theatre",
       "packs": [],
       "note": "Theatre is the building and the art. For a play, say 'una obra' (es), 'una obra' (ca), 'uno spettacolo' or 'una commedia' (it).",
       "forms": {
-        "en": {"lemma": "theatre"},
-        "fr": {"lemma": "théâtre", "gender": "m", "article": "le"},
-        "ar": {"lemma": "مسرح", "vocalized": "مَسْرَح", "gender": "m"},
-        "es": {"lemma": "teatro", "gender": "m", "article": "el", "plural": "teatros", "ipa": "teˈatɾo"},
-        "ca": {"lemma": "teatre", "gender": "m", "article": "el", "plural": "teatres", "ipa": "təˈatɾə"},
-        "it": {"lemma": "teatro", "gender": "m", "article": "il", "plural": "teatri", "ipa": "teˈatro"}
+        "en": {
+          "lemma": "theatre"
+        },
+        "fr": {
+          "lemma": "théâtre",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مسرح",
+          "vocalized": "مَسْرَح",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "teatro",
+          "gender": "m",
+          "article": "el",
+          "plural": "teatros",
+          "ipa": "teˈatɾo"
+        },
+        "ca": {
+          "lemma": "teatre",
+          "gender": "m",
+          "article": "el",
+          "plural": "teatres",
+          "ipa": "təˈatɾə"
+        },
+        "it": {
+          "lemma": "teatro",
+          "gender": "m",
+          "article": "il",
+          "plural": "teatri",
+          "ipa": "teˈatro"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "teatro / teatre: same word."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "teatro is identical in Spanish and Italian."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "teatro / teatre: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "teatro is identical in Spanish and Italian."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Tonight we're going to the theatre to see a play.",
-          "fr": "Ce soir, on va au théâtre voir une pièce.",
-          "ar": "الليلة سنذهب إلى المسرح لمشاهدة مسرحية.",
-          "es": "Esta noche vamos al [teatro] a ver una obra de Lorca.",
-          "ca": "Aquesta nit anem al [teatre] a veure una obra de Lorca.",
-          "it": "Stasera andiamo al [teatro] a vedere uno spettacolo."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Tonight we're going to the theatre to see a play.",
+            "fr": "Ce soir, on va au théâtre voir une pièce.",
+            "ar": "الليلة سنذهب إلى المسرح لمشاهدة مسرحية.",
+            "es": "Esta noche vamos al [teatro] a ver una obra de Lorca.",
+            "ca": "Aquesta nit anem al [teatre] a veure una obra de Lorca.",
+            "it": "Stasera andiamo al [teatro] a vedere uno spettacolo."
+          }
+        }
       ]
     },
     {
@@ -392,32 +859,78 @@
       "packs": [],
       "note": "Bridge in Catalan is 'pont', the same word as in French. Spanish 'puente' keeps the Latin 'pontem' with a different ending.",
       "forms": {
-        "en": {"lemma": "bridge"},
-        "fr": {"lemma": "pont", "gender": "m", "article": "le"},
-        "ar": {"lemma": "جسر", "vocalized": "جِسْر", "gender": "m"},
-        "es": {"lemma": "puente", "gender": "m", "article": "el", "plural": "puentes", "ipa": "ˈpwente"},
-        "ca": {"lemma": "pont", "gender": "m", "article": "el", "plural": "ponts", "ipa": "pont"},
-        "it": {"lemma": "ponte", "gender": "m", "article": "il", "plural": "ponti", "ipa": "ˈponte"}
+        "en": {
+          "lemma": "bridge"
+        },
+        "fr": {
+          "lemma": "pont",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "جسر",
+          "vocalized": "جِسْر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "puente",
+          "gender": "m",
+          "article": "el",
+          "plural": "puentes",
+          "ipa": "ˈpwente"
+        },
+        "ca": {
+          "lemma": "pont",
+          "gender": "m",
+          "article": "el",
+          "plural": "ponts",
+          "ipa": "pont"
+        },
+        "it": {
+          "lemma": "ponte",
+          "gender": "m",
+          "article": "il",
+          "plural": "ponti",
+          "ipa": "ˈponte"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "puente ~ pont. Same Latin root (pontem)."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "pont ~ ponte."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "puente ~ pont. Same Latin root (pontem)."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "pont ~ ponte."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "We cross the bridge to reach the old quarter.",
-          "fr": "On traverse le pont pour arriver dans le vieux quartier.",
-          "ar": "نعبر الجسر للوصول إلى الحي القديم.",
-          "es": "Cruzamos el [puente] para llegar al barrio antiguo.",
-          "ca": "Creuem el [pont] per arribar al barri antic.",
-          "it": "Attraversiamo il [ponte] per arrivare al centro storico."}},
-        {"register": "informal", "text": {
-          "en": "Walk over the bridge and you'll see the sea.",
-          "fr": "Traverse le pont et tu verras la mer.",
-          "ar": "اعبر الجسر وسترى البحر.",
-          "es": "Cruza el [puente] y verás el mar enseguida.",
-          "ca": "Creua el [pont] i ja veuràs el mar.",
-          "it": "Attraversa il [ponte] e vedrai il mare subito."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We cross the bridge to reach the old quarter.",
+            "fr": "On traverse le pont pour arriver dans le vieux quartier.",
+            "ar": "نعبر الجسر للوصول إلى الحي القديم.",
+            "es": "Cruzamos el [puente] para llegar al barrio antiguo.",
+            "ca": "Creuem el [pont] per arribar al barri antic.",
+            "it": "Attraversiamo il [ponte] per arrivare al centro storico."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Walk over the bridge and you'll see the sea.",
+            "fr": "Traverse le pont et tu verras la mer.",
+            "ar": "اعبر الجسر وسترى البحر.",
+            "es": "Cruza el [puente] y verás el mar enseguida.",
+            "ca": "Creua el [pont] i ja veuràs el mar.",
+            "it": "Attraversa il [ponte] e vedrai il mare subito."
+          }
+        }
       ]
     },
     {
@@ -431,25 +944,67 @@
       "packs": [],
       "note": "Fountains are a good meeting point. Drinking water from public fountains in Spain and Italy is usually safe; check for a sign if you're unsure.",
       "forms": {
-        "en": {"lemma": "fountain"},
-        "fr": {"lemma": "fontaine", "gender": "f", "article": "la"},
-        "ar": {"lemma": "نافورة", "vocalized": "نَافُورَة", "gender": "f"},
-        "es": {"lemma": "fuente", "gender": "f", "article": "la", "plural": "fuentes", "ipa": "ˈfwente"},
-        "ca": {"lemma": "font", "gender": "f", "article": "la", "plural": "fonts", "ipa": "fɔnt"},
-        "it": {"lemma": "fontana", "gender": "f", "article": "la", "plural": "fontane", "ipa": "fonˈtana"}
+        "en": {
+          "lemma": "fountain"
+        },
+        "fr": {
+          "lemma": "fontaine",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "نافورة",
+          "vocalized": "نَافُورَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "fuente",
+          "gender": "f",
+          "article": "la",
+          "plural": "fuentes",
+          "ipa": "ˈfwente"
+        },
+        "ca": {
+          "lemma": "font",
+          "gender": "f",
+          "article": "la",
+          "plural": "fonts",
+          "ipa": "fɔnt"
+        },
+        "it": {
+          "lemma": "fontana",
+          "gender": "f",
+          "article": "la",
+          "plural": "fontane",
+          "ipa": "fonˈtana"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "fuente / fontana: both from Latin fons."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "fuente ~ fontaine. Same Latin root."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "fuente / fontana: both from Latin fons."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "fuente ~ fontaine. Same Latin root."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "We sit by the fountain to eat a sandwich.",
-          "fr": "On s'assoit près de la fontaine pour manger un sandwich.",
-          "ar": "نجلس بجوار النافورة لنأكل شطيرة.",
-          "es": "Nos sentamos junto a la [fuente] a comer el bocadillo.",
-          "ca": "Ens asseiem al costat de la [font] a menjar un entrepà.",
-          "it": "Ci sediamo vicino alla [fontana] a mangiare un panino."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We sit by the fountain to eat a sandwich.",
+            "fr": "On s'assoit près de la fontaine pour manger un sandwich.",
+            "ar": "نجلس بجوار النافورة لنأكل شطيرة.",
+            "es": "Nos sentamos junto a la [fuente] a comer el bocadillo.",
+            "ca": "Ens asseiem al costat de la [font] a menjar un entrepà.",
+            "it": "Ci sediamo vicino alla [fontana] a mangiare un panino."
+          }
+        }
       ]
     },
     {
@@ -463,25 +1018,67 @@
       "packs": [],
       "note": "French 'château' can mean a castle or a country palace, and in many towns the word is used for any big old building.",
       "forms": {
-        "en": {"lemma": "castle"},
-        "fr": {"lemma": "château", "gender": "m", "article": "le"},
-        "ar": {"lemma": "قلعة", "vocalized": "قَلْعَة", "gender": "f"},
-        "es": {"lemma": "castillo", "gender": "m", "article": "el", "plural": "castillos", "ipa": "kasˈtiʎo"},
-        "ca": {"lemma": "castell", "gender": "m", "article": "el", "plural": "castells", "ipa": "kəsˈtɛʎ"},
-        "it": {"lemma": "castello", "gender": "m", "article": "il", "plural": "castelli", "ipa": "kasˈtɛllo"}
+        "en": {
+          "lemma": "castle"
+        },
+        "fr": {
+          "lemma": "château",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قلعة",
+          "vocalized": "قَلْعَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "castillo",
+          "gender": "m",
+          "article": "el",
+          "plural": "castillos",
+          "ipa": "kasˈtiʎo"
+        },
+        "ca": {
+          "lemma": "castell",
+          "gender": "m",
+          "article": "el",
+          "plural": "castells",
+          "ipa": "kəsˈtɛʎ"
+        },
+        "it": {
+          "lemma": "castello",
+          "gender": "m",
+          "article": "il",
+          "plural": "castelli",
+          "ipa": "kasˈtɛllo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "castillo / castell: same word."},
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "castell ~ château: both from Latin castellum."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "castillo / castell: same word."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "castell ~ château: both from Latin castellum."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "From the castle you can see the whole city.",
-          "fr": "Du château, on voit toute la ville, c'est magnifique.",
-          "ar": "من القلعة يمكنك أن ترى المدينة كلها.",
-          "es": "Desde el [castillo] se ve toda la ciudad, es precioso.",
-          "ca": "Des del [castell] es veu tota la ciutat, és preciós.",
-          "it": "Dal [castello] si vede tutta la città, è bellissimo."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "From the castle you can see the whole city.",
+            "fr": "Du château, on voit toute la ville, c'est magnifique.",
+            "ar": "من القلعة يمكنك أن ترى المدينة كلها.",
+            "es": "Desde el [castillo] se ve toda la ciudad, es precioso.",
+            "ca": "Des del [castell] es veu tota la ciutat, és preciós.",
+            "it": "Dal [castello] si vede tutta la città, è bellissimo."
+          }
+        }
       ]
     },
     {
@@ -492,35 +1089,81 @@
       "freq": 3,
       "emoji": "📮",
       "gloss_en": "post office",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "In Spain the post office is 'Correos' and the sign is yellow. In Italy the post office is 'Poste Italiane'. Parcels can be collected there with a notice.",
       "forms": {
-        "en": {"lemma": "post office"},
-        "fr": {"lemma": "bureau de poste", "gender": "m", "article": "le"},
-        "ar": {"lemma": "مكتب البريد", "vocalized": "مَكْتَب الْبَرِيد", "gender": "m"},
-        "es": {"lemma": "oficina de correos", "gender": "f", "article": "la", "plural": "oficinas de correos", "ipa": "ofiˈθina ðe koˈreos"},
-        "ca": {"lemma": "oficina de correus", "gender": "f", "article": "l'", "plural": "oficines de correus", "ipa": "ofiˈsinə ðə kuˈɾɛus"},
-        "it": {"lemma": "ufficio postale", "gender": "m", "article": "l'", "plural": "uffici postali", "ipa": "ufˈfitʃo postˈale"}
+        "en": {
+          "lemma": "post office"
+        },
+        "fr": {
+          "lemma": "bureau de poste",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مكتب البريد",
+          "vocalized": "مَكْتَب الْبَرِيد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "oficina de correos",
+          "gender": "f",
+          "article": "la",
+          "plural": "oficinas de correos",
+          "ipa": "ofiˈθina ðe koˈreos"
+        },
+        "ca": {
+          "lemma": "oficina de correus",
+          "gender": "f",
+          "article": "l'",
+          "plural": "oficines de correus",
+          "ipa": "ofiˈsinə ðə kuˈɾɛus"
+        },
+        "it": {
+          "lemma": "ufficio postale",
+          "gender": "m",
+          "article": "l'",
+          "plural": "uffici postali",
+          "ipa": "ufˈfitʃo postˈale"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "oficina / oficina: same word. Catalan 'correus' comes from the same root as Spanish 'correos'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses 'ufficio postale'. Don't translate 'correos' directly into Italian."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "oficina / oficina: same word. Catalan 'correus' comes from the same root as Spanish 'correos'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'ufficio postale'. Don't translate 'correos' directly into Italian."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I have to go to the post office to pick up a parcel.",
-          "fr": "Je dois aller au bureau de poste chercher un colis.",
-          "ar": "يجب أن أذهب إلى مكتب البريد لأستلم طرداً.",
-          "es": "Tengo que ir a la [oficina de correos] a recoger un paquete.",
-          "ca": "He d'anar a l'[oficina de correus] a recollir un paquet.",
-          "it": "Devo andare all'[ufficio postale] a ritirare un pacco."}},
-        {"register": "informal", "text": {
-          "en": "The post office is closed on Sundays, so go on Saturday.",
-          "fr": "Le bureau de poste est fermé le dimanche, alors vas-y samedi.",
-          "ar": "مكتب البريد مغلق يوم الأحد، فاذهب يوم السبت.",
-          "es": "La [oficina de correos] cierra los domingos, así que ve el sábado.",
-          "ca": "L'[oficina de correus] tanca els diumenges, així que hi vas dissabte.",
-          "it": "L'[ufficio postale] chiude la domenica, quindi vai sabato."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to go to the post office to pick up a parcel.",
+            "fr": "Je dois aller au bureau de poste chercher un colis.",
+            "ar": "يجب أن أذهب إلى مكتب البريد لأستلم طرداً.",
+            "es": "Tengo que ir a la [oficina de correos] a recoger un paquete.",
+            "ca": "He d'anar a l'[oficina de correus] a recollir un paquet.",
+            "it": "Devo andare all'[ufficio postale] a ritirare un pacco."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The post office is closed on Sundays, so go on Saturday.",
+            "fr": "Le bureau de poste est fermé le dimanche, alors vas-y samedi.",
+            "ar": "مكتب البريد مغلق يوم الأحد، فاذهب يوم السبت.",
+            "es": "La [oficina de correos] cierra los domingos, así que ve el sábado.",
+            "ca": "L'[oficina de correus] tanca els diumenges, així que hi vas dissabte.",
+            "it": "L'[ufficio postale] chiude la domenica, quindi vai sabato."
+          }
+        }
       ]
     },
     {
@@ -531,35 +1174,81 @@
       "freq": 3,
       "emoji": "🏢",
       "gloss_en": "building (block of flats, any building)",
-      "packs": ["flat_hunt"],
+      "packs": [],
       "note": "In Spain 'edificio' is any building; for a block of flats people often say 'la finca' or 'el bloque'. The 'portero' is the building's doorman in Spain.",
       "forms": {
-        "en": {"lemma": "building"},
-        "fr": {"lemma": "bâtiment", "gender": "m", "article": "le"},
-        "ar": {"lemma": "مبنى", "vocalized": "مَبْنًى", "gender": "m"},
-        "es": {"lemma": "edificio", "gender": "m", "article": "el", "plural": "edificios", "ipa": "eðiˈfiθjo"},
-        "ca": {"lemma": "edifici", "gender": "m", "article": "l'", "plural": "edificis", "ipa": "əðiˈfisi"},
-        "it": {"lemma": "edificio", "gender": "m", "article": "l'", "plural": "edifici", "ipa": "edifiˈtʃo"}
+        "en": {
+          "lemma": "building"
+        },
+        "fr": {
+          "lemma": "bâtiment",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مبنى",
+          "vocalized": "مَبْنًى",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "edificio",
+          "gender": "m",
+          "article": "el",
+          "plural": "edificios",
+          "ipa": "eðiˈfiθjo"
+        },
+        "ca": {
+          "lemma": "edifici",
+          "gender": "m",
+          "article": "l'",
+          "plural": "edificis",
+          "ipa": "əðiˈfisi"
+        },
+        "it": {
+          "lemma": "edificio",
+          "gender": "m",
+          "article": "l'",
+          "plural": "edifici",
+          "ipa": "edifiˈtʃo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "edificio / edifici: same Latin root (aedificium)."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French bâtiment comes from 'bâtir' (to build). Spanish 'edificio' is a different word."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "edificio / edifici: same Latin root (aedificium)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French bâtiment comes from 'bâtir' (to build). Spanish 'edificio' is a different word."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The building where I live has a lift and a concierge.",
-          "fr": "Le bâtiment où j'habite a un ascenseur et un gardien.",
-          "ar": "المبنى الذي أسكن فيه له مصعد وبواب.",
-          "es": "El [edificio] donde vivo tiene ascensor y portero.",
-          "ca": "L'[edifici] on visc té ascensor i porter.",
-          "it": "L'[edificio] dove abito ha l'ascensore e il portiere."}},
-        {"register": "informal", "text": {
-          "en": "Our building is very old, but the people are friendly.",
-          "fr": "Notre immeuble est très vieux, mais les gens sont sympas.",
-          "ar": "مبنانا قديم جداً، لكن الناس طيبون.",
-          "es": "Nuestro [edificio] es muy viejo, pero la gente es maja.",
-          "ca": "El nostre [edifici] és molt vell, però la gent és maca.",
-          "it": "Il nostro [edificio] è molto vecchio, ma la gente è simpatica."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The building where I live has a lift and a concierge.",
+            "fr": "Le bâtiment où j'habite a un ascenseur et un gardien.",
+            "ar": "المبنى الذي أسكن فيه له مصعد وبواب.",
+            "es": "El [edificio] donde vivo tiene ascensor y portero.",
+            "ca": "L'[edifici] on visc té ascensor i porter.",
+            "it": "L'[edificio] dove abito ha l'ascensore e il portiere."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Our building is very old, but the people are friendly.",
+            "fr": "Notre immeuble est très vieux, mais les gens sont sympas.",
+            "ar": "مبنانا قديم جداً، لكن الناس طيبون.",
+            "es": "Nuestro [edificio] es muy viejo, pero la gente es maja.",
+            "ca": "El nostre [edifici] és molt vell, però la gent és maca.",
+            "it": "Il nostro [edificio] è molto vecchio, ma la gente è simpatica."
+          }
+        }
       ]
     },
     {
@@ -570,35 +1259,84 @@
       "freq": 3,
       "emoji": "🏫",
       "gloss_en": "school (primary or secondary)",
-      "packs": ["flat_hunt"],
+      "packs": [],
       "note": "In Spain 'colegio' is the usual word for a children's school; 'escuela' also exists. Barcelona families usually say 'escola' for their kids' school.",
       "forms": {
-        "en": {"lemma": "school"},
-        "fr": {"lemma": "école", "gender": "f", "article": "l'"},
-        "ar": {"lemma": "مدرسة", "vocalized": "مَدْرَسَة", "gender": "f"},
-        "es": {"lemma": "colegio", "gender": "m", "article": "el", "plural": "colegios", "ipa": "koˈleχjo", "alt": ["escuela"]},
-        "ca": {"lemma": "escola", "gender": "f", "article": "l'", "plural": "escoles", "ipa": "əsˈkɔlə"},
-        "it": {"lemma": "scuola", "gender": "f", "article": "la", "plural": "scuole", "ipa": "ˈskwɔːla"}
+        "en": {
+          "lemma": "school"
+        },
+        "fr": {
+          "lemma": "école",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مدرسة",
+          "vocalized": "مَدْرَسَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "colegio",
+          "gender": "m",
+          "article": "el",
+          "plural": "colegios",
+          "ipa": "koˈleχjo",
+          "alt": [
+            "escuela"
+          ]
+        },
+        "ca": {
+          "lemma": "escola",
+          "gender": "f",
+          "article": "l'",
+          "plural": "escoles",
+          "ipa": "əsˈkɔlə"
+        },
+        "it": {
+          "lemma": "scuola",
+          "gender": "f",
+          "article": "la",
+          "plural": "scuole",
+          "ipa": "ˈskwɔːla"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'colegio' for a kids' school, Catalan 'escola'. Don't say 'colegi' for a primary school in Barcelona."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "escola / scuola: both from Latin schola."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'colegio' for a kids' school, Catalan 'escola'. Don't say 'colegi' for a primary school in Barcelona."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "escola / scuola: both from Latin schola."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The kids cycle to school every morning.",
-          "fr": "Les enfants vont à l'école à vélo tous les matins.",
-          "ar": "يذهب الأطفال إلى المدرسة بالدراجة كل صباح.",
-          "es": "Los niños van al [colegio] en bici cada mañana.",
-          "ca": "Els nens van a l'[escola] en bici cada matí.",
-          "it": "I bambini vanno a [scuola] in bici ogni mattina."}},
-        {"register": "neutral", "text": {
-          "en": "Is the school near the flat close to the park?",
-          "fr": "L'école près de l'appartement est-elle proche du parc ?",
-          "ar": "هل المدرسة القريبة من الشقة قريبة من الحديقة؟",
-          "es": "¿El [colegio] cercano al piso está cerca del parque?",
-          "ca": "L'[escola] propera al pis és a prop del parc?",
-          "it": "La [scuola] vicino all'appartamento è vicina al parco?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The kids cycle to school every morning.",
+            "fr": "Les enfants vont à l'école à vélo tous les matins.",
+            "ar": "يذهب الأطفال إلى المدرسة بالدراجة كل صباح.",
+            "es": "Los niños van al [colegio] en bici cada mañana.",
+            "ca": "Els nens van a l'[escola] en bici cada matí.",
+            "it": "I bambini vanno a [scuola] in bici ogni mattina."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the school near the flat close to the park?",
+            "fr": "L'école près de l'appartement est-elle proche du parc ?",
+            "ar": "هل المدرسة القريبة من الشقة قريبة من الحديقة؟",
+            "es": "¿El [colegio] cercano al piso está cerca del parque?",
+            "ca": "L'[escola] propera al pis és a prop del parc?",
+            "it": "La [scuola] vicino all'appartamento è vicina al parco?"
+          }
+        }
       ]
     },
     {
@@ -612,25 +1350,67 @@
       "packs": [],
       "note": "A famous monument is a good meeting point and a good tourist question: '¿Qué es ese monumento?'",
       "forms": {
-        "en": {"lemma": "monument"},
-        "fr": {"lemma": "monument", "gender": "m", "article": "le"},
-        "ar": {"lemma": "نصب تذكاري", "vocalized": "نُصْب تِذْكَارِيّ", "gender": "m"},
-        "es": {"lemma": "monumento", "gender": "m", "article": "el", "plural": "monumentos", "ipa": "monuˈmento"},
-        "ca": {"lemma": "monument", "gender": "m", "article": "el", "plural": "monuments", "ipa": "muˈnumən"},
-        "it": {"lemma": "monumento", "gender": "m", "article": "il", "plural": "monumenti", "ipa": "monuˈmento"}
+        "en": {
+          "lemma": "monument"
+        },
+        "fr": {
+          "lemma": "monument",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "نصب تذكاري",
+          "vocalized": "نُصْب تِذْكَارِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "monumento",
+          "gender": "m",
+          "article": "el",
+          "plural": "monumentos",
+          "ipa": "monuˈmento"
+        },
+        "ca": {
+          "lemma": "monument",
+          "gender": "m",
+          "article": "el",
+          "plural": "monuments",
+          "ipa": "muˈnumən"
+        },
+        "it": {
+          "lemma": "monumento",
+          "gender": "m",
+          "article": "il",
+          "plural": "monumenti",
+          "ipa": "monuˈmento"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "monumento is identical in Spanish and Italian."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "monumento ~ monument."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "monumento is identical in Spanish and Italian."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "monumento ~ monument."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "That monument is the symbol of the city.",
-          "fr": "Ce monument est le symbole de la ville.",
-          "ar": "هذا النصب التذكاري هو رمز المدينة.",
-          "es": "Ese [monumento] es el símbolo de la ciudad.",
-          "ca": "Aquest [monument] és el símbol de la ciutat.",
-          "it": "Quel [monumento] è il simbolo della città."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "That monument is the symbol of the city.",
+            "fr": "Ce monument est le symbole de la ville.",
+            "ar": "هذا النصب التذكاري هو رمز المدينة.",
+            "es": "Ese [monumento] es el símbolo de la ciudad.",
+            "ca": "Aquest [monument] és el símbol de la ciutat.",
+            "it": "Quel [monumento] è il simbolo della città."
+          }
+        }
       ]
     },
     {
@@ -644,25 +1424,67 @@
       "packs": [],
       "note": "Watch out: French 'tour' means tower, not the English 'tour' (trip). A Spanish 'tour' is also a trip, so say 'torre' for a tower.",
       "forms": {
-        "en": {"lemma": "tower"},
-        "fr": {"lemma": "tour", "gender": "f", "article": "la"},
-        "ar": {"lemma": "برج", "vocalized": "بُرْج", "gender": "m"},
-        "es": {"lemma": "torre", "gender": "f", "article": "la", "plural": "torres", "ipa": "ˈtore"},
-        "ca": {"lemma": "torre", "gender": "f", "article": "la", "plural": "torres", "ipa": "ˈtɔra"},
-        "it": {"lemma": "torre", "gender": "f", "article": "la", "plural": "torri", "ipa": "ˈtorre"}
+        "en": {
+          "lemma": "tower"
+        },
+        "fr": {
+          "lemma": "tour",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "برج",
+          "vocalized": "بُرْج",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "torre",
+          "gender": "f",
+          "article": "la",
+          "plural": "torres",
+          "ipa": "ˈtore"
+        },
+        "ca": {
+          "lemma": "torre",
+          "gender": "f",
+          "article": "la",
+          "plural": "torres",
+          "ipa": "ˈtɔra"
+        },
+        "it": {
+          "lemma": "torre",
+          "gender": "f",
+          "article": "la",
+          "plural": "torri",
+          "ipa": "ˈtorre"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "torre ~ tour: both from Latin turris, but French 'tour' has shortened."},
-        {"a": "fr", "b": "en", "type": "false_friend", "note": "French 'tour' = tower. English 'tour' = trip. Don't mix them up."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "torre ~ tour: both from Latin turris, but French 'tour' has shortened."
+        },
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "false_friend",
+          "note": "French 'tour' = tower. English 'tour' = trip. Don't mix them up."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "We climbed to the top of the tower to see the city.",
-          "fr": "On est monté au sommet de la tour pour voir la ville.",
-          "ar": "صعدنا إلى أعلى البرج لنرى المدينة.",
-          "es": "Subimos a lo alto de la [torre] para ver la ciudad.",
-          "ca": "Vam pujar a dalt de la [torre] per veure la ciutat.",
-          "it": "Siamo saliti in cima alla [torre] per vedere la città."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We climbed to the top of the tower to see the city.",
+            "fr": "On est monté au sommet de la tour pour voir la ville.",
+            "ar": "صعدنا إلى أعلى البرج لنرى المدينة.",
+            "es": "Subimos a lo alto de la [torre] para ver la ciudad.",
+            "ca": "Vam pujar a dalt de la [torre] per veure la ciutat.",
+            "it": "Siamo saliti in cima alla [torre] per vedere la città."
+          }
+        }
       ]
     },
     {
@@ -676,36 +1498,96 @@
       "packs": [],
       "note": "The Barcelona seafront is a favourite for an evening walk. The Arabic 'kornīsh' is from French 'corniche', so the word is familiar to you through Arabic.",
       "forms": {
-        "en": {"lemma": "seafront"},
-        "fr": {"lemma": "front de mer", "gender": "m", "article": "le"},
-        "ar": {"lemma": "كورنيش", "vocalized": "كُورْنِيش", "gender": "m"},
-        "es": {"lemma": "paseo marítimo", "gender": "m", "article": "el", "plural": "paseos marítimos", "ipa": "paˈseo maˈɾitimo"},
-        "ca": {"lemma": "passeig marítim", "gender": "m", "article": "el", "plural": "passeigs marítims", "ipa": "pəˈseɪʃ məˈɾitim"},
-        "it": {"lemma": "lungomare", "gender": "m", "article": "il", "plural": "lungomari", "ipa": "lungoˈmare"}
+        "en": {
+          "lemma": "seafront"
+        },
+        "fr": {
+          "lemma": "front de mer",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "كورنيش",
+          "vocalized": "كُورْنِيش",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "paseo marítimo",
+          "gender": "m",
+          "article": "el",
+          "plural": "paseos marítimos",
+          "ipa": "paˈseo maˈɾitimo"
+        },
+        "ca": {
+          "lemma": "passeig marítim",
+          "gender": "m",
+          "article": "el",
+          "plural": "passeigs marítims",
+          "ipa": "pəˈseɪʃ məˈɾitim"
+        },
+        "it": {
+          "lemma": "lungomare",
+          "gender": "m",
+          "article": "il",
+          "plural": "lungomari",
+          "ipa": "lungoˈmare"
+        }
       },
       "etymology": [
-        {"langs": ["ar"], "source_lang": "fr", "form": "corniche", "gloss": "cornice road along the coast", "note": "The Arabic word for a seafront road is a loan from French.", "confidence": "high"}
+        {
+          "langs": [
+            "ar"
+          ],
+          "source_lang": "fr",
+          "form": "corniche",
+          "gloss": "cornice road along the coast",
+          "note": "The Arabic word for a seafront road is a loan from French.",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "ar", "b": "fr", "type": "loan", "note": "كورنيش comes from French 'corniche'. Your Arabic gives you the French word for free."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "paseo / passeig: both from Latin passus (step)."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'lungomare' (long sea) is a different construction. Don't translate 'paseo marítimo' literally."}
+        {
+          "a": "ar",
+          "b": "fr",
+          "type": "loan",
+          "note": "كورنيش comes from French 'corniche'. Your Arabic gives you the French word for free."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "paseo / passeig: both from Latin passus (step)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'lungomare' (long sea) is a different construction. Don't translate 'paseo marítimo' literally."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "In the afternoons we walk along the seafront with friends.",
-          "fr": "L'après-midi, on se promène sur le front de mer avec des amis.",
-          "ar": "بعد الظهر نمشي على الكورنيش مع الأصدقاء.",
-          "es": "Por las tardes paseamos por el [paseo marítimo] con los amigos.",
-          "ca": "Les tardes passegem pel [passeig marítim] amb els amics.",
-          "it": "Il pomeriggio camminiamo sul [lungomare] con gli amici."}},
-        {"register": "informal", "text": {
-          "en": "Let's walk along the seafront after dinner.",
-          "fr": "Allons nous promener sur le front de mer après le dîner.",
-          "ar": "لنمشِ على الكورنيش بعد العشاء.",
-          "es": "Vamos a dar un paseo por el [paseo marítimo] después de cenar.",
-          "ca": "Anem a fer un volt pel [passeig marítim] després de sopar.",
-          "it": "Facciamo due passi sul [lungomare] dopo cena."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "In the afternoons we walk along the seafront with friends.",
+            "fr": "L'après-midi, on se promène sur le front de mer avec des amis.",
+            "ar": "بعد الظهر نمشي على الكورنيش مع الأصدقاء.",
+            "es": "Por las tardes paseamos por el [paseo marítimo] con los amigos.",
+            "ca": "Les tardes passegem pel [passeig marítim] amb els amics.",
+            "it": "Il pomeriggio camminiamo sul [lungomare] con gli amici."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's walk along the seafront after dinner.",
+            "fr": "Allons nous promener sur le front de mer après le dîner.",
+            "ar": "لنمشِ على الكورنيش بعد العشاء.",
+            "es": "Vamos a dar un paseo por el [paseo marítimo] después de cenar.",
+            "ca": "Anem a fer un volt pel [passeig marítim] després de sopar.",
+            "it": "Facciamo due passi sul [lungomare] dopo cena."
+          }
+        }
       ]
     }
   ]

@@ -3,439 +3,770 @@
   "theme": "admin",
   "concepts": [
     {
-      "id": "admin.appointment", "subtheme": "appointments", "pos": "noun", "cefr": "A1", "freq": 5, "emoji": "📅",
+      "id": "admin.appointment",
+      "subtheme": "appointments",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📅",
       "gloss_en": "appointment",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "italy_paperwork",
+        "spain_paperwork"
+      ],
       "note": "In Spain many offices only see people with a 'cita previa' (prior appointment) booked online. Check before you go; walking in is often refused.",
       "forms": {
-        "en": {"lemma": "appointment"},
-        "fr": {"lemma": "rendez-vous", "gender": "m", "article": "le", "plural": "rendez-vous"},
-        "ar": {"lemma": "موعد", "vocalized": "مَوْعِد", "gender": "m"},
-        "es": {"lemma": "cita", "gender": "f", "article": "la", "plural": "citas", "ipa": "ˈθita", "alt": ["cita previa"]},
-        "ca": {"lemma": "cita", "gender": "f", "article": "la", "plural": "cites", "ipa": "ˈsitə", "alt": ["cita prèvia"]},
-        "it": {"lemma": "appuntamento", "gender": "m", "article": "l'", "plural": "appuntamenti", "ipa": "appuntaˈmento"}
+        "en": {
+          "lemma": "appointment"
+        },
+        "fr": {
+          "lemma": "rendez-vous",
+          "gender": "m",
+          "article": "le",
+          "plural": "rendez-vous"
+        },
+        "ar": {
+          "lemma": "موعد",
+          "vocalized": "مَوْعِد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cita",
+          "gender": "f",
+          "article": "la",
+          "plural": "citas",
+          "ipa": "ˈθita",
+          "alt": [
+            "cita previa"
+          ]
+        },
+        "ca": {
+          "lemma": "cita",
+          "gender": "f",
+          "article": "la",
+          "plural": "cites",
+          "ipa": "ˈsitə",
+          "alt": [
+            "cita prèvia"
+          ]
+        },
+        "it": {
+          "lemma": "appuntamento",
+          "gender": "m",
+          "article": "l'",
+          "plural": "appuntamenti",
+          "ipa": "appuntaˈmento"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "cita is the same word in Spanish and Catalan."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish cita, Italian appuntamento: different words for the same thing. Don't say 'cita' in Italian."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cita is the same word in Spanish and Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish cita, Italian appuntamento: different words for the same thing. Don't say 'cita' in Italian."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Do you have an appointment?",
-          "fr": "Vous avez rendez-vous ?",
-          "ar": "هل لديك موعد؟",
-          "es": "¿Tiene usted [cita] previa?",
-          "ca": "Té [cita] prèvia?",
-          "it": "Ha un [appuntamento]?"}},
-        {"register": "neutral", "text": {
-          "en": "My appointment is on Tuesday morning.",
-          "fr": "Mon rendez-vous est mardi matin.",
-          "ar": "موعدي يوم الثلاثاء صباحًا.",
-          "es": "Mi [cita] es el martes por la mañana.",
-          "ca": "La meva [cita] és dimarts al matí.",
-          "it": "Il mio [appuntamento] è martedì mattina."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have an appointment?",
+            "fr": "Vous avez rendez-vous ?",
+            "ar": "هل لديك موعد؟",
+            "es": "¿Tiene usted [cita] previa?",
+            "ca": "Té [cita] prèvia?",
+            "it": "Ha un [appuntamento]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My appointment is on Tuesday morning.",
+            "fr": "Mon rendez-vous est mardi matin.",
+            "ar": "موعدي يوم الثلاثاء صباحًا.",
+            "es": "Mi [cita] es el martes por la mañana.",
+            "ca": "La meva [cita] és dimarts al matí.",
+            "it": "Il mio [appuntamento] è martedì mattina."
+          }
+        }
       ]
     },
     {
-      "id": "admin.have_appointment", "subtheme": "appointments", "pos": "phrase", "cefr": "A1", "freq": 5, "emoji": "✅",
+      "id": "admin.have_appointment",
+      "subtheme": "appointments",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "✅",
       "gloss_en": "I have an appointment",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
       "note": "Say this at the desk or the intercom, then your name. In Spain 'tengo cita' is the everyday form.",
       "forms": {
-        "en": {"lemma": "I have an appointment"},
-        "fr": {"lemma": "j'ai rendez-vous"},
-        "ar": {"lemma": "عندي موعد", "vocalized": "عِنْدِي مَوْعِد"},
-        "es": {"lemma": "tengo cita", "ipa": "ˈtengo ˈθita"},
-        "ca": {"lemma": "tinc cita", "ipa": "ˈtiŋk ˈsitə"},
-        "it": {"lemma": "ho un appuntamento", "ipa": "o un appuntaˈmento"}
+        "en": {
+          "lemma": "I have an appointment"
+        },
+        "fr": {
+          "lemma": "j'ai rendez-vous"
+        },
+        "ar": {
+          "lemma": "عندي موعد",
+          "vocalized": "عِنْدِي مَوْعِد"
+        },
+        "es": {
+          "lemma": "tengo cita",
+          "ipa": "ˈtengo ˈθita"
+        },
+        "ca": {
+          "lemma": "tinc cita",
+          "ipa": "ˈtiŋk ˈsitə"
+        },
+        "it": {
+          "lemma": "ho un appuntamento",
+          "ipa": "o un appuntaˈmento"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Good morning, I have an appointment at ten.",
-          "fr": "Bonjour, j'ai rendez-vous à dix heures.",
-          "ar": "صباح الخير، عندي موعد في العاشرة.",
-          "es": "Buenos días, [tengo cita] a las diez.",
-          "ca": "Bon dia, [tinc cita] a les deu.",
-          "it": "Buongiorno, [ho un appuntamento] alle dieci."}},
-        {"register": "formal", "text": {
-          "en": "Sorry, I don't have an appointment.",
-          "fr": "Désolé, je n'ai pas de rendez-vous.",
-          "ar": "آسف، ليس عندي موعد.",
-          "es": "Lo siento, pero no [tengo cita].",
-          "ca": "Ho sento, però no [tinc cita].",
-          "it": "Mi scusi, ma non [ho un appuntamento]."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Good morning, I have an appointment at ten.",
+            "fr": "Bonjour, j'ai rendez-vous à dix heures.",
+            "ar": "صباح الخير، عندي موعد في العاشرة.",
+            "es": "Buenos días, [tengo cita] a las diez.",
+            "ca": "Bon dia, [tinc cita] a les deu.",
+            "it": "Buongiorno, [ho un appuntamento] alle dieci."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Sorry, I don't have an appointment.",
+            "fr": "Désolé, je n'ai pas de rendez-vous.",
+            "ar": "آسف، ليس عندي موعد.",
+            "es": "Lo siento, pero no [tengo cita].",
+            "ca": "Ho sento, però no [tinc cita].",
+            "it": "Mi scusi, ma non [ho un appuntamento]."
+          }
+        }
       ]
     },
     {
-      "id": "admin.queue", "subtheme": "appointments", "pos": "noun", "cefr": "A1", "freq": 5, "emoji": "🚶",
-      "gloss_en": "queue (line of people)",
-      "packs": ["spain_paperwork", "italy_paperwork"],
-      "note": "Queuing is normal. Spanish 'cola', Catalan 'cua' and Italian 'coda' all work. 'Hacer cola' is the verb: to stand in line.",
-      "forms": {
-        "en": {"lemma": "queue"},
-        "fr": {"lemma": "file d'attente", "gender": "f", "article": "la"},
-        "ar": {"lemma": "طابور", "vocalized": "طَابُور", "gender": "m"},
-        "es": {"lemma": "cola", "gender": "f", "article": "la", "plural": "colas", "ipa": "ˈkola"},
-        "ca": {"lemma": "cua", "gender": "f", "article": "la", "plural": "cues", "ipa": "ˈkuə"},
-        "it": {"lemma": "coda", "gender": "f", "article": "la", "plural": "code", "ipa": "ˈkɔda"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "cola / cua: both from Latin cauda, 'tail'."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "cola / coda: the same Latin tail, so the same picture."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "There's a long queue at the window.",
-          "fr": "Il y a une longue file d'attente au guichet.",
-          "ar": "هناك طابور طويل عند الشباك.",
-          "es": "Hay mucha [cola] en la ventanilla.",
-          "ca": "Hi ha molta [cua] a la finestreta.",
-          "it": "C'è molta [coda] allo sportello."}},
-        {"register": "informal", "text": {
-          "en": "Get in the queue, I'll save your spot.",
-          "fr": "Mets-toi dans la file, je te garde la place.",
-          "ar": "قف في الطابور وسأحجز لك مكانك.",
-          "es": "Ponte en la [cola] y yo te guardo el sitio.",
-          "ca": "Posa't a la [cua], et guardo el lloc.",
-          "it": "Mettiti in [coda], ti tengo il posto."}}
-      ]
-    },
-    {
-      "id": "admin.turn", "subtheme": "appointments", "pos": "noun", "cefr": "A1", "freq": 4, "emoji": "🔢",
+      "id": "admin.turn",
+      "subtheme": "appointments",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🔢",
       "gloss_en": "turn (your number in the queue)",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
       "note": "The ticket you take from the machine. You are called by that number, so keep it visible.",
       "forms": {
-        "en": {"lemma": "turn"},
-        "fr": {"lemma": "tour", "gender": "m", "article": "le"},
-        "ar": {"lemma": "دور", "vocalized": "دَوْر", "gender": "m"},
-        "es": {"lemma": "turno", "gender": "m", "article": "el", "plural": "turnos", "ipa": "ˈturno"},
-        "ca": {"lemma": "torn", "gender": "m", "article": "el", "plural": "torns", "ipa": "ˈtorn"},
-        "it": {"lemma": "turno", "gender": "m", "article": "il", "plural": "turni", "ipa": "ˈturno"}
+        "en": {
+          "lemma": "turn"
+        },
+        "fr": {
+          "lemma": "tour",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دور",
+          "vocalized": "دَوْر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "turno",
+          "gender": "m",
+          "article": "el",
+          "plural": "turnos",
+          "ipa": "ˈturno"
+        },
+        "ca": {
+          "lemma": "torn",
+          "gender": "m",
+          "article": "el",
+          "plural": "torns",
+          "ipa": "ˈtorn"
+        },
+        "it": {
+          "lemma": "turno",
+          "gender": "m",
+          "article": "il",
+          "plural": "turni",
+          "ipa": "ˈturno"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "turno is the same word in Spanish and Italian."},
-        {"a": "es", "b": "ca", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "turno is the same word in Spanish and Italian."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Please take a number from the machine.",
-          "fr": "Prenez un ticket à la machine, s'il vous plaît.",
-          "ar": "خذ رقمًا من الآلة، من فضلك.",
-          "es": "Tome un [turno] de la máquina, por favor.",
-          "ca": "Agafi un [torn] de la màquina, si us plau.",
-          "it": "Prenda un [turno] dalla macchinetta, per favore."}},
-        {"register": "informal", "text": {
-          "en": "I have number forty-two.",
-          "fr": "J'ai le numéro quarante-deux.",
-          "ar": "رقمي اثنان وأربعون.",
-          "es": "Tengo el [turno] cuarenta y dos.",
-          "ca": "Tinc el [torn] quaranta-dos.",
-          "it": "Ho il [turno] quarantadue."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please take a number from the machine.",
+            "fr": "Prenez un ticket à la machine, s'il vous plaît.",
+            "ar": "خذ رقمًا من الآلة، من فضلك.",
+            "es": "Tome un [turno] de la máquina, por favor.",
+            "ca": "Agafi un [torn] de la màquina, si us plau.",
+            "it": "Prenda un [turno] dalla macchinetta, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have number forty-two.",
+            "fr": "J'ai le numéro quarante-deux.",
+            "ar": "رقمي اثنان وأربعون.",
+            "es": "Tengo el [turno] cuarenta y dos.",
+            "ca": "Tinc el [torn] quaranta-dos.",
+            "it": "Ho il [turno] quarantadue."
+          }
+        }
       ]
     },
     {
-      "id": "admin.counter", "subtheme": "appointments", "pos": "noun", "cefr": "A1", "freq": 5, "emoji": "🪟",
+      "id": "admin.counter",
+      "subtheme": "appointments",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🪟",
       "gloss_en": "counter / service window",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
       "note": "The numbered window where you are served. Each one is a different service. Ask the information desk which window is yours.",
       "forms": {
-        "en": {"lemma": "counter"},
-        "fr": {"lemma": "guichet", "gender": "m", "article": "le"},
-        "ar": {"lemma": "شباك", "vocalized": "شُبَّاك", "gender": "m"},
-        "es": {"lemma": "ventanilla", "gender": "f", "article": "la", "plural": "ventanillas", "ipa": "bentaˈniʎa"},
-        "ca": {"lemma": "finestreta", "gender": "f", "article": "la", "plural": "finestretes", "ipa": "finəsˈtɾetə"},
-        "it": {"lemma": "sportello", "gender": "m", "article": "lo", "plural": "sportelli", "ipa": "spoɾˈtɛllo"}
+        "en": {
+          "lemma": "counter"
+        },
+        "fr": {
+          "lemma": "guichet",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "شباك",
+          "vocalized": "شُبَّاك",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ventanilla",
+          "gender": "f",
+          "article": "la",
+          "plural": "ventanillas",
+          "ipa": "bentaˈniʎa"
+        },
+        "ca": {
+          "lemma": "finestreta",
+          "gender": "f",
+          "article": "la",
+          "plural": "finestretes",
+          "ipa": "finəsˈtɾetə"
+        },
+        "it": {
+          "lemma": "sportello",
+          "gender": "m",
+          "article": "lo",
+          "plural": "sportelli",
+          "ipa": "spoɾˈtɛllo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "ventanilla / finestreta: both from Latin fenestra, 'window'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish ventanilla comes from window; Italian sportello is a small door or counter. Different roots."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ventanilla / finestreta: both from Latin fenestra, 'window'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish ventanilla comes from window; Italian sportello is a small door or counter. Different roots."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Please go to window number three.",
-          "fr": "Allez au guichet numéro trois, s'il vous plaît.",
-          "ar": "اذهب إلى الشباك رقم ثلاثة، من فضلك.",
-          "es": "Vaya a la [ventanilla] número tres, por favor.",
-          "ca": "Vagi a la [finestreta] tres, si us plau.",
-          "it": "Vada allo [sportello] numero tre, per favore."}},
-        {"register": "neutral", "text": {
-          "en": "Is this the registration window?",
-          "fr": "C'est le guichet pour l'inscription ?",
-          "ar": "هل هذا الشباك للتسجيل؟",
-          "es": "¿Esta es la [ventanilla] del padrón?",
-          "ca": "Aquesta és la [finestreta] del padró?",
-          "it": "Questo è lo [sportello] per la residenza?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please go to window number three.",
+            "fr": "Allez au guichet numéro trois, s'il vous plaît.",
+            "ar": "اذهب إلى الشباك رقم ثلاثة، من فضلك.",
+            "es": "Vaya a la [ventanilla] número tres, por favor.",
+            "ca": "Vagi a la [finestreta] tres, si us plau.",
+            "it": "Vada allo [sportello] numero tre, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is this the registration window?",
+            "fr": "C'est le guichet pour l'inscription ?",
+            "ar": "هل هذا الشباك للتسجيل؟",
+            "es": "¿Esta es la [ventanilla] del padrón?",
+            "ca": "Aquesta és la [finestreta] del padró?",
+            "it": "Questo è lo [sportello] per la residenza?"
+          }
+        }
       ]
     },
     {
-      "id": "admin.waiting_room", "subtheme": "appointments", "pos": "noun", "cefr": "A1", "freq": 4, "emoji": "🪑",
-      "gloss_en": "waiting room",
-      "packs": ["spain_paperwork", "italy_paperwork"],
-      "note": "Sit down and wait; they call your number on a screen or aloud.",
-      "forms": {
-        "en": {"lemma": "waiting room"},
-        "fr": {"lemma": "salle d'attente", "gender": "f", "article": "la"},
-        "ar": {"lemma": "قاعة الانتظار", "vocalized": "قَاعَة اَلِانْتِظَار", "gender": "f"},
-        "es": {"lemma": "sala de espera", "gender": "f", "article": "la", "plural": "salas de espera", "ipa": "ˈsala de esˈpeɾa"},
-        "ca": {"lemma": "sala d'espera", "gender": "f", "article": "la", "plural": "sales d'espera", "ipa": "ˈsalə ðesˈpeɾə"},
-        "it": {"lemma": "sala d'attesa", "gender": "f", "article": "la", "plural": "sale d'attesa", "ipa": "ˈsala datˈtɛsa"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'espera' (wait) and French 'attente' (wait) use different roots."}
-      ],
-      "examples": [
-        {"register": "formal", "text": {
-          "en": "Please wait in the waiting room.",
-          "fr": "Attendez dans la salle d'attente, s'il vous plaît.",
-          "ar": "انتظر في قاعة الانتظار، من فضلك.",
-          "es": "Espere en la [sala de espera], por favor.",
-          "ca": "Esperi a la [sala d'espera], si us plau.",
-          "it": "Aspetti nella [sala d'attesa], per favore."}},
-        {"register": "neutral", "text": {
-          "en": "I've been in the waiting room for an hour.",
-          "fr": "Je suis dans la salle d'attente depuis une heure.",
-          "ar": "أنا في قاعة الانتظار منذ ساعة.",
-          "es": "Llevo una hora en la [sala de espera].",
-          "ca": "Fa una hora que sóc a la [sala d'espera].",
-          "it": "Sono nella [sala d'attesa] da un'ora."}}
-      ]
-    },
-    {
-      "id": "admin.who_is_last", "subtheme": "appointments", "pos": "phrase", "cefr": "A1", "freq": 5, "emoji": "❓",
+      "id": "admin.who_is_last",
+      "subtheme": "appointments",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "❓",
       "gloss_en": "who is the last one?",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
       "note": "Ask this when you join the back of a queue. The person who answers 'yo' or 'io' is in front of you; you then take their place.",
       "forms": {
-        "en": {"lemma": "who's last?"},
-        "fr": {"lemma": "qui est le dernier ?"},
-        "ar": {"lemma": "من الأخير؟", "vocalized": "مَنِ اَلْأَخِير؟"},
-        "es": {"lemma": "¿quién es el último?", "ipa": "ˈkjen es el ˈultimo"},
-        "ca": {"lemma": "qui és l'últim?", "ipa": "ki ɛs ˈultim"},
-        "it": {"lemma": "chi è l'ultimo?", "ipa": "ki ɛ lˈultimo"}
+        "en": {
+          "lemma": "who's last?"
+        },
+        "fr": {
+          "lemma": "qui est le dernier ?"
+        },
+        "ar": {
+          "lemma": "من الأخير؟",
+          "vocalized": "مَنِ اَلْأَخِير؟"
+        },
+        "es": {
+          "lemma": "¿quién es el último?",
+          "ipa": "ˈkjen es el ˈultimo"
+        },
+        "ca": {
+          "lemma": "qui és l'últim?",
+          "ipa": "ki ɛs ˈultim"
+        },
+        "it": {
+          "lemma": "chi è l'ultimo?",
+          "ipa": "ki ɛ lˈultimo"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "último / ultimo: same Latin word, same meaning."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "último / ultimo: same Latin word, same meaning."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Excuse me, who's last?",
-          "fr": "Excusez-moi, qui est le dernier ?",
-          "ar": "معذرةً، من الأخير؟",
-          "es": "Perdone, ¿quién es el [último]?",
-          "ca": "Perdoni, qui és l'[últim]?",
-          "it": "Scusi, chi è l'[ultimo]?"}},
-        {"register": "informal", "text": {
-          "en": "Who's the last one in the queue?",
-          "fr": "Qui est le dernier dans la file ?",
-          "ar": "من الأخير في الطابور؟",
-          "es": "¿Quién es el [último] de la cola?",
-          "ca": "Qui és l'[últim] de la cua?",
-          "it": "Chi è l'[ultimo] della coda?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me, who's last?",
+            "fr": "Excusez-moi, qui est le dernier ?",
+            "ar": "معذرةً، من الأخير؟",
+            "es": "Perdone, ¿quién es el [último]?",
+            "ca": "Perdoni, qui és l'[últim]?",
+            "it": "Scusi, chi è l'[ultimo]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Who's the last one in the queue?",
+            "fr": "Qui est le dernier dans la file ?",
+            "ar": "من الأخير في الطابور؟",
+            "es": "¿Quién es el [último] de la cola?",
+            "ca": "Qui és l'[últim] de la cua?",
+            "it": "Chi è l'[ultimo] della coda?"
+          }
+        }
       ]
     },
     {
-      "id": "admin.my_turn", "subtheme": "appointments", "pos": "phrase", "cefr": "A2", "freq": 4, "emoji": "🙋",
+      "id": "admin.my_turn",
+      "subtheme": "appointments",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🙋",
       "gloss_en": "it's my turn",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
       "note": "Spanish 'me toca' literally means 'it touches me'. In Italian 'tocca a me' is the same idea.",
       "forms": {
-        "en": {"lemma": "it's my turn"},
-        "fr": {"lemma": "c'est mon tour"},
-        "ar": {"lemma": "دوري", "vocalized": "دَوْرِي"},
-        "es": {"lemma": "me toca a mí", "ipa": "me ˈtoka a ˈmi"},
-        "ca": {"lemma": "és el meu torn", "ipa": "ɛs əl ˈmew ˈtorn"},
-        "it": {"lemma": "tocca a me", "ipa": "ˈtokka a me"}
+        "en": {
+          "lemma": "it's my turn"
+        },
+        "fr": {
+          "lemma": "c'est mon tour"
+        },
+        "ar": {
+          "lemma": "دوري",
+          "vocalized": "دَوْرِي"
+        },
+        "es": {
+          "lemma": "me toca a mí",
+          "ipa": "me ˈtoka a ˈmi"
+        },
+        "ca": {
+          "lemma": "és el meu torn",
+          "ipa": "ɛs əl ˈmew ˈtorn"
+        },
+        "it": {
+          "lemma": "tocca a me",
+          "ipa": "ˈtokka a me"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "tocar / toccare: both from the same Latin root."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tocar / toccare: both from the same Latin root."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Excuse me, is it my turn?",
-          "fr": "Excusez-moi, c'est mon tour ?",
-          "ar": "عذرًا، هل جاء دوري؟",
-          "es": "Disculpe, ¿[me toca a mí]?",
-          "ca": "Perdoni, [és el meu torn]?",
-          "it": "Scusi, [tocca a me]?"}},
-        {"register": "informal", "text": {
-          "en": "Finally, it's my turn.",
-          "fr": "Enfin, c'est mon tour.",
-          "ar": "أخيرًا، جاء دوري.",
-          "es": "Por fin, [me toca a mí].",
-          "ca": "Per fi, [és el meu torn].",
-          "it": "Finalmente, [tocca a me]."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me, is it my turn?",
+            "fr": "Excusez-moi, c'est mon tour ?",
+            "ar": "عذرًا، هل جاء دوري؟",
+            "es": "Disculpe, ¿[me toca a mí]?",
+            "ca": "Perdoni, [és el meu torn]?",
+            "it": "Scusi, [tocca a me]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Finally, it's my turn.",
+            "fr": "Enfin, c'est mon tour.",
+            "ar": "أخيرًا، جاء دوري.",
+            "es": "Por fin, [me toca a mí].",
+            "ca": "Per fi, [és el meu torn].",
+            "it": "Finalmente, [tocca a me]."
+          }
+        }
       ]
     },
     {
-      "id": "admin.office_hours", "subtheme": "appointments", "pos": "phrase", "cefr": "A2", "freq": 4, "emoji": "🕘",
+      "id": "admin.office_hours",
+      "subtheme": "appointments",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🕘",
       "gloss_en": "public opening hours",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
       "note": "Public hours are often shorter than the building's opening hours. Check the door or website before you go.",
       "forms": {
-        "en": {"lemma": "public opening hours"},
-        "fr": {"lemma": "horaires d'ouverture au public"},
-        "ar": {"lemma": "ساعات العمل للجمهور", "vocalized": "سَاعَات اَلْعَمَل لِلْجُمْهُور"},
-        "es": {"lemma": "horario de atención al público", "ipa": "oˈɾaɾjo ðe atenˈθjon al puˈβliko"},
-        "ca": {"lemma": "horari d'atenció al públic", "ipa": "uˈɾaɾi ˈdatənˈsiu əl ˈpubləkə"},
-        "it": {"lemma": "orario di apertura al pubblico", "ipa": "oˈrarjo di aperˈtura al ˈpubbliko"}
+        "en": {
+          "lemma": "public opening hours"
+        },
+        "fr": {
+          "lemma": "horaires d'ouverture au public"
+        },
+        "ar": {
+          "lemma": "ساعات العمل للجمهور",
+          "vocalized": "سَاعَات اَلْعَمَل لِلْجُمْهُور"
+        },
+        "es": {
+          "lemma": "horario de atención al público",
+          "ipa": "oˈɾaɾjo ðe atenˈθjon al puˈβliko"
+        },
+        "ca": {
+          "lemma": "horari d'atenció al públic",
+          "ipa": "uˈɾaɾi ˈdatənˈsiu əl ˈpubləkə"
+        },
+        "it": {
+          "lemma": "orario di apertura al pubblico",
+          "ipa": "oˈrarjo di aperˈtura al ˈpubbliko"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'atención al público' (public service) vs Italian 'apertura al pubblico' (opening to the public)."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'atención al público' (public service) vs Italian 'apertura al pubblico' (opening to the public)."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "What are the public opening hours?",
-          "fr": "Quels sont les horaires d'ouverture au public ?",
-          "ar": "ما هي ساعات العمل للجمهور؟",
-          "es": "¿Cuál es el [horario de atención al público]?",
-          "ca": "Quin és l'[horari d'atenció al públic]?",
-          "it": "Quali sono gli [orari di apertura al pubblico]?"}},
-        {"register": "neutral", "text": {
-          "en": "Sorry, the public hours have already ended.",
-          "fr": "Désolé, les horaires pour le public sont terminés.",
-          "ar": "آسف، انتهت ساعات العمل للجمهور.",
-          "es": "Lo siento, el [horario de atención al público] ya ha terminado.",
-          "ca": "Ho sento, [l'horari d'atenció al públic] ja s'ha acabat.",
-          "it": "Mi dispiace, [l'orario di apertura al pubblico] è finito."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "What are the public opening hours?",
+            "fr": "Quels sont les horaires d'ouverture au public ?",
+            "ar": "ما هي ساعات العمل للجمهور؟",
+            "es": "¿Cuál es el [horario de atención al público]?",
+            "ca": "Quin és l'[horari d'atenció al públic]?",
+            "it": "Quali sono gli [orari di apertura al pubblico]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, the public hours have already ended.",
+            "fr": "Désolé, les horaires pour le public sont terminés.",
+            "ar": "آسف، انتهت ساعات العمل للجمهور.",
+            "es": "Lo siento, el [horario de atención al público] ya ha terminado.",
+            "ca": "Ho sento, [l'horari d'atenció al públic] ja s'ha acabat.",
+            "it": "Mi dispiace, [l'orario di apertura al pubblico] è finito."
+          }
+        }
       ]
     },
     {
-      "id": "admin.arrive_early", "subtheme": "appointments", "pos": "phrase", "cefr": "A2", "freq": 3, "emoji": "⏰",
+      "id": "admin.arrive_early",
+      "subtheme": "appointments",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "⏰",
       "gloss_en": "to arrive early",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "italy_paperwork"
+      ],
       "note": "Arriving early does not guarantee being seen first. It does reduce the chance of waiting for hours.",
       "forms": {
-        "en": {"lemma": "arrive early"},
-        "fr": {"lemma": "arriver en avance"},
-        "ar": {"lemma": "الوصول مبكرًا", "vocalized": "اَلْوُصُول مُبَكِّرًا"},
-        "es": {"lemma": "llegar con antelación", "ipa": "ʎeˈɣaɾ kon anteˈlaθjon"},
-        "ca": {"lemma": "arribar amb antelació", "ipa": "əɾiˈβa əm ənteləˈsiu"},
-        "it": {"lemma": "arrivare in anticipo", "ipa": "arriˈvare in anˈtʃipo"}
+        "en": {
+          "lemma": "arrive early"
+        },
+        "fr": {
+          "lemma": "arriver en avance"
+        },
+        "ar": {
+          "lemma": "الوصول مبكرًا",
+          "vocalized": "اَلْوُصُول مُبَكِّرًا"
+        },
+        "es": {
+          "lemma": "llegar con antelación",
+          "ipa": "ʎeˈɣaɾ kon anteˈlaθjon"
+        },
+        "ca": {
+          "lemma": "arribar amb antelació",
+          "ipa": "əɾiˈβa əm ənteləˈsiu"
+        },
+        "it": {
+          "lemma": "arrivare in anticipo",
+          "ipa": "arriˈvare in anˈtʃipo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "It is wise to arrive early.",
-          "fr": "Il vaut mieux arriver en avance.",
-          "ar": "من الأفضل الوصول مبكرًا.",
-          "es": "Conviene [llegar con antelación].",
-          "ca": "Convé [arribar amb antelació].",
-          "it": "Conviene [arrivare in anticipo]."}},
-        {"register": "neutral", "text": {
-          "en": "I arrived early, but the queue was long.",
-          "fr": "Je suis arrivé en avance, mais la file était longue.",
-          "ar": "وصلتُ مبكرًا، لكن الطابور كان طويلًا.",
-          "es": "[Llegué con antelación], pero había mucha cola.",
-          "ca": "[Vaig arribar amb antelació], però hi havia molta cua.",
-          "it": "[Sono arrivato in anticipo], ma c'era molta coda."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "It is wise to arrive early.",
+            "fr": "Il vaut mieux arriver en avance.",
+            "ar": "من الأفضل الوصول مبكرًا.",
+            "es": "Conviene [llegar con antelación].",
+            "ca": "Convé [arribar amb antelació].",
+            "it": "Conviene [arrivare in anticipo]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I arrived early, but the queue was long.",
+            "fr": "Je suis arrivé en avance, mais la file était longue.",
+            "ar": "وصلتُ مبكرًا، لكن الطابور كان طويلًا.",
+            "es": "[Llegué con antelación], pero había mucha cola.",
+            "ca": "[Vaig arribar amb antelació], però hi havia molta cua.",
+            "it": "[Sono arrivato in anticipo], ma c'era molta coda."
+          }
+        }
       ]
     },
     {
-      "id": "admin.delay", "subtheme": "appointments", "pos": "noun", "cefr": "A2", "freq": 3, "emoji": "⏳",
-      "gloss_en": "delay (waiting time or lateness)",
-      "packs": ["spain_paperwork", "italy_paperwork"],
-      "note": "Used for 'you are late' and for 'the office is running late'. Spanish 'retraso' and Italian 'ritardo' do not share a root.",
-      "forms": {
-        "en": {"lemma": "delay"},
-        "fr": {"lemma": "retard", "gender": "m", "article": "le"},
-        "ar": {"lemma": "تأخير", "vocalized": "تَأْخِير", "gender": "m"},
-        "es": {"lemma": "retraso", "gender": "m", "article": "el", "plural": "retrasos", "ipa": "reˈtɾaso"},
-        "ca": {"lemma": "retard", "gender": "m", "article": "el", "plural": "retards", "ipa": "rəˈtaɾ"},
-        "it": {"lemma": "ritardo", "gender": "m", "article": "il", "plural": "ritardi", "ipa": "riˈtardo"}
-      },
-      "links": [
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "retard is the same word in Catalan and French."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "retraso (ES) vs ritardo (IT): the ideas match, the words do not."}
-      ],
-      "examples": [
-        {"register": "formal", "text": {
-          "en": "Sorry for the delay.",
-          "fr": "Désolé pour le retard.",
-          "ar": "آسف على التأخير.",
-          "es": "Perdone el [retraso], por favor.",
-          "ca": "Perdoni el [retard].",
-          "it": "Mi scusi per il [ritardo]."}},
-        {"register": "neutral", "text": {
-          "en": "There's an hour's delay.",
-          "fr": "Il y a une heure de retard.",
-          "ar": "هناك تأخير ساعة.",
-          "es": "Hay un [retraso] de una hora.",
-          "ca": "Hi ha un [retard] d'una hora.",
-          "it": "C'è un [ritardo] di un'ora."}}
-      ]
-    },
-    {
-      "id": "admin.file_number", "subtheme": "appointments", "pos": "noun", "cefr": "A2", "freq": 3, "emoji": "🗃️",
+      "id": "admin.file_number",
+      "subtheme": "appointments",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🗃️",
       "gloss_en": "file number (case reference)",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [],
       "note": "The reference number an office gives your case. Write it on every email and bring it to every visit.",
       "forms": {
-        "en": {"lemma": "file number"},
-        "fr": {"lemma": "numéro de dossier", "gender": "m", "article": "le"},
-        "ar": {"lemma": "رقم الملف", "vocalized": "رَقْم اَلْمِلَفّ", "gender": "m"},
-        "es": {"lemma": "número de expediente", "gender": "m", "article": "el", "plural": "números de expediente", "ipa": "ˈnumeɾo ðe ekspeˈðjente"},
-        "ca": {"lemma": "número d'expedient", "gender": "m", "article": "el", "plural": "números d'expedient", "ipa": "ˈnumərɔ dəkspəˈðjen"},
-        "it": {"lemma": "numero di pratica", "gender": "m", "article": "il", "plural": "numeri di pratica", "ipa": "ˈnumero di ˈpratika"}
+        "en": {
+          "lemma": "file number"
+        },
+        "fr": {
+          "lemma": "numéro de dossier",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "رقم الملف",
+          "vocalized": "رَقْم اَلْمِلَفّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "número de expediente",
+          "gender": "m",
+          "article": "el",
+          "plural": "números de expediente",
+          "ipa": "ˈnumeɾo ðe ekspeˈðjente"
+        },
+        "ca": {
+          "lemma": "número d'expedient",
+          "gender": "m",
+          "article": "el",
+          "plural": "números d'expedient",
+          "ipa": "ˈnumərɔ dəkspəˈðjen"
+        },
+        "it": {
+          "lemma": "numero di pratica",
+          "gender": "m",
+          "article": "il",
+          "plural": "numeri di pratica",
+          "ipa": "ˈnumero di ˈpratika"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "divergent", "note": "expediente (ES) and pratica (IT) both mean a case file, but 'pratica' also means practice."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "expediente (ES) and pratica (IT) both mean a case file, but 'pratica' also means practice."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Write down your file number.",
-          "fr": "Notez votre numéro de dossier.",
-          "ar": "اكتب رقم ملفك.",
-          "es": "Anote su [número de expediente].",
-          "ca": "Anoti el seu [número d'expedient].",
-          "it": "Scriva il suo [numero di pratica]."}},
-        {"register": "formal", "text": {
-          "en": "Could you give me your file number, please?",
-          "fr": "Pouvez-vous me donner votre numéro de dossier ?",
-          "ar": "هل يمكنك أن تعطيني رقم ملفك؟",
-          "es": "¿Me da su [número de expediente], por favor?",
-          "ca": "Em dona el seu [número d'expedient], si us plau?",
-          "it": "Mi dà il suo [numero di pratica], per favore?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Write down your file number.",
+            "fr": "Notez votre numéro de dossier.",
+            "ar": "اكتب رقم ملفك.",
+            "es": "Anote su [número de expediente].",
+            "ca": "Anoti el seu [número d'expedient].",
+            "it": "Scriva il suo [numero di pratica]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you give me your file number, please?",
+            "fr": "Pouvez-vous me donner votre numéro de dossier ?",
+            "ar": "هل يمكنك أن تعطيني رقم ملفك؟",
+            "es": "¿Me da su [número de expediente], por favor?",
+            "ca": "Em dona el seu [número d'expedient], si us plau?",
+            "it": "Mi dà il suo [numero di pratica], per favore?"
+          }
+        }
       ]
     },
     {
-      "id": "admin.change_appointment", "subtheme": "appointments", "pos": "phrase", "cefr": "A2", "freq": 3, "emoji": "🔁",
+      "id": "admin.change_appointment",
+      "subtheme": "appointments",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔁",
       "gloss_en": "to change an appointment",
-      "packs": ["spain_paperwork", "italy_paperwork"],
+      "packs": [],
       "note": "Try the online booking system first. If it does not allow changes, call or write to the office.",
       "forms": {
-        "en": {"lemma": "change the appointment"},
-        "fr": {"lemma": "changer le rendez-vous"},
-        "ar": {"lemma": "تغيير الموعد", "vocalized": "تَغْيِير اَلْمَوْعِد"},
-        "es": {"lemma": "cambiar la cita", "ipa": "kamˈbjaɾ la ˈθita"},
-        "ca": {"lemma": "canviar la cita", "ipa": "kəmˈbja la ˈsitə"},
-        "it": {"lemma": "spostare l'appuntamento", "ipa": "spostaˈre lappuntaˈmento"}
+        "en": {
+          "lemma": "change the appointment"
+        },
+        "fr": {
+          "lemma": "changer le rendez-vous"
+        },
+        "ar": {
+          "lemma": "تغيير الموعد",
+          "vocalized": "تَغْيِير اَلْمَوْعِد"
+        },
+        "es": {
+          "lemma": "cambiar la cita",
+          "ipa": "kamˈbjaɾ la ˈθita"
+        },
+        "ca": {
+          "lemma": "canviar la cita",
+          "ipa": "kəmˈbja la ˈsitə"
+        },
+        "it": {
+          "lemma": "spostare l'appuntamento",
+          "ipa": "spostaˈre lappuntaˈmento"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I'd like to change my appointment to Thursday.",
-          "fr": "Je voudrais changer mon rendez-vous pour jeudi.",
-          "ar": "أريد تغيير موعدي إلى يوم الخميس.",
-          "es": "Quiero [cambiar la cita] para el jueves.",
-          "ca": "Vull [canviar la cita] per a dijous.",
-          "it": "Vorrei [spostare l'appuntamento] a giovedì."}},
-        {"register": "formal", "text": {
-          "en": "Can I change my appointment by phone?",
-          "fr": "Puis-je changer mon rendez-vous par téléphone ?",
-          "ar": "هل يمكنني تغيير موعدي عن طريق الهاتف؟",
-          "es": "¿Puedo [cambiar la cita] por teléfono?",
-          "ca": "Puc [canviar la cita] per telèfon?",
-          "it": "Posso [spostare l'appuntamento] per telefono?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like to change my appointment to Thursday.",
+            "fr": "Je voudrais changer mon rendez-vous pour jeudi.",
+            "ar": "أريد تغيير موعدي إلى يوم الخميس.",
+            "es": "Quiero [cambiar la cita] para el jueves.",
+            "ca": "Vull [canviar la cita] per a dijous.",
+            "it": "Vorrei [spostare l'appuntamento] a giovedì."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can I change my appointment by phone?",
+            "fr": "Puis-je changer mon rendez-vous par téléphone ?",
+            "ar": "هل يمكنني تغيير موعدي عن طريق الهاتف؟",
+            "es": "¿Puedo [cambiar la cita] por teléfono?",
+            "ca": "Puc [canviar la cita] per telèfon?",
+            "it": "Posso [spostare l'appuntamento] per telefono?"
+          }
+        }
       ]
     }
   ]

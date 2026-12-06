@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "theme": "health",
+  "concepts": [
+    {
+      "id": "health.emergency_number",
+      "subtheme": "emergency",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🆘",
+      "gloss_en": "to call 112",
+      "packs": [
+        "emergency"
+      ],
+      "note": "112 works across Spain, Italy and Catalonia for police, fire and ambulance. Italy also uses 118 for ambulance. You can say 'urgencia' or 'emergencia' and the operator will ask your location first.",
+      "forms": {
+        "en": {
+          "lemma": "call 112"
+        },
+        "fr": {
+          "lemma": "appeler le 112"
+        },
+        "ar": {
+          "lemma": "اتصل بالرقم 112",
+          "vocalized": "اِتَّصِلْ بِالرَّقْمِ ١١٢"
+        },
+        "es": {
+          "lemma": "llamar al 112",
+          "alt": [
+            "llamar al 112 de emergencias"
+          ],
+          "ipa": "ʎaˈmaɾ al uˈno uˈno ˈdos"
+        },
+        "ca": {
+          "lemma": "trucar al 112",
+          "alt": [
+            "trucar al 112 d'emergències"
+          ],
+          "ipa": "tɾuˈkaɾ əl ˈunu ˈunu ˈdos"
+        },
+        "it": {
+          "lemma": "chiamare il 112",
+          "alt": [
+            "chiamare il 118"
+          ],
+          "ipa": "kjaˈmaːre il ˈuno ˈuno ˈdwe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'llamar' (call on the phone) and Catalan 'trucar'. In Barcelona you'll hear 'trucar' every day."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Quick, call 112!",
+            "fr": "Vite, appelez le 112 !",
+            "ar": "بسرعة، اتصل بالرقم ١١٢!",
+            "es": "¡Rápido, [llame al 112]!",
+            "ca": "Ràpid, [truqui al 112]!",
+            "it": "Presto, [chiami il 112]!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "If it's serious, call 112 straight away.",
+            "fr": "Si c'est grave, appelez le 112 tout de suite.",
+            "ar": "إذا كانت الحالة خطيرة، اتصل بالرقم ١١٢ فورا.",
+            "es": "Si es grave, [llame al 112] enseguida.",
+            "ca": "Si és greu, [truqui al 112] immediatament.",
+            "it": "Se è grave, [chiami il 112] subito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.ambulance",
+      "subtheme": "emergency",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🚑",
+      "gloss_en": "ambulance",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Ambulances in Spain and Italy are free in an emergency, but a non-urgent transfer may be charged. Say the address clearly and the floor.",
+      "forms": {
+        "en": {
+          "lemma": "ambulance"
+        },
+        "fr": {
+          "lemma": "ambulance",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "سيارة إسعاف",
+          "vocalized": "سَيَّارَة إِسْعَاف",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "ambulancia",
+          "gender": "f",
+          "article": "la",
+          "plural": "ambulancias",
+          "ipa": "ambuˈlanθja"
+        },
+        "ca": {
+          "lemma": "ambulància",
+          "gender": "f",
+          "article": "l'",
+          "plural": "ambulàncies",
+          "ipa": "əmbuˈlansiə"
+        },
+        "it": {
+          "lemma": "ambulanza",
+          "gender": "f",
+          "article": "l'",
+          "plural": "ambulanze",
+          "ipa": "ambuˈlantsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ambulancia ~ ambulance, same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ambulancia ~ ambulanza, same Latin ambulare (to walk)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We called an ambulance; it will be here in ten minutes.",
+            "fr": "On a appelé une ambulance, elle arrive dans dix minutes.",
+            "ar": "اتصلنا بسيارة إسعاف، ستصل خلال عشر دقائق.",
+            "es": "Hemos llamado a una [ambulancia], llega en diez minutos.",
+            "ca": "Hem trucat una [ambulància], arriba en deu minuts.",
+            "it": "Abbiamo chiamato un'[ambulanza], arriva fra dieci minuti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The ambulance arrived in five minutes.",
+            "fr": "L'ambulance est arrivée en cinq minutes.",
+            "ar": "وصلت سيارة الإسعاف في خمس دقائق.",
+            "es": "La [ambulancia] ha llegado en cinco minutos.",
+            "ca": "L'[ambulància] ha arribat en cinc minuts.",
+            "it": "L'[ambulanza] è arrivata in cinque minuti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.help",
+      "subtheme": "emergency",
+      "pos": "interj",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙋",
+      "gloss_en": "help!",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Shout the word in the local language, it gets people moving. 'Socorro' is also used in Spain and 'Socors' in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "Help!"
+        },
+        "fr": {
+          "lemma": "Au secours !"
+        },
+        "ar": {
+          "lemma": "النجدة!",
+          "vocalized": "النَّجْدَة!"
+        },
+        "es": {
+          "lemma": "¡Ayuda!",
+          "alt": [
+            "¡Socorro!"
+          ],
+          "ipa": "aˈjuða"
+        },
+        "ca": {
+          "lemma": "Ajuda!",
+          "alt": [
+            "Socors!"
+          ],
+          "ipa": "əˈʒuðə"
+        },
+        "it": {
+          "lemma": "Aiuto!",
+          "alt": [
+            "Soccorso!"
+          ],
+          "ipa": "aˈjuːto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ayuda ~ aiuto, both from Latin adiutare (to help)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'Au secours!' has no Spanish or Italian match. Don't translate it word for word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Help! I fell and I can't get up.",
+            "fr": "Au secours ! Je suis tombé et je ne peux pas me relever.",
+            "ar": "النجدة! لقد سقطت ولا أستطيع النهوض.",
+            "es": "[¡Ayuda!] Me he caído y no puedo levantarme.",
+            "ca": "[Ajuda]! He caigut i no em puc aixecar.",
+            "it": "[Aiuto]! Sono caduto e non riesco ad alzarmi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Help! Someone please call an ambulance!",
+            "fr": "Au secours ! Quelqu'un, appelez une ambulance !",
+            "ar": "النجدة! من فضلكم، اتصلوا بسيارة إسعاف!",
+            "es": "[¡Socorro!] ¡Que alguien llame a una ambulancia!",
+            "ca": "[Socors]! Que algú truqui una ambulància!",
+            "it": "[Aiuto]! Qualcuno chiami un'ambulanza!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.its_an_emergency",
+      "subtheme": "emergency",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🚨",
+      "gloss_en": "it's an emergency",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Say it first so people understand you need help now. 'Emergencia' is for life-threatening cases; 'urgencia' is the wording used for a less serious situation.",
+      "forms": {
+        "en": {
+          "lemma": "it's an emergency"
+        },
+        "fr": {
+          "lemma": "c'est une urgence"
+        },
+        "ar": {
+          "lemma": "هذه حالة طارئة",
+          "vocalized": "هَذِهِ حَالَة طَارِئَة"
+        },
+        "es": {
+          "lemma": "es una emergencia",
+          "ipa": "es ˈuna emeɾˈxenθja"
+        },
+        "ca": {
+          "lemma": "és una emergència",
+          "ipa": "ˈɛz ˈunə əmərˈʒɛnsiə"
+        },
+        "it": {
+          "lemma": "è un'emergenza",
+          "ipa": "ɛ un emerˈdʒɛntsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'emergencia' and French 'urgence' are different words for the same situation. Don't translate 'urgence' into Spanish as 'urgencia' in the sense of emergency."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please come quickly, it's an emergency!",
+            "fr": "Venez vite, c'est une urgence !",
+            "ar": "من فضلكم أسرعوا، إنها حالة طارئة!",
+            "es": "¡Venga rápido, [es una emergencia]!",
+            "ca": "Veniu ràpid, [és una emergència]!",
+            "it": "Venga subito, [è un'emergenza]!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's an emergency, we need an ambulance now.",
+            "fr": "C'est une urgence, il nous faut une ambulance maintenant.",
+            "ar": "إنها حالة طارئة، نحتاج إلى سيارة إسعاف الآن.",
+            "es": "[Es una emergencia], necesitamos una ambulancia ya.",
+            "ca": "[És una emergència], necessitem una ambulància ara mateix.",
+            "it": "[È un'emergenza], serve un'ambulanza subito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.emergency_room",
+      "subtheme": "emergency",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🏥",
+      "gloss_en": "emergency room (A&E)",
+      "packs": [
+        "emergency",
+        "doctor_pharmacy"
+      ],
+      "note": "In Spain 'urgencias' is the hospital department. Italy calls it 'pronto soccorso', which is the word on the signs. For minor problems the health centre is faster to reach than the ER.",
+      "forms": {
+        "en": {
+          "lemma": "emergency room"
+        },
+        "fr": {
+          "lemma": "urgences",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "قسم الطوارئ",
+          "vocalized": "قِسْم الطَّوَارِئ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "urgencias",
+          "gender": "f",
+          "article": "las",
+          "ipa": "uɾˈxenθjas"
+        },
+        "ca": {
+          "lemma": "urgències",
+          "gender": "f",
+          "article": "les",
+          "ipa": "uɾˈʒɛnsiəs"
+        },
+        "it": {
+          "lemma": "pronto soccorso",
+          "gender": "m",
+          "article": "il",
+          "alt": [
+            "il pronto soccorso"
+          ],
+          "ipa": "ˈpronto sokˈkorso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "urgencias ~ urgències, the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'urgencias' vs Italian 'pronto soccorso' (ready help). Italians won't recognise 'urgenza' for the ER."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "They took me to the emergency room in an ambulance.",
+            "fr": "On m'a emmené aux urgences en ambulance.",
+            "ar": "نقلوني إلى قسم الطوارئ بسيارة إسعاف.",
+            "es": "Me llevaron a [urgencias] en ambulancia.",
+            "ca": "Em van portar a [urgències] en ambulància.",
+            "it": "Mi hanno portato al [pronto soccorso] in ambulanza."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "At the emergency room they saw me within half an hour.",
+            "fr": "Aux urgences, on m'a vu en une demi-heure.",
+            "ar": "في قسم الطوارئ عاينوني خلال نصف ساعة.",
+            "es": "En [urgencias] me atendieron en media hora.",
+            "ca": "A [urgències] em van atendre en mitja hora.",
+            "it": "Al [pronto soccorso] mi hanno visitato in mezz'ora."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.heart_attack",
+      "subtheme": "emergency",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "❤️‍🩹",
+      "gloss_en": "heart attack",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Warning signs: chest or arm pain, sweating, shortness of breath. Call 112 immediately and don't drive yourself.",
+      "forms": {
+        "en": {
+          "lemma": "heart attack"
+        },
+        "fr": {
+          "lemma": "infarctus",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "نوبة قلبية",
+          "vocalized": "نَوْبَة قَلْبِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "infarto",
+          "gender": "m",
+          "article": "el",
+          "plural": "infartos",
+          "ipa": "imˈfaɾto"
+        },
+        "ca": {
+          "lemma": "infart",
+          "gender": "m",
+          "article": "l'",
+          "plural": "infarts",
+          "ipa": "imˈfaɾt"
+        },
+        "it": {
+          "lemma": "infarto",
+          "gender": "m",
+          "article": "l'",
+          "plural": "infarti",
+          "ipa": "inˈfarto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "infarto is identical in Spanish and Italian."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "infarto ~ infarctus, same Latin root, French kept the Latin spelling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My chest and arm hurt, could it be a heart attack?",
+            "fr": "J'ai mal à la poitrine et au bras, est-ce que ça pourrait être un infarctus ?",
+            "ar": "يؤلمني صدري وذراعي، هل يمكن أن تكون نوبة قلبية؟",
+            "es": "Me duele el pecho y el brazo, ¿puede ser un [infarto]?",
+            "ca": "Em fa mal el pit i el braç, pot ser un [infart]?",
+            "it": "Mi fa male il petto e il braccio, potrebbe essere un [infarto]?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Call an ambulance, I think he's having a heart attack.",
+            "fr": "Appelez une ambulance, je crois qu'il fait un infarctus.",
+            "ar": "اتصل بسيارة إسعاف، أظن أنه يعاني نوبة قلبية.",
+            "es": "Llame a una ambulancia, creo que le está dando un [infarto].",
+            "ca": "Truqui una ambulància, crec que li està donant un [infart].",
+            "it": "Chiami un'ambulanza, credo che stia avendo un [infarto]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.accident",
+      "subtheme": "emergency",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "💥",
+      "gloss_en": "accident",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Watch the Italian trap: 'accidente' or 'accidenti' is a curse, so say 'incidente' for an accident. In Catalan 'accident' is used for a road or work accident.",
+      "forms": {
+        "en": {
+          "lemma": "accident"
+        },
+        "fr": {
+          "lemma": "accident",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "حادث",
+          "vocalized": "حَادِث",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "accidente",
+          "gender": "m",
+          "article": "el",
+          "plural": "accidentes",
+          "ipa": "akθiˈðente"
+        },
+        "ca": {
+          "lemma": "accident",
+          "gender": "m",
+          "article": "l'",
+          "plural": "accidents",
+          "ipa": "əksiˈdɛn"
+        },
+        "it": {
+          "lemma": "incidente",
+          "gender": "m",
+          "article": "l'",
+          "plural": "incidenti",
+          "ipa": "intʃiˈdɛnte"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "accidente ~ accident, same Latin accidens."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Italian 'accidente' is a curse ('accidenti!'), not an accident. For a car crash or accident in Italy use 'incidente'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There has been an accident on the motorway.",
+            "fr": "Il y a eu un accident sur l'autoroute.",
+            "ar": "وقع حادث على الطريق السريع.",
+            "es": "Ha habido un [accidente] en la carretera.",
+            "ca": "Hi ha hagut un [accident] a la carretera.",
+            "it": "C'è stato un [incidente] sulla strada."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Was the accident serious?",
+            "fr": "L'accident était-il grave ?",
+            "ar": "هل كان الحادث خطيرا؟",
+            "es": "¿Ha sido grave el [accidente]?",
+            "ca": "Ha estat greu l'[accident]?",
+            "it": "È stato grave l'[incidente]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.unconscious",
+      "subtheme": "emergency",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "😵",
+      "gloss_en": "to lose consciousness",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Say this to the emergency operator: 'ha perdido el conocimiento' means he or she is unconscious. Italians say 'ha perso i sensi'.",
+      "forms": {
+        "en": {
+          "lemma": "to lose consciousness"
+        },
+        "fr": {
+          "lemma": "perdre connaissance"
+        },
+        "ar": {
+          "lemma": "فقد الوعي",
+          "vocalized": "فَقَدَ الْوَعْيَ"
+        },
+        "es": {
+          "lemma": "perder el conocimiento",
+          "ipa": "peɾˈdeɾ el konoθiˈmjento"
+        },
+        "ca": {
+          "lemma": "perdre el coneixement",
+          "ipa": "ˈpɛɾdɾə əl kunəʃəˈmen"
+        },
+        "it": {
+          "lemma": "perdere i sensi",
+          "ipa": "ˈpɛrdere i ˈsɛnsi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "perder el conocimiento ~ perdre connaissance: same structure, verb plus 'knowledge'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'sensi' (senses) is the word used for consciousness. Don't say 'conoscenza' in an emergency."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My father lost consciousness in the bathroom.",
+            "fr": "Mon père a perdu connaissance dans la salle de bain.",
+            "ar": "فقد أبي وعيه في الحمّام.",
+            "es": "Mi padre [ha perdido el conocimiento] en el baño.",
+            "ca": "El meu pare [ha perdut el coneixement] al bany.",
+            "it": "Mio padre [ha perso i sensi] in bagno."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "He isn't answering, has he lost consciousness?",
+            "fr": "Il ne répond pas, a-t-il perdu connaissance ?",
+            "ar": "إنه لا يجيب، هل فقد وعيه؟",
+            "es": "No responde, ¿[ha perdido el conocimiento]?",
+            "ca": "No respon, [ha perdut el coneixement]?",
+            "it": "Non risponde, [ha perso i sensi]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.burn",
+      "subtheme": "emergency",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🔥",
+      "gloss_en": "burn",
+      "packs": [
+        "emergency",
+        "doctor_pharmacy"
+      ],
+      "note": "For a small burn, run cold water over it for ten minutes. Don't put butter on it. A big burn means urgent care.",
+      "forms": {
+        "en": {
+          "lemma": "burn"
+        },
+        "fr": {
+          "lemma": "brûlure",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "حرق",
+          "vocalized": "حَرْق",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "quemadura",
+          "gender": "f",
+          "article": "la",
+          "plural": "quemaduras",
+          "ipa": "keˈmaðuɾa"
+        },
+        "ca": {
+          "lemma": "cremada",
+          "gender": "f",
+          "article": "la",
+          "plural": "cremades",
+          "ipa": "krəˈmaðə"
+        },
+        "it": {
+          "lemma": "ustione",
+          "gender": "f",
+          "article": "l'",
+          "plural": "ustioni",
+          "ipa": "uˈstjoːne"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "quemadura ~ cremada, both from Latin cremare."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'quemadura' and Italian 'ustione' (from Latin urere). Different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I burned my hand with the iron.",
+            "fr": "Je me suis brûlé la main avec le fer à repasser.",
+            "ar": "احترقت يدي بالمكواة.",
+            "es": "Me he hecho una [quemadura] en la mano con la plancha.",
+            "ca": "M'he fet una [cremada] a la mà amb la planxa.",
+            "it": "Mi sono fatto un'[ustione] alla mano con il ferro da stiro."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Put the burn under cold water for ten minutes.",
+            "fr": "Passez la brûlure sous l'eau froide pendant dix minutes.",
+            "ar": "ضع الحرق تحت الماء البارد لمدة عشر دقائق.",
+            "es": "Ponga la [quemadura] bajo agua fría durante diez minutos.",
+            "ca": "Poseu la [cremada] sota aigua freda durant deu minuts.",
+            "it": "Metta l'[ustione] sotto acqua fredda per dieci minuti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.fracture",
+      "subtheme": "emergency",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🦴",
+      "gloss_en": "fracture",
+      "packs": [
+        "emergency"
+      ],
+      "note": "A suspected fracture: don't move the limb, keep it still and get to urgencias or pronto soccorso. A radiograph (radiografía) will confirm it.",
+      "forms": {
+        "en": {
+          "lemma": "fracture"
+        },
+        "fr": {
+          "lemma": "fracture",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "كسر",
+          "vocalized": "كَسْر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "fractura",
+          "gender": "f",
+          "article": "la",
+          "plural": "fracturas",
+          "ipa": "fɾakˈtuɾa"
+        },
+        "ca": {
+          "lemma": "fractura",
+          "gender": "f",
+          "article": "la",
+          "plural": "fractures",
+          "ipa": "fɾəkˈtuɾə"
+        },
+        "it": {
+          "lemma": "frattura",
+          "gender": "f",
+          "article": "la",
+          "plural": "fratture",
+          "ipa": "frattˈuːra"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "fractura ~ fracture, same Latin fractura."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "fractura ~ frattura: same root, Italian has the doubled 't'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I think I have a fracture in my arm.",
+            "fr": "Je crois que j'ai une fracture au bras.",
+            "ar": "أظن أن لدي كسرا في ذراعي.",
+            "es": "Creo que tengo una [fractura] en el brazo.",
+            "ca": "Crec que tinc una [fractura] al braç.",
+            "it": "Credo di avere una [frattura] al braccio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do I need an X-ray to check for a fracture?",
+            "fr": "Faut-il une radio pour vérifier s'il y a une fracture ?",
+            "ar": "هل أحتاج إلى أشعة لأتأكد من وجود كسر؟",
+            "es": "¿Hace falta una radiografía para ver si hay [fractura]?",
+            "ca": "Cal una radiografia per veure si hi ha [fractura]?",
+            "it": "Serve una radiografia per vedere se c'è una [frattura]?"
+          }
+        }
+      ]
+    }
+  ]
+}

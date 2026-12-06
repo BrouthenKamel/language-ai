@@ -10,9 +10,7 @@
       "freq": 5,
       "emoji": "📦",
       "gloss_en": "parcel / package",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish 'paquete' and Catalan 'paquet' are the same word. Trap: French 'paquet' is a pack (of cigarettes, of crisps), and the French for parcel is 'colis'. Italian 'pacco' is parcel.",
       "forms": {
         "en": {
@@ -104,9 +102,7 @@
       "freq": 5,
       "emoji": "🚚",
       "gloss_en": "delivery / shipping",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish 'envío' is the sending or shipping. 'Entrega' is the handover. Italian 'spedizione' is shipping; French 'livraison' is delivery. Catalan 'enviament' is the same.",
       "forms": {
         "en": {
@@ -192,9 +188,7 @@
       "freq": 5,
       "emoji": "🏃",
       "gloss_en": "to collect a parcel",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish 'recoger un paquete' is the phrase for picking up a parcel at a pickup point. Catalan 'recollir un paquet' is the same. Italians say 'ritirare un pacco'; the French is 'retirer un colis'.",
       "forms": {
         "en": {

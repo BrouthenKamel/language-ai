@@ -119,9 +119,7 @@
       "freq": 5,
       "emoji": "🥦",
       "gloss_en": "vegetables, greens",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Trap for French speakers: fr légumes = verdura(s) / verdura / verdura; es legumbres, ca llegums, it legumi = pulses (lentils, chickpeas, beans).",
       "forms": {
         "en": {
@@ -337,9 +335,7 @@
       "freq": 5,
       "emoji": "🥔",
       "gloss_en": "potato",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Catalan 'truita' means omelette (and trout!): 'truita de patates' is the Spanish tortilla. 'Patatas bravas' and 'patates braves' are fried potato cubes with spicy sauce.",
       "forms": {
         "en": {

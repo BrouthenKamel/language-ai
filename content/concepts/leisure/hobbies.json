@@ -13,32 +13,85 @@
       "packs": [],
       "note": "Spanish 'afición' is a hobby or a passion, and also a fan. It is not 'affection' (that is 'cariño'). Italians often just say 'hobby'. 'Tener una afición' sounds natural in Spain.",
       "forms": {
-        "en": {"lemma": "hobby", "alt": ["pastime"]},
-        "fr": {"lemma": "passe-temps", "gender": "m", "article": "le", "plural": "passe-temps"},
-        "ar": {"lemma": "هواية", "vocalized": "هِوَايَة", "gender": "f"},
-        "es": {"lemma": "afición", "gender": "f", "article": "la", "plural": "aficiones", "ipa": "afiˈθjon", "alt": ["hobby"]},
-        "ca": {"lemma": "afició", "gender": "f", "article": "l'", "plural": "aficions", "ipa": "əfiˈsio"},
-        "it": {"lemma": "hobby", "gender": "m", "article": "l'", "plural": "hobby", "ipa": "ˈɔbbi"}
+        "en": {
+          "lemma": "hobby",
+          "alt": [
+            "pastime"
+          ]
+        },
+        "fr": {
+          "lemma": "passe-temps",
+          "gender": "m",
+          "article": "le",
+          "plural": "passe-temps"
+        },
+        "ar": {
+          "lemma": "هواية",
+          "vocalized": "هِوَايَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "afición",
+          "gender": "f",
+          "article": "la",
+          "plural": "aficiones",
+          "ipa": "afiˈθjon",
+          "alt": [
+            "hobby"
+          ]
+        },
+        "ca": {
+          "lemma": "afició",
+          "gender": "f",
+          "article": "l'",
+          "plural": "aficions",
+          "ipa": "əfiˈsio"
+        },
+        "it": {
+          "lemma": "hobby",
+          "gender": "m",
+          "article": "l'",
+          "plural": "hobby",
+          "ipa": "ˈɔbbi"
+        }
       },
       "links": [
-        {"a": "es", "b": "en", "type": "false_friend", "note": "Spanish 'afición' is a hobby or passion, not 'affection'. For affection say 'cariño'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses the English loan 'hobby'. Spanish has its own word, 'afición'."}
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "Spanish 'afición' is a hobby or passion, not 'affection'. For affection say 'cariño'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses the English loan 'hobby'. Spanish has its own word, 'afición'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "What's your favourite hobby?",
-          "fr": "Quel est ton passe-temps préféré ?",
-          "ar": "ما هوايتك المفضلة؟",
-          "es": "¿Cuál es tu [afición] favorita?",
-          "ca": "Quina és la teva [afició] preferida?",
-          "it": "Qual è il tuo [hobby] preferito?"}},
-        {"register": "neutral", "text": {
-          "en": "My hobby is photography.",
-          "fr": "Mon passe-temps, c'est la photographie.",
-          "ar": "هوايتي هي التصوير الفوتوغرافي.",
-          "es": "Mi [afición] es la fotografía.",
-          "ca": "La meva [afició] és la fotografia.",
-          "it": "Il mio [hobby] è la fotografia."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "What's your favourite hobby?",
+            "fr": "Quel est ton passe-temps préféré ?",
+            "ar": "ما هوايتك المفضلة؟",
+            "es": "¿Cuál es tu [afición] favorita?",
+            "ca": "Quina és la teva [afició] preferida?",
+            "it": "Qual è il tuo [hobby] preferito?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My hobby is photography.",
+            "fr": "Mon passe-temps, c'est la photographie.",
+            "ar": "هوايتي هي التصوير الفوتوغرافي.",
+            "es": "Mi [afición] es la fotografía.",
+            "ca": "La meva [afició] és la fotografia.",
+            "it": "Il mio [hobby] è la fotografia."
+          }
+        }
       ]
     },
     {
@@ -52,32 +105,76 @@
       "packs": [],
       "note": "In Spain 'senderismo' means walking on marked trails. In Catalonia 'excursionisme' is a big club culture of weekend mountain trips. Do not translate 'excursión' (a day out or trip) as hiking.",
       "forms": {
-        "en": {"lemma": "hiking"},
-        "fr": {"lemma": "randonnée", "gender": "f", "article": "la", "plural": "randonnées"},
-        "ar": {"lemma": "المشي في الجبال", "vocalized": "اَلْمَشْي فِي الجِبَال", "gender": "m"},
-        "es": {"lemma": "senderismo", "gender": "m", "article": "el", "ipa": "senðeˈɾismo"},
-        "ca": {"lemma": "excursionisme", "gender": "m", "article": "l'", "ipa": "əkskuɾsjuˈnizmə"},
-        "it": {"lemma": "escursionismo", "gender": "m", "article": "l'", "ipa": "eskuɾsjoˈnizmo"}
+        "en": {
+          "lemma": "hiking"
+        },
+        "fr": {
+          "lemma": "randonnée",
+          "gender": "f",
+          "article": "la",
+          "plural": "randonnées"
+        },
+        "ar": {
+          "lemma": "المشي في الجبال",
+          "vocalized": "اَلْمَشْي فِي الجِبَال",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "senderismo",
+          "gender": "m",
+          "article": "el",
+          "ipa": "senðeˈɾismo"
+        },
+        "ca": {
+          "lemma": "excursionisme",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "əkskuɾsjuˈnizmə"
+        },
+        "it": {
+          "lemma": "escursionismo",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "eskuɾsjoˈnizmo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'senderismo' is trail walking; Catalan 'excursionisme' is mountain walking clubs. Do not translate 'excursión' as hiking."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "Same word in Catalan and Italian."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'senderismo' is trail walking; Catalan 'excursionisme' is mountain walking clubs. Do not translate 'excursión' as hiking."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same word in Catalan and Italian."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "This weekend we're going hiking in the mountains.",
-          "fr": "Ce week-end, on fait de la randonnée en montagne.",
-          "ar": "نذهب هذا الأسبوع للمشي في الجبال.",
-          "es": "Este fin de semana hacemos [senderismo] en la sierra.",
-          "ca": "Aquest cap de setmana fem [excursionisme] a la muntanya.",
-          "it": "Questo fine settimana facciamo [escursionismo] in montagna."}},
-        {"register": "informal", "text": {
-          "en": "Do you fancy going hiking on Sunday?",
-          "fr": "Tu as envie de faire de la randonnée dimanche ?",
-          "ar": "هل تحب أن نذهب للمشي يوم الأحد؟",
-          "es": "¿Te apetece ir de [senderismo] el domingo?",
-          "ca": "Et ve de gust fer [excursionisme] diumenge?",
-          "it": "Ti va di fare [escursionismo] domenica?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This weekend we're going hiking in the mountains.",
+            "fr": "Ce week-end, on fait de la randonnée en montagne.",
+            "ar": "نذهب هذا الأسبوع للمشي في الجبال.",
+            "es": "Este fin de semana hacemos [senderismo] en la sierra.",
+            "ca": "Aquest cap de setmana fem [excursionisme] a la muntanya.",
+            "it": "Questo fine settimana facciamo [escursionismo] in montagna."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you fancy going hiking on Sunday?",
+            "fr": "Tu as envie de faire de la randonnée dimanche ?",
+            "ar": "هل تحب أن نذهب للمشي يوم الأحد؟",
+            "es": "¿Te apetece ir de [senderismo] el domingo?",
+            "ca": "Et ve de gust fer [excursionisme] diumenge?",
+            "it": "Ti va di fare [escursionismo] domenica?"
+          }
+        }
       ]
     },
     {
@@ -91,26 +188,67 @@
       "packs": [],
       "note": "'Ciclismo' is the sport and the hobby of riding bikes for fun. Going out on a bike is 'ir en bici' in Spain, 'anar amb bici' in Catalan, 'andare in bici' in Italian. Barcelona's Bicing is the city bike-share system.",
       "forms": {
-        "en": {"lemma": "cycling"},
-        "fr": {"lemma": "cyclisme", "gender": "m", "article": "le"},
-        "ar": {"lemma": "ركوب الدراجات", "vocalized": "رُكُوب الدَّرَّاجَات", "gender": "m"},
-        "es": {"lemma": "ciclismo", "gender": "m", "article": "el", "ipa": "θiˈklismo"},
-        "ca": {"lemma": "ciclisme", "gender": "m", "article": "el", "ipa": "siˈklizmə"},
-        "it": {"lemma": "ciclismo", "gender": "m", "article": "il", "ipa": "tʃiˈklizmo"}
+        "en": {
+          "lemma": "cycling"
+        },
+        "fr": {
+          "lemma": "cyclisme",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ركوب الدراجات",
+          "vocalized": "رُكُوب الدَّرَّاجَات",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ciclismo",
+          "gender": "m",
+          "article": "el",
+          "ipa": "θiˈklismo"
+        },
+        "ca": {
+          "lemma": "ciclisme",
+          "gender": "m",
+          "article": "el",
+          "ipa": "siˈklizmə"
+        },
+        "it": {
+          "lemma": "ciclismo",
+          "gender": "m",
+          "article": "il",
+          "ipa": "tʃiˈklizmo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "On Saturdays I go cycling in the hills.",
-          "fr": "Le samedi, je fais du cyclisme dans les collines.",
-          "ar": "أمارس ركوب الدراجات يوم السبت في التلال.",
-          "es": "Los sábados hago [ciclismo] por la sierra.",
-          "ca": "Els dissabtes faig [ciclisme] per la muntanya.",
-          "it": "Il sabato faccio [ciclismo] in collina."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "On Saturdays I go cycling in the hills.",
+            "fr": "Le samedi, je fais du cyclisme dans les collines.",
+            "ar": "أمارس ركوب الدراجات يوم السبت في التلال.",
+            "es": "Los sábados hago [ciclismo] por la sierra.",
+            "ca": "Els dissabtes faig [ciclisme] per la muntanya.",
+            "it": "Il sabato faccio [ciclismo] in collina."
+          }
+        }
       ]
     },
     {
@@ -124,26 +262,70 @@
       "packs": [],
       "note": "'Hacer fotos' (Spanish) and 'fer fotos' (Catalan) mean to take photos. Photography as a hobby is 'la fotografía'. Italians say 'fare foto'.",
       "forms": {
-        "en": {"lemma": "photography"},
-        "fr": {"lemma": "photographie", "gender": "f", "article": "la"},
-        "ar": {"lemma": "تصوير فوتوغرافي", "vocalized": "اَلتَّصْوِير الفُوتُوغْرَافِيّ", "gender": "m"},
-        "es": {"lemma": "fotografía", "gender": "f", "article": "la", "plural": "fotografías", "ipa": "fotoɣɾaˈfia"},
-        "ca": {"lemma": "fotografia", "gender": "f", "article": "la", "plural": "fotografies", "ipa": "futuɣɾəˈfiə"},
-        "it": {"lemma": "fotografia", "gender": "f", "article": "la", "plural": "fotografie", "ipa": "fotografia"}
+        "en": {
+          "lemma": "photography"
+        },
+        "fr": {
+          "lemma": "photographie",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "تصوير فوتوغرافي",
+          "vocalized": "اَلتَّصْوِير الفُوتُوغْرَافِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "fotografía",
+          "gender": "f",
+          "article": "la",
+          "plural": "fotografías",
+          "ipa": "fotoɣɾaˈfia"
+        },
+        "ca": {
+          "lemma": "fotografia",
+          "gender": "f",
+          "article": "la",
+          "plural": "fotografies",
+          "ipa": "futuɣɾəˈfiə"
+        },
+        "it": {
+          "lemma": "fotografia",
+          "gender": "f",
+          "article": "la",
+          "plural": "fotografie",
+          "ipa": "fotografia"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "ca", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I love street photography.",
-          "fr": "J'adore la photographie de rue.",
-          "ar": "أحب التصوير الفوتوغرافي في الشوارع.",
-          "es": "Me encanta la [fotografía] de calle.",
-          "ca": "M'encanta la [fotografia] de carrer.",
-          "it": "Adoro la [fotografia] di strada."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I love street photography.",
+            "fr": "J'adore la photographie de rue.",
+            "ar": "أحب التصوير الفوتوغرافي في الشوارع.",
+            "es": "Me encanta la [fotografía] de calle.",
+            "ca": "M'encanta la [fotografia] de carrer.",
+            "it": "Adoro la [fotografia] di strada."
+          }
+        }
       ]
     },
     {
@@ -157,25 +339,63 @@
       "packs": [],
       "note": "Many flats in Spain and Italy have only a balcony, so gardening often means pots on a balcony. Community gardens are called 'huerto urbano' in Spain and 'orto urbano' in Italy.",
       "forms": {
-        "en": {"lemma": "gardening"},
-        "fr": {"lemma": "jardinage", "gender": "m", "article": "le"},
-        "ar": {"lemma": "بستنة", "vocalized": "اَلْبُسْتَنَة", "gender": "f"},
-        "es": {"lemma": "jardinería", "gender": "f", "article": "la", "ipa": "xaɾðineˈɾia"},
-        "ca": {"lemma": "jardineria", "gender": "f", "article": "la", "ipa": "ʒaɾðinəˈɾiə"},
-        "it": {"lemma": "giardinaggio", "gender": "m", "article": "il", "ipa": "dʒardiˈnaddʒo"}
+        "en": {
+          "lemma": "gardening"
+        },
+        "fr": {
+          "lemma": "jardinage",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "بستنة",
+          "vocalized": "اَلْبُسْتَنَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "jardinería",
+          "gender": "f",
+          "article": "la",
+          "ipa": "xaɾðineˈɾia"
+        },
+        "ca": {
+          "lemma": "jardineria",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ʒaɾðinəˈɾiə"
+        },
+        "it": {
+          "lemma": "giardinaggio",
+          "gender": "m",
+          "article": "il",
+          "ipa": "dʒardiˈnaddʒo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate", "note": "All from the same root as 'jardín' and 'giardino'. The gender differs: Spanish and Catalan say 'la', Italian 'il'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "All from the same root as 'jardín' and 'giardino'. The gender differs: Spanish and Catalan say 'la', Italian 'il'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "On Sundays I spend time gardening on the balcony.",
-          "fr": "Le dimanche, je m'occupe de jardinage sur le balcon.",
-          "ar": "أخصص أيام الأحد للبستنة في الشرفة.",
-          "es": "Los domingos me dedico a la [jardinería] en el balcón.",
-          "ca": "Els diumenges em dedico a la [jardineria] al balcó.",
-          "it": "La domenica mi dedico al [giardinaggio] sul balcone."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "On Sundays I spend time gardening on the balcony.",
+            "fr": "Le dimanche, je m'occupe de jardinage sur le balcon.",
+            "ar": "أخصص أيام الأحد للبستنة في الشرفة.",
+            "es": "Los domingos me dedico a la [jardinería] en el balcón.",
+            "ca": "Els diumenges em dedico a la [jardineria] al balcó.",
+            "it": "La domenica mi dedico al [giardinaggio] sul balcone."
+          }
+        }
       ]
     },
     {
@@ -189,28 +409,77 @@
       "packs": [],
       "note": "Catalan 'escacs' and Italian 'scacchi' are plural words, so the article is 'els' and 'gli'. In Spanish the game is 'ajedrez', from Arabic. 'Jugar al ajedrez' is the usual phrase.",
       "etymology": [
-        {"langs": ["es"], "source_lang": "ar", "form": "al-shaṭranj", "form_native": "الشطرنج", "gloss": "the game of chess", "note": "Spanish 'ajedrez' comes from the Arabic word for chess, with the article al- fused in.", "confidence": "high"}
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "al-shaṭranj",
+          "form_native": "الشطرنج",
+          "gloss": "the game of chess",
+          "note": "Spanish 'ajedrez' comes from the Arabic word for chess, with the article al- fused in.",
+          "confidence": "high"
+        }
       ],
       "forms": {
-        "en": {"lemma": "chess"},
-        "fr": {"lemma": "échecs", "gender": "m", "article": "les"},
-        "ar": {"lemma": "شطرنج", "vocalized": "شِطْرَنْج", "gender": "m"},
-        "es": {"lemma": "ajedrez", "gender": "m", "article": "el", "ipa": "axeˈðɾeθ"},
-        "ca": {"lemma": "escacs", "gender": "m", "article": "els", "ipa": "ˈɛskaks"},
-        "it": {"lemma": "scacchi", "gender": "m", "article": "gli", "ipa": "ˈskakki"}
+        "en": {
+          "lemma": "chess"
+        },
+        "fr": {
+          "lemma": "échecs",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "شطرنج",
+          "vocalized": "شِطْرَنْج",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ajedrez",
+          "gender": "m",
+          "article": "el",
+          "ipa": "axeˈðɾeθ"
+        },
+        "ca": {
+          "lemma": "escacs",
+          "gender": "m",
+          "article": "els",
+          "ipa": "ˈɛskaks"
+        },
+        "it": {
+          "lemma": "scacchi",
+          "gender": "m",
+          "article": "gli",
+          "ipa": "ˈskakki"
+        }
       },
       "links": [
-        {"a": "es", "b": "ar", "type": "loan", "note": "ajedrez = al-shaṭranj. Your Arabic gives you this one for free."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'ajedrez' comes from Arabic; Catalan 'escacs' has a different origin. Do not say 'ajedrez' in Catalan."}
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "ajedrez = al-shaṭranj. Your Arabic gives you this one for free."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'ajedrez' comes from Arabic; Catalan 'escacs' has a different origin. Do not say 'ajedrez' in Catalan."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Do you know how to play chess?",
-          "fr": "Tu sais jouer aux échecs ?",
-          "ar": "هل تعرف لعب الشطرنج؟",
-          "es": "¿Sabes jugar al [ajedrez]?",
-          "ca": "Saps jugar als [escacs]?",
-          "it": "Sai giocare a [scacchi]?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you know how to play chess?",
+            "fr": "Tu sais jouer aux échecs ?",
+            "ar": "هل تعرف لعب الشطرنج؟",
+            "es": "¿Sabes jugar al [ajedrez]?",
+            "ca": "Saps jugar als [escacs]?",
+            "it": "Sai giocare a [scacchi]?"
+          }
+        }
       ]
     },
     {
@@ -224,33 +493,70 @@
       "packs": [],
       "note": "Spanish 'bailar' and Catalan 'ballar' are close. The noun 'baile' is a dance or a dance party. French 'danser' is a different root, so do not guess it from Spanish.",
       "forms": {
-        "en": {"lemma": "dance"},
-        "fr": {"lemma": "danser"},
-        "ar": {"lemma": "رقص", "vocalized": "رَقَصَ"},
-        "es": {"lemma": "bailar", "ipa": "baiˈlaɾ"},
-        "ca": {"lemma": "ballar", "ipa": "bəˈʎaɾ"},
-        "it": {"lemma": "ballare", "ipa": "balˈlare"}
+        "en": {
+          "lemma": "dance"
+        },
+        "fr": {
+          "lemma": "danser"
+        },
+        "ar": {
+          "lemma": "رقص",
+          "vocalized": "رَقَصَ"
+        },
+        "es": {
+          "lemma": "bailar",
+          "ipa": "baiˈlaɾ"
+        },
+        "ca": {
+          "lemma": "ballar",
+          "ipa": "bəˈʎaɾ"
+        },
+        "it": {
+          "lemma": "ballare",
+          "ipa": "balˈlare"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'danser' has a different root. Do not guess it from 'bailar'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'danser' has a different root. Do not guess it from 'bailar'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I love dancing salsa on Fridays.",
-          "fr": "J'adore danser la salsa le vendredi.",
-          "ar": "أحب الرقص على السالسا يوم الجمعة.",
-          "es": "Me encanta [bailar] salsa los viernes.",
-          "ca": "M'encanta [ballar] salsa els divendres.",
-          "it": "Adoro [ballare] la salsa il venerdì."}},
-        {"register": "informal", "text": {
-          "en": "Do you want to dance with me?",
-          "fr": "Tu veux danser avec moi ?",
-          "ar": "هل تريد أن ترقص معي؟",
-          "es": "¿Quieres [bailar] conmigo?",
-          "ca": "Vols [ballar] amb mi?",
-          "it": "Vuoi [ballare] con me?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I love dancing salsa on Fridays.",
+            "fr": "J'adore danser la salsa le vendredi.",
+            "ar": "أحب الرقص على السالسا يوم الجمعة.",
+            "es": "Me encanta [bailar] salsa los viernes.",
+            "ca": "M'encanta [ballar] salsa els divendres.",
+            "it": "Adoro [ballare] la salsa il venerdì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you want to dance with me?",
+            "fr": "Tu veux danser avec moi ?",
+            "ar": "هل تريد أن ترقص معي؟",
+            "es": "¿Quieres [bailar] conmigo?",
+            "ca": "Vols [ballar] amb mi?",
+            "it": "Vuoi [ballare] con me?"
+          }
+        }
       ]
     },
     {
@@ -264,33 +570,71 @@
       "packs": [],
       "note": "In Spanish and Catalan you 'tocar' an instrument, not 'jugar'. Italians say 'suonare'. 'Jugar' is for games and sports, and the Italian for playing a game is 'giocare'.",
       "forms": {
-        "en": {"lemma": "play"},
-        "fr": {"lemma": "jouer de"},
-        "ar": {"lemma": "عزف", "vocalized": "عَزَفَ"},
-        "es": {"lemma": "tocar", "ipa": "toˈkaɾ"},
-        "ca": {"lemma": "tocar", "ipa": "tuˈkaɾ"},
-        "it": {"lemma": "suonare", "ipa": "swoˈnare"}
+        "en": {
+          "lemma": "play"
+        },
+        "fr": {
+          "lemma": "jouer de"
+        },
+        "ar": {
+          "lemma": "عزف",
+          "vocalized": "عَزَفَ"
+        },
+        "es": {
+          "lemma": "tocar",
+          "ipa": "toˈkaɾ"
+        },
+        "ca": {
+          "lemma": "tocar",
+          "ipa": "tuˈkaɾ"
+        },
+        "it": {
+          "lemma": "suonare",
+          "ipa": "swoˈnare"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'tocar' (to touch, to play an instrument) has no Italian twin. Italians say 'suonare'."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'jouer de' + instrument. Spanish does not use 'jugar' for instruments."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'tocar' (to touch, to play an instrument) has no Italian twin. Italians say 'suonare'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'jouer de' + instrument. Spanish does not use 'jugar' for instruments."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I play guitar in a band on Thursdays.",
-          "fr": "Je joue de la guitare dans un groupe le jeudi.",
-          "ar": "أعزف على الغيتار في فرقة يوم الخميس.",
-          "es": "[Toco] la guitarra en un grupo los jueves.",
-          "ca": "[Toco] la guitarra en un grup els dijous.",
-          "it": "[Suono] la chitarra in un gruppo il giovedì."}},
-        {"register": "informal", "text": {
-          "en": "What instrument do you play?",
-          "fr": "Tu joues de quel instrument ?",
-          "ar": "ما الآلة التي تعزفها؟",
-          "es": "¿Qué instrumento [tocas]?",
-          "ca": "Quin instrument [toques]?",
-          "it": "Quale strumento [suoni]?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I play guitar in a band on Thursdays.",
+            "fr": "Je joue de la guitare dans un groupe le jeudi.",
+            "ar": "أعزف على الغيتار في فرقة يوم الخميس.",
+            "es": "[Toco] la guitarra en un grupo los jueves.",
+            "ca": "[Toco] la guitarra en un grup els dijous.",
+            "it": "[Suono] la chitarra in un gruppo il giovedì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "What instrument do you play?",
+            "fr": "Tu joues de quel instrument ?",
+            "ar": "ما الآلة التي تعزفها؟",
+            "es": "¿Qué instrumento [tocas]?",
+            "ca": "Quin instrument [toques]?",
+            "it": "Quale strumento [suoni]?"
+          }
+        }
       ]
     },
     {
@@ -304,33 +648,71 @@
       "packs": [],
       "note": "Use 'jugar a' (Spanish, Catalan) with a game or sport: 'jugar al fútbol', 'jugar a cartas'. Italians use 'giocare a' in the same way: 'giocare a calcio', 'giocare a carte'.",
       "forms": {
-        "en": {"lemma": "play"},
-        "fr": {"lemma": "jouer"},
-        "ar": {"lemma": "لعب", "vocalized": "لَعِبَ"},
-        "es": {"lemma": "jugar", "ipa": "xuˈɣaɾ"},
-        "ca": {"lemma": "jugar", "ipa": "ʒuˈɣaɾ"},
-        "it": {"lemma": "giocare", "ipa": "dʒoˈkare"}
+        "en": {
+          "lemma": "play"
+        },
+        "fr": {
+          "lemma": "jouer"
+        },
+        "ar": {
+          "lemma": "لعب",
+          "vocalized": "لَعِبَ"
+        },
+        "es": {
+          "lemma": "jugar",
+          "ipa": "xuˈɣaɾ"
+        },
+        "ca": {
+          "lemma": "jugar",
+          "ipa": "ʒuˈɣaɾ"
+        },
+        "it": {
+          "lemma": "giocare",
+          "ipa": "dʒoˈkare"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "French 'jouer' comes from the same Latin root as 'jugar' but the forms have split."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses 'giocare' where Spanish uses 'jugar'. Do not write 'jugare'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French 'jouer' comes from the same Latin root as 'jugar' but the forms have split."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'giocare' where Spanish uses 'jugar'. Do not write 'jugare'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Do you want to play a game of cards?",
-          "fr": "Tu veux jouer une partie de cartes ?",
-          "ar": "هل تريد أن نلعب لعبة الورق؟",
-          "es": "¿Quieres [jugar] una partida de cartas?",
-          "ca": "Vols [jugar] una partida de cartes?",
-          "it": "Vuoi [giocare] una partita a carte?"}},
-        {"register": "neutral", "text": {
-          "en": "The children are playing in the park.",
-          "fr": "Les enfants jouent dans le parc.",
-          "ar": "الأطفال يلعبون في الحديقة.",
-          "es": "Los niños están [jugando] en el parque.",
-          "ca": "Els nens estan [jugant] al parc.",
-          "it": "I bambini stanno [giocando] al parco."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you want to play a game of cards?",
+            "fr": "Tu veux jouer une partie de cartes ?",
+            "ar": "هل تريد أن نلعب لعبة الورق؟",
+            "es": "¿Quieres [jugar] una partida de cartas?",
+            "ca": "Vols [jugar] una partida de cartes?",
+            "it": "Vuoi [giocare] una partita a carte?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The children are playing in the park.",
+            "fr": "Les enfants jouent dans le parc.",
+            "ar": "الأطفال يلعبون في الحديقة.",
+            "es": "Los niños están [jugando] en el parque.",
+            "ca": "Els nens estan [jugant] al parc.",
+            "it": "I bambini stanno [giocando] al parco."
+          }
+        }
       ]
     },
     {
@@ -344,33 +726,70 @@
       "packs": [],
       "note": "The evening 'paseo' is a Spanish habit: a relaxed walk through the centre with friends. In Catalan the word is 'passeig', which also means a boulevard, like the Passeig de Gràcia in Barcelona.",
       "forms": {
-        "en": {"lemma": "stroll"},
-        "fr": {"lemma": "se promener"},
-        "ar": {"lemma": "تمشّى", "vocalized": "تَمَشَّى"},
-        "es": {"lemma": "pasear", "ipa": "paseˈaɾ"},
-        "ca": {"lemma": "passejar", "ipa": "pəsəˈʒaɾ"},
-        "it": {"lemma": "passeggiare", "ipa": "passedˈdʒare"}
+        "en": {
+          "lemma": "stroll"
+        },
+        "fr": {
+          "lemma": "se promener"
+        },
+        "ar": {
+          "lemma": "تمشّى",
+          "vocalized": "تَمَشَّى"
+        },
+        "es": {
+          "lemma": "pasear",
+          "ipa": "paseˈaɾ"
+        },
+        "ca": {
+          "lemma": "passejar",
+          "ipa": "pəsəˈʒaɾ"
+        },
+        "it": {
+          "lemma": "passeggiare",
+          "ipa": "passedˈdʒare"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French uses 'se promener'. The Spanish 'pasear' is closer to Italian and Catalan."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French uses 'se promener'. The Spanish 'pasear' is closer to Italian and Catalan."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "In the evenings we like to stroll around the centre.",
-          "fr": "Le soir, on aime se promener en centre-ville.",
-          "ar": "نحب التمشي في وسط المدينة في المساء.",
-          "es": "Por las tardes nos gusta [pasear] por el centro.",
-          "ca": "A la tarda ens agrada [passejar] pel centre.",
-          "it": "Il pomeriggio ci piace [passeggiare] in centro."}},
-        {"register": "informal", "text": {
-          "en": "Shall we go for a little walk?",
-          "fr": "On va se promener un peu ?",
-          "ar": "هل نذهب للتمشي قليلاً؟",
-          "es": "¿Vamos a [pasear] un rato?",
-          "ca": "Anem a [passejar] una estona?",
-          "it": "Andiamo a [passeggiare] un po'?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "In the evenings we like to stroll around the centre.",
+            "fr": "Le soir, on aime se promener en centre-ville.",
+            "ar": "نحب التمشي في وسط المدينة في المساء.",
+            "es": "Por las tardes nos gusta [pasear] por el centro.",
+            "ca": "A la tarda ens agrada [passejar] pel centre.",
+            "it": "Il pomeriggio ci piace [passeggiare] in centro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we go for a little walk?",
+            "fr": "On va se promener un peu ?",
+            "ar": "هل نذهب للتمشي قليلاً؟",
+            "es": "¿Vamos a [pasear] un rato?",
+            "ca": "Anem a [passejar] una estona?",
+            "it": "Andiamo a [passeggiare] un po'?"
+          }
+        }
       ]
     },
     {
@@ -384,66 +803,59 @@
       "packs": [],
       "note": "In Spanish 'cantar' also means 'to tell the truth', as in 'cantar las cuarenta' (to give someone a piece of your mind). Catalan 'cantar' is the same verb.",
       "forms": {
-        "en": {"lemma": "sing"},
-        "fr": {"lemma": "chanter"},
-        "ar": {"lemma": "غنى", "vocalized": "غَنَّى"},
-        "es": {"lemma": "cantar", "ipa": "kanˈtaɾ"},
-        "ca": {"lemma": "cantar", "ipa": "kənˈtaɾ"},
-        "it": {"lemma": "cantare", "ipa": "kanˈtare"}
+        "en": {
+          "lemma": "sing"
+        },
+        "fr": {
+          "lemma": "chanter"
+        },
+        "ar": {
+          "lemma": "غنى",
+          "vocalized": "غَنَّى"
+        },
+        "es": {
+          "lemma": "cantar",
+          "ipa": "kanˈtaɾ"
+        },
+        "ca": {
+          "lemma": "cantar",
+          "ipa": "kənˈtaɾ"
+        },
+        "it": {
+          "lemma": "cantare",
+          "ipa": "kanˈtare"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "All from the Latin cantare."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "All from the Latin cantare."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I like singing in the neighbourhood choir.",
-          "fr": "J'aime chanter dans la chorale du quartier.",
-          "ar": "أحب الغناء في جوقة الحي.",
-          "es": "Me gusta [cantar] en el coro del barrio.",
-          "ca": "M'agrada [cantar] al cor del barri.",
-          "it": "Mi piace [cantare] nel coro del quartiere."}}
-      ]
-    },
-    {
-      "id": "leisure.read",
-      "subtheme": "hobbies",
-      "pos": "verb",
-      "cefr": "A1",
-      "freq": 3,
-      "emoji": "📚",
-      "gloss_en": "to read",
-      "packs": [],
-      "note": "'Leer' in Spanish, 'llegir' in Catalan and 'leggere' in Italian. Reading is the cheapest hobby for a student: most cities have a public library ('biblioteca') that lends books for free with a library card.",
-      "forms": {
-        "en": {"lemma": "read"},
-        "fr": {"lemma": "lire"},
-        "ar": {"lemma": "قرأ", "vocalized": "قَرَأَ"},
-        "es": {"lemma": "leer", "ipa": "leˈeɾ"},
-        "ca": {"lemma": "llegir", "ipa": "ʎəˈʒiɾ"},
-        "it": {"lemma": "leggere", "ipa": "ˈlɛddʒere"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "All from Latin legere. French 'lire' shortened the verb, so the forms no longer match."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "I like to read before going to sleep.",
-          "fr": "J'aime lire avant de dormir.",
-          "ar": "أحب القراءة قبل النوم.",
-          "es": "Me gusta [leer] antes de dormir.",
-          "ca": "M'agrada [llegir] abans d'anar a dormir.",
-          "it": "Mi piace [leggere] prima di dormire."}},
-        {"register": "informal", "text": {
-          "en": "How many books do you read a year?",
-          "fr": "Combien de livres lis-tu par an ?",
-          "ar": "كم كتاباً تقرأ في السنة؟",
-          "es": "¿Cuántos libros [lees] al año?",
-          "ca": "Quants llibres [llegeixes] a l'any?",
-          "it": "Quanti libri [leggi] all'anno?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I like singing in the neighbourhood choir.",
+            "fr": "J'aime chanter dans la chorale du quartier.",
+            "ar": "أحب الغناء في جوقة الحي.",
+            "es": "Me gusta [cantar] en el coro del barrio.",
+            "ca": "M'agrada [cantar] al cor del barri.",
+            "it": "Mi piace [cantare] nel coro del quartiere."
+          }
+        }
       ]
     },
     {
@@ -457,26 +869,60 @@
       "packs": [],
       "note": "The verb 'pintar' (Spanish and Catalan) means to paint, in a room or on canvas. Italians do not use 'pintare'; they say 'dipingere', which is also the word for painting a picture.",
       "forms": {
-        "en": {"lemma": "paint"},
-        "fr": {"lemma": "peindre"},
-        "ar": {"lemma": "رسم", "vocalized": "رَسَمَ"},
-        "es": {"lemma": "pintar", "ipa": "pinˈtaɾ"},
-        "ca": {"lemma": "pintar", "ipa": "pinˈtaɾ"},
-        "it": {"lemma": "dipingere", "ipa": "diˈpindʒere"}
+        "en": {
+          "lemma": "paint"
+        },
+        "fr": {
+          "lemma": "peindre"
+        },
+        "ar": {
+          "lemma": "رسم",
+          "vocalized": "رَسَمَ"
+        },
+        "es": {
+          "lemma": "pintar",
+          "ipa": "pinˈtaɾ"
+        },
+        "ca": {
+          "lemma": "pintar",
+          "ipa": "pinˈtaɾ"
+        },
+        "it": {
+          "lemma": "dipingere",
+          "ipa": "diˈpindʒere"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'dipingere' is the verb to paint. Do not write 'pintare'."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'peindre' has a different root."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'dipingere' is the verb to paint. Do not write 'pintare'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'peindre' has a different root."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I like painting at the weekend.",
-          "fr": "J'aime peindre le week-end.",
-          "ar": "أحب الرسم في عطلة نهاية الأسبوع.",
-          "es": "Me gusta [pintar] los fines de semana.",
-          "ca": "M'agrada [pintar] els caps de setmana.",
-          "it": "Mi piace [dipingere] nel fine settimana."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I like painting at the weekend.",
+            "fr": "J'aime peindre le week-end.",
+            "ar": "أحب الرسم في عطلة نهاية الأسبوع.",
+            "es": "Me gusta [pintar] los fines de semana.",
+            "ca": "M'agrada [pintar] els caps de setmana.",
+            "it": "Mi piace [dipingere] nel fine settimana."
+          }
+        }
       ]
     }
   ]

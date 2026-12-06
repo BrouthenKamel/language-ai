@@ -1,0 +1,934 @@
+{
+  "schema_version": 1,
+  "theme": "admin",
+  "concepts": [
+    {
+      "id": "admin.town_hall",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🏛️",
+      "gloss_en": "town hall (ayuntamiento / ajuntament / comune)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spain: the ayuntamiento handles empadronamiento. Italy: the comune handles residence. In Barcelona you will see 'ajuntament' on signs.",
+      "forms": {
+        "en": {
+          "lemma": "town hall"
+        },
+        "fr": {
+          "lemma": "mairie",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "البلدية",
+          "vocalized": "اَلْبَلَدِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "ayuntamiento",
+          "gender": "m",
+          "article": "el",
+          "plural": "ayuntamientos",
+          "ipa": "ajuntaˈmjento"
+        },
+        "ca": {
+          "lemma": "ajuntament",
+          "gender": "m",
+          "article": "l'",
+          "plural": "ajuntaments",
+          "ipa": "əʒuntəˈment"
+        },
+        "it": {
+          "lemma": "comune",
+          "gender": "m",
+          "article": "il",
+          "plural": "comuni",
+          "ipa": "koˈmune"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ayuntamiento / ajuntament: the same word in two languages."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "ayuntamiento (ES) vs comune (IT). 'Comune' is also a unit of local government, so context matters."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to go to the town hall this week.",
+            "fr": "Je dois aller à la mairie cette semaine.",
+            "ar": "عليّ أن أذهب إلى البلدية هذا الأسبوع.",
+            "es": "Tengo que ir al [ayuntamiento] esta semana.",
+            "ca": "He d'anar a l'[ajuntament] aquesta setmana.",
+            "it": "Devo andare al [comune] questa settimana."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Where is the town hall?",
+            "fr": "Où se trouve la mairie ?",
+            "ar": "أين توجد البلدية؟",
+            "es": "¿Dónde está el [ayuntamiento]?",
+            "ca": "On és l'[ajuntament]?",
+            "it": "Dov'è il [comune]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.mayor",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🎖️",
+      "gloss_en": "mayor (alcalde / sindaco)",
+      "packs": [],
+      "note": "You will rarely deal with the mayor directly; the town hall's offices do the paperwork. The Spanish word alcalde and the Catalan alcalde are identical.",
+      "forms": {
+        "en": {
+          "lemma": "mayor"
+        },
+        "fr": {
+          "lemma": "maire",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "رئيس البلدية",
+          "vocalized": "رَئِيس اَلْبَلَدِيَّة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "alcalde",
+          "gender": "m",
+          "article": "el",
+          "plural": "alcaldes",
+          "ipa": "alˈkalde",
+          "alt": [
+            "alcaldesa"
+          ]
+        },
+        "ca": {
+          "lemma": "alcalde",
+          "gender": "m",
+          "article": "l'",
+          "plural": "alcaldes",
+          "ipa": "alˈkaldə",
+          "alt": [
+            "alcaldessa"
+          ]
+        },
+        "it": {
+          "lemma": "sindaco",
+          "gender": "m",
+          "article": "il",
+          "plural": "sindaci",
+          "ipa": "ˈsindako"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "alcalde comes from Arabic al-qāḍī, 'the judge'. The al- article is still there. Italian 'sindaco' is a different word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "alcalde (ES) vs sindaco (IT): do not use one in the other language."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The city's mayor visited the university.",
+            "fr": "Le maire de la ville a visité l'université.",
+            "ar": "زار رئيس البلدية الجامعة.",
+            "es": "El [alcalde] de la ciudad visitó la universidad.",
+            "ca": "L'[alcalde] de la ciutat va visitar la universitat.",
+            "it": "Il [sindaco] della città ha visitato l'università."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Who is the mayor of this town?",
+            "fr": "Qui est le maire de ce village ?",
+            "ar": "من هو رئيس هذه البلدة؟",
+            "es": "¿Quién es el [alcalde] de este pueblo?",
+            "ca": "Qui és l'[alcalde] d'aquest poble?",
+            "it": "Chi è il [sindaco] di questo paese?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.office",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🏢",
+      "gloss_en": "office",
+      "packs": [
+        "italy_paperwork",
+        "spain_paperwork"
+      ],
+      "note": "Any administrative office. In Italy 'ufficio' also means a department or desk.",
+      "forms": {
+        "en": {
+          "lemma": "office"
+        },
+        "fr": {
+          "lemma": "bureau",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مكتب",
+          "vocalized": "مَكْتَب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "oficina",
+          "gender": "f",
+          "article": "la",
+          "plural": "oficinas",
+          "ipa": "ofiˈθina"
+        },
+        "ca": {
+          "lemma": "oficina",
+          "gender": "f",
+          "article": "l'",
+          "plural": "oficines",
+          "ipa": "ufiˈsinə"
+        },
+        "it": {
+          "lemma": "ufficio",
+          "gender": "m",
+          "article": "l'",
+          "plural": "uffici",
+          "ipa": "ufˈfitʃo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "oficina (ES) vs ufficio (IT): both mean office, but the words have different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The office opens at nine, but there's a queue.",
+            "fr": "Le bureau ouvre à neuf heures, mais il y a la queue.",
+            "ar": "المكتب يفتح في التاسعة، لكن هناك طابور.",
+            "es": "La [oficina] abre a las nueve, pero hay cola.",
+            "ca": "L'[oficina] obre a les nou, però hi ha cua.",
+            "it": "L'[ufficio] apre alle nove, ma c'è la coda."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is this the registration office?",
+            "fr": "C'est le bureau de l'inscription ?",
+            "ar": "هل هذا مكتب التسجيل؟",
+            "es": "¿Esta es la [oficina] de empadronamiento?",
+            "ca": "Aquesta és l'[oficina] del padró?",
+            "it": "Questo è l'[ufficio] dell'anagrafe?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.official",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🧑‍💼",
+      "gloss_en": "civil servant / official",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "The person behind the counter who checks your papers. Be polite; they decide what is complete.",
+      "forms": {
+        "en": {
+          "lemma": "civil servant"
+        },
+        "fr": {
+          "lemma": "fonctionnaire",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "موظف",
+          "vocalized": "مُوَظَّف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "funcionario",
+          "gender": "m",
+          "article": "el",
+          "plural": "funcionarios",
+          "ipa": "funθjoˈnaɾjo"
+        },
+        "ca": {
+          "lemma": "funcionari",
+          "gender": "m",
+          "article": "el",
+          "plural": "funcionaris",
+          "ipa": "funsiuˈnaɾi"
+        },
+        "it": {
+          "lemma": "funzionario",
+          "gender": "m",
+          "article": "il",
+          "plural": "funzionari",
+          "ipa": "funtsjoˈnarjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The civil servant asked me for my passport.",
+            "fr": "Le fonctionnaire m'a demandé mon passeport.",
+            "ar": "طلب مني الموظف جواز سفري.",
+            "es": "El [funcionario] me pidió el pasaporte.",
+            "ca": "El [funcionari] m'ha demanat el passaport.",
+            "it": "Il [funzionario] mi ha chiesto il passaporto."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Are you the official in charge?",
+            "fr": "Êtes-vous le fonctionnaire chargé du dossier ?",
+            "ar": "هل أنت الموظف المسؤول؟",
+            "es": "¿Es usted el [funcionario] encargado?",
+            "ca": "És vostè el [funcionari] encarregat?",
+            "it": "È lei il [funzionario] incaricato?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.information_desk",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "ℹ️",
+      "gloss_en": "information desk",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Ask here first. Staff can tell you which window or form you need, and sometimes give you a ticket.",
+      "forms": {
+        "en": {
+          "lemma": "information desk"
+        },
+        "fr": {
+          "lemma": "bureau d'information",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مكتب الاستعلامات",
+          "vocalized": "مَكْتَب اَلِاسْتِعْلَامَات",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "oficina de información",
+          "gender": "f",
+          "article": "la",
+          "plural": "oficinas de información",
+          "ipa": "ofiˈθina de imfoɾmaˈθjon"
+        },
+        "ca": {
+          "lemma": "oficina d'informació",
+          "gender": "f",
+          "article": "l'",
+          "plural": "oficines d'informació",
+          "ipa": "ufiˈsinə dinfurməˈsiu"
+        },
+        "it": {
+          "lemma": "ufficio informazioni",
+          "gender": "m",
+          "article": "l'",
+          "plural": "uffici informazioni",
+          "ipa": "ufˈfitʃo informatˈtsjoni"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Where is the information desk?",
+            "fr": "Où est le bureau d'information ?",
+            "ar": "أين مكتب الاستعلامات؟",
+            "es": "¿Dónde está la [oficina de información]?",
+            "ca": "On és l'[oficina d'informació]?",
+            "it": "Dov'è l'[ufficio informazioni]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Go to the information desk, they'll tell you where to go.",
+            "fr": "Allez au bureau d'information, on vous dira où aller.",
+            "ar": "اذهب إلى مكتب الاستعلامات، سيخبرونك إلى أين تذهب.",
+            "es": "Vaya a la [oficina de información], le dirán dónde ir.",
+            "ca": "Vagi a l'[oficina d'informació], li diran on ha d'anar.",
+            "it": "Vada all'[ufficio informazioni], le diranno dove andare."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.consulate",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "📜",
+      "gloss_en": "consulate (your home country's office abroad)",
+      "packs": [],
+      "note": "Your country's consulate can issue or certify documents from home. Check which services it offers before you go.",
+      "forms": {
+        "en": {
+          "lemma": "consulate"
+        },
+        "fr": {
+          "lemma": "consulat",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قنصلية",
+          "vocalized": "قُنْصُلِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "consulado",
+          "gender": "m",
+          "article": "el",
+          "plural": "consulados",
+          "ipa": "konsuˈlaðo"
+        },
+        "ca": {
+          "lemma": "consolat",
+          "gender": "m",
+          "article": "el",
+          "plural": "consolats",
+          "ipa": "kunsuˈlat"
+        },
+        "it": {
+          "lemma": "consolato",
+          "gender": "m",
+          "article": "il",
+          "plural": "consolati",
+          "ipa": "konsoˈlato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to go to my country's consulate.",
+            "fr": "Je dois aller au consulat de mon pays.",
+            "ar": "عليّ أن أذهب إلى قنصلية بلدي.",
+            "es": "Tengo que ir al [consulado] de mi país.",
+            "ca": "He d'anar al [consolat] del meu país.",
+            "it": "Devo andare al [consolato] del mio paese."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "The consulate issues the certificate.",
+            "fr": "Le consulat délivre le certificat.",
+            "ar": "القنصلية تصدر الشهادة.",
+            "es": "El [consulado] emite el certificado.",
+            "ca": "El [consolat] emet el certificat.",
+            "it": "Il [consolato] rilascia il certificato."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.notary",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "⚖️",
+      "gloss_en": "notary",
+      "packs": [],
+      "note": "A notary certifies signatures and copies. The office itself is the notaría in Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "notary"
+        },
+        "fr": {
+          "lemma": "notaire",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "موثّق",
+          "vocalized": "مُوَثِّق",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "notario",
+          "gender": "m",
+          "article": "el",
+          "plural": "notarios",
+          "ipa": "noˈtaɾjo"
+        },
+        "ca": {
+          "lemma": "notari",
+          "gender": "m",
+          "article": "el",
+          "plural": "notaris",
+          "ipa": "nuˈtaɾi"
+        },
+        "it": {
+          "lemma": "notaio",
+          "gender": "m",
+          "article": "il",
+          "plural": "notai",
+          "ipa": "noˈtaio"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to sign in front of a notary.",
+            "fr": "Je dois signer devant un notaire.",
+            "ar": "عليّ أن أوقّع أمام موثّق.",
+            "es": "Tengo que firmar ante un [notario].",
+            "ca": "He de signar davant d'un [notari].",
+            "it": "Devo firmare davanti a un [notaio]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "The notary certifies the copy.",
+            "fr": "Le notaire certifie la copie.",
+            "ar": "الموثّق يصدّق النسخة.",
+            "es": "El [notario] certifica la copia.",
+            "ca": "El [notari] certifica la còpia.",
+            "it": "Il [notaio] certifica la copia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.stamp",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔏",
+      "gloss_en": "official stamp (seal)",
+      "packs": [],
+      "note": "A round ink stamp that makes a copy official. Ask for the office stamp when a document needs it.",
+      "forms": {
+        "en": {
+          "lemma": "official stamp"
+        },
+        "fr": {
+          "lemma": "cachet",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ختم",
+          "vocalized": "خَتْم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "sello",
+          "gender": "m",
+          "article": "el",
+          "plural": "sellos",
+          "ipa": "ˈseʎo"
+        },
+        "ca": {
+          "lemma": "segell",
+          "gender": "m",
+          "article": "el",
+          "plural": "segells",
+          "ipa": "səˈʒeʎ"
+        },
+        "it": {
+          "lemma": "timbro",
+          "gender": "m",
+          "article": "il",
+          "plural": "timbri",
+          "ipa": "ˈtimbro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "sello (ES) vs timbro (IT). Italian 'timbro' is also the word for a rubber stamp, and 'timbro' is used for the tax stamp too."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Does it have the office stamp?",
+            "fr": "Il y a le cachet du bureau ?",
+            "ar": "هل عليه ختم المكتب؟",
+            "es": "¿Tiene el [sello] de la oficina?",
+            "ca": "Té el [segell] de l'oficina?",
+            "it": "Ha il [timbro] dell'ufficio?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This document needs the stamp and the signature.",
+            "fr": "Ce document a besoin du cachet et de la signature.",
+            "ar": "هذه الوثيقة تحتاج إلى الختم والتوقيع.",
+            "es": "Este documento necesita el [sello] y la firma.",
+            "ca": "Aquest document necessita el [segell] i la signatura.",
+            "it": "Questo documento ha bisogno del [timbro] e della firma."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.public_administration",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📑",
+      "gloss_en": "public administration (all state and local offices)",
+      "packs": [],
+      "note": "The umbrella term for state, regional and town-hall offices. You will hear it when a process is slow or complicated.",
+      "forms": {
+        "en": {
+          "lemma": "public administration"
+        },
+        "fr": {
+          "lemma": "administration publique",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "الإدارة العامة",
+          "vocalized": "اَلْإِدَارَة اَلْعَامَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "administración pública",
+          "gender": "f",
+          "article": "la",
+          "plural": "administraciones públicas",
+          "ipa": "aðminisˈtɾaθjon ˈpuβlika"
+        },
+        "ca": {
+          "lemma": "administració pública",
+          "gender": "f",
+          "article": "l'",
+          "plural": "administracions públiques",
+          "ipa": "ədminisˈtɾasiu ˈpublikə"
+        },
+        "it": {
+          "lemma": "pubblica amministrazione",
+          "gender": "f",
+          "article": "la",
+          "plural": "pubbliche amministrazioni",
+          "ipa": "ˈpubblika amministratˈtsjone"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "administración / amministrazione: same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You often have to deal with public administration in person.",
+            "fr": "Il faut souvent traiter avec l'administration publique en personne.",
+            "ar": "غالبًا ما تتعامل مع الإدارة العامة شخصيًا.",
+            "es": "Hay que tratar con la [administración pública] en persona.",
+            "ca": "Sovint cal tractar amb l'[administració pública] en persona.",
+            "it": "Spesso bisogna trattare con la [pubblica amministrazione] di persona."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I got lost in public administration for hours.",
+            "fr": "Je me suis perdu dans l'administration publique pendant des heures.",
+            "ar": "ضعت في الإدارة العامة لساعات.",
+            "es": "Me perdí durante horas en la [administración pública].",
+            "ca": "Em vaig perdre durant hores dins de l'[administració pública].",
+            "it": "Mi sono perso per ore nella [pubblica amministrazione]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.embassy",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏳️",
+      "gloss_en": "embassy",
+      "packs": [],
+      "note": "Embassies are in the capital. For most papers the consulate is the office you need; ask which one handles your request.",
+      "forms": {
+        "en": {
+          "lemma": "embassy"
+        },
+        "fr": {
+          "lemma": "ambassade",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "سفارة",
+          "vocalized": "سِفَارَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "embajada",
+          "gender": "f",
+          "article": "la",
+          "plural": "embajadas",
+          "ipa": "embaˈxaða"
+        },
+        "ca": {
+          "lemma": "ambaixada",
+          "gender": "f",
+          "article": "l'",
+          "plural": "ambaixades",
+          "ipa": "ambəˈʒaðə"
+        },
+        "it": {
+          "lemma": "ambasciata",
+          "gender": "f",
+          "article": "l'",
+          "plural": "ambasciate",
+          "ipa": "ambaʃˈʃata"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to call the embassy.",
+            "fr": "Je dois appeler l'ambassade.",
+            "ar": "عليّ أن أتصل بالسفارة.",
+            "es": "Tengo que llamar a la [embajada].",
+            "ca": "He de trucar a l'[ambaixada].",
+            "it": "Devo chiamare l'[ambasciata]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My country's embassy is in Madrid.",
+            "fr": "L'ambassade de mon pays est à Madrid.",
+            "ar": "سفارة بلدي موجودة في مدريد.",
+            "es": "La [embajada] de mi país está en Madrid.",
+            "ca": "L'[ambaixada] del meu país és a Madrid.",
+            "it": "L'[ambasciata] del mio paese è a Madrid."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.bureaucracy",
+      "subtheme": "offices",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "🗃️",
+      "gloss_en": "bureaucracy (paperwork and red tape)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "The everyday complaint word in all three languages. Expect it to take longer than planned, and bring patience.",
+      "forms": {
+        "en": {
+          "lemma": "bureaucracy"
+        },
+        "fr": {
+          "lemma": "bureaucratie",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "البيروقراطية",
+          "vocalized": "اَلْبِيرُوقْرَاطِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "burocracia",
+          "gender": "f",
+          "article": "la",
+          "ipa": "buɾoˈkɾaθja"
+        },
+        "ca": {
+          "lemma": "burocràcia",
+          "gender": "f",
+          "article": "la",
+          "ipa": "burukˈɾasiə"
+        },
+        "it": {
+          "lemma": "burocrazia",
+          "gender": "f",
+          "article": "la",
+          "ipa": "burokratˈtsia"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bureaucracy is very slow here.",
+            "fr": "La bureaucratie est très lente ici.",
+            "ar": "البيروقراطية بطيئة جدًا هنا.",
+            "es": "La [burocracia] es muy lenta aquí.",
+            "ca": "La [burocràcia] és molt lenta aquí.",
+            "it": "La [burocrazia] è molto lenta qui."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have a lot of bureaucracy this week.",
+            "fr": "J'ai beaucoup de démarches cette semaine.",
+            "ar": "عندي كثير من المعاملات هذا الأسبوع.",
+            "es": "Esta semana tengo mucha [burocracia].",
+            "ca": "Aquesta setmana tinc molta [burocràcia].",
+            "it": "Questa settimana ho molta [burocrazia]."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2443 @@
+{
+  "schema_version": 1,
+  "theme": "verbs",
+  "concepts": [
+    {
+      "id": "verbs.eat",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍽️",
+      "gloss_en": "to eat",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Spain 'comer' also means to have lunch ('la comida' is the midday meal), so ask '¿A qué hora comes?' for lunch time. Catalan uses 'menjar' for eating and 'dinar' for lunch. Italian 'mangiare' is eat; lunch is 'pranzo'.",
+      "forms": {
+        "en": {
+          "lemma": "to eat"
+        },
+        "fr": {
+          "lemma": "manger"
+        },
+        "ar": {
+          "lemma": "أكل",
+          "vocalized": "أَكَلَ"
+        },
+        "es": {
+          "lemma": "comer",
+          "ipa": "koˈmeɾ",
+          "alt": [
+            "como",
+            "comes"
+          ]
+        },
+        "ca": {
+          "lemma": "menjar",
+          "ipa": "məˈndʒa",
+          "alt": [
+            "menjo",
+            "menja"
+          ]
+        },
+        "it": {
+          "lemma": "mangiare",
+          "ipa": "manˈdʒaːre",
+          "alt": [
+            "mangio",
+            "mangi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish comer and Catalan menjar are different roots. Catalan 'dinar' is lunch, not 'dinner'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French manger is a different root from comer; use it as the bridge to Italian mangiare."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where shall we eat today? Something cheap, please.",
+            "fr": "On mange où aujourd'hui ? Quelque chose de pas cher, s'il te plaît.",
+            "ar": "أين نأكل اليوم؟ شيء رخيص من فضلك.",
+            "es": "¿Dónde [comemos] hoy? Algo barato, por favor.",
+            "ca": "On [mengem] avui? Alguna cosa barata, si us plau.",
+            "it": "Dove [mangiamo] oggi? Qualcosa di economico, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I eat lunch at three, because I work in the morning.",
+            "fr": "Je mange à trois heures, parce que je travaille le matin.",
+            "ar": "آكل في الثالثة لأنني أعمل في الصباح.",
+            "es": "[Como] a las tres, porque trabajo por la mañana.",
+            "ca": "[Menjo] a les tres, perquè treballo al matí.",
+            "it": "[Mangio] all'una e mezza, perché lavoro al mattino."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.drink",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥤",
+      "gloss_en": "to drink",
+      "packs": [],
+      "note": "'Beber' is the general verb. For ordering a drink in a bar, Spain uses 'tomar' ('¿Qué tomas?'). Catalan 'beure' is irregular (bec, beus). Italian 'bere' (bevo) is the same root.",
+      "forms": {
+        "en": {
+          "lemma": "to drink"
+        },
+        "fr": {
+          "lemma": "boire"
+        },
+        "ar": {
+          "lemma": "شرب",
+          "vocalized": "شَرِبَ"
+        },
+        "es": {
+          "lemma": "beber",
+          "ipa": "beˈβeɾ",
+          "alt": [
+            "bebo",
+            "bebes"
+          ]
+        },
+        "ca": {
+          "lemma": "beure",
+          "ipa": "ˈbewə",
+          "alt": [
+            "bec",
+            "beus"
+          ]
+        },
+        "it": {
+          "lemma": "bere",
+          "ipa": "ˈbeːre",
+          "alt": [
+            "bevo",
+            "bevi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "beber ~ bere: both from Latin bibere."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "beber ~ boire: same Latin root, but French has an irregular stem (bois)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "What do you want to drink? Water is fine for me.",
+            "fr": "Tu veux boire quoi ? De l'eau me va.",
+            "ar": "ماذا تريد أن تشرب؟ الماء يكفيني.",
+            "es": "¿Qué quieres [beber]? Agua me vale.",
+            "ca": "Què vols [beure]? Aigua em va bé.",
+            "it": "Cosa vuoi [bere]? Acqua va bene per me."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I don't drink alcohol when I'm studying.",
+            "fr": "Je ne bois pas d'alcool quand j'étudie.",
+            "ar": "لا أشرب الكحول عندما أدرس.",
+            "es": "No [bebo] alcohol cuando estudio.",
+            "ca": "No [bec] alcohol quan estudio.",
+            "it": "Non [bevo] alcol quando studio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.sleep",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "😴",
+      "gloss_en": "to sleep",
+      "packs": [],
+      "note": "Spanish 'dormir' is stem-changing (duermo, duermes, duerme). Reflexive 'dormirse' means to fall asleep or oversleep: 'me he dormido'. Catalan and Italian 'dormir' do not change stem.",
+      "forms": {
+        "en": {
+          "lemma": "to sleep"
+        },
+        "fr": {
+          "lemma": "dormir"
+        },
+        "ar": {
+          "lemma": "نام",
+          "vocalized": "نَامَ"
+        },
+        "es": {
+          "lemma": "dormir",
+          "ipa": "doɾˈmiɾ",
+          "alt": [
+            "duermo",
+            "duermes"
+          ]
+        },
+        "ca": {
+          "lemma": "dormir",
+          "ipa": "duɾˈmi",
+          "alt": [
+            "dormo",
+            "dorms"
+          ]
+        },
+        "it": {
+          "lemma": "dormire",
+          "ipa": "dorˈmiːre",
+          "alt": [
+            "dormo",
+            "dormi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "dormir ~ dormire: same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "dormir / dormir: same word; Catalan keeps the stem."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I slept badly, the neighbours were loud.",
+            "fr": "J'ai mal dormi, les voisins faisaient du bruit.",
+            "ar": "لم أنم جيدًا، فقد كان الجيران صاخبين.",
+            "es": "[He dormido] mal, los vecinos hacían ruido.",
+            "ca": "[He dormit] malament, els veïns feien soroll.",
+            "it": "[Ho dormito] male, i vicini facevano rumore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I sleep with earplugs, the street is noisy.",
+            "fr": "Je dors avec des bouchons d'oreilles, la rue est bruyante.",
+            "ar": "أنام بسدادات الأذن لأن الشارع صاخب.",
+            "es": "[Duermo] con tapones, la calle es ruidosa.",
+            "ca": "[Dormo] amb taps, el carrer és sorollós.",
+            "it": "[Dormo] con i tappi, la strada è rumorosa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.wake_up",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "⏰",
+      "gloss_en": "to wake up",
+      "packs": [],
+      "note": "Use reflexive 'despertarse' for waking up yourself; 'despertar' alone means to wake someone else. Catalan 'despertar-se' is the same. Italian 'svegliarsi' is the reflexive, 'svegliare' the transitive.",
+      "forms": {
+        "en": {
+          "lemma": "to wake up"
+        },
+        "fr": {
+          "lemma": "se réveiller"
+        },
+        "ar": {
+          "lemma": "استيقظ",
+          "vocalized": "اِسْتَيْقَظَ"
+        },
+        "es": {
+          "lemma": "despertarse",
+          "ipa": "desperˈtaɾse",
+          "alt": [
+            "me despierto",
+            "despertar"
+          ]
+        },
+        "ca": {
+          "lemma": "despertar-se",
+          "ipa": "dəspəɾˈtaɾsə",
+          "alt": [
+            "em desperto",
+            "despertar"
+          ]
+        },
+        "it": {
+          "lemma": "svegliarsi",
+          "ipa": "zveʎˈʎarsi",
+          "alt": [
+            "mi sveglio",
+            "svegliare"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "despertar(se) is the same word in both."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'despertarse' and Italian 'svegliarsi' are different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I wake up at half past seven every day.",
+            "fr": "Je me réveille à sept heures et demie tous les jours.",
+            "ar": "أستيقظ في السابعة والنصف كل يوم.",
+            "es": "Me [despierto] a las siete y media todos los días.",
+            "ca": "[Em desperto] a les set i mitja cada dia.",
+            "it": "[Mi sveglio] alle sette e mezza ogni giorno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "What time do you wake up at weekends?",
+            "fr": "À quelle heure te réveilles-tu le week-end ?",
+            "ar": "في أي ساعة تستيقظ في عطلة نهاية الأسبوع؟",
+            "es": "¿A qué hora [te despiertas] los fines de semana?",
+            "ca": "A quina hora [et despertes] els caps de setmana?",
+            "it": "A che ora [ti svegli] nel fine settimana?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.get_up",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛏️",
+      "gloss_en": "to get up (out of bed)",
+      "packs": [],
+      "note": "'Levantar' means to lift; 'levantarse' means to get up. Catalan 'aixecar-se' is the everyday word, not 'llevantar-se'. Italian 'alzarsi' is the reflexive for getting up.",
+      "forms": {
+        "en": {
+          "lemma": "to get up"
+        },
+        "fr": {
+          "lemma": "se lever"
+        },
+        "ar": {
+          "lemma": "نهض",
+          "vocalized": "نَهَضَ"
+        },
+        "es": {
+          "lemma": "levantarse",
+          "ipa": "leβanˈtaɾse",
+          "alt": [
+            "me levanto"
+          ]
+        },
+        "ca": {
+          "lemma": "aixecar-se",
+          "ipa": "əʃəˈsaɾsə",
+          "alt": [
+            "em aixeco"
+          ]
+        },
+        "it": {
+          "lemma": "alzarsi",
+          "ipa": "alˈtsarsi",
+          "alt": [
+            "mi alzo"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'aixecar-se' replaces Spanish 'levantarse'. Don't say 'em llevanto'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish levantar and Italian alzare both mean lift, but the reflexive forms are different words in practice."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I get up late on Saturdays, after studying.",
+            "fr": "Je me lève tard le samedi, après mes révisions.",
+            "ar": "أنهض متأخرًا أيام السبت، بعد الدراسة.",
+            "es": "[Me levanto] tarde los sábados, después de estudiar.",
+            "ca": "[Em aixeco] tard els dissabtes, després d'estudiar.",
+            "it": "[Mi alzo] tardi il sabato, dopo aver studiato."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Get up early tomorrow, the appointment is at eight.",
+            "fr": "Lève-toi tôt demain, le rendez-vous est à huit heures.",
+            "ar": "استيقظ مبكرًا غدًا، الموعد في الثامنة.",
+            "es": "[Levántate] temprano mañana, la cita es a las ocho.",
+            "ca": "[Aixeca't] d'hora demà, la cita és a les vuit.",
+            "it": "[Alzati] presto domani, l'appuntamento è alle otto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.wash",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🧼",
+      "gloss_en": "to wash (oneself)",
+      "packs": [],
+      "note": "'Lavar' washes things (clothes, dishes); 'lavarse' washes yourself. Catalan 'rentar' is the everyday word for washing things and 'rentar-se' for yourself; 'llavar' is not used in Barcelona.",
+      "forms": {
+        "en": {
+          "lemma": "to wash oneself"
+        },
+        "fr": {
+          "lemma": "se laver"
+        },
+        "ar": {
+          "lemma": "غسل",
+          "vocalized": "غَسَلَ"
+        },
+        "es": {
+          "lemma": "lavarse",
+          "ipa": "laˈβaɾse",
+          "alt": [
+            "me lavo",
+            "lavar"
+          ]
+        },
+        "ca": {
+          "lemma": "rentar-se",
+          "ipa": "rənˈtaɾsə",
+          "alt": [
+            "em rento",
+            "rentar"
+          ]
+        },
+        "it": {
+          "lemma": "lavarsi",
+          "ipa": "laˈvarsi",
+          "alt": [
+            "mi lavo",
+            "lavare"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish lavar vs Catalan rentar: the everyday verb for washing is different."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "lavarse ~ lavarsi: same root and same reflexive pattern."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I wash my hands before I cook.",
+            "fr": "Je me lave les mains avant de cuisiner.",
+            "ar": "أغسل يديّ قبل أن أطبخ.",
+            "es": "[Me lavo] las manos antes de cocinar.",
+            "ca": "[Em rento] les mans abans de cuinar.",
+            "it": "[Mi lavo] le mani prima di cucinare."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is there hot water? I want to wash.",
+            "fr": "Il y a de l'eau chaude ? Je veux me laver.",
+            "ar": "هل يوجد ماء ساخن؟ أريد أن أغتسل.",
+            "es": "¿Hay agua caliente para [lavarme]?",
+            "ca": "Hi ha aigua calenta per [rentar-me]?",
+            "it": "C'è acqua calda per [lavarmi]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.open",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔓",
+      "gloss_en": "to open",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Shop signs: 'abierto' (open) and 'cerrado' (closed). '¿A qué hora abren?' is the key question. Catalan 'obrir' and Italian 'aprire' are the same Latin root as Spanish 'abrir'; Catalan 'obrir' is close to French 'ouvrir'.",
+      "forms": {
+        "en": {
+          "lemma": "to open"
+        },
+        "fr": {
+          "lemma": "ouvrir"
+        },
+        "ar": {
+          "lemma": "فتح",
+          "vocalized": "فَتَحَ"
+        },
+        "es": {
+          "lemma": "abrir",
+          "ipa": "aˈβɾiɾ",
+          "alt": [
+            "abro",
+            "abren"
+          ]
+        },
+        "ca": {
+          "lemma": "obrir",
+          "ipa": "uˈbɾi",
+          "alt": [
+            "obro",
+            "obren"
+          ]
+        },
+        "it": {
+          "lemma": "aprire",
+          "ipa": "aˈpriːre",
+          "alt": [
+            "apro",
+            "apre"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish abrir vs Catalan obrir: same meaning, different first vowel. Locals say 'obert'."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "obrir ~ ouvrir, same Latin root (aperire)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What time do you open on Sundays?",
+            "fr": "À quelle heure ouvrez-vous le dimanche ?",
+            "ar": "في أي ساعة تفتحون يوم الأحد؟",
+            "es": "¿A qué hora [abren] los domingos?",
+            "ca": "A quina hora [obren] els diumenges?",
+            "it": "A che ora [aprite] la domenica?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you open the window for me? It's hot.",
+            "fr": "Tu peux m'ouvrir la fenêtre ? Il fait chaud.",
+            "ar": "هل تفتح لي النافذة من فضلك؟ الجو حار.",
+            "es": "¿Me [abres] la ventana, por favor? Hace calor.",
+            "ca": "M'[obres] la finestra, si us plau? Fa calor.",
+            "it": "Mi [apri] la finestra, per favore? Fa caldo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.close",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔒",
+      "gloss_en": "to close, to shut",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "'Cerrar' is close, shut. Watch the Italian trap: 'chiudere' is close; 'fermare' is stop, and French 'fermer' is close. Catalan 'tancar' is the everyday word, and 'tancat' means closed.",
+      "forms": {
+        "en": {
+          "lemma": "to close"
+        },
+        "fr": {
+          "lemma": "fermer"
+        },
+        "ar": {
+          "lemma": "أغلق",
+          "vocalized": "أَغْلَقَ"
+        },
+        "es": {
+          "lemma": "cerrar",
+          "ipa": "θeˈraɾ",
+          "alt": [
+            "cierro",
+            "cierra"
+          ]
+        },
+        "ca": {
+          "lemma": "tancar",
+          "ipa": "təŋˈka",
+          "alt": [
+            "tanco",
+            "tanca"
+          ]
+        },
+        "it": {
+          "lemma": "chiudere",
+          "ipa": "ˈkjuːdere",
+          "alt": [
+            "chiudo",
+            "chiudi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish cerrar and Italian chiudere are different roots. Don't use Italian 'fermare' to mean close."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'tancar' is the everyday word; 'tanca la porta' is 'close the door'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What time do they close the office?",
+            "fr": "À quelle heure ferment-ils le bureau ?",
+            "ar": "في أي ساعة يغلقون المكتب؟",
+            "es": "¿A qué hora [cierran] la oficina?",
+            "ca": "A quina hora [tanquen] l'oficina?",
+            "it": "A che ora [chiudono] l'ufficio?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Close the door, please, it's cold.",
+            "fr": "Ferme la porte, s'il te plaît, il fait froid.",
+            "ar": "أغلق الباب من فضلك، الجو بارد.",
+            "es": "[Cierra] la puerta, por favor, que hace frío.",
+            "ca": "[Tanca] la porta, si us plau, que fa fred.",
+            "it": "[Chiudi] la porta, per favore, che fa freddo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.buy",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🛒",
+      "gloss_en": "to buy",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "'Comprar' is the same in Spanish, Catalan and Italian. In French the verb is 'acheter', a different root. Remember 'comprar' + 'en' for the shop: 'comprar en el mercado'.",
+      "forms": {
+        "en": {
+          "lemma": "to buy"
+        },
+        "fr": {
+          "lemma": "acheter"
+        },
+        "ar": {
+          "lemma": "اشترى",
+          "vocalized": "اِشْتَرَى"
+        },
+        "es": {
+          "lemma": "comprar",
+          "ipa": "kompˈɾaɾ",
+          "alt": [
+            "compro",
+            "compras"
+          ]
+        },
+        "ca": {
+          "lemma": "comprar",
+          "ipa": "kumˈpɾa",
+          "alt": [
+            "compro",
+            "compres"
+          ]
+        },
+        "it": {
+          "lemma": "comprare",
+          "ipa": "komˈpraːre",
+          "alt": [
+            "compro",
+            "compri"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "comprar ~ comprare: same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French acheter does not look like comprar. Use Italian comprare as your bridge."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want to buy a public transport card.",
+            "fr": "Je veux acheter une carte de transport.",
+            "ar": "أريد أن أشتري بطاقة نقل عام.",
+            "es": "Quiero [comprar] una tarjeta de transporte.",
+            "ca": "Vull [comprar] una targeta de transport.",
+            "it": "Voglio [comprare] una tessera per i trasporti."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where can I buy bread at this time?",
+            "fr": "Où est-ce que je peux acheter du pain à cette heure ?",
+            "ar": "أين يمكنني أن أشتري الخبز في هذا الوقت؟",
+            "es": "¿Dónde puedo [comprar] pan a estas horas?",
+            "ca": "On puc [comprar] pa a aquestes hores?",
+            "it": "Dove posso [comprare] il pane a quest'ora?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.pay",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💳",
+      "gloss_en": "to pay",
+      "packs": [
+        "bar_cafe",
+        "flat_hunt"
+      ],
+      "note": "'Pagar' is the same in Spanish and Catalan. Italian 'pagare' too. Note the pattern: 'pagar con tarjeta' (by card), 'pagar en efectivo' (in cash). 'Pagar' is a transitive verb, so 'pagar la cuenta' has an object.",
+      "forms": {
+        "en": {
+          "lemma": "to pay"
+        },
+        "fr": {
+          "lemma": "payer"
+        },
+        "ar": {
+          "lemma": "دفع",
+          "vocalized": "دَفَعَ"
+        },
+        "es": {
+          "lemma": "pagar",
+          "ipa": "paˈɣaɾ",
+          "alt": [
+            "pago",
+            "pagas"
+          ]
+        },
+        "ca": {
+          "lemma": "pagar",
+          "ipa": "pəˈɣa",
+          "alt": [
+            "pago",
+            "pagues"
+          ]
+        },
+        "it": {
+          "lemma": "pagare",
+          "ipa": "paˈgaːre",
+          "alt": [
+            "pago",
+            "paghi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pagar ~ pagare: same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "pagar ~ payer: different spelling, same Latin root pacare."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I pay by card, or only in cash?",
+            "fr": "Je peux payer par carte, ou seulement en espèces ?",
+            "ar": "هل يمكنني أن أدفع بالبطاقة، أم نقدًا فقط؟",
+            "es": "¿Puedo [pagar] con tarjeta o solo en efectivo?",
+            "ca": "Puc [pagar] amb targeta o només en efectiu?",
+            "it": "Posso [pagare] con la carta o solo in contanti?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll pay this time, you can get the next round.",
+            "fr": "C'est moi qui paie cette fois, tu invites la prochaine.",
+            "ar": "سأدفع هذه المرة، وأنت تدفع في المرة القادمة.",
+            "es": "[Pago] yo esta vez, la próxima invitas tú.",
+            "ca": "[Pago] jo aquesta vegada, la pròxima convides tu.",
+            "it": "[Pago] io stavolta, la prossima offri tu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.have_drink",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "☕",
+      "gloss_en": "to have, to take (a drink, a meal, a bus in Spain)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Spain 'tomar' is the everyday verb for drinks, meals and transport: 'tomar un café', 'tomar el metro'. Catalan 'prendre' does this too ('prendre un cafè'). Italian 'prendere un caffè' is the same idea, but Italian 'bere' is only 'drink'. This is a sibling trap with 'coger' (take, grab).",
+      "forms": {
+        "en": {
+          "lemma": "to have (a drink)"
+        },
+        "fr": {
+          "lemma": "prendre"
+        },
+        "ar": {
+          "lemma": "تناول",
+          "vocalized": "تَنَاوَلَ"
+        },
+        "es": {
+          "lemma": "tomar",
+          "ipa": "toˈmaɾ",
+          "alt": [
+            "tomo",
+            "tomas",
+            "tomamos"
+          ]
+        },
+        "ca": {
+          "lemma": "prendre",
+          "ipa": "ˈpɾendə",
+          "alt": [
+            "prenc",
+            "prens"
+          ]
+        },
+        "it": {
+          "lemma": "prendere",
+          "ipa": "ˈprɛndere",
+          "alt": [
+            "prendo",
+            "prende"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "tomar (take/have) vs prendere (take/grab/have). Italian 'prendere un caffè' matches the Spanish 'tomar un café'. Italian 'bere' is only drink."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French prendre is the cousin of Catalan prendre and Italian prendere, not of Spanish tomar."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What will you have? A white coffee, please.",
+            "fr": "Vous prenez quoi ? Un café au lait, s'il vous plaît.",
+            "ar": "ماذا ستتناول؟ قهوة بالحليب من فضلك.",
+            "es": "¿Qué [tomas]? Un café con leche, por favor.",
+            "ca": "Què [prens]? Un cafè amb llet, si us plau.",
+            "it": "Cosa [prende]? Un caffè macchiato, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's take the metro to the square and then walk.",
+            "fr": "On prend le métro jusqu'à la place et on marche ensuite.",
+            "ar": "نأخذ المترو إلى الساحة ثم نمشي.",
+            "es": "[Tomamos] el metro hasta la plaza y luego andamos.",
+            "ca": "[Prenem] el metro fins a la plaça i després caminem.",
+            "it": "[Prendiamo] la metropolitana fino in piazza e poi camminiamo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.take",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🤏",
+      "gloss_en": "to take, to grab, to catch (Spain: coger)",
+      "packs": [],
+      "note": "In Spain 'coger' is the everyday verb: 'coger el autobús', 'coge la llave'. Warning: in much of Latin America 'coger' is vulgar, so say 'tomar' or 'agarrar' there. Catalan 'agafar' is the standard, and 'pillar' is also used in Spain. Italian 'prendere'.",
+      "forms": {
+        "en": {
+          "lemma": "to take"
+        },
+        "fr": {
+          "lemma": "prendre"
+        },
+        "ar": {
+          "lemma": "أخذ",
+          "vocalized": "أَخَذَ"
+        },
+        "es": {
+          "lemma": "coger",
+          "ipa": "koˈxeɾ",
+          "alt": [
+            "cojo",
+            "coges",
+            "pillar"
+          ]
+        },
+        "ca": {
+          "lemma": "agafar",
+          "ipa": "əɣəˈfa",
+          "alt": [
+            "agafo",
+            "agafes"
+          ]
+        },
+        "it": {
+          "lemma": "prendere",
+          "ipa": "ˈprɛndere",
+          "alt": [
+            "prendo",
+            "prende"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish coger (take, grab) vs Italian prendere. Don't say 'coger' outside Spain; in Latin America it has a rude meaning."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'agafar' is the Barcelona word for take or grab; Spanish coger is not used in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm taking the metro, are you coming?",
+            "fr": "Je prends le métro, tu viens ?",
+            "ar": "سآخذ المترو، هل تأتي؟",
+            "es": "Voy a [coger] el metro, ¿vienes?",
+            "ca": "Vaig a [agafar] el metro, véns?",
+            "it": "[Prendo] la metropolitana, vieni?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you grab the key from the drawer?",
+            "fr": "Tu peux prendre la clé du tiroir ?",
+            "ar": "هل يمكنك أن تأخذ المفتاح من الدرج؟",
+            "es": "¿Puedes [coger] la llave del cajón?",
+            "ca": "Pots [agafar] la clau del calaix?",
+            "it": "Puoi [prendere] la chiave dal cassetto?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.carry_wear",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👜",
+      "gloss_en": "to carry, to wear, to take (someone somewhere)",
+      "packs": [],
+      "note": "Spanish 'llevar' does many jobs: carry, wear, take someone, and time: 'llevo dos años aquí' means I've been here two years. Catalan 'portar' is carry or wear. Italian 'portare' is carry or bring. Watch the Italian/Spanish mismatch: Spanish 'llevar' is not Italian 'llevare'.",
+      "forms": {
+        "en": {
+          "lemma": "to carry"
+        },
+        "fr": {
+          "lemma": "porter"
+        },
+        "ar": {
+          "lemma": "حمل",
+          "vocalized": "حَمَلَ"
+        },
+        "es": {
+          "lemma": "llevar",
+          "ipa": "ʎeˈβaɾ",
+          "alt": [
+            "llevo",
+            "lleva"
+          ]
+        },
+        "ca": {
+          "lemma": "portar",
+          "ipa": "puɾˈta",
+          "alt": [
+            "porto",
+            "portes"
+          ]
+        },
+        "it": {
+          "lemma": "portare",
+          "ipa": "porˈtaːre",
+          "alt": [
+            "porto",
+            "porta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish llevar vs Italian portare. Spanish 'portar' exists but is rare: use 'llevar'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'portar' is the everyday word for carry and wear; don't say 'em llevo' in Barcelona."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you carry this box up to the flat upstairs?",
+            "fr": "Tu peux porter cette boîte jusqu'à l'étage ?",
+            "ar": "هل تحمل لي هذا الصندوق إلى الطابق العلوي؟",
+            "es": "¿Me [llevas] esta caja al piso de arriba?",
+            "ca": "Em [portes] aquesta caixa al pis de dalt?",
+            "it": "Mi [porti] questa scatola al piano di sopra?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She's wearing a very nice coat.",
+            "fr": "Elle porte un manteau très joli.",
+            "ar": "إنها ترتدي معطفًا جميلًا جدًا.",
+            "es": "[Lleva] un abrigo muy bonito.",
+            "ca": "[Porta] un abric molt bonic.",
+            "it": "[Porta] un cappotto molto bello."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.put",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🫳",
+      "gloss_en": "to put, to place, to turn on, to order (for me)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "'¿Me pone un café?' is the waiter's standard phrase for 'can I have a coffee?'. Spanish 'poner' also means to turn on (la luz). Catalan 'posar' is the same root. Italian 'mettere' is put; 'accendere' is turn on. Italian waiters say 'mi fa un caffè'.",
+      "forms": {
+        "en": {
+          "lemma": "to put"
+        },
+        "fr": {
+          "lemma": "mettre"
+        },
+        "ar": {
+          "lemma": "وضع",
+          "vocalized": "وَضَعَ"
+        },
+        "es": {
+          "lemma": "poner",
+          "ipa": "poˈneɾ",
+          "alt": [
+            "pongo",
+            "pones",
+            "pone"
+          ]
+        },
+        "ca": {
+          "lemma": "posar",
+          "ipa": "puˈza",
+          "alt": [
+            "poso",
+            "poses"
+          ]
+        },
+        "it": {
+          "lemma": "mettere",
+          "ipa": "ˈmettere",
+          "alt": [
+            "metto",
+            "metti"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "poner ~ posar: same Latin root (ponere)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "poner vs mettere: different roots. Italian 'mettere' is never 'turn on'; use 'accendere'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could you make me a coffee with milk, please?",
+            "fr": "Vous me mettez un café au lait, s'il vous plaît ?",
+            "ar": "هل تضع لي قهوة بالحليب من فضلك؟",
+            "es": "¿Me [pone] un café con leche, por favor?",
+            "ca": "Em [posa] un cafè amb llet, si us plau?",
+            "it": "Mi [mette] un caffè latte, per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Turn the heating up a bit, okay?",
+            "fr": "Mets le chauffage un peu plus fort, d'accord ?",
+            "ar": "ارفع درجة التدفئة قليلًا، حسنًا؟",
+            "es": "[Pon] la calefacción un poco más alta, ¿vale?",
+            "ca": "[Posa] la calefacció una mica més alta, d'acord?",
+            "it": "[Metti] il riscaldamento un po' più alto, va bene?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.leave_let",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🫴",
+      "gloss_en": "to leave (something behind), to let, to allow",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "'Dejar' means leave something behind ('me he dejado las llaves'), let or allow ('déjame'), and with 'de' it means stop ('dejar de fumar'). Catalan 'deixar' is the same. Italian 'lasciare' is the cousin. Don't confuse with 'irse' (leave, depart).",
+      "forms": {
+        "en": {
+          "lemma": "to leave, to let"
+        },
+        "fr": {
+          "lemma": "laisser"
+        },
+        "ar": {
+          "lemma": "ترك",
+          "vocalized": "تَرَكَ"
+        },
+        "es": {
+          "lemma": "dejar",
+          "ipa": "deˈxaɾ",
+          "alt": [
+            "dejo",
+            "dejas"
+          ]
+        },
+        "ca": {
+          "lemma": "deixar",
+          "ipa": "dəˈʃa",
+          "alt": [
+            "deixo",
+            "deixes"
+          ]
+        },
+        "it": {
+          "lemma": "lasciare",
+          "ipa": "laʃˈʃaːre",
+          "alt": [
+            "lascio",
+            "lascia"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "dejar ~ lasciare: both from Latin laxare."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "dejar ~ laisser: both from Latin laxare."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I left my keys at home.",
+            "fr": "J'ai laissé mes clés à la maison.",
+            "ar": "تركت مفاتيحي في البيت.",
+            "es": "Me he [dejado] las llaves en casa.",
+            "ca": "M'he [deixat] les claus a casa.",
+            "it": "Ho [lasciato] le chiavi a casa."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Leave me alone for a minute!",
+            "fr": "Laisse-moi tranquille une minute !",
+            "ar": "اتركني وشأني دقيقة!",
+            "es": "¡[Déjame] en paz un momento!",
+            "ca": "[Deixa'm] en pau un moment!",
+            "it": "[Lasciami] in pace un momento!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.look_for",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🔍",
+      "gloss_en": "to look for, to search",
+      "packs": [],
+      "note": "Spanish 'buscar' is 'look for'. Catalan 'buscar' is the same. Italian 'cercare' is 'look for', but 'cercare di + infinitive' means try, so 'cerco di' is 'I try to'. Don't translate Spanish 'buscar' with Italian 'cercare di'.",
+      "forms": {
+        "en": {
+          "lemma": "to look for"
+        },
+        "fr": {
+          "lemma": "chercher"
+        },
+        "ar": {
+          "lemma": "بحث عن",
+          "vocalized": "بَحَثَ عَنْ"
+        },
+        "es": {
+          "lemma": "buscar",
+          "ipa": "busˈkaɾ",
+          "alt": [
+            "busco",
+            "buscas"
+          ]
+        },
+        "ca": {
+          "lemma": "buscar",
+          "ipa": "buˈska",
+          "alt": [
+            "busco",
+            "busques"
+          ]
+        },
+        "it": {
+          "lemma": "cercare",
+          "ipa": "tʃerˈkaːre",
+          "alt": [
+            "cerco",
+            "cerchi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "buscar: the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "buscar vs cercare. 'Cercare di' means try, which is a false lead if you expect 'search'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm looking for a two-bedroom flat.",
+            "fr": "Je cherche un appartement de deux chambres.",
+            "ar": "أبحث عن شقة من غرفتين.",
+            "es": "Estoy [buscando] un piso de dos habitaciones.",
+            "ca": "Estic [buscant] un pis de dues habitacions.",
+            "it": "Sto [cercando] un appartamento con due camere."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where's the waiting room? I'm looking for window four.",
+            "fr": "Où est la salle d'attente ? Je cherche le guichet numéro quatre.",
+            "ar": "أين قاعة الانتظار؟ أبحث عن الشباك رقم أربعة.",
+            "es": "¿Dónde está la sala de espera? [Busco] la ventanilla cuatro.",
+            "ca": "On és la sala d'espera? [Busco] la finestreta quatre.",
+            "it": "Dov'è la sala d'attesa? [Cerco] lo sportello quattro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.find",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🎯",
+      "gloss_en": "to find",
+      "packs": [],
+      "note": "'Encontrar' is find. Careful: 'encontrarse' means to be (feel well: 'me encuentro bien') or to meet by chance. Catalan 'trobar' is find, and 'trobar-se' is be or meet. Italian 'trovare' is find, and 'trovarsi' is be located.",
+      "forms": {
+        "en": {
+          "lemma": "to find"
+        },
+        "fr": {
+          "lemma": "trouver"
+        },
+        "ar": {
+          "lemma": "عثر",
+          "vocalized": "عَثَرَ"
+        },
+        "es": {
+          "lemma": "encontrar",
+          "ipa": "eŋkonˈtɾaɾ",
+          "alt": [
+            "encuentro",
+            "encuentras"
+          ]
+        },
+        "ca": {
+          "lemma": "trobar",
+          "ipa": "tɾuˈβa",
+          "alt": [
+            "trobo",
+            "trobes"
+          ]
+        },
+        "it": {
+          "lemma": "trovare",
+          "ipa": "troˈvaːre",
+          "alt": [
+            "trovo",
+            "trovi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "trobar ~ trouver: same Occitan source, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "encontrar vs trovare: different roots, same meaning."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I can't find my keys; have you seen them?",
+            "fr": "Je ne trouve pas mes clés, tu les as vues ?",
+            "ar": "لا أجد مفاتيحي، هل رأيتها؟",
+            "es": "No [encuentro] las llaves, ¿las has visto?",
+            "ca": "No [trobo] les claus, les has vist?",
+            "it": "Non [trovo] le chiavi, le hai viste?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm fine, thanks, just a bit tired.",
+            "fr": "Je vais bien, merci, juste un peu fatigué.",
+            "ar": "أنا بخير، شكرًا، فقط متعب قليلًا.",
+            "es": "[Me encuentro] bien, gracias, solo un poco cansado.",
+            "ca": "[Em trobo] bé, gràcies, només una mica cansat.",
+            "it": "[Sto] bene, grazie, solo un po' stanco."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.wait",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "⌛",
+      "gloss_en": "to wait (and, in Spanish and Catalan, to hope)",
+      "packs": [
+        "spain_paperwork",
+        "doctor_pharmacy"
+      ],
+      "note": "Spanish and Catalan 'esperar' mean both wait and hope: 'espero' is 'I'm waiting' or 'I hope'. Trap: Italian 'sperare' means hope, and 'aspettare' means wait. 'Spero' is 'I hope', not 'I wait'.",
+      "forms": {
+        "en": {
+          "lemma": "to wait"
+        },
+        "fr": {
+          "lemma": "attendre"
+        },
+        "ar": {
+          "lemma": "انتظر",
+          "vocalized": "اِنْتَظَرَ"
+        },
+        "es": {
+          "lemma": "esperar",
+          "ipa": "espeˈɾaɾ",
+          "alt": [
+            "espero",
+            "esperas"
+          ]
+        },
+        "ca": {
+          "lemma": "esperar",
+          "ipa": "əspəˈɾa",
+          "alt": [
+            "espero",
+            "esperes"
+          ]
+        },
+        "it": {
+          "lemma": "aspettare",
+          "ipa": "aspetˈtaːre",
+          "alt": [
+            "aspetto",
+            "aspetti"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish esperar = wait AND hope; Italian sperare = hope only, aspettare = wait. 'Spero' means 'I hope'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French attendre is wait; espérer is hope. Spanish esperar covers both."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll wait in the waiting room, how long is it?",
+            "fr": "J'attends dans la salle d'attente, il reste combien de temps ?",
+            "ar": "سأنتظر في قاعة الانتظار، كم يتبقى من الوقت؟",
+            "es": "[Espero] en la sala de espera, ¿cuánto falta?",
+            "ca": "[Espero] a la sala d'espera, quant falta?",
+            "it": "[Aspetto] nella sala d'attesa, quanto manca?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I hope the flat is free next month.",
+            "fr": "J'espère que l'appartement sera libre le mois prochain.",
+            "ar": "آمل أن تكون الشقة شاغرة الشهر القادم.",
+            "es": "[Espero] que el piso esté libre el mes que viene.",
+            "ca": "[Espero] que el pis estigui lliure el mes que ve.",
+            "it": "[Spero] che l'appartamento sia libero il mese prossimo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.start",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🚦",
+      "gloss_en": "to start, to begin",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Use 'empezar a + infinitive' (empiezo a estudiar). Catalan 'començar a' and Italian 'cominciare a' take the same 'a'. 'Empezar' and 'comenzar' are the same in Spain.",
+      "forms": {
+        "en": {
+          "lemma": "to start"
+        },
+        "fr": {
+          "lemma": "commencer"
+        },
+        "ar": {
+          "lemma": "بدأ",
+          "vocalized": "بَدَأَ"
+        },
+        "es": {
+          "lemma": "empezar",
+          "ipa": "empeˈθaɾ",
+          "alt": [
+            "empiezo",
+            "comenzar"
+          ]
+        },
+        "ca": {
+          "lemma": "començar",
+          "ipa": "kumənˈsa",
+          "alt": [
+            "començo",
+            "comences"
+          ]
+        },
+        "it": {
+          "lemma": "cominciare",
+          "ipa": "komin'tʃaːre",
+          "alt": [
+            "comincio",
+            "inizio"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "comenzar ~ commencer: same meaning, with the Latin root initium-like stem."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "empezar ~ començar: same meaning. Both take 'a' before an infinitive."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I start my master's in September.",
+            "fr": "Je commence mon master en septembre.",
+            "ar": "أبدأ الماجستير في سبتمبر.",
+            "es": "[Empiezo] el máster en septiembre.",
+            "ca": "[Començo] el màster al setembre.",
+            "it": "[Comincio] il master a settembre."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We start with the paperwork tomorrow at nine.",
+            "fr": "On commence par les papiers demain à neuf heures.",
+            "ar": "نبدأ بالأوراق غدًا في التاسعة.",
+            "es": "[Empezamos] con los papeles mañana a las nueve.",
+            "ca": "[Comencem] amb els papers demà a les nou.",
+            "it": "[Cominciamo] con le pratiche domani alle nove."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.finish",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🏁",
+      "gloss_en": "to finish, to end (and: to have just done, with 'de')",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Trap: 'acabar de + infinitive' means to have just done something: 'acabo de llegar' = I've just arrived. Catalan 'acabar' works the same ('acabo d'arribar'). Italian 'finire' is finish only; say 'sono appena arrivato' for just arrived.",
+      "forms": {
+        "en": {
+          "lemma": "to finish"
+        },
+        "fr": {
+          "lemma": "terminer",
+          "alt": [
+            "finir"
+          ]
+        },
+        "ar": {
+          "lemma": "انتهى",
+          "vocalized": "اِنْتَهَى"
+        },
+        "es": {
+          "lemma": "terminar",
+          "ipa": "teɾmiˈnaɾ",
+          "alt": [
+            "termino",
+            "acabar"
+          ]
+        },
+        "ca": {
+          "lemma": "acabar",
+          "ipa": "əkəˈβa",
+          "alt": [
+            "acabo",
+            "acabes"
+          ]
+        },
+        "it": {
+          "lemma": "finire",
+          "ipa": "fiˈniːre",
+          "alt": [
+            "finisco",
+            "finisci"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "terminar ~ terminer: same root and meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'acabar de' (just) has no Italian equivalent with finire; Italian uses 'appena'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've just arrived, what is there to eat?",
+            "fr": "Je viens juste d'arriver, qu'est-ce qu'il y a à manger ?",
+            "ar": "لقد وصلت للتو، ماذا يوجد للأكل؟",
+            "es": "[Acabo de] llegar, ¿qué hay de comer?",
+            "ca": "[Acabo d'] arribar, què hi ha per menjar?",
+            "it": "[Sono appena] arrivato, che c'è da mangiare?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's finish the contract on Friday, okay?",
+            "fr": "On termine le contrat vendredi, d'accord ?",
+            "ar": "ننهي العقد يوم الجمعة، اتفقنا؟",
+            "es": "[Terminamos] el contrato el viernes, ¿de acuerdo?",
+            "ca": "[Acabem] el contracte divendres, d'acord?",
+            "it": "[Finiamo] il contratto venerdì, d'accordo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.do",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🛠️",
+      "gloss_en": "to do, to make (also used for weather: it's cold)",
+      "packs": [],
+      "note": "'Hacer' is do or make, and it's used for weather: 'hace frío', 'fa calor', 'fa freddo'. Note: Italian 'avere freddo' means I'm cold (feeling), while 'fa freddo' is the weather. Irregular: hago, haces; faig, fas; faccio, fai.",
+      "forms": {
+        "en": {
+          "lemma": "to do"
+        },
+        "fr": {
+          "lemma": "faire"
+        },
+        "ar": {
+          "lemma": "فعل",
+          "vocalized": "فَعَلَ"
+        },
+        "es": {
+          "lemma": "hacer",
+          "ipa": "aˈθeɾ",
+          "alt": [
+            "hago",
+            "haces",
+            "hace"
+          ]
+        },
+        "ca": {
+          "lemma": "fer",
+          "ipa": "fe",
+          "alt": [
+            "faig",
+            "fas",
+            "fa"
+          ]
+        },
+        "it": {
+          "lemma": "fare",
+          "ipa": "ˈfaːre",
+          "alt": [
+            "faccio",
+            "fai",
+            "fa"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "hacer ~ fer: both from Latin facere."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "hacer ~ fare: same Latin root, and the weather 'fa freddo' / 'hace frío' match."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "hacer ~ faire: same root. French 'il fait froid' matches 'hace frío'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What shall we do this afternoon?",
+            "fr": "Qu'est-ce qu'on fait cet après-midi ?",
+            "ar": "ماذا نفعل هذا المساء؟",
+            "es": "¿Qué [hacemos] esta tarde?",
+            "ca": "Què [fem] aquesta tarda?",
+            "it": "Cosa [facciamo] questo pomeriggio?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's really cold in this flat, isn't it?",
+            "fr": "Il fait très froid dans cet appartement, non ?",
+            "ar": "الجو بارد جدًا في هذه الشقة، أليس كذلك؟",
+            "es": "[Hace] mucho frío en esta casa, ¿no?",
+            "ca": "[Fa] molt fred en aquesta casa, oi?",
+            "it": "[Fa] molto freddo in questa casa, vero?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.throw",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🗑️",
+      "gloss_en": "to throw (away), to pull (Spain: tirar)",
+      "packs": [],
+      "note": "Spanish 'tirar' means throw (away) and also pull: 'tire de la puerta' means pull the door. Catalan 'tirar' is throw. Italian 'tirare' means PULL, not throw: 'tirare la porta' is pull the door. Italian 'buttare' is throw. Warning: the Italian 'tirare' is a false friend.",
+      "forms": {
+        "en": {
+          "lemma": "to throw"
+        },
+        "fr": {
+          "lemma": "jeter"
+        },
+        "ar": {
+          "lemma": "رمى",
+          "vocalized": "رَمَى"
+        },
+        "es": {
+          "lemma": "tirar",
+          "ipa": "tiˈɾaɾ",
+          "alt": [
+            "tiro",
+            "tira"
+          ]
+        },
+        "ca": {
+          "lemma": "tirar",
+          "ipa": "tiˈɾa",
+          "alt": [
+            "tiro",
+            "tires"
+          ]
+        },
+        "it": {
+          "lemma": "buttare",
+          "ipa": "butˈtaːre",
+          "alt": [
+            "butto",
+            "butti"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish tirar = throw / pull; Italian tirare = pull. Use Italian 'buttare' for throw away."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "tirar: the same word in both."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where can I throw away the rubbish?",
+            "fr": "Où puis-je jeter les ordures ?",
+            "ar": "أين يمكنني رمي القمامة؟",
+            "es": "¿Dónde puedo [tirar] la basura?",
+            "ca": "On puc [tirar] les escombraries?",
+            "it": "Dove posso [buttare] la spazzatura?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Pull the door, don't push it.",
+            "fr": "Tire la porte, ne pousse pas.",
+            "ar": "اسحب الباب، لا تدفعه.",
+            "es": "[Tira] de la puerta, no empujes.",
+            "ca": "[Tira] de la porta, no hi empenyis.",
+            "it": "[Tira] la porta, non spingere."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.keep",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🗄️",
+      "gloss_en": "to keep, to store, to save, to guard",
+      "packs": [],
+      "note": "Spanish 'guardar' means keep, store, save: 'guardar el recibo'. Catalan 'guardar' is the same. Trap: Italian 'guardare' means LOOK AT or watch, not keep. For keep in Italian use 'tenere' or 'conservare'.",
+      "forms": {
+        "en": {
+          "lemma": "to keep"
+        },
+        "fr": {
+          "lemma": "garder"
+        },
+        "ar": {
+          "lemma": "حفظ",
+          "vocalized": "حَفِظَ"
+        },
+        "es": {
+          "lemma": "guardar",
+          "ipa": "ɣwarˈdaɾ",
+          "alt": [
+            "guardo",
+            "guardas"
+          ]
+        },
+        "ca": {
+          "lemma": "guardar",
+          "ipa": "ɣwərˈða",
+          "alt": [
+            "guardo",
+            "guardes"
+          ]
+        },
+        "it": {
+          "lemma": "conservare",
+          "ipa": "konserˈvaːre",
+          "alt": [
+            "conservo",
+            "tenere",
+            "guardare"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish guardar (keep) vs Italian guardare (look at). For keep in Italian use 'tenere' or 'conservare'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "guardar ~ garder: same Germanic root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you keep my suitcase for a moment, please?",
+            "fr": "Tu peux garder ma valise un moment ?",
+            "ar": "هل تحفظ لي حقيبتي لحظة من فضلك؟",
+            "es": "¿Me [guardas] la maleta un momento, por favor?",
+            "ca": "Em [guardes] la maleta un moment, si us plau?",
+            "it": "Mi [tieni] la valigia un momento, per favore?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Keep the receipt; you'll need it for the refund.",
+            "fr": "Garde le ticket : tu en auras besoin pour le remboursement.",
+            "ar": "احتفظ بالإيصال، ستحتاجه لاسترداد المبلغ.",
+            "es": "[Guarda] el recibo: lo necesitará para la devolución.",
+            "ca": "[Guardi] el rebut: el necessitarà per a la devolució.",
+            "it": "[Conservi] la ricevuta: le servirà per il rimborso."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.take_time",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "⏱️",
+      "gloss_en": "to take (time), to be a long time",
+      "packs": [],
+      "note": "'¿Cuánto tarda?' asks how long something takes. Trap: Italian 'tardare' means be late or delay, not take long. For 'it takes me' in Italian say 'ci metto' (metterci). Catalan 'trigar' is the everyday word for taking time.",
+      "forms": {
+        "en": {
+          "lemma": "to take (time)"
+        },
+        "fr": {
+          "lemma": "mettre du temps"
+        },
+        "ar": {
+          "lemma": "استغرق",
+          "vocalized": "اِسْتَغْرَقَ"
+        },
+        "es": {
+          "lemma": "tardar",
+          "ipa": "taɾˈðaɾ",
+          "alt": [
+            "tardo",
+            "tarda"
+          ]
+        },
+        "ca": {
+          "lemma": "trigar",
+          "ipa": "tɾiˈɣa",
+          "alt": [
+            "trigo",
+            "triga"
+          ]
+        },
+        "it": {
+          "lemma": "metterci",
+          "ipa": "ˈmettertʃi",
+          "alt": [
+            "ci metto",
+            "ci vuole"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish tardar (take time) vs Italian tardare (be late). Use 'ci vuole' / 'ci metto' for take time."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan trigar is the everyday word for take time; Spanish tardar is 'take time' too but not used in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How long does the bus take to the centre?",
+            "fr": "Combien de temps met le bus jusqu'au centre ?",
+            "ar": "كم يستغرق الحافلة للوصول إلى المركز؟",
+            "es": "¿Cuánto [tarda] el autobús hasta el centro?",
+            "ca": "Quant [triga] l'autobús fins al centre?",
+            "it": "Quanto ci [mette] l'autobus per il centro?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It takes me about twenty minutes on foot.",
+            "fr": "Il me faut une vingtaine de minutes à pied.",
+            "ar": "يستغرق مني نحو عشرين دقيقة سيرًا على الأقدام.",
+            "es": "[Tardo] unos veinte minutos andando.",
+            "ca": "[Trigo] uns vint minuts caminant.",
+            "it": "Ci [metto] venti minuti a piedi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.give",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🎁",
+      "gloss_en": "to give",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "'¿Me da...?' (Can I have...?) is the shop phrase. Catalan uses 'donar' for give, not 'dar'. Italian 'dare' is the cousin. Irregular: doy, das, da.",
+      "forms": {
+        "en": {
+          "lemma": "to give"
+        },
+        "fr": {
+          "lemma": "donner"
+        },
+        "ar": {
+          "lemma": "أعطى",
+          "vocalized": "أَعْطَى"
+        },
+        "es": {
+          "lemma": "dar",
+          "ipa": "daɾ",
+          "alt": [
+            "doy",
+            "das",
+            "da"
+          ]
+        },
+        "ca": {
+          "lemma": "donar",
+          "ipa": "duˈna",
+          "alt": [
+            "dono",
+            "dones"
+          ]
+        },
+        "it": {
+          "lemma": "dare",
+          "ipa": "ˈdaːre",
+          "alt": [
+            "do",
+            "dai",
+            "dà"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "dar ~ dare: same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'donar' (from Latin donare) is the word for give; don't say 'dar' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could you give me a coffee with milk, please?",
+            "fr": "Vous me donnez un café au lait, s'il vous plaît ?",
+            "ar": "هل تعطيني قهوة بالحليب من فضلك؟",
+            "es": "¿Me [da] un café con leche, por favor?",
+            "ca": "Em [dona] un cafè amb llet, si us plau?",
+            "it": "Mi [dà] un caffè latte, per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Give me a minute, I'm coming.",
+            "fr": "Donne-moi une minute, j'arrive.",
+            "ar": "أعطني دقيقة، أنا قادم.",
+            "es": "[Dame] un minuto, que ya voy.",
+            "ca": "[Dona'm] un minut, que ja vinc.",
+            "it": "[Dammi] un minuto, arrivo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.help",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🤝",
+      "gloss_en": "to help",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "'¿Me ayudas?' is the core phrase. The verb is a four-way cognate: Catalan 'ajudar', Italian 'aiutare', French 'aider', all from Latin adiutare. Note: 'ayudar a + infinitive' = help to do something.",
+      "forms": {
+        "en": {
+          "lemma": "to help"
+        },
+        "fr": {
+          "lemma": "aider"
+        },
+        "ar": {
+          "lemma": "ساعد",
+          "vocalized": "سَاعَدَ"
+        },
+        "es": {
+          "lemma": "ayudar",
+          "ipa": "aʝuˈdaɾ",
+          "alt": [
+            "ayudo",
+            "ayudas"
+          ]
+        },
+        "ca": {
+          "lemma": "ajudar",
+          "ipa": "əʒuˈda",
+          "alt": [
+            "ajudo",
+            "ajudes"
+          ]
+        },
+        "it": {
+          "lemma": "aiutare",
+          "ipa": "ajuˈtaːre",
+          "alt": [
+            "aiuto",
+            "aiuti"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ayudar ~ ajudar: the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ayudar ~ aiutare, both from Latin adiutare."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ayudar ~ aider, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you help me with the forms?",
+            "fr": "Tu peux m'aider avec les formulaires ?",
+            "ar": "هل يمكنك أن تساعدني في الاستمارات؟",
+            "es": "¿Me [puedes ayudar] con los formularios?",
+            "ca": "Em [pots ajudar] amb els formularis?",
+            "it": "Mi [puoi aiutare] con i moduli?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Help me, I don't understand this word.",
+            "fr": "Aide-moi, je ne comprends pas ce mot.",
+            "ar": "ساعدني، لا أفهم هذه الكلمة.",
+            "es": "[Ayúdame], no entiendo esta palabra.",
+            "ca": "[Ajuda'm], no entenc aquesta paraula.",
+            "it": "[Aiutami], non capisco questa parola."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.lose",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "❌",
+      "gloss_en": "to lose, to miss (a train or bus)",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Spanish 'perder' also means miss a train or bus: 'perder el tren'. 'Perderse' means get lost. Italian 'perdere' and Catalan 'perdre' are the same root and take the same meanings.",
+      "forms": {
+        "en": {
+          "lemma": "to lose"
+        },
+        "fr": {
+          "lemma": "perdre",
+          "alt": [
+            "rater"
+          ]
+        },
+        "ar": {
+          "lemma": "فقد",
+          "vocalized": "فَقَدَ"
+        },
+        "es": {
+          "lemma": "perder",
+          "ipa": "peɾˈðeɾ",
+          "alt": [
+            "pierdo",
+            "pierdes",
+            "perderse"
+          ]
+        },
+        "ca": {
+          "lemma": "perdre",
+          "ipa": "ˈpɛɾdə",
+          "alt": [
+            "perdo",
+            "perds"
+          ]
+        },
+        "it": {
+          "lemma": "perdere",
+          "ipa": "ˈpɛrdere",
+          "alt": [
+            "perdo",
+            "perdi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "perder ~ perdere: same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "perder ~ perdre: same root, same meaning."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've missed the last bus, is there another one?",
+            "fr": "J'ai raté le dernier bus, il y en a un autre ?",
+            "ar": "فاتتني الحافلة الأخيرة، هل هناك أخرى؟",
+            "es": "He [perdido] el último autobús, ¿hay otro?",
+            "ca": "He [perdut] l'últim autobús, n'hi ha un altre?",
+            "it": "Ho [perso] l'ultimo autobus, ce n'è un altro?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Don't lose the card, it's hard to get it back.",
+            "fr": "Ne perds pas la carte, c'est difficile à récupérer.",
+            "ar": "لا تفقد البطاقة، فاستعادتها صعبة.",
+            "es": "No [pierdas] la tarjeta, es muy difícil recuperarla.",
+            "ca": "No [perdis] la targeta, és molt difícil recuperar-la.",
+            "it": "Non [perdere] la tessera, è difficile riaverla."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.work",
+      "subtheme": "daily_actions",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💼",
+      "gloss_en": "to work (have a job)",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Use 'trabajar' for people working; for machines see 'to work (of a machine)'. Catalan 'treballar' is the same root as Spanish. Italian 'lavorare' is a different root; the noun 'lavoro' means work or job.",
+      "forms": {
+        "en": {
+          "lemma": "to work"
+        },
+        "fr": {
+          "lemma": "travailler"
+        },
+        "ar": {
+          "lemma": "عمل",
+          "vocalized": "عَمِلَ"
+        },
+        "es": {
+          "lemma": "trabajar",
+          "ipa": "tɾabaˈxaɾ",
+          "alt": [
+            "trabajo",
+            "trabajas"
+          ]
+        },
+        "ca": {
+          "lemma": "treballar",
+          "ipa": "tɾəβəˈʎa",
+          "alt": [
+            "treballo",
+            "treballes"
+          ]
+        },
+        "it": {
+          "lemma": "lavorare",
+          "ipa": "lavoˈraːre",
+          "alt": [
+            "lavoro",
+            "lavori"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "trabajar ~ treballar: same root and meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "trabajar vs lavorare: different roots. Italian 'lavoro' is also the noun."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I work in a bar at weekends.",
+            "fr": "Je travaille dans un bar le week-end.",
+            "ar": "أعمل في مقهى في عطلات نهاية الأسبوع.",
+            "es": "[Trabajo] en un bar los fines de semana.",
+            "ca": "[Treballo] en un bar els caps de setmana.",
+            "it": "[Lavoro] in un bar nei fine settimana."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where do you work now?",
+            "fr": "Où travailles-tu maintenant ?",
+            "ar": "أين تعمل الآن؟",
+            "es": "¿Dónde [trabajas] ahora?",
+            "ca": "On [treballes] ara?",
+            "it": "Dove [lavori] adesso?"
+          }
+        }
+      ]
+    }
+  ]
+}

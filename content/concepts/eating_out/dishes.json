@@ -1,0 +1,1017 @@
+{
+  "schema_version": 1,
+  "theme": "eating_out",
+  "concepts": [
+    {
+      "id": "eating_out.tapas",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍢",
+      "gloss_en": "tapa (small snack served with a drink)",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "In Spain a tapa often comes free with a drink, especially in the south. In Barcelona you'll get a few tapes or 'pica-pica' to share. Order a 'ración' for a bigger portion.",
+      "forms": {
+        "en": {
+          "lemma": "tapas"
+        },
+        "fr": {
+          "lemma": "tapas",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "تابس",
+          "vocalized": "تَابَس",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tapa",
+          "gender": "f",
+          "article": "la",
+          "plural": "tapas",
+          "ipa": "ˈtapa"
+        },
+        "ca": {
+          "lemma": "tapa",
+          "gender": "f",
+          "article": "la",
+          "plural": "tapes",
+          "ipa": "ˈtapə"
+        },
+        "it": {
+          "lemma": "stuzzichino",
+          "gender": "m",
+          "article": "lo",
+          "plural": "stuzzichini",
+          "ipa": "studdzeˈkino"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italy has no exact equivalent. 'Stuzzichino' means a small snack to nibble with an aperitivo."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we order a few tapas to share?",
+            "fr": "On prend quelques tapas à partager ?",
+            "ar": "هل نطلب بعض التابَس لنتقاسمها؟",
+            "es": "¿Pedimos unas [tapas] para compartir?",
+            "ca": "Demanem unes [tapes] per compartir?",
+            "it": "Ordiniamo qualche [stuzzichino] da condividere?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The tapas are free with every drink in this bar.",
+            "fr": "Les tapas sont offertes avec chaque boisson dans ce bar.",
+            "ar": "التابَس مجانية مع كل مشروب في هذه الحانة.",
+            "es": "Las [tapas] son gratis con cada bebida en este bar.",
+            "ca": "Les [tapes] són gratuïtes amb cada beguda en aquest bar.",
+            "it": "Gli [stuzzichini] sono gratis con ogni bevanda in questo bar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.pintxo",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🥖",
+      "gloss_en": "pintxo (Basque bar snack on bread, often with a stick)",
+      "packs": [],
+      "note": "Basque bar snack, usually on bread and held together with a toothpick. In San Sebastián you pay by counting the toothpicks. 'Pincho' is the Spanish spelling.",
+      "forms": {
+        "en": {
+          "lemma": "pintxo"
+        },
+        "fr": {
+          "lemma": "pintxo",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "بينتشو",
+          "vocalized": "بِينْتْشُو",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pintxo",
+          "gender": "m",
+          "article": "el",
+          "plural": "pintxos",
+          "alt": [
+            "pincho"
+          ],
+          "ipa": "ˈpintʃo"
+        },
+        "ca": {
+          "lemma": "pintxo",
+          "gender": "m",
+          "article": "el",
+          "plural": "pintxos",
+          "ipa": "ˈpintʃo"
+        },
+        "it": {
+          "lemma": "pintxo",
+          "gender": "m",
+          "article": "il",
+          "plural": "pintxos",
+          "ipa": "ˈpintʃo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same Basque word in all three languages."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's try a couple of pintxos at the bar in San Sebastián.",
+            "fr": "Essayons quelques pintxos dans le bar de Saint-Sébastien.",
+            "ar": "لنجرب بعض البينتشو في الحانة بسان سيباستيان.",
+            "es": "Probemos un par de [pintxos] en el bar de San Sebastián.",
+            "ca": "Provem un parell de [pintxos] al bar de Sant Sebastià.",
+            "it": "Proviamo un paio di [pintxos] nel bar di San Sebastián."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Each pintxo is about two euros, so count them carefully.",
+            "fr": "Chaque pintxo coûte environ deux euros, alors compte-les bien.",
+            "ar": "كل بينتشو يكلف نحو يورو وسنتيمات، فعد جيدًا.",
+            "es": "Cada [pincho] cuesta unos dos euros, así que cuéntalos bien.",
+            "ca": "Cada [pintxo] costa uns dos euros, així que compta'ls bé.",
+            "it": "Ogni [pintxo] costa circa due euro, quindi contali bene."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.tortilla",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥚",
+      "gloss_en": "Spanish potato omelette (tortilla de patatas)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Spain 'tortilla' means the potato omelette, not a thin corn flatbread (that's Mexican). Ask for 'con cebolla' or 'sin cebolla' depending on taste.",
+      "forms": {
+        "en": {
+          "lemma": "Spanish omelette"
+        },
+        "fr": {
+          "lemma": "omelette",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "عجة إسبانية",
+          "vocalized": "عَجَّة إِسْبَانِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tortilla española",
+          "gender": "f",
+          "article": "la",
+          "plural": "tortillas españolas",
+          "alt": [
+            "tortilla de patatas"
+          ],
+          "ipa": "torˈtiʎa espaˈɲola"
+        },
+        "ca": {
+          "lemma": "truita de patates",
+          "gender": "f",
+          "article": "la",
+          "plural": "truites de patates",
+          "ipa": "ˈtɾujta ðə pəˈtatəs"
+        },
+        "it": {
+          "lemma": "frittata",
+          "gender": "f",
+          "article": "la",
+          "plural": "frittate",
+          "ipa": "fritˈtata"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Catalan 'truita' means omelette. French 'truite' means trout. Don't order a trout in Barcelona by mistake."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'tortilla' is a thick potato omelette. Italian 'frittata' is closer to a baked or fried omelette with many fillings."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "The potato omelette here is thick and creamy.",
+            "fr": "L'omelette aux pommes de terre ici est épaisse et crémeuse.",
+            "ar": "العجة بالبطاطس هنا سميكة وكريمية.",
+            "es": "La [tortilla de patatas] de aquí es espesa y jugosa.",
+            "ca": "La [truita de patates] d'aquí és espessa i melosa.",
+            "it": "La [frittata] di patate qui è spessa e morbida."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We ordered a tortilla with onion and a salad.",
+            "fr": "Nous avons commandé une omelette à l'oignon et une salade.",
+            "ar": "طلبنا عجة بالبصل وسلطة.",
+            "es": "Pedimos una [tortilla] con cebolla y una ensalada.",
+            "ca": "Vam demanar una [truita] amb ceba i una amanida.",
+            "it": "Abbiamo ordinato una [frittata] con cipolla e un'insalata."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.pa_amb_tomaquet",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍅",
+      "gloss_en": "bread rubbed with tomato, olive oil and salt",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "The Catalan staple. Bread is rubbed with a cut tomato, then olive oil and salt. Ask for it 'amb pernil' (with ham) or 'amb anxoves' (with anchovies). It is not a sandwich.",
+      "forms": {
+        "en": {
+          "lemma": "tomato bread"
+        },
+        "fr": {
+          "lemma": "pain à la tomate",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "خبز بالطماطم",
+          "vocalized": "خُبْز بِالطَّمَاطِم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pan con tomate",
+          "gender": "m",
+          "article": "el",
+          "plural": "panes con tomate",
+          "ipa": "pan kon toˈmate"
+        },
+        "ca": {
+          "lemma": "pa amb tomàquet",
+          "gender": "m",
+          "article": "el",
+          "plural": "pans amb tomàquet",
+          "ipa": "pa əm tuˈmakət"
+        },
+        "it": {
+          "lemma": "bruschetta",
+          "gender": "f",
+          "article": "la",
+          "plural": "bruschette",
+          "ipa": "bruˈskɛtta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "The same dish in Spain and Catalonia, but Catalan 'pa amb tomàquet' is the usual name."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'bruschetta' is toasted bread with toppings. Catalan pa amb tomàquet is rubbed raw tomato on bread, not toasted with a topping."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "For breakfast I always have pa amb tomàquet with olive oil.",
+            "fr": "Au petit-déjeuner, je prends toujours du pa amb tomàquet à l'huile d'olive.",
+            "ar": "على الفطور أتناول دائمًا خبزًا بالطماطم وزيت الزيتون.",
+            "es": "Para desayunar siempre tomo [pan con tomate] con aceite.",
+            "ca": "Per esmorzar sempre prenc [pa amb tomàquet] amb oli.",
+            "it": "A colazione prendo sempre la [bruschetta] con olio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I have pa amb tomàquet with ham, please?",
+            "fr": "Je peux avoir du pa amb tomàquet au jambon, s'il vous plaît ?",
+            "ar": "هل يمكنني الحصول على خبز بالطماطم مع لحم خنزير مقدد؟",
+            "es": "¿Me pone [pan con tomate] con jamón, por favor?",
+            "ca": "Em pot posar [pa amb tomàquet] amb pernil, si us plau?",
+            "it": "Mi porta una [bruschetta] con prosciutto, per favore?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.sandwich",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥪",
+      "gloss_en": "sandwich (filled bread roll)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Spain a 'bocadillo' is a filled baguette roll, usually sold in cafés. In Barcelona the usual word is 'entrepà'. Italians say 'panino' for a filled roll.",
+      "forms": {
+        "en": {
+          "lemma": "sandwich"
+        },
+        "fr": {
+          "lemma": "sandwich",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "شطيرة",
+          "vocalized": "شَطِيرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "bocadillo",
+          "gender": "m",
+          "article": "el",
+          "plural": "bocadillos",
+          "ipa": "bokaˈðiʎo"
+        },
+        "ca": {
+          "lemma": "entrepà",
+          "gender": "m",
+          "article": "l'",
+          "plural": "entrepans",
+          "ipa": "əntɾəˈpa"
+        },
+        "it": {
+          "lemma": "panino",
+          "gender": "m",
+          "article": "il",
+          "plural": "panini",
+          "ipa": "paˈnino"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Same food, different words. Use 'entrepà' in Barcelona; 'bocadillo' will be understood but sounds Madrid."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Italian 'panino' is a small roll. French 'sandwich' is usually a sliced-bread sandwich."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll have a sandwich with ham and cheese, to take away.",
+            "fr": "Je prendrai un sandwich au jambon et au fromage, à emporter.",
+            "ar": "سآخذ شطيرة بلحم الخنزير المقدد والجبن للذهاب.",
+            "es": "Me llevo un [bocadillo] de jamón y queso.",
+            "ca": "Em porto un [entrepà] de pernil i formatge.",
+            "it": "Prendo un [panino] con prosciutto e formaggio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This sandwich is huge, I can't finish it.",
+            "fr": "Ce sandwich est énorme, je n'arrive pas à le finir.",
+            "ar": "هذه الشطيرة ضخمة جدًا، لا أستطيع إنهاءها.",
+            "es": "Este [bocadillo] es enorme, no puedo acabármelo.",
+            "ca": "Aquest [entrepà] és enorme, no el puc acabar.",
+            "it": "Questo [panino] è enorme, non riesco a finirlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.first_course",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍝",
+      "gloss_en": "first course (starter or pasta course)",
+      "packs": [],
+      "note": "In Italy the 'primo' is pasta, risotto or soup, and comes before the 'secondo' (meat or fish). The French 'entrée' is a starter, so don't mix the two up.",
+      "forms": {
+        "en": {
+          "lemma": "first course"
+        },
+        "fr": {
+          "lemma": "entrée",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "طبق أول",
+          "vocalized": "طَبَق أَوَّل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "primer plato",
+          "gender": "m",
+          "article": "el",
+          "plural": "primeros platos",
+          "ipa": "piɾˈmeɾ ˈplato"
+        },
+        "ca": {
+          "lemma": "primer plat",
+          "gender": "m",
+          "article": "el",
+          "plural": "primers plats",
+          "ipa": "pɾiˈmɛ ˈplat"
+        },
+        "it": {
+          "lemma": "primo",
+          "gender": "m",
+          "article": "il",
+          "plural": "primi",
+          "ipa": "ˈprimo"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "French 'entrée' is a starter. Italian 'primo' is the pasta or soup course, which is more filling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "For the first course I'll have the soup, please.",
+            "fr": "Comme entrée, je prendrai la soupe, s'il vous plaît.",
+            "ar": "طبقي الأول سيكون الحساء من فضلك.",
+            "es": "De [primer plato] tomaré la sopa, por favor.",
+            "ca": "De [primer plat] prendré la sopa, si us plau.",
+            "it": "Come [primo] prendo la zuppa, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "As a first course, I'd like the risotto, please.",
+            "fr": "En entrée, je voudrais le risotto, s'il vous plaît.",
+            "ar": "طبقي الأول الريزوتو من فضلك.",
+            "es": "De [primer plato] me pone el risotto, por favor.",
+            "ca": "De [primer plat] em posa el risotto, si us plau.",
+            "it": "Come [primo] vorrei il risotto, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.second_course",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🥩",
+      "gloss_en": "second course (main dish)",
+      "packs": [],
+      "note": "The 'secondo' is the meat or fish main course in Italy. In Spain 'segundo plato' is the main after the starter.",
+      "forms": {
+        "en": {
+          "lemma": "main course"
+        },
+        "fr": {
+          "lemma": "plat principal",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "طبق رئيسي",
+          "vocalized": "طَبَق رَئِيسِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "segundo plato",
+          "gender": "m",
+          "article": "el",
+          "plural": "segundos platos",
+          "ipa": "seˈɣundo ˈplato"
+        },
+        "ca": {
+          "lemma": "segon plat",
+          "gender": "m",
+          "article": "el",
+          "plural": "segons plats",
+          "ipa": "səˈɣon ˈplat"
+        },
+        "it": {
+          "lemma": "secondo",
+          "gender": "m",
+          "article": "il",
+          "plural": "secondi",
+          "ipa": "seˈkondo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Segundo' and 'secondo' are the same word: second."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "For the main course, the grilled fish sounds good.",
+            "fr": "Comme plat principal, le poisson grillé me semble bien.",
+            "ar": "أما الطبق الرئيسي، فيبدو السمك المشوي جيدًا.",
+            "es": "De [segundo plato], el pescado a la plancha me parece bien.",
+            "ca": "De [segon plat], el peix a la planxa em sembla bé.",
+            "it": "Come [secondo], il pesce alla griglia mi sembra buono."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "After the first course we'll share a main course.",
+            "fr": "Après l'entrée, nous partagerons un plat principal.",
+            "ar": "بعد الطبق الأول سنتقاسم طبقًا رئيسيًا.",
+            "es": "Después del primer plato compartimos un [segundo plato].",
+            "ca": "Després del primer plat compartim un [segon plat].",
+            "it": "Dopo il primo dividiamo un [secondo]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.dessert",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍮",
+      "gloss_en": "dessert",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Careful: Spanish 'dulce' means sweet, not dessert. Italian 'dolce' is the Italian word for dessert or a sweet cake.",
+      "forms": {
+        "en": {
+          "lemma": "dessert"
+        },
+        "fr": {
+          "lemma": "dessert",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "حلوى",
+          "vocalized": "حَلْوَى",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "postre",
+          "gender": "m",
+          "article": "el",
+          "plural": "postres",
+          "ipa": "ˈpostɾe"
+        },
+        "ca": {
+          "lemma": "postres",
+          "gender": "m",
+          "article": "el",
+          "plural": "postres",
+          "ipa": "ˈpɔstɾəs"
+        },
+        "it": {
+          "lemma": "dolce",
+          "gender": "m",
+          "article": "il",
+          "plural": "dolci",
+          "ipa": "ˈdoltʃe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Same root (desservir, to clear the table)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish 'dulce' means sweet. Italian 'dolce' means dessert. Don't ask for 'dolce' expecting a sweet taste."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a dessert without sugar, please?",
+            "fr": "Vous avez un dessert sans sucre, s'il vous plaît ?",
+            "ar": "هل عندكم حلوى بدون سكر من فضلك؟",
+            "es": "¿Tienen algún [postre] sin azúcar, por favor?",
+            "ca": "Teniu algun [postre] sense sucre, si us plau?",
+            "it": "Avete un [dolce] senza zucchero, per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm too full for dessert, but thanks.",
+            "fr": "Je suis trop rassasié pour le dessert, merci.",
+            "ar": "أنا ممتلئ جدًا لتناول الحلوى، شكرًا.",
+            "es": "Estoy demasiado lleno para el [postre], gracias.",
+            "ca": "Estic massa tip per al [postres], gràcies.",
+            "it": "Sono troppo pieno per il [dolce], grazie."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.paella",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🥘",
+      "gloss_en": "paella (Valencian saffron rice dish)",
+      "packs": [],
+      "note": "Paella is a Valencian rice dish, cooked in a wide pan and often for a whole table. Barcelona's rice dishes are called 'arròs' (for example 'arròs negre'). It is not an everyday snack.",
+      "forms": {
+        "en": {
+          "lemma": "paella"
+        },
+        "fr": {
+          "lemma": "paella",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "باييا",
+          "vocalized": "بَايِيَا",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "paella",
+          "gender": "f",
+          "article": "la",
+          "plural": "paellas",
+          "ipa": "paˈeʎa"
+        },
+        "ca": {
+          "lemma": "paella",
+          "gender": "f",
+          "article": "la",
+          "plural": "paelles",
+          "ipa": "paˈeʎə"
+        },
+        "it": {
+          "lemma": "paella",
+          "gender": "f",
+          "article": "la",
+          "plural": "paelle",
+          "ipa": "paˈɛlla"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Identical word. In Catalonia 'arròs' is the general word for rice dishes."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We're sharing a paella for four at lunch on Sunday.",
+            "fr": "Nous partageons une paella pour quatre le dimanche midi.",
+            "ar": "سنتقاسم باييا لأربعة أشخاص على الغداء يوم الأحد.",
+            "es": "Compartimos una [paella] para cuatro el domingo a mediodía.",
+            "ca": "Compartim una [paella] per a quatre el diumenge al migdia.",
+            "it": "Dividiamo una [paella] per quattro la domenica a pranzo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is the paella ready yet? We've been waiting an hour.",
+            "fr": "La paella est prête ? On attend depuis une heure.",
+            "ar": "هل الباييا جاهزة؟ ننتظر منذ ساعة.",
+            "es": "¿Ya está la [paella]? Llevamos una hora esperando.",
+            "ca": "Ja està la [paella]? Fa una hora que esperem.",
+            "it": "È pronta la [paella]? Aspettiamo da un'ora."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.pizza",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍕",
+      "gloss_en": "pizza",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Italy pizza is usually a whole portion for one person. Order the 'margherita' for a classic. Pizza by the slice is 'pizza al taglio'.",
+      "forms": {
+        "en": {
+          "lemma": "pizza"
+        },
+        "fr": {
+          "lemma": "pizza",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "بيتزا",
+          "vocalized": "بِيتْزَا",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "pizza",
+          "gender": "f",
+          "article": "la",
+          "plural": "pizzas",
+          "ipa": "ˈpiθa"
+        },
+        "ca": {
+          "lemma": "pizza",
+          "gender": "f",
+          "article": "la",
+          "plural": "pizzes",
+          "ipa": "ˈpitsə"
+        },
+        "it": {
+          "lemma": "pizza",
+          "gender": "f",
+          "article": "la",
+          "plural": "pizze",
+          "ipa": "ˈpittsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same word. Spanish 'pizza' is pronounced with a 'th' sound in Castilian, unlike Italian 'tz'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "One margherita pizza for me, please, and a salad.",
+            "fr": "Une pizza margherita pour moi, s'il vous plaît, et une salade.",
+            "ar": "بيتزا مارغريتا واحدة لي من فضلك، وسلطة.",
+            "es": "Una [pizza] margarita para mí, por favor, y una ensalada.",
+            "ca": "Una [pizza] margarita per a mi, si us plau, i una amanida.",
+            "it": "Una [pizza] margherita per me, per favore, e un'insalata."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two pizzas to share, one with ham and one plain.",
+            "fr": "Deux pizzas à partager, une au jambon et une nature.",
+            "ar": "بيتزا اثنتان للمشاركة، واحدة بلحم الخنزير والأخرى سادة.",
+            "es": "Dos [pizzas] para compartir, una de jamón y otra margarita.",
+            "ca": "Dues [pizzes] per compartir, una de pernil i una margarita.",
+            "it": "Due [pizze] da dividere, una col prosciutto e una margherita."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.soup",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🥣",
+      "gloss_en": "soup",
+      "packs": [],
+      "note": "Italian 'zuppa' is a thick soup with bread; 'minestra' is a lighter vegetable soup. Spanish 'sopa' is usually a clear soup, or for a rich one ask for 'sopa de pescado'.",
+      "forms": {
+        "en": {
+          "lemma": "soup"
+        },
+        "fr": {
+          "lemma": "soupe",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "شوربة",
+          "vocalized": "شُورْبَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "sopa",
+          "gender": "f",
+          "article": "la",
+          "plural": "sopas",
+          "ipa": "ˈsopa"
+        },
+        "ca": {
+          "lemma": "sopa",
+          "gender": "f",
+          "article": "la",
+          "plural": "sopes",
+          "ipa": "ˈsopə"
+        },
+        "it": {
+          "lemma": "zuppa",
+          "gender": "f",
+          "article": "la",
+          "plural": "zuppe",
+          "alt": [
+            "minestra"
+          ],
+          "ipa": "ˈdzuppa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Same origin: 'sopa' and 'soupe' come from the same Germanic word for bread soaked in broth."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "Italian 'zuppa' is a thicker soup. Spanish 'sopa' is usually lighter."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The soup of the day is pumpkin, is that good?",
+            "fr": "La soupe du jour est au potiron, c'est bien ?",
+            "ar": "شوربة اليوم هي شوربة اليقطين، هل هي جيدة؟",
+            "es": "La [sopa] del día es de calabaza, ¿está bien?",
+            "ca": "La [sopa] del dia és de carabassa, està bé?",
+            "it": "La [zuppa] del giorno è di zucca, va bene?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll have the soup, the bread is still warm.",
+            "fr": "Je prendrai la soupe, le pain est encore chaud.",
+            "ar": "سأطلب الشوربة، فالخبز ما زال دافئًا.",
+            "es": "Me pido la [sopa], el pan todavía está caliente.",
+            "ca": "Em demano la [sopa], el pa encara és calent.",
+            "it": "Prendo la [zuppa], il pane è ancora caldo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.salad",
+      "subtheme": "dishes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🥗",
+      "gloss_en": "salad",
+      "packs": [],
+      "note": "In Spain 'ensalada mixta' is the common mixed salad. In Barcelona the word is 'amanida', not 'ensalada'.",
+      "forms": {
+        "en": {
+          "lemma": "salad"
+        },
+        "fr": {
+          "lemma": "salade",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "سلطة",
+          "vocalized": "سَلَطَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "ensalada",
+          "gender": "f",
+          "article": "la",
+          "plural": "ensaladas",
+          "ipa": "ensaˈlaða"
+        },
+        "ca": {
+          "lemma": "amanida",
+          "gender": "f",
+          "article": "l'",
+          "plural": "amanides",
+          "ipa": "əmaˈniðə"
+        },
+        "it": {
+          "lemma": "insalata",
+          "gender": "f",
+          "article": "l'",
+          "plural": "insalate",
+          "ipa": "insaˈlata"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Ensalada' and 'insalata' are the same word from Latin salata (salted)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'amanida' is the local word; don't say 'ensalada' in Barcelona."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A mixed salad with tuna, please, without onion.",
+            "fr": "Une salade mixte au thon, s'il vous plaît, sans oignon.",
+            "ar": "سلطة مشكلة بالتونة من فضلك، بدون بصل.",
+            "es": "Una [ensalada] mixta con atún, por favor, sin cebolla.",
+            "ca": "Una [amanida] mixta amb tonyina, si us plau, sense ceba.",
+            "it": "Un'[insalata] mista con tonno, per favore, senza cipolla."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's share a big salad and some bread.",
+            "fr": "Partageons une grande salade et du pain.",
+            "ar": "لنتقاسم سلطة كبيرة وبعض الخبز.",
+            "es": "Compartimos una [ensalada] grande y pan.",
+            "ca": "Compartim una [amanida] gran i pa.",
+            "it": "Dividiamo un'[insalata] grande e del pane."
+          }
+        }
+      ]
+    }
+  ]
+}

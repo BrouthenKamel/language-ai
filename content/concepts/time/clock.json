@@ -1,1099 +1,1077 @@
 {
- "schema_version": 1,
- "theme": "time",
- "concepts": [
-  {
-   "id": "time.what_time_is_it",
-   "subtheme": "clock",
-   "pos": "phrase",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "⏰",
-   "gloss_en": "what time is it?",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "The first question you need in any city. Answers start with 'es la/son las' in Spanish, 'és la/són les' in Catalan, 'è / sono le' in Italian, and the hour is always plural except for one o'clock.",
-   "forms": {
-    "en": {
-     "lemma": "what time is it?"
+  "schema_version": 1,
+  "theme": "time",
+  "concepts": [
+    {
+      "id": "time.what_time_is_it",
+      "subtheme": "clock",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "⏰",
+      "gloss_en": "what time is it?",
+      "packs": [],
+      "note": "The first question you need in any city. Answers start with 'es la/son las' in Spanish, 'és la/són les' in Catalan, 'è / sono le' in Italian, and the hour is always plural except for one o'clock.",
+      "forms": {
+        "en": {
+          "lemma": "what time is it?"
+        },
+        "fr": {
+          "lemma": "quelle heure est-il ?"
+        },
+        "ar": {
+          "lemma": "كم الساعة؟",
+          "vocalized": "كَمِ السَّاعَةُ؟"
+        },
+        "es": {
+          "lemma": "¿Qué hora es?",
+          "ipa": "ke ˈoɾa ˈes"
+        },
+        "ca": {
+          "lemma": "Quina hora és?",
+          "ipa": "ˈkinə ˈɔɾə ˈes"
+        },
+        "it": {
+          "lemma": "Che ore sono?",
+          "ipa": "ke ˈɔːre ˈsɔːno",
+          "alt": [
+            "Che ora è?"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'hora' is the same word in both. Catalan asks with 'quina' (which one), not 'què'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses the plural 'ore' in the question, Spanish the singular 'hora'. Catalan is like Spanish in the singular."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "partial_cognate",
+          "note": "French asks with 'est-il' (inverted, 'il' is a pronoun), where Spanish and Catalan use a plain verb. Don't copy the French word order."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me, do you know [what time it is]?",
+            "fr": "Excusez-moi, savez-vous quelle heure il est ?",
+            "ar": "عفوًا، هل تعرف كم الساعة؟",
+            "es": "Perdone, ¿sabe [qué hora es]?",
+            "ca": "Perdoni, sap [quina hora és]?",
+            "it": "Scusi, sa [che ore sono]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hey, what time is it? I'm going to be late.",
+            "fr": "Dis, tu sais quelle heure il est ? Je vais être en retard.",
+            "ar": "يا صديقي، كم الساعة؟ سأتأخر.",
+            "es": "Oye, [¿qué hora es]? Llego tarde.",
+            "ca": "Escolta, [quina hora és]? Arribaré tard.",
+            "it": "Senti, [che ore sono]? Faccio tardi."
+          }
+        }
+      ]
     },
-    "fr": {
-     "lemma": "quelle heure est-il ?"
+    {
+      "id": "time.hour",
+      "subtheme": "clock",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🕐",
+      "gloss_en": "hour",
+      "packs": [],
+      "note": "'Una hora' (one hour) is used for durations: 'una hora de tren' is fine in all three. For a time of day, use the clock words, not 'hora' alone.",
+      "forms": {
+        "en": {
+          "lemma": "hour"
+        },
+        "fr": {
+          "lemma": "heure",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ساعة",
+          "vocalized": "سَاعَة"
+        },
+        "es": {
+          "lemma": "hora",
+          "gender": "f",
+          "article": "la",
+          "plural": "horas",
+          "ipa": "ˈora"
+        },
+        "ca": {
+          "lemma": "hora",
+          "gender": "f",
+          "article": "l'",
+          "plural": "hores",
+          "ipa": "ˈɔɾə"
+        },
+        "it": {
+          "lemma": "ora",
+          "gender": "f",
+          "article": "l'",
+          "plural": "ore",
+          "ipa": "ˈɔːra"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "'hora' and 'heure' both come from Latin hora. Both are feminine in their own language, so the gender lines up."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "In Italian 'ora' also means 'now' (adverb): 'Ora parto' = I'm leaving now. Spanish 'ahora' is the equivalent."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bus leaves every half hour.",
+            "fr": "Le bus part toutes les demi-heures.",
+            "ar": "الحافلة تنطلق كل نصف ساعة.",
+            "es": "El autobús sale cada media [hora].",
+            "ca": "L'autobús surt cada mitja [hora].",
+            "it": "L'autobus parte ogni mezz'[ora]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It takes about an hour to get to campus.",
+            "fr": "Il faut environ une heure pour aller au campus.",
+            "ar": "يستغرق الوصول إلى الحرم الجامعي حوالي ساعة.",
+            "es": "Tardo unas dos [horas] en llegar al campus.",
+            "ca": "Trigo unes dues [hores] a arribar al campus.",
+            "it": "Ci metto circa un'[ora] per arrivare al campus."
+          }
+        }
+      ]
     },
-    "ar": {
-     "lemma": "كم الساعة؟",
-     "vocalized": "كَمِ السَّاعَةُ؟"
+    {
+      "id": "time.one_oclock",
+      "subtheme": "clock",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "1️⃣",
+      "gloss_en": "it's one o'clock",
+      "packs": [],
+      "note": "Only 'one' takes the singular: 'es la una', 'és la una', 'è l'una'. From two onwards Spanish and Catalan use the plural: 'son las dos', 'són les dues'.",
+      "forms": {
+        "en": {
+          "lemma": "it's one o'clock"
+        },
+        "fr": {
+          "lemma": "il est une heure"
+        },
+        "ar": {
+          "lemma": "الساعة الواحدة",
+          "vocalized": "السَّاعَةُ الْوَاحِدَةُ"
+        },
+        "es": {
+          "lemma": "es la una",
+          "ipa": "es la ˈuna"
+        },
+        "ca": {
+          "lemma": "és la una",
+          "ipa": "ˈes la ˈunə"
+        },
+        "it": {
+          "lemma": "è l'una",
+          "ipa": "ɛ ˈluːna"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same structure in both: 'es la una' / 'és la una'. The singular article 'la' is used for one only."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "divergent",
+          "note": "French uses 'une heure', Italian and Spanish use the article with 'una/l'una'. Don't say 'un heure'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's meet at [one o'clock], then.",
+            "fr": "On se retrouve à une heure, alors.",
+            "ar": "إذن نلتقي في الساعة الواحدة.",
+            "es": "Quedamos a [la una], entonces.",
+            "ca": "Quedem a [la una], doncs.",
+            "it": "Ci vediamo all'[una], allora."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll be home at one, so call me then.",
+            "fr": "Je serai à la maison à une heure, appelle-moi alors.",
+            "ar": "سأكون في البيت في الواحدة، فاتصل بي عندها.",
+            "es": "Estaré en casa [a la una], llámame entonces.",
+            "ca": "Seré a casa [a la una], truca'm llavors.",
+            "it": "Sarò a casa [all'una], chiamami allora."
+          }
+        }
+      ]
     },
-    "es": {
-     "lemma": "¿Qué hora es?",
-     "ipa": "ke ˈoɾa ˈes"
+    {
+      "id": "time.sharp",
+      "subtheme": "clock",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🎯",
+      "gloss_en": "exactly, on the dot (o'clock)",
+      "packs": [],
+      "note": "Spanish and Italian trains and offices are strict about 'en punto'. Catalans say 'en punt' too, but many people are not exact, so say it if you need the exact time.",
+      "forms": {
+        "en": {
+          "lemma": "on the dot"
+        },
+        "fr": {
+          "lemma": "pile"
+        },
+        "ar": {
+          "lemma": "تماما",
+          "vocalized": "تَمَامًا"
+        },
+        "es": {
+          "lemma": "en punto",
+          "ipa": "en ˈpunto"
+        },
+        "ca": {
+          "lemma": "en punt",
+          "ipa": "en ˈpunt"
+        },
+        "it": {
+          "lemma": "in punto",
+          "ipa": "im ˈpunto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'punto' means point or dot in both languages. Same phrase."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Catalan 'punt' is the same word. Note the hour word comes first in the sentence: 'a les nou en punt'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "The appointment is at ten o'clock sharp.",
+            "fr": "Le rendez-vous est à dix heures pile.",
+            "ar": "الموعد في الساعة العاشرة تماما.",
+            "es": "La cita es a las diez [en punto].",
+            "ca": "La cita és a les deu [en punt].",
+            "it": "L'appuntamento è alle dieci [in punto]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The train leaves at 8:15 on the dot.",
+            "fr": "Le train part à huit heures quinze pile.",
+            "ar": "القطار ينطلق في الثامنة وربع تماما.",
+            "es": "El tren sale a las ocho y cuarto [en punto].",
+            "ca": "El tren surt a les vuit i quart [en punt].",
+            "it": "Il treno parte alle otto e un quarto [in punto]."
+          }
+        }
+      ]
     },
-    "ca": {
-     "lemma": "Quina hora és?",
-     "ipa": "ˈkinə ˈɔɾə ˈes"
+    {
+      "id": "time.half_past",
+      "subtheme": "clock",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🕧",
+      "gloss_en": "half past (the hour)",
+      "packs": [],
+      "note": "Say the hour first, then 'and a half': 'las tres y media', 'les tres i mitja', 'le tre e mezza'. The adjective agrees with 'hora' (feminine), so the forms end in -a.",
+      "forms": {
+        "en": {
+          "lemma": "half past"
+        },
+        "fr": {
+          "lemma": "et demie"
+        },
+        "ar": {
+          "lemma": "والنصف",
+          "vocalized": "وَالنِّصْف"
+        },
+        "es": {
+          "lemma": "y media",
+          "ipa": "i ˈmeðja"
+        },
+        "ca": {
+          "lemma": "i mitja",
+          "ipa": "i ˈmidʒə"
+        },
+        "it": {
+          "lemma": "e mezza",
+          "ipa": "e ˈmɛddza"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Spanish 'media' and Italian 'mezza' both agree with the feminine 'hora', so say 'le tre e mezza', not 'e mezzo'."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "divergent",
+          "note": "Catalan 'mitja' and Spanish 'media' both come from Latin medius. The Catalan form is 'mitja' only with 'hora'-type nouns; don't write 'i mitja' in Spanish."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "divergent",
+          "note": "French uses 'et demie', which is different from the Spanish/Italian 'half' form. Don't translate 'half' as 'demi' here."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The class starts at half past nine.",
+            "fr": "Le cours commence à neuf heures et demie.",
+            "ar": "تبدأ المحاضرة في التاسعة والنصف.",
+            "es": "La clase empieza a las nueve [y media].",
+            "ca": "La classe comença a les nou [i mitja].",
+            "it": "La lezione inizia alle nove [e mezza]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bus comes at ten thirty.",
+            "fr": "Le bus passe à dix heures et demie.",
+            "ar": "تصل الحافلة في العاشرة والنصف.",
+            "es": "El autobús pasa a las diez [y media].",
+            "ca": "L'autobús passa a les deu [i mitja].",
+            "it": "L'autobus passa alle dieci [e mezza]."
+          }
+        }
+      ]
     },
-    "it": {
-     "lemma": "Che ore sono?",
-     "ipa": "ke ˈɔːre ˈsɔːno",
-     "alt": [
-      "Che ora è?"
-     ]
+    {
+      "id": "time.quarter_past",
+      "subtheme": "clock",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🕒",
+      "gloss_en": "quarter past (the hour)",
+      "packs": [],
+      "note": "The minutes after the hour are the same structure: 'y cuarto', 'i quart', 'e un quarto'. Italian needs the article 'un' ('e un quarto'), Spanish and Catalan don't.",
+      "forms": {
+        "en": {
+          "lemma": "quarter past"
+        },
+        "fr": {
+          "lemma": "et quart"
+        },
+        "ar": {
+          "lemma": "والربع",
+          "vocalized": "وَالرُّبْع"
+        },
+        "es": {
+          "lemma": "y cuarto",
+          "ipa": "i ˈkwarto"
+        },
+        "ca": {
+          "lemma": "i quart",
+          "ipa": "i ˈkwart"
+        },
+        "it": {
+          "lemma": "e un quarto",
+          "ipa": "e un ˈkwarto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'cuarto' and 'quart' are the same word, from Latin quartus. Catalan drops the middle vowel and the final -o."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'cuarto' and 'quarto' are the same Latin root; Italian 'quarto' is used with 'un'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll see you at quarter past six.",
+            "fr": "On se voit à dix-huit heures et quart.",
+            "ar": "سأراك في السادسة والربع.",
+            "es": "Nos vemos a las seis [y cuarto].",
+            "ca": "Ens veiem a les sis [i quart].",
+            "it": "Ci vediamo alle sei [e un quarto]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The shop opens at a quarter past nine.",
+            "fr": "La boutique ouvre à neuf heures et quart.",
+            "ar": "يفتح المتجر في التاسعة والربع.",
+            "es": "La tienda abre a las nueve [y cuarto].",
+            "ca": "La botiga obre a les nou [i quart].",
+            "it": "Il negozio apre alle nove [e un quarto]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.quarter_to",
+      "subtheme": "clock",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🕗",
+      "gloss_en": "quarter to (the hour)",
+      "packs": [],
+      "note": "Barcelona Catalan says 'les dues menys quart' (1:45) or the traditional 'un quart de dues'. Italian 'meno un quarto' is the everyday form.",
+      "forms": {
+        "en": {
+          "lemma": "quarter to"
+        },
+        "fr": {
+          "lemma": "moins le quart"
+        },
+        "ar": {
+          "lemma": "إلا ربعا",
+          "vocalized": "إِلَّا رُبْعًا"
+        },
+        "es": {
+          "lemma": "menos cuarto",
+          "ipa": "ˈmenos ˈkwarto"
+        },
+        "ca": {
+          "lemma": "menys quart",
+          "ipa": "ˈmenz ˈkwart",
+          "alt": [
+            "un quart de"
+          ]
+        },
+        "it": {
+          "lemma": "meno un quarto",
+          "ipa": "ˈmeno un ˈkwarto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan says 'les dues menys quart' or 'un quart de dues' (1:45). Both are used in Barcelona; learn 'menys quart' first, and keep 'dues' with 'les'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'moins le quart' uses 'moins' with the hour, the same logic as Spanish 'menos cuarto'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bus is due at a quarter to eight.",
+            "fr": "Le bus est prévu à huit heures moins le quart.",
+            "ar": "من المفترض أن تصل الحافلة في الثامنة إلا ربعا.",
+            "es": "El bus llega a las ocho [menos cuarto].",
+            "ca": "El bus arriba a les vuit [menys quart].",
+            "it": "L'autobus arriva alle otto [meno un quarto]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's meet at quarter to two in front of the library.",
+            "fr": "Retrouvons-nous à deux heures moins le quart devant la bibliothèque.",
+            "ar": "نلتقي في الثانية إلا ربعا أمام المكتبة.",
+            "es": "Quedamos a las dos [menos cuarto] delante de la biblioteca.",
+            "ca": "Quedem a les dues [menys quart] davant de la biblioteca.",
+            "it": "Ci vediamo alle due [meno un quarto] davanti alla biblioteca."
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.minute",
+      "subtheme": "clock",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "⏱️",
+      "gloss_en": "minute",
+      "packs": [],
+      "note": "'Dos minutos' / 'dos minuts' / 'due minuti'. Used for a short wait: 'Un minuto, por favor' is what a shop assistant will say.",
+      "forms": {
+        "en": {
+          "lemma": "minute"
+        },
+        "fr": {
+          "lemma": "minute",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "دقيقة",
+          "vocalized": "دَقِيقَة"
+        },
+        "es": {
+          "lemma": "minuto",
+          "gender": "m",
+          "article": "el",
+          "plural": "minutos",
+          "ipa": "miˈnuto"
+        },
+        "ca": {
+          "lemma": "minut",
+          "gender": "m",
+          "article": "el",
+          "plural": "minuts",
+          "ipa": "miˈnut"
+        },
+        "it": {
+          "lemma": "minuto",
+          "gender": "m",
+          "article": "il",
+          "plural": "minuti",
+          "ipa": "miˈnuːto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Same word. But Spanish says 'el minuto' (masculine) while French says 'la minute' (feminine)."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "Italian 'minuto' also means 'small' (adjective). In a time sentence it is the noun, so check the context."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Wait a minute, I'll get my card.",
+            "fr": "Attendez une minute, je vais chercher ma carte.",
+            "ar": "انتظر دقيقة، سأحضر بطاقتي.",
+            "es": "Espera un [minuto], que voy a por la tarjeta.",
+            "ca": "Espera un [minut], que vaig a buscar la targeta.",
+            "it": "Aspetta un [minuto], vado a prendere la carta."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bus is only ten minutes away.",
+            "fr": "Le bus est à dix minutes.",
+            "ar": "الحافلة على بعد عشر دقائق فقط.",
+            "es": "El autobús está a diez [minutos].",
+            "ca": "L'autobús és a deu [minuts].",
+            "it": "L'autobus è a dieci [minuti]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.noon",
+      "subtheme": "clock",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🌞",
+      "gloss_en": "noon, midday",
+      "packs": [],
+      "note": "In Spain lunch is around 14:00, so 'al mediodía' is used for the time of day around 13:00-15:00 as well as the moment itself.",
+      "forms": {
+        "en": {
+          "lemma": "noon"
+        },
+        "fr": {
+          "lemma": "midi",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "الظهر",
+          "vocalized": "الظُّهْر"
+        },
+        "es": {
+          "lemma": "mediodía",
+          "gender": "m",
+          "article": "el",
+          "plural": "mediodías",
+          "ipa": "meðjoˈðia"
+        },
+        "ca": {
+          "lemma": "migdia",
+          "gender": "m",
+          "article": "el",
+          "plural": "migdies",
+          "ipa": "miɣˈðiə"
+        },
+        "it": {
+          "lemma": "mezzogiorno",
+          "gender": "m",
+          "article": "il",
+          "ipa": "mɛddzoˈdʒorno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'mediodía' (medio + día) and Catalan 'migdia' (from Latin meridies) are different roots."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Mediodía' and 'mezzogiorno' both mean midday, from the Latin for middle of day; the Italian one is the everyday word too."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "partial_cognate",
+          "note": "French 'midi' is from Latin meridies, like Catalan 'migdia'. Spanish 'mediodía' is different."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We close the shop at midday for two hours.",
+            "fr": "Nous fermons la boutique à midi pendant deux heures.",
+            "ar": "نغلق المتجر ظهرا لمدة ساعتين.",
+            "es": "Cerramos la tienda al [mediodía] durante dos horas.",
+            "ca": "Tanquem la botiga al [migdia] durant dues hores.",
+            "it": "Chiudiamo il negozio a [mezzogiorno] per due ore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Lunch is at noon in our family.",
+            "fr": "Chez nous, le déjeuner est à midi.",
+            "ar": "الغداء في بيتنا عند الظهر.",
+            "es": "En mi familia comemos a [mediodía].",
+            "ca": "A casa, dinem al [migdia].",
+            "it": "Da noi si pranza a [mezzogiorno]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.midnight",
+      "subtheme": "clock",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌙",
+      "gloss_en": "midnight",
+      "packs": [],
+      "note": "In Spanish 'medianoche' is the midnight; if you mean 'at night late' say 'de madrugada' (early hours). In Catalan 'mitjanit' is also the word for 'midnight' at New Year.",
+      "forms": {
+        "en": {
+          "lemma": "midnight"
+        },
+        "fr": {
+          "lemma": "minuit",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "منتصف الليل",
+          "vocalized": "مُنْتَصَف اللَّيْل"
+        },
+        "es": {
+          "lemma": "medianoche",
+          "gender": "f",
+          "article": "la",
+          "plural": "medianoches",
+          "ipa": "meðjaˈnotʃe"
+        },
+        "ca": {
+          "lemma": "mitjanit",
+          "gender": "f",
+          "article": "la",
+          "plural": "mitjanits",
+          "ipa": "mitʒəˈnit"
+        },
+        "it": {
+          "lemma": "mezzanotte",
+          "gender": "f",
+          "article": "la",
+          "ipa": "mɛddzaˈnɔtte"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'medianoche' and 'mezzanotte' both mean the middle of the night."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "divergent",
+          "note": "French 'minuit' is from mi-nuit (middle of the night); Spanish and Italian use 'medianoche'/'mezzanotte' for the same idea. Don't say 'minuit' in Spanish."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The last metro leaves just before midnight.",
+            "fr": "Le dernier métro part juste avant minuit.",
+            "ar": "آخر مترو ينطلق قبل منتصف الليل بقليل.",
+            "es": "El último metro sale poco antes de [medianoche].",
+            "ca": "L'últim metro surt poc abans de [mitjanit].",
+            "it": "L'ultima metro parte poco prima di [mezzanotte]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The party went on past midnight.",
+            "fr": "La fête a continué après minuit.",
+            "ar": "استمرت الحفلة بعد منتصف الليل.",
+            "es": "La fiesta siguió después de [medianoche].",
+            "ca": "La festa va continuar després de [mitjanit].",
+            "it": "La festa è continuata dopo [mezzanotte]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.morning",
+      "subtheme": "clock",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🌅",
+      "gloss_en": "morning",
+      "packs": [],
+      "note": "Spanish 'mañana' also means 'tomorrow'. Context decides, and 'la mañana' with the article is the time of day. Catalan 'matí' is the morning, 'demà' is tomorrow (different word).",
+      "forms": {
+        "en": {
+          "lemma": "morning"
+        },
+        "fr": {
+          "lemma": "matin",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "صباح",
+          "vocalized": "صَبَاح"
+        },
+        "es": {
+          "lemma": "mañana",
+          "gender": "f",
+          "article": "la",
+          "plural": "mañanas",
+          "ipa": "maˈɲana"
+        },
+        "ca": {
+          "lemma": "matí",
+          "gender": "m",
+          "article": "el",
+          "plural": "matins",
+          "ipa": "məˈti"
+        },
+        "it": {
+          "lemma": "mattina",
+          "gender": "f",
+          "article": "la",
+          "plural": "mattine",
+          "ipa": "matˈtiːna"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'matí' is from Latin matutinus, the Spanish 'mañana' is from Latin mane. Don't say 'la mañana' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'mañana' (morning) and Italian 'mattina' are different roots. 'Mattina' is a noun; Italian 'domani' is tomorrow."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "'Mañana' means both 'morning' and 'tomorrow' in Spanish, while French 'matin' is only the morning. Context decides."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm at the gym every morning before work.",
+            "fr": "Je vais à la salle tous les matins avant le travail.",
+            "ar": "أذهب إلى النادي كل صباح قبل العمل.",
+            "es": "Voy al gimnasio cada [mañana] antes del trabajo.",
+            "ca": "Vaig al gimnàs cada [matí] abans de la feina.",
+            "it": "Vado in palestra ogni [mattina] prima del lavoro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The market is busiest early in the morning.",
+            "fr": "Le marché est le plus animé tôt le matin.",
+            "ar": "السوق يكون أكثر ازدحاما في الصباح الباكر.",
+            "es": "El mercado está más lleno a primera hora de la [mañana].",
+            "ca": "El mercat és més ple a primera hora del [matí].",
+            "it": "Il mercato è più pieno la prima [mattina]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.afternoon",
+      "subtheme": "clock",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🌇",
+      "gloss_en": "afternoon",
+      "packs": [],
+      "note": "In Spain 'la tarde' runs from lunch until about 20:00-21:00. In Italy 'il pomeriggio' is the afternoon, and 'la sera' starts around dinner time. Catalan 'la tarda' is the same as Spanish 'la tarde'.",
+      "forms": {
+        "en": {
+          "lemma": "afternoon"
+        },
+        "fr": {
+          "lemma": "après-midi",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "بعد الظهر",
+          "vocalized": "بَعْدَ الظُّهْر"
+        },
+        "es": {
+          "lemma": "tarde",
+          "gender": "f",
+          "article": "la",
+          "plural": "tardes",
+          "ipa": "ˈtarðe"
+        },
+        "ca": {
+          "lemma": "tarda",
+          "gender": "f",
+          "article": "la",
+          "plural": "tardes",
+          "ipa": "ˈtarðə"
+        },
+        "it": {
+          "lemma": "pomeriggio",
+          "gender": "m",
+          "article": "il",
+          "plural": "pomeriggi",
+          "ipa": "pomeˈridʒo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'tarde' and 'tarda' are the same word. Spanish 'tarde' also means 'late' (adverb), so 'llego tarde' is I'm late, not 'this afternoon'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'pomeriggio' (from Latin post meridiem) is the afternoon. Spanish 'tarde' and Italian 'tardi' (late) look similar but differ. Don't use 'tardi' as a time of day."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "cognate",
+          "note": "French 'après-midi' means 'after midday', and Italian 'pomeriggio' comes from Latin post meridiem: same idea, different wording."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We have a seminar this afternoon at three.",
+            "fr": "Nous avons un séminaire cet après-midi à trois heures.",
+            "ar": "لدينا ندوة بعد ظهر اليوم في الساعة الثالثة.",
+            "es": "Tenemos un seminario esta [tarde] a las tres.",
+            "ca": "Tenim un seminari aquesta [tarda] a les tres.",
+            "it": "Oggi nel [pomeriggio] alle tre abbiamo un seminario."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The shops close in the afternoon for a few hours.",
+            "fr": "Les magasins ferment l'après-midi pendant quelques heures.",
+            "ar": "تغلق المحلات بعد الظهر لبضع ساعات.",
+            "es": "Las tiendas cierran por la [tarde] durante unas horas.",
+            "ca": "Les botigues tanquen a la [tarda] unes hores.",
+            "it": "I negozi chiudono nel [pomeriggio] per qualche ora."
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.evening",
+      "subtheme": "clock",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🌆",
+      "gloss_en": "evening, night",
+      "packs": [],
+      "note": "Spanish 'noche' starts after dinner, roughly 21:00 in Spain. 'Buenas noches' is the goodnight greeting. Italian 'sera' is evening, 'notte' is night.",
+      "forms": {
+        "en": {
+          "lemma": "evening"
+        },
+        "fr": {
+          "lemma": "soir",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مساء",
+          "vocalized": "مَسَاء"
+        },
+        "es": {
+          "lemma": "noche",
+          "gender": "f",
+          "article": "la",
+          "plural": "noches",
+          "ipa": "ˈnotʃe"
+        },
+        "ca": {
+          "lemma": "nit",
+          "gender": "f",
+          "article": "la",
+          "plural": "nits",
+          "ipa": "nit"
+        },
+        "it": {
+          "lemma": "sera",
+          "gender": "f",
+          "article": "la",
+          "plural": "sere",
+          "ipa": "ˈsɛːra"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan has 'vespre' for the evening and 'nit' for the night. Spanish 'noche' covers both, so Catalan needs 'al vespre' for early evening."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "Italian 'sera' is the evening and 'notte' is the night. Spanish 'noche' covers both; the Italian split is a gap for you to learn."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "French 'soir' and Italian 'sera' are both from Latin sera (late). Note French uses 'le soir' (masculine)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Good evening, we have a table for two.",
+            "fr": "Bonsoir, nous avons une table pour deux.",
+            "ar": "مساء الخير، لدينا طاولة لشخصين.",
+            "es": "Buenas [noches], tenemos una mesa para dos.",
+            "ca": "Bona [nit], tenim una taula per a dues.",
+            "it": "Buona [sera], abbiamo un tavolo per due."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I usually study in the evening, after dinner.",
+            "fr": "Je travaille généralement le soir, après le dîner.",
+            "ar": "أدرس عادة في المساء، بعد العشاء.",
+            "es": "Suelo estudiar por la [noche], después de cenar.",
+            "ca": "Normalment estudio a la [nit], després de sopar.",
+            "it": "Di solito studio la [sera], dopo cena."
+          }
+        }
+      ]
     }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "'hora' is the same word in both. Catalan asks with 'quina' (which one), not 'què'."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "Italian uses the plural 'ore' in the question, Spanish the singular 'hora'. Catalan is like Spanish in the singular."
-    },
-    {
-     "a": "fr",
-     "b": "es",
-     "type": "partial_cognate",
-     "note": "French asks with 'est-il' (inverted, 'il' is a pronoun), where Spanish and Catalan use a plain verb. Don't copy the French word order."
-    }
-   ],
-   "examples": [
-    {
-     "register": "formal",
-     "text": {
-      "en": "Excuse me, do you know [what time it is]?",
-      "fr": "Excusez-moi, savez-vous quelle heure il est ?",
-      "ar": "عفوًا، هل تعرف كم الساعة؟",
-      "es": "Perdone, ¿sabe [qué hora es]?",
-      "ca": "Perdoni, sap [quina hora és]?",
-      "it": "Scusi, sa [che ore sono]?"
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "Hey, what time is it? I'm going to be late.",
-      "fr": "Dis, tu sais quelle heure il est ? Je vais être en retard.",
-      "ar": "يا صديقي، كم الساعة؟ سأتأخر.",
-      "es": "Oye, [¿qué hora es]? Llego tarde.",
-      "ca": "Escolta, [quina hora és]? Arribaré tard.",
-      "it": "Senti, [che ore sono]? Faccio tardi."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.hour",
-   "subtheme": "clock",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🕐",
-   "gloss_en": "hour",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "'Una hora' (one hour) is used for durations: 'una hora de tren' is fine in all three. For a time of day, use the clock words, not 'hora' alone.",
-   "forms": {
-    "en": {
-     "lemma": "hour"
-    },
-    "fr": {
-     "lemma": "heure",
-     "gender": "f",
-     "article": "l'"
-    },
-    "ar": {
-     "lemma": "ساعة",
-     "vocalized": "سَاعَة"
-    },
-    "es": {
-     "lemma": "hora",
-     "gender": "f",
-     "article": "la",
-     "plural": "horas",
-     "ipa": "ˈora"
-    },
-    "ca": {
-     "lemma": "hora",
-     "gender": "f",
-     "article": "l'",
-     "plural": "hores",
-     "ipa": "ˈɔɾə"
-    },
-    "it": {
-     "lemma": "ora",
-     "gender": "f",
-     "article": "l'",
-     "plural": "ore",
-     "ipa": "ˈɔːra"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate"
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "cognate",
-     "note": "'hora' and 'heure' both come from Latin hora. Both are feminine in their own language, so the gender lines up."
-    },
-    {
-     "a": "it",
-     "b": "es",
-     "type": "false_friend",
-     "note": "In Italian 'ora' also means 'now' (adverb): 'Ora parto' = I'm leaving now. Spanish 'ahora' is the equivalent."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The bus leaves every half hour.",
-      "fr": "Le bus part toutes les demi-heures.",
-      "ar": "الحافلة تنطلق كل نصف ساعة.",
-      "es": "El autobús sale cada media [hora].",
-      "ca": "L'autobús surt cada mitja [hora].",
-      "it": "L'autobus parte ogni mezz'[ora]."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "It takes about an hour to get to campus.",
-      "fr": "Il faut environ une heure pour aller au campus.",
-      "ar": "يستغرق الوصول إلى الحرم الجامعي حوالي ساعة.",
-      "es": "Tardo unas dos [horas] en llegar al campus.",
-      "ca": "Trigo unes dues [hores] a arribar al campus.",
-      "it": "Ci metto circa un'[ora] per arrivare al campus."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.one_oclock",
-   "subtheme": "clock",
-   "pos": "phrase",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "1️⃣",
-   "gloss_en": "it's one o'clock",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Only 'one' takes the singular: 'es la una', 'és la una', 'è l'una'. From two onwards Spanish and Catalan use the plural: 'son las dos', 'són les dues'.",
-   "forms": {
-    "en": {
-     "lemma": "it's one o'clock"
-    },
-    "fr": {
-     "lemma": "il est une heure"
-    },
-    "ar": {
-     "lemma": "الساعة الواحدة",
-     "vocalized": "السَّاعَةُ الْوَاحِدَةُ"
-    },
-    "es": {
-     "lemma": "es la una",
-     "ipa": "es la ˈuna"
-    },
-    "ca": {
-     "lemma": "és la una",
-     "ipa": "ˈes la ˈunə"
-    },
-    "it": {
-     "lemma": "è l'una",
-     "ipa": "ɛ ˈluːna"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "Same structure in both: 'es la una' / 'és la una'. The singular article 'la' is used for one only."
-    },
-    {
-     "a": "fr",
-     "b": "it",
-     "type": "divergent",
-     "note": "French uses 'une heure', Italian and Spanish use the article with 'una/l'una'. Don't say 'un heure'."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Let's meet at [one o'clock], then.",
-      "fr": "On se retrouve à une heure, alors.",
-      "ar": "إذن نلتقي في الساعة الواحدة.",
-      "es": "Quedamos a [la una], entonces.",
-      "ca": "Quedem a [la una], doncs.",
-      "it": "Ci vediamo all'[una], allora."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "I'll be home at one, so call me then.",
-      "fr": "Je serai à la maison à une heure, appelle-moi alors.",
-      "ar": "سأكون في البيت في الواحدة، فاتصل بي عندها.",
-      "es": "Estaré en casa [a la una], llámame entonces.",
-      "ca": "Seré a casa [a la una], truca'm llavors.",
-      "it": "Sarò a casa [all'una], chiamami allora."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.sharp",
-   "subtheme": "clock",
-   "pos": "phrase",
-   "cefr": "A2",
-   "freq": 4,
-   "emoji": "🎯",
-   "gloss_en": "exactly, on the dot (o'clock)",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Spanish and Italian trains and offices are strict about 'en punto'. Catalans say 'en punt' too, but many people are not exact, so say it if you need the exact time.",
-   "forms": {
-    "en": {
-     "lemma": "on the dot"
-    },
-    "fr": {
-     "lemma": "pile"
-    },
-    "ar": {
-     "lemma": "تماما",
-     "vocalized": "تَمَامًا"
-    },
-    "es": {
-     "lemma": "en punto",
-     "ipa": "en ˈpunto"
-    },
-    "ca": {
-     "lemma": "en punt",
-     "ipa": "en ˈpunt"
-    },
-    "it": {
-     "lemma": "in punto",
-     "ipa": "im ˈpunto"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'punto' means point or dot in both languages. Same phrase."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "Catalan 'punt' is the same word. Note the hour word comes first in the sentence: 'a les nou en punt'."
-    }
-   ],
-   "examples": [
-    {
-     "register": "formal",
-     "text": {
-      "en": "The appointment is at ten o'clock sharp.",
-      "fr": "Le rendez-vous est à dix heures pile.",
-      "ar": "الموعد في الساعة العاشرة تماما.",
-      "es": "La cita es a las diez [en punto].",
-      "ca": "La cita és a les deu [en punt].",
-      "it": "L'appuntamento è alle dieci [in punto]."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The train leaves at 8:15 on the dot.",
-      "fr": "Le train part à huit heures quinze pile.",
-      "ar": "القطار ينطلق في الثامنة وربع تماما.",
-      "es": "El tren sale a las ocho y cuarto [en punto].",
-      "ca": "El tren surt a les vuit i quart [en punt].",
-      "it": "Il treno parte alle otto e un quarto [in punto]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.half_past",
-   "subtheme": "clock",
-   "pos": "phrase",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🕧",
-   "gloss_en": "half past (the hour)",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Say the hour first, then 'and a half': 'las tres y media', 'les tres i mitja', 'le tre e mezza'. The adjective agrees with 'hora' (feminine), so the forms end in -a.",
-   "forms": {
-    "en": {
-     "lemma": "half past"
-    },
-    "fr": {
-     "lemma": "et demie"
-    },
-    "ar": {
-     "lemma": "والنصف",
-     "vocalized": "وَالنِّصْف"
-    },
-    "es": {
-     "lemma": "y media",
-     "ipa": "i ˈmeðja"
-    },
-    "ca": {
-     "lemma": "i mitja",
-     "ipa": "i ˈmidʒə"
-    },
-    "it": {
-     "lemma": "e mezza",
-     "ipa": "e ˈmɛddza"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "Spanish 'media' and Italian 'mezza' both agree with the feminine 'hora', so say 'le tre e mezza', not 'e mezzo'."
-    },
-    {
-     "a": "ca",
-     "b": "es",
-     "type": "divergent",
-     "note": "Catalan 'mitja' and Spanish 'media' both come from Latin medius. The Catalan form is 'mitja' only with 'hora'-type nouns; don't write 'i mitja' in Spanish."
-    },
-    {
-     "a": "fr",
-     "b": "es",
-     "type": "divergent",
-     "note": "French uses 'et demie', which is different from the Spanish/Italian 'half' form. Don't translate 'half' as 'demi' here."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The class starts at half past nine.",
-      "fr": "Le cours commence à neuf heures et demie.",
-      "ar": "تبدأ المحاضرة في التاسعة والنصف.",
-      "es": "La clase empieza a las nueve [y media].",
-      "ca": "La classe comença a les nou [i mitja].",
-      "it": "La lezione inizia alle nove [e mezza]."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The bus comes at ten thirty.",
-      "fr": "Le bus passe à dix heures et demie.",
-      "ar": "تصل الحافلة في العاشرة والنصف.",
-      "es": "El autobús pasa a las diez [y media].",
-      "ca": "L'autobús passa a les deu [i mitja].",
-      "it": "L'autobus passa alle dieci [e mezza]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.quarter_past",
-   "subtheme": "clock",
-   "pos": "phrase",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🕒",
-   "gloss_en": "quarter past (the hour)",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "The minutes after the hour are the same structure: 'y cuarto', 'i quart', 'e un quarto'. Italian needs the article 'un' ('e un quarto'), Spanish and Catalan don't.",
-   "forms": {
-    "en": {
-     "lemma": "quarter past"
-    },
-    "fr": {
-     "lemma": "et quart"
-    },
-    "ar": {
-     "lemma": "والربع",
-     "vocalized": "وَالرُّبْع"
-    },
-    "es": {
-     "lemma": "y cuarto",
-     "ipa": "i ˈkwarto"
-    },
-    "ca": {
-     "lemma": "i quart",
-     "ipa": "i ˈkwart"
-    },
-    "it": {
-     "lemma": "e un quarto",
-     "ipa": "e un ˈkwarto"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "'cuarto' and 'quart' are the same word, from Latin quartus. Catalan drops the middle vowel and the final -o."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'cuarto' and 'quarto' are the same Latin root; Italian 'quarto' is used with 'un'."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "I'll see you at quarter past six.",
-      "fr": "On se voit à dix-huit heures et quart.",
-      "ar": "سأراك في السادسة والربع.",
-      "es": "Nos vemos a las seis [y cuarto].",
-      "ca": "Ens veiem a les sis [i quart].",
-      "it": "Ci vediamo alle sei [e un quarto]."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The shop opens at a quarter past nine.",
-      "fr": "La boutique ouvre à neuf heures et quart.",
-      "ar": "يفتح المتجر في التاسعة والربع.",
-      "es": "La tienda abre a las nueve [y cuarto].",
-      "ca": "La botiga obre a les nou [i quart].",
-      "it": "Il negozio apre alle nove [e un quarto]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.quarter_to",
-   "subtheme": "clock",
-   "pos": "phrase",
-   "cefr": "A2",
-   "freq": 4,
-   "emoji": "🕗",
-   "gloss_en": "quarter to (the hour)",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Barcelona Catalan says 'les dues menys quart' (1:45) or the traditional 'un quart de dues'. Italian 'meno un quarto' is the everyday form.",
-   "forms": {
-    "en": {
-     "lemma": "quarter to"
-    },
-    "fr": {
-     "lemma": "moins le quart"
-    },
-    "ar": {
-     "lemma": "إلا ربعا",
-     "vocalized": "إِلَّا رُبْعًا"
-    },
-    "es": {
-     "lemma": "menos cuarto",
-     "ipa": "ˈmenos ˈkwarto"
-    },
-    "ca": {
-     "lemma": "menys quart",
-     "ipa": "ˈmenz ˈkwart",
-     "alt": [
-      "un quart de"
-     ]
-    },
-    "it": {
-     "lemma": "meno un quarto",
-     "ipa": "ˈmeno un ˈkwarto"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "Catalan says 'les dues menys quart' or 'un quart de dues' (1:45). Both are used in Barcelona; learn 'menys quart' first, and keep 'dues' with 'les'."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "French 'moins le quart' uses 'moins' with the hour, the same logic as Spanish 'menos cuarto'."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The bus is due at a quarter to eight.",
-      "fr": "Le bus est prévu à huit heures moins le quart.",
-      "ar": "من المفترض أن تصل الحافلة في الثامنة إلا ربعا.",
-      "es": "El bus llega a las ocho [menos cuarto].",
-      "ca": "El bus arriba a les vuit [menys quart].",
-      "it": "L'autobus arriva alle otto [meno un quarto]."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Let's meet at quarter to two in front of the library.",
-      "fr": "Retrouvons-nous à deux heures moins le quart devant la bibliothèque.",
-      "ar": "نلتقي في الثانية إلا ربعا أمام المكتبة.",
-      "es": "Quedamos a las dos [menos cuarto] delante de la biblioteca.",
-      "ca": "Quedem a les dues [menys quart] davant de la biblioteca.",
-      "it": "Ci vediamo alle due [meno un quarto] davanti alla biblioteca."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.minute",
-   "subtheme": "clock",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "⏱️",
-   "gloss_en": "minute",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "'Dos minutos' / 'dos minuts' / 'due minuti'. Used for a short wait: 'Un minuto, por favor' is what a shop assistant will say.",
-   "forms": {
-    "en": {
-     "lemma": "minute"
-    },
-    "fr": {
-     "lemma": "minute",
-     "gender": "f",
-     "article": "la"
-    },
-    "ar": {
-     "lemma": "دقيقة",
-     "vocalized": "دَقِيقَة"
-    },
-    "es": {
-     "lemma": "minuto",
-     "gender": "m",
-     "article": "el",
-     "plural": "minutos",
-     "ipa": "miˈnuto"
-    },
-    "ca": {
-     "lemma": "minut",
-     "gender": "m",
-     "article": "el",
-     "plural": "minuts",
-     "ipa": "miˈnut"
-    },
-    "it": {
-     "lemma": "minuto",
-     "gender": "m",
-     "article": "il",
-     "plural": "minuti",
-     "ipa": "miˈnuːto"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "cognate",
-     "note": "Same word. But Spanish says 'el minuto' (masculine) while French says 'la minute' (feminine)."
-    },
-    {
-     "a": "it",
-     "b": "es",
-     "type": "false_friend",
-     "note": "Italian 'minuto' also means 'small' (adjective). In a time sentence it is the noun, so check the context."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Wait a minute, I'll get my card.",
-      "fr": "Attendez une minute, je vais chercher ma carte.",
-      "ar": "انتظر دقيقة، سأحضر بطاقتي.",
-      "es": "Espera un [minuto], que voy a por la tarjeta.",
-      "ca": "Espera un [minut], que vaig a buscar la targeta.",
-      "it": "Aspetta un [minuto], vado a prendere la carta."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The bus is only ten minutes away.",
-      "fr": "Le bus est à dix minutes.",
-      "ar": "الحافلة على بعد عشر دقائق فقط.",
-      "es": "El autobús está a diez [minutos].",
-      "ca": "L'autobús és a deu [minuts].",
-      "it": "L'autobus è a dieci [minuti]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.noon",
-   "subtheme": "clock",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🌞",
-   "gloss_en": "noon, midday",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Spain lunch is around 14:00, so 'al mediodía' is used for the time of day around 13:00-15:00 as well as the moment itself.",
-   "forms": {
-    "en": {
-     "lemma": "noon"
-    },
-    "fr": {
-     "lemma": "midi",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "الظهر",
-     "vocalized": "الظُّهْر"
-    },
-    "es": {
-     "lemma": "mediodía",
-     "gender": "m",
-     "article": "el",
-     "plural": "mediodías",
-     "ipa": "meðjoˈðia"
-    },
-    "ca": {
-     "lemma": "migdia",
-     "gender": "m",
-     "article": "el",
-     "plural": "migdies",
-     "ipa": "miɣˈðiə"
-    },
-    "it": {
-     "lemma": "mezzogiorno",
-     "gender": "m",
-     "article": "il",
-     "ipa": "mɛddzoˈdʒorno"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "Spanish 'mediodía' (medio + día) and Catalan 'migdia' (from Latin meridies) are different roots."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'Mediodía' and 'mezzogiorno' both mean midday, from the Latin for middle of day; the Italian one is the everyday word too."
-    },
-    {
-     "a": "fr",
-     "b": "es",
-     "type": "partial_cognate",
-     "note": "French 'midi' is from Latin meridies, like Catalan 'migdia'. Spanish 'mediodía' is different."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "We close the shop at midday for two hours.",
-      "fr": "Nous fermons la boutique à midi pendant deux heures.",
-      "ar": "نغلق المتجر ظهرا لمدة ساعتين.",
-      "es": "Cerramos la tienda al [mediodía] durante dos horas.",
-      "ca": "Tanquem la botiga al [migdia] durant dues hores.",
-      "it": "Chiudiamo il negozio a [mezzogiorno] per due ore."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Lunch is at noon in our family.",
-      "fr": "Chez nous, le déjeuner est à midi.",
-      "ar": "الغداء في بيتنا عند الظهر.",
-      "es": "En mi familia comemos a [mediodía].",
-      "ca": "A casa, dinem al [migdia].",
-      "it": "Da noi si pranza a [mezzogiorno]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.midnight",
-   "subtheme": "clock",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🌙",
-   "gloss_en": "midnight",
-   "packs": [],
-   "note": "In Spanish 'medianoche' is the midnight; if you mean 'at night late' say 'de madrugada' (early hours). In Catalan 'mitjanit' is also the word for 'midnight' at New Year.",
-   "forms": {
-    "en": {
-     "lemma": "midnight"
-    },
-    "fr": {
-     "lemma": "minuit",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "منتصف الليل",
-     "vocalized": "مُنْتَصَف اللَّيْل"
-    },
-    "es": {
-     "lemma": "medianoche",
-     "gender": "f",
-     "article": "la",
-     "plural": "medianoches",
-     "ipa": "meðjaˈnotʃe"
-    },
-    "ca": {
-     "lemma": "mitjanit",
-     "gender": "f",
-     "article": "la",
-     "plural": "mitjanits",
-     "ipa": "mitʒəˈnit"
-    },
-    "it": {
-     "lemma": "mezzanotte",
-     "gender": "f",
-     "article": "la",
-     "ipa": "mɛddzaˈnɔtte"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'medianoche' and 'mezzanotte' both mean the middle of the night."
-    },
-    {
-     "a": "fr",
-     "b": "es",
-     "type": "divergent",
-     "note": "French 'minuit' is from mi-nuit (middle of the night); Spanish and Italian use 'medianoche'/'mezzanotte' for the same idea. Don't say 'minuit' in Spanish."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The last metro leaves just before midnight.",
-      "fr": "Le dernier métro part juste avant minuit.",
-      "ar": "آخر مترو ينطلق قبل منتصف الليل بقليل.",
-      "es": "El último metro sale poco antes de [medianoche].",
-      "ca": "L'últim metro surt poc abans de [mitjanit].",
-      "it": "L'ultima metro parte poco prima di [mezzanotte]."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The party went on past midnight.",
-      "fr": "La fête a continué après minuit.",
-      "ar": "استمرت الحفلة بعد منتصف الليل.",
-      "es": "La fiesta siguió después de [medianoche].",
-      "ca": "La festa va continuar després de [mitjanit].",
-      "it": "La festa è continuata dopo [mezzanotte]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.morning",
-   "subtheme": "clock",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🌅",
-   "gloss_en": "morning",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Spanish 'mañana' also means 'tomorrow'. Context decides, and 'la mañana' with the article is the time of day. Catalan 'matí' is the morning, 'demà' is tomorrow (different word).",
-   "forms": {
-    "en": {
-     "lemma": "morning"
-    },
-    "fr": {
-     "lemma": "matin",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "صباح",
-     "vocalized": "صَبَاح"
-    },
-    "es": {
-     "lemma": "mañana",
-     "gender": "f",
-     "article": "la",
-     "plural": "mañanas",
-     "ipa": "maˈɲana"
-    },
-    "ca": {
-     "lemma": "matí",
-     "gender": "m",
-     "article": "el",
-     "plural": "matins",
-     "ipa": "məˈti"
-    },
-    "it": {
-     "lemma": "mattina",
-     "gender": "f",
-     "article": "la",
-     "plural": "mattine",
-     "ipa": "matˈtiːna"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "Catalan 'matí' is from Latin matutinus, the Spanish 'mañana' is from Latin mane. Don't say 'la mañana' in Catalan."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "Spanish 'mañana' (morning) and Italian 'mattina' are different roots. 'Mattina' is a noun; Italian 'domani' is tomorrow."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "false_friend",
-     "note": "'Mañana' means both 'morning' and 'tomorrow' in Spanish, while French 'matin' is only the morning. Context decides."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "I'm at the gym every morning before work.",
-      "fr": "Je vais à la salle tous les matins avant le travail.",
-      "ar": "أذهب إلى النادي كل صباح قبل العمل.",
-      "es": "Voy al gimnasio cada [mañana] antes del trabajo.",
-      "ca": "Vaig al gimnàs cada [matí] abans de la feina.",
-      "it": "Vado in palestra ogni [mattina] prima del lavoro."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The market is busiest early in the morning.",
-      "fr": "Le marché est le plus animé tôt le matin.",
-      "ar": "السوق يكون أكثر ازدحاما في الصباح الباكر.",
-      "es": "El mercado está más lleno a primera hora de la [mañana].",
-      "ca": "El mercat és més ple a primera hora del [matí].",
-      "it": "Il mercato è più pieno la prima [mattina]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.afternoon",
-   "subtheme": "clock",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🌇",
-   "gloss_en": "afternoon",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Spain 'la tarde' runs from lunch until about 20:00-21:00. In Italy 'il pomeriggio' is the afternoon, and 'la sera' starts around dinner time. Catalan 'la tarda' is the same as Spanish 'la tarde'.",
-   "forms": {
-    "en": {
-     "lemma": "afternoon"
-    },
-    "fr": {
-     "lemma": "après-midi",
-     "gender": "m",
-     "article": "l'"
-    },
-    "ar": {
-     "lemma": "بعد الظهر",
-     "vocalized": "بَعْدَ الظُّهْر"
-    },
-    "es": {
-     "lemma": "tarde",
-     "gender": "f",
-     "article": "la",
-     "plural": "tardes",
-     "ipa": "ˈtarðe"
-    },
-    "ca": {
-     "lemma": "tarda",
-     "gender": "f",
-     "article": "la",
-     "plural": "tardes",
-     "ipa": "ˈtarðə"
-    },
-    "it": {
-     "lemma": "pomeriggio",
-     "gender": "m",
-     "article": "il",
-     "plural": "pomeriggi",
-     "ipa": "pomeˈridʒo"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "'tarde' and 'tarda' are the same word. Spanish 'tarde' also means 'late' (adverb), so 'llego tarde' is I'm late, not 'this afternoon'."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "Italian 'pomeriggio' (from Latin post meridiem) is the afternoon. Spanish 'tarde' and Italian 'tardi' (late) look similar but differ. Don't use 'tardi' as a time of day."
-    },
-    {
-     "a": "fr",
-     "b": "it",
-     "type": "cognate",
-     "note": "French 'après-midi' means 'after midday', and Italian 'pomeriggio' comes from Latin post meridiem: same idea, different wording."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "We have a seminar this afternoon at three.",
-      "fr": "Nous avons un séminaire cet après-midi à trois heures.",
-      "ar": "لدينا ندوة بعد ظهر اليوم في الساعة الثالثة.",
-      "es": "Tenemos un seminario esta [tarde] a las tres.",
-      "ca": "Tenim un seminari aquesta [tarda] a les tres.",
-      "it": "Oggi nel [pomeriggio] alle tre abbiamo un seminario."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The shops close in the afternoon for a few hours.",
-      "fr": "Les magasins ferment l'après-midi pendant quelques heures.",
-      "ar": "تغلق المحلات بعد الظهر لبضع ساعات.",
-      "es": "Las tiendas cierran por la [tarde] durante unas horas.",
-      "ca": "Les botigues tanquen a la [tarda] unes hores.",
-      "it": "I negozi chiudono nel [pomeriggio] per qualche ora."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.evening",
-   "subtheme": "clock",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 3,
-   "emoji": "🌆",
-   "gloss_en": "evening, night",
-   "packs": [],
-   "note": "Spanish 'noche' starts after dinner, roughly 21:00 in Spain. 'Buenas noches' is the goodnight greeting. Italian 'sera' is evening, 'notte' is night.",
-   "forms": {
-    "en": {
-     "lemma": "evening"
-    },
-    "fr": {
-     "lemma": "soir",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "مساء",
-     "vocalized": "مَسَاء"
-    },
-    "es": {
-     "lemma": "noche",
-     "gender": "f",
-     "article": "la",
-     "plural": "noches",
-     "ipa": "ˈnotʃe"
-    },
-    "ca": {
-     "lemma": "nit",
-     "gender": "f",
-     "article": "la",
-     "plural": "nits",
-     "ipa": "nit"
-    },
-    "it": {
-     "lemma": "sera",
-     "gender": "f",
-     "article": "la",
-     "plural": "sere",
-     "ipa": "ˈsɛːra"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "Catalan has 'vespre' for the evening and 'nit' for the night. Spanish 'noche' covers both, so Catalan needs 'al vespre' for early evening."
-    },
-    {
-     "a": "it",
-     "b": "es",
-     "type": "divergent",
-     "note": "Italian 'sera' is the evening and 'notte' is the night. Spanish 'noche' covers both; the Italian split is a gap for you to learn."
-    },
-    {
-     "a": "fr",
-     "b": "it",
-     "type": "partial_cognate",
-     "note": "French 'soir' and Italian 'sera' are both from Latin sera (late). Note French uses 'le soir' (masculine)."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Good evening, we have a table for two.",
-      "fr": "Bonsoir, nous avons une table pour deux.",
-      "ar": "مساء الخير، لدينا طاولة لشخصين.",
-      "es": "Buenas [noches], tenemos una mesa para dos.",
-      "ca": "Bona [nit], tenim una taula per a dues.",
-      "it": "Buona [sera], abbiamo un tavolo per due."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "I usually study in the evening, after dinner.",
-      "fr": "Je travaille généralement le soir, après le dîner.",
-      "ar": "أدرس عادة في المساء، بعد العشاء.",
-      "es": "Suelo estudiar por la [noche], después de cenar.",
-      "ca": "Normalment estudio a la [nit], després de sopar.",
-      "it": "Di solito studio la [sera], dopo cena."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

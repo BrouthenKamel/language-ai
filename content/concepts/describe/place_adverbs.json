@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "theme": "describe",
+  "concepts": [
+    {
+      "id": "describe.here",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "here",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish and Catalan 'aquí' are the same word. Italian 'qui' (or 'qua', a bit closer and more informal) means here. Catalan 'ací' exists but is literary.",
+      "forms": {
+        "en": {
+          "lemma": "here"
+        },
+        "fr": {
+          "lemma": "ici"
+        },
+        "ar": {
+          "lemma": "هنا",
+          "vocalized": "هُنَا"
+        },
+        "es": {
+          "lemma": "aquí",
+          "ipa": "akˈi"
+        },
+        "ca": {
+          "lemma": "aquí",
+          "ipa": "əkˈi"
+        },
+        "it": {
+          "lemma": "qui",
+          "ipa": "kwˈi",
+          "alt": [
+            "qua"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "aquí is the same word in both languages."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "aquí vs qui: same meaning, different word shape."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm here, at the entrance of the metro.",
+            "fr": "Je suis ici, à l'entrée du métro.",
+            "ar": "أنا هنا، عند مدخل المترو.",
+            "es": "Estoy [aquí], en la entrada del metro.",
+            "ca": "Estic [aquí], a l'entrada del metro.",
+            "it": "Sono [qui], all'ingresso della metro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I sit here, next to the window?",
+            "fr": "Je peux m'asseoir ici, à côté de la fenêtre ?",
+            "ar": "هل يمكنني الجلوس هنا، بجانب النافذة؟",
+            "es": "¿Puedo sentarme [aquí], al lado de la ventana?",
+            "ca": "Puc seure [aquí], al costat de la finestra?",
+            "it": "Posso sedermi [qui], vicino alla finestra?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.there",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "there, over there",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'allí' is over there (away from both of you); 'ahí' is near the person you're talking to. Catalan 'allà' is over there; 'hi' is the everyday 'there' ('hi ha' = there is). Italian 'lì' is there and 'là' is further.",
+      "forms": {
+        "en": {
+          "lemma": "there"
+        },
+        "fr": {
+          "lemma": "là"
+        },
+        "ar": {
+          "lemma": "هناك",
+          "vocalized": "هُنَاكَ"
+        },
+        "es": {
+          "lemma": "allí",
+          "ipa": "aʎˈi",
+          "alt": [
+            "ahí"
+          ]
+        },
+        "ca": {
+          "lemma": "allà",
+          "ipa": "əʎˈa",
+          "alt": [
+            "allí"
+          ]
+        },
+        "it": {
+          "lemma": "lì",
+          "ipa": "lˈi",
+          "alt": [
+            "là"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "allí ~ allà, from the same Latin root (illac / illic)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "allí ~ lì, from the same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bank is over there, next to the supermarket.",
+            "fr": "La banque est là-bas, à côté du supermarché.",
+            "ar": "البنك هناك، بجانب السوبرماركت.",
+            "es": "El banco está [allí], al lado del supermercado.",
+            "ca": "El banc és [allà], al costat del supermercat.",
+            "it": "La banca è [lì], accanto al supermercato."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "And the toilet? It's over there, at the back.",
+            "fr": "Et les toilettes ? Elles sont là-bas, au fond.",
+            "ar": "وأين الحمام؟ إنه هناك، في الخلف.",
+            "es": "¿Y el baño? Está [allí], al fondo.",
+            "ca": "I el lavabo? És [allà], al fons.",
+            "it": "E il bagno? È [lì], in fondo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.near",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "near, close by",
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
+      "note": "Catalan 'a prop' is the everyday word for near. Italian 'vicino' is near as an adverb, but 'vicino' also means neighbour as a noun, so 'il vicino' is 'the neighbour'. Spanish 'vecino' is neighbour, don't use it for near.",
+      "forms": {
+        "en": {
+          "lemma": "near"
+        },
+        "fr": {
+          "lemma": "près"
+        },
+        "ar": {
+          "lemma": "قريب",
+          "vocalized": "قَرِيب"
+        },
+        "es": {
+          "lemma": "cerca",
+          "ipa": "θˈeɾka",
+          "alt": [
+            "cercano"
+          ]
+        },
+        "ca": {
+          "lemma": "a prop",
+          "ipa": "ə pɾˈɔp",
+          "alt": [
+            "aprop"
+          ]
+        },
+        "it": {
+          "lemma": "vicino",
+          "ipa": "vitʃˈiːno",
+          "alt": [
+            "vicina"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "cerca vs vicino: Italian 'vicino' is also 'neighbour' (il vicino), Spanish 'vecino' is neighbour. Don't mix them."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "cerca vs a prop: Catalan uses 'a prop' where Spanish uses 'cerca'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a pharmacy near here?",
+            "fr": "Il y a une pharmacie près d'ici ?",
+            "ar": "هل توجد صيدلية قريبة من هنا؟",
+            "es": "¿Hay una farmacia [cerca] de aquí?",
+            "ca": "Hi ha una farmàcia [a prop] d'aquí?",
+            "it": "C'è una farmacia [vicino] qui?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I live near work, so I walk every day.",
+            "fr": "J'habite près du travail, donc je marche tous les jours.",
+            "ar": "أسكن قرب العمل، لذلك أمشي كل يوم.",
+            "es": "Vivo [cerca] del trabajo, así voy andando.",
+            "ca": "Visc [a prop] de la feina, així hi vaig caminant.",
+            "it": "Abito [vicino] al lavoro, così ci vado a piedi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.far",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "far",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spanish 'lejos' and Catalan 'lluny' are different words. Italian 'lontano' is also different. Use the one from the language you are speaking; don't mix.",
+      "forms": {
+        "en": {
+          "lemma": "far"
+        },
+        "fr": {
+          "lemma": "loin"
+        },
+        "ar": {
+          "lemma": "بعيد",
+          "vocalized": "بَعِيد"
+        },
+        "es": {
+          "lemma": "lejos",
+          "ipa": "lˈexos"
+        },
+        "ca": {
+          "lemma": "lluny",
+          "ipa": "ʎˈuɲ"
+        },
+        "it": {
+          "lemma": "lontano",
+          "ipa": "lontˈano"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "lejos vs lluny: different words for far in Spanish and Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "lejos vs lontano: different words for far in Spanish and Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The beach is very far from the centre, you need a bus.",
+            "fr": "La plage est très loin du centre, il faut prendre le bus.",
+            "ar": "الشاطئ بعيد جدًّا عن المركز، تحتاج إلى حافلة.",
+            "es": "La playa está muy [lejos] del centro, en autobús.",
+            "ca": "La platja està molt [lluny] del centre, amb autobús.",
+            "it": "La spiaggia è molto [lontana] dal centro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you live far from the university?",
+            "fr": "Tu habites loin de l'université ?",
+            "ar": "هل تسكن بعيدًا عن الجامعة؟",
+            "es": "¿Vives [lejos] de la universidad?",
+            "ca": "Vius [lluny] de la universitat?",
+            "it": "Abiti [lontano] dall'università?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.inside",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "inside",
+      "packs": [],
+      "note": "Spanish and Italian 'dentro' are the same word. Catalan 'dins' is the everyday word. 'Adentro' is also used in Spain for 'inward'.",
+      "forms": {
+        "en": {
+          "lemma": "inside"
+        },
+        "fr": {
+          "lemma": "dedans"
+        },
+        "ar": {
+          "lemma": "داخل",
+          "vocalized": "دَاخِل"
+        },
+        "es": {
+          "lemma": "dentro",
+          "ipa": "dˈentɾo"
+        },
+        "ca": {
+          "lemma": "dins",
+          "ipa": "dˈins"
+        },
+        "it": {
+          "lemma": "dentro",
+          "ipa": "dˈɛntro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "dentro is the same word in Spanish and Italian."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "dentro vs dins: Catalan uses 'dins'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's cold, let's go inside the café.",
+            "fr": "Il fait froid, entrons dans le café.",
+            "ar": "الجو بارد، لندخل إلى المقهى.",
+            "es": "Hace frío, mejor entramos [dentro] del café.",
+            "ca": "Fa fred, millor entrem [dins] del cafè.",
+            "it": "Fa freddo, meglio entrare [dentro] al bar."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The key is inside the drawer in the kitchen.",
+            "fr": "La clé est dedans, dans le tiroir de la cuisine.",
+            "ar": "المفتاح داخل الدرج في المطبخ.",
+            "es": "La llave está [dentro] del cajón, en la cocina.",
+            "ca": "La clau és [dins] del calaix, a la cuina.",
+            "it": "La chiave è [dentro] il cassetto, in cucina."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.outside",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "outside",
+      "packs": [],
+      "note": "Spanish 'fuera' and Italian 'fuori' come from the same Latin root. Catalan 'fora' is the word you'll hear on protest chants ('Fora!' = get out!).",
+      "forms": {
+        "en": {
+          "lemma": "outside"
+        },
+        "fr": {
+          "lemma": "dehors"
+        },
+        "ar": {
+          "lemma": "خارج",
+          "vocalized": "خَارِج"
+        },
+        "es": {
+          "lemma": "fuera",
+          "ipa": "fwˈeɾa"
+        },
+        "ca": {
+          "lemma": "fora",
+          "ipa": "fˈoɾə"
+        },
+        "it": {
+          "lemma": "fuori",
+          "ipa": "fwˈɔːri"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "fuera ~ fuori, from the same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "fuera ~ fora, same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The weather is nice, let's eat outside on the terrace.",
+            "fr": "Il fait beau, mangeons dehors sur la terrasse.",
+            "ar": "الجو جميل، لنأكل في الخارج على الشرفة.",
+            "es": "Hace buen tiempo, comemos [fuera] en la terraza.",
+            "ca": "Fa bon temps, dinem [fora] a la terrassa.",
+            "it": "Fa bel tempo, pranziamo [fuori] in terrazza."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Wait for me outside, I'll be down in five minutes.",
+            "fr": "Attends-moi dehors, je descends dans cinq minutes.",
+            "ar": "انتظرني في الخارج، سأنزل خلال خمس دقائق.",
+            "es": "Espérame [fuera], bajo en cinco minutos.",
+            "ca": "Espera'm [fora], baixo en cinc minuts.",
+            "it": "Aspettami [fuori], scendo tra cinque minuti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.behind",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "behind",
+      "packs": [],
+      "note": "Spanish 'detrás (de)', Catalan 'darrere (de)' and Italian 'dietro (a)' are three different words. Catalan and Italian both usually take 'de' or 'a' after.",
+      "forms": {
+        "en": {
+          "lemma": "behind"
+        },
+        "fr": {
+          "lemma": "derrière"
+        },
+        "ar": {
+          "lemma": "خلف",
+          "vocalized": "خَلْف"
+        },
+        "es": {
+          "lemma": "detrás",
+          "ipa": "detɾˈas",
+          "alt": [
+            "atrás"
+          ]
+        },
+        "ca": {
+          "lemma": "darrere",
+          "ipa": "dəˈreɾə"
+        },
+        "it": {
+          "lemma": "dietro",
+          "ipa": "djˈɛtro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "detrás vs darrere: different words for behind."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "detrás vs dietro: different words for behind."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The kitchen is behind the living room, on the right.",
+            "fr": "La cuisine est derrière le salon, à droite.",
+            "ar": "المطبخ خلف غرفة المعيشة، على اليمين.",
+            "es": "La cocina está [detrás] del salón, a la derecha.",
+            "ca": "La cuina és [darrere] del menjador, a la dreta.",
+            "it": "La cucina è [dietro] il soggiorno, a destra."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The supermarket is just behind the station.",
+            "fr": "Le supermarché est juste derrière la gare.",
+            "ar": "السوبرماركت يقع خلف المحطة مباشرة.",
+            "es": "El supermercado está justo [detrás] de la estación.",
+            "ca": "El supermercat és just [darrere] de l'estació.",
+            "it": "Il supermercato è proprio [dietro] alla stazione."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.in_front",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "in front, ahead",
+      "packs": [],
+      "note": "Spanish 'delante (de)', Catalan 'davant (de)' and Italian 'davanti (a)' all come from the Latin word for 'before'. Catalan and Italian take 'de' or 'a' after.",
+      "forms": {
+        "en": {
+          "lemma": "in front"
+        },
+        "fr": {
+          "lemma": "devant"
+        },
+        "ar": {
+          "lemma": "أمام",
+          "vocalized": "أَمَام"
+        },
+        "es": {
+          "lemma": "delante",
+          "ipa": "delˈante",
+          "alt": [
+            "enfrente"
+          ]
+        },
+        "ca": {
+          "lemma": "davant",
+          "ipa": "dəˈvant"
+        },
+        "it": {
+          "lemma": "davanti",
+          "ipa": "davˈanti"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "delante ~ davant, both from Latin ante."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "delante ~ davanti, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll wait for you in front of the cinema at eight.",
+            "fr": "Je t'attends devant le cinéma à huit heures.",
+            "ar": "سأنتظرك أمام السينما في الثامنة.",
+            "es": "Te espero [delante] del cine, a las ocho.",
+            "ca": "T'espero [davant] del cinema, a les vuit.",
+            "it": "Ti aspetto [davanti] al cinema, alle otto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Please stand in front of the desk and show your passport.",
+            "fr": "Mettez-vous devant le guichet et montrez votre passeport.",
+            "ar": "من فضلك قف أمام المكتب وأرِ جواز سفرك.",
+            "es": "Por favor, póngase [delante] del mostrador y enseñe el pasaporte.",
+            "ca": "Si us plau, poseu-vos [davant] del taulell i ensenyeu el passaport.",
+            "it": "Per favore, si metta [davanti] allo sportello e mostri il passaporto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.up",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "up, upstairs",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Catalan 'amunt' is up and 'a dalt' is upstairs or above. Italian 'su' is up, and 'sopra' is on top. Spanish 'arriba' is up or upstairs.",
+      "forms": {
+        "en": {
+          "lemma": "up"
+        },
+        "fr": {
+          "lemma": "en haut"
+        },
+        "ar": {
+          "lemma": "فوق",
+          "vocalized": "فَوْق"
+        },
+        "es": {
+          "lemma": "arriba",
+          "ipa": "aɾˈiβa"
+        },
+        "ca": {
+          "lemma": "amunt",
+          "ipa": "əmˈun",
+          "alt": [
+            "a dalt"
+          ]
+        },
+        "it": {
+          "lemma": "su",
+          "ipa": "sˈu"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "arriba vs amunt: different words for up in Spanish and Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "arriba vs su: Italian 'su' is short and everyday."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The toilet is upstairs, on the first floor.",
+            "fr": "Les toilettes sont en haut, au premier étage.",
+            "ar": "الحمام في الأعلى، في الطابق الأول.",
+            "es": "¿Dónde está el baño? Está [arriba], en el primer piso.",
+            "ca": "On és el lavabo? És [amunt], al primer pis.",
+            "it": "Dov'è il bagno? È [su], al primo piano."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My flat is at the very top, with no lift.",
+            "fr": "Mon appartement est tout en haut, sans ascenseur.",
+            "ar": "شقتي في الأعلى تمامًا، بلا مصعد.",
+            "es": "Mi piso está [arriba] del todo, sin ascensor.",
+            "ca": "El meu pis és [amunt] de tot, sense ascensor.",
+            "it": "Il mio appartamento è [su] in cima, senza ascensore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.down",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "down, downstairs",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spanish 'abajo' and Italian 'giù' are different words. Catalan 'avall' is down or downstairs, and 'a baix' is below.",
+      "forms": {
+        "en": {
+          "lemma": "down"
+        },
+        "fr": {
+          "lemma": "en bas"
+        },
+        "ar": {
+          "lemma": "تحت",
+          "vocalized": "تَحْت"
+        },
+        "es": {
+          "lemma": "abajo",
+          "ipa": "abˈaxo"
+        },
+        "ca": {
+          "lemma": "avall",
+          "ipa": "əβˈaʎ",
+          "alt": [
+            "a baix"
+          ]
+        },
+        "it": {
+          "lemma": "giù",
+          "ipa": "dʒˈu"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "abajo vs avall: different words for down."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "abajo vs giù: different words for down."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bathrooms are downstairs, next to reception.",
+            "fr": "Les toilettes sont en bas, à côté de la réception.",
+            "ar": "دورات المياه في الأسفل، بجانب الاستقبال.",
+            "es": "Los baños están [abajo], al lado de la recepción.",
+            "ca": "Els lavabos són [avall], al costat de la recepció.",
+            "it": "I bagni sono [giù], accanto alla reception."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come down, I'm waiting for you in the street!",
+            "fr": "Descends, je t'attends dans la rue !",
+            "ar": "انزل إلى الأسفل، أنا أنتظرك في الشارع!",
+            "es": "¡Baja [abajo], que te espero en la calle!",
+            "ca": "Baixa [avall], que t'espero al carrer!",
+            "it": "Scendi [giù], ti aspetto in strada!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.everywhere",
+      "subtheme": "place_adverbs",
+      "pos": "adv",
+      "cefr": "A2",
+      "freq": 2,
+      "gloss_en": "everywhere",
+      "packs": [],
+      "note": "Spanish 'por todas partes', Catalan 'a tot arreu' (literally 'to all around') and Italian 'dappertutto' are three different words. In Barcelona, 'a tot arreu' is what you'll hear most.",
+      "forms": {
+        "en": {
+          "lemma": "everywhere"
+        },
+        "fr": {
+          "lemma": "partout"
+        },
+        "ar": {
+          "lemma": "في كل مكان",
+          "vocalized": "فِي كُلِّ مَكَان"
+        },
+        "es": {
+          "lemma": "por todas partes",
+          "ipa": "poɾ tˈodas pˈaɾtes"
+        },
+        "ca": {
+          "lemma": "a tot arreu",
+          "ipa": "ə tɔt əˈreu"
+        },
+        "it": {
+          "lemma": "dappertutto",
+          "ipa": "dappertˈutto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "por todas partes vs dappertutto: different words for everywhere."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "por todas partes vs a tot arreu: Catalan 'a tot arreu' is the everyday phrase."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There are tourists everywhere in the city centre.",
+            "fr": "Il y a des touristes partout au centre-ville.",
+            "ar": "هناك سياح في كل مكان بوسط المدينة.",
+            "es": "Hay turistas [por todas partes] en el centro.",
+            "ca": "Hi ha turistes [a tot arreu] al centre.",
+            "it": "Ci sono turisti [dappertutto] in centro."
+          }
+        }
+      ]
+    }
+  ]
+}

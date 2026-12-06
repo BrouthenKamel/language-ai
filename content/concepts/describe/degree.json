@@ -168,9 +168,7 @@
       "cefr": "A1",
       "freq": 4,
       "gloss_en": "enough; quite",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "TRAP: Spanish 'bastante' also means 'quite' or 'pretty' ('bastante bien' = fairly well). Context decides. Catalan 'prou' is 'enough' only; for 'quite', Catalan says 'força'.",
       "forms": {
         "en": {
@@ -251,9 +249,7 @@
       "cefr": "A1",
       "freq": 4,
       "gloss_en": "a bit, a little",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "'Un poco' in Spain, 'una mica' in Catalonia, 'un po'' in Italian (with the apostrophe). Catalan 'un poc' is less common in speech.",
       "forms": {
         "en": {
@@ -334,9 +330,7 @@
       "cefr": "A1",
       "freq": 3,
       "gloss_en": "little, not much",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "'Poco' is 'little' (not much), while 'un poco' is 'a bit'. The difference matters: 'hablo poco español' means you hardly speak it.",
       "forms": {
         "en": {
@@ -571,9 +565,7 @@
       "cefr": "A1",
       "freq": 3,
       "gloss_en": "almost, nearly",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish 'casi' and Italian 'quasi' come from the same Latin word. Catalan 'gairebé' is a different word, so don't use 'quasi' or 'casi' in Catalan.",
       "forms": {
         "en": {
@@ -730,9 +722,7 @@
       "cefr": "A1",
       "freq": 4,
       "gloss_en": "the same, equal",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "'Da igual' in Spain means 'it doesn't matter', and 'és igual' in Catalan works the same way. Italian 'fa lo stesso' or 'non importa' do the job. 'Igual' can also mean 'maybe' in Spain ('igual viene').",
       "forms": {
         "en": {

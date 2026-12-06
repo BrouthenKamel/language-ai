@@ -1,1269 +1,1164 @@
 {
- "schema_version": 1,
- "theme": "food",
- "concepts": [
-  {
-   "id": "food.cook_verb",
-   "subtheme": "cooking",
-   "pos": "verb",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🍳",
-   "gloss_en": "to cook",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Spanish 'cocinar' is cooking as an activity. 'Cocer' is to boil or simmer, and it's different. Catalan 'cuinar' is also to cook.",
-   "forms": {
-    "en": {
-     "lemma": "to cook"
+  "schema_version": 1,
+  "theme": "food",
+  "concepts": [
+    {
+      "id": "food.cook_verb",
+      "subtheme": "cooking",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍳",
+      "gloss_en": "to cook",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'cocinar' is cooking as an activity. 'Cocer' is to boil or simmer, and it's different. Catalan 'cuinar' is also to cook.",
+      "forms": {
+        "en": {
+          "lemma": "to cook"
+        },
+        "fr": {
+          "lemma": "cuisiner"
+        },
+        "ar": {
+          "lemma": "يطبخ",
+          "vocalized": "يَطْبُخُ"
+        },
+        "es": {
+          "lemma": "cocinar",
+          "ipa": "koθiˈnaɾ"
+        },
+        "ca": {
+          "lemma": "cuinar",
+          "ipa": "kwiˈnaɾ"
+        },
+        "it": {
+          "lemma": "cucinare",
+          "ipa": "kutʃiˈnaːre"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "coquina",
+          "gloss": "kitchen",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cocinar ~ cuinar, both from Latin coquina."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cocinar ~ cucinare"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "cocinar vs cuisiner: Spanish has 'cocer' (to boil) as a separate word for cooking in water. French 'cuire' is different again."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll cook dinner tonight, don't worry.",
+            "fr": "Je cuisine le dîner ce soir, t'inquiète pas.",
+            "ar": "سأطبخ العشاء الليلة، لا تقلق.",
+            "es": "Esta noche yo [cocino], no te preocupes.",
+            "ca": "Aquesta nit jo [cuino], no et preocupis.",
+            "it": "Stasera [cucino] io, non preoccuparti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you like to cook at home?",
+            "fr": "Tu aimes cuisiner à la maison ?",
+            "ar": "هل تحب الطبخ في البيت؟",
+            "es": "¿Te gusta [cocinar] en casa?",
+            "ca": "T'agrada [cuinar] a casa?",
+            "it": "Ti piace [cucinare] a casa?"
+          }
+        }
+      ]
     },
-    "fr": {
-     "lemma": "cuisiner"
+    {
+      "id": "food.fry",
+      "subtheme": "cooking",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍳",
+      "gloss_en": "to fry",
+      "packs": [],
+      "note": "Spanish 'freír' is to fry; in Catalan 'fregir' is the same. Don't mix up 'freír' with 'frío' (cold).",
+      "forms": {
+        "en": {
+          "lemma": "to fry"
+        },
+        "fr": {
+          "lemma": "frire"
+        },
+        "ar": {
+          "lemma": "يقلي",
+          "vocalized": "يَقْلِي"
+        },
+        "es": {
+          "lemma": "freír",
+          "ipa": "fɾeˈiɾ"
+        },
+        "ca": {
+          "lemma": "fregir",
+          "ipa": "fɾəˈʒiɾ"
+        },
+        "it": {
+          "lemma": "friggere",
+          "ipa": "ˈfriddʒere"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "frigere",
+          "gloss": "to fry, roast",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "freír ~ frire"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "freír vs fregir: same Latin root, Catalan has the g."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "Spanish 'frío' means cold, not fry. Keep 'freír' for fry."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let me fry the onions first.",
+            "fr": "Laisse-moi faire frire les oignons d'abord.",
+            "ar": "دعني أقلي البصل أولاً.",
+            "es": "Primero voy a [freír] la cebolla.",
+            "ca": "Primer vaig a [fregir] la ceba.",
+            "it": "Prima [friggo] la cipolla."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Fry the eggs in a little oil.",
+            "fr": "Fais frire les œufs dans un peu d'huile.",
+            "ar": "اقلِ البيض في القليل من الزيت.",
+            "es": "[Fríe] los huevos en un poco de aceite.",
+            "ca": "[Fregeix] els ous amb una mica d'oli.",
+            "it": "[Friggi] le uova in un po' d'olio."
+          }
+        }
+      ]
     },
-    "ar": {
-     "lemma": "يطبخ",
-     "vocalized": "يَطْبُخُ"
+    {
+      "id": "food.boil",
+      "subtheme": "cooking",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "♨️",
+      "gloss_en": "to boil",
+      "packs": [],
+      "note": "Spanish 'hervir' is to boil; 'cocer' is to cook in water. Catalan 'bullir' is to boil (also to bubble). Don't say 'hervir' in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "to boil"
+        },
+        "fr": {
+          "lemma": "bouillir"
+        },
+        "ar": {
+          "lemma": "يغلي",
+          "vocalized": "يَغْلِي"
+        },
+        "es": {
+          "lemma": "hervir",
+          "ipa": "eɾˈβiɾ"
+        },
+        "ca": {
+          "lemma": "bullir",
+          "ipa": "buˈʎiɾ"
+        },
+        "it": {
+          "lemma": "bollire",
+          "ipa": "bolˈliːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "hervir vs bullir: different Latin roots. Use 'bullir' in Catalonia."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "bullir ~ bollire"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "hervir ~ bouillir"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Once the water boils, add the pasta.",
+            "fr": "Quand l'eau bout, ajoute les pâtes.",
+            "ar": "عندما يغلي الماء، أضف المعكرونة.",
+            "es": "Cuando el agua empiece a [hervir], echa la pasta.",
+            "ca": "Quan l'aigua comenci a [bullir], posa la pasta.",
+            "it": "Quando l'acqua inizia a [bollire], butta la pasta."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let the stock boil gently for twenty minutes.",
+            "fr": "Laisse le bouillon frémir doucement pendant vingt minutes.",
+            "ar": "اترك المرق يغلي على نار هادئة عشرين دقيقة.",
+            "es": "Deja [hervir] el caldo a fuego lento veinte minutos.",
+            "ca": "Deixa [bullir] el brou a foc lent vint minuts.",
+            "it": "Fai [bollire] il brodo a fuoco lento per venti minuti."
+          }
+        }
+      ]
     },
-    "es": {
-     "lemma": "cocinar",
-     "ipa": "koθiˈnaɾ"
+    {
+      "id": "food.bake",
+      "subtheme": "cooking",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🥧",
+      "gloss_en": "to bake (in the oven)",
+      "packs": [],
+      "note": "'Hornear' is to bake in Spain, from 'horno' (oven). Catalan 'coure al forn' is a phrase: to cook in the oven.",
+      "forms": {
+        "en": {
+          "lemma": "to bake"
+        },
+        "fr": {
+          "lemma": "cuire au four"
+        },
+        "ar": {
+          "lemma": "يخبز",
+          "vocalized": "يَخْبِزُ"
+        },
+        "es": {
+          "lemma": "hornear",
+          "ipa": "oɾneˈaɾ"
+        },
+        "ca": {
+          "lemma": "coure al forn",
+          "ipa": "ˈkɔwɾə al ˈfɔɾn"
+        },
+        "it": {
+          "lemma": "infornare",
+          "ipa": "inforˈnaːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "hornear ~ infornare: both from the word for oven."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "hornear vs cuire au four: Spanish has one verb, French uses a phrase."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll bake the potatoes for forty minutes.",
+            "fr": "Je vais cuire les pommes de terre au four pendant quarante minutes.",
+            "ar": "سأخبز البطاطس في الفرن لمدة أربعين دقيقة.",
+            "es": "Voy a [hornear] las patatas cuarenta minutos.",
+            "ca": "Vaig a [coure al forn] les patates quaranta minuts.",
+            "it": "Vado a [infornare] le patate per quaranta minuti."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My grandmother always bakes bread on Sundays.",
+            "fr": "Ma grand-mère fait toujours cuire du pain le dimanche.",
+            "ar": "جدتي تخبز الخبز دائماً يوم الأحد.",
+            "es": "Mi abuela siempre [hornea] pan los domingos.",
+            "ca": "La meva àvia sempre [cou al forn] pa els diumenges.",
+            "it": "Mia nonna [inforna] sempre il pane la domenica."
+          }
+        }
+      ]
     },
-    "ca": {
-     "lemma": "cuinar",
-     "ipa": "kwiˈnaɾ"
+    {
+      "id": "food.frying_pan",
+      "subtheme": "cooking",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🍳",
+      "gloss_en": "frying pan",
+      "packs": [],
+      "note": "In Spain 'sartén' is a frying pan, 'cazuela' is a casserole. In Catalonia 'paella' is the flat frying pan, not the rice dish.",
+      "forms": {
+        "en": {
+          "lemma": "frying pan"
+        },
+        "fr": {
+          "lemma": "poêle",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مقلاة",
+          "vocalized": "مِقْلَاة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "sartén",
+          "gender": "f",
+          "article": "la",
+          "plural": "sartenes",
+          "ipa": "sarˈten"
+        },
+        "ca": {
+          "lemma": "paella",
+          "gender": "f",
+          "article": "la",
+          "plural": "paelles",
+          "ipa": "pəˈeʎə"
+        },
+        "it": {
+          "lemma": "padella",
+          "gender": "f",
+          "article": "la",
+          "plural": "padelle",
+          "ipa": "paˈdɛlla"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "la",
+          "form": "sartago",
+          "gloss": "frying pan",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "false_friend",
+          "note": "Catalan 'paella' is the pan. Spanish 'paella' is the rice dish. Don't mix them up in Barcelona."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "sartén vs padella: different roots."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "sartén vs poêle: different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Put a drop of oil in the frying pan.",
+            "fr": "Mets un peu d'huile dans la poêle.",
+            "ar": "ضع قطرة من الزيت في المقلاة.",
+            "es": "Pon un chorro de aceite en la [sartén].",
+            "ca": "Posa una mica d'oli a la [paella].",
+            "it": "Metti un filo d'olio nella [padella]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Heat the frying pan over medium heat for two minutes.",
+            "fr": "Chauffez la poêle à feu moyen pendant deux minutes.",
+            "ar": "سخّن المقلاة على نار متوسطة لمدة دقيقتين.",
+            "es": "Calienta la [sartén] a fuego medio dos minutos.",
+            "ca": "Escalfa la [paella] a foc mitjà dos minuts.",
+            "it": "Scalda la [padella] a fuoco medio per due minuti."
+          }
+        }
+      ]
     },
-    "it": {
-     "lemma": "cucinare",
-     "ipa": "kutʃiˈnaːre"
+    {
+      "id": "food.pot",
+      "subtheme": "cooking",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍲",
+      "gloss_en": "pot / saucepan",
+      "packs": [],
+      "note": "In Spain 'olla' is a pot, and 'olla a presión' is a pressure cooker. 'Cazuela' is a shallow dish.",
+      "forms": {
+        "en": {
+          "lemma": "pot"
+        },
+        "fr": {
+          "lemma": "casserole",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "قدر",
+          "vocalized": "قِدْر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "olla",
+          "gender": "f",
+          "article": "la",
+          "plural": "ollas",
+          "ipa": "ˈoʎa"
+        },
+        "ca": {
+          "lemma": "olla",
+          "gender": "f",
+          "article": "l'",
+          "plural": "olles",
+          "ipa": "ˈɔʎə"
+        },
+        "it": {
+          "lemma": "pentola",
+          "gender": "f",
+          "article": "la",
+          "plural": "pentole",
+          "ipa": "ˈpentola"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "olla ~ olla. Same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "olla vs pentola: different roots."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "olla vs casserole: different words. A French 'casserole' is a saucepan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Put the water in the big pot.",
+            "fr": "Mets l'eau dans la grande casserole.",
+            "ar": "ضع الماء في القدر الكبير.",
+            "es": "Pon el agua en la [olla] grande.",
+            "ca": "Posa l'aigua a l'[olla] gran.",
+            "it": "Metti l'acqua nella [pentola] grande."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The soup is cooking in the pot.",
+            "fr": "La soupe cuit dans la casserole.",
+            "ar": "الحساء يطبخ في القدر.",
+            "es": "La sopa se cocina en la [olla].",
+            "ca": "La sopa es cuina a l'[olla].",
+            "it": "La zuppa cuoce nella [pentola]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.knife",
+      "subtheme": "cooking",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🔪",
+      "gloss_en": "knife",
+      "packs": [],
+      "note": "In Catalonia 'ganivet' is the usual word for knife. 'Cuchillo' is also understood.",
+      "forms": {
+        "en": {
+          "lemma": "knife"
+        },
+        "fr": {
+          "lemma": "couteau",
+          "gender": "m",
+          "article": "le",
+          "plural": "couteaux"
+        },
+        "ar": {
+          "lemma": "سكين",
+          "vocalized": "سِكِّين",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cuchillo",
+          "gender": "m",
+          "article": "el",
+          "plural": "cuchillos",
+          "ipa": "kuˈtʃiʎo"
+        },
+        "ca": {
+          "lemma": "ganivet",
+          "gender": "m",
+          "article": "el",
+          "plural": "ganivets",
+          "ipa": "ɡəniˈβɛt"
+        },
+        "it": {
+          "lemma": "coltello",
+          "gender": "m",
+          "article": "il",
+          "plural": "coltelli",
+          "ipa": "kolˈtɛllo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "cultellus",
+          "gloss": "little knife",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cuchillo ~ coltello, both from cultellus."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "cuchillo ~ couteau. Same root, French changed a lot."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "cuchillo vs ganivet: different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you pass me the knife, please?",
+            "fr": "Tu peux me passer le couteau, s'il te plaît ?",
+            "ar": "هل يمكنك أن تناولني السكين من فضلك؟",
+            "es": "¿Me pasas el [cuchillo], por favor?",
+            "ca": "Em passes el [ganivet], si us plau?",
+            "it": "Mi passi il [coltello], per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Cut the onion with a sharp knife.",
+            "fr": "Coupe l'oignon avec un couteau bien aiguisé.",
+            "ar": "قطّع البصل بسكين حادة.",
+            "es": "Corta la cebolla con un [cuchillo] afilado.",
+            "ca": "Talla la ceba amb un [ganivet] afilat.",
+            "it": "Taglia la cipolla con un [coltello] affilato."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.spoon",
+      "subtheme": "cooking",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥄",
+      "gloss_en": "spoon",
+      "packs": [],
+      "note": "In Spain 'cuchara' is a spoon for soup and stew; a teaspoon is 'cucharilla'. In Catalonia 'cullera'.",
+      "forms": {
+        "en": {
+          "lemma": "spoon"
+        },
+        "fr": {
+          "lemma": "cuillère",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "ملعقة",
+          "vocalized": "مِلْعَقَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "cuchara",
+          "gender": "f",
+          "article": "la",
+          "plural": "cucharas",
+          "ipa": "kuˈtʃaɾa"
+        },
+        "ca": {
+          "lemma": "cullera",
+          "gender": "f",
+          "article": "la",
+          "plural": "cullerades",
+          "ipa": "kuˈʎeɾə"
+        },
+        "it": {
+          "lemma": "cucchiaio",
+          "gender": "m",
+          "article": "il",
+          "plural": "cucchiai",
+          "ipa": "kukˈkjaːjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cuchara ~ cucchiaio, both from Latin cochlear."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "cuchara vs cuillère: different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I have a spoon for the soup?",
+            "fr": "Je peux avoir une cuillère pour la soupe ?",
+            "ar": "هل يمكنني الحصول على ملعقة للحساء؟",
+            "es": "¿Me trae una [cuchara] para la sopa?",
+            "ca": "Em porta una [cullera] per a la sopa?",
+            "it": "Mi porta un [cucchiaio] per la zuppa?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Stir the sauce with a wooden spoon.",
+            "fr": "Remue la sauce avec une cuillère en bois.",
+            "ar": "حرّك الصلصة بملعقة خشبية.",
+            "es": "Remueve la salsa con una [cuchara] de madera.",
+            "ca": "Remena la salsa amb una [cullera] de fusta.",
+            "it": "Mescola la salsa con un [cucchiaio] di legno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.fork",
+      "subtheme": "cooking",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍴",
+      "gloss_en": "fork",
+      "packs": [],
+      "note": "In Catalonia 'forquilla' is the word for fork. Spanish 'tenedor' is used everywhere in Spain.",
+      "forms": {
+        "en": {
+          "lemma": "fork"
+        },
+        "fr": {
+          "lemma": "fourchette",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "شوكة",
+          "vocalized": "شَوْكَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tenedor",
+          "gender": "m",
+          "article": "el",
+          "plural": "tenedores",
+          "ipa": "tenedˈoɾ"
+        },
+        "ca": {
+          "lemma": "forquilla",
+          "gender": "f",
+          "article": "la",
+          "plural": "forquilles",
+          "ipa": "fuɾˈkiʎə"
+        },
+        "it": {
+          "lemma": "forchetta",
+          "gender": "f",
+          "article": "la",
+          "plural": "forchette",
+          "ipa": "forˈketta"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "forchetta ~ fourchette. Same root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "tenedor vs forquilla: different words. Don't use 'tenedor' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you bring me a fork as well?",
+            "fr": "Tu peux m'apporter une fourchette aussi ?",
+            "ar": "هل يمكنك أن تحضر لي شوكة أيضًا؟",
+            "es": "¿Me traes también un [tenedor]?",
+            "ca": "Em portes també una [forquilla]?",
+            "it": "Mi porti anche una [forchetta]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Use a fork to mash the potatoes.",
+            "fr": "Utilise une fourchette pour écraser les pommes de terre.",
+            "ar": "استخدم الشوكة لهرس البطاطس.",
+            "es": "Usa un [tenedor] para aplastar las patatas.",
+            "ca": "Fes servir una [forquilla] per aixafar les patates.",
+            "it": "Usa una [forchetta] per schiacciare le patate."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.plate",
+      "subtheme": "cooking",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍽️",
+      "gloss_en": "plate",
+      "packs": [],
+      "note": "In Spain 'plato' can also mean a dish or course ('primer plato'). In Catalonia 'plat' is plate, dish, or course.",
+      "forms": {
+        "en": {
+          "lemma": "plate"
+        },
+        "fr": {
+          "lemma": "assiette",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "صحن",
+          "vocalized": "صَحْن",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "plato",
+          "gender": "m",
+          "article": "el",
+          "plural": "platos",
+          "ipa": "ˈplato"
+        },
+        "ca": {
+          "lemma": "plat",
+          "gender": "m",
+          "article": "el",
+          "plural": "plats",
+          "ipa": "plat"
+        },
+        "it": {
+          "lemma": "piatto",
+          "gender": "m",
+          "article": "il",
+          "plural": "piatti",
+          "ipa": "ˈpjatto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "plato ~ plat"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "plato ~ piatto, both from Greek platys (flat)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "plato vs assiette: different words. French 'plat' is a dish, not a plate."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you put the plates on the table?",
+            "fr": "Tu peux mettre les assiettes sur la table ?",
+            "ar": "هل يمكنك أن تضع الصحون على الطاولة؟",
+            "es": "¿Pones los [platos] en la mesa?",
+            "ca": "Poses els [plats] a la taula?",
+            "it": "Metti i [piatti] sul tavolo?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Serve the food on a warm plate.",
+            "fr": "Servez le plat dans une assiette chaude.",
+            "ar": "قدّم الطعام على صحن دافئ.",
+            "es": "Sirve la comida en un [plato] caliente.",
+            "ca": "Serveix el menjar en un [plat] calent.",
+            "it": "Servi il cibo su un [piatto] caldo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.recipe",
+      "subtheme": "cooking",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "📖",
+      "gloss_en": "recipe",
+      "packs": [],
+      "forms": {
+        "en": {
+          "lemma": "recipe"
+        },
+        "fr": {
+          "lemma": "recette",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "وصفة",
+          "vocalized": "وَصْفَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "receta",
+          "gender": "f",
+          "article": "la",
+          "plural": "recetas",
+          "ipa": "reˈθeta"
+        },
+        "ca": {
+          "lemma": "recepta",
+          "gender": "f",
+          "article": "la",
+          "plural": "receptes",
+          "ipa": "rəˈsɛpta"
+        },
+        "it": {
+          "lemma": "ricetta",
+          "gender": "f",
+          "article": "la",
+          "plural": "ricette",
+          "ipa": "riˈtʃetta"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "recipe",
+          "gloss": "take (imperative of recipere)",
+          "note": "The Latin imperative 'take!' was used at the start of medical prescriptions and recipes.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "receta ~ ricetta"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "receta ~ recette"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "receta ~ recepta"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you send me the recipe for that cake?",
+            "fr": "Tu peux m'envoyer la recette de ce gâteau ?",
+            "ar": "هل يمكنك أن ترسل لي وصفة تلك الكعكة؟",
+            "es": "¿Me pasas la [receta] de ese pastel?",
+            "ca": "Em passes la [recepta] d'aquell pastís?",
+            "it": "Mi mandi la [ricetta] di quella torta?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This recipe serves four people.",
+            "fr": "Cette recette est pour quatre personnes.",
+            "ar": "هذه الوصفة تكفي أربعة أشخاص.",
+            "es": "Esta [receta] es para cuatro personas.",
+            "ca": "Aquesta [recepta] és per a quatre persones.",
+            "it": "Questa [ricetta] è per quattro persone."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.chop",
+      "subtheme": "cooking",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔪",
+      "gloss_en": "to chop / to cut up",
+      "packs": [],
+      "note": "'Cortar' is to cut; 'picar' is to chop finely (picar cebolla). In Catalan 'tallar' is to cut and 'picar' is to chop.",
+      "forms": {
+        "en": {
+          "lemma": "to chop"
+        },
+        "fr": {
+          "lemma": "couper"
+        },
+        "ar": {
+          "lemma": "يقطع",
+          "vocalized": "يُقَطِّعُ"
+        },
+        "es": {
+          "lemma": "cortar",
+          "ipa": "korˈtaɾ"
+        },
+        "ca": {
+          "lemma": "tallar",
+          "ipa": "təˈʎa"
+        },
+        "it": {
+          "lemma": "tagliare",
+          "ipa": "taʎˈʎaːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "cortar vs tallar: different Latin roots. Don't say 'cortar' in Catalan."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "tallar ~ tagliare, both from Latin taliare."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "cortar vs couper: different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Chop the garlic and the onion finely.",
+            "fr": "Coupe finement l'ail et l'oignon.",
+            "ar": "قطّع الثوم والبصل ناعماً.",
+            "es": "[Pica] el ajo y la cebolla muy finos.",
+            "ca": "[Talla] l'all i la ceba ben fins.",
+            "it": "[Trita] finemente l'aglio e la cipolla."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Chop the tomatoes into small cubes.",
+            "fr": "Coupe les tomates en petits dés.",
+            "ar": "قطّع الطماطم إلى مكعبات صغيرة.",
+            "es": "[Corta] los tomates en cubitos pequeños.",
+            "ca": "[Talla] els tomàquets a dauets petits.",
+            "it": "[Taglia] i pomodori a cubetti piccoli."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.stir",
+      "subtheme": "cooking",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🥄",
+      "gloss_en": "to stir",
+      "packs": [],
+      "forms": {
+        "en": {
+          "lemma": "to stir"
+        },
+        "fr": {
+          "lemma": "remuer"
+        },
+        "ar": {
+          "lemma": "يقلب",
+          "vocalized": "يُقَلِّبُ"
+        },
+        "es": {
+          "lemma": "remover",
+          "ipa": "reˈmoβeɾ"
+        },
+        "ca": {
+          "lemma": "remenar",
+          "ipa": "rəməˈna"
+        },
+        "it": {
+          "lemma": "mescolare",
+          "ipa": "meskoˈlaːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "remover vs mescolare: different roots."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "'remover' means to stir here, but it looks like English 'remove'. Use 'remenar' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Stir the rice every few minutes so it doesn't stick.",
+            "fr": "Remue le riz de temps en temps pour qu'il n'attache pas.",
+            "ar": "حرّك الأرز كل بضع دقائق حتى لا يلتصق.",
+            "es": "[Remueve] el arroz cada pocos minutos para que no se pegue.",
+            "ca": "[Remena] l'arròs cada pocs minuts perquè no s'enganxi.",
+            "it": "[Mescola] il riso ogni pochi minuti perché non si attacchi."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Stir the soup while you wait for it to heat.",
+            "fr": "Remue la soupe pendant qu'elle chauffe.",
+            "ar": "حرّك الحساء بينما ينتظر أن يسخن.",
+            "es": "[Remueve] la sopa mientras se calienta.",
+            "ca": "[Remena] la sopa mentre s'escalfa.",
+            "it": "[Mescola] la zuppa mentre si scalda."
+          }
+        }
+      ]
     }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es",
-      "ca",
-      "it",
-      "fr",
-      "en"
-     ],
-     "source_lang": "la",
-     "form": "coquina",
-     "gloss": "kitchen",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "cocinar ~ cuinar, both from Latin coquina."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "cocinar ~ cucinare"
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "cocinar vs cuisiner: Spanish has 'cocer' (to boil) as a separate word for cooking in water. French 'cuire' is different again."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "I'll cook dinner tonight, don't worry.",
-      "fr": "Je cuisine le dîner ce soir, t'inquiète pas.",
-      "ar": "سأطبخ العشاء الليلة، لا تقلق.",
-      "es": "Esta noche yo [cocino], no te preocupes.",
-      "ca": "Aquesta nit jo [cuino], no et preocupis.",
-      "it": "Stasera [cucino] io, non preoccuparti."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Do you like to cook at home?",
-      "fr": "Tu aimes cuisiner à la maison ?",
-      "ar": "هل تحب الطبخ في البيت؟",
-      "es": "¿Te gusta [cocinar] en casa?",
-      "ca": "T'agrada [cuinar] a casa?",
-      "it": "Ti piace [cucinare] a casa?"
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.fry",
-   "subtheme": "cooking",
-   "pos": "verb",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🍳",
-   "gloss_en": "to fry",
-   "packs": [],
-   "note": "Spanish 'freír' is to fry; in Catalan 'fregir' is the same. Don't mix up 'freír' with 'frío' (cold).",
-   "forms": {
-    "en": {
-     "lemma": "to fry"
-    },
-    "fr": {
-     "lemma": "frire"
-    },
-    "ar": {
-     "lemma": "يقلي",
-     "vocalized": "يَقْلِي"
-    },
-    "es": {
-     "lemma": "freír",
-     "ipa": "fɾeˈiɾ"
-    },
-    "ca": {
-     "lemma": "fregir",
-     "ipa": "fɾəˈʒiɾ"
-    },
-    "it": {
-     "lemma": "friggere",
-     "ipa": "ˈfriddʒere"
-    }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es",
-      "ca",
-      "it",
-      "fr",
-      "en"
-     ],
-     "source_lang": "la",
-     "form": "frigere",
-     "gloss": "to fry, roast",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "cognate",
-     "note": "freír ~ frire"
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "partial_cognate",
-     "note": "freír vs fregir: same Latin root, Catalan has the g."
-    },
-    {
-     "a": "es",
-     "b": "en",
-     "type": "false_friend",
-     "note": "Spanish 'frío' means cold, not fry. Keep 'freír' for fry."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Let me fry the onions first.",
-      "fr": "Laisse-moi faire frire les oignons d'abord.",
-      "ar": "دعني أقلي البصل أولاً.",
-      "es": "Primero voy a [freír] la cebolla.",
-      "ca": "Primer vaig a [fregir] la ceba.",
-      "it": "Prima [friggo] la cipolla."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Fry the eggs in a little oil.",
-      "fr": "Fais frire les œufs dans un peu d'huile.",
-      "ar": "اقلِ البيض في القليل من الزيت.",
-      "es": "[Fríe] los huevos en un poco de aceite.",
-      "ca": "[Fregeix] els ous amb una mica d'oli.",
-      "it": "[Friggi] le uova in un po' d'olio."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.boil",
-   "subtheme": "cooking",
-   "pos": "verb",
-   "cefr": "A2",
-   "freq": 4,
-   "emoji": "♨️",
-   "gloss_en": "to boil",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Spanish 'hervir' is to boil; 'cocer' is to cook in water. Catalan 'bullir' is to boil (also to bubble). Don't say 'hervir' in Catalan.",
-   "forms": {
-    "en": {
-     "lemma": "to boil"
-    },
-    "fr": {
-     "lemma": "bouillir"
-    },
-    "ar": {
-     "lemma": "يغلي",
-     "vocalized": "يَغْلِي"
-    },
-    "es": {
-     "lemma": "hervir",
-     "ipa": "eɾˈβiɾ"
-    },
-    "ca": {
-     "lemma": "bullir",
-     "ipa": "buˈʎiɾ"
-    },
-    "it": {
-     "lemma": "bollire",
-     "ipa": "bolˈliːre"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "hervir vs bullir: different Latin roots. Use 'bullir' in Catalonia."
-    },
-    {
-     "a": "ca",
-     "b": "it",
-     "type": "cognate",
-     "note": "bullir ~ bollire"
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "cognate",
-     "note": "hervir ~ bouillir"
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Once the water boils, add the pasta.",
-      "fr": "Quand l'eau bout, ajoute les pâtes.",
-      "ar": "عندما يغلي الماء، أضف المعكرونة.",
-      "es": "Cuando el agua empiece a [hervir], echa la pasta.",
-      "ca": "Quan l'aigua comenci a [bullir], posa la pasta.",
-      "it": "Quando l'acqua inizia a [bollire], butta la pasta."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Let the stock boil gently for twenty minutes.",
-      "fr": "Laisse le bouillon frémir doucement pendant vingt minutes.",
-      "ar": "اترك المرق يغلي على نار هادئة عشرين دقيقة.",
-      "es": "Deja [hervir] el caldo a fuego lento veinte minutos.",
-      "ca": "Deixa [bullir] el brou a foc lent vint minuts.",
-      "it": "Fai [bollire] il brodo a fuoco lento per venti minuti."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.bake",
-   "subtheme": "cooking",
-   "pos": "verb",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🥧",
-   "gloss_en": "to bake (in the oven)",
-   "packs": [],
-   "note": "'Hornear' is to bake in Spain, from 'horno' (oven). Catalan 'coure al forn' is a phrase: to cook in the oven.",
-   "forms": {
-    "en": {
-     "lemma": "to bake"
-    },
-    "fr": {
-     "lemma": "cuire au four"
-    },
-    "ar": {
-     "lemma": "يخبز",
-     "vocalized": "يَخْبِزُ"
-    },
-    "es": {
-     "lemma": "hornear",
-     "ipa": "oɾneˈaɾ"
-    },
-    "ca": {
-     "lemma": "coure al forn",
-     "ipa": "ˈkɔwɾə al ˈfɔɾn"
-    },
-    "it": {
-     "lemma": "infornare",
-     "ipa": "inforˈnaːre"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "hornear ~ infornare: both from the word for oven."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "hornear vs cuire au four: Spanish has one verb, French uses a phrase."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "I'll bake the potatoes for forty minutes.",
-      "fr": "Je vais cuire les pommes de terre au four pendant quarante minutes.",
-      "ar": "سأخبز البطاطس في الفرن لمدة أربعين دقيقة.",
-      "es": "Voy a [hornear] las patatas cuarenta minutos.",
-      "ca": "Vaig a [coure al forn] les patates quaranta minuts.",
-      "it": "Vado a [infornare] le patate per quaranta minuti."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "My grandmother always bakes bread on Sundays.",
-      "fr": "Ma grand-mère fait toujours cuire du pain le dimanche.",
-      "ar": "جدتي تخبز الخبز دائماً يوم الأحد.",
-      "es": "Mi abuela siempre [hornea] pan los domingos.",
-      "ca": "La meva àvia sempre [cou al forn] pa els diumenges.",
-      "it": "Mia nonna [inforna] sempre il pane la domenica."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.oven",
-   "subtheme": "cooking",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "♨️",
-   "gloss_en": "oven",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Ask 'el horno está encendido?' to check if it's on. In Catalan 'forn' also means bakery.",
-   "forms": {
-    "en": {
-     "lemma": "oven"
-    },
-    "fr": {
-     "lemma": "four",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "فرن",
-     "vocalized": "فُرْن",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "horno",
-     "gender": "m",
-     "article": "el",
-     "plural": "hornos",
-     "ipa": "ˈoɾno"
-    },
-    "ca": {
-     "lemma": "forn",
-     "gender": "m",
-     "article": "el",
-     "plural": "forns",
-     "ipa": "fɔɾn"
-    },
-    "it": {
-     "lemma": "forno",
-     "gender": "m",
-     "article": "il",
-     "plural": "forni",
-     "ipa": "ˈfɔrno"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "horno ~ forno, both from Latin furnus."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "partial_cognate",
-     "note": "horno ~ forn: same Latin root, Catalan dropped the h and the vowel."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "horno vs four: different word in French. Watch for it on a French kitchen."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Is the oven still hot from the cake?",
-      "fr": "Le four est encore chaud du gâteau ?",
-      "ar": "هل الفرن ما زال ساخناً من الكعكة؟",
-      "es": "¿El [horno] sigue caliente del pastel?",
-      "ca": "El [forn] encara està calent del pastís?",
-      "it": "Il [forno] è ancora caldo della torta?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Preheat the oven to 180 degrees.",
-      "fr": "Préchauffez le four à 180 degrés.",
-      "ar": "سخّن الفرن مسبقاً إلى 180 درجة.",
-      "es": "Precalienta el [horno] a 180 grados.",
-      "ca": "Escalfa el [forn] a 180 graus.",
-      "it": "Preriscalda il [forno] a 180 gradi."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.frying_pan",
-   "subtheme": "cooking",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 4,
-   "emoji": "🍳",
-   "gloss_en": "frying pan",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Spain 'sartén' is a frying pan, 'cazuela' is a casserole. In Catalonia 'paella' is the flat frying pan, not the rice dish.",
-   "forms": {
-    "en": {
-     "lemma": "frying pan"
-    },
-    "fr": {
-     "lemma": "poêle",
-     "gender": "f",
-     "article": "la"
-    },
-    "ar": {
-     "lemma": "مقلاة",
-     "vocalized": "مِقْلَاة",
-     "gender": "f"
-    },
-    "es": {
-     "lemma": "sartén",
-     "gender": "f",
-     "article": "la",
-     "plural": "sartenes",
-     "ipa": "sarˈten"
-    },
-    "ca": {
-     "lemma": "paella",
-     "gender": "f",
-     "article": "la",
-     "plural": "paelles",
-     "ipa": "pəˈeʎə"
-    },
-    "it": {
-     "lemma": "padella",
-     "gender": "f",
-     "article": "la",
-     "plural": "padelle",
-     "ipa": "paˈdɛlla"
-    }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es"
-     ],
-     "source_lang": "la",
-     "form": "sartago",
-     "gloss": "frying pan",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "false_friend",
-     "note": "Catalan 'paella' is the pan. Spanish 'paella' is the rice dish. Don't mix them up in Barcelona."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "sartén vs padella: different roots."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "sartén vs poêle: different roots."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Put a drop of oil in the frying pan.",
-      "fr": "Mets un peu d'huile dans la poêle.",
-      "ar": "ضع قطرة من الزيت في المقلاة.",
-      "es": "Pon un chorro de aceite en la [sartén].",
-      "ca": "Posa una mica d'oli a la [paella].",
-      "it": "Metti un filo d'olio nella [padella]."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Heat the frying pan over medium heat for two minutes.",
-      "fr": "Chauffez la poêle à feu moyen pendant deux minutes.",
-      "ar": "سخّن المقلاة على نار متوسطة لمدة دقيقتين.",
-      "es": "Calienta la [sartén] a fuego medio dos minutos.",
-      "ca": "Escalfa la [paella] a foc mitjà dos minuts.",
-      "it": "Scalda la [padella] a fuoco medio per due minuti."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.pot",
-   "subtheme": "cooking",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🍲",
-   "gloss_en": "pot / saucepan",
-   "packs": [],
-   "note": "In Spain 'olla' is a pot, and 'olla a presión' is a pressure cooker. 'Cazuela' is a shallow dish.",
-   "forms": {
-    "en": {
-     "lemma": "pot"
-    },
-    "fr": {
-     "lemma": "casserole",
-     "gender": "f",
-     "article": "la"
-    },
-    "ar": {
-     "lemma": "قدر",
-     "vocalized": "قِدْر",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "olla",
-     "gender": "f",
-     "article": "la",
-     "plural": "ollas",
-     "ipa": "ˈoʎa"
-    },
-    "ca": {
-     "lemma": "olla",
-     "gender": "f",
-     "article": "l'",
-     "plural": "olles",
-     "ipa": "ˈɔʎə"
-    },
-    "it": {
-     "lemma": "pentola",
-     "gender": "f",
-     "article": "la",
-     "plural": "pentole",
-     "ipa": "ˈpentola"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "olla ~ olla. Same word."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "olla vs pentola: different roots."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "olla vs casserole: different words. A French 'casserole' is a saucepan."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Put the water in the big pot.",
-      "fr": "Mets l'eau dans la grande casserole.",
-      "ar": "ضع الماء في القدر الكبير.",
-      "es": "Pon el agua en la [olla] grande.",
-      "ca": "Posa l'aigua a l'[olla] gran.",
-      "it": "Metti l'acqua nella [pentola] grande."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The soup is cooking in the pot.",
-      "fr": "La soupe cuit dans la casserole.",
-      "ar": "الحساء يطبخ في القدر.",
-      "es": "La sopa se cocina en la [olla].",
-      "ca": "La sopa es cuina a l'[olla].",
-      "it": "La zuppa cuoce nella [pentola]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.knife",
-   "subtheme": "cooking",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🔪",
-   "gloss_en": "knife",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Catalonia 'ganivet' is the usual word for knife. 'Cuchillo' is also understood.",
-   "forms": {
-    "en": {
-     "lemma": "knife"
-    },
-    "fr": {
-     "lemma": "couteau",
-     "gender": "m",
-     "article": "le",
-     "plural": "couteaux"
-    },
-    "ar": {
-     "lemma": "سكين",
-     "vocalized": "سِكِّين",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "cuchillo",
-     "gender": "m",
-     "article": "el",
-     "plural": "cuchillos",
-     "ipa": "kuˈtʃiʎo"
-    },
-    "ca": {
-     "lemma": "ganivet",
-     "gender": "m",
-     "article": "el",
-     "plural": "ganivets",
-     "ipa": "ɡəniˈβɛt"
-    },
-    "it": {
-     "lemma": "coltello",
-     "gender": "m",
-     "article": "il",
-     "plural": "coltelli",
-     "ipa": "kolˈtɛllo"
-    }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es",
-      "it",
-      "fr"
-     ],
-     "source_lang": "la",
-     "form": "cultellus",
-     "gloss": "little knife",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "cuchillo ~ coltello, both from cultellus."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "partial_cognate",
-     "note": "cuchillo ~ couteau. Same root, French changed a lot."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "cuchillo vs ganivet: different roots."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Can you pass me the knife, please?",
-      "fr": "Tu peux me passer le couteau, s'il te plaît ?",
-      "ar": "هل يمكنك أن تناولني السكين من فضلك؟",
-      "es": "¿Me pasas el [cuchillo], por favor?",
-      "ca": "Em passes el [ganivet], si us plau?",
-      "it": "Mi passi il [coltello], per favore?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Cut the onion with a sharp knife.",
-      "fr": "Coupe l'oignon avec un couteau bien aiguisé.",
-      "ar": "قطّع البصل بسكين حادة.",
-      "es": "Corta la cebolla con un [cuchillo] afilado.",
-      "ca": "Talla la ceba amb un [ganivet] afilat.",
-      "it": "Taglia la cipolla con un [coltello] affilato."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.spoon",
-   "subtheme": "cooking",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🥄",
-   "gloss_en": "spoon",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Spain 'cuchara' is a spoon for soup and stew; a teaspoon is 'cucharilla'. In Catalonia 'cullera'.",
-   "forms": {
-    "en": {
-     "lemma": "spoon"
-    },
-    "fr": {
-     "lemma": "cuillère",
-     "gender": "f",
-     "article": "la"
-    },
-    "ar": {
-     "lemma": "ملعقة",
-     "vocalized": "مِلْعَقَة",
-     "gender": "f"
-    },
-    "es": {
-     "lemma": "cuchara",
-     "gender": "f",
-     "article": "la",
-     "plural": "cucharas",
-     "ipa": "kuˈtʃaɾa"
-    },
-    "ca": {
-     "lemma": "cullera",
-     "gender": "f",
-     "article": "la",
-     "plural": "cullerades",
-     "ipa": "kuˈʎeɾə"
-    },
-    "it": {
-     "lemma": "cucchiaio",
-     "gender": "m",
-     "article": "il",
-     "plural": "cucchiai",
-     "ipa": "kukˈkjaːjo"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "cuchara ~ cucchiaio, both from Latin cochlear."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "cuchara vs cuillère: different roots."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Can I have a spoon for the soup?",
-      "fr": "Je peux avoir une cuillère pour la soupe ?",
-      "ar": "هل يمكنني الحصول على ملعقة للحساء؟",
-      "es": "¿Me trae una [cuchara] para la sopa?",
-      "ca": "Em porta una [cullera] per a la sopa?",
-      "it": "Mi porta un [cucchiaio] per la zuppa?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Stir the sauce with a wooden spoon.",
-      "fr": "Remue la sauce avec une cuillère en bois.",
-      "ar": "حرّك الصلصة بملعقة خشبية.",
-      "es": "Remueve la salsa con una [cuchara] de madera.",
-      "ca": "Remena la salsa amb una [cullera] de fusta.",
-      "it": "Mescola la salsa con un [cucchiaio] di legno."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.fork",
-   "subtheme": "cooking",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🍴",
-   "gloss_en": "fork",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Catalonia 'forquilla' is the word for fork. Spanish 'tenedor' is used everywhere in Spain.",
-   "forms": {
-    "en": {
-     "lemma": "fork"
-    },
-    "fr": {
-     "lemma": "fourchette",
-     "gender": "f",
-     "article": "la"
-    },
-    "ar": {
-     "lemma": "شوكة",
-     "vocalized": "شَوْكَة",
-     "gender": "f"
-    },
-    "es": {
-     "lemma": "tenedor",
-     "gender": "m",
-     "article": "el",
-     "plural": "tenedores",
-     "ipa": "tenedˈoɾ"
-    },
-    "ca": {
-     "lemma": "forquilla",
-     "gender": "f",
-     "article": "la",
-     "plural": "forquilles",
-     "ipa": "fuɾˈkiʎə"
-    },
-    "it": {
-     "lemma": "forchetta",
-     "gender": "f",
-     "article": "la",
-     "plural": "forchette",
-     "ipa": "forˈketta"
-    }
-   },
-   "links": [
-    {
-     "a": "it",
-     "b": "fr",
-     "type": "cognate",
-     "note": "forchetta ~ fourchette. Same root."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "tenedor vs forquilla: different words. Don't use 'tenedor' in Catalan."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Can you bring me a fork as well?",
-      "fr": "Tu peux m'apporter une fourchette aussi ?",
-      "ar": "هل يمكنك أن تحضر لي شوكة أيضًا؟",
-      "es": "¿Me traes también un [tenedor]?",
-      "ca": "Em portes també una [forquilla]?",
-      "it": "Mi porti anche una [forchetta]?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Use a fork to mash the potatoes.",
-      "fr": "Utilise une fourchette pour écraser les pommes de terre.",
-      "ar": "استخدم الشوكة لهرس البطاطس.",
-      "es": "Usa un [tenedor] para aplastar las patatas.",
-      "ca": "Fes servir una [forquilla] per aixafar les patates.",
-      "it": "Usa una [forchetta] per schiacciare le patate."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.plate",
-   "subtheme": "cooking",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🍽️",
-   "gloss_en": "plate",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Spain 'plato' can also mean a dish or course ('primer plato'). In Catalonia 'plat' is plate, dish, or course.",
-   "forms": {
-    "en": {
-     "lemma": "plate"
-    },
-    "fr": {
-     "lemma": "assiette",
-     "gender": "f",
-     "article": "l'"
-    },
-    "ar": {
-     "lemma": "صحن",
-     "vocalized": "صَحْن",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "plato",
-     "gender": "m",
-     "article": "el",
-     "plural": "platos",
-     "ipa": "ˈplato"
-    },
-    "ca": {
-     "lemma": "plat",
-     "gender": "m",
-     "article": "el",
-     "plural": "plats",
-     "ipa": "plat"
-    },
-    "it": {
-     "lemma": "piatto",
-     "gender": "m",
-     "article": "il",
-     "plural": "piatti",
-     "ipa": "ˈpjatto"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "plato ~ plat"
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "plato ~ piatto, both from Greek platys (flat)."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "plato vs assiette: different words. French 'plat' is a dish, not a plate."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Can you put the plates on the table?",
-      "fr": "Tu peux mettre les assiettes sur la table ?",
-      "ar": "هل يمكنك أن تضع الصحون على الطاولة؟",
-      "es": "¿Pones los [platos] en la mesa?",
-      "ca": "Poses els [plats] a la taula?",
-      "it": "Metti i [piatti] sul tavolo?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Serve the food on a warm plate.",
-      "fr": "Servez le plat dans une assiette chaude.",
-      "ar": "قدّم الطعام على صحن دافئ.",
-      "es": "Sirve la comida en un [plato] caliente.",
-      "ca": "Serveix el menjar en un [plat] calent.",
-      "it": "Servi il cibo su un [piatto] caldo."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.recipe",
-   "subtheme": "cooking",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "📖",
-   "gloss_en": "recipe",
-   "packs": [],
-   "forms": {
-    "en": {
-     "lemma": "recipe"
-    },
-    "fr": {
-     "lemma": "recette",
-     "gender": "f",
-     "article": "la"
-    },
-    "ar": {
-     "lemma": "وصفة",
-     "vocalized": "وَصْفَة",
-     "gender": "f"
-    },
-    "es": {
-     "lemma": "receta",
-     "gender": "f",
-     "article": "la",
-     "plural": "recetas",
-     "ipa": "reˈθeta"
-    },
-    "ca": {
-     "lemma": "recepta",
-     "gender": "f",
-     "article": "la",
-     "plural": "receptes",
-     "ipa": "rəˈsɛpta"
-    },
-    "it": {
-     "lemma": "ricetta",
-     "gender": "f",
-     "article": "la",
-     "plural": "ricette",
-     "ipa": "riˈtʃetta"
-    }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es",
-      "ca",
-      "it",
-      "fr",
-      "en"
-     ],
-     "source_lang": "la",
-     "form": "recipe",
-     "gloss": "take (imperative of recipere)",
-     "note": "The Latin imperative 'take!' was used at the start of medical prescriptions and recipes.",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "receta ~ ricetta"
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "cognate",
-     "note": "receta ~ recette"
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "receta ~ recepta"
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Can you send me the recipe for that cake?",
-      "fr": "Tu peux m'envoyer la recette de ce gâteau ?",
-      "ar": "هل يمكنك أن ترسل لي وصفة تلك الكعكة؟",
-      "es": "¿Me pasas la [receta] de ese pastel?",
-      "ca": "Em passes la [recepta] d'aquell pastís?",
-      "it": "Mi mandi la [ricetta] di quella torta?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "This recipe serves four people.",
-      "fr": "Cette recette est pour quatre personnes.",
-      "ar": "هذه الوصفة تكفي أربعة أشخاص.",
-      "es": "Esta [receta] es para cuatro personas.",
-      "ca": "Aquesta [recepta] és per a quatre persones.",
-      "it": "Questa [ricetta] è per quattro persone."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.chop",
-   "subtheme": "cooking",
-   "pos": "verb",
-   "cefr": "A2",
-   "freq": 4,
-   "emoji": "🔪",
-   "gloss_en": "to chop / to cut up",
-   "packs": [],
-   "note": "'Cortar' is to cut; 'picar' is to chop finely (picar cebolla). In Catalan 'tallar' is to cut and 'picar' is to chop.",
-   "forms": {
-    "en": {
-     "lemma": "to chop"
-    },
-    "fr": {
-     "lemma": "couper"
-    },
-    "ar": {
-     "lemma": "يقطع",
-     "vocalized": "يُقَطِّعُ"
-    },
-    "es": {
-     "lemma": "cortar",
-     "ipa": "korˈtaɾ"
-    },
-    "ca": {
-     "lemma": "tallar",
-     "ipa": "təˈʎa"
-    },
-    "it": {
-     "lemma": "tagliare",
-     "ipa": "taʎˈʎaːre"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "cortar vs tallar: different Latin roots. Don't say 'cortar' in Catalan."
-    },
-    {
-     "a": "ca",
-     "b": "it",
-     "type": "cognate",
-     "note": "tallar ~ tagliare, both from Latin taliare."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "cortar vs couper: different roots."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Chop the garlic and the onion finely.",
-      "fr": "Coupe finement l'ail et l'oignon.",
-      "ar": "قطّع الثوم والبصل ناعماً.",
-      "es": "[Pica] el ajo y la cebolla muy finos.",
-      "ca": "[Talla] l'all i la ceba ben fins.",
-      "it": "[Trita] finemente l'aglio e la cipolla."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Chop the tomatoes into small cubes.",
-      "fr": "Coupe les tomates en petits dés.",
-      "ar": "قطّع الطماطم إلى مكعبات صغيرة.",
-      "es": "[Corta] los tomates en cubitos pequeños.",
-      "ca": "[Talla] els tomàquets a dauets petits.",
-      "it": "[Taglia] i pomodori a cubetti piccoli."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.stir",
-   "subtheme": "cooking",
-   "pos": "verb",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🥄",
-   "gloss_en": "to stir",
-   "packs": [],
-   "forms": {
-    "en": {
-     "lemma": "to stir"
-    },
-    "fr": {
-     "lemma": "remuer"
-    },
-    "ar": {
-     "lemma": "يقلب",
-     "vocalized": "يُقَلِّبُ"
-    },
-    "es": {
-     "lemma": "remover",
-     "ipa": "reˈmoβeɾ"
-    },
-    "ca": {
-     "lemma": "remenar",
-     "ipa": "rəməˈna"
-    },
-    "it": {
-     "lemma": "mescolare",
-     "ipa": "meskoˈlaːre"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "remover vs mescolare: different roots."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "'remover' means to stir here, but it looks like English 'remove'. Use 'remenar' in Catalan."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Stir the rice every few minutes so it doesn't stick.",
-      "fr": "Remue le riz de temps en temps pour qu'il n'attache pas.",
-      "ar": "حرّك الأرز كل بضع دقائق حتى لا يلتصق.",
-      "es": "[Remueve] el arroz cada pocos minutos para que no se pegue.",
-      "ca": "[Remena] l'arròs cada pocs minuts perquè no s'enganxi.",
-      "it": "[Mescola] il riso ogni pochi minuti perché non si attacchi."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "Stir the soup while you wait for it to heat.",
-      "fr": "Remue la soupe pendant qu'elle chauffe.",
-      "ar": "حرّك الحساء بينما ينتظر أن يسخن.",
-      "es": "[Remueve] la sopa mientras se calienta.",
-      "ca": "[Remena] la sopa mentre s'escalfa.",
-      "it": "[Mescola] la zuppa mentre si scalda."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

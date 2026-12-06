@@ -1,0 +1,935 @@
+{
+  "schema_version": 1,
+  "theme": "eating_out",
+  "concepts": [
+    {
+      "id": "eating_out.bill",
+      "subtheme": "paying",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧾",
+      "gloss_en": "bill (the check, restaurant bill)",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "In Spain you ask for 'la cuenta', in Barcelona 'el compte' and in Italy 'il conto'. In Italy the bill often only comes when you ask for it, so don't wait.",
+      "forms": {
+        "en": {
+          "lemma": "bill"
+        },
+        "fr": {
+          "lemma": "addition",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "حساب",
+          "vocalized": "حِسَاب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cuenta",
+          "gender": "f",
+          "article": "la",
+          "plural": "cuentas",
+          "alt": [
+            "factura"
+          ],
+          "ipa": "ˈkwenta"
+        },
+        "ca": {
+          "lemma": "compte",
+          "gender": "m",
+          "article": "el",
+          "plural": "comptes",
+          "ipa": "ˈkompte"
+        },
+        "it": {
+          "lemma": "conto",
+          "gender": "m",
+          "article": "il",
+          "plural": "conti",
+          "ipa": "ˈkonto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "Spanish 'cuenta' is feminine; Catalan 'compte' is masculine and has the root of 'compte' (count)."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "Italian 'conto' means bill, and also account in the bank sense. Spanish 'cuento' is a story, not a bill."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could we have the bill, please?",
+            "fr": "Pourrions-nous avoir l'addition, s'il vous plaît ?",
+            "ar": "هل يمكننا الحصول على الحساب من فضلك؟",
+            "es": "¿Nos trae la [cuenta], por favor?",
+            "ca": "Ens porta el [compte], si us plau?",
+            "it": "Ci porta il [conto], per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I think the bill is wrong, could you check it again?",
+            "fr": "Je crois que l'addition est fausse, pouvez-vous la vérifier ?",
+            "ar": "أعتقد أن الحساب خاطئ، هل يمكنك مراجعته؟",
+            "es": "Creo que la [cuenta] está mal, ¿puede revisarla?",
+            "ca": "Crec que el [compte] està malament, pot revisar-lo?",
+            "it": "Penso che il [conto] sia sbagliato, può ricontrollarlo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.bill_please",
+      "subtheme": "paying",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙏",
+      "gloss_en": "the bill, please",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "Say this when you're ready to leave. Waiters often won't bring it unless asked, in Spain, Catalonia and Italy alike.",
+      "forms": {
+        "en": {
+          "lemma": "The bill, please"
+        },
+        "fr": {
+          "lemma": "L'addition, s'il vous plaît"
+        },
+        "ar": {
+          "lemma": "الحساب من فضلك",
+          "vocalized": "الحِسَابَ مِنْ فَضْلِكَ"
+        },
+        "es": {
+          "lemma": "La cuenta, por favor",
+          "ipa": "la ˈkwenta poɾ faˈβoɾ"
+        },
+        "ca": {
+          "lemma": "El compte, si us plau",
+          "ipa": "əl ˈkompte si us ˈplaw"
+        },
+        "it": {
+          "lemma": "Il conto, per favore",
+          "ipa": "il ˈkonto per faˈvore"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "'La cuenta' and 'l'addition' mean the same thing, but French uses a different word entirely (addition = adding up)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We're finished, the bill please.",
+            "fr": "On a fini, l'addition s'il vous plaît.",
+            "ar": "انتهينا، الحساب من فضلك.",
+            "es": "Ya hemos terminado, [la cuenta], por favor.",
+            "ca": "Ja hem acabat, [el compte], si us plau.",
+            "it": "Abbiamo finito, [il conto], per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hey, could we get the bill when you're free?",
+            "fr": "Dites, on pourrait avoir l'addition quand vous serez libre ?",
+            "ar": "من فضلك، هل يمكننا الحصول على الحساب عندما تكون متفرغًا؟",
+            "es": "Oiga, [la cuenta], cuando pueda, por favor.",
+            "ca": "Perdoni, [el compte], quan pugui, si us plau.",
+            "it": "Scusi, [il conto], quando può, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.tip",
+      "subtheme": "paying",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💶",
+      "gloss_en": "tip (gratuity)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Tipping is optional and small in Spain: round up or leave a euro or two. In Italy it isn't expected; a 'coperto' may already be on the bill.",
+      "forms": {
+        "en": {
+          "lemma": "tip"
+        },
+        "fr": {
+          "lemma": "pourboire",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "إكرامية",
+          "vocalized": "إِكْرَامِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "propina",
+          "gender": "f",
+          "article": "la",
+          "plural": "propinas",
+          "ipa": "pɾoˈpina"
+        },
+        "ca": {
+          "lemma": "propina",
+          "gender": "f",
+          "article": "la",
+          "plural": "propines",
+          "ipa": "pɾuˈpinə"
+        },
+        "it": {
+          "lemma": "mancia",
+          "gender": "f",
+          "article": "la",
+          "plural": "mance",
+          "ipa": "ˈmantʃa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'Propina' is the same word in Spanish and Catalan."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "Italian 'mancia' is the tip. Spanish 'propina' and Italian 'mancia' have different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll leave a small tip, the service was great.",
+            "fr": "Je laisse un petit pourboire, le service était excellent.",
+            "ar": "سأترك إكرامية صغيرة، فالخدمة كانت رائعة.",
+            "es": "Dejo una pequeña [propina], el servicio ha sido estupendo.",
+            "ca": "Deixo una petita [propina], el servei ha estat molt bo.",
+            "it": "Lascio una piccola [mancia], il servizio è stato ottimo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do we leave a tip here, or is it included?",
+            "fr": "On laisse un pourboire ici, ou c'est compris ?",
+            "ar": "هل نترك إكرامية هنا، أم أنها مشمولة؟",
+            "es": "¿Se deja [propina] aquí, o ya está incluida?",
+            "ca": "Es deixa [propina] aquí, o ja està inclosa?",
+            "it": "Si lascia la [mancia] qui, o è già inclusa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.service_included",
+      "subtheme": "paying",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "✅",
+      "gloss_en": "service included",
+      "packs": [],
+      "note": "If the bill says 'servicio incluido' or 'servei inclòs', no tip is needed. Many Italian bills show 'servizio' as a separate charge.",
+      "forms": {
+        "en": {
+          "lemma": "service included"
+        },
+        "fr": {
+          "lemma": "service compris"
+        },
+        "ar": {
+          "lemma": "الخدمة مشمولة",
+          "vocalized": "الخِدْمَة مَشْمُولَة"
+        },
+        "es": {
+          "lemma": "servicio incluido",
+          "ipa": "serˈβiθjo inˈkluiðo"
+        },
+        "ca": {
+          "lemma": "servei inclòs",
+          "ipa": "səɾˈβɛj iŋˈklɔs"
+        },
+        "it": {
+          "lemma": "servizio incluso",
+          "ipa": "serˈvittsjo inˈkluzo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Same structure: 'servicio/service' + included. Spanish 'servicio' and French 'service' share the Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the service included in the price?",
+            "fr": "Le service est-il compris dans le prix ?",
+            "ar": "هل الخدمة مشمولة في السعر؟",
+            "es": "¿El [servicio incluido] está en el precio?",
+            "ca": "El [servei inclòs] està inclòs en el preu?",
+            "it": "Il [servizio incluso] è nel prezzo?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the service included, or should I add a tip?",
+            "fr": "Le service est-il compris, ou je dois ajouter un pourboire ?",
+            "ar": "هل الخدمة مشمولة، أم يجب أن أضيف إكرامية؟",
+            "es": "¿El [servicio incluido] o dejo propina?",
+            "ca": "El [servei inclòs] o deixo propina?",
+            "it": "Il [servizio incluso] o lascio la mancia?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.what_do_i_owe",
+      "subtheme": "paying",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💬",
+      "gloss_en": "how much do I owe you? / what do I owe?",
+      "packs": [],
+      "note": "In Spain 'Cuánto le debo?' (formal) or 'Cuánto te debo?' (informal) are normal. In Barcelona 'Quant et dec?' is common. In Italy 'Quanto le devo?' is the usual question. 'Quant és?' is 'how much is it?'.",
+      "forms": {
+        "en": {
+          "lemma": "How much do I owe you?"
+        },
+        "fr": {
+          "lemma": "Je vous dois combien ?"
+        },
+        "ar": {
+          "lemma": "كم أدين لك؟",
+          "vocalized": "كَمْ أَدِينُ لَكَ؟"
+        },
+        "es": {
+          "lemma": "¿Cuánto le debo?",
+          "alt": [
+            "¿Qué le debo?",
+            "¿Qué te debo?"
+          ],
+          "ipa": "ˈkwanto le ˈdeβo"
+        },
+        "ca": {
+          "lemma": "Quant et dec?",
+          "alt": [
+            "Quant és?"
+          ],
+          "ipa": "kwant ət ˈdɛk"
+        },
+        "it": {
+          "lemma": "Quanto le devo?",
+          "alt": [
+            "Quanto è?"
+          ],
+          "ipa": "ˈkwanto le ˈdevo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same question shape: 'cuánto/quanto' + 'debo/devo'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How much do I owe you for the coffees?",
+            "fr": "Je vous dois combien pour les cafés ?",
+            "ar": "كم أدين لك ثمن القهوتين؟",
+            "es": "[¿Cuánto le debo] por los cafés?",
+            "ca": "[Quant et dec] pels cafès?",
+            "it": "[Quanto le devo] per i caffè?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Thanks for lunch, how much do I owe you?",
+            "fr": "Merci pour le déjeuner, je te dois combien ?",
+            "ar": "شكرًا على الغداء، كم أدين لك؟",
+            "es": "Gracias por la comida, [¿qué te debo]?",
+            "ca": "Gràcies pel dinar, [quant et dec]?",
+            "it": "Grazie per il pranzo, [quanto ti devo]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.card",
+      "subtheme": "paying",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💳",
+      "gloss_en": "card (bank or debit card)",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "Many small bars in Spain and Italy take cards only above a minimum amount, or not at all. Italian 'carta' means paper or card, so for a bank card say 'carta di credito' or 'bancomat'.",
+      "forms": {
+        "en": {
+          "lemma": "card"
+        },
+        "fr": {
+          "lemma": "carte",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "بطاقة",
+          "vocalized": "بِطَاقَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tarjeta",
+          "gender": "f",
+          "article": "la",
+          "plural": "tarjetas",
+          "ipa": "taɾˈxeta"
+        },
+        "ca": {
+          "lemma": "targeta",
+          "gender": "f",
+          "article": "la",
+          "plural": "targetes",
+          "ipa": "təɾˈʒɛtə"
+        },
+        "it": {
+          "lemma": "carta",
+          "gender": "f",
+          "article": "la",
+          "plural": "carte",
+          "alt": [
+            "carta di credito"
+          ],
+          "ipa": "ˈkarta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish 'carta' means menu. Italian 'carta' means card or paper. Don't ask for the 'carta' in Spain expecting a card."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Catalan 'targeta' and French 'carte' are different words for the same thing."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I pay with my card, or is it cash only?",
+            "fr": "Je peux payer par carte, ou c'est seulement en espèces ?",
+            "ar": "هل يمكنني الدفع بالبطاقة، أم أنه نقدًا فقط؟",
+            "es": "¿Puedo pagar con [tarjeta] o solo en efectivo?",
+            "ca": "Puc pagar amb [targeta] o només en efectiu?",
+            "it": "Posso pagare con [carta] o solo in contanti?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Sorry, the card machine isn't working.",
+            "fr": "Désolé, le terminal de carte ne marche pas.",
+            "ar": "آسف، جهاز البطاقات لا يعمل.",
+            "es": "Lo siento, la máquina de la [tarjeta] no funciona.",
+            "ca": "Ho sento, la màquina de la [targeta] no funciona.",
+            "it": "Mi dispiace, il POS della [carta] non funziona."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.cash",
+      "subtheme": "paying",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💵",
+      "gloss_en": "cash",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "Some small bars in Barcelona and Italy prefer cash for small amounts. Ask first, especially for a coffee.",
+      "forms": {
+        "en": {
+          "lemma": "cash"
+        },
+        "fr": {
+          "lemma": "espèces",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "نقد",
+          "vocalized": "نَقْد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "efectivo",
+          "gender": "m",
+          "article": "el",
+          "plural": "efectivos",
+          "ipa": "efekˈtiβo"
+        },
+        "ca": {
+          "lemma": "efectiu",
+          "gender": "m",
+          "article": "l'",
+          "plural": "efectius",
+          "ipa": "əfəkˈtiw"
+        },
+        "it": {
+          "lemma": "contanti",
+          "gender": "m",
+          "article": "i",
+          "plural": "contanti",
+          "ipa": "konˈtanti"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Italian 'contanti' (ready money) and French 'espèces' (coins and notes) describe cash differently."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you accept cash for a coffee?",
+            "fr": "Vous acceptez les espèces pour un café ?",
+            "ar": "هل تقبلون النقد في شراء قهوة؟",
+            "es": "¿Aceptan [efectivo] para un café?",
+            "ca": "Accepteu [efectiu] per un cafè?",
+            "it": "Accettate [contanti] per un caffè?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I only have cash, so I'll pay the bill in cash.",
+            "fr": "Je n'ai que des espèces, donc je paie en espèces.",
+            "ar": "معي نقد فقط، لذلك سأدفع الحساب نقدًا.",
+            "es": "Solo tengo [efectivo], así que pago en efectivo.",
+            "ca": "Només tinc [efectiu], així que pago en efectiu.",
+            "it": "Ho solo [contanti], quindi pago in contanti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.change",
+      "subtheme": "paying",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🪙",
+      "gloss_en": "change (coins back after paying)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Ask for 'el cambio' (es), 'el canvi' (ca), or 'il resto' (it). Small change is often needed in bars, so ask for coins when you can.",
+      "forms": {
+        "en": {
+          "lemma": "change"
+        },
+        "fr": {
+          "lemma": "monnaie",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "باقي",
+          "vocalized": "البَاقِي",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cambio",
+          "gender": "m",
+          "article": "el",
+          "plural": "cambios",
+          "ipa": "kamˈbjo"
+        },
+        "ca": {
+          "lemma": "canvi",
+          "gender": "m",
+          "article": "el",
+          "plural": "canvis",
+          "ipa": "kəmˈbi"
+        },
+        "it": {
+          "lemma": "resto",
+          "gender": "m",
+          "article": "il",
+          "plural": "resti",
+          "ipa": "ˈrɛsto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "Italian 'resto' means change, not rest. Spanish 'resto' means the rest (remainder)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, do you have change for twenty euros?",
+            "fr": "Excusez-moi, vous avez de la monnaie sur vingt euros ?",
+            "ar": "عفوًا، هل عندكم باقي لعشرين يورو؟",
+            "es": "Perdone, ¿tiene [cambio] de veinte euros?",
+            "ca": "Perdoni, té [canvi] de vint euros?",
+            "it": "Scusi, ha il [resto] di venti euro?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Keep the change, thank you very much.",
+            "fr": "Gardez la monnaie, merci beaucoup.",
+            "ar": "احتفظ بالباقي، شكرًا جزيلًا.",
+            "es": "Quédese con el [cambio], muchas gracias.",
+            "ca": "Quedi's amb el [canvi], moltes gràcies.",
+            "it": "Tenga il [resto], grazie mille."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.split_the_bill",
+      "subtheme": "paying",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤝",
+      "gloss_en": "split the bill",
+      "packs": [],
+      "note": "Splitting the bill in Spain is 'a medias' and in Barcelona 'a meitats'. Italians usually pay separately or just take turns.",
+      "forms": {
+        "en": {
+          "lemma": "split the bill"
+        },
+        "fr": {
+          "lemma": "partager l'addition"
+        },
+        "ar": {
+          "lemma": "نقتسم الحساب",
+          "vocalized": "نَقْتَسِمُ الحِسَابَ"
+        },
+        "es": {
+          "lemma": "pagar a medias",
+          "ipa": "paˈɣaɾ a ˈmeðjas"
+        },
+        "ca": {
+          "lemma": "pagar a meitats",
+          "ipa": "pəˈɣa a ˈmɛjtats"
+        },
+        "it": {
+          "lemma": "dividere il conto",
+          "ipa": "diˈvidere il ˈkonto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spain says 'a medias' (halves). Italy says 'dividere il conto' (divide the bill)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we split the bill, or does one of us pay?",
+            "fr": "On partage l'addition, ou l'un de nous paie ?",
+            "ar": "هل نقتسم الحساب، أم يدفع أحدنا؟",
+            "es": "¿Pagamos [a medias], o paga uno de nosotros?",
+            "ca": "Paguem [a meitats], o paga un de nosaltres?",
+            "it": "[Dividiamo il conto], o paga uno di noi?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We'll split the bill, it's easier for us.",
+            "fr": "On partagera l'addition, c'est plus simple pour nous.",
+            "ar": "سنقتسم الحساب، فذلك أسهل لنا.",
+            "es": "[Pagamos a medias], es más fácil para nosotros.",
+            "ca": "[Paguem a meitats], és més fàcil per a nosaltres.",
+            "it": "[Dividiamo il conto], è più facile per noi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.can_i_pay_card",
+      "subtheme": "paying",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💳",
+      "gloss_en": "can I pay by card?",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Ask this before ordering a big meal or paying for coffee. Italian 'Posso pagare con il bancomat?' also works for a debit card.",
+      "forms": {
+        "en": {
+          "lemma": "Can I pay by card?"
+        },
+        "fr": {
+          "lemma": "Puis-je payer par carte ?"
+        },
+        "ar": {
+          "lemma": "هل يمكنني الدفع بالبطاقة؟",
+          "vocalized": "هَلْ يُمْكِنُنِي الدَّفْعُ بِالبِطَاقَة؟"
+        },
+        "es": {
+          "lemma": "¿Puedo pagar con tarjeta?",
+          "ipa": "ˈpweðo paˈɣaɾ kon taɾˈxeta"
+        },
+        "ca": {
+          "lemma": "Puc pagar amb targeta?",
+          "ipa": "ˈpuk pəˈɣa əm təɾˈʒɛtə"
+        },
+        "it": {
+          "lemma": "Posso pagare con la carta?",
+          "alt": [
+            "Posso pagare con il bancomat?"
+          ],
+          "ipa": "ˈpɔsso paˈɡare kon la ˈkarta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Same question, different wording: 'con tarjeta' (es) and 'con la carta' (it)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I pay by card? I don't have any cash.",
+            "fr": "Puis-je payer par carte ? Je n'ai pas de liquide.",
+            "ar": "هل يمكنني الدفع بالبطاقة؟ ليس معي نقد.",
+            "es": "¿[Puedo pagar con tarjeta]? No llevo efectivo.",
+            "ca": "[Puc pagar amb targeta]? No porto efectiu.",
+            "it": "[Posso pagare con la carta]? Non ho contanti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I pay by card? Or is it cash only here?",
+            "fr": "Je peux payer par carte ? Ou c'est seulement en espèces ici ?",
+            "ar": "هل يمكنني الدفع بالبطاقة؟ أم هنا نقدًا فقط؟",
+            "es": "[¿Puedo pagar con tarjeta]? ¿O aquí solo aceptan efectivo?",
+            "ca": "[Puc pagar amb targeta]? O aquí només accepteu efectiu?",
+            "it": "[Posso pagare con la carta]? O qui accettate solo contanti?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.bill_mistake",
+      "subtheme": "paying",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "⚠️",
+      "gloss_en": "there's a mistake in the bill",
+      "packs": [],
+      "note": "Say this calmly. Staff are used to it. Point to the line that's wrong and ask them to check.",
+      "forms": {
+        "en": {
+          "lemma": "There's a mistake in the bill"
+        },
+        "fr": {
+          "lemma": "Il y a une erreur dans l'addition"
+        },
+        "ar": {
+          "lemma": "هناك خطأ في الحساب",
+          "vocalized": "هُنَاكَ خَطَأٌ فِي الحِسَاب"
+        },
+        "es": {
+          "lemma": "Hay un error en la cuenta",
+          "ipa": "ai un eˈroɾ en la ˈkwenta"
+        },
+        "ca": {
+          "lemma": "Hi ha un error al compte",
+          "ipa": "i a un əˈroɾ əl ˈkompte"
+        },
+        "it": {
+          "lemma": "C'è un errore nel conto",
+          "ipa": "tʃɛ un erˈrore nel ˈkonto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Spanish 'error' and French 'erreur' share the root, but the French form is 'erreur' with a 'eu' ending."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, there's a mistake in the bill, we only had two coffees.",
+            "fr": "Excusez-moi, il y a une erreur dans l'addition, on n'a pris que deux cafés.",
+            "ar": "عفوًا، هناك خطأ في الحساب، لقد طلبنا قهوتين فقط.",
+            "es": "Perdone, [hay un error en la cuenta], solo tomamos dos cafés.",
+            "ca": "Perdoni, [hi ha un error al compte], només vam prendre dos cafès.",
+            "it": "Scusi, [c'è un errore nel conto], abbiamo preso solo due caffè."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I think we were charged for the wine twice.",
+            "fr": "Je crois qu'on nous a facturé le vin deux fois.",
+            "ar": "أظن أنهم حاسبونا على النبيذ مرتين.",
+            "es": "Creo que nos han [cobrado] el vino dos veces.",
+            "ca": "Crec que ens han [cobrat] el vi dues vegades.",
+            "it": "Credo che ci abbiano fatto pagare il [vino] due volte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.delicious",
+      "subtheme": "paying",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "😋",
+      "gloss_en": "it was delicious",
+      "packs": [],
+      "note": "A nice way to finish a meal. Say it to the waiter or the cook. In Spain 'Estaba riquísimo' is a common compliment.",
+      "forms": {
+        "en": {
+          "lemma": "It was delicious!"
+        },
+        "fr": {
+          "lemma": "C'était délicieux !"
+        },
+        "ar": {
+          "lemma": "كان لذيذًا!",
+          "vocalized": "كَانَ لَذِيذًا!"
+        },
+        "es": {
+          "lemma": "¡Estaba riquísimo!",
+          "ipa": "esˈtaβa riˈkisimo"
+        },
+        "ca": {
+          "lemma": "Estava boníssim!",
+          "ipa": "əsˈtaβə bɔˈnisim"
+        },
+        "it": {
+          "lemma": "Era buonissimo!",
+          "ipa": "ˈera bwoˈnissimo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Both use the superlative '-ísimo/-issimo'. Spanish 'riquísimo' and Italian 'buonissimo' are both used for food."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "The fish was delicious, thank you very much.",
+            "fr": "Le poisson était délicieux, merci beaucoup.",
+            "ar": "كان السمك لذيذًا، شكرًا جزيلًا.",
+            "es": "¡[Estaba riquísimo] el pescado, muchas gracias!",
+            "ca": "[Estava boníssim] el peix, moltes gràcies!",
+            "it": "[Era buonissimo] il pesce, grazie mille!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Everything was delicious, we'll definitely come back.",
+            "fr": "Tout était délicieux, on reviendra sûrement.",
+            "ar": "كل شيء كان لذيذًا، وسنعود بالتأكيد.",
+            "es": "Todo [estaba riquísimo], seguro que volvemos.",
+            "ca": "Tot [estava boníssim], segur que tornarem.",
+            "it": "Tutto [era buonissimo], torneremo sicuramente."
+          }
+        }
+      ]
+    }
+  ]
+}

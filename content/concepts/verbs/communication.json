@@ -10,38 +10,94 @@
       "freq": 5,
       "emoji": "🗣️",
       "gloss_en": "to speak, to talk (a language)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'hablar' takes the language without an article: 'hablo español', 'hablo un poco de catalán'. Catalan 'parlar' does the same ('parlo català'); informally Barcelonins say 'xerrar' for chatting. Italian 'parlare' ('parlo italiano'). Learn 'Hablo un poco de...' and 'Parlo una mica de...' as your first sentence about yourself.",
       "forms": {
-        "en": {"lemma": "to speak"},
-        "fr": {"lemma": "parler"},
-        "ar": {"lemma": "تكلّم", "vocalized": "تَكَلَّمَ"},
-        "es": {"lemma": "hablar", "ipa": "aˈblaɾ", "alt": ["hablo", "habla"]},
-        "ca": {"lemma": "parlar", "ipa": "pəɾˈla", "alt": ["parlo", "parla", "xerrar"]},
-        "it": {"lemma": "parlare", "ipa": "parˈlaːre", "alt": ["parlo", "parla"]}
+        "en": {
+          "lemma": "to speak"
+        },
+        "fr": {
+          "lemma": "parler"
+        },
+        "ar": {
+          "lemma": "تكلّم",
+          "vocalized": "تَكَلَّمَ"
+        },
+        "es": {
+          "lemma": "hablar",
+          "ipa": "aˈblaɾ",
+          "alt": [
+            "hablo",
+            "habla"
+          ]
+        },
+        "ca": {
+          "lemma": "parlar",
+          "ipa": "pəɾˈla",
+          "alt": [
+            "parlo",
+            "parla",
+            "xerrar"
+          ]
+        },
+        "it": {
+          "lemma": "parlare",
+          "ipa": "parˈlaːre",
+          "alt": [
+            "parlo",
+            "parla"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es"], "source_lang": "la", "form": "fabulari", "gloss": "to talk, to tell stories", "note": "Spanish hablar comes from Latin fabulari, 'to tell stories'. Catalan and Italian parlare come from a different root (parabola / parler).", "confidence": "high"}
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "la",
+          "form": "fabulari",
+          "gloss": "to talk, to tell stories",
+          "note": "Spanish hablar comes from Latin fabulari, 'to tell stories'. Catalan and Italian parlare come from a different root (parabola / parler).",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish hablar (from fabulari) vs French parler (from parabola). Your French 'parler' is a bridge to the Catalan and Italian verb, not Spanish."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan uses 'parlar' where Spanish has 'hablar'. Don't say 'hablo catalán' in Barcelona; say 'parlo català'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish hablar (from fabulari) vs French parler (from parabola). Your French 'parler' is a bridge to the Catalan and Italian verb, not Spanish."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan uses 'parlar' where Spanish has 'hablar'. Don't say 'hablo catalán' in Barcelona; say 'parlo català'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I speak a little Catalan, but I'm still learning.",
-          "fr": "Je parle un peu catalan, mais j'apprends encore.",
-          "ar": "أتكلم الكتالانية قليلًا، لكنني ما زلت أتعلم.",
-          "es": "[Hablo] un poco de catalán, pero todavía estoy aprendiendo.",
-          "ca": "[Parlo] una mica de català, però encara estic aprenent.",
-          "it": "[Parlo] un po' di catalano, ma sto ancora imparando."}},
-        {"register": "informal", "text": {
-          "en": "Do you speak English? I only speak Spanish at the shop.",
-          "fr": "Tu parles anglais ? Je ne parle qu'espagnol au magasin.",
-          "ar": "هل تتكلم الإنجليزية؟ أنا أتكلم الإسبانية فقط في المحل.",
-          "es": "¿[Hablas] inglés? Yo solo [hablo] español en la tienda.",
-          "ca": "[Parles] anglès? Jo només [parlo] castellà a la botiga.",
-          "it": "[Parli] inglese? Io parlo solo spagnolo al negozio."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I speak a little Catalan, but I'm still learning.",
+            "fr": "Je parle un peu catalan, mais j'apprends encore.",
+            "ar": "أتكلم الكتالانية قليلًا، لكنني ما زلت أتعلم.",
+            "es": "[Hablo] un poco de catalán, pero todavía estoy aprendiendo.",
+            "ca": "[Parlo] una mica de català, però encara estic aprenent.",
+            "it": "[Parlo] un po' di catalano, ma sto ancora imparando."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you speak English? I only speak Spanish at the shop.",
+            "fr": "Tu parles anglais ? Je ne parle qu'espagnol au magasin.",
+            "ar": "هل تتكلم الإنجليزية؟ أنا أتكلم الإسبانية فقط في المحل.",
+            "es": "¿[Hablas] inglés? Yo solo hablo español en la tienda.",
+            "ca": "[Parles] anglès? Jo només parlo castellà a la botiga.",
+            "it": "[Parli] inglese? Io parlo solo spagnolo al negozio."
+          }
+        }
       ]
     },
     {
@@ -52,38 +108,97 @@
       "freq": 5,
       "emoji": "💬",
       "gloss_en": "to say, to tell (decir, dir, dire)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "The key phrase is 'Cómo se dice...?' (how do you say...?). Catalan: 'Com es diu...?'. Italian: 'Come si dice...?'. Spanish 'decir' is irregular (digo, dices, dice); Catalan 'dir' is the same verb ('dic', 'diu'). Note: 'te digo' is 'I'm telling you' and also a filler, like 'mira'. Italian 'dire' is the cousin.",
       "forms": {
-        "en": {"lemma": "to say"},
-        "fr": {"lemma": "dire"},
-        "ar": {"lemma": "قال", "vocalized": "قَالَ"},
-        "es": {"lemma": "decir", "ipa": "deˈθiɾ", "alt": ["digo", "dice", "dime"]},
-        "ca": {"lemma": "dir", "ipa": "diɾ", "alt": ["dic", "diu"]},
-        "it": {"lemma": "dire", "ipa": "ˈdiːre", "alt": ["dico", "dici"]}
+        "en": {
+          "lemma": "to say"
+        },
+        "fr": {
+          "lemma": "dire"
+        },
+        "ar": {
+          "lemma": "قال",
+          "vocalized": "قَالَ"
+        },
+        "es": {
+          "lemma": "decir",
+          "ipa": "deˈθiɾ",
+          "alt": [
+            "digo",
+            "dice",
+            "dime"
+          ]
+        },
+        "ca": {
+          "lemma": "dir",
+          "ipa": "diɾ",
+          "alt": [
+            "dic",
+            "diu"
+          ]
+        },
+        "it": {
+          "lemma": "dire",
+          "ipa": "ˈdiːre",
+          "alt": [
+            "dico",
+            "dici"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "dicere", "gloss": "to say", "note": "All four come from Latin dicere. A rare case where the Spanish, Catalan, Italian and French verbs really are the same word.", "confidence": "high"}
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "dicere",
+          "gloss": "to say",
+          "note": "All four come from Latin dicere. A rare case where the Spanish, Catalan, Italian and French verbs really are the same word.",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "decir ~ dire: same Latin root, and 'dice' / 'dice' look alike. 'Cómo se dice' / 'Come si dice' work the same way."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "decir ~ dir. Catalan 'dir' is shorter and loses the 'c': 'dic', 'dius'."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "decir ~ dire: same Latin root, and 'dice' / 'dice' look alike. 'Cómo se dice' / 'Come si dice' work the same way."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "decir ~ dir. Catalan 'dir' is shorter and loses the 'c': 'dic', 'dius'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "How do you say 'landlord' in Catalan?",
-          "fr": "Comment on dit « propriétaire » en catalan ?",
-          "ar": "كيف تقول «صاحب البيت» بالكتالانية؟",
-          "es": "¿Cómo se [dice] «propietario» en catalán?",
-          "ca": "Com es [diu] «propietari» en català?",
-          "it": "Come si [dice] «proprietario» in catalano?"}},
-        {"register": "informal", "text": {
-          "en": "I'm telling you, the best bakery is round the corner.",
-          "fr": "Je te dis, la meilleure boulangerie est au coin.",
-          "ar": "أقول لك، أفضل مخبز قرب الزاوية.",
-          "es": "[Te digo] que la mejor panadería está a la vuelta de la esquina.",
-          "ca": "[T'ho dic]: la millor fleca és a la cantonada.",
-          "it": "[Ti dico] che il miglior panificio è dietro l'angolo."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How do you say 'landlord' in Catalan?",
+            "fr": "Comment on dit « propriétaire » en catalan ?",
+            "ar": "كيف تقول «صاحب البيت» بالكتالانية؟",
+            "es": "¿Cómo se [dice] «propietario» en catalán?",
+            "ca": "Com es [diu] «propietari» en català?",
+            "it": "Come si [dice] «proprietario» in catalano?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm telling you, the best bakery is round the corner.",
+            "fr": "Je te dis, la meilleure boulangerie est au coin.",
+            "ar": "أقول لك، أفضل مخبز قرب الزاوية.",
+            "es": "[Te digo] que la mejor panadería está a la vuelta de la esquina.",
+            "ca": "[T'ho dic]: la millor fleca és a la cantonada.",
+            "it": "[Ti dico] che il miglior panificio è dietro l'angolo."
+          }
+        }
       ]
     },
     {
@@ -94,35 +209,86 @@
       "freq": 5,
       "emoji": "❔",
       "gloss_en": "to ask (a question)",
-      "packs": ["first_72h", "emergency"],
+      "packs": [
+        "emergency"
+      ],
       "note": "'Preguntar' is to ask a question. To ask for something (a favour, a bill, food), use 'pedir' (Spanish) or 'demanar' (Catalan), not 'preguntar'. Italian 'chiedere' covers both (chiedere = ask question or request), and 'domandare' is the formal question word. Spanish 'preguntar' and Catalan 'preguntar' are identical.",
       "forms": {
-        "en": {"lemma": "to ask"},
-        "fr": {"lemma": "demander", "alt": ["questionner"]},
-        "ar": {"lemma": "سأل", "vocalized": "سَأَلَ"},
-        "es": {"lemma": "preguntar", "ipa": "pɾeɣunˈtaɾ", "alt": ["pregunto", "pregunta"]},
-        "ca": {"lemma": "preguntar", "ipa": "pɾəɣunˈta", "alt": ["pregunto", "pregunta"]},
-        "it": {"lemma": "chiedere", "ipa": "ˈkjɛːdere", "alt": ["chiedo", "domandare"]}
+        "en": {
+          "lemma": "to ask"
+        },
+        "fr": {
+          "lemma": "demander",
+          "alt": [
+            "questionner"
+          ]
+        },
+        "ar": {
+          "lemma": "سأل",
+          "vocalized": "سَأَلَ"
+        },
+        "es": {
+          "lemma": "preguntar",
+          "ipa": "pɾeɣunˈtaɾ",
+          "alt": [
+            "pregunto",
+            "pregunta"
+          ]
+        },
+        "ca": {
+          "lemma": "preguntar",
+          "ipa": "pɾəɣunˈta",
+          "alt": [
+            "pregunto",
+            "pregunta"
+          ]
+        },
+        "it": {
+          "lemma": "chiedere",
+          "ipa": "ˈkjɛːdere",
+          "alt": [
+            "chiedo",
+            "domandare"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "preguntar / preguntar: the same word. Catalan 'preguntar' is pronounced with a reduced vowel."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'preguntar' (question) vs Italian 'chiedere' (ask for). 'Chiedere' also covers 'ask for', so 'chiedo il conto' is 'ask for the bill' in Italy."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "preguntar / preguntar: the same word. Catalan 'preguntar' is pronounced with a reduced vowel."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'preguntar' (question) vs Italian 'chiedere' (ask for). 'Chiedere' also covers 'ask for', so 'chiedo il conto' is 'ask for the bill' in Italy."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I want to ask you something about the deposit.",
-          "fr": "Je voudrais te demander quelque chose sur la caution.",
-          "ar": "أريد أن أسألك عن شيء يتعلق بالتأمين.",
-          "es": "Quiero [preguntarte] algo sobre la fianza.",
-          "ca": "Vull [preguntar-te] una cosa sobre la fiança.",
-          "it": "Vorrei [chiederti] una cosa sulla cauzione."}},
-        {"register": "formal", "text": {
-          "en": "May I ask what the rent includes?",
-          "fr": "Puis-je vous demander ce que comprend le loyer ?",
-          "ar": "هل يمكنني أن أسأل عمّا يشمله الإيجار؟",
-          "es": "¿Puedo [preguntarle] qué incluye el alquiler?",
-          "ca": "Puc [preguntar-li] què inclou el lloguer?",
-          "it": "Posso [chiederle] cosa include l'affitto?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want to ask you something about the deposit.",
+            "fr": "Je voudrais te demander quelque chose sur la caution.",
+            "ar": "أريد أن أسألك عن شيء يتعلق بالتأمين.",
+            "es": "Quiero [preguntarte] algo sobre la fianza.",
+            "ca": "Vull [preguntar-te] una cosa sobre la fiança.",
+            "it": "Vorrei [chiederti] una cosa sulla cauzione."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "May I ask what the rent includes?",
+            "fr": "Puis-je vous demander ce que comprend le loyer ?",
+            "ar": "هل يمكنني أن أسأل عمّا يشمله الإيجار؟",
+            "es": "¿Puedo [preguntarle] qué incluye el alquiler?",
+            "ca": "Puc [preguntar-li] què inclou el lloguer?",
+            "it": "Posso [chiederle] cosa include l'affitto?"
+          }
+        }
       ]
     },
     {
@@ -133,35 +299,90 @@
       "freq": 5,
       "emoji": "🧾",
       "gloss_en": "to ask for, to order, to request (food, a bill, a service)",
-      "packs": ["bar_cafe", "doctor_pharmacy", "flat_hunt"],
+      "packs": [
+        "bar_cafe",
+        "doctor_pharmacy",
+        "flat_hunt"
+      ],
       "note": "Use 'pedir' for ordering and requesting in Spain ('¿Qué te pido?'). Catalan says 'demanar' ('què demanes?'). Italian uses 'ordinare' for ordering food and 'chiedere' for requests. This is a big sibling trap: Spanish 'preguntar' is a question, 'pedir' is a request. Waiters ask '¿Qué le pongo?' or '¿Qué va a pedir?'.",
       "forms": {
-        "en": {"lemma": "to order, to ask for"},
-        "fr": {"lemma": "demander", "alt": ["commander"]},
-        "ar": {"lemma": "طلب", "vocalized": "طَلَبَ"},
-        "es": {"lemma": "pedir", "ipa": "peˈðiɾ", "alt": ["pido", "pide", "solicitar"]},
-        "ca": {"lemma": "demanar", "ipa": "dəˈmana", "alt": ["demano", "demana", "sol·licitar"]},
-        "it": {"lemma": "ordinare", "ipa": "ordiˈnaːre", "alt": ["ordino", "chiedere"]}
+        "en": {
+          "lemma": "to order, to ask for"
+        },
+        "fr": {
+          "lemma": "demander",
+          "alt": [
+            "commander"
+          ]
+        },
+        "ar": {
+          "lemma": "طلب",
+          "vocalized": "طَلَبَ"
+        },
+        "es": {
+          "lemma": "pedir",
+          "ipa": "peˈðiɾ",
+          "alt": [
+            "pido",
+            "pide",
+            "solicitar"
+          ]
+        },
+        "ca": {
+          "lemma": "demanar",
+          "ipa": "dəˈmana",
+          "alt": [
+            "demano",
+            "demana",
+            "sol·licitar"
+          ]
+        },
+        "it": {
+          "lemma": "ordinare",
+          "ipa": "ordiˈnaːre",
+          "alt": [
+            "ordino",
+            "chiedere"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'pedir' vs Catalan 'demanar'. Don't say 'em pots pedir' in Catalan; 'demanar' is what locals use for ordering, and 'preguntar' is for questions."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'ordinare' (order food) and 'chiedere' (ask for). Spanish 'pedir' covers both, so pick the Italian verb by what you're doing."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'pedir' vs Catalan 'demanar'. Don't say 'em pots pedir' in Catalan; 'demanar' is what locals use for ordering, and 'preguntar' is for questions."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'ordinare' (order food) and 'chiedere' (ask for). Spanish 'pedir' covers both, so pick the Italian verb by what you're doing."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Can I ask for the bill, please?",
-          "fr": "Je peux demander l'addition, s'il vous plaît ?",
-          "ar": "هل يمكنني أن أطلب الحساب من فضلك؟",
-          "es": "¿Puedo [pedir] la cuenta, por favor?",
-          "ca": "Puc [demanar] el compte, si us plau?",
-          "it": "Posso [chiedere] il conto, per favore?"}},
-        {"register": "informal", "text": {
-          "en": "I've already ordered a coffee with milk.",
-          "fr": "J'ai déjà commandé un café au lait.",
-          "ar": "لقد طلبت قهوة بالحليب بالفعل.",
-          "es": "Ya [he pedido] un café con leche.",
-          "ca": "Ja [he demanat] un cafè amb llet.",
-          "it": "Ho già [ordinato] un caffè con latte."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I ask for the bill, please?",
+            "fr": "Je peux demander l'addition, s'il vous plaît ?",
+            "ar": "هل يمكنني أن أطلب الحساب من فضلك؟",
+            "es": "¿Puedo [pedir] la cuenta, por favor?",
+            "ca": "Puc [demanar] el compte, si us plau?",
+            "it": "Posso [chiedere] il conto, per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've already ordered a coffee with milk.",
+            "fr": "J'ai déjà commandé un café au lait.",
+            "ar": "لقد طلبت قهوة بالحليب بالفعل.",
+            "es": "Ya [he pedido] un café con leche.",
+            "ca": "Ja [he demanat] un cafè amb llet.",
+            "it": "Ho già [ordinato] un caffè con latte."
+          }
+        }
       ]
     },
     {
@@ -172,35 +393,81 @@
       "freq": 4,
       "emoji": "📨",
       "gloss_en": "to answer, to reply",
-      "packs": ["first_72h", "flat_hunt"],
+      "packs": [],
       "note": "Spanish 'responder' and 'contestar' both mean answer; 'contestar' is more common in Spain for answering a phone or a question. Catalan 'respondre' and Italian 'rispondere' take 'a' before the person or question: 'rispondere a una mail'. 'Contestar' is often used as 'to answer' in the sense of a reply to an email.",
       "forms": {
-        "en": {"lemma": "to answer"},
-        "fr": {"lemma": "répondre"},
-        "ar": {"lemma": "أجاب", "vocalized": "أَجَابَ"},
-        "es": {"lemma": "responder", "ipa": "ɾespoŋˈdeɾ", "alt": ["contestar", "respondo"]},
-        "ca": {"lemma": "respondre", "ipa": "ɾəsˈponə", "alt": ["responc", "contestar"]},
-        "it": {"lemma": "rispondere", "ipa": "risˈpondere", "alt": ["rispondo", "risponde"]}
+        "en": {
+          "lemma": "to answer"
+        },
+        "fr": {
+          "lemma": "répondre"
+        },
+        "ar": {
+          "lemma": "أجاب",
+          "vocalized": "أَجَابَ"
+        },
+        "es": {
+          "lemma": "responder",
+          "ipa": "ɾespoŋˈdeɾ",
+          "alt": [
+            "contestar",
+            "respondo"
+          ]
+        },
+        "ca": {
+          "lemma": "respondre",
+          "ipa": "ɾəsˈponə",
+          "alt": [
+            "responc",
+            "contestar"
+          ]
+        },
+        "it": {
+          "lemma": "rispondere",
+          "ipa": "risˈpondere",
+          "alt": [
+            "rispondo",
+            "risponde"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "responder ~ répondre: same Latin root, same meaning."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "responder ~ rispondere, same root. Italian 'rispondere a' takes the preposition 'a' just like Spanish 'responder a'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "responder ~ répondre: same Latin root, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "responder ~ rispondere, same root. Italian 'rispondere a' takes the preposition 'a' just like Spanish 'responder a'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Has the landlord answered your email yet?",
-          "fr": "Le propriétaire a-t-il déjà répondu à ton mail ?",
-          "ar": "هل ردّ صاحب البيت على بريدك الإلكتروني؟",
-          "es": "¿El casero ya te [ha respondido] al correo?",
-          "ca": "El propietari ja t'[ha respost] al correu?",
-          "it": "Il padrone di casa ti [ha risposto] all'email?"}},
-        {"register": "informal", "text": {
-          "en": "Answer the phone, it's the bank!",
-          "fr": "Réponds au téléphone, c'est la banque !",
-          "ar": "أجب على الهاتف، إنه البنك!",
-          "es": "[Contesta] el teléfono, ¡que es el banco!",
-          "ca": "[Respon] el telèfon, que és el banc!",
-          "it": "[Rispondi] al telefono, è la banca!"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Has the landlord answered your email yet?",
+            "fr": "Le propriétaire a-t-il déjà répondu à ton mail ?",
+            "ar": "هل ردّ صاحب البيت على بريدك الإلكتروني؟",
+            "es": "¿El casero ya te [ha respondido] al correo?",
+            "ca": "El propietari ja t'[ha respost] al correu?",
+            "it": "Il padrone di casa ti [ha risposto] all'email?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Answer the phone, it's the bank!",
+            "fr": "Réponds au téléphone, c'est la banque !",
+            "ar": "أجب على الهاتف، إنه البنك!",
+            "es": "[Contesta] el teléfono, ¡que es el banco!",
+            "ca": "[Respon] el telèfon, que és el banc!",
+            "it": "[Rispondi] al telefono, è la banca!"
+          }
+        }
       ]
     },
     {
@@ -211,35 +478,83 @@
       "freq": 4,
       "emoji": "🔁",
       "gloss_en": "to repeat, to say again",
-      "packs": ["first_72h", "emergency"],
+      "packs": [
+        "emergency"
+      ],
       "note": "Your survival phrase: '¿Puede repetir, por favor?' (Could you repeat, please?). Catalan: 'Pot repetir?' and Italian: 'Può ripetere?'. Use the formal 'usted' / 'Lei' form with officials. 'Más despacio' (slower) is the next phrase to learn.",
       "forms": {
-        "en": {"lemma": "to repeat"},
-        "fr": {"lemma": "répéter"},
-        "ar": {"lemma": "كرّر", "vocalized": "كَرَّرَ"},
-        "es": {"lemma": "repetir", "ipa": "repeˈtiɾ", "alt": ["repito", "repita"]},
-        "ca": {"lemma": "repetir", "ipa": "ɾəpəˈti", "alt": ["repeteixo", "repeteix"]},
-        "it": {"lemma": "ripetere", "ipa": "riˈpeːtere", "alt": ["ripeto", "ripeta"]}
+        "en": {
+          "lemma": "to repeat"
+        },
+        "fr": {
+          "lemma": "répéter"
+        },
+        "ar": {
+          "lemma": "كرّر",
+          "vocalized": "كَرَّرَ"
+        },
+        "es": {
+          "lemma": "repetir",
+          "ipa": "repeˈtiɾ",
+          "alt": [
+            "repito",
+            "repita"
+          ]
+        },
+        "ca": {
+          "lemma": "repetir",
+          "ipa": "ɾəpəˈti",
+          "alt": [
+            "repeteixo",
+            "repeteix"
+          ]
+        },
+        "it": {
+          "lemma": "ripetere",
+          "ipa": "riˈpeːtere",
+          "alt": [
+            "ripeto",
+            "ripeta"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "repetir ~ ripetere: same Latin root. Italian 'Può ripetere?' is the same polite request as 'Puede repetir?'."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "repetir ~ répéter: same meaning, same root."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "repetir ~ ripetere: same Latin root. Italian 'Può ripetere?' is the same polite request as 'Puede repetir?'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "repetir ~ répéter: same meaning, same root."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Could you repeat that, please? I didn't catch the code.",
-          "fr": "Vous pouvez répéter, s'il vous plaît ? Je n'ai pas saisi le code.",
-          "ar": "هل يمكنك أن تكرر ذلك من فضلك؟ لم ألتقط الرمز.",
-          "es": "¿Puede [repetir], por favor? No he entendido el código.",
-          "ca": "Pot [repetir], si us plau? No he entès el codi.",
-          "it": "Può [ripetere], per favore? Non ho capito il codice."}},
-        {"register": "informal", "text": {
-          "en": "Sorry, can you say it again more slowly?",
-          "fr": "Désolé, tu peux répéter plus lentement ?",
-          "ar": "آسف، هل يمكنك أن تعيد ذلك ببطء أكثر؟",
-          "es": "Perdona, ¿puedes [repetirlo] más despacio?",
-          "ca": "Perdona, pots [repetir-ho] més a poc a poc?",
-          "it": "Scusa, puoi [ripeterlo] più lentamente?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you repeat that, please? I didn't catch the code.",
+            "fr": "Vous pouvez répéter, s'il vous plaît ? Je n'ai pas saisi le code.",
+            "ar": "هل يمكنك أن تكرر ذلك من فضلك؟ لم ألتقط الرمز.",
+            "es": "¿Puede [repetir], por favor? No he entendido el código.",
+            "ca": "Pot [repetir], si us plau? No he entès el codi.",
+            "it": "Può [ripetere], per favore? Non ho capito il codice."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Sorry, can you say it again more slowly?",
+            "fr": "Désolé, tu peux répéter plus lentement ?",
+            "ar": "آسف، هل يمكنك أن تعيد ذلك ببطء أكثر؟",
+            "es": "Perdona, ¿puedes [repetirlo] más despacio?",
+            "ca": "Perdona, pots [repetir-ho] més a poc a poc?",
+            "it": "Scusa, puoi [ripeterlo] più lentamente?"
+          }
+        }
       ]
     },
     {
@@ -250,35 +565,83 @@
       "freq": 4,
       "emoji": "💡",
       "gloss_en": "to explain",
-      "packs": ["flat_hunt", "campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "'Explicar' is nearly identical in Spanish and Catalan. Italian 'spiegare' is the true equivalent ('mi può spiegare?'). 'Me lo puede explicar?' (Could you explain it to me?) is the key form for paperwork and the bank.",
       "forms": {
-        "en": {"lemma": "to explain"},
-        "fr": {"lemma": "expliquer"},
-        "ar": {"lemma": "شرح", "vocalized": "شَرَحَ"},
-        "es": {"lemma": "explicar", "ipa": "eksplɪˈkaɾ", "alt": ["explico", "explíqueme"]},
-        "ca": {"lemma": "explicar", "ipa": "əkspliˈka", "alt": ["explico", "expliques"]},
-        "it": {"lemma": "spiegare", "ipa": "spjeˈgaːre", "alt": ["spiego", "spieghi"]}
+        "en": {
+          "lemma": "to explain"
+        },
+        "fr": {
+          "lemma": "expliquer"
+        },
+        "ar": {
+          "lemma": "شرح",
+          "vocalized": "شَرَحَ"
+        },
+        "es": {
+          "lemma": "explicar",
+          "ipa": "eksplɪˈkaɾ",
+          "alt": [
+            "explico",
+            "explíqueme"
+          ]
+        },
+        "ca": {
+          "lemma": "explicar",
+          "ipa": "əkspliˈka",
+          "alt": [
+            "explico",
+            "expliques"
+          ]
+        },
+        "it": {
+          "lemma": "spiegare",
+          "ipa": "spjeˈgaːre",
+          "alt": [
+            "spiego",
+            "spieghi"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "explicar ~ expliquer: same Latin root and same meaning."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses 'spiegare' (from Latin explicare), and it sounds different from the Spanish. The Italian 'esplicare' exists but sounds formal."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "explicar ~ expliquer: same Latin root and same meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'spiegare' (from Latin explicare), and it sounds different from the Spanish. The Italian 'esplicare' exists but sounds formal."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Could you explain what this document is for?",
-          "fr": "Pourriez-vous m'expliquer à quoi sert ce document ?",
-          "ar": "هل يمكنك أن تشرح لي ما الغرض من هذا المستند؟",
-          "es": "¿Podría [explicarme] para qué sirve este documento?",
-          "ca": "Podria [explicar-me] per a què serveix aquest document?",
-          "it": "Potrebbe [spiegarmi] a cosa serve questo documento?"}},
-        {"register": "informal", "text": {
-          "en": "Can you explain it to me again? I'm still lost.",
-          "fr": "Tu peux me réexpliquer ? Je suis toujours perdu.",
-          "ar": "هل يمكنك أن تشرح لي ذلك مرة أخرى؟ ما زلت تائهًا.",
-          "es": "¿Me lo [explicas] otra vez? Sigo perdido.",
-          "ca": "Me'n [explicar] una altra vegada? Encara estic perdut.",
-          "it": "Me lo [spieghi] di nuovo? Sono ancora perso."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you explain what this document is for?",
+            "fr": "Pourriez-vous m'expliquer à quoi sert ce document ?",
+            "ar": "هل يمكنك أن تشرح لي ما الغرض من هذا المستند؟",
+            "es": "¿Podría [explicarme] para qué sirve este documento?",
+            "ca": "Podria [explicar-me] per a què serveix aquest document?",
+            "it": "Potrebbe [spiegarmi] a cosa serve questo documento?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you explain it to me again? I'm still lost.",
+            "fr": "Tu peux me réexpliquer ? Je suis toujours perdu.",
+            "ar": "هل يمكنك أن تشرح لي ذلك مرة أخرى؟ ما زلت تائهًا.",
+            "es": "¿Me lo [explicas] otra vez? Sigo perdido.",
+            "ca": "Me'n [explicar] una altra vegada? Encara estic perdut.",
+            "it": "Me lo [spieghi] di nuovo? Sono ancora perso."
+          }
+        }
       ]
     },
     {
@@ -289,38 +652,96 @@
       "freq": 4,
       "emoji": "🎧",
       "gloss_en": "to listen (to someone or something on purpose)",
-      "packs": ["first_72h", "campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "Spanish 'escuchar' means listen on purpose; 'oír' means hear without trying. Catalan 'escoltar' is the same idea as 'escuchar'. Italian 'ascoltare' is the normal listen. Note that 'escuchar' is used for 'listen to me!' ('¡Escúchame!'). In Italian, 'ascolta' is the command.",
       "forms": {
-        "en": {"lemma": "to listen"},
-        "fr": {"lemma": "écouter"},
-        "ar": {"lemma": "استمع", "vocalized": "اِسْتَمَعَ"},
-        "es": {"lemma": "escuchar", "ipa": "eskuˈtʃaɾ", "alt": ["escucho", "escucha"]},
-        "ca": {"lemma": "escoltar", "ipa": "əskolˈta", "alt": ["escolto", "escolta"]},
-        "it": {"lemma": "ascoltare", "ipa": "askolˈtaːre", "alt": ["ascolto", "ascolta"]}
+        "en": {
+          "lemma": "to listen"
+        },
+        "fr": {
+          "lemma": "écouter"
+        },
+        "ar": {
+          "lemma": "استمع",
+          "vocalized": "اِسْتَمَعَ"
+        },
+        "es": {
+          "lemma": "escuchar",
+          "ipa": "eskuˈtʃaɾ",
+          "alt": [
+            "escucho",
+            "escucha"
+          ]
+        },
+        "ca": {
+          "lemma": "escoltar",
+          "ipa": "əskolˈta",
+          "alt": [
+            "escolto",
+            "escolta"
+          ]
+        },
+        "it": {
+          "lemma": "ascoltare",
+          "ipa": "askolˈtaːre",
+          "alt": [
+            "ascolto",
+            "ascolta"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es", "it"], "source_lang": "la", "form": "auscultare", "gloss": "to listen attentively", "note": "Spanish escuchar and Italian ascoltare both come from Latin auscultare, 'to listen attentively'. The same word in medicine (auscultation) is the link.", "confidence": "high"}
+        {
+          "langs": [
+            "es",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "auscultare",
+          "gloss": "to listen attentively",
+          "note": "Spanish escuchar and Italian ascoltare both come from Latin auscultare, 'to listen attentively'. The same word in medicine (auscultation) is the link.",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "escuchar ~ ascoltare: the same Latin root, auscultare. Italian 'ascolta' is the same command as 'escucha'."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan 'escoltar' is the everyday word, not 'escuchar'. In Barcelona, 'escolta' is the command, and it sounds like the Spanish 'escucha'."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "escuchar ~ ascoltare: the same Latin root, auscultare. Italian 'ascolta' is the same command as 'escucha'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'escoltar' is the everyday word, not 'escuchar'. In Barcelona, 'escolta' is the command, and it sounds like the Spanish 'escucha'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Listen carefully, the bank will call you back.",
-          "fr": "Écoutez bien, la banque va vous rappeler.",
-          "ar": "استمع جيدًا، سيعاودك البنك الاتصال.",
-          "es": "[Escuche] con atención, el banco le devolverá la llamada.",
-          "ca": "[Escolti] amb atenció, el banc li tornarà la trucada.",
-          "it": "[Ascolti] con attenzione, la banca la richiamerà."}},
-        {"register": "informal", "text": {
-          "en": "I listen to podcasts on the metro every day.",
-          "fr": "J'écoute des podcasts dans le métro tous les jours.",
-          "ar": "أستمع إلى البودكاست في المترو كل يوم.",
-          "es": "[Escucho] podcasts en el metro todos los días.",
-          "ca": "[Escolto] podcasts al metro cada dia.",
-          "it": "[Ascolto] podcast in metro ogni giorno."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Listen carefully, the bank will call you back.",
+            "fr": "Écoutez bien, la banque va vous rappeler.",
+            "ar": "استمع جيدًا، سيعاودك البنك الاتصال.",
+            "es": "[Escuche] con atención, el banco le devolverá la llamada.",
+            "ca": "[Escolti] amb atenció, el banc li tornarà la trucada.",
+            "it": "[Ascolti] con attenzione, la banca la richiamerà."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I listen to podcasts on the metro every day.",
+            "fr": "J'écoute des podcasts dans le métro tous les jours.",
+            "ar": "أستمع إلى البودكاست في المترو كل يوم.",
+            "es": "[Escucho] podcasts en el metro todos los días.",
+            "ca": "[Escolto] podcasts al metro cada dia.",
+            "it": "[Ascolto] podcast in metro ogni giorno."
+          }
+        }
       ]
     },
     {
@@ -331,35 +752,81 @@
       "freq": 3,
       "emoji": "👂",
       "gloss_en": "to hear (without trying)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "'Oír' is a Spanish verb you'll meet mostly in 'oye' (hey, listen!) and 'no oigo bien' (I can't hear well). Note: Catalan 'sentir' means to hear, while Spanish 'sentir' means to feel. Italian 'sentire' also means hear, and 'ti sento' is 'I can hear you'.",
       "forms": {
-        "en": {"lemma": "to hear"},
-        "fr": {"lemma": "entendre"},
-        "ar": {"lemma": "سمع", "vocalized": "سَمِعَ"},
-        "es": {"lemma": "oír", "ipa": "oˈiɾ", "alt": ["oigo", "oye"]},
-        "ca": {"lemma": "sentir", "ipa": "səˈntiɾ", "alt": ["sento", "sents"]},
-        "it": {"lemma": "sentire", "ipa": "senˈtiːre", "alt": ["sento", "senti"]}
+        "en": {
+          "lemma": "to hear"
+        },
+        "fr": {
+          "lemma": "entendre"
+        },
+        "ar": {
+          "lemma": "سمع",
+          "vocalized": "سَمِعَ"
+        },
+        "es": {
+          "lemma": "oír",
+          "ipa": "oˈiɾ",
+          "alt": [
+            "oigo",
+            "oye"
+          ]
+        },
+        "ca": {
+          "lemma": "sentir",
+          "ipa": "səˈntiɾ",
+          "alt": [
+            "sento",
+            "sents"
+          ]
+        },
+        "it": {
+          "lemma": "sentire",
+          "ipa": "senˈtiːre",
+          "alt": [
+            "sento",
+            "senti"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "false_friend", "note": "Spanish 'sentir' means to feel (or regret); Catalan 'sentir' means to hear. 'No ho sento' means 'I can't hear it', not 'I don't feel it'."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "oír ~ udire (Italian 'udire' is rare); the normal Italian is 'sentire' (also 'hear'), so 'sento' means 'I hear' or 'I feel' depending on the context."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "false_friend",
+          "note": "Spanish 'sentir' means to feel (or regret); Catalan 'sentir' means to hear. 'No ho sento' means 'I can't hear it', not 'I don't feel it'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "oír ~ udire (Italian 'udire' is rare); the normal Italian is 'sentire' (also 'hear'), so 'sento' means 'I hear' or 'I feel' depending on the context."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I can't hear you well, the line is bad.",
-          "fr": "Je ne vous entends pas bien, la ligne est mauvaise.",
-          "ar": "لا أسمعك جيدًا، الخط ضعيف.",
-          "es": "No te [oigo] bien, la línea está mal.",
-          "ca": "No et [sento] bé, la línia va malament.",
-          "it": "Non ti [sento] bene, la linea è disturbata."}},
-        {"register": "informal", "text": {
-          "en": "Hey, did you hear that? The neighbours are arguing again.",
-          "fr": "Eh, tu as entendu ça ? Les voisins se disputent encore.",
-          "ar": "هيه، هل سمعت ذلك؟ الجيران يتشاجرون مرة أخرى.",
-          "es": "[Oye], ¿has oído eso? Los vecinos están discutiendo otra vez.",
-          "ca": "[Escolta], has sentit allò? Els veïns tornen a discutir.",
-          "it": "[Senti], hai sentito? I vicini stanno di nuovo litigando."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I can't hear you well, the line is bad.",
+            "fr": "Je ne vous entends pas bien, la ligne est mauvaise.",
+            "ar": "لا أسمعك جيدًا، الخط ضعيف.",
+            "es": "No te [oigo] bien, la línea está mal.",
+            "ca": "No et [sento] bé, la línia va malament.",
+            "it": "Non ti [sento] bene, la linea è disturbata."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hey, did you hear that? The neighbours are arguing again.",
+            "fr": "Eh, tu as entendu ça ? Les voisins se disputent encore.",
+            "ar": "هيه، هل سمعت ذلك؟ الجيران يتشاجرون مرة أخرى.",
+            "es": "[Oye], ¿has oído eso? Los vecinos están discutiendo otra vez.",
+            "ca": "[Escolta], has sentit allò? Els veïns tornen a discutir.",
+            "it": "[Senti], hai sentito? I vicini stanno di nuovo litigando."
+          }
+        }
       ]
     },
     {
@@ -370,39 +837,106 @@
       "freq": 5,
       "emoji": "📞",
       "gloss_en": "to call, to phone",
-      "packs": ["first_72h", "emergency", "spain_paperwork"],
+      "packs": [
+        "emergency",
+        "spain_paperwork"
+      ],
       "note": "In Spain you 'llamar' someone on the phone; in Barcelona you'll say 'trucar' for phoning. Catalan 'cridar' means to shout, so don't say 'crida'. Italian 'chiamare' is the normal word for phoning. '¿Me llama luego?' (Can you call me later?) is the everyday request.",
       "forms": {
-        "en": {"lemma": "to call (on the phone)"},
-        "fr": {"lemma": "appeler", "alt": ["téléphoner"]},
-        "ar": {"lemma": "اتّصل", "vocalized": "اِتَّصَلَ"},
-        "es": {"lemma": "llamar", "ipa": "ʎaˈmaɾ", "alt": ["llamo", "llama"]},
-        "ca": {"lemma": "trucar", "ipa": "tɾuˈka", "alt": ["truco", "truca"]},
-        "it": {"lemma": "chiamare", "ipa": "kjaˈmaːre", "alt": ["chiamo", "chiama"]}
+        "en": {
+          "lemma": "to call (on the phone)"
+        },
+        "fr": {
+          "lemma": "appeler",
+          "alt": [
+            "téléphoner"
+          ]
+        },
+        "ar": {
+          "lemma": "اتّصل",
+          "vocalized": "اِتَّصَلَ"
+        },
+        "es": {
+          "lemma": "llamar",
+          "ipa": "ʎaˈmaɾ",
+          "alt": [
+            "llamo",
+            "llama"
+          ]
+        },
+        "ca": {
+          "lemma": "trucar",
+          "ipa": "tɾuˈka",
+          "alt": [
+            "truco",
+            "truca"
+          ]
+        },
+        "it": {
+          "lemma": "chiamare",
+          "ipa": "kjaˈmaːre",
+          "alt": [
+            "chiamo",
+            "chiama"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es", "it"], "source_lang": "la", "form": "clamare", "gloss": "to call out", "note": "Spanish llamar and Italian chiamare both come from Latin clamare, 'to shout'. Catalan picked a different word for phoning (trucar).", "confidence": "high"}
+        {
+          "langs": [
+            "es",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "clamare",
+          "gloss": "to call out",
+          "note": "Spanish llamar and Italian chiamare both come from Latin clamare, 'to shout'. Catalan picked a different word for phoning (trucar).",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "llamar ~ chiamare: both from Latin clamare. A good memory hook: 'chiamo' = 'llamo'."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan 'trucar' (phone) and 'cridar' (shout) replace Spanish 'llamar' for phoning. Don't say 'em crides' for 'call me' in Barcelona; say 'truca'm'."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'appeler' is the closest verb, but 'téléphoner' is the everyday phone word. Use the Spanish 'llamar' as the bridge with Italian."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "llamar ~ chiamare: both from Latin clamare. A good memory hook: 'chiamo' = 'llamo'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'trucar' (phone) and 'cridar' (shout) replace Spanish 'llamar' for phoning. Don't say 'em crides' for 'call me' in Barcelona; say 'truca'm'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'appeler' is the closest verb, but 'téléphoner' is the everyday phone word. Use the Spanish 'llamar' as the bridge with Italian."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Can you call me back after lunch?",
-          "fr": "Tu peux me rappeler après le déjeuner ?",
-          "ar": "هل يمكنك أن تعاود الاتصال بي بعد الغداء؟",
-          "es": "¿Me [llamas] luego, después de comer?",
-          "ca": "Em [truques] després de dinar?",
-          "it": "Mi [chiami] dopo pranzo?"}},
-        {"register": "formal", "text": {
-          "en": "Please call this number if you have any questions.",
-          "fr": "Veuillez appeler ce numéro si vous avez des questions.",
-          "ar": "يرجى الاتصال بهذا الرقم إذا كانت لديك أي أسئلة.",
-          "es": "Por favor, [llame] a este número si tiene alguna duda.",
-          "ca": "Si us plau, [truqui] a aquest número si té cap dubte.",
-          "it": "Per favore, [chiami] questo numero se ha qualche domanda."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you call me back after lunch?",
+            "fr": "Tu peux me rappeler après le déjeuner ?",
+            "ar": "هل يمكنك أن تعاود الاتصال بي بعد الغداء؟",
+            "es": "¿Me [llamas] luego, después de comer?",
+            "ca": "Em [truques] després de dinar?",
+            "it": "Mi [chiami] dopo pranzo?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please call this number if you have any questions.",
+            "fr": "Veuillez appeler ce numéro si vous avez des questions.",
+            "ar": "يرجى الاتصال بهذا الرقم إذا كانت لديك أي أسئلة.",
+            "es": "Por favor, [llame] a este número si tiene alguna duda.",
+            "ca": "Si us plau, [truqui] a aquest número si té cap dubte.",
+            "it": "Per favore, [chiami] questo numero se ha qualche domanda."
+          }
+        }
       ]
     },
     {
@@ -413,35 +947,84 @@
       "freq": 4,
       "emoji": "✍️",
       "gloss_en": "to write",
-      "packs": ["flat_hunt", "spain_paperwork", "italy_paperwork"],
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
       "note": "'Escribir' is for writing, and for emails: 'te escribo' is 'I'll write to you' (or message). Catalan 'escriure' is the same word; with weak pronouns 'escriure-me' (write to me). Italian 'scrivere' is the same. Forms say 'escriba aquí' (write here) so it's common in admin.",
       "forms": {
-        "en": {"lemma": "to write"},
-        "fr": {"lemma": "écrire"},
-        "ar": {"lemma": "كتب", "vocalized": "كَتَبَ"},
-        "es": {"lemma": "escribir", "ipa": "eskɾiˈβiɾ", "alt": ["escribo", "escriba"]},
-        "ca": {"lemma": "escriure", "ipa": "əsˈkɾiwə", "alt": ["escric", "escriu"]},
-        "it": {"lemma": "scrivere", "ipa": "ˈskriːvere", "alt": ["scrivo", "scriva"]}
+        "en": {
+          "lemma": "to write"
+        },
+        "fr": {
+          "lemma": "écrire"
+        },
+        "ar": {
+          "lemma": "كتب",
+          "vocalized": "كَتَبَ"
+        },
+        "es": {
+          "lemma": "escribir",
+          "ipa": "eskɾiˈβiɾ",
+          "alt": [
+            "escribo",
+            "escriba"
+          ]
+        },
+        "ca": {
+          "lemma": "escriure",
+          "ipa": "əsˈkɾiwə",
+          "alt": [
+            "escric",
+            "escriu"
+          ]
+        },
+        "it": {
+          "lemma": "scrivere",
+          "ipa": "ˈskriːvere",
+          "alt": [
+            "scrivo",
+            "scriva"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "escribir ~ escriure: same Latin root (scribere), same meaning."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "escribir ~ scrivere: same Latin root. The Italian 'scriva' is the usted form of 'scrivere'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "escribir ~ escriure: same Latin root (scribere), same meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "escribir ~ scrivere: same Latin root. The Italian 'scriva' is the usted form of 'scrivere'."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Could you write your address here, please?",
-          "fr": "Pourriez-vous écrire votre adresse ici, s'il vous plaît ?",
-          "ar": "هل يمكنك أن تكتب عنوانك هنا من فضلك؟",
-          "es": "¿Puede [escribirme] su dirección aquí, por favor?",
-          "ca": "Pot [escriure-me] la seva adreça aquí, si us plau?",
-          "it": "Può [scrivermi] il suo indirizzo qui, per favore?"}},
-        {"register": "informal", "text": {
-          "en": "I'll write you an email with the details tonight.",
-          "fr": "Je te rédige un mail avec les détails ce soir.",
-          "ar": "سأكتب لك رسالة إلكترونية بالتفاصيل الليلة.",
-          "es": "Esta noche te [escribo] un correo con los detalles.",
-          "ca": "Aquesta nit t'[escric] un correu amb els detalls.",
-          "it": "Stasera ti [scrivo] una mail con i dettagli."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you write your address here, please?",
+            "fr": "Pourriez-vous écrire votre adresse ici, s'il vous plaît ?",
+            "ar": "هل يمكنك أن تكتب عنوانك هنا من فضلك؟",
+            "es": "¿Puede [escribirme] su dirección aquí, por favor?",
+            "ca": "Pot [escriure-me] la seva adreça aquí, si us plau?",
+            "it": "Può [scrivermi] il suo indirizzo qui, per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll write you an email with the details tonight.",
+            "fr": "Je te rédige un mail avec les détails ce soir.",
+            "ar": "سأكتب لك رسالة إلكترونية بالتفاصيل الليلة.",
+            "es": "Esta noche te [escribo] un correo con los detalles.",
+            "ca": "Aquesta nit t'[escric] un correu amb els detalls.",
+            "it": "Stasera ti [scrivo] una mail con i dettagli."
+          }
+        }
       ]
     },
     {
@@ -452,35 +1035,83 @@
       "freq": 3,
       "emoji": "📖",
       "gloss_en": "to read",
-      "packs": ["flat_hunt", "spain_paperwork", "campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "Read every line of a contract before you sign. Spanish 'leer' and Italian 'leggere' are the same root. Catalan says 'llegir', which is very different from the Spanish; learn it as a separate word. 'Leer la letra pequeña' (read the small print) is the phrase to know.",
       "forms": {
-        "en": {"lemma": "to read"},
-        "fr": {"lemma": "lire"},
-        "ar": {"lemma": "قرأ", "vocalized": "قَرَأَ"},
-        "es": {"lemma": "leer", "ipa": "leˈeɾ", "alt": ["leo", "lee"]},
-        "ca": {"lemma": "llegir", "ipa": "ʎəˈdʒiɾ", "alt": ["llegeixo", "llegeix"]},
-        "it": {"lemma": "leggere", "ipa": "ˈlɛddʒere", "alt": ["leggo", "legga"]}
+        "en": {
+          "lemma": "to read"
+        },
+        "fr": {
+          "lemma": "lire"
+        },
+        "ar": {
+          "lemma": "قرأ",
+          "vocalized": "قَرَأَ"
+        },
+        "es": {
+          "lemma": "leer",
+          "ipa": "leˈeɾ",
+          "alt": [
+            "leo",
+            "lee"
+          ]
+        },
+        "ca": {
+          "lemma": "llegir",
+          "ipa": "ʎəˈdʒiɾ",
+          "alt": [
+            "llegeixo",
+            "llegeix"
+          ]
+        },
+        "it": {
+          "lemma": "leggere",
+          "ipa": "ˈlɛddʒere",
+          "alt": [
+            "leggo",
+            "legga"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "leer ~ leggere: same Latin root, legere. Italian 'legga' is the usted form."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan 'llegir' is not the Spanish 'leer'. The Catalan word looks like the Spanish 'elegir' (choose), which is a false lead."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "leer ~ leggere: same Latin root, legere. Italian 'legga' is the usted form."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'llegir' is not the Spanish 'leer'. The Catalan word looks like the Spanish 'elegir' (choose), which is a false lead."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I read the contract twice before I signed it.",
-          "fr": "J'ai lu le contrat deux fois avant de le signer.",
-          "ar": "قرأت العقد مرتين قبل أن أوقّعه.",
-          "es": "[Leí] el contrato dos veces antes de firmarlo.",
-          "ca": "[Vaig llegir] el contracte dues vegades abans de signar-lo.",
-          "it": "[Ho letto] il contratto due volte prima di firmarlo."}},
-        {"register": "informal", "text": {
-          "en": "Do you read Catalan? Can you check this letter for me?",
-          "fr": "Tu lis le catalan ? Tu peux vérifier cette lettre ?",
-          "ar": "هل تقرأ الكتالانية؟ هل يمكنك أن تراجع لي هذه الرسالة؟",
-          "es": "¿[Lees] catalán? ¿Puedes revisarme esta carta?",
-          "ca": "[Llegeixes] català? Em pots revisar aquesta carta?",
-          "it": "[Leggi] il catalano? Mi puoi controllare questa lettera?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I read the contract twice before I signed it.",
+            "fr": "J'ai lu le contrat deux fois avant de le signer.",
+            "ar": "قرأت العقد مرتين قبل أن أوقّعه.",
+            "es": "[Leí] el contrato dos veces antes de firmarlo.",
+            "ca": "[Vaig llegir] el contracte dues vegades abans de signar-lo.",
+            "it": "[Ho letto] il contratto due volte prima di firmarlo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you read Catalan? Can you check this letter for me?",
+            "fr": "Tu lis le catalan ? Tu peux vérifier cette lettre ?",
+            "ar": "هل تقرأ الكتالانية؟ هل يمكنك أن تراجع لي هذه الرسالة؟",
+            "es": "¿[Lees] catalán? ¿Puedes revisarme esta carta?",
+            "ca": "[Llegeixes] català? Em pots revisar aquesta carta?",
+            "it": "[Leggi] il catalano? Mi puoi controllare questa lettera?"
+          }
+        }
       ]
     },
     {
@@ -491,35 +1122,81 @@
       "freq": 3,
       "emoji": "📤",
       "gloss_en": "to send (a message, a document, money)",
-      "packs": ["flat_hunt", "spain_paperwork"],
+      "packs": [],
       "note": "Spanish 'enviar' (formal) and 'mandar' (everyday, also 'order') both mean send. 'Mandar' is the spoken word in Spain: '¿Me mandas el contrato?'. Italian 'mandare' is the everyday word for send too, and 'inviare' is formal. Catalan 'enviar' is the usual word in Barcelona.",
       "forms": {
-        "en": {"lemma": "to send"},
-        "fr": {"lemma": "envoyer"},
-        "ar": {"lemma": "أرسل", "vocalized": "أَرْسَلَ"},
-        "es": {"lemma": "enviar", "ipa": "embiˈaɾ", "alt": ["envío", "mandar"]},
-        "ca": {"lemma": "enviar", "ipa": "əmbiˈa", "alt": ["envio", "envies"]},
-        "it": {"lemma": "inviare", "ipa": "inviˈaːre", "alt": ["invio", "mandare"]}
+        "en": {
+          "lemma": "to send"
+        },
+        "fr": {
+          "lemma": "envoyer"
+        },
+        "ar": {
+          "lemma": "أرسل",
+          "vocalized": "أَرْسَلَ"
+        },
+        "es": {
+          "lemma": "enviar",
+          "ipa": "embiˈaɾ",
+          "alt": [
+            "envío",
+            "mandar"
+          ]
+        },
+        "ca": {
+          "lemma": "enviar",
+          "ipa": "əmbiˈa",
+          "alt": [
+            "envio",
+            "envies"
+          ]
+        },
+        "it": {
+          "lemma": "inviare",
+          "ipa": "inviˈaːre",
+          "alt": [
+            "invio",
+            "mandare"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "enviar / enviar: the same word in Spanish and Catalan, from Latin in- + via."},
-        {"a": "es", "b": "it", "type": "partial_cognate", "note": "enviar ~ inviare, same root. But everyday Italian says 'mandare' for send, and 'mandare' is also 'order' in Spanish 'mandar'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "enviar / enviar: the same word in Spanish and Catalan, from Latin in- + via."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "enviar ~ inviare, same root. But everyday Italian says 'mandare' for send, and 'mandare' is also 'order' in Spanish 'mandar'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Could you send me the contract by email?",
-          "fr": "Vous pouvez m'envoyer le contrat par mail ?",
-          "ar": "هل يمكنك أن ترسل لي العقد بالبريد الإلكتروني؟",
-          "es": "¿Me [envía] el contrato por correo electrónico?",
-          "ca": "Me'l [envia] per correu electrònic?",
-          "it": "Mi [manda] il contratto per email?"}},
-        {"register": "informal", "text": {
-          "en": "Send me the address, I'll come on Saturday.",
-          "fr": "Envoie-moi l'adresse, je viens samedi.",
-          "ar": "أرسل لي العنوان، سآتي يوم السبت.",
-          "es": "[Mándame] la dirección, voy el sábado.",
-          "ca": "[Envia'm] l'adreça, vinc dissabte.",
-          "it": "[Mandami] l'indirizzo, vengo sabato."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could you send me the contract by email?",
+            "fr": "Vous pouvez m'envoyer le contrat par mail ?",
+            "ar": "هل يمكنك أن ترسل لي العقد بالبريد الإلكتروني؟",
+            "es": "¿Me [envía] el contrato por correo electrónico?",
+            "ca": "Me'l [envia] per correu electrònic?",
+            "it": "Mi [manda] il contratto per email?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Send me the address, I'll come on Saturday.",
+            "fr": "Envoie-moi l'adresse, je viens samedi.",
+            "ar": "أرسل لي العنوان، سآتي يوم السبت.",
+            "es": "[Mándame] la dirección, voy el sábado.",
+            "ca": "[Envia'm] l'adreça, vinc dissabte.",
+            "it": "[Mandami] l'indirizzo, vengo sabato."
+          }
+        }
       ]
     },
     {
@@ -530,35 +1207,86 @@
       "freq": 3,
       "emoji": "📢",
       "gloss_en": "to let know, to notify, to warn",
-      "packs": ["flat_hunt", "campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "'¿Me avisas cuando llegues?' (Let me know when you arrive) is a very common form. 'Avisar' also means 'to warn' ('te aviso': I'm warning you). Catalan 'avisar' is the same word. Italian 'avvisare' is the cousin. Don't confuse with 'advertir' (warn formally).",
       "forms": {
-        "en": {"lemma": "to let know"},
-        "fr": {"lemma": "prévenir", "alt": ["avertir"]},
-        "ar": {"lemma": "أعلم", "vocalized": "أَعْلَمَ"},
-        "es": {"lemma": "avisar", "ipa": "aβiˈsaɾ", "alt": ["aviso", "avísame"]},
-        "ca": {"lemma": "avisar", "ipa": "əβiˈza", "alt": ["aviso", "avisa"]},
-        "it": {"lemma": "avvisare", "ipa": "avvisˈaːre", "alt": ["avviso", "avvisa"]}
+        "en": {
+          "lemma": "to let know"
+        },
+        "fr": {
+          "lemma": "prévenir",
+          "alt": [
+            "avertir"
+          ]
+        },
+        "ar": {
+          "lemma": "أعلم",
+          "vocalized": "أَعْلَمَ"
+        },
+        "es": {
+          "lemma": "avisar",
+          "ipa": "aβiˈsaɾ",
+          "alt": [
+            "aviso",
+            "avísame"
+          ]
+        },
+        "ca": {
+          "lemma": "avisar",
+          "ipa": "əβiˈza",
+          "alt": [
+            "aviso",
+            "avisa"
+          ]
+        },
+        "it": {
+          "lemma": "avvisare",
+          "ipa": "avvisˈaːre",
+          "alt": [
+            "avviso",
+            "avvisa"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "avisar / avisar: the same word."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "avisar ~ avvisare: same root, same meaning."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "avisar / avisar: the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "avisar ~ avvisare: same root, same meaning."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Let me know when you get there, I'll be waiting.",
-          "fr": "Dis-moi quand tu arrives, je t'attends.",
-          "ar": "أعلمني متى تصل، سأكون في انتظارك.",
-          "es": "¿Me [avisas] cuando llegues? Te espero.",
-          "ca": "M'[avisa] quan arribis? T'espero.",
-          "it": "Mi [avvisi] quando arrivi? Ti aspetto."}},
-        {"register": "formal", "text": {
-          "en": "We'll let you know by email when the flat is ready.",
-          "fr": "Nous vous préviendrons par mail quand l'appartement sera prêt.",
-          "ar": "سنعلمكم عبر البريد الإلكتروني عندما تكون الشقة جاهزة.",
-          "es": "Le [avisaremos] por correo cuando el piso esté listo.",
-          "ca": "Li [avisarem] per correu quan el pis estigui llest.",
-          "it": "La [avviseremo] via email quando l'appartamento sarà pronto."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let me know when you get there, I'll be waiting.",
+            "fr": "Dis-moi quand tu arrives, je t'attends.",
+            "ar": "أعلمني متى تصل، سأكون في انتظارك.",
+            "es": "¿Me [avisas] cuando llegues? Te espero.",
+            "ca": "M'[avisa] quan arribis? T'espero.",
+            "it": "Mi [avvisi] quando arrivi? Ti aspetto."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "We'll let you know by email when the flat is ready.",
+            "fr": "Nous vous préviendrons par mail quand l'appartement sera prêt.",
+            "ar": "سنعلمكم عبر البريد الإلكتروني عندما تكون الشقة جاهزة.",
+            "es": "Le [avisaremos] por correo cuando el piso esté listo.",
+            "ca": "Li [avisarem] per correu quan el pis estigui llest.",
+            "it": "La [avviseremo] via email quando l'appartamento sarà pronto."
+          }
+        }
       ]
     },
     {
@@ -569,36 +1297,87 @@
       "freq": 3,
       "emoji": "🎉",
       "gloss_en": "to invite",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'invitar' is the everyday word, and 'invitar a un café' means to buy someone a coffee. Catalan says 'convidar' (not 'invitar'), so 'et convido a un cafè' is the local form. Italian 'invitare' is used for formal invitations. In Barcelona, 'convidar' is also used for treating someone.",
       "forms": {
-        "en": {"lemma": "to invite"},
-        "fr": {"lemma": "inviter"},
-        "ar": {"lemma": "دعا", "vocalized": "دَعَا"},
-        "es": {"lemma": "invitar", "ipa": "imbiˈtaɾ", "alt": ["invito", "invita"]},
-        "ca": {"lemma": "convidar", "ipa": "kumbiˈda", "alt": ["convido", "convida"]},
-        "it": {"lemma": "invitare", "ipa": "invjˈtaːre", "alt": ["invito", "invita"]}
+        "en": {
+          "lemma": "to invite"
+        },
+        "fr": {
+          "lemma": "inviter"
+        },
+        "ar": {
+          "lemma": "دعا",
+          "vocalized": "دَعَا"
+        },
+        "es": {
+          "lemma": "invitar",
+          "ipa": "imbiˈtaɾ",
+          "alt": [
+            "invito",
+            "invita"
+          ]
+        },
+        "ca": {
+          "lemma": "convidar",
+          "ipa": "kumbiˈda",
+          "alt": [
+            "convido",
+            "convida"
+          ]
+        },
+        "it": {
+          "lemma": "invitare",
+          "ipa": "invjˈtaːre",
+          "alt": [
+            "invito",
+            "invita"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'invitar' vs Catalan 'convidar' (from Latin convivare, to live together). A near-miss: the Catalan word is the one locals use, and 'invitar' sounds foreign there."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "invitar ~ invitare: the same word, same root."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "invitar ~ inviter: same root and meaning."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'invitar' vs Catalan 'convidar' (from Latin convivare, to live together). A near-miss: the Catalan word is the one locals use, and 'invitar' sounds foreign there."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "invitar ~ invitare: the same word, same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "invitar ~ inviter: same root and meaning."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I'm inviting you to a coffee, my treat.",
-          "fr": "Je t'invite à un café, c'est moi qui paie.",
-          "ar": "أدعوك إلى قهوة، على حسابي.",
-          "es": "Te [invito] a un café, lo pago yo.",
-          "ca": "T'[convido] a un cafè, el pago jo.",
-          "it": "Ti [invito] a un caffè, offro io."}},
-        {"register": "neutral", "text": {
-          "en": "Would you like to come to our flat for dinner on Saturday?",
-          "fr": "Vous voulez venir dîner chez nous samedi ?",
-          "ar": "هل تحب أن تأتي إلى بيتنا لتناول العشاء يوم السبت؟",
-          "es": "¿Os [invitamos] a cenar en casa el sábado?",
-          "ca": "Us [convidem] a sopar a casa el dissabte?",
-          "it": "Vi [invitiamo] a cena da noi sabato?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm inviting you to a coffee, my treat.",
+            "fr": "Je t'invite à un café, c'est moi qui paie.",
+            "ar": "أدعوك إلى قهوة، على حسابي.",
+            "es": "Te [invito] a un café, lo pago yo.",
+            "ca": "T'[convido] a un cafè, el pago jo.",
+            "it": "Ti [invito] a un caffè, offro io."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Would you like to come to our flat for dinner on Saturday?",
+            "fr": "Vous voulez venir dîner chez nous samedi ?",
+            "ar": "هل تحب أن تأتي إلى بيتنا لتناول العشاء يوم السبت؟",
+            "es": "¿Os [invitamos] a cenar en casa el sábado?",
+            "ca": "Us [convidem] a sopar a casa el dissabte?",
+            "it": "Vi [invitiamo] a cena da noi sabato?"
+          }
+        }
       ]
     },
     {
@@ -609,36 +1388,93 @@
       "freq": 5,
       "emoji": "🤝",
       "gloss_en": "to meet up, to arrange to meet (quedar)",
-      "packs": ["first_72h", "campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "The big Spanish trap: 'quedar' means to arrange to meet, NOT 'to stay' (that's 'quedarse'). '¿Quedamos mañana?' (shall we meet tomorrow?) is the everyday form. Catalan 'quedar' is the same. Italian 'restare' means stay, so the Italian for 'meet up' is 'vedersi' or 'ci vediamo'. The French is 'se retrouver'.",
       "forms": {
-        "en": {"lemma": "to meet up"},
-        "fr": {"lemma": "se retrouver", "alt": ["se voir"]},
-        "ar": {"lemma": "تقابل", "vocalized": "تَقَابَلَ"},
-        "es": {"lemma": "quedar", "ipa": "keˈðaɾ", "alt": ["quedamos", "quedo", "quedarnos"]},
-        "ca": {"lemma": "quedar", "ipa": "kəˈðaɾ", "alt": ["quedem", "queda't"]},
-        "it": {"lemma": "vedersi", "ipa": "veˈdersi", "alt": ["ci vediamo", "incontrarsi"]}
+        "en": {
+          "lemma": "to meet up"
+        },
+        "fr": {
+          "lemma": "se retrouver",
+          "alt": [
+            "se voir"
+          ]
+        },
+        "ar": {
+          "lemma": "تقابل",
+          "vocalized": "تَقَابَلَ"
+        },
+        "es": {
+          "lemma": "quedar",
+          "ipa": "keˈðaɾ",
+          "alt": [
+            "quedamos",
+            "quedo",
+            "quedarnos"
+          ]
+        },
+        "ca": {
+          "lemma": "quedar",
+          "ipa": "kəˈðaɾ",
+          "alt": [
+            "quedem",
+            "queda't"
+          ]
+        },
+        "it": {
+          "lemma": "vedersi",
+          "ipa": "veˈdersi",
+          "alt": [
+            "ci vediamo",
+            "incontrarsi"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "false_friend", "note": "Spanish 'quedar' (meet) vs Italian 'restare' (stay). Don't say 'restiamo domani' for 'let's meet tomorrow'; say 'ci vediamo domani'."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "quedar: the same word with the same meaning (meet) in Spanish and Catalan."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'rester' is 'stay', and 'se retrouver' is 'meet up'. Spanish 'quedar' has no French equivalent that works as a single verb."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish 'quedar' (meet) vs Italian 'restare' (stay). Don't say 'restiamo domani' for 'let's meet tomorrow'; say 'ci vediamo domani'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "quedar: the same word with the same meaning (meet) in Spanish and Catalan."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'rester' is 'stay', and 'se retrouver' is 'meet up'. Spanish 'quedar' has no French equivalent that works as a single verb."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Shall we meet tomorrow at the library?",
-          "fr": "On se retrouve demain à la bibliothèque ?",
-          "ar": "هل نلتقي غدًا في المكتبة؟",
-          "es": "¿[Quedamos] mañana en la biblioteca?",
-          "ca": "[Quedem] demà a la biblioteca?",
-          "it": "Ci vediamo domani in biblioteca?"}},
-        {"register": "informal", "text": {
-          "en": "We're meeting at the bar at eight, are you coming?",
-          "fr": "On se retrouve au bar à huit heures, tu viens ?",
-          "ar": "سنلتقي في المقهى الساعة الثامنة، هل تأتي؟",
-          "es": "[Hemos quedado] en el bar a las ocho, ¿vienes?",
-          "ca": "[Hem quedat] al bar a les vuit, vens?",
-          "it": "Ci [siamo dati appuntamento] al bar alle otto, vieni?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we meet tomorrow at the library?",
+            "fr": "On se retrouve demain à la bibliothèque ?",
+            "ar": "هل نلتقي غدًا في المكتبة؟",
+            "es": "¿[Quedamos] mañana en la biblioteca?",
+            "ca": "[Quedem] demà a la biblioteca?",
+            "it": "Ci [vediamo] domani in biblioteca?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We're meeting at the bar at eight, are you coming?",
+            "fr": "On se retrouve au bar à huit heures, tu viens ?",
+            "ar": "سنلتقي في المقهى الساعة الثامنة، هل تأتي؟",
+            "es": "[Hemos quedado] en el bar a las ocho, ¿vienes?",
+            "ca": "[Hem quedat] al bar a les vuit, vens?",
+            "it": "Ci [siamo dati appuntamento] al bar alle otto, vieni?"
+          }
+        }
       ]
     },
     {
@@ -649,36 +1485,90 @@
       "freq": 3,
       "emoji": "🔤",
       "gloss_en": "to mean (what does it mean?)",
-      "packs": ["first_72h", "flat_hunt"],
+      "packs": [],
       "note": "'¿Qué significa...?' is the formal question; '¿Qué quiere decir...?' is the everyday one. Catalan 'voler dir' is the everyday phrase ('què vol dir?'), and 'significar' is less common. Italian 'voler dire' is the everyday phrase too ('che cosa vuol dire?'), and 'significare' is formal. Use 'voler dire' for speaking; use 'significare' for formal text.",
       "forms": {
-        "en": {"lemma": "to mean"},
-        "fr": {"lemma": "signifier", "alt": ["vouloir dire"]},
-        "ar": {"lemma": "عنى", "vocalized": "عَنَى"},
-        "es": {"lemma": "significar", "ipa": "siɣnifiˈkaɾ", "alt": ["quiere decir", "significa"]},
-        "ca": {"lemma": "voler dir", "ipa": "ˈbɔlə ˈdiɾ", "alt": ["vol dir", "significar"]},
-        "it": {"lemma": "voler dire", "ipa": "ˈvɔler ˈdiːre", "alt": ["vuol dire", "significare"]}
+        "en": {
+          "lemma": "to mean"
+        },
+        "fr": {
+          "lemma": "signifier",
+          "alt": [
+            "vouloir dire"
+          ]
+        },
+        "ar": {
+          "lemma": "عنى",
+          "vocalized": "عَنَى"
+        },
+        "es": {
+          "lemma": "significar",
+          "ipa": "siɣnifiˈkaɾ",
+          "alt": [
+            "quiere decir",
+            "significa"
+          ]
+        },
+        "ca": {
+          "lemma": "voler dir",
+          "ipa": "ˈbɔlə ˈdiɾ",
+          "alt": [
+            "vol dir",
+            "significar"
+          ]
+        },
+        "it": {
+          "lemma": "voler dire",
+          "ipa": "ˈvɔler ˈdiːre",
+          "alt": [
+            "vuol dire",
+            "significare"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "significar ~ signifier: same root and meaning, but the Spanish everyday phrase is 'quiere decir'."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan 'voler dir' (lit. 'want to say') is the everyday word; 'significar' sounds formal in Barcelona."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'voler dire' is the everyday form, and it's the same structure as Spanish 'querer decir'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "significar ~ signifier: same root and meaning, but the Spanish everyday phrase is 'quiere decir'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'voler dir' (lit. 'want to say') is the everyday word; 'significar' sounds formal in Barcelona."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'voler dire' is the everyday form, and it's the same structure as Spanish 'querer decir'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "What does 'domicilio' mean? It's on the form.",
-          "fr": "Que veut dire « domicilio » ? C'est écrit sur le formulaire.",
-          "ar": "ماذا تعني «domicilio»؟ إنها مكتوبة في الاستمارة.",
-          "es": "¿Qué [significa] «domicilio»? Sale en el formulario.",
-          "ca": "Què [vol dir] «domicili»? Surt al formulari.",
-          "it": "Che cosa [vuol dire] «domicilio»? Compare sul modulo."}},
-        {"register": "informal", "text": {
-          "en": "That means we have to come back on Monday.",
-          "fr": "Ça veut dire qu'il faut revenir lundi.",
-          "ar": "هذا يعني أنه علينا أن نعود يوم الاثنين.",
-          "es": "Eso [quiere decir] que tenemos que volver el lunes.",
-          "ca": "Això [vol dir] que hem de tornar dilluns.",
-          "it": "Questo [vuol dire] che dobbiamo tornare lunedì."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What does 'domicilio' mean? It's on the form.",
+            "fr": "Que veut dire « domicilio » ? C'est écrit sur le formulaire.",
+            "ar": "ماذا تعني «domicilio»؟ إنها مكتوبة في الاستمارة.",
+            "es": "¿Qué [significa] «domicilio»? Sale en el formulario.",
+            "ca": "Què [vol dir] «domicili»? Surt al formulari.",
+            "it": "Che cosa [vuol dire] «domicilio»? Compare sul modulo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "That means we have to come back on Monday.",
+            "fr": "Ça veut dire qu'il faut revenir lundi.",
+            "ar": "هذا يعني أنه علينا أن نعود يوم الاثنين.",
+            "es": "Eso [quiere decir] que tenemos que volver el lunes.",
+            "ca": "Això [vol dir] que hem de tornar dilluns.",
+            "it": "Questo [vuol dire] che dobbiamo tornare lunedì."
+          }
+        }
       ]
     },
     {
@@ -689,35 +1579,83 @@
       "freq": 3,
       "emoji": "🌐",
       "gloss_en": "to translate",
-      "packs": ["spain_paperwork", "italy_paperwork", "campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "Official documents in Spain and Italy often need a sworn translation ('traducción jurada', 'traduzione giurata'). Ask for it by name. Catalan 'traduir' is close to Spanish 'traducir' but takes the Catalan spelling. Italian 'tradurre' is the cousin.",
       "forms": {
-        "en": {"lemma": "to translate"},
-        "fr": {"lemma": "traduire"},
-        "ar": {"lemma": "ترجم", "vocalized": "تَرْجَمَ"},
-        "es": {"lemma": "traducir", "ipa": "tɾaðuˈθiɾ", "alt": ["traduzco", "traduce"]},
-        "ca": {"lemma": "traduir", "ipa": "tɾəðuˈi", "alt": ["tradueixo", "tradueix"]},
-        "it": {"lemma": "tradurre", "ipa": "tradˈdurre", "alt": ["traduco", "traduce"]}
+        "en": {
+          "lemma": "to translate"
+        },
+        "fr": {
+          "lemma": "traduire"
+        },
+        "ar": {
+          "lemma": "ترجم",
+          "vocalized": "تَرْجَمَ"
+        },
+        "es": {
+          "lemma": "traducir",
+          "ipa": "tɾaðuˈθiɾ",
+          "alt": [
+            "traduzco",
+            "traduce"
+          ]
+        },
+        "ca": {
+          "lemma": "traduir",
+          "ipa": "tɾəðuˈi",
+          "alt": [
+            "tradueixo",
+            "tradueix"
+          ]
+        },
+        "it": {
+          "lemma": "tradurre",
+          "ipa": "tradˈdurre",
+          "alt": [
+            "traduco",
+            "traduce"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "traducir ~ traduir: same root, same meaning."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "traducir ~ tradurre: same Latin root. The Italian 'traduce' and Spanish 'traduce' (usted) are identical."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "traducir ~ traduir: same root, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "traducir ~ tradurre: same Latin root. The Italian 'traduce' and Spanish 'traduce' (usted) are identical."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Could you translate this letter for me? I don't understand it.",
-          "fr": "Vous pouvez me traduire cette lettre ? Je ne la comprends pas.",
-          "ar": "هل يمكنك أن تترجم لي هذه الرسالة؟ لا أفهمها.",
-          "es": "¿Me [traduce] la carta, por favor? No la entiendo.",
-          "ca": "Em [tradueix] la carta, si us plau? No l'entenc.",
-          "it": "Mi [traduce] la lettera, per favore? Non la capisco."}},
-        {"register": "neutral", "text": {
-          "en": "The certificate has to be translated by a sworn translator.",
-          "fr": "Le certificat doit être traduit par un traducteur juré.",
-          "ar": "يجب أن يُترجم الشهادة بواسطة مترجم معتمد.",
-          "es": "El certificado tiene que [traducirlo] un traductor jurado.",
-          "ca": "El certificat l'ha de [traduir] un traductor jurat.",
-          "it": "Il certificato va [tradotto] da un traduttore giurato."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you translate this letter for me? I don't understand it.",
+            "fr": "Vous pouvez me traduire cette lettre ? Je ne la comprends pas.",
+            "ar": "هل يمكنك أن تترجم لي هذه الرسالة؟ لا أفهمها.",
+            "es": "¿Me [traduce] la carta, por favor? No la entiendo.",
+            "ca": "Em [tradueix] la carta, si us plau? No l'entenc.",
+            "it": "Mi [traduce] la lettera, per favore? Non la capisco."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The certificate has to be translated by a sworn translator.",
+            "fr": "Le certificat doit être traduit par un traducteur juré.",
+            "ar": "يجب أن يُترجم الشهادة بواسطة مترجم معتمد.",
+            "es": "El certificado tiene que [traducirlo] un traductor jurado.",
+            "ca": "El certificat l'ha de [traduir] un traductor jurat.",
+            "it": "Il certificato va [tradotto] da un traduttore giurato."
+          }
+        }
       ]
     }
   ]

@@ -1,0 +1,1475 @@
+{
+  "schema_version": 1,
+  "theme": "verbs",
+  "concepts": [
+    {
+      "id": "verbs.understand",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧠",
+      "gloss_en": "to understand",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "'No entiendo' is one of the most useful phrases you'll learn. Italian 'capire' is the everyday word; 'intendere' is 'mean' or 'intend', a false friend of Spanish 'entender'. Catalan 'entendre' is the same as Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "to understand"
+        },
+        "fr": {
+          "lemma": "comprendre"
+        },
+        "ar": {
+          "lemma": "فهم",
+          "vocalized": "فَهِمَ"
+        },
+        "es": {
+          "lemma": "entender",
+          "ipa": "entenˈdeɾ",
+          "alt": [
+            "entiendo",
+            "entiende",
+            "comprender"
+          ]
+        },
+        "ca": {
+          "lemma": "entendre",
+          "ipa": "əntenˈdɾə",
+          "alt": [
+            "entenc",
+            "entens"
+          ]
+        },
+        "it": {
+          "lemma": "capire",
+          "ipa": "kaˈpiːre",
+          "alt": [
+            "capisco",
+            "capisci"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish entender vs Italian intendere: look alike, but intendere means intend or mean. For understand use 'capire'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "entender ~ entendre: same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you understand me? I speak very little Spanish.",
+            "fr": "Vous me comprenez ? Je parle très peu espagnol.",
+            "ar": "هل تفهمني؟ أتكلم الإسبانية قليلًا جدًا.",
+            "es": "¿Me [entiende]? Hablo muy poco español.",
+            "ca": "M'[entens]? Parlo molt poc castellà.",
+            "it": "Mi [capisce]? Parlo pochissimo spagnolo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I don't understand anything in this contract.",
+            "fr": "Je ne comprends rien à ce contrat.",
+            "ar": "لا أفهم شيئًا من هذا العقد.",
+            "es": "No [entiendo] nada de este contrato.",
+            "ca": "No [entenc] res d'aquest contracte.",
+            "it": "Non [capisco] niente di questo contratto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.think",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💭",
+      "gloss_en": "to think",
+      "packs": [],
+      "note": "'Pensar en' = think about; 'pensar de' = have an opinion of ('¿qué piensas de...?'). Italian 'pensare a' is think about, 'penso che' is I think that. Catalan 'pensar' is identical to Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "to think"
+        },
+        "fr": {
+          "lemma": "penser"
+        },
+        "ar": {
+          "lemma": "فكّر",
+          "vocalized": "فَكَّرَ"
+        },
+        "es": {
+          "lemma": "pensar",
+          "ipa": "penˈsaɾ",
+          "alt": [
+            "pienso",
+            "piensas"
+          ]
+        },
+        "ca": {
+          "lemma": "pensar",
+          "ipa": "pənˈsa",
+          "alt": [
+            "penso",
+            "penses"
+          ]
+        },
+        "it": {
+          "lemma": "pensare",
+          "ipa": "penˈsaːre",
+          "alt": [
+            "penso",
+            "pensi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pensar ~ pensare: same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pensar ~ penser: same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "What do you think of the neighbourhood?",
+            "fr": "Tu en penses quoi du quartier ?",
+            "ar": "ماذا تفكر في الحي؟",
+            "es": "¿Qué [piensas] del barrio?",
+            "ca": "Què [penses] del barri?",
+            "it": "Che cosa [pensi] del quartiere?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I think the flat is too expensive for us.",
+            "fr": "Je pense que l'appartement est trop cher pour nous.",
+            "ar": "أعتقد أن الشقة غالية جدًا علينا.",
+            "es": "[Pienso] que el piso es demasiado caro para nosotros.",
+            "ca": "[Penso] que el pis és massa car per a nosaltres.",
+            "it": "[Penso] che l'appartamento sia troppo caro per noi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.believe",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🙏🏽",
+      "gloss_en": "to believe; to think (Spanish colloquial)",
+      "packs": [],
+      "note": "Trap: in Spanish, 'creo que sí' means 'I think so', not 'I believe'. 'Creer en' = believe in. Italian 'credere' is believe; 'credo di sì' is I think so. Catalan 'creure' is the same as Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "to believe"
+        },
+        "fr": {
+          "lemma": "croire"
+        },
+        "ar": {
+          "lemma": "اعتقد",
+          "vocalized": "اِعْتَقَدَ"
+        },
+        "es": {
+          "lemma": "creer",
+          "ipa": "kɾeˈeɾ",
+          "alt": [
+            "creo",
+            "crees"
+          ]
+        },
+        "ca": {
+          "lemma": "creure",
+          "ipa": "ˈkɾewə",
+          "alt": [
+            "crec",
+            "creus"
+          ]
+        },
+        "it": {
+          "lemma": "credere",
+          "ipa": "ˈkrɛːdere",
+          "alt": [
+            "credo",
+            "credi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "creer ~ credere: same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "creer ~ croire: same Latin root credere."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I think so, but it's better to ask at the office.",
+            "fr": "Je crois que oui, mais mieux vaut demander au bureau.",
+            "ar": "أعتقد أن ذلك صحيح، لكن الأفضل أن تسأل في المكتب.",
+            "es": "[Creo] que sí, pero mejor pregunta en la oficina.",
+            "ca": "[Crec] que sí, però millor pregunta a l'oficina.",
+            "it": "[Credo] di sì, ma meglio chiedere in ufficio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I don't think it's possible to change the date today.",
+            "fr": "Je ne crois pas qu'il soit possible de changer la date aujourd'hui.",
+            "ar": "لا أعتقد أن تغيير الموعد ممكن اليوم.",
+            "es": "No [creo] que sea posible cambiar la fecha hoy.",
+            "ca": "No [crec] que sigui possible canviar la data avui.",
+            "it": "Non [credo] che sia possibile cambiare la data oggi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.like",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "👍",
+      "gloss_en": "to like (literally: to please me)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Big trap: 'me gusta' means 'it pleases me'. The thing liked is the subject, so 'me gustan los libros' (plural). French 'j'aime' flips this. Catalan 'agradar' ('m'agrada') and Italian 'piacere' ('mi piace') work the same way.",
+      "forms": {
+        "en": {
+          "lemma": "to like"
+        },
+        "fr": {
+          "lemma": "aimer",
+          "note": "French aimer has a normal subject; Spanish gustar reverses it."
+        },
+        "ar": {
+          "lemma": "أعجب",
+          "vocalized": "أَعْجَبَ"
+        },
+        "es": {
+          "lemma": "gustar",
+          "ipa": "ɣusˈtaɾ",
+          "alt": [
+            "me gusta",
+            "te gusta"
+          ]
+        },
+        "ca": {
+          "lemma": "agradar",
+          "ipa": "əɣɾəˈðaɾ",
+          "alt": [
+            "m'agrada",
+            "t'agrada"
+          ]
+        },
+        "it": {
+          "lemma": "piacere",
+          "ipa": "pjaˈtʃere",
+          "alt": [
+            "mi piace",
+            "ti piace"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'j'aime' has you as subject; Spanish 'me gusta' has the thing as subject ('it pleases me'). Don't translate 'I like' word for word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "gustar and piacere both reverse the subject, so 'mi piace' = 'me gusta'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I like the neighbourhood a lot, it's quiet.",
+            "fr": "J'aime beaucoup le quartier, il est calme.",
+            "ar": "يعجبني الحي كثيرًا، فهو هادئ.",
+            "es": "Me [gusta] mucho el barrio, es tranquilo.",
+            "ca": "M'[agrada] molt el barri, és tranquil.",
+            "it": "Mi [piace] molto il quartiere, è tranquillo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you like coffee, or do you prefer tea?",
+            "fr": "Tu aimes le café ou tu préfères le thé ?",
+            "ar": "هل تحب القهوة أم تفضل الشاي؟",
+            "es": "¿Te [gusta] el café o prefieres el té?",
+            "ca": "T'[agrada] el cafè o prefereixes el te?",
+            "it": "Ti [piace] il caffè o preferisci il tè?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.prefer",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "⭐",
+      "gloss_en": "to prefer",
+      "packs": [],
+      "note": "Spanish 'preferir' is stem-changing (prefiero, prefieres). Use it with a noun or with an infinitive: 'prefiero pagar en efectivo'. Catalan and Italian keep the same structure.",
+      "forms": {
+        "en": {
+          "lemma": "to prefer"
+        },
+        "fr": {
+          "lemma": "préférer"
+        },
+        "ar": {
+          "lemma": "فضّل",
+          "vocalized": "فَضَّلَ"
+        },
+        "es": {
+          "lemma": "preferir",
+          "ipa": "pɾefeˈɾiɾ",
+          "alt": [
+            "prefiero",
+            "prefieres"
+          ]
+        },
+        "ca": {
+          "lemma": "preferir",
+          "ipa": "prəfəˈɾi",
+          "alt": [
+            "prefereixo",
+            "prefereixes"
+          ]
+        },
+        "it": {
+          "lemma": "preferire",
+          "ipa": "prefeˈriːre",
+          "alt": [
+            "preferisco",
+            "preferisci"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "preferir ~ preferire: same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "preferir ~ préférer: same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd prefer to pay in cash, if possible.",
+            "fr": "Je préfère payer en espèces, si possible.",
+            "ar": "أفضّل الدفع نقدًا، إن أمكن.",
+            "es": "[Prefiero] pagar en efectivo, si es posible.",
+            "ca": "[Prefereixo] pagar en efectiu, si és possible.",
+            "it": "[Preferisco] pagare in contanti, se possibile."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Would you prefer to sit inside or on the terrace?",
+            "fr": "Vous préférez vous asseoir à l'intérieur ou en terrasse ?",
+            "ar": "هل تفضّل الجلوس في الداخل أم على الشرفة؟",
+            "es": "¿[Prefiere] sentarse dentro o en la terraza?",
+            "ca": "[Prefereix] seure dins o a la terrassa?",
+            "it": "[Preferisce] sedersi dentro o in terrazza?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.feel",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🫀",
+      "gloss_en": "to feel (a state), to be sorry (lo siento)",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Lo siento' means I'm sorry, from the verb 'sentir' (feel). In Catalan 'sentir' means HEAR, so 'em sento' is not 'I feel' in Catalan; use 'sentir-se' for feel. Italian 'sentirsi' is feel; 'sento' is hear.",
+      "forms": {
+        "en": {
+          "lemma": "to feel"
+        },
+        "fr": {
+          "lemma": "se sentir"
+        },
+        "ar": {
+          "lemma": "شعر",
+          "vocalized": "شَعَرَ"
+        },
+        "es": {
+          "lemma": "sentir",
+          "ipa": "senˈtiɾ",
+          "alt": [
+            "siento",
+            "sientes",
+            "sentirse"
+          ]
+        },
+        "ca": {
+          "lemma": "sentir-se",
+          "ipa": "səŋˈtiɾsə",
+          "alt": [
+            "em sento",
+            "sentir"
+          ]
+        },
+        "it": {
+          "lemma": "sentirsi",
+          "ipa": "senˈtirsi",
+          "alt": [
+            "mi sento",
+            "sentire"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "false_friend",
+          "note": "Spanish sentir = feel; Catalan sentir = hear. 'Ho sento' in Catalan means 'I hear it'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish sentir = feel; Italian sentire = hear. Use 'sentirsi' for feel in Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I feel a bit tired, we'd better head home.",
+            "fr": "Je me sens un peu fatigué, on ferait mieux de rentrer.",
+            "ar": "أشعر بالتعب قليلًا، من الأفضل أن نعود إلى البيت.",
+            "es": "[Me siento] un poco cansado, mejor volvemos a casa.",
+            "ca": "[Em sento] una mica cansat, millor tornem a casa.",
+            "it": "[Mi sento] un po' stanco, meglio tornare a casa."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Sorry, I didn't hear well. Could you repeat?",
+            "fr": "Pardon, je n'ai pas bien entendu. Vous pouvez répéter ?",
+            "ar": "آسف، لم أسمع جيدًا. هل يمكنك أن تكرر؟",
+            "es": "[Lo siento], no he oído bien. ¿Puede repetir?",
+            "ca": "[Ho sento], no ho he sentit bé. Pot repetir?",
+            "it": "[Scusi], non ho sentito bene. Può ripetere?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.matter",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "⚖️",
+      "gloss_en": "to matter, to mind (¿le importa...?)",
+      "packs": [],
+      "note": "'¿Le importa si...?' = Do you mind if...? 'No importa' = it doesn't matter. Catalan 'importar' and Italian 'importare' work the same. Note: the verb also means 'to import' in trade.",
+      "forms": {
+        "en": {
+          "lemma": "to matter"
+        },
+        "fr": {
+          "lemma": "importer",
+          "note": "In French 'importer' is import (goods); for matter use 'ça ne fait rien' or 'peu importe'."
+        },
+        "ar": {
+          "lemma": "اهتمّ",
+          "vocalized": "اِهْتَمَّ"
+        },
+        "es": {
+          "lemma": "importar",
+          "ipa": "impoɾˈtaɾ",
+          "alt": [
+            "importa",
+            "no importa"
+          ]
+        },
+        "ca": {
+          "lemma": "importar",
+          "ipa": "impuɾˈta",
+          "alt": [
+            "importa",
+            "no importa"
+          ]
+        },
+        "it": {
+          "lemma": "importare",
+          "ipa": "importˈaːre",
+          "alt": [
+            "importa",
+            "non importa"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "importar ~ importare: same root and both meanings (matter, import)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "French 'importer' means import; to say 'it doesn't matter' in French use 'ça ne fait rien'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you mind if I open the window?",
+            "fr": "Ça vous dérange si j'ouvre la fenêtre ?",
+            "ar": "هل تمانع إن فتحت النافذة؟",
+            "es": "¿Le [importa] si abro la ventana?",
+            "ca": "T'[importa] que obri la finestra?",
+            "it": "Le [importa] se apro la finestra?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It doesn't matter, we'll sort it out tomorrow.",
+            "fr": "Ce n'est pas grave, on arrange ça demain.",
+            "ar": "لا يهم، سنصلحه غدًا.",
+            "es": "[No importa], lo arreglamos mañana.",
+            "ca": "[No importa], ho arreglem demà.",
+            "it": "[Non importa], lo sistemiamo domani."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.enjoy",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "😄",
+      "gloss_en": "to enjoy",
+      "packs": [],
+      "note": "'¡Que disfrutes!' is the Spanish send-off. 'Disfrutar de' = enjoy something. Catalan 'gaudir' is the literary and Barcelona form. Italian 'godersi' is the reflexive. 'Gozar' (Spanish) is the cousin of Italian 'godere'.",
+      "forms": {
+        "en": {
+          "lemma": "to enjoy"
+        },
+        "fr": {
+          "lemma": "profiter de"
+        },
+        "ar": {
+          "lemma": "استمتع",
+          "vocalized": "اِسْتَمْتَعَ"
+        },
+        "es": {
+          "lemma": "disfrutar",
+          "ipa": "disfɾuˈtaɾ",
+          "alt": [
+            "disfruto",
+            "disfrutas"
+          ]
+        },
+        "ca": {
+          "lemma": "gaudir",
+          "ipa": "ɣəwˈðiɾ",
+          "alt": [
+            "gaudeixo",
+            "gaudeixes"
+          ]
+        },
+        "it": {
+          "lemma": "godersi",
+          "ipa": "ɡoˈdersi",
+          "alt": [
+            "mi godo",
+            "goditi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish disfrutar and Italian godere are different roots; the Spanish cousin of 'godere' is 'gozar'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French 'profiter' means enjoy or make the most of, close to 'disfrutar de'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Enjoy your weekend!",
+            "fr": "Profite bien de ton week-end !",
+            "ar": "استمتع بعطلة نهاية الأسبوع!",
+            "es": "¡[Que disfrutes] del fin de semana!",
+            "ca": "Que [gaudeixis] del cap de setmana!",
+            "it": "Buon fine settimana, [goditi] il weekend!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We really enjoy the terrace in summer.",
+            "fr": "On profite beaucoup de la terrasse en été.",
+            "ar": "نستمتع كثيرًا بالشرفة في الصيف.",
+            "es": "[Disfrutamos] mucho de la terraza en verano.",
+            "ca": "[Gaudim] molt de la terrassa a l'estiu.",
+            "it": "[Godiamo] molto della terrazza in estate."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.get_bored",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🥱",
+      "gloss_en": "to get bored",
+      "packs": [],
+      "note": "Trap: 'aburrido' means BORING ('es aburrido'), and 'estar aburrido' means bored. Catalan 'avorrir-se' is to be bored; 'avorrit' is both. Italian 'annoiarsi' is to be bored; 'annoiare' means to bother someone.",
+      "forms": {
+        "en": {
+          "lemma": "to get bored"
+        },
+        "fr": {
+          "lemma": "s'ennuyer"
+        },
+        "ar": {
+          "lemma": "مَلّ",
+          "vocalized": "مَلَّ"
+        },
+        "es": {
+          "lemma": "aburrirse",
+          "ipa": "aβuˈriɾse",
+          "alt": [
+            "me aburro",
+            "aburrido"
+          ]
+        },
+        "ca": {
+          "lemma": "avorrir-se",
+          "ipa": "əβuˈriɾsə",
+          "alt": [
+            "m'avorreixo",
+            "avorrit"
+          ]
+        },
+        "it": {
+          "lemma": "annoiarsi",
+          "ipa": "annoˈjarsi",
+          "alt": [
+            "mi annoio",
+            "noia"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish aburrirse vs Italian annoiarsi: different roots, same meaning. Italian 'annoiare' = bother someone."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French s'ennuyer; the noun 'ennui' is boredom. Spanish uses 'aburrirse' for the same feeling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I get bored at home on Sundays, shall we go out?",
+            "fr": "Je m'ennuie à la maison le dimanche, on sort ?",
+            "ar": "أمَلّ في البيت أيام الأحد، هل نخرج؟",
+            "es": "Me [aburro] en casa los domingos, ¿salimos?",
+            "ca": "M'[avorreixo] a casa els diumenges, sortim?",
+            "it": "[Mi annoio] a casa la domenica, usciamo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "How boring! Today's class made no sense at all.",
+            "fr": "Quel ennui ! Le cours d'aujourd'hui n'avait aucun sens.",
+            "ar": "يا له من ممل! درس اليوم لا معنى له.",
+            "es": "¡Qué [aburrido]! La clase de hoy no tenía ningún sentido.",
+            "ca": "Quin [avorriment]! La classe d'avui no tenia cap sentit.",
+            "it": "Che [noia]! La lezione di oggi non aveva senso."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.promise",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤞",
+      "gloss_en": "to promise",
+      "packs": [],
+      "note": "'Te lo prometo' = I promise. Spanish 'prometer' + infinitive: 'prometo llamar'. Catalan 'prometre' and Italian 'promettere' are the same root.",
+      "forms": {
+        "en": {
+          "lemma": "to promise"
+        },
+        "fr": {
+          "lemma": "promettre"
+        },
+        "ar": {
+          "lemma": "وعد",
+          "vocalized": "وَعَدَ"
+        },
+        "es": {
+          "lemma": "prometer",
+          "ipa": "pɾomeˈteɾ",
+          "alt": [
+            "prometo",
+            "prometes"
+          ]
+        },
+        "ca": {
+          "lemma": "prometre",
+          "ipa": "pɾəˈmetɾə",
+          "alt": [
+            "prometo",
+            "prometes"
+          ]
+        },
+        "it": {
+          "lemma": "promettere",
+          "ipa": "promˈmɛttere",
+          "alt": [
+            "prometto",
+            "prometti"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "prometer ~ promettere: same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "prometer ~ promettre: same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I promise I'll be back before nine.",
+            "fr": "Je te promets que je rentre avant neuf heures.",
+            "ar": "أعدك أن أعود قبل التاسعة.",
+            "es": "Te lo [prometo]: vuelvo antes de las nueve.",
+            "ca": "T'ho [prometo]: torno abans de les nou.",
+            "it": "Te lo [prometto]: torno prima delle nove."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you promise you won't be late?",
+            "fr": "Tu me promets que tu ne seras pas en retard ?",
+            "ar": "هل تعدني ألّا تتأخر؟",
+            "es": "¿Me [prometes] que no vas a llegar tarde?",
+            "ca": "Em [prometes] que no arribaràs tard?",
+            "it": "Mi [prometti] che non arriverai in ritardo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.see",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "👀",
+      "gloss_en": "to see; to check (¿lo ves?), to see each other (nos vemos)",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "'Nos vemos' = see you (later). 'Ya veo' = I see (I understand). Spanish 'ver' is irregular (veo, ves). Catalan 'veure' and Italian 'vedere' are the same root; 'ci vediamo' is see you.",
+      "forms": {
+        "en": {
+          "lemma": "to see"
+        },
+        "fr": {
+          "lemma": "voir"
+        },
+        "ar": {
+          "lemma": "رأى",
+          "vocalized": "رَأَى"
+        },
+        "es": {
+          "lemma": "ver",
+          "ipa": "beɾ",
+          "alt": [
+            "veo",
+            "ves",
+            "nos vemos"
+          ]
+        },
+        "ca": {
+          "lemma": "veure",
+          "ipa": "ˈβɛuɾə",
+          "alt": [
+            "veig",
+            "veus",
+            "ens veiem"
+          ]
+        },
+        "it": {
+          "lemma": "vedere",
+          "ipa": "veˈdeːre",
+          "alt": [
+            "vedo",
+            "vedi",
+            "ci vediamo"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ver ~ vedere: same Latin root vidēre."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ver ~ voir: same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you check whether the bathroom light works?",
+            "fr": "Tu peux voir si la lumière de la salle de bains marche ?",
+            "ar": "هل يمكنك أن تتحقق إن كان ضوء الحمام يعمل؟",
+            "es": "¿Puedes [ver] si la luz del baño funciona?",
+            "ca": "Pots [veure] si la llum del bany funciona?",
+            "it": "Puoi [vedere] se la luce del bagno funziona?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "See you tomorrow at the library.",
+            "fr": "On se voit demain à la bibliothèque.",
+            "ar": "أراك غدًا في المكتبة.",
+            "es": "[Nos vemos] mañana en la biblioteca.",
+            "ca": "[Ens veiem] demà a la biblioteca.",
+            "it": "[Ci vediamo] domani in biblioteca."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.know_fact",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💡",
+      "gloss_en": "to know (facts, how to do something)",
+      "packs": [],
+      "note": "Use 'saber' for facts and for 'know how to': 'sé cocinar' (I can cook). For people and places use 'conocer'. Italian 'sapere' (facts, how to) vs 'conoscere' (people, places). Irregular: sé, sabes; so, sai. Catalan 'saber' with 'sé'.",
+      "forms": {
+        "en": {
+          "lemma": "to know (a fact)"
+        },
+        "fr": {
+          "lemma": "savoir"
+        },
+        "ar": {
+          "lemma": "علم",
+          "vocalized": "عَلِمَ"
+        },
+        "es": {
+          "lemma": "saber",
+          "ipa": "saˈβeɾ",
+          "alt": [
+            "sé",
+            "sabes"
+          ]
+        },
+        "ca": {
+          "lemma": "saber",
+          "ipa": "səˈβe",
+          "alt": [
+            "sé",
+            "saps"
+          ]
+        },
+        "it": {
+          "lemma": "sapere",
+          "ipa": "saˈpeːre",
+          "alt": [
+            "so",
+            "sai"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "saber ~ sapere: same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "saber ~ savoir: same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I don't know whether the contract includes electricity.",
+            "fr": "Je ne sais pas si le contrat inclut l'électricité.",
+            "ar": "لا أعرف إن كان العقد يشمل الكهرباء.",
+            "es": "No [sé] si el contrato incluye la luz.",
+            "ca": "No [sé] si el contracte inclou la llum.",
+            "it": "Non [so] se il contratto include la luce."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you know how to cook paella?",
+            "fr": "Tu sais faire une paella ?",
+            "ar": "هل تعرف كيف تطبخ الباييلا؟",
+            "es": "¿[Sabes] cocinar paella?",
+            "ca": "[Saps] cuinar paella?",
+            "it": "[Sai] cucinare la paella?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.know_people",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🤗",
+      "gloss_en": "to know (people, places), to have met",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Use 'conocer' for people and places: 'conozco Barcelona'. '¿Nos conocemos?' = Have we met? Catalan 'conèixer', Italian 'conoscere'. Compare with 'saber' for facts.",
+      "forms": {
+        "en": {
+          "lemma": "to know (people)"
+        },
+        "fr": {
+          "lemma": "connaître"
+        },
+        "ar": {
+          "lemma": "عرف",
+          "vocalized": "عَرَفَ"
+        },
+        "es": {
+          "lemma": "conocer",
+          "ipa": "konoˈθeɾ",
+          "alt": [
+            "conozco",
+            "conoces"
+          ]
+        },
+        "ca": {
+          "lemma": "conèixer",
+          "ipa": "kuˈnɛʃə",
+          "alt": [
+            "conec",
+            "coneixes"
+          ]
+        },
+        "it": {
+          "lemma": "conoscere",
+          "ipa": "koˈnoʃʃere",
+          "alt": [
+            "conosco",
+            "conosci"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "conocer ~ conoscere: same root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "conocer ~ conèixer: same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Have we met? I think we saw each other in class.",
+            "fr": "On se connaît ? Je crois qu'on s'est vus en cours.",
+            "ar": "هل نعرف بعضنا؟ أظن أننا رأينا بعضنا في الصف.",
+            "es": "¿Nos [conocemos]? Creo que nos vimos en la clase.",
+            "ca": "Ens [coneixem]? Crec que ens vam veure a classe.",
+            "it": "Ci [conosciamo]? Credo che ci siamo visti a lezione."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I don't know the neighbourhood, can you show it to me?",
+            "fr": "Je ne connais pas le quartier, tu me le fais visiter ?",
+            "ar": "لا أعرف الحي، هل تُريني إياه؟",
+            "es": "No [conozco] el barrio, ¿me lo enseñas?",
+            "ca": "No [conec] el barri, me'l ensenyes?",
+            "it": "Non [conosco] il quartiere, me lo fai vedere?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.learn",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "📚",
+      "gloss_en": "to learn",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Trap: Italian 'apprendere' means learn of (news) in formal use; for learning a language use 'imparare'. Spanish 'aprender' and Catalan 'aprendre' are the same root as French 'apprendre'.",
+      "forms": {
+        "en": {
+          "lemma": "to learn"
+        },
+        "fr": {
+          "lemma": "apprendre"
+        },
+        "ar": {
+          "lemma": "تعلّم",
+          "vocalized": "تَعَلَّمَ"
+        },
+        "es": {
+          "lemma": "aprender",
+          "ipa": "apɾenˈdeɾ",
+          "alt": [
+            "aprendo",
+            "aprendes"
+          ]
+        },
+        "ca": {
+          "lemma": "aprendre",
+          "ipa": "əpɾənˈdɾə",
+          "alt": [
+            "aprenc",
+            "aprens"
+          ]
+        },
+        "it": {
+          "lemma": "imparare",
+          "ipa": "imparˈaːre",
+          "alt": [
+            "imparo",
+            "impari"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "aprender ~ apprendre: same root."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish aprender vs Italian apprendere: apprendere is formal 'learn of'. For learn in Italian use 'imparare'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've been learning Catalan since last year.",
+            "fr": "J'apprends le catalan depuis l'année dernière.",
+            "ar": "أتعلم الكتالانية منذ العام الماضي.",
+            "es": "Estoy [aprendiendo] catalán desde el año pasado.",
+            "ca": "[Estic aprenent] català des de l'any passat.",
+            "it": "[Sto imparando] il catalano dall'anno scorso."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "To learn well, you have to practise every day.",
+            "fr": "Pour bien apprendre, il faut pratiquer chaque jour.",
+            "ar": "لكي تتعلم جيدًا، عليك أن تمارس يوميًا.",
+            "es": "Para [aprender] bien, hay que practicar cada día.",
+            "ca": "Per [aprendre] bé, cal practicar cada dia.",
+            "it": "Per [imparare] bene, bisogna esercitarsi ogni giorno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.teach",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧑‍🏫",
+      "gloss_en": "to teach, to show (how to do something)",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Spanish 'enseñar' also means to show: '¿Me enseña el piso?' = Could you show me the flat? Catalan 'ensenyar' has the same double meaning. Italian 'insegnare' is teach; 'fare vedere' is show.",
+      "forms": {
+        "en": {
+          "lemma": "to teach"
+        },
+        "fr": {
+          "lemma": "enseigner"
+        },
+        "ar": {
+          "lemma": "علّم",
+          "vocalized": "عَلَّمَ"
+        },
+        "es": {
+          "lemma": "enseñar",
+          "ipa": "enseˈɲaɾ",
+          "alt": [
+            "enseño",
+            "enseñas"
+          ]
+        },
+        "ca": {
+          "lemma": "ensenyar",
+          "ipa": "ənsəˈɲa",
+          "alt": [
+            "ensenyo",
+            "ensenyes"
+          ]
+        },
+        "it": {
+          "lemma": "insegnare",
+          "ipa": "insenˈɲaːre",
+          "alt": [
+            "insegno",
+            "insegni"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "enseñar ~ insegnare: same Latin root insignare."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "enseñar ~ enseigner: same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She teaches Italian at the language school.",
+            "fr": "Elle enseigne l'italien à l'école de langues.",
+            "ar": "إنها تُدرّس الإيطالية في معهد اللغات.",
+            "es": "Ella [enseña] italiano en la academia.",
+            "ca": "Ella [ensenya] italià a l'acadèmia.",
+            "it": "Lei [insegna] italiano all'accademia."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you show me how to use the dishwasher?",
+            "fr": "Tu peux m'apprendre à utiliser le lave-vaisselle ?",
+            "ar": "هل تعلّمني كيف أستخدم غسالة الأطباق؟",
+            "es": "¿Me [enseñas] a usar el lavavajillas?",
+            "ca": "Em [ensenyes] a fer servir el rentavaixelles?",
+            "it": "Mi [insegni] a usare la lavastoviglie?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.forget",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🫥",
+      "gloss_en": "to forget",
+      "packs": [],
+      "note": "Spanish often uses 'se me olvidó' (it slipped my mind): the forgotten thing is the subject. 'Olvidarse de' + infinitive = forget to do. Catalan 'oblidar' is the same. Italian 'dimenticare' (reflexive 'dimenticarsi').",
+      "forms": {
+        "en": {
+          "lemma": "to forget"
+        },
+        "fr": {
+          "lemma": "oublier"
+        },
+        "ar": {
+          "lemma": "نسي",
+          "vocalized": "نَسِيَ"
+        },
+        "es": {
+          "lemma": "olvidar",
+          "ipa": "olβiˈdaɾ",
+          "alt": [
+            "olvido",
+            "olvidarse"
+          ]
+        },
+        "ca": {
+          "lemma": "oblidar",
+          "ipa": "uβliˈda",
+          "alt": [
+            "oblido",
+            "oblides"
+          ]
+        },
+        "it": {
+          "lemma": "dimenticare",
+          "ipa": "dimentiˈkaːre",
+          "alt": [
+            "dimentico",
+            "dimentichi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "olvidar ~ oublier: both from Latin oblitare."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish olvidar vs Italian dimenticare: different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, I left the contract at home.",
+            "fr": "Pardon, j'ai oublié le contrat à la maison.",
+            "ar": "عذرًا، نسيت العقد في البيت.",
+            "es": "Perdón, [se me ha olvidado] el contrato en casa.",
+            "ca": "Perdona, [m'he oblidat] el contracte a casa.",
+            "it": "Scusa, [ho dimenticato] il contratto a casa."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't forget to bring the receipt.",
+            "fr": "N'oublie pas d'apporter le justificatif.",
+            "ar": "لا تنسَ أن تحضر الإيصال.",
+            "es": "No [olvides] llevar el justificante.",
+            "ca": "No [oblidis] portar el justificant.",
+            "it": "Non [dimenticare] di portare la ricevuta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.remember",
+      "subtheme": "mind",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔔",
+      "gloss_en": "to remember; to remind",
+      "packs": [],
+      "note": "'Recordar' means remember AND remind: '¿Me recuerdas...?' = Can you remind me...? Spain also says 'acordarse' for remember: '¿te acuerdas?'. Catalan 'recordar' is the same. Italian 'ricordare' is remember and remind too.",
+      "forms": {
+        "en": {
+          "lemma": "to remember"
+        },
+        "fr": {
+          "lemma": "rappeler",
+          "alt": [
+            "se souvenir"
+          ]
+        },
+        "ar": {
+          "lemma": "تذكّر",
+          "vocalized": "تَذَكَّرَ"
+        },
+        "es": {
+          "lemma": "recordar",
+          "ipa": "ɾekoɾˈðaɾ",
+          "alt": [
+            "recuerdo",
+            "acordarse"
+          ]
+        },
+        "ca": {
+          "lemma": "recordar",
+          "ipa": "ɾəkuɾˈða",
+          "alt": [
+            "recordo",
+            "recordes"
+          ]
+        },
+        "it": {
+          "lemma": "ricordare",
+          "ipa": "rikorˈdaːre",
+          "alt": [
+            "ricordo",
+            "ricordi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "recordar ~ ricordare: same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'se souvenir' is remember; 'rappeler' is remind."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Remind me of the flat's address, please.",
+            "fr": "Rappelle-moi l'adresse de l'appartement, s'il te plaît.",
+            "ar": "ذكّرني بعنوان الشقة من فضلك.",
+            "es": "[Recuérdame] la dirección del piso, por favor.",
+            "ca": "[Recorda'm] l'adreça del pis, si us plau.",
+            "it": "[Ricordami] l'indirizzo dell'appartamento, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I don't remember your name, sorry.",
+            "fr": "Je ne me souviens pas de votre nom, désolé.",
+            "ar": "لا أتذكر اسمك، آسف.",
+            "es": "No [recuerdo] su nombre, lo siento.",
+            "ca": "No [recordo] el seu nom, ho sento.",
+            "it": "Non [ricordo] il suo nome, mi scusi."
+          }
+        }
+      ]
+    }
+  ]
+}

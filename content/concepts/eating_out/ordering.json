@@ -1,0 +1,906 @@
+{
+  "schema_version": 1,
+  "theme": "eating_out",
+  "concepts": [
+    {
+      "id": "eating_out.can_i_have",
+      "subtheme": "ordering",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙋",
+      "gloss_en": "can I have…? / could you give me…?",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "Spain: '¿Me pone…?' is formal and '¿Me pones…?' is informal. Barcelona: 'Em posa…?' (formal) and 'Em poses…?' (informal). Finish with the item.",
+      "forms": {
+        "en": {
+          "lemma": "Can I have…?"
+        },
+        "fr": {
+          "lemma": "Je peux avoir… ?"
+        },
+        "ar": {
+          "lemma": "هل يمكنني الحصول على…؟",
+          "vocalized": "هَلْ يُمْكِنُنِي الحُصُولُ عَلَى…؟"
+        },
+        "es": {
+          "lemma": "¿Me pone…?",
+          "alt": [
+            "¿Me pones…?"
+          ],
+          "ipa": "me ˈpone"
+        },
+        "ca": {
+          "lemma": "Em posa…?",
+          "alt": [
+            "Em poses…?"
+          ],
+          "ipa": "əm ˈpɔzə"
+        },
+        "it": {
+          "lemma": "Mi porta…?",
+          "alt": [
+            "Posso avere…?"
+          ],
+          "ipa": "mi ˈpɔrta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same structure: 'me/em' + 'pone/posa'. Catalan uses the pronoun 'em' and drops the 'me'."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "Italian 'Mi porta…?' is the bar version; 'Posso avere…?' is the general one."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I have a black coffee and a glass of water?",
+            "fr": "Je peux avoir un café noir et un verre d'eau ?",
+            "ar": "هل يمكنني الحصول على قهوة سوداء وكأس ماء؟",
+            "es": "[¿Me pone] un café solo y un vaso de agua?",
+            "ca": "[Em posa] un cafè sol i un got d'aigua?",
+            "it": "[Mi porta] un caffè e un bicchiere d'acqua?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I have the menu, please?",
+            "fr": "Je peux avoir la carte, s'il vous plaît ?",
+            "ar": "هل يمكنني الحصول على القائمة من فضلك؟",
+            "es": "[¿Me pones] la carta, por favor?",
+            "ca": "[Em poses] la carta, si us plau?",
+            "it": "[Posso avere] il menù, per favore?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.i_would_like",
+      "subtheme": "ordering",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙏",
+      "gloss_en": "I would like… (polite request)",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "Use this for polite ordering in all three countries. In Spain 'quisiera' is the most polite form; 'quiero' sounds blunt in a restaurant.",
+      "forms": {
+        "en": {
+          "lemma": "I'd like…"
+        },
+        "fr": {
+          "lemma": "Je voudrais…"
+        },
+        "ar": {
+          "lemma": "أود…",
+          "vocalized": "أُودُّ…"
+        },
+        "es": {
+          "lemma": "Quisiera…",
+          "alt": [
+            "Querría…"
+          ],
+          "ipa": "kiˈsjeɾa"
+        },
+        "ca": {
+          "lemma": "Voldria…",
+          "ipa": "βolˈdɾiə"
+        },
+        "it": {
+          "lemma": "Vorrei…",
+          "ipa": "vorˈrɛi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'Vorrei…' and Spanish 'Quisiera…' are both the conditional of 'want'. The root changes: 'volere' vs 'querer'."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Voldria' and 'vorrei' come from the same Latin verb."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like the set lunch, please.",
+            "fr": "Je voudrais le menu du jour, s'il vous plaît.",
+            "ar": "أود قائمة الغداء من فضلك.",
+            "es": "[Quisiera] el menú del día, por favor.",
+            "ca": "[Voldria] el menú del dia, si us plau.",
+            "it": "[Vorrei] il menù del giorno, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like a table for three, if possible by the window.",
+            "fr": "Je voudrais une table pour trois, si possible près de la fenêtre.",
+            "ar": "أود طاولة لثلاثة أشخاص، إن أمكن بجانب النافذة.",
+            "es": "[Quisiera] una mesa para tres, si es posible junto a la ventana.",
+            "ca": "[Voldria] una taula per a tres, si és possible al costat de la finestra.",
+            "it": "[Vorrei] un tavolo per tre, se possibile vicino alla finestra."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.to_go",
+      "subtheme": "ordering",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥡",
+      "gloss_en": "to go (takeaway)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Italians also say 'da asporto'. Catalan 'per emportar' is the local form; 'per portar' is not used for takeaway.",
+      "forms": {
+        "en": {
+          "lemma": "to go"
+        },
+        "fr": {
+          "lemma": "à emporter"
+        },
+        "ar": {
+          "lemma": "للذهاب",
+          "vocalized": "لِلذَّهَاب"
+        },
+        "es": {
+          "lemma": "para llevar",
+          "ipa": "ˈpaɾa ʎeˈβaɾ"
+        },
+        "ca": {
+          "lemma": "per emportar",
+          "ipa": "pəɾ əmpurˈta"
+        },
+        "it": {
+          "lemma": "da portare via",
+          "alt": [
+            "da asporto"
+          ],
+          "ipa": "daporˈtare ˈvia"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'llevar' and Italian 'portare' both mean carry, but the takeaway phrase is built differently."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I have the pizza to go, please?",
+            "fr": "La pizza à emporter, s'il vous plaît.",
+            "ar": "هل يمكنني طلب البيتزا للذهاب من فضلك؟",
+            "es": "¿Me pone la pizza [para llevar], por favor?",
+            "ca": "Em posa la pizza [per emportar], si us plau?",
+            "it": "Mi dà la pizza [da portare via], per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two sandwiches to go, please, we're in a hurry.",
+            "fr": "Deux sandwichs à emporter, s'il vous plaît, on est pressés.",
+            "ar": "شطيرتان للذهاب من فضلكم، فنحن في عجلة.",
+            "es": "Dos bocadillos [para llevar], por favor, tenemos prisa.",
+            "ca": "Dos entrepans [per emportar], si us plau, tenim pressa.",
+            "it": "Due panini [da portare via], per favore, abbiamo fretta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.anything_else",
+      "subtheme": "ordering",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🤔",
+      "gloss_en": "anything else?",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "Waiters ask this at the end of ordering. In Barcelona 'Res més?' is the usual form. Catalan 'res' also means 'nothing', which is a trap if you're expecting 'algo'.",
+      "forms": {
+        "en": {
+          "lemma": "anything else?"
+        },
+        "fr": {
+          "lemma": "Autre chose ?"
+        },
+        "ar": {
+          "lemma": "هل تريد شيئًا آخر؟",
+          "vocalized": "هَلْ تُرِيدُ شَيْئًا آخَرَ؟"
+        },
+        "es": {
+          "lemma": "¿Algo más?",
+          "ipa": "ˈalɣo ˈmas"
+        },
+        "ca": {
+          "lemma": "Res més?",
+          "ipa": "ˈrɛs ˈmɛs"
+        },
+        "it": {
+          "lemma": "Altro?",
+          "alt": [
+            "Basta così?"
+          ],
+          "ipa": "ˈaltro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "false_friend",
+          "note": "Catalan 'res' means 'nothing' in most uses (like Spanish 'nada'), but 'res més?' means 'anything else?'. Don't translate it as 'nothing more'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Anything else? No, that's all, thank you.",
+            "fr": "Autre chose ? Non, c'est tout, merci.",
+            "ar": "هل تريد شيئًا آخر؟ لا، هذا كل شيء، شكرًا.",
+            "es": "[¿Algo más]? No, eso es todo, gracias.",
+            "ca": "[Res més]? No, això és tot, gràcies.",
+            "it": "[Altro]? No, basta così, grazie."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Anything else for you guys?",
+            "fr": "Autre chose pour vous ?",
+            "ar": "هل تريدون شيئًا آخر؟",
+            "es": "¿[Algo más] para vosotros?",
+            "ca": "[Res més] per a vosaltres?",
+            "it": "[Altro] per voi?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.same_again",
+      "subtheme": "ordering",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔁",
+      "gloss_en": "the same again, please",
+      "packs": [],
+      "forms": {
+        "en": {
+          "lemma": "the same again, please"
+        },
+        "fr": {
+          "lemma": "La même chose, s'il vous plaît"
+        },
+        "ar": {
+          "lemma": "نفس الشيء، من فضلك",
+          "vocalized": "نَفْسَ الشَّيْءِ، مِنْ فَضْلِكَ"
+        },
+        "es": {
+          "lemma": "Lo mismo, por favor",
+          "ipa": "lo ˈmismo poɾ faˈβoɾ"
+        },
+        "ca": {
+          "lemma": "El mateix, si us plau",
+          "ipa": "əl məˈtɛʃ si us ˈplaw"
+        },
+        "it": {
+          "lemma": "Lo stesso, per favore",
+          "ipa": "lo ˈstesso per faˈvore"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'lo mismo' and Italian 'lo stesso' use different words for 'same'. Both are used at the bar for a refill."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Same again, please, and the bill when you can.",
+            "fr": "La même chose, s'il vous plaît, et l'addition quand vous pourrez.",
+            "ar": "نفس الشيء من فضلك، والحساب عندما تستطيع.",
+            "es": "[Lo mismo], por favor, y la cuenta cuando pueda.",
+            "ca": "[El mateix], si us plau, i el compte quan pugui.",
+            "it": "[Lo stesso], per favore, e il conto quando può."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Another beer for me, same again for him.",
+            "fr": "Une autre bière pour moi, la même chose pour lui.",
+            "ar": "بيرة أخرى لي، ونفس الشيء له.",
+            "es": "Otra cerveza para mí, [lo mismo] para él.",
+            "ca": "Una altra cervesa per a mi, [el mateix] per a ell.",
+            "it": "Un'altra birra per me, [lo stesso] per lui."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.recommend",
+      "subtheme": "ordering",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "💡",
+      "gloss_en": "what do you recommend?",
+      "packs": [],
+      "note": "Ask this when you don't know the dishes. In Italy the waiter may say 'la specialità della casa' (the house speciality).",
+      "forms": {
+        "en": {
+          "lemma": "What do you recommend?"
+        },
+        "fr": {
+          "lemma": "Qu'est-ce que vous me conseillez ?"
+        },
+        "ar": {
+          "lemma": "ماذا تنصحني؟",
+          "vocalized": "مَاذَا تَنْصَحُنِي؟"
+        },
+        "es": {
+          "lemma": "¿Qué me recomienda?",
+          "alt": [
+            "¿Qué me recomiendas?"
+          ],
+          "ipa": "ke me rekoˈmjenda"
+        },
+        "ca": {
+          "lemma": "Què em recomana?",
+          "alt": [
+            "Què em recomanes?"
+          ],
+          "ipa": "kə əm rəkuˈmanə"
+        },
+        "it": {
+          "lemma": "Cosa mi consiglia?",
+          "ipa": "ˈkɔza mi konˈsiʎa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Spanish 'recomendar' and French 'recommander' share a root, but the French polite 'vous' form is more formal than Spanish 'usted'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What do you recommend? I've never tried this place before.",
+            "fr": "Qu'est-ce que vous me conseillez ? Je n'ai jamais essayé cet endroit.",
+            "ar": "ماذا تنصحني؟ لم أجرب هذا المكان من قبل.",
+            "es": "[¿Qué me recomienda]? Nunca he venido a este sitio.",
+            "ca": "[Què em recomana]? Mai no he vingut en aquest lloc.",
+            "it": "[Cosa mi consiglia]? Non sono mai stato qui."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What do you recommend for someone who doesn't eat pork?",
+            "fr": "Qu'est-ce que vous me conseillez si je ne mange pas de porc ?",
+            "ar": "ماذا تنصحني إن كنت لا أأكل لحم الخنزير؟",
+            "es": "[¿Qué me recomienda] si no como cerdo?",
+            "ca": "[Què em recomana] si no menjo porc?",
+            "it": "[Cosa mi consiglia] se non mangio maiale?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.whats_in_it",
+      "subtheme": "ordering",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧂",
+      "gloss_en": "what's in it?",
+      "packs": [],
+      "forms": {
+        "en": {
+          "lemma": "What's in it?"
+        },
+        "fr": {
+          "lemma": "Qu'est-ce qu'il y a dedans ?"
+        },
+        "ar": {
+          "lemma": "ماذا يحتوي؟",
+          "vocalized": "مَاذَا يَحْتَوِي؟"
+        },
+        "es": {
+          "lemma": "¿Qué lleva?",
+          "ipa": "ke ˈʎeβa"
+        },
+        "ca": {
+          "lemma": "Què du?",
+          "ipa": "kə ˈdu"
+        },
+        "it": {
+          "lemma": "Cosa c'è dentro?",
+          "alt": [
+            "Cosa contiene?"
+          ],
+          "ipa": "ˈkɔza tʃɛ ˈdentro"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "divergent",
+          "note": "Catalan 'Què du?' uses the verb 'dur' (carry), while Spanish 'lleva' uses 'llevar' (carry or include)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What's in the sauce? I'm allergic to nuts.",
+            "fr": "Qu'est-ce qu'il y a dans la sauce ? Je suis allergique aux noix.",
+            "ar": "ماذا يوجد في الصلصة؟ أنا أعاني من حساسية من المكسرات.",
+            "es": "[¿Qué lleva] la salsa? Soy alérgico a los frutos secos.",
+            "ca": "[Què du] la salsa? Sóc al·lèrgic als fruits secs.",
+            "it": "[Cosa c'è dentro] la salsa? Sono allergico alla frutta secca."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What's in the cake, butter or oil?",
+            "fr": "Qu'est-ce qu'il y a dans le gâteau, du beurre ou de l'huile ?",
+            "ar": "ماذا يوجد في الكعكة، زبدة أم زيت؟",
+            "es": "[¿Qué lleva] el pastel, mantequilla o aceite?",
+            "ca": "[Què du] el pastís, mantega o oli?",
+            "it": "[Cosa c'è dentro] la torta, burro o olio?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.call_waiter",
+      "subtheme": "ordering",
+      "pos": "interj",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🙋‍♂️",
+      "gloss_en": "excuse me! (to get the waiter's attention)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Spanish 'Oiga' sounds rude in a bar; 'Perdone' or '¡Por favor!' is normal. Italians say 'Scusi'. Avoid snapping or whistling in Spain and Italy.",
+      "forms": {
+        "en": {
+          "lemma": "Excuse me!"
+        },
+        "fr": {
+          "lemma": "Excusez-moi !"
+        },
+        "ar": {
+          "lemma": "عفوًا!",
+          "vocalized": "عَفْوًا!"
+        },
+        "es": {
+          "lemma": "¡Perdone!",
+          "alt": [
+            "¡Perdona!",
+            "¡Por favor!"
+          ],
+          "ipa": "perˈðone"
+        },
+        "ca": {
+          "lemma": "Perdoni!",
+          "alt": [
+            "Perdona!"
+          ],
+          "ipa": "pəɾˈðoni"
+        },
+        "it": {
+          "lemma": "Scusi!",
+          "alt": [
+            "Mi scusi!"
+          ],
+          "ipa": "ˈskuzi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'Perdone' and Italian 'Scusi' both mean excuse me, with different roots (perdonar vs scusare)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me! Could we have the bill, please?",
+            "fr": "Excusez-moi ! L'addition, s'il vous plaît ?",
+            "ar": "عفوًا! هل يمكننا الحصول على الحساب من فضلك؟",
+            "es": "[¡Perdone!] ¿Nos trae la cuenta, por favor?",
+            "ca": "[Perdoni!] Ens porta el compte, si us plau?",
+            "it": "[Scusi!] Ci porta il conto, per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Excuse me! One more water, please.",
+            "fr": "Excusez-moi ! Encore une eau, s'il vous plaît.",
+            "ar": "عفوًا! كأس ماء أخرى من فضلك.",
+            "es": "¡[Perdona]! Otra agua, por favor.",
+            "ca": "[Perdona]! Una altra aigua, si us plau.",
+            "it": "[Scusa]! Un'altra acqua, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.do_you_have",
+      "subtheme": "ordering",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "❓",
+      "gloss_en": "do you have…?",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Address the staff in the plural ('ustedes', 'vostès', 'voi') when asking a bar or restaurant. It is the normal polite form and avoids the informal 'tú' with staff.",
+      "forms": {
+        "en": {
+          "lemma": "Do you have…?"
+        },
+        "fr": {
+          "lemma": "Vous avez… ?"
+        },
+        "ar": {
+          "lemma": "هل عندكم…؟",
+          "vocalized": "هَلْ عِنْدَكُمْ…؟"
+        },
+        "es": {
+          "lemma": "¿Tienen…?",
+          "ipa": "ˈtjenen"
+        },
+        "ca": {
+          "lemma": "Teniu…?",
+          "ipa": "təˈniu"
+        },
+        "it": {
+          "lemma": "Avete…?",
+          "ipa": "aˈvete"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "'Tienen' and 'avez' both use the plural 'you'. French uses 'avoir', Spanish 'tener'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have anything without gluten?",
+            "fr": "Vous avez quelque chose sans gluten ?",
+            "ar": "هل عندكم شيء خالٍ من الغلوتين؟",
+            "es": "¿[Tienen] algo sin gluten?",
+            "ca": "[Teniu] alguna cosa sense gluten?",
+            "it": "[Avete] qualcosa senza glutine?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a table for four outside?",
+            "fr": "Vous avez une table pour quatre dehors ?",
+            "ar": "هل عندكم طاولة لأربعة في الخارج؟",
+            "es": "¿[Tienen] una mesa para cuatro fuera?",
+            "ca": "[Teniu] una taula per a quatre fora?",
+            "it": "[Avete] un tavolo per quattro fuori?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.vegetarian",
+      "subtheme": "ordering",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🥬",
+      "gloss_en": "vegetarian",
+      "packs": [],
+      "note": "Many Spanish dishes called 'vegetarian' still have ham or fish stock. Ask '¿Lleva jamón o caldo de carne?' before you order.",
+      "forms": {
+        "en": {
+          "lemma": "vegetarian"
+        },
+        "fr": {
+          "lemma": "végétarien"
+        },
+        "ar": {
+          "lemma": "نباتي",
+          "vocalized": "نَبَاتِيٌّ"
+        },
+        "es": {
+          "lemma": "vegetariano",
+          "ipa": "beɣetaˈɾjano"
+        },
+        "ca": {
+          "lemma": "vegetarià",
+          "ipa": "bəʒətəˈɾjà"
+        },
+        "it": {
+          "lemma": "vegetariano",
+          "ipa": "vedʒetaˈrjano"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm vegetarian, does this soup contain meat stock?",
+            "fr": "Je suis végétarien, cette soupe contient-elle du bouillon de viande ?",
+            "ar": "أنا نباتي، هل تحتوي هذه الحساء على مرق لحم؟",
+            "es": "Soy [vegetariano], ¿esta sopa lleva caldo de carne?",
+            "ca": "Sóc [vegetarià], aquesta sopa du brou de carn?",
+            "it": "Sono [vegetariano], questa zuppa ha il brodo di carne?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a vegetarian option for the main course?",
+            "fr": "Y a-t-il une option végétarienne pour le plat principal ?",
+            "ar": "هل توجد خيارات نباتية للطبق الرئيسي؟",
+            "es": "¿Hay alguna opción [vegetariana] para el segundo?",
+            "ca": "Hi ha alguna opció [vegetariana] per al segon plat?",
+            "it": "C'è un'opzione [vegetariana] per il secondo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.allergy",
+      "subtheme": "ordering",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "⚠️",
+      "gloss_en": "allergy",
+      "packs": [
+        "doctor_pharmacy",
+        "emergency"
+      ],
+      "note": "EU restaurants must tell you about 14 allergens. Say 'Soy alérgico a…' (es), 'Sóc al·lèrgic a…' (ca), 'Sono allergico a…' (it) and name the food.",
+      "forms": {
+        "en": {
+          "lemma": "allergy"
+        },
+        "fr": {
+          "lemma": "allergie",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "حساسية",
+          "vocalized": "حَسَاسِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "alergia",
+          "gender": "f",
+          "article": "la",
+          "plural": "alergias",
+          "ipa": "aleɾˈxia"
+        },
+        "ca": {
+          "lemma": "al·lèrgia",
+          "gender": "f",
+          "article": "l'",
+          "plural": "al·lèrgies",
+          "ipa": "əˈʎɛrʒiə"
+        },
+        "it": {
+          "lemma": "allergia",
+          "gender": "f",
+          "article": "l'",
+          "plural": "allergie",
+          "ipa": "alleɾˈdʒia"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "partial_cognate",
+          "note": "Catalan keeps the 'l·l' and the accent; it's the same word as Spanish 'alergia'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have a nut allergy, so I can't eat anything with almonds.",
+            "fr": "J'ai une allergie aux noix, donc je ne peux rien manger avec des amandes.",
+            "ar": "عندي حساسية من المكسرات، لذلك لا أستطيع أكل أي شيء فيه لوز.",
+            "es": "Tengo [alergia] a los frutos secos, no puedo comer nada con almendras.",
+            "ca": "Tinc [al·lèrgia] als fruits secs, no puc menjar res amb ametlles.",
+            "it": "Ho un'[allergia] alla frutta secca, non posso mangiare nulla con le mandorle."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a list of allergens for the dishes?",
+            "fr": "Vous avez une liste des allergènes pour les plats ?",
+            "ar": "هل لديكم قائمة بمسببات الحساسية للأطباق؟",
+            "es": "¿Tienen una lista de los [alérgenos] de los platos?",
+            "ca": "Teniu una llista dels [al·lergògens] dels plats?",
+            "it": "Avete una lista degli [allergeni] dei piatti?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.without",
+      "subtheme": "ordering",
+      "pos": "prep",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🚫",
+      "gloss_en": "without",
+      "packs": [],
+      "note": "Use 'sin' / 'sense' / 'senza' with the item: 'sin hielo' (no ice), 'sense gluten', 'senza glutine'.",
+      "forms": {
+        "en": {
+          "lemma": "without"
+        },
+        "fr": {
+          "lemma": "sans"
+        },
+        "ar": {
+          "lemma": "بدون",
+          "vocalized": "بِدُونَ"
+        },
+        "es": {
+          "lemma": "sin",
+          "ipa": "sin"
+        },
+        "ca": {
+          "lemma": "sense",
+          "ipa": "ˈsɛnsə"
+        },
+        "it": {
+          "lemma": "senza",
+          "ipa": "ˈsɛntsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "partial_cognate",
+          "note": "Same word family. Catalan 'sense' is the usual form in Barcelona; 'sin' is understood."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A water without ice, please.",
+            "fr": "Une eau sans glaçons, s'il vous plaît.",
+            "ar": "ماء بدون ثلج من فضلك.",
+            "es": "Un agua [sin] hielo, por favor.",
+            "ca": "Una aigua [sense] gel, si us plau.",
+            "it": "Un'acqua [senza] ghiaccio, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I have the pasta without cheese?",
+            "fr": "Je peux avoir les pâtes sans fromage ?",
+            "ar": "هل يمكنني الحصول على المعكرونة بدون جبن؟",
+            "es": "¿Puedo tomar la pasta [sin] queso?",
+            "ca": "Puc prendre la pasta [sense] formatge?",
+            "it": "Posso avere la pasta [senza] formaggio?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1387 @@
+{
+  "schema_version": 1,
+  "theme": "health",
+  "concepts": [
+    {
+      "id": "health.fever",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🤒",
+      "gloss_en": "fever",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Tener fiebre' is the usual Spanish phrase; 'tengo 38 de fiebre' is how people give a temperature. Italians say 'avere la febbre'.",
+      "forms": {
+        "en": {
+          "lemma": "fever"
+        },
+        "fr": {
+          "lemma": "fièvre",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "حمى",
+          "vocalized": "حُمَّى",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "fiebre",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈfjeβɾe"
+        },
+        "ca": {
+          "lemma": "febre",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈfɛβɾə"
+        },
+        "it": {
+          "lemma": "febbre",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈfɛbbre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "fiebre ~ fièvre, both from Latin febris."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've had a fever since last night and I can't sleep.",
+            "fr": "J'ai de la fièvre depuis hier soir et je n'arrive pas à dormir.",
+            "ar": "عندي حمى منذ مساء أمس ولا أستطيع النوم.",
+            "es": "Tengo [fiebre] desde anoche y no puedo dormir.",
+            "ca": "Tinc [febre] des d'ahir a la nit i no puc dormir.",
+            "it": "Ho la [febbre] da ieri sera e non riesco a dormire."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My temperature is high, more than thirty-nine degrees.",
+            "fr": "J'ai une température élevée, plus de trente-neuf degrés.",
+            "ar": "درجة حرارتي مرتفعة، أكثر من تسعة وثلاثين درجة.",
+            "es": "Tengo [fiebre] alta, más de treinta y nueve grados.",
+            "ca": "Tinc [febre] alta, més de trenta-nou graus.",
+            "it": "Ho [la febbre] alta, più di trentanove gradi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.cough",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "😷",
+      "gloss_en": "cough",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Dry cough is 'tos seca' in Spain and 'tosse secca' in Italy; a cough with phlegm is 'tos con flema' or 'tos productiva'.",
+      "forms": {
+        "en": {
+          "lemma": "cough"
+        },
+        "fr": {
+          "lemma": "toux",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "سعال",
+          "vocalized": "سُعَال",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "tos",
+          "gender": "f",
+          "article": "la",
+          "ipa": "tos"
+        },
+        "ca": {
+          "lemma": "tos",
+          "gender": "f",
+          "article": "la",
+          "ipa": "tɔs"
+        },
+        "it": {
+          "lemma": "tosse",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈtɔsse"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "tos ~ toux, both from Latin tussis."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've had a dry cough for a week.",
+            "fr": "J'ai une toux sèche depuis une semaine.",
+            "ar": "عندي سعال جاف منذ أسبوع.",
+            "es": "Tengo [tos] seca desde hace una semana.",
+            "ca": "Tinc [tos] seca des de fa una setmana.",
+            "it": "Ho una [tosse] secca da una settimana."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is the cough productive, or is it dry?",
+            "fr": "La toux est-elle grasse ou sèche ?",
+            "ar": "هل السعال مصحوب ببلغم أم جاف؟",
+            "es": "¿La [tos] es con flema o es seca?",
+            "ca": "La [tos] és amb flegma o és seca?",
+            "it": "La [tosse] è grassa o secca?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.headache",
+      "subtheme": "symptoms",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🤕",
+      "gloss_en": "headache",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Spanish says 'dolor de cabeza' (or 'me duele la cabeza'); Catalan and Italian say 'mal de cap' and 'mal di testa'. The word 'mal' carries the meaning, not 'dolor'.",
+      "forms": {
+        "en": {
+          "lemma": "headache"
+        },
+        "fr": {
+          "lemma": "mal de tête"
+        },
+        "ar": {
+          "lemma": "صداع",
+          "vocalized": "صُدَاع"
+        },
+        "es": {
+          "lemma": "dolor de cabeza",
+          "alt": [
+            "me duele la cabeza"
+          ],
+          "ipa": "doˈloɾ de kaˈβeθa"
+        },
+        "ca": {
+          "lemma": "mal de cap",
+          "ipa": "mal də ˈkap"
+        },
+        "it": {
+          "lemma": "mal di testa",
+          "ipa": "mal di ˈtɛsta"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "calque",
+          "note": "'mal di testa' and 'mal de tête' both use 'mal de' plus body part. Same structure, so you can build it from French."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'dolor' vs Catalan 'mal'. Don't say 'dolor de cap'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've had a headache since this morning.",
+            "fr": "J'ai mal à la tête depuis ce matin.",
+            "ar": "أشعر بصداع منذ هذا الصباح.",
+            "es": "Tengo [dolor de cabeza] desde esta mañana, no sé por qué.",
+            "ca": "Tinc [mal de cap] des d'aquest matí, no sé per què.",
+            "it": "Ho [mal di testa] da stamattina, non so perché."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Got any painkillers? My head is killing me.",
+            "fr": "Tu as un antidouleur ? J'ai une migraine de malade.",
+            "ar": "هل عندك مسكن؟ رأسي يؤلمني كثيرا.",
+            "es": "¿Tienes algo para el [dolor de cabeza]? Me estoy muriendo.",
+            "ca": "Tens alguna cosa per al [mal de cap]? Em fa morir.",
+            "it": "Hai qualcosa per il [mal di testa]? Non ce la faccio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.stomachache",
+      "subtheme": "symptoms",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🤢",
+      "gloss_en": "stomachache",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Barriga' is the everyday Spanish word for belly, 'estómago' is the stomach. Catalan 'panxa' is informal; 'mal de panxa' is what people say at home.",
+      "forms": {
+        "en": {
+          "lemma": "stomachache"
+        },
+        "fr": {
+          "lemma": "mal au ventre"
+        },
+        "ar": {
+          "lemma": "وجع البطن",
+          "vocalized": "وَجَعُ الْبَطْنِ"
+        },
+        "es": {
+          "lemma": "dolor de barriga",
+          "alt": [
+            "dolor de estómago"
+          ],
+          "ipa": "doˈloɾ de βaˈriɣa"
+        },
+        "ca": {
+          "lemma": "mal de panxa",
+          "ipa": "mal də ˈpanʃə"
+        },
+        "it": {
+          "lemma": "mal di pancia",
+          "ipa": "mal di ˈpantʃa"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "calque",
+          "note": "'mal di pancia' ~ 'mal au ventre'. Same 'mal' pattern as headache."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've had a stomachache after every meal this week.",
+            "fr": "J'ai mal au ventre après chaque repas cette semaine.",
+            "ar": "أعاني من وجع في البطن بعد كل وجبة هذا الأسبوع.",
+            "es": "Tengo [dolor de barriga] después de cada comida desde el lunes.",
+            "ca": "Tinc [mal de panxa] després de cada àpat des de dilluns.",
+            "it": "Ho [mal di pancia] dopo ogni pasto da lunedì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I had a stomachache last night and couldn't sleep.",
+            "fr": "J'ai eu mal au ventre cette nuit et je n'ai pas dormi.",
+            "ar": "عانيت من وجع في البطن الليلة الماضية ولم أنم.",
+            "es": "Anoche tuve [dolor de barriga] y no pude dormir.",
+            "ca": "Ahir a la nit vaig tenir [mal de panxa] i no vaig poder dormir.",
+            "it": "Ieri notte ho avuto [mal di pancia] e non ho dormito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.sore_throat",
+      "subtheme": "symptoms",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "😣",
+      "gloss_en": "sore throat",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Catalan the everyday phrase is 'mal de coll' (coll = neck), not 'mal de gola'. Italians say 'mal di gola'.",
+      "forms": {
+        "en": {
+          "lemma": "sore throat"
+        },
+        "fr": {
+          "lemma": "mal à la gorge"
+        },
+        "ar": {
+          "lemma": "ألم في الحلق",
+          "vocalized": "أَلَمٌ فِي الْحَلْقِ"
+        },
+        "es": {
+          "lemma": "dolor de garganta",
+          "ipa": "doˈloɾ de ɣaɾˈɣanta"
+        },
+        "ca": {
+          "lemma": "mal de coll",
+          "ipa": "mal də ˈkoʎ"
+        },
+        "it": {
+          "lemma": "mal di gola",
+          "ipa": "mal di ˈɡɔla"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'garganta' is the throat; in Catalan 'coll' takes that role here, while 'gola' is the throat in Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have a sore throat and it hurts to swallow.",
+            "fr": "J'ai mal à la gorge et j'ai du mal à avaler.",
+            "ar": "عندي ألم في الحلق وأجد صعوبة في البلع.",
+            "es": "Tengo [dolor de garganta] y me cuesta tragar.",
+            "ca": "Tinc [mal de coll] i em costa empassar saliva.",
+            "it": "Ho [mal di gola] e mi fa male deglutire."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My throat has been sore since the weekend.",
+            "fr": "J'ai mal à la gorge depuis le week-end.",
+            "ar": "حلقي يؤلمني منذ نهاية الأسبوع.",
+            "es": "Tengo [dolor de garganta] desde el fin de semana.",
+            "ca": "Tinc [mal de coll] des del cap de setmana.",
+            "it": "Ho [mal di gola] dal fine settimana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.pain",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "😖",
+      "gloss_en": "pain",
+      "packs": [
+        "doctor_pharmacy",
+        "emergency"
+      ],
+      "note": "Use 'dolor' for a specific ache. In Spain, 'tener dolor' sounds clinical; people usually say 'me duele' + body part.",
+      "forms": {
+        "en": {
+          "lemma": "pain"
+        },
+        "fr": {
+          "lemma": "douleur",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "ألم",
+          "vocalized": "أَلَم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "dolor",
+          "gender": "m",
+          "article": "el",
+          "plural": "dolores",
+          "ipa": "doˈloɾ"
+        },
+        "ca": {
+          "lemma": "dolor",
+          "gender": "m",
+          "article": "el",
+          "plural": "dolors",
+          "ipa": "duˈɫo"
+        },
+        "it": {
+          "lemma": "dolore",
+          "gender": "m",
+          "article": "il",
+          "plural": "dolori",
+          "ipa": "doˈloːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "dolor ~ douleur, both from Latin dolor."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have a very strong pain in my side.",
+            "fr": "J'ai une douleur très forte sur le côté.",
+            "ar": "عندي ألم شديد في الجانب.",
+            "es": "Tengo un [dolor] muy fuerte en el costado.",
+            "ca": "Tinc un [dolor] molt fort al costat.",
+            "it": "Ho un [dolore] molto forte sul fianco."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "On a scale from one to ten, how bad is the pain?",
+            "fr": "Sur une échelle de un à dix, quelle est l'intensité de la douleur ?",
+            "ar": "على مقياس من واحد إلى عشرة، ما درجة الألم؟",
+            "es": "Del uno al diez, ¿qué intensidad tiene el [dolor]?",
+            "ca": "Del u al deu, quina intensitat té el [dolor]?",
+            "it": "Da uno a dieci, quanto è forte il [dolore]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.bleeding",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🩸",
+      "gloss_en": "bleeding (haemorrhage)",
+      "packs": [
+        "emergency"
+      ],
+      "note": "For everyday cuts, 'sangrar' (verb) is enough. 'Hemorragia' is the word for serious bleeding, and it's the one to use when calling for help.",
+      "forms": {
+        "en": {
+          "lemma": "bleeding"
+        },
+        "fr": {
+          "lemma": "hémorragie",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "نزيف",
+          "vocalized": "نَزِيف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "hemorragia",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "sangrado"
+          ],
+          "ipa": "emoˈraxja"
+        },
+        "ca": {
+          "lemma": "hemorràgia",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "emoˈraʒiə"
+        },
+        "it": {
+          "lemma": "emorragia",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "emorˈraddʒa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "hemorragia ~ hémorragie. Spanish 'h' is silent."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I cut myself and the bleeding won't stop.",
+            "fr": "Je me suis coupé et le saignement ne s'arrête pas.",
+            "ar": "جرحت نفسي ولا يتوقف النزيف.",
+            "es": "Me he cortado y la [hemorragia] no para.",
+            "ca": "M'he fet un tall i la [hemorràgia] no para.",
+            "it": "Mi sono tagliato e l'[emorragia] non si ferma."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "He has a nosebleed that won't stop.",
+            "fr": "Il a une hémorragie nasale qui ne s'arrête pas.",
+            "ar": "عنده نزيف من الأنف لا يتوقف.",
+            "es": "Tiene una [hemorragia] nasal que no para.",
+            "ca": "Té una [hemorràgia] nasal que no para.",
+            "it": "Ha una [emorragia] nasale che non si ferma."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.common_cold",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🤧",
+      "gloss_en": "cold (the illness)",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Spain 'catarro' and 'resfriado' both mean a common cold. Italians say 'raffreddore'. Don't confuse this with 'constipado' (see 'have a cold').",
+      "forms": {
+        "en": {
+          "lemma": "cold"
+        },
+        "fr": {
+          "lemma": "rhume",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "زكام",
+          "vocalized": "زُكَام",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "catarro",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "resfriado"
+          ],
+          "ipa": "kaˈtaro"
+        },
+        "ca": {
+          "lemma": "refredat",
+          "gender": "m",
+          "article": "el",
+          "ipa": "rəfɾəˈðat"
+        },
+        "it": {
+          "lemma": "raffreddore",
+          "gender": "m",
+          "article": "il",
+          "ipa": "raffredˈdoːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'catarro' and French 'rhume' use different words. Don't translate one from the other."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I think I've caught a cold; my throat hurts.",
+            "fr": "Je crois que j'ai attrapé un rhume, j'ai mal à la gorge.",
+            "ar": "أظن أنني أصبت بالزكام، فحلقي يؤلمني.",
+            "es": "Creo que tengo un [catarro], me duele la garganta.",
+            "ca": "Crec que tinc un [refredat], em fa mal el coll.",
+            "it": "Credo di avere il [raffreddore], mi fa male la gola."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's just a cold, it will pass in a few days.",
+            "fr": "Ce n'est qu'un rhume, ça passera dans quelques jours.",
+            "ar": "إنه مجرد زكام، سيزول خلال أيام قليلة.",
+            "es": "Es solo un [catarro], se pasará en unos días.",
+            "ca": "És només un [refredat], se'n anirà en uns dies.",
+            "it": "È solo un [raffreddore], passerà in pochi giorni."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.have_a_cold",
+      "subtheme": "symptoms",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🤧",
+      "gloss_en": "to have a cold",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Estoy constipado' means I have a cold, nothing to do with constipation. Spanish constipation is 'estreñimiento'. In Catalan 'constipat' also means having a cold.",
+      "forms": {
+        "en": {
+          "lemma": "to have a cold"
+        },
+        "fr": {
+          "lemma": "être enrhumé"
+        },
+        "ar": {
+          "lemma": "مصاب بالزكام",
+          "vocalized": "مُصَابٌ بِالزُّكَامِ"
+        },
+        "es": {
+          "lemma": "estar constipado",
+          "alt": [
+            "estar resfriado"
+          ],
+          "ipa": "esˈtaɾ konstiˈpaðo"
+        },
+        "ca": {
+          "lemma": "estar constipat",
+          "alt": [
+            "estar refredat"
+          ],
+          "ipa": "əsˈtaɾ konstiˈpat"
+        },
+        "it": {
+          "lemma": "avere il raffreddore",
+          "ipa": "aˈvɛːre il raffredˈdoːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "'Constipado' means having a cold. It does NOT mean constipated; French 'constipé' is the trap. Say 'estoy constipado' for a cold, and 'estreñido' for constipation."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "constipado ~ constipat, same meaning in both."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've had a cold since Monday, so I can't go out.",
+            "fr": "Je suis enrhumé depuis lundi, donc je ne peux pas sortir.",
+            "ar": "أنا مصاب بالزكام منذ يوم الاثنين، لذلك لا أستطيع الخروج.",
+            "es": "Estoy [constipado] desde el lunes, no puedo salir.",
+            "ca": "Estic [constipat] des de dilluns, no puc sortir.",
+            "it": "Ho [il raffreddore] da lunedì, non posso uscire."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, I can't come, I've got a cold.",
+            "fr": "Désolé, je ne peux pas venir, je suis enrhumé.",
+            "ar": "آسف، لا أستطيع الحضور، أنا مصاب بالزكام.",
+            "es": "Lo siento, no puedo ir, estoy [constipado].",
+            "ca": "Ho sento, no hi puc anar, estic [constipat].",
+            "it": "Mi dispiace, non posso venire, ho [il raffreddore]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.constipation",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🚽",
+      "gloss_en": "constipation",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Never say 'constipado' for constipation in Spain, you'd be saying you have a cold. Use 'estreñimiento'.",
+      "forms": {
+        "en": {
+          "lemma": "constipation"
+        },
+        "fr": {
+          "lemma": "constipation",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "إمساك",
+          "vocalized": "إِمْسَاك",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "estreñimiento",
+          "gender": "m",
+          "article": "el",
+          "ipa": "estɾeɲiˈmjento"
+        },
+        "ca": {
+          "lemma": "restrenyiment",
+          "gender": "m",
+          "article": "el",
+          "ipa": "rəstɾəɲiˈmen"
+        },
+        "it": {
+          "lemma": "stitichezza",
+          "gender": "f",
+          "article": "la",
+          "ipa": "stitiˈkettsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'constipation' is the same word as English, but Spanish has its own word. Don't reach for 'constipado'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "I have been having constipation for days. What do you recommend?",
+            "fr": "J'ai de la constipation depuis des jours. Que me conseillez-vous ?",
+            "ar": "أعاني من الإمساك منذ أيام. ماذا تنصح؟",
+            "es": "Llevo días con [estreñimiento]. ¿Qué me recomienda?",
+            "ca": "Fa dies que tinc [restrenyiment]. Què em recomana?",
+            "it": "Da giorni ho [stitichezza]. Cosa mi consiglia?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.diarrhoea",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤮",
+      "gloss_en": "diarrhoea",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Pharmacists will ask 'tiene diarrea?' and offer rehydration sachets (sobres de suero). Italians say 'diarrea' too.",
+      "forms": {
+        "en": {
+          "lemma": "diarrhoea"
+        },
+        "fr": {
+          "lemma": "diarrhée",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "إسهال",
+          "vocalized": "إِسْهَال",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "diarrea",
+          "gender": "f",
+          "article": "la",
+          "ipa": "djaˈɾea"
+        },
+        "ca": {
+          "lemma": "diarrea",
+          "gender": "f",
+          "article": "la",
+          "ipa": "djəˈɾɛə"
+        },
+        "it": {
+          "lemma": "diarrea",
+          "gender": "f",
+          "article": "la",
+          "ipa": "djarˈrɛːa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "diarrea ~ diarrhée, same Greek root. Spanish drops the 'h'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've had diarrhoea since yesterday, so I'm drinking a lot of water.",
+            "fr": "J'ai la diarrhée depuis hier, alors je bois beaucoup d'eau.",
+            "ar": "أعاني من الإسهال منذ أمس، لذلك أشرب كثيرا من الماء.",
+            "es": "Desde ayer tengo [diarrea], así que bebo mucha agua.",
+            "ca": "Des d'ahir tinc [diarrea], així que bec molta aigua.",
+            "it": "Da ieri ho la [diarrea], quindi bevo molta acqua."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have anything for diarrhoea?",
+            "fr": "Vous avez quelque chose contre la diarrhée ?",
+            "ar": "هل عندكم شيء للإسهال؟",
+            "es": "¿Tiene algo para la [diarrea]?",
+            "ca": "Té alguna cosa per a la [diarrea]?",
+            "it": "Ha qualcosa per la [diarrea]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.nausea",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤢",
+      "gloss_en": "nausea",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Tener náuseas' is the Spanish phrase, usually in the plural. In Catalan, 'nàusees' is also plural.",
+      "forms": {
+        "en": {
+          "lemma": "nausea"
+        },
+        "fr": {
+          "lemma": "nausée",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "غثيان",
+          "vocalized": "غَثَيَان",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "náusea",
+          "gender": "f",
+          "article": "la",
+          "plural": "náuseas",
+          "ipa": "ˈnausea"
+        },
+        "ca": {
+          "lemma": "nàusea",
+          "gender": "f",
+          "article": "la",
+          "plural": "nàusees",
+          "ipa": "ˈnawzəa"
+        },
+        "it": {
+          "lemma": "nausea",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈnaːuzea"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "náusea ~ nausée, both from Greek nausea."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've had nausea since the boat trip.",
+            "fr": "J'ai des nausées depuis la traversée en bateau.",
+            "ar": "أشعر بالغثيان منذ رحلة القارب.",
+            "es": "Tengo [náuseas] desde el viaje en barco.",
+            "ca": "Tinc [nàusees] des del viatge amb vaixell.",
+            "it": "Ho la [nausea] da quando siamo saliti in barca."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I feel sick every morning when I wake up.",
+            "fr": "J'ai des nausées chaque matin au réveil.",
+            "ar": "أشعر بالغثيان كل صباح عندما أستيقظ.",
+            "es": "Tengo [náuseas] cada mañana al despertarme.",
+            "ca": "Tinc [nàusees] cada matí en despertar-me.",
+            "it": "Ho la [nausea] ogni mattina quando mi sveglio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.dizziness",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "😵‍💫",
+      "gloss_en": "dizziness",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Spanish 'mareo' covers both dizziness and feeling sick on a boat or bus. 'Me da mareo' is how you say it. Italians say 'avere le vertigini' or 'avere un capogiro'.",
+      "forms": {
+        "en": {
+          "lemma": "dizziness"
+        },
+        "fr": {
+          "lemma": "vertige",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دوار",
+          "vocalized": "دُوَار",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "mareo",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "vértigo"
+          ],
+          "plural": "mareos",
+          "ipa": "maˈɾeo"
+        },
+        "ca": {
+          "lemma": "vertigen",
+          "gender": "m",
+          "article": "el",
+          "ipa": "bəɾˈtiʒən"
+        },
+        "it": {
+          "lemma": "capogiro",
+          "gender": "m",
+          "article": "il",
+          "alt": [
+            "vertigine"
+          ],
+          "ipa": "kapoˈdʒiːro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'mareo' and Italian 'capogiro' are unrelated. Don't try to build one from the other."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I get dizzy when I stand up too quickly.",
+            "fr": "J'ai le vertige quand je me lève trop vite.",
+            "ar": "أصاب بالدوار عندما أنهض بسرعة.",
+            "es": "Me da [mareo] cuando me levanto demasiado deprisa.",
+            "ca": "Em fa [vertigen] quan m'aixeco massa de pressa.",
+            "it": "Ho [i capogiri] quando mi alzo troppo in fretta."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I felt dizzy on the bus and had to get off.",
+            "fr": "J'ai eu le vertige dans le bus et j'ai dû descendre.",
+            "ar": "شعرت بالدوار في الحافلة فاضطررت إلى النزول.",
+            "es": "Tuve [mareo] en el autobús y tuve que bajarme.",
+            "ca": "Vaig tenir [vertigen] a l'autobús i vaig haver de baixar.",
+            "it": "Ho avuto [capogiro] sull'autobus e sono dovuto scendere."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.vomiting",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤮",
+      "gloss_en": "vomiting",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "The verb is 'vomitar' (Spain) and 'vomitare' (Italy). Say 'tengo vómitos' for the symptom.",
+      "forms": {
+        "en": {
+          "lemma": "vomiting"
+        },
+        "fr": {
+          "lemma": "vomissement",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قيء",
+          "vocalized": "قَيْء",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "vómito",
+          "gender": "m",
+          "article": "el",
+          "plural": "vómitos",
+          "ipa": "ˈbomito"
+        },
+        "ca": {
+          "lemma": "vòmit",
+          "gender": "m",
+          "article": "el",
+          "plural": "vòmits",
+          "ipa": "ˈvɔmit"
+        },
+        "it": {
+          "lemma": "vomito",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈvɔːmito"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "vómito ~ vòmit, same Latin root vomitus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I had vomiting all night and I couldn't eat anything.",
+            "fr": "J'ai vomi toute la nuit et je n'ai rien pu manger.",
+            "ar": "تقيأت طوال الليل ولم أستطع أن آكل شيئا.",
+            "es": "Tuve [vómitos] durante toda la noche y no pude comer nada.",
+            "ca": "He tingut [vòmits] tota la nit i no he pogut menjar res.",
+            "it": "Ho avuto il [vomito] per tutta la notte e non ho potuto mangiare nulla."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The child has been vomiting and has a fever since last night.",
+            "fr": "L'enfant vomit et a de la fièvre depuis hier soir.",
+            "ar": "الطفل يتقيأ ولديه حمى منذ مساء أمس.",
+            "es": "El niño tiene [vómitos] y fiebre desde anoche.",
+            "ca": "El nen té [vòmits] i febre des d'ahir.",
+            "it": "Il bambino ha il [vomito] e la febbre da ieri sera."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.rash",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🔴",
+      "gloss_en": "rash",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Sarpullido' is the everyday word in Spain. In Catalan, 'erupció' is what you'd hear at the doctor's; 'sarpullit' is common in speech.",
+      "forms": {
+        "en": {
+          "lemma": "rash"
+        },
+        "fr": {
+          "lemma": "éruption",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "طفح جلدي",
+          "vocalized": "طَفْح جِلْدِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "sarpullido",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "erupción"
+          ],
+          "ipa": "saɾpuʎˈiðo"
+        },
+        "ca": {
+          "lemma": "erupció",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "erupˈsiu"
+        },
+        "it": {
+          "lemma": "eruzione",
+          "gender": "f",
+          "article": "l'",
+          "alt": [
+            "eruzione cutanea"
+          ],
+          "ipa": "eruˈtsjoːne"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "erupción ~ eruzione: same Latin root, but the Spanish 'erupción' is the medical word and 'sarpullido' is what people say."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've got a rash on my arm since this morning.",
+            "fr": "J'ai une éruption sur le bras depuis ce matin.",
+            "ar": "ظهر طفح جلدي على ذراعي منذ هذا الصباح.",
+            "es": "Me ha salido un [sarpullido] en el brazo.",
+            "ca": "M'ha sortit una [erupció] al braç.",
+            "it": "Mi è venuta una [eruzione] sul braccio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.swelling",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🦶",
+      "gloss_en": "swelling",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Swollen is 'hinchado' in Spain, 'inflat' in Catalan, 'gonfio' in Italian. The noun is what you need to describe an injury.",
+      "forms": {
+        "en": {
+          "lemma": "swelling"
+        },
+        "fr": {
+          "lemma": "gonflement",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تورم",
+          "vocalized": "تَوَرُّم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "hinchazón",
+          "gender": "f",
+          "article": "la",
+          "ipa": "intʃaˈθon"
+        },
+        "ca": {
+          "lemma": "inflor",
+          "gender": "f",
+          "article": "la",
+          "ipa": "imˈflo"
+        },
+        "it": {
+          "lemma": "gonfiore",
+          "gender": "m",
+          "article": "il",
+          "ipa": "gonˈfjoːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'hinchazón' and Catalan 'inflor' use different roots. 'Inflar' (to blow up) is not the same as the swelling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My ankle has a lot of swelling since I fell.",
+            "fr": "Ma cheville est très gonflée depuis ma chute.",
+            "ar": "كاحلي متورم كثيرا منذ سقطت.",
+            "es": "El tobillo tiene una [hinchazón] grande desde la caída.",
+            "ca": "El turmell té una [inflor] gran des de la caiguda.",
+            "it": "La caviglia ha un [gonfiore] grande da quando sono caduto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.bruise",
+      "subtheme": "symptoms",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🟣",
+      "gloss_en": "bruise",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Spain 'moretón' or 'cardenal'. Catalan 'blau' is the same word as 'blue', which is an easy way to remember it.",
+      "forms": {
+        "en": {
+          "lemma": "bruise"
+        },
+        "fr": {
+          "lemma": "bleu",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "كدمة",
+          "vocalized": "كَدْمَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "moretón",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "cardenal"
+          ],
+          "plural": "moretones",
+          "ipa": "moɾeˈton"
+        },
+        "ca": {
+          "lemma": "blau",
+          "gender": "m",
+          "article": "el",
+          "plural": "blaus",
+          "ipa": "blau"
+        },
+        "it": {
+          "lemma": "livido",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈliːvido"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "blau ~ bleu, both from the Latin word for blue."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I bumped into the door and now I have a bruise.",
+            "fr": "Je me suis cogné à la porte et j'ai maintenant un bleu.",
+            "ar": "اصطدمت بالباب والآن لدي كدمة.",
+            "es": "Me he dado un golpe con la puerta y tengo un [moretón].",
+            "ca": "M'he donat un cop amb la porta i tinc un [blau].",
+            "it": "Ho battuto contro la porta e ora ho un [livido]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.feel_unwell",
+      "subtheme": "symptoms",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "😔",
+      "gloss_en": "to feel unwell",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Me encuentro mal' is a neutral, slightly formal way to say you feel ill. In everyday speech Spaniards say 'estoy malo' or 'no me siento bien'.",
+      "forms": {
+        "en": {
+          "lemma": "to feel unwell"
+        },
+        "fr": {
+          "lemma": "ne pas se sentir bien"
+        },
+        "ar": {
+          "lemma": "لست بخير",
+          "vocalized": "لَسْتُ بِخَيْرٍ"
+        },
+        "es": {
+          "lemma": "encontrarse mal",
+          "alt": [
+            "estar malo",
+            "no me siento bien"
+          ],
+          "ipa": "enkonˈtɾaɾse mal"
+        },
+        "ca": {
+          "lemma": "trobar-se malament",
+          "alt": [
+            "sentir-me malament"
+          ],
+          "ipa": "tɾuˈβaɾsə məlaˈment"
+        },
+        "it": {
+          "lemma": "sentirsi male",
+          "alt": [
+            "stare male"
+          ],
+          "ipa": "senˈtirsi ˈmaːle"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "'sentirsi male' ~ 'se sentir mal'. Italian sentirsi is close to French se sentir, but the adverb 'male' is 'mal' in French."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I don't feel well today, I think I'll go home.",
+            "fr": "Je ne me sens pas bien aujourd'hui, je vais rentrer.",
+            "ar": "لست بخير اليوم، سأعود إلى البيت.",
+            "es": "Hoy [me encuentro mal], creo que me voy a casa.",
+            "ca": "Avui [em trobo malament], crec que me'n vaig a casa.",
+            "it": "Oggi [mi sento male], credo che torno a casa."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Sorry, I don't feel well and I need to sit down.",
+            "fr": "Pardon, je ne me sens pas bien et j'ai besoin de m'asseoir.",
+            "ar": "عذرا، لست بخير وأحتاج إلى الجلوس.",
+            "es": "Perdone, [me encuentro mal] y necesito sentarme.",
+            "ca": "Perdoni, [em trobo malament] i necessito seure.",
+            "it": "Scusi, [mi sento male] e ho bisogno di sedermi."
+          }
+        }
+      ]
+    }
+  ]
+}

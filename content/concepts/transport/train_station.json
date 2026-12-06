@@ -10,38 +10,97 @@
       "freq": 5,
       "emoji": "🏛️",
       "gloss_en": "station (train or metro)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "In Spain and Catalonia 'estación' covers both train and metro stations. In French, 'gare' is only the train station; the metro station is 'station'.",
       "forms": {
-        "en": {"lemma": "station"},
-        "fr": {"lemma": "gare", "gender": "f", "article": "la", "alt": ["station"]},
-        "ar": {"lemma": "محطة", "vocalized": "مَحَطَّة", "gender": "f"},
-        "es": {"lemma": "estación", "gender": "f", "article": "la", "plural": "estaciones", "ipa": "estaˈsjon"},
-        "ca": {"lemma": "estació", "gender": "f", "article": "l'", "plural": "estacions", "ipa": "əstəˈsiɔ"},
-        "it": {"lemma": "stazione", "gender": "f", "article": "la", "plural": "stazioni", "ipa": "statˈtsjone"}
+        "en": {
+          "lemma": "station"
+        },
+        "fr": {
+          "lemma": "gare",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "station"
+          ]
+        },
+        "ar": {
+          "lemma": "محطة",
+          "vocalized": "مَحَطَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "estación",
+          "gender": "f",
+          "article": "la",
+          "plural": "estaciones",
+          "ipa": "estaˈsjon"
+        },
+        "ca": {
+          "lemma": "estació",
+          "gender": "f",
+          "article": "l'",
+          "plural": "estacions",
+          "ipa": "əstəˈsiɔ"
+        },
+        "it": {
+          "lemma": "stazione",
+          "gender": "f",
+          "article": "la",
+          "plural": "stazioni",
+          "ipa": "statˈtsjone"
+        }
       },
       "etymology": [
-        {"langs": ["es", "it", "ca"], "source_lang": "la", "form": "statio", "gloss": "standing place, stopping place", "confidence": "high"}
+        {
+          "langs": [
+            "es",
+            "it",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "statio",
+          "gloss": "standing place, stopping place",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "estación ~ stazione, both from the Latin 'statio'."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'gare' for a train station. Don't use 'station' for a train station in French."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "estación ~ stazione, both from the Latin 'statio'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'gare' for a train station. Don't use 'station' for a train station in French."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Which is the closest station?",
-          "fr": "C'est quelle station la plus proche ?",
-          "ar": "أيّ محطة هي الأقرب؟",
-          "es": "¿Cuál es la [estación] más cercana?",
-          "ca": "Quina és l'[estació] més propera?",
-          "it": "Qual è la [stazione] più vicina?"}},
-        {"register": "neutral", "text": {
-          "en": "Sants station is very close to here.",
-          "fr": "La gare de Sants est tout près d'ici.",
-          "ar": "محطة سانتس قريبة جدًا من هنا.",
-          "es": "La [estación] de Sants está muy cerca.",
-          "ca": "L'[estació] de Sants és molt a prop.",
-          "it": "La [stazione] centrale è dall'altra parte."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Which is the closest station?",
+            "fr": "C'est quelle station la plus proche ?",
+            "ar": "أيّ محطة هي الأقرب؟",
+            "es": "¿Cuál es la [estación] más cercana?",
+            "ca": "Quina és l'[estació] més propera?",
+            "it": "Qual è la [stazione] più vicina?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sants station is very close to here.",
+            "fr": "La gare de Sants est tout près d'ici.",
+            "ar": "محطة سانتس قريبة جدًا من هنا.",
+            "es": "La [estación] de Sants está muy cerca.",
+            "ca": "L'[estació] de Sants és molt a prop.",
+            "it": "La [stazione] centrale è dall'altra parte."
+          }
+        }
       ]
     },
     {
@@ -52,35 +111,81 @@
       "freq": 4,
       "emoji": "🪟",
       "gloss_en": "ticket office, counter",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "'Taquilla' also means a locker in Spain (a gym taquilla). Same word, different thing: ask 'una taquilla' for a locker only if you mean it.",
       "forms": {
-        "en": {"lemma": "ticket office"},
-        "fr": {"lemma": "guichet", "gender": "m", "article": "le"},
-        "ar": {"lemma": "شباك التذاكر", "vocalized": "شُبَّاك التَّذَاكِر", "gender": "m"},
-        "es": {"lemma": "taquilla", "gender": "f", "article": "la", "plural": "taquillas", "ipa": "taˈkiʎa"},
-        "ca": {"lemma": "taquilla", "gender": "f", "article": "la", "plural": "taquilles", "ipa": "təˈkiʎə"},
-        "it": {"lemma": "biglietteria", "gender": "f", "article": "la", "plural": "biglietterie", "ipa": "biʎʎetteˈria"}
+        "en": {
+          "lemma": "ticket office"
+        },
+        "fr": {
+          "lemma": "guichet",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "شباك التذاكر",
+          "vocalized": "شُبَّاك التَّذَاكِر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "taquilla",
+          "gender": "f",
+          "article": "la",
+          "plural": "taquillas",
+          "ipa": "taˈkiʎa"
+        },
+        "ca": {
+          "lemma": "taquilla",
+          "gender": "f",
+          "article": "la",
+          "plural": "taquilles",
+          "ipa": "təˈkiʎə"
+        },
+        "it": {
+          "lemma": "biglietteria",
+          "gender": "f",
+          "article": "la",
+          "plural": "biglietterie",
+          "ipa": "biʎʎetteˈria"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "taquilla, the same word in both languages."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'biglietteria' is the ticket office. 'Taquilla' does not work there."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "taquilla, the same word in both languages."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'biglietteria' is the ticket office. 'Taquilla' does not work there."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Buy the ticket at the counter or the machine.",
-          "fr": "Achète le billet au guichet ou à la borne.",
-          "ar": "اشترِ التذكرة من شباك التذاكر أو من الآلة.",
-          "es": "Compra el billete en la [taquilla] o en la máquina.",
-          "ca": "Compra el bitllet a la [taquilla] o a la màquina.",
-          "it": "Compra il biglietto alla [biglietteria] o al distributore."}},
-        {"register": "neutral", "text": {
-          "en": "The ticket office closes at nine in the evening.",
-          "fr": "Le guichet ferme à vingt et une heures.",
-          "ar": "شباك التذاكر يغلق في التاسعة مساءً.",
-          "es": "La [taquilla] cierra a las nueve de la noche.",
-          "ca": "La [taquilla] tanca a les nou del vespre.",
-          "it": "La [biglietteria] chiude alle nove di sera."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Buy the ticket at the counter or the machine.",
+            "fr": "Achète le billet au guichet ou à la borne.",
+            "ar": "اشترِ التذكرة من شباك التذاكر أو من الآلة.",
+            "es": "Compra el billete en la [taquilla] o en la máquina.",
+            "ca": "Compra el bitllet a la [taquilla] o a la màquina.",
+            "it": "Compra il biglietto alla [biglietteria] o al distributore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The ticket office closes at nine in the evening.",
+            "fr": "Le guichet ferme à vingt et une heures.",
+            "ar": "شباك التذاكر يغلق في التاسعة مساءً.",
+            "es": "La [taquilla] cierra a las nueve de la noche.",
+            "ca": "La [taquilla] tanca a les nou del vespre.",
+            "it": "La [biglietteria] chiude alle nove di sera."
+          }
+        }
       ]
     },
     {
@@ -94,32 +199,76 @@
       "packs": [],
       "note": "In Barcelona both names describe the same network: 'Rodalies' in Catalan, 'cercanías' in Spanish. Signs and announcements use both. The Italian 'regionale' is the slow local train.",
       "forms": {
-        "en": {"lemma": "commuter train"},
-        "fr": {"lemma": "TER", "gender": "m", "article": "le"},
-        "ar": {"lemma": "قطار إقليمي", "vocalized": "قِطَار إِقْلِيمِيّ", "gender": "m"},
-        "es": {"lemma": "cercanías", "gender": "f", "article": "las", "ipa": "θeɾkaˈnias"},
-        "ca": {"lemma": "Rodalies", "gender": "f", "article": "les", "ipa": "rɔˈdaliəs"},
-        "it": {"lemma": "regionale", "gender": "m", "article": "il", "plural": "regionali", "ipa": "redʒoˈnale"}
+        "en": {
+          "lemma": "commuter train"
+        },
+        "fr": {
+          "lemma": "TER",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قطار إقليمي",
+          "vocalized": "قِطَار إِقْلِيمِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cercanías",
+          "gender": "f",
+          "article": "las",
+          "ipa": "θeɾkaˈnias"
+        },
+        "ca": {
+          "lemma": "Rodalies",
+          "gender": "f",
+          "article": "les",
+          "ipa": "rɔˈdaliəs"
+        },
+        "it": {
+          "lemma": "regionale",
+          "gender": "m",
+          "article": "il",
+          "plural": "regionali",
+          "ipa": "redʒoˈnale"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Same network, different names: 'cercanías' (nearby) and 'Rodalies' (around the area). Both appear at Barcelona stations."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'cercanías' is 'nearby'; Italian 'regionale' is 'regional'. Different ideas behind the names."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Same network, different names: 'cercanías' (nearby) and 'Rodalies' (around the area). Both appear at Barcelona stations."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'cercanías' is 'nearby'; Italian 'regionale' is 'regional'. Different ideas behind the names."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Take the commuter train to the airport.",
-          "fr": "Prends le TER jusqu'à l'aéroport.",
-          "ar": "خذ القطار الإقليمي إلى المطار.",
-          "es": "Coge las [cercanías] hasta el aeropuerto.",
-          "ca": "Agafa les [Rodalies] fins a l'aeroport.",
-          "it": "Prendi il [regionale] fino all'aeroporto."}},
-        {"register": "neutral", "text": {
-          "en": "The commuter trains leave every ten minutes.",
-          "fr": "Les TER partent toutes les dix minutes.",
-          "ar": "القطارات الإقليمية تنطلق كل عشر دقائق.",
-          "es": "Las [cercanías] de Barcelona salen cada diez minutos.",
-          "ca": "Les [Rodalies] de Barcelona surten cada deu minuts.",
-          "it": "Il [regionale] per Milano parte ogni mezz'ora."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Take the commuter train to the airport.",
+            "fr": "Prends le TER jusqu'à l'aéroport.",
+            "ar": "خذ القطار الإقليمي إلى المطار.",
+            "es": "Coge las [cercanías] hasta el aeropuerto.",
+            "ca": "Agafa les [Rodalies] fins a l'aeroport.",
+            "it": "Prendi il [regionale] fino all'aeroporto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The commuter trains leave every ten minutes.",
+            "fr": "Les TER partent toutes les dix minutes.",
+            "ar": "القطارات الإقليمية تنطلق كل عشر دقائق.",
+            "es": "Las [cercanías] de Barcelona salen cada diez minutos.",
+            "ca": "Les [Rodalies] de Barcelona surten cada deu minuts.",
+            "it": "Il [regionale] per Milano parte ogni mezz'ora."
+          }
+        }
       ]
     },
     {
@@ -130,35 +279,81 @@
       "freq": 5,
       "emoji": "🚄",
       "gloss_en": "train",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "'Tren' is the train. Don't mix it with 'tranvía' (tram), which is the street-level one in the city.",
       "forms": {
-        "en": {"lemma": "train"},
-        "fr": {"lemma": "train", "gender": "m", "article": "le"},
-        "ar": {"lemma": "قطار", "vocalized": "قِطَار", "gender": "m"},
-        "es": {"lemma": "tren", "gender": "m", "article": "el", "plural": "trenes", "ipa": "tɾen"},
-        "ca": {"lemma": "tren", "gender": "m", "article": "el", "plural": "trens", "ipa": "tɾen"},
-        "it": {"lemma": "treno", "gender": "m", "article": "il", "plural": "treni", "ipa": "ˈtrɛno"}
+        "en": {
+          "lemma": "train"
+        },
+        "fr": {
+          "lemma": "train",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قطار",
+          "vocalized": "قِطَار",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "tren",
+          "gender": "m",
+          "article": "el",
+          "plural": "trenes",
+          "ipa": "tɾen"
+        },
+        "ca": {
+          "lemma": "tren",
+          "gender": "m",
+          "article": "el",
+          "plural": "trens",
+          "ipa": "tɾen"
+        },
+        "it": {
+          "lemma": "treno",
+          "gender": "m",
+          "article": "il",
+          "plural": "treni",
+          "ipa": "ˈtrɛno"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "tren ~ train, same origin (the spelling diverged)."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "tren / treno."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "tren ~ train, same origin (the spelling diverged)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tren / treno."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The train leaves at quarter past ten.",
-          "fr": "Le train part à dix heures et quart.",
-          "ar": "القطار يغادر في الساعة العاشرة والربع.",
-          "es": "El [tren] sale a las diez y cuarto.",
-          "ca": "El [tren] surt a les deu i quart.",
-          "it": "Il [treno] parte alle dieci e un quarto."}},
-        {"register": "neutral", "text": {
-          "en": "That train stops at every station.",
-          "fr": "Ce train s'arrête dans toutes les gares.",
-          "ar": "هذا القطار يتوقف في كل المحطات.",
-          "es": "Ese [tren] para en todas las estaciones.",
-          "ca": "Aquest [tren] para a totes les estacions.",
-          "it": "Questo [treno] ferma in tutte le stazioni."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The train leaves at quarter past ten.",
+            "fr": "Le train part à dix heures et quart.",
+            "ar": "القطار يغادر في الساعة العاشرة والربع.",
+            "es": "El [tren] sale a las diez y cuarto.",
+            "ca": "El [tren] surt a les deu i quart.",
+            "it": "Il [treno] parte alle dieci e un quarto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "That train stops at every station.",
+            "fr": "Ce train s'arrête dans toutes les gares.",
+            "ar": "هذا القطار يتوقف في كل المحطات.",
+            "es": "Ese [tren] para en todas las estaciones.",
+            "ca": "Aquest [tren] para a totes les estacions.",
+            "it": "Questo [treno] ferma in tutte le stazioni."
+          }
+        }
       ]
     },
     {
@@ -172,32 +367,78 @@
       "packs": [],
       "note": "On Spanish signs 'salida' means both departure and exit. Look for 'entrada' or 'acceso' when you enter the station.",
       "forms": {
-        "en": {"lemma": "departure"},
-        "fr": {"lemma": "départ", "gender": "m", "article": "le"},
-        "ar": {"lemma": "مغادرة", "vocalized": "مُغَادَرَة", "gender": "f"},
-        "es": {"lemma": "salida", "gender": "f", "article": "la", "plural": "salidas", "ipa": "saˈliða"},
-        "ca": {"lemma": "sortida", "gender": "f", "article": "la", "plural": "sortides", "ipa": "suɾˈtidə"},
-        "it": {"lemma": "partenza", "gender": "f", "article": "la", "plural": "partenze", "ipa": "parˈtɛntsa"}
+        "en": {
+          "lemma": "departure"
+        },
+        "fr": {
+          "lemma": "départ",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مغادرة",
+          "vocalized": "مُغَادَرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "salida",
+          "gender": "f",
+          "article": "la",
+          "plural": "salidas",
+          "ipa": "saˈliða"
+        },
+        "ca": {
+          "lemma": "sortida",
+          "gender": "f",
+          "article": "la",
+          "plural": "sortides",
+          "ipa": "suɾˈtidə"
+        },
+        "it": {
+          "lemma": "partenza",
+          "gender": "f",
+          "article": "la",
+          "plural": "partenze",
+          "ipa": "parˈtɛntsa"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "salida / sortida, same meaning on the board."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'partenza' is departure. Spanish 'salida' is also 'exit', which Italian splits into 'uscita'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "salida / sortida, same meaning on the board."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'partenza' is departure. Spanish 'salida' is also 'exit', which Italian splits into 'uscita'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "What is the departure platform for Girona?",
-          "fr": "Quel est le quai de départ pour Gérone ?",
-          "ar": "ما هو رصيف المغادرة إلى جيرونا؟",
-          "es": "¿Cuál es la [salida] del tren a Girona?",
-          "ca": "Quina és la [sortida] del tren cap a Girona?",
-          "it": "Qual è la [partenza] del treno per Firenze?"}},
-        {"register": "neutral", "text": {
-          "en": "The departure is scheduled for ten o'clock sharp.",
-          "fr": "Le départ est prévu à dix heures pile.",
-          "ar": "المغادرة مقررة في العاشرة تمامًا.",
-          "es": "La [salida] está prevista a las diez en punto.",
-          "ca": "La [sortida] està prevista a les deu en punt.",
-          "it": "La [partenza] è prevista alle dieci in punto."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What is the departure platform for Girona?",
+            "fr": "Quel est le quai de départ pour Gérone ?",
+            "ar": "ما هو رصيف المغادرة إلى جيرونا؟",
+            "es": "¿Cuál es la [salida] del tren a Girona?",
+            "ca": "Quina és la [sortida] del tren cap a Girona?",
+            "it": "Qual è la [partenza] del treno per Firenze?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The departure is scheduled for ten o'clock sharp.",
+            "fr": "Le départ est prévu à dix heures pile.",
+            "ar": "المغادرة مقررة في العاشرة تمامًا.",
+            "es": "La [salida] está prevista a las diez en punto.",
+            "ca": "La [sortida] està prevista a les deu en punt.",
+            "it": "La [partenza] è prevista alle dieci in punto."
+          }
+        }
       ]
     },
     {
@@ -211,33 +452,84 @@
       "packs": [],
       "note": "The departures and arrivals board is 'el panel' (es), 'el panell' (ca), 'il tabellone' (it). The Catalan 'arribada' is closer to French 'arrivée' than to Spanish 'llegada'.",
       "forms": {
-        "en": {"lemma": "arrival"},
-        "fr": {"lemma": "arrivée", "gender": "f", "article": "l'"},
-        "ar": {"lemma": "وصول", "vocalized": "وُصُول", "gender": "m"},
-        "es": {"lemma": "llegada", "gender": "f", "article": "la", "plural": "llegadas", "ipa": "ʎeˈɣaða"},
-        "ca": {"lemma": "arribada", "gender": "f", "article": "l'", "plural": "arribades", "ipa": "əɾiˈβaðə"},
-        "it": {"lemma": "arrivo", "gender": "m", "article": "l'", "plural": "arrivi", "ipa": "arˈrivo"}
+        "en": {
+          "lemma": "arrival"
+        },
+        "fr": {
+          "lemma": "arrivée",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "وصول",
+          "vocalized": "وُصُول",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "llegada",
+          "gender": "f",
+          "article": "la",
+          "plural": "llegadas",
+          "ipa": "ʎeˈɣaða"
+        },
+        "ca": {
+          "lemma": "arribada",
+          "gender": "f",
+          "article": "l'",
+          "plural": "arribades",
+          "ipa": "əɾiˈβaðə"
+        },
+        "it": {
+          "lemma": "arrivo",
+          "gender": "m",
+          "article": "l'",
+          "plural": "arrivi",
+          "ipa": "arˈrivo"
+        }
       },
       "links": [
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "arribada ~ arrivée, same root."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'llegada' vs Catalan 'arribada'. Use 'arribada' in Catalan, not 'llegada'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'arrivo' is masculine; 'llegada' is feminine. No shared root."}
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "arribada ~ arrivée, same root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'llegada' vs Catalan 'arribada'. Use 'arribada' in Catalan, not 'llegada'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'arrivo' is masculine; 'llegada' is feminine. No shared root."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The arrival time is on the board.",
-          "fr": "L'heure d'arrivée est sur le panneau.",
-          "ar": "موعد الوصول موجود على اللوحة.",
-          "es": "La [llegada] del tren está en el panel.",
-          "ca": "L'[arribada] del tren és al panell.",
-          "it": "L'[arrivo] del treno è sul tabellone."}},
-        {"register": "neutral", "text": {
-          "en": "What time is the arrival in Madrid?",
-          "fr": "À quelle heure est l'arrivée à Madrid ?",
-          "ar": "متى يكون الوصول إلى مدريد؟",
-          "es": "¿A qué hora es la [llegada] a Madrid?",
-          "ca": "A quina hora és l'[arribada] a Madrid?",
-          "it": "A che ora è previsto l'[arrivo] a Roma?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The arrival time is on the board.",
+            "fr": "L'heure d'arrivée est sur le panneau.",
+            "ar": "موعد الوصول موجود على اللوحة.",
+            "es": "La [llegada] del tren está en el panel.",
+            "ca": "L'[arribada] del tren és al panell.",
+            "it": "L'[arrivo] del treno è sul tabellone."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What time is the arrival in Madrid?",
+            "fr": "À quelle heure est l'arrivée à Madrid ?",
+            "ar": "متى يكون الوصول إلى مدريد؟",
+            "es": "¿A qué hora es la [llegada] a Madrid?",
+            "ca": "A quina hora és l'[arribada] a Madrid?",
+            "it": "A che ora è previsto l'[arrivo] a Roma?"
+          }
+        }
       ]
     },
     {
@@ -248,34 +540,63 @@
       "freq": 5,
       "emoji": "🙋‍♂️",
       "gloss_en": "Which platform does it leave from?",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Platforms change at the last minute: check the board again 5 minutes before the train. 'Andén' (es) and 'andana' (ca) are platforms; 'binario' (it) is the track.",
       "forms": {
-        "en": {"lemma": "Which platform does it leave from?"},
-        "fr": {"lemma": "De quel quai part-il ?"},
-        "ar": {"lemma": "من أي رصيف يغادر؟", "vocalized": "مِنْ أَيِّ رَصِيفٍ يُغَادِرُ؟"},
-        "es": {"lemma": "¿De qué andén sale?", "ipa": "de ˈke anˈden ˈsale"},
-        "ca": {"lemma": "De quina andana surt?", "ipa": "ðə ˈkinə anˈdanə ˈsuɾt"},
-        "it": {"lemma": "Da quale binario parte?", "ipa": "da ˈkwale biˈnarjo ˈparte"}
+        "en": {
+          "lemma": "Which platform does it leave from?"
+        },
+        "fr": {
+          "lemma": "De quel quai part-il ?"
+        },
+        "ar": {
+          "lemma": "من أي رصيف يغادر؟",
+          "vocalized": "مِنْ أَيِّ رَصِيفٍ يُغَادِرُ؟"
+        },
+        "es": {
+          "lemma": "¿De qué andén sale?",
+          "ipa": "de ˈke anˈden ˈsale"
+        },
+        "ca": {
+          "lemma": "De quina andana surt?",
+          "ipa": "ðə ˈkinə anˈdanə ˈsuɾt"
+        },
+        "it": {
+          "lemma": "Da quale binario parte?",
+          "ipa": "da ˈkwale biˈnarjo ˈparte"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'andén' and Italian 'binario' are different words for the same place."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'andén' and Italian 'binario' are different words for the same place."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Excuse me, which platform does the Girona train leave from?",
-          "fr": "Pardon, de quel quai part le train pour Gérone ?",
-          "ar": "عذرًا، من أي رصيف يغادر قطار جيرونا؟",
-          "es": "Perdone, [¿de qué andén sale] el tren a Girona?",
-          "ca": "Perdoni, [de quina andana surt] el tren cap a Girona?",
-          "it": "Scusi, [da quale binario parte] il treno per Firenze?"}},
-        {"register": "informal", "text": {
-          "en": "Sorry, I missed it: which platform is the next one?",
-          "fr": "Désolé, je n'ai pas compris : c'est quel quai ?",
-          "ar": "آسف، لم أسمع جيدًا: أيّ رصيف هو القادم؟",
-          "es": "Lo siento, no lo he visto: [¿de qué andén sale] el próximo?",
-          "ca": "Ho sento, no ho he vist: [de quina andana surt] el proper?",
-          "it": "Scusa, non ho visto: [da quale binario parte] il prossimo?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me, which platform does the Girona train leave from?",
+            "fr": "Pardon, de quel quai part le train pour Gérone ?",
+            "ar": "عذرًا، من أي رصيف يغادر قطار جيرونا؟",
+            "es": "Perdone, [¿de qué andén sale] el tren a Girona?",
+            "ca": "Perdoni, [de quina andana surt] el tren cap a Girona?",
+            "it": "Scusi, [da quale binario parte] il treno per Firenze?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Sorry, I missed it: which platform is the next one?",
+            "fr": "Désolé, je n'ai pas compris : c'est quel quai ?",
+            "ar": "آسف، لم أسمع جيدًا: أيّ رصيف هو القادم؟",
+            "es": "Lo siento, no lo he visto: [¿de qué andén sale] el próximo?",
+            "ca": "Ho sento, no ho he vist: [de quina andana surt] el proper?",
+            "it": "Scusa, non ho visto: [da quale binario parte] il prossimo?"
+          }
+        }
       ]
     },
     {
@@ -286,35 +607,69 @@
       "freq": 5,
       "emoji": "⏱️",
       "gloss_en": "What time is the next train?",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Staff at the information desk can answer this in English too. 'Próximo' (es), 'proper' (ca) and 'prossimo' (it) all mean 'next'.",
       "forms": {
-        "en": {"lemma": "What time is the next train?"},
-        "fr": {"lemma": "À quelle heure part le prochain train ?"},
-        "ar": {"lemma": "متى يغادر القطار القادم؟", "vocalized": "مَتَى يُغَادِرُ الْقِطَارُ الْقَادِمُ؟"},
-        "es": {"lemma": "¿A qué hora sale el próximo tren?", "ipa": "a ˈke ˈoɾa ˈsale el ˈpɾoksimo tɾen"},
-        "ca": {"lemma": "A quina hora surt el proper tren?", "ipa": "a ˈkinə ˈoɾə surt əl ˈpɾopə tɾen"},
-        "it": {"lemma": "A che ora parte il prossimo treno?", "ipa": "a ke ˈora ˈparte il prosˈsimo ˈtreno"}
+        "en": {
+          "lemma": "What time is the next train?"
+        },
+        "fr": {
+          "lemma": "À quelle heure part le prochain train ?"
+        },
+        "ar": {
+          "lemma": "متى يغادر القطار القادم؟",
+          "vocalized": "مَتَى يُغَادِرُ الْقِطَارُ الْقَادِمُ؟"
+        },
+        "es": {
+          "lemma": "¿A qué hora sale el próximo tren?",
+          "ipa": "a ˈke ˈoɾa ˈsale el ˈpɾoksimo tɾen"
+        },
+        "ca": {
+          "lemma": "A quina hora surt el proper tren?",
+          "ipa": "a ˈkinə ˈoɾə surt əl ˈpɾopə tɾen"
+        },
+        "it": {
+          "lemma": "A che ora parte il prossimo treno?",
+          "ipa": "a ke ˈora ˈparte il prosˈsimo ˈtreno"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "próximo ~ prossimo, from the same Latin 'proximus'."},
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "próximo / proper: the Catalan word is different. Say 'proper', not 'pròxim', for the next train."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "próximo ~ prossimo, from the same Latin 'proximus'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "próximo / proper: the Catalan word is different. Say 'proper', not 'pròxim', for the next train."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Excuse me, what time is the next train?",
-          "fr": "Excusez-moi, à quelle heure part le prochain train ?",
-          "ar": "عذرًا، متى يغادر القطار القادم؟",
-          "es": "Perdona, [¿a qué hora sale el próximo tren?]",
-          "ca": "Perdona, [a quina hora surt el proper tren?]",
-          "it": "Scusi, [a che ora parte il prossimo treno?]"}},
-        {"register": "neutral", "text": {
-          "en": "I think the next train leaves in ten minutes.",
-          "fr": "Je crois que le prochain train part dans dix minutes.",
-          "ar": "أظن أن القطار القادم يغادر بعد عشر دقائق.",
-          "es": "Creo que [el próximo tren] sale dentro de diez minutos.",
-          "ca": "Crec que [el proper tren] surt d'aquí a deu minuts.",
-          "it": "Credo che [il prossimo treno] parta tra dieci minuti."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Excuse me, what time is the next train?",
+            "fr": "Excusez-moi, à quelle heure part le prochain train ?",
+            "ar": "عذرًا، متى يغادر القطار القادم؟",
+            "es": "Perdona, [¿a qué hora sale el próximo tren?]",
+            "ca": "Perdona, [a quina hora surt el proper tren?]",
+            "it": "Scusi, [a che ora parte il prossimo treno?]"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I think the next train leaves in ten minutes.",
+            "fr": "Je crois que le prochain train part dans dix minutes.",
+            "ar": "أظن أن القطار القادم يغادر بعد عشر دقائق.",
+            "es": "Creo que [el próximo tren] sale dentro de diez minutos.",
+            "ca": "Crec que [el proper tren] surt d'aquí a deu minuts.",
+            "it": "Credo che [il prossimo treno] parta tra dieci minuti."
+          }
+        }
       ]
     },
     {
@@ -328,32 +683,81 @@
       "packs": [],
       "note": "Stand on the right and walk on the left, the usual custom in Spain and Italy. With heavy luggage, take the lift ('ascensor') instead.",
       "forms": {
-        "en": {"lemma": "escalator"},
-        "fr": {"lemma": "escalator", "gender": "m", "article": "l'", "alt": ["escalier roulant"]},
-        "ar": {"lemma": "سلم متحرك", "vocalized": "سُلَّم مُتَحَرِّك", "gender": "m"},
-        "es": {"lemma": "escalera mecánica", "gender": "f", "article": "la", "plural": "escaleras mecánicas", "ipa": "eskaˈleɾa meˈkanika"},
-        "ca": {"lemma": "escala mecànica", "gender": "f", "article": "l'", "plural": "escales mecàniques", "ipa": "əsˈkalə məˈkanikə"},
-        "it": {"lemma": "scala mobile", "gender": "f", "article": "la", "plural": "scale mobili", "ipa": "ˈskala ˈmɔːbile"}
+        "en": {
+          "lemma": "escalator"
+        },
+        "fr": {
+          "lemma": "escalator",
+          "gender": "m",
+          "article": "l'",
+          "alt": [
+            "escalier roulant"
+          ]
+        },
+        "ar": {
+          "lemma": "سلم متحرك",
+          "vocalized": "سُلَّم مُتَحَرِّك",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "escalera mecánica",
+          "gender": "f",
+          "article": "la",
+          "plural": "escaleras mecánicas",
+          "ipa": "eskaˈleɾa meˈkanika"
+        },
+        "ca": {
+          "lemma": "escala mecànica",
+          "gender": "f",
+          "article": "l'",
+          "plural": "escales mecàniques",
+          "ipa": "əsˈkalə məˈkanikə"
+        },
+        "it": {
+          "lemma": "scala mobile",
+          "gender": "f",
+          "article": "la",
+          "plural": "scale mobili",
+          "ipa": "ˈskala ˈmɔːbile"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "escalera / scala: both from the Latin 'scala' (stairs)."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French took the English word 'escalator'. Spanish is built on 'escalera' (stairs)."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "escalera / scala: both from the Latin 'scala' (stairs)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French took the English word 'escalator'. Spanish is built on 'escalera' (stairs)."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Take the escalator on the right.",
-          "fr": "Prends l'escalator à droite.",
-          "ar": "استقل السلم المتحرك من اليمين.",
-          "es": "Toma la [escalera mecánica] de la derecha.",
-          "ca": "Agafa l'[escala mecànica] de la dreta.",
-          "it": "Prendi la [scala mobile] a destra."}},
-        {"register": "neutral", "text": {
-          "en": "The escalator is broken, use the lift.",
-          "fr": "L'escalator est en panne, prends l'ascenseur.",
-          "ar": "السلم المتحرك معطل، استخدم المصعد.",
-          "es": "La [escalera mecánica] está averiada, usa el ascensor.",
-          "ca": "L'[escala mecànica] està espatllada, fes servir l'ascensor.",
-          "it": "La [scala mobile] è guasta, usa l'ascensore."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Take the escalator on the right.",
+            "fr": "Prends l'escalator à droite.",
+            "ar": "استقل السلم المتحرك من اليمين.",
+            "es": "Toma la [escalera mecánica] de la derecha.",
+            "ca": "Agafa l'[escala mecànica] de la dreta.",
+            "it": "Prendi la [scala mobile] a destra."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The escalator is broken, use the lift.",
+            "fr": "L'escalator est en panne, prends l'ascenseur.",
+            "ar": "السلم المتحرك معطل، استخدم المصعد.",
+            "es": "La [escalera mecánica] está averiada, usa el ascensor.",
+            "ca": "L'[escala mecànica] està espatllada, fes servir l'ascensor.",
+            "it": "La [scala mobile] è guasta, usa l'ascensore."
+          }
+        }
       ]
     },
     {
@@ -367,32 +771,81 @@
       "packs": [],
       "note": "The 'ascensor' is the same word in Spanish, Catalan and Italian. Latin America says 'elevador', Spain never does.",
       "forms": {
-        "en": {"lemma": "elevator", "alt": ["lift"]},
-        "fr": {"lemma": "ascenseur", "gender": "m", "article": "l'"},
-        "ar": {"lemma": "مصعد", "vocalized": "مِصْعَد", "gender": "m"},
-        "es": {"lemma": "ascensor", "gender": "m", "article": "el", "plural": "ascensores", "ipa": "asθenˈsoɾ"},
-        "ca": {"lemma": "ascensor", "gender": "m", "article": "l'", "plural": "ascensors", "ipa": "əsənˈsoɾ"},
-        "it": {"lemma": "ascensore", "gender": "m", "article": "l'", "plural": "ascensori", "ipa": "aʃʃenˈsore"}
+        "en": {
+          "lemma": "elevator",
+          "alt": [
+            "lift"
+          ]
+        },
+        "fr": {
+          "lemma": "ascenseur",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مصعد",
+          "vocalized": "مِصْعَد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ascensor",
+          "gender": "m",
+          "article": "el",
+          "plural": "ascensores",
+          "ipa": "asθenˈsoɾ"
+        },
+        "ca": {
+          "lemma": "ascensor",
+          "gender": "m",
+          "article": "l'",
+          "plural": "ascensors",
+          "ipa": "əsənˈsoɾ"
+        },
+        "it": {
+          "lemma": "ascensore",
+          "gender": "m",
+          "article": "l'",
+          "plural": "ascensori",
+          "ipa": "aʃʃenˈsore"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "ascensor / ascensore, the same word."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "ascensor ~ ascenseur."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ascensor / ascensore, the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ascensor ~ ascenseur."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The lift is out of order.",
-          "fr": "L'ascenseur est hors service.",
-          "ar": "المصعد معطل.",
-          "es": "El [ascensor] está fuera de servicio.",
-          "ca": "L'[ascensor] està fora de servei.",
-          "it": "L'[ascensore] è fuori servizio."}},
-        {"register": "neutral", "text": {
-          "en": "Is there a lift to the platform?",
-          "fr": "Il y a un ascenseur pour le quai ?",
-          "ar": "هل يوجد مصعد إلى الرصيف؟",
-          "es": "¿Hay [ascensor] para llegar al andén?",
-          "ca": "Hi ha [ascensor] per arribar a l'andana?",
-          "it": "C'è un [ascensore] per arrivare al binario?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The lift is out of order.",
+            "fr": "L'ascenseur est hors service.",
+            "ar": "المصعد معطل.",
+            "es": "El [ascensor] está fuera de servicio.",
+            "ca": "L'[ascensor] està fora de servei.",
+            "it": "L'[ascensore] è fuori servizio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a lift to the platform?",
+            "fr": "Il y a un ascenseur pour le quai ?",
+            "ar": "هل يوجد مصعد إلى الرصيف؟",
+            "es": "¿Hay [ascensor] para llegar al andén?",
+            "ca": "Hi ha [ascensor] per arribar a l'andana?",
+            "it": "C'è un [ascensore] per arrivare al binario?"
+          }
+        }
       ]
     }
   ]

@@ -10,9 +10,7 @@
       "freq": 5,
       "emoji": "🚶",
       "gloss_en": "to go (to a place)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Irregular in all three: Spanish voy, vas, va, vamos, vais, van. Catalan vaig, vas, va, anem, aneu, van (the 'vaig' form is the one to memorise). Italian vado, vai, va, andiamo, andate, vanno. Spanish 'ir' is never 'andar' (that's to walk). Use 'ir a' + place: 'voy a casa'. In Barcelona 'anar a' is also the future: 'vaig a estudiar' (I'm going to study).",
       "forms": {
         "en": {
@@ -110,7 +108,6 @@
       "emoji": "🙋",
       "gloss_en": "to come (towards the speaker)",
       "packs": [
-        "first_72h",
         "campus_week1"
       ],
       "note": "Spanish venir is irregular (vengo, vienes, viene). Catalan 'venir' is conjugated 'vinc, véns, ve'. Italian venire (vengo, vieni). Use venir for coming to where you are, ir for going away from it. 'Vengo de' is 'I've come from' or 'I'm from' in a sentence about origin. 'Ven' is the informal command.",
@@ -197,9 +194,7 @@
       "freq": 4,
       "emoji": "🛬",
       "gloss_en": "to arrive (reach a place)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish llegar takes 'a' before a place: 'llegar a Madrid', 'llegar al piso'. Catalan 'arribar' is the everyday word, and 'llegar' is not used in Barcelona. Italian 'arrivare' is the same with 'a' or 'in' (arrivare a Roma). Note the French 'arriver' is the Italian/Catalan cousin.",
       "forms": {
         "en": {
@@ -299,8 +294,7 @@
       "emoji": "🚪",
       "gloss_en": "to go out, to leave (a place), to set out",
       "packs": [
-        "bar_cafe",
-        "first_72h"
+        "bar_cafe"
       ],
       "note": "Spanish 'salir' means to go out, to leave a place, and for a train or bus to depart. 'Salir de casa' = leave home. 'Salir con alguien' = to date someone. Catalan 'sortir' is the same idea ('sortir amb algú'). Italian 'uscire' is the normal Italian 'go out'. Be careful: the Italian 'salire' is NOT 'go out' (it's 'go up'). Keep these two Italian verbs separate.",
       "forms": {
@@ -392,10 +386,7 @@
       "freq": 4,
       "emoji": "🚶‍♀️",
       "gloss_en": "to enter, to come in, to go in",
-      "packs": [
-        "first_72h",
-        "flat_hunt"
-      ],
+      "packs": [],
       "note": "'Entrar' is the same in Spanish and Catalan and Italian (entrare). In a building, 'entrar en' is used: 'entrar en el edificio'. Catalan usually says 'entrar a' or 'entrar dins'. Use it for buildings, rooms, shops. 'Pase' (come in) is the polite Spanish invitation in offices.",
       "forms": {
         "en": {
@@ -474,10 +465,7 @@
       "freq": 4,
       "emoji": "⬆️",
       "gloss_en": "to go up, to climb, to get on (bus, train)",
-      "packs": [
-        "first_72h",
-        "flat_hunt"
-      ],
+      "packs": [],
       "note": "Spanish 'subir' means both 'go up' and 'get on' (subir al autobús). Catalan 'pujar' and Italian 'salire' are the same idea. Italian 'salire sul bus' is 'get on the bus', so Italian 'salire' is the sibling trap with Spanish 'salir'. Don't confuse 'subir' (up) with 'bajar' (down, get off).",
       "forms": {
         "en": {
@@ -568,10 +556,7 @@
       "freq": 4,
       "emoji": "⬇️",
       "gloss_en": "to go down, to get off (bus, train)",
-      "packs": [
-        "first_72h",
-        "flat_hunt"
-      ],
+      "packs": [],
       "note": "'Bajar' means to go down and to get off: 'bajo en la próxima' (I'm getting off at the next stop). Catalan 'baixar' is the same word with a different vowel. Italian 'scendere' (from Latin descendere) is the right verb for getting off a bus: 'scendo alla prossima'. 'Bajo' in Spanish is also 'short' or 'low', a different adjective.",
       "forms": {
         "en": {
@@ -669,9 +654,7 @@
       "freq": 4,
       "emoji": "↩️",
       "gloss_en": "to return, to come back, to go back",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish 'volver' (vuelvo, vuelves) means come back or go back, and is also used in 'volver a + infinitive' = to do again. Catalan 'tornar' works the same way, and 'tornar a + infinitive' is common too. Italian 'tornare' is the same. Don't use volver to mean 'give back' (that's devolver).",
       "forms": {
         "en": {
@@ -759,10 +742,7 @@
       "freq": 4,
       "emoji": "👋",
       "gloss_en": "to leave, to go away (me voy = I'm off)",
-      "packs": [
-        "first_72h",
-        "bar_cafe"
-      ],
+      "packs": [],
       "note": "'Irse' is the everyday 'leave': 'me voy' (I'm off), 'nos vamos' (we're going). It's always reflexive. Catalan 'anar-se'n' (me'n vaig, te'n vas) is the same. Italian 'andarsene' (me ne vado) also. Don't use 'irse' for leaving a thing behind: that's 'dejar' (see daily actions).",
       "forms": {
         "en": {
@@ -851,7 +831,6 @@
       "emoji": "🥾",
       "gloss_en": "to walk (on foot)",
       "packs": [
-        "first_72h",
         "emergency"
       ],
       "note": "The big Spanish trap: 'andar' means to WALK, while Italian 'andare' means to GO. So 'andamos' is 'we walk', but 'andiamo' is 'let's go'. Catalan 'caminar' and Italian 'camminare' are the strict 'walk' words. 'A pie' (on foot) and 'andando' (walking) are common. In Spain 'ir andando' = walk there.",
@@ -941,7 +920,7 @@
       "subtheme": "motion",
       "pos": "verb",
       "cefr": "A2",
-      "freq": 2,
+      "freq": 3,
       "emoji": "🏃",
       "gloss_en": "to run",
       "packs": [
@@ -1020,9 +999,7 @@
       "freq": 3,
       "emoji": "🚸",
       "gloss_en": "to cross (a road, a river)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Use 'cruzar' for crossing a street or a river: 'cruza por el paso de cebra'. Catalan 'travessar' and French 'traverser' are close cousins, but 'traverser' also means 'to go through'. Italian 'attraversare' is the same as Catalan. 'Cruzar' is not used for 'going across the bridge' in a Catalan city.",
       "forms": {
         "en": {
@@ -1106,9 +1083,7 @@
       "freq": 4,
       "emoji": "➡️",
       "gloss_en": "to continue, to keep going, to go straight (sigue recto)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Directions use 'seguir' in Spanish and Catalan: 'sigue recto' (keep going straight), 'segueix recte'. Italian 'seguire' means 'to follow', so for directions use 'proseguire' or 'andare dritto'. Spanish 'seguir + gerund' is 'keep doing': 'sigo estudiando'. Be careful: 'seguir' can also mean 'to follow' someone.",
       "forms": {
         "en": {
@@ -1196,9 +1171,7 @@
       "freq": 4,
       "emoji": "↪️",
       "gloss_en": "to turn (left, right, at the corner)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish has two verbs: 'girar' (turn, rotate) and 'doblar' (turn a corner). 'Dobla a la derecha' is the natural direction for a corner; 'gira a la derecha' also works. Catalan uses 'girar' for turning. Italian uses 'svoltare' for turning a corner and 'girare' for turning around. Note 'doblar' also means to dub a film, so context matters.",
       "forms": {
         "en": {
@@ -1284,7 +1257,6 @@
       "emoji": "🛑",
       "gloss_en": "to stop (a vehicle, a person), to halt",
       "packs": [
-        "first_72h",
         "emergency"
       ],
       "note": "Spanish 'parar' (stop) is used for buses, cars and for 'stop it'. Catalan 'aturar-se' is the everyday Barcelona word for a bus or a person stopping, and 'parar' is understood but less natural. Italian 'fermarsi' is the reflexive 'stop oneself', and 'fermare' is the transitive 'stop something'. Don't use the French 'fermer' (close) for either.",
@@ -1374,9 +1346,7 @@
       "freq": 3,
       "emoji": "🛋️",
       "gloss_en": "to stay, to remain (in a place)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "'Quedarse' (stay) is the everyday Spanish verb: 'me quedo aquí'. It's a trap: 'quedar' alone means 'to meet' (see meet up). Catalan 'quedar-se' is the same word. Italian 'restare' or 'rimanere' (both stay). Also 'quedarse con' = keep something: 'me quedo con el piso'.",
       "forms": {
         "en": {
@@ -1462,10 +1432,7 @@
       "freq": 3,
       "emoji": "🔁",
       "gloss_en": "to change (trains, lines, money, clothes)",
-      "packs": [
-        "first_72h",
-        "bar_cafe"
-      ],
+      "packs": [],
       "note": "The transport use is 'cambiar de tren / de línea' (change trains / lines). Spanish 'cambiar' is a plain verb, but in Catalan the verb is 'canviar' with the same 'de' pattern: 'canviar de tren'. Italian 'cambiare' takes no 'di' for trains: 'cambiare treno'. Watch the preposition: Spanish and Catalan need 'de', Italian doesn't.",
       "forms": {
         "en": {
@@ -1550,10 +1517,7 @@
       "freq": 4,
       "emoji": "🙏",
       "gloss_en": "to pass, to come in, to go past, to spend (time)",
-      "packs": [
-        "first_72h",
-        "flat_hunt"
-      ],
+      "packs": [],
       "note": "'Pasar' has many uses: 'pase' (come in), 'pasar por' (drop by), 'pasar tiempo' (spend time). In a Spanish office, 'pase' is the polite 'come in'. Catalan 'passar' is the same. Italian 'passare' (pass by) is the cousin. 'Pass the exam' is 'aprobar' in Spanish, not 'pasar'.",
       "forms": {
         "en": {

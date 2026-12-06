@@ -1,334 +1,1705 @@
-{"schema_version":1,"theme":"core","concepts":[
-{"id":"core.zero","subtheme":"numbers","pos":"num","cefr":"A1","freq":4,"emoji":"0️⃣","gloss_en":"zero","packs":[],
-"note":"Spain says 'cero' in phone numbers and scores. Catalan and Italian say 'zero'. All of them come from Arabic ṣifr (empty), through Medieval Latin.",
-"forms":{
-"en":{"lemma":"zero"},
-"fr":{"lemma":"zéro"},
-"ar":{"lemma":"صفر","vocalized":"صِفْر"},
-"es":{"lemma":"cero","ipa":"ˈθeɾo"},
-"ca":{"lemma":"zero","ipa":"ˈzɛɾu"},
-"it":{"lemma":"zero","ipa":"ˈdzɛːro"}},
-"etymology":[{"langs":["es","ca","it"],"source_lang":"ar","form":"ṣifr","form_native":"صفر","gloss":"empty, nothing","note":"Through Medieval Latin zephirum and Italian zero. Spanish 'cero' came in via Italian.","confidence":"high"}],
-"links":[
-{"a":"es","b":"it","type":"partial_cognate","note":"Same Arabic source, different forms: Spanish 'cero' vs Italian 'zero'. Catalan 'zero' matches Italian."},
-{"a":"ar","b":"es","type":"loan","note":"Your Arabic 'صفر' is the ancestor of 'cero'."}],
-"examples":[
-{"register":"neutral","text":{"en":"Dial zero to speak to the front desk.","fr":"Faites le zéro pour parler à l'accueil.","ar":"اضغط الصفر للتحدث مع الاستقبال.","es":"Marque el [cero] para hablar con recepción.","ca":"Marqueu el [zero] per parlar amb recepció.","it":"Digiti lo [zero] per parlare con la reception."}},
-{"register":"informal","text":{"en":"The score is zero to zero.","fr":"Le score est zéro à zéro.","ar":"النتيجة صفر صفر.","es":"El marcador está [cero] a cero.","ca":"El marcador és [zero] a zero.","it":"Il punteggio è [zero] a zero."}}]},
-{"id":"core.one","subtheme":"numbers","pos":"num","cefr":"A1","freq":5,"emoji":"1️⃣","gloss_en":"one","packs":["first_72h"],
-"note":"Before a noun, Spanish and Catalan shorten 'uno' and 'un': 'un café'. Use 'uno' alone ('¿cuál quieres? Uno.').",
-"forms":{
-"en":{"lemma":"one"},
-"fr":{"lemma":"un","alt":["une"]},
-"ar":{"lemma":"واحد","vocalized":"وَاحِد"},
-"es":{"lemma":"uno","ipa":"ˈuno","alt":["un","una"]},
-"ca":{"lemma":"un","ipa":"un","alt":["una"]},
-"it":{"lemma":"uno","ipa":"ˈuno","alt":["un","una"]}},
-"links":[
-{"a":"en","b":"es","type":"cognate","note":"'One' and 'uno' both from the Latin unus."},
-{"a":"es","b":"ca","type":"divergent","note":"Catalan drops the final -o: 'un' / 'una'. Don't say 'uno' in Catalan."}],
-"examples":[
-{"register":"informal","text":{"en":"One ticket, please.","fr":"Un billet, s'il vous plaît.","ar":"تذكرة واحدة من فضلك.","es":"[Un] billete, por favor.","ca":"[Un] bitllet, si us plau.","it":"[Un] biglietto, per favore."}},
-{"register":"neutral","text":{"en":"I have one brother and two sisters.","fr":"J'ai un frère et deux sœurs.","ar":"عندي أخ واحد وأختان.","es":"Tengo [un] hermano y dos hermanas.","ca":"Tinc [un] germà i dues germanes.","it":"Ho [un] fratello e due sorelle."}}]},
-{"id":"core.two","subtheme":"numbers","pos":"num","cefr":"A1","freq":5,"emoji":"2️⃣","gloss_en":"two","packs":["first_72h"],
-"note":"'Dos' and 'due' are not gendered, but Catalan 'dues' is feminine: 'dues cerveses'.",
-"forms":{
-"en":{"lemma":"two"},
-"fr":{"lemma":"deux"},
-"ar":{"lemma":"اثنان","vocalized":"اثْنَانِ"},
-"es":{"lemma":"dos","ipa":"dos"},
-"ca":{"lemma":"dos","ipa":"dos","alt":["dues"]},
-"it":{"lemma":"due","ipa":"ˈdue"}},
-"links":[
-{"a":"en","b":"fr","type":"cognate","note":"Two and deux, from the same Indo-European root."},
-{"a":"es","b":"fr","type":"cognate","note":"Dos and deux, both from Latin duos."},
-{"a":"ca","b":"es","type":"divergent","note":"Catalan uses 'dues' for feminine nouns ('dues cerveses'); Spanish 'dos' stays the same."}],
-"examples":[
-{"register":"neutral","text":{"en":"I need two copies of the contract.","fr":"Il me faut deux copies du contrat.","ar":"أحتاج إلى نسختين من العقد.","es":"Necesito [dos] copias del contrato.","ca":"Necessito [dues] còpies del contracte.","it":"Mi servono [due] copie del contratto."}},
-{"register":"informal","text":{"en":"Two beers, please.","fr":"Deux bières, s'il vous plaît.","ar":"بيرتان من فضلك.","es":"[Dos] cervezas, por favor.","ca":"[Dues] cerveses, si us plau.","it":"[Due] birre, per favore."}}]},
-{"id":"core.three","subtheme":"numbers","pos":"num","cefr":"A1","freq":5,"emoji":"3️⃣","gloss_en":"three","packs":[],
-"note":"Spanish 'tres' and Catalan 'tres' are identical. Italian drops the s: 'tre'.",
-"forms":{
-"en":{"lemma":"three"},
-"fr":{"lemma":"trois"},
-"ar":{"lemma":"ثلاثة","vocalized":"ثَلَاثَة"},
-"es":{"lemma":"tres","ipa":"tɾes"},
-"ca":{"lemma":"tres","ipa":"tɾes"},
-"it":{"lemma":"tre","ipa":"tre"}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"Tres and trois, from Latin tres."},
-{"a":"en","b":"es","type":"cognate","note":"Three and tres share an Indo-European root."}],
-"examples":[
-{"register":"neutral","text":{"en":"It takes three hours to get there.","fr":"Il faut trois heures pour y aller.","ar":"يستغرق الوصول إلى هناك ثلاث ساعات.","es":"Tardas [tres] horas en llegar.","ca":"Hi trigues [tres] hores.","it":"Ci vogliono [tre] ore."}},
-{"register":"neutral","text":{"en":"I've been here for three years.","fr":"Je suis là depuis trois ans.","ar":"أنا هنا منذ ثلاث سنوات.","es":"Llevo [tres] años aquí.","ca":"Fa [tres] anys que sóc aquí.","it":"Sono qui da [tre] anni."}}]},
-{"id":"core.four","subtheme":"numbers","pos":"num","cefr":"A1","freq":5,"emoji":"4️⃣","gloss_en":"four","packs":[],
-"note":"Spanish 'cuatro' and Italian 'quattro' are close. Catalan 'quatre' is the same as French 'quatre'.",
-"forms":{
-"en":{"lemma":"four"},
-"fr":{"lemma":"quatre"},
-"ar":{"lemma":"أربعة","vocalized":"أَرْبَعَة"},
-"es":{"lemma":"cuatro","ipa":"ˈkwatɾo"},
-"ca":{"lemma":"quatre","ipa":"ˈkwatɾə"},
-"it":{"lemma":"quattro","ipa":"ˈkwattro"}},
-"links":[
-{"a":"fr","b":"ca","type":"cognate","note":"Quatre in both."},
-{"a":"es","b":"it","type":"cognate","note":"Cuatro and quattro, from Latin quattuor."}],
-"examples":[
-{"register":"neutral","text":{"en":"We have four rooms and a kitchen.","fr":"On a quatre pièces et une cuisine.","ar":"عندنا أربع غرف ومطبخ.","es":"Tenemos [cuatro] habitaciones y una cocina.","ca":"Tenim [quatre] habitacions i una cuina.","it":"Abbiamo [quattro] camere e una cucina."}},
-{"register":"neutral","text":{"en":"It's four euros, please.","fr":"Ça fait quatre euros.","ar":"الثمن أربعة يورو.","es":"Son [cuatro] euros, por favor.","ca":"Són [quatre] euros, si us plau.","it":"Sono [quattro] euro, per favore."}}]},
-{"id":"core.five","subtheme":"numbers","pos":"num","cefr":"A1","freq":5,"emoji":"5️⃣","gloss_en":"five","packs":[],
-"note":"'A las cinco' and 'alle cinque' are how you say five o'clock. Catalan says 'les cinc'.",
-"forms":{
-"en":{"lemma":"five"},
-"fr":{"lemma":"cinq"},
-"ar":{"lemma":"خمسة","vocalized":"خَمْسَة"},
-"es":{"lemma":"cinco","ipa":"ˈθiŋko"},
-"ca":{"lemma":"cinc","ipa":"siŋk"},
-"it":{"lemma":"cinque","ipa":"ˈtʃiŋkwe"}},
-"links":[
-{"a":"en","b":"fr","type":"cognate","note":"Five and cinq, same root."},
-{"a":"es","b":"it","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"The meeting is at five.","fr":"La réunion est à cinq heures.","ar":"الاجتماع في الخامسة.","es":"La reunión es a [las cinco].","ca":"La reunió és a [les cinc].","it":"La riunione è alle [cinque]."}},
-{"register":"informal","text":{"en":"I'll take five of those, please.","fr":"J'en prends cinq, s'il vous plaît.","ar":"آخذ خمسة منها من فضلك.","es":"[Cinco], por favor.","ca":"[Cinc], si us plau.","it":"[Cinque], per favore."}}]},
-{"id":"core.six","subtheme":"numbers","pos":"num","cefr":"A1","freq":4,"emoji":"6️⃣","gloss_en":"six","packs":[],
-"note":"Spanish 'seis' and Italian 'sei' look alike; Catalan 'sis' is the same sound with a different spelling.",
-"forms":{
-"en":{"lemma":"six"},
-"fr":{"lemma":"six"},
-"ar":{"lemma":"ستة","vocalized":"سِتَّة"},
-"es":{"lemma":"seis","ipa":"seis"},
-"ca":{"lemma":"sis","ipa":"sis"},
-"it":{"lemma":"sei","ipa":"sɛi"}},
-"links":[
-{"a":"en","b":"fr","type":"cognate","note":"Six in both, from Old Germanic and Latin sex."},
-{"a":"es","b":"ca","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"The shop is open until six.","fr":"Le magasin est ouvert jusqu'à six heures.","ar":"المتجر مفتوح حتى السادسة.","es":"La tienda cierra a [las seis].","ca":"La botiga tanca a [les sis].","it":"Il negozio chiude alle [sei]."}},
-{"register":"neutral","text":{"en":"Six people live in the flat.","fr":"Six personnes vivent dans l'appartement.","ar":"يعيش ستة أشخاص في الشقة.","es":"Viven [seis] personas en el piso.","ca":"[Sis] persones viuen al pis.","it":"[Sei] persone vivono nell'appartamento."}}]},
-{"id":"core.seven","subtheme":"numbers","pos":"num","cefr":"A1","freq":4,"emoji":"7️⃣","gloss_en":"seven","packs":[],
-"note":"Spanish 'siete' is the odd one out: it does not look like the Italian 'sette' or French 'sept' in the same way. Catalan 'set' is close to the French 'sept'.",
-"forms":{
-"en":{"lemma":"seven"},
-"fr":{"lemma":"sept"},
-"ar":{"lemma":"سبعة","vocalized":"سَبْعَة"},
-"es":{"lemma":"siete","ipa":"ˈsjete"},
-"ca":{"lemma":"set","ipa":"sɛt"},
-"it":{"lemma":"sette","ipa":"ˈsette"}},
-"links":[
-{"a":"en","b":"fr","type":"cognate","note":"Seven and sept, from Indo-European *septm."},
-{"a":"es","b":"it","type":"partial_cognate","note":"Siete and sette: same Latin septem, but Spanish diphthongs the vowel."}],
-"examples":[
-{"register":"neutral","text":{"en":"I'll be back in seven minutes.","fr":"Je reviens dans sept minutes.","ar":"سأعود بعد سبع دقائق.","es":"Vuelvo en [siete] minutos.","ca":"Torno en [set] minuts.","it":"Torno tra [sette] minuti."}},
-{"register":"neutral","text":{"en":"The bus arrives at seven.","fr":"Le bus arrive à sept heures.","ar":"تصل الحافلة في السابعة.","es":"El autobús llega a [las siete].","ca":"L'autobús arriba a [les set].","it":"L'autobus arriva alle [sette]."}}]},
-{"id":"core.eight","subtheme":"numbers","pos":"num","cefr":"A1","freq":4,"emoji":"8️⃣","gloss_en":"eight","packs":[],
-"note":"Catalan 'vuit' is the quick giveaway that you are in Catalonia: it looks nothing like Spanish 'ocho'.",
-"forms":{
-"en":{"lemma":"eight"},
-"fr":{"lemma":"huit"},
-"ar":{"lemma":"ثمانية","vocalized":"ثَمَانِيَة"},
-"es":{"lemma":"ocho","ipa":"ˈotʃo"},
-"ca":{"lemma":"vuit","ipa":"ˈbuit"},
-"it":{"lemma":"otto","ipa":"ˈɔtto"}},
-"links":[
-{"a":"en","b":"fr","type":"cognate"},
-{"a":"es","b":"it","type":"cognate","note":"Ocho and otto."},
-{"a":"es","b":"ca","type":"divergent","note":"Catalan 'vuit' from Latin octo with a different development. Don't expect 'ocho' in Barcelona."}],
-"examples":[
-{"register":"neutral","text":{"en":"Eight o'clock is too early for me.","fr":"Huit heures, c'est trop tôt pour moi.","ar":"الثامنة صباحا مبكرة جدا بالنسبة لي.","es":"A [las ocho] es muy temprano para mí.","ca":"A [les vuit] és molt aviat per a mi.","it":"Alle [otto] è troppo presto per me."}},
-{"register":"neutral","text":{"en":"The ticket costs eight euros.","fr":"Le billet coûte huit euros.","ar":"تكلف التذكرة ثمانية يورو.","es":"La entrada cuesta [ocho] euros.","ca":"L'entrada costa [vuit] euros.","it":"Il biglietto costa [otto] euro."}}]},
-{"id":"core.nine","subtheme":"numbers","pos":"num","cefr":"A1","freq":4,"emoji":"9️⃣","gloss_en":"nine","packs":[],
-"note":"Catalan 'nou' sounds like the English 'no' with a u at the end. Spanish and Italian are close: nueve, nove.",
-"forms":{
-"en":{"lemma":"nine"},
-"fr":{"lemma":"neuf"},
-"ar":{"lemma":"تسعة","vocalized":"تِسْعَة"},
-"es":{"lemma":"nueve","ipa":"ˈnweβe"},
-"ca":{"lemma":"nou","ipa":"nɔu"},
-"it":{"lemma":"nove","ipa":"ˈnɔːve"}},
-"links":[
-{"a":"es","b":"it","type":"cognate"},
-{"a":"en","b":"fr","type":"cognate","note":"Nine and neuf."}],
-"examples":[
-{"register":"neutral","text":{"en":"We leave at nine.","fr":"On part à neuf heures.","ar":"نغادر في التاسعة.","es":"Salimos a [las nueve].","ca":"Sortim a [les nou].","it":"Partiamo alle [nove]."}},
-{"register":"neutral","text":{"en":"I've lived here for nine months.","fr":"J'habite ici depuis neuf mois.","ar":"أسكن هنا منذ تسعة أشهر.","es":"Vivo aquí desde hace [nueve] meses.","ca":"Visc aquí des de fa [nou] mesos.","it":"Vivo qui da [nove] mesi."}}]},
-{"id":"core.ten","subtheme":"numbers","pos":"num","cefr":"A1","freq":5,"emoji":"🔟","gloss_en":"ten","packs":[],
-"note":"Ten is the first number you'll use with time: 'las diez', 'les deu', 'alle dieci'.",
-"forms":{
-"en":{"lemma":"ten"},
-"fr":{"lemma":"dix"},
-"ar":{"lemma":"عشرة","vocalized":"عَشْرَة"},
-"es":{"lemma":"diez","ipa":"ˈdjeθ"},
-"ca":{"lemma":"deu","ipa":"dɛu"},
-"it":{"lemma":"dieci","ipa":"ˈdjɛːtʃi"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Diez and deu, from Latin decem."},
-{"a":"fr","b":"it","type":"partial_cognate","note":"Dix and dieci share the Latin decem, but French kept the older form."}],
-"examples":[
-{"register":"neutral","text":{"en":"It's already ten o'clock.","fr":"Il est déjà dix heures.","ar":"الساعة العاشرة بالفعل.","es":"Ya son [las diez].","ca":"Ja són [les deu].","it":"Sono già [le dieci]."}},
-{"register":"neutral","text":{"en":"The course lasts ten weeks.","fr":"Le cours dure dix semaines.","ar":"تدوم الدورة عشرة أسابيع.","es":"El curso dura [diez] semanas.","ca":"El curs dura [deu] setmanes.","it":"Il corso dura [dieci] settimane."}}]},
-{"id":"core.eleven","subtheme":"numbers","pos":"num","cefr":"A1","freq":3,"emoji":"1️⃣1️⃣","gloss_en":"eleven","packs":[],
-"note":"From eleven to fifteen the Spanish, Catalan and Italian forms are irregular. Learn them as chunks.",
-"forms":{
-"en":{"lemma":"eleven"},
-"fr":{"lemma":"onze"},
-"ar":{"lemma":"أحد عشر","vocalized":"أَحَدَ عَشَرَ"},
-"es":{"lemma":"once","ipa":"ˈonθe"},
-"ca":{"lemma":"onze","ipa":"ˈɔnzə"},
-"it":{"lemma":"undici","ipa":"ˈunditʃi"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Once and onze, from Latin undecim."},
-{"a":"fr","b":"it","type":"divergent","note":"French 'onze' and Italian 'undici' from the same Latin root but different vowels."}],
-"examples":[
-{"register":"neutral","text":{"en":"The class starts at eleven.","fr":"Le cours commence à onze heures.","ar":"تبدأ المحاضرة في الحادية عشرة.","es":"La clase empieza a [las once].","ca":"La classe comença a [les onze].","it":"La lezione inizia alle [undici]."}},
-{"register":"neutral","text":{"en":"We have eleven students in the group.","fr":"On a onze étudiants dans le groupe.","ar":"عندنا أحد عشر طالبا في المجموعة.","es":"Somos [once] estudiantes en el grupo.","ca":"Som [onze] estudiants al grup.","it":"Siamo [undici] studenti nel gruppo."}}]},
-{"id":"core.twelve","subtheme":"numbers","pos":"num","cefr":"A1","freq":3,"emoji":"1️⃣2️⃣","gloss_en":"twelve","packs":[],
-"note":"Twelve is also 'midday' and 'midnight' in many phrases: 'a las doce', 'a mezzogiorno'.",
-"forms":{
-"en":{"lemma":"twelve"},
-"fr":{"lemma":"douze"},
-"ar":{"lemma":"اثنا عشر","vocalized":"اِثْنَا عَشَرَ"},
-"es":{"lemma":"doce","ipa":"ˈdoθe"},
-"ca":{"lemma":"dotze","ipa":"ˈdɔdzə"},
-"it":{"lemma":"dodici","ipa":"ˈdɔːditʃi"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate"},
-{"a":"fr","b":"es","type":"cognate","note":"Douze and doce."}],
-"examples":[
-{"register":"neutral","text":{"en":"The bakery opens at twelve.","fr":"La boulangerie ouvre à douze heures.","ar":"يفتح المخبز في الثانية عشرة.","es":"La panadería abre a [las doce].","ca":"El forn obre a [les dotze].","it":"Il forno apre alle [dodici]."}},
-{"register":"neutral","text":{"en":"We need twelve eggs for the cake.","fr":"Il nous faut douze œufs pour le gâteau.","ar":"نحتاج اثنتي عشرة بيضة للكعكة.","es":"Necesitamos [doce] huevos para la tarta.","ca":"Ens cal [dotze] ous per al pastís.","it":"Ci servono [dodici] uova per la torta."}}]},
-{"id":"core.twenty","subtheme":"numbers","pos":"num","cefr":"A1","freq":4,"emoji":"2️⃣0️⃣","gloss_en":"twenty","packs":[],
-"note":"Spanish 'veinte' is one word; Italian 'venti' and Catalan 'vint' are short and easy to catch in prices.",
-"forms":{
-"en":{"lemma":"twenty"},
-"fr":{"lemma":"vingt"},
-"ar":{"lemma":"عشرون","vocalized":"عِشْرُونَ"},
-"es":{"lemma":"veinte","ipa":"ˈbeinte"},
-"ca":{"lemma":"vint","ipa":"bin"},
-"it":{"lemma":"venti","ipa":"ˈventi"}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"Veinte and vingt, from Latin viginti."},
-{"a":"es","b":"it","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"It costs twenty euros.","fr":"Ça coûte vingt euros.","ar":"يكلف عشرين يورو.","es":"Cuesta [veinte] euros.","ca":"Costa [vint] euros.","it":"Costa [venti] euro."}},
-{"register":"neutral","text":{"en":"I'm twenty years old.","fr":"J'ai vingt ans.","ar":"عمري عشرون سنة.","es":"Tengo [veinte] años.","ca":"Tinc [vint] anys.","it":"Ho [venti] anni."}}]},
-{"id":"core.thirty","subtheme":"numbers","pos":"num","cefr":"A1","freq":3,"emoji":"3️⃣0️⃣","gloss_en":"thirty","packs":[],
-"note":"Tens follow the pattern thirty, forty, fifty. Spanish and Italian forms are close: treinta and trenta.",
-"forms":{
-"en":{"lemma":"thirty"},
-"fr":{"lemma":"trente"},
-"ar":{"lemma":"ثلاثون","vocalized":"ثَلَاثُونَ"},
-"es":{"lemma":"treinta","ipa":"ˈtɾejnta"},
-"ca":{"lemma":"trenta","ipa":"ˈtɾɛnta"},
-"it":{"lemma":"trenta","ipa":"ˈtrenta"}},
-"links":[
-{"a":"es","b":"it","type":"cognate"},
-{"a":"es","b":"ca","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"The flat is thirty square metres.","fr":"L'appartement fait trente mètres carrés.","ar":"مساحة الشقة ثلاثون مترا مربعا.","es":"El piso tiene [treinta] metros cuadrados.","ca":"El pis fa [trenta] metres quadrats.","it":"L'appartamento è di [trenta] metri quadrati."}},
-{"register":"neutral","text":{"en":"The train takes thirty minutes.","fr":"Le train met trente minutes.","ar":"يستغرق القطار ثلاثين دقيقة.","es":"El tren tarda [treinta] minutos.","ca":"El tren triga [trenta] minuts.","it":"Il treno ci mette [trenta] minuti."}}]},
-{"id":"core.hundred","subtheme":"numbers","pos":"num","cefr":"A1","freq":4,"emoji":"💯","gloss_en":"one hundred","packs":[],
-"note":"Spanish says 'cien' for exactly 100 and before nouns ('cien euros'), and 'ciento' for 101 to 199. Italian uses 'cento' for all.",
-"forms":{
-"en":{"lemma":"one hundred","alt":["a hundred"]},
-"fr":{"lemma":"cent"},
-"ar":{"lemma":"مائة","vocalized":"مِئَةٌ"},
-"es":{"lemma":"cien","ipa":"ˈθjen","alt":["ciento"]},
-"ca":{"lemma":"cent","ipa":"sɛnt"},
-"it":{"lemma":"cento","ipa":"ˈtʃɛnto"}},
-"links":[
-{"a":"fr","b":"ca","type":"cognate","note":"Cent in both, from Latin centum."},
-{"a":"es","b":"it","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"It's about one hundred metres from here.","fr":"C'est à environ cent mètres d'ici.","ar":"هو على بعد مائة متر تقريبا من هنا.","es":"Está a unos [cien] metros de aquí.","ca":"És a uns [cent] metres d'aquí.","it":"È a circa [cento] metri da qui."}},
-{"register":"neutral","text":{"en":"It costs a hundred euros a month.","fr":"Ça coûte cent euros par mois.","ar":"يكلف مائة يورو في الشهر.","es":"Son [cien] euros al mes.","ca":"Són [cent] euros al mes.","it":"Sono [cento] euro al mese."}}]},
-{"id":"core.thousand","subtheme":"numbers","pos":"num","cefr":"A1","freq":3,"emoji":"🔢","gloss_en":"one thousand","packs":[],
-"note":"Spanish 'mil' stays the same in every position and is used for years: 'mil novecientos noventa' (1990). Italian says 'mille' for one thousand and 'mila' for several thousand.",
-"forms":{
-"en":{"lemma":"one thousand","alt":["a thousand"]},
-"fr":{"lemma":"mille"},
-"ar":{"lemma":"ألف","vocalized":"أَلْف"},
-"es":{"lemma":"mil","ipa":"mil"},
-"ca":{"lemma":"mil","ipa":"mil"},
-"it":{"lemma":"mille","ipa":"ˈmille"}},
-"links":[
-{"a":"fr","b":"es","type":"cognate","note":"Mille and mil, from Latin mille."},
-{"a":"es","b":"it","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"The contract is for one thousand euros a year.","fr":"Le contrat coûte mille euros par an.","ar":"العقد بألف يورو في السنة.","es":"El contrato es de [mil] euros al año.","ca":"El contracte és de [mil] euros l'any.","it":"Il contratto è di [mille] euro all'anno."}},
-{"register":"neutral","text":{"en":"The city has more than a thousand bars.","fr":"La ville compte plus de mille bars.","ar":"تضم المدينة أكثر من ألف حانة.","es":"La ciudad tiene más de [mil] bares.","ca":"La ciutat té més de [mil] bars.","it":"La città ha più di [mille] bar."}}]},
-{"id":"core.first","subtheme":"numbers","pos":"num","cefr":"A1","freq":5,"emoji":"🥇","gloss_en":"first","packs":["first_72h"],
-"note":"Spanish 'primero' shortens to 'primer' before a masculine noun ('primer piso'). Italian 'primo' is masculine, 'prima' feminine. Catalan 'primer' works the same way.",
-"forms":{
-"en":{"lemma":"first"},
-"fr":{"lemma":"premier","alt":["première"]},
-"ar":{"lemma":"أول","vocalized":"أَوَّلُ"},
-"es":{"lemma":"primero","ipa":"pɾiˈmeɾo","alt":["primer","primera"]},
-"ca":{"lemma":"primer","ipa":"pɾiˈmɛ","alt":["primera"]},
-"it":{"lemma":"primo","ipa":"ˈpriːmo","alt":["prima"]}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"Primero and premier, same Latin primus."},
-{"a":"es","b":"ca","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"I live on the first floor.","fr":"J'habite au premier étage.","ar":"أسكن في الطابق الأول.","es":"Vivo en el [primer] piso.","ca":"Visc al [primer] pis.","it":"Abito al [primo] piano."}},
-{"register":"neutral","text":{"en":"Our first meeting is on Monday.","fr":"Notre première réunion est lundi.","ar":"اجتماعنا الأول يوم الاثنين.","es":"La [primera] reunión es el lunes.","ca":"La [primera] reunió és dilluns.","it":"La [prima] riunione è lunedì."}}]},
-{"id":"core.second","subtheme":"numbers","pos":"num","cefr":"A1","freq":4,"emoji":"🥈","gloss_en":"second","packs":[],
-"note":"Spanish 'segundo' also means 'second' as in time unit. For a floor or street, use the ordinal as in 'segundo piso'.",
-"forms":{
-"en":{"lemma":"second"},
-"fr":{"lemma":"deuxième","alt":["second"]},
-"ar":{"lemma":"ثاني","vocalized":"ثَانِي"},
-"es":{"lemma":"segundo","ipa":"seˈɣundo","alt":["segunda"]},
-"ca":{"lemma":"segon","ipa":"səˈɣon","alt":["segona"]},
-"it":{"lemma":"secondo","ipa":"seˈkondo","alt":["seconda"]}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"Segundo and secondo, from Latin secundus."},
-{"a":"es","b":"ca","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"Turn left at the second street.","fr":"Tournez à gauche à la deuxième rue.","ar":"انعطف يسارا عند الشارع الثاني.","es":"Gira a la izquierda en la [segunda] calle.","ca":"Gira a l'esquerra al [segon] carrer.","it":"Gira a sinistra nella [seconda] strada."}},
-{"register":"neutral","text":{"en":"It's the second time I've come here.","fr":"C'est la deuxième fois que je viens ici.","ar":"هذه هي المرة الثانية التي آتي فيها إلى هنا.","es":"Es la [segunda] vez que vengo aquí.","ca":"És la [segona] vegada que hi vinc.","it":"È la [seconda] volta che vengo qui."}}]},
-{"id":"core.third","subtheme":"numbers","pos":"num","cefr":"A1","freq":3,"emoji":"🥉","gloss_en":"third","packs":[],
-"note":"Spanish 'tercero' shortens to 'tercer' before a masculine noun ('tercer piso'). Catalan 'tercer' follows the same rule.",
-"forms":{
-"en":{"lemma":"third"},
-"fr":{"lemma":"troisième"},
-"ar":{"lemma":"ثالث","vocalized":"ثَالِث"},
-"es":{"lemma":"tercero","ipa":"teɾˈθeɾo","alt":["tercer","tercera"]},
-"ca":{"lemma":"tercer","ipa":"təɾˈsɛ","alt":["tercera"]},
-"it":{"lemma":"terzo","ipa":"ˈtɛrtso","alt":["terza"]}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"Tercero and terzo, from Latin tertius."}],
-"examples":[
-{"register":"neutral","text":{"en":"The third floor has a lovely view.","fr":"Le troisième étage a une belle vue.","ar":"للطابق الثالث منظر جميل.","es":"El [tercer] piso tiene unas vistas preciosas.","ca":"El [tercer] pis té unes vistes precioses.","it":"Il [terzo] piano ha una bella vista."}},
-{"register":"neutral","text":{"en":"This is my third year at university.","fr":"C'est ma troisième année à l'université.","ar":"هذه سنتي الثالثة في الجامعة.","es":"Es mi [tercer] año en la universidad.","ca":"És el meu [tercer] any a la universitat.","it":"È il mio [terzo] anno all'università."}}]},
-{"id":"core.fourth","subtheme":"numbers","pos":"num","cefr":"A1","freq":3,"emoji":"4️⃣","gloss_en":"fourth","packs":[],
-"note":"Trap: Spanish 'cuarto' also means 'room' (el cuarto de baño = the bathroom). 'Cuarto piso' is the fourth floor; 'cuarto' alone can be a room.",
-"forms":{
-"en":{"lemma":"fourth"},
-"fr":{"lemma":"quatrième"},
-"ar":{"lemma":"رابع","vocalized":"رَابِع"},
-"es":{"lemma":"cuarto","ipa":"ˈkwaɾto","alt":["cuarta"]},
-"ca":{"lemma":"quart","ipa":"kwaɾt","alt":["quarta"]},
-"it":{"lemma":"quarto","ipa":"ˈkwarto","alt":["quarta"]}},
-"links":[
-{"a":"es","b":"it","type":"cognate"},
-{"a":"es","b":"en","type":"false_friend","note":"Spanish 'cuarto' means room, not quarter. 'Quarter' in Spanish is 'cuarto' only as a fraction (un cuarto)."}],
-"examples":[
-{"register":"neutral","text":{"en":"The flat is on the fourth floor.","fr":"L'appartement est au quatrième étage.","ar":"الشقة في الطابق الرابع.","es":"El piso está en el [cuarto] piso.","ca":"El pis és al [quart] pis.","it":"L'appartamento è al [quarto] piano."}},
-{"register":"neutral","text":{"en":"This is my fourth time here.","fr":"C'est la quatrième fois que je viens.","ar":"هذه هي المرة الرابعة التي آتي فيها.","es":"Es la [cuarta] vez que vengo.","ca":"És la [quarta] vegada que hi vinc.","it":"È la [quarta] volta che vengo."}}]},
-{"id":"core.fifth","subtheme":"numbers","pos":"num","cefr":"A1","freq":3,"emoji":"5️⃣","gloss_en":"fifth","packs":[],
-"note":"Catalan 'cinquè' is the only one of these that is very different from Spanish 'quinto'. Italian 'quinto' is close.",
-"forms":{
-"en":{"lemma":"fifth"},
-"fr":{"lemma":"cinquième"},
-"ar":{"lemma":"خامس","vocalized":"خَامِس"},
-"es":{"lemma":"quinto","ipa":"ˈkinto","alt":["quinta"]},
-"ca":{"lemma":"cinquè","ipa":"siŋˈkɛ","alt":["cinquena"]},
-"it":{"lemma":"quinto","ipa":"ˈkwinto","alt":["quinta"]}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"Quinto and quinto, from Latin quintus."},
-{"a":"es","b":"ca","type":"divergent","note":"Catalan 'cinquè' comes from 'cinc' (five) and does not follow the Spanish 'quinto' pattern."}],
-"examples":[
-{"register":"neutral","text":{"en":"It's on the fifth floor.","fr":"C'est au cinquième étage.","ar":"إنها في الطابق الخامس.","es":"Está en el [quinto] piso.","ca":"És al [cinquè] pis.","it":"È al [quinto] piano."}},
-{"register":"neutral","text":{"en":"Today is my fifth day here.","fr":"C'est mon cinquième jour ici.","ar":"هذا يومي الخامس هنا.","es":"Es mi [quinto] día aquí.","ca":"És el meu [cinquè] dia aquí.","it":"È il mio [quinto] giorno qui."}}]}
-]}
+{
+  "schema_version": 1,
+  "theme": "core",
+  "concepts": [
+    {
+      "id": "core.zero",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "0️⃣",
+      "gloss_en": "zero",
+      "packs": [],
+      "note": "Spain says 'cero' in phone numbers and scores. Catalan and Italian say 'zero'. All of them come from Arabic ṣifr (empty), through Medieval Latin.",
+      "forms": {
+        "en": {
+          "lemma": "zero"
+        },
+        "fr": {
+          "lemma": "zéro"
+        },
+        "ar": {
+          "lemma": "صفر",
+          "vocalized": "صِفْر"
+        },
+        "es": {
+          "lemma": "cero",
+          "ipa": "ˈθeɾo"
+        },
+        "ca": {
+          "lemma": "zero",
+          "ipa": "ˈzɛɾu"
+        },
+        "it": {
+          "lemma": "zero",
+          "ipa": "ˈdzɛːro"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "ar",
+          "form": "ṣifr",
+          "form_native": "صفر",
+          "gloss": "empty, nothing",
+          "note": "Through Medieval Latin zephirum and Italian zero. Spanish 'cero' came in via Italian.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Same Arabic source, different forms: Spanish 'cero' vs Italian 'zero'. Catalan 'zero' matches Italian."
+        },
+        {
+          "a": "ar",
+          "b": "es",
+          "type": "loan",
+          "note": "Your Arabic 'صفر' is the ancestor of 'cero'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Dial zero to speak to the front desk.",
+            "fr": "Faites le zéro pour parler à l'accueil.",
+            "ar": "اضغط الصفر للتحدث مع الاستقبال.",
+            "es": "Marque el [cero] para hablar con recepción.",
+            "ca": "Marqueu el [zero] per parlar amb recepció.",
+            "it": "Digiti lo [zero] per parlare con la reception."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The score is zero to zero.",
+            "fr": "Le score est zéro à zéro.",
+            "ar": "النتيجة صفر صفر.",
+            "es": "El marcador está [cero] a cero.",
+            "ca": "El marcador és [zero] a zero.",
+            "it": "Il punteggio è [zero] a zero."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.one",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "1️⃣",
+      "gloss_en": "one",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Before a noun, Spanish and Catalan shorten 'uno' and 'un': 'un café'. Use 'uno' alone ('¿cuál quieres? Uno.').",
+      "forms": {
+        "en": {
+          "lemma": "one"
+        },
+        "fr": {
+          "lemma": "un",
+          "alt": [
+            "une"
+          ]
+        },
+        "ar": {
+          "lemma": "واحد",
+          "vocalized": "وَاحِد"
+        },
+        "es": {
+          "lemma": "uno",
+          "ipa": "ˈuno",
+          "alt": [
+            "un",
+            "una"
+          ]
+        },
+        "ca": {
+          "lemma": "un",
+          "ipa": "un",
+          "alt": [
+            "una"
+          ]
+        },
+        "it": {
+          "lemma": "uno",
+          "ipa": "ˈuno",
+          "alt": [
+            "un",
+            "una"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "es",
+          "type": "cognate",
+          "note": "'One' and 'uno' both from the Latin unus."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan drops the final -o: 'un' / 'una'. Don't say 'uno' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "One ticket, please.",
+            "fr": "Un billet, s'il vous plaît.",
+            "ar": "تذكرة واحدة من فضلك.",
+            "es": "[Un] billete, por favor.",
+            "ca": "[Un] bitllet, si us plau.",
+            "it": "[Un] biglietto, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have one brother and two sisters.",
+            "fr": "J'ai un frère et deux sœurs.",
+            "ar": "عندي أخ واحد وأختان.",
+            "es": "Tengo [un] hermano y dos hermanas.",
+            "ca": "Tinc [un] germà i dues germanes.",
+            "it": "Ho [un] fratello e due sorelle."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.two",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "2️⃣",
+      "gloss_en": "two",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Dos' and 'due' are not gendered, but Catalan 'dues' is feminine: 'dues cerveses'.",
+      "forms": {
+        "en": {
+          "lemma": "two"
+        },
+        "fr": {
+          "lemma": "deux"
+        },
+        "ar": {
+          "lemma": "اثنان",
+          "vocalized": "اثْنَانِ"
+        },
+        "es": {
+          "lemma": "dos",
+          "ipa": "dos"
+        },
+        "ca": {
+          "lemma": "dos",
+          "ipa": "dos",
+          "alt": [
+            "dues"
+          ]
+        },
+        "it": {
+          "lemma": "due",
+          "ipa": "ˈdue"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Two and deux, from the same Indo-European root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Dos and deux, both from Latin duos."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "divergent",
+          "note": "Catalan uses 'dues' for feminine nouns ('dues cerveses'); Spanish 'dos' stays the same."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need two copies of the contract.",
+            "fr": "Il me faut deux copies du contrat.",
+            "ar": "أحتاج إلى نسختين من العقد.",
+            "es": "Necesito [dos] copias del contrato.",
+            "ca": "Necessito [dues] còpies del contracte.",
+            "it": "Mi servono [due] copie del contratto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two beers, please.",
+            "fr": "Deux bières, s'il vous plaît.",
+            "ar": "بيرتان من فضلك.",
+            "es": "[Dos] cervezas, por favor.",
+            "ca": "[Dues] cerveses, si us plau.",
+            "it": "[Due] birre, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.three",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "3️⃣",
+      "gloss_en": "three",
+      "packs": [],
+      "note": "Spanish 'tres' and Catalan 'tres' are identical. Italian drops the s: 'tre'.",
+      "forms": {
+        "en": {
+          "lemma": "three"
+        },
+        "fr": {
+          "lemma": "trois"
+        },
+        "ar": {
+          "lemma": "ثلاثة",
+          "vocalized": "ثَلَاثَة"
+        },
+        "es": {
+          "lemma": "tres",
+          "ipa": "tɾes"
+        },
+        "ca": {
+          "lemma": "tres",
+          "ipa": "tɾes"
+        },
+        "it": {
+          "lemma": "tre",
+          "ipa": "tre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Tres and trois, from Latin tres."
+        },
+        {
+          "a": "en",
+          "b": "es",
+          "type": "cognate",
+          "note": "Three and tres share an Indo-European root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It takes three hours to get there.",
+            "fr": "Il faut trois heures pour y aller.",
+            "ar": "يستغرق الوصول إلى هناك ثلاث ساعات.",
+            "es": "Tardas [tres] horas en llegar.",
+            "ca": "Hi trigues [tres] hores.",
+            "it": "Ci vogliono [tre] ore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've been here for three years.",
+            "fr": "Je suis là depuis trois ans.",
+            "ar": "أنا هنا منذ ثلاث سنوات.",
+            "es": "Llevo [tres] años aquí.",
+            "ca": "Fa [tres] anys que sóc aquí.",
+            "it": "Sono qui da [tre] anni."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.four",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "4️⃣",
+      "gloss_en": "four",
+      "packs": [],
+      "note": "Spanish 'cuatro' and Italian 'quattro' are close. Catalan 'quatre' is the same as French 'quatre'.",
+      "forms": {
+        "en": {
+          "lemma": "four"
+        },
+        "fr": {
+          "lemma": "quatre"
+        },
+        "ar": {
+          "lemma": "أربعة",
+          "vocalized": "أَرْبَعَة"
+        },
+        "es": {
+          "lemma": "cuatro",
+          "ipa": "ˈkwatɾo"
+        },
+        "ca": {
+          "lemma": "quatre",
+          "ipa": "ˈkwatɾə"
+        },
+        "it": {
+          "lemma": "quattro",
+          "ipa": "ˈkwattro"
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Quatre in both."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Cuatro and quattro, from Latin quattuor."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We have four rooms and a kitchen.",
+            "fr": "On a quatre pièces et une cuisine.",
+            "ar": "عندنا أربع غرف ومطبخ.",
+            "es": "Tenemos [cuatro] habitaciones y una cocina.",
+            "ca": "Tenim [quatre] habitacions i una cuina.",
+            "it": "Abbiamo [quattro] camere e una cucina."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's four euros, please.",
+            "fr": "Ça fait quatre euros.",
+            "ar": "الثمن أربعة يورو.",
+            "es": "Son [cuatro] euros, por favor.",
+            "ca": "Són [quatre] euros, si us plau.",
+            "it": "Sono [quattro] euro, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.five",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "5️⃣",
+      "gloss_en": "five",
+      "packs": [],
+      "note": "'A las cinco' and 'alle cinque' are how you say five o'clock. Catalan says 'les cinc'.",
+      "forms": {
+        "en": {
+          "lemma": "five"
+        },
+        "fr": {
+          "lemma": "cinq"
+        },
+        "ar": {
+          "lemma": "خمسة",
+          "vocalized": "خَمْسَة"
+        },
+        "es": {
+          "lemma": "cinco",
+          "ipa": "ˈθiŋko"
+        },
+        "ca": {
+          "lemma": "cinc",
+          "ipa": "siŋk"
+        },
+        "it": {
+          "lemma": "cinque",
+          "ipa": "ˈtʃiŋkwe"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Five and cinq, same root."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The meeting is at five.",
+            "fr": "La réunion est à cinq heures.",
+            "ar": "الاجتماع في الخامسة.",
+            "es": "La reunión es a [las cinco].",
+            "ca": "La reunió és a [les cinc].",
+            "it": "La riunione è alle [cinque]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll take five of those, please.",
+            "fr": "J'en prends cinq, s'il vous plaît.",
+            "ar": "آخذ خمسة منها من فضلك.",
+            "es": "[Cinco], por favor.",
+            "ca": "[Cinc], si us plau.",
+            "it": "[Cinque], per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.six",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "6️⃣",
+      "gloss_en": "six",
+      "packs": [],
+      "note": "Spanish 'seis' and Italian 'sei' look alike; Catalan 'sis' is the same sound with a different spelling.",
+      "forms": {
+        "en": {
+          "lemma": "six"
+        },
+        "fr": {
+          "lemma": "six"
+        },
+        "ar": {
+          "lemma": "ستة",
+          "vocalized": "سِتَّة"
+        },
+        "es": {
+          "lemma": "seis",
+          "ipa": "seis"
+        },
+        "ca": {
+          "lemma": "sis",
+          "ipa": "sis"
+        },
+        "it": {
+          "lemma": "sei",
+          "ipa": "sɛi"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Six in both, from Old Germanic and Latin sex."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The shop is open until six.",
+            "fr": "Le magasin est ouvert jusqu'à six heures.",
+            "ar": "المتجر مفتوح حتى السادسة.",
+            "es": "La tienda cierra a [las seis].",
+            "ca": "La botiga tanca a [les sis].",
+            "it": "Il negozio chiude alle [sei]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Six people live in the flat.",
+            "fr": "Six personnes vivent dans l'appartement.",
+            "ar": "يعيش ستة أشخاص في الشقة.",
+            "es": "Viven [seis] personas en el piso.",
+            "ca": "[Sis] persones viuen al pis.",
+            "it": "[Sei] persone vivono nell'appartamento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.seven",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "7️⃣",
+      "gloss_en": "seven",
+      "packs": [],
+      "note": "Spanish 'siete' is the odd one out: it does not look like the Italian 'sette' or French 'sept' in the same way. Catalan 'set' is close to the French 'sept'.",
+      "forms": {
+        "en": {
+          "lemma": "seven"
+        },
+        "fr": {
+          "lemma": "sept"
+        },
+        "ar": {
+          "lemma": "سبعة",
+          "vocalized": "سَبْعَة"
+        },
+        "es": {
+          "lemma": "siete",
+          "ipa": "ˈsjete"
+        },
+        "ca": {
+          "lemma": "set",
+          "ipa": "sɛt"
+        },
+        "it": {
+          "lemma": "sette",
+          "ipa": "ˈsette"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Seven and sept, from Indo-European *septm."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Siete and sette: same Latin septem, but Spanish diphthongs the vowel."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll be back in seven minutes.",
+            "fr": "Je reviens dans sept minutes.",
+            "ar": "سأعود بعد سبع دقائق.",
+            "es": "Vuelvo en [siete] minutos.",
+            "ca": "Torno en [set] minuts.",
+            "it": "Torno tra [sette] minuti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bus arrives at seven.",
+            "fr": "Le bus arrive à sept heures.",
+            "ar": "تصل الحافلة في السابعة.",
+            "es": "El autobús llega a [las siete].",
+            "ca": "L'autobús arriba a [les set].",
+            "it": "L'autobus arriva alle [sette]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.eight",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "8️⃣",
+      "gloss_en": "eight",
+      "packs": [],
+      "note": "Catalan 'vuit' is the quick giveaway that you are in Catalonia: it looks nothing like Spanish 'ocho'.",
+      "forms": {
+        "en": {
+          "lemma": "eight"
+        },
+        "fr": {
+          "lemma": "huit"
+        },
+        "ar": {
+          "lemma": "ثمانية",
+          "vocalized": "ثَمَانِيَة"
+        },
+        "es": {
+          "lemma": "ocho",
+          "ipa": "ˈotʃo"
+        },
+        "ca": {
+          "lemma": "vuit",
+          "ipa": "ˈbuit"
+        },
+        "it": {
+          "lemma": "otto",
+          "ipa": "ˈɔtto"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Ocho and otto."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'vuit' from Latin octo with a different development. Don't expect 'ocho' in Barcelona."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Eight o'clock is too early for me.",
+            "fr": "Huit heures, c'est trop tôt pour moi.",
+            "ar": "الثامنة صباحا مبكرة جدا بالنسبة لي.",
+            "es": "A [las ocho] es muy temprano para mí.",
+            "ca": "A [les vuit] és molt aviat per a mi.",
+            "it": "Alle [otto] è troppo presto per me."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The ticket costs eight euros.",
+            "fr": "Le billet coûte huit euros.",
+            "ar": "تكلف التذكرة ثمانية يورو.",
+            "es": "La entrada cuesta [ocho] euros.",
+            "ca": "L'entrada costa [vuit] euros.",
+            "it": "Il biglietto costa [otto] euro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.nine",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "9️⃣",
+      "gloss_en": "nine",
+      "packs": [],
+      "note": "Catalan 'nou' sounds like the English 'no' with a u at the end. Spanish and Italian are close: nueve, nove.",
+      "forms": {
+        "en": {
+          "lemma": "nine"
+        },
+        "fr": {
+          "lemma": "neuf"
+        },
+        "ar": {
+          "lemma": "تسعة",
+          "vocalized": "تِسْعَة"
+        },
+        "es": {
+          "lemma": "nueve",
+          "ipa": "ˈnweβe"
+        },
+        "ca": {
+          "lemma": "nou",
+          "ipa": "nɔu"
+        },
+        "it": {
+          "lemma": "nove",
+          "ipa": "ˈnɔːve"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Nine and neuf."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We leave at nine.",
+            "fr": "On part à neuf heures.",
+            "ar": "نغادر في التاسعة.",
+            "es": "Salimos a [las nueve].",
+            "ca": "Sortim a [les nou].",
+            "it": "Partiamo alle [nove]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've lived here for nine months.",
+            "fr": "J'habite ici depuis neuf mois.",
+            "ar": "أسكن هنا منذ تسعة أشهر.",
+            "es": "Vivo aquí desde hace [nueve] meses.",
+            "ca": "Visc aquí des de fa [nou] mesos.",
+            "it": "Vivo qui da [nove] mesi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.ten",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔟",
+      "gloss_en": "ten",
+      "packs": [],
+      "note": "Ten is the first number you'll use with time: 'las diez', 'les deu', 'alle dieci'.",
+      "forms": {
+        "en": {
+          "lemma": "ten"
+        },
+        "fr": {
+          "lemma": "dix"
+        },
+        "ar": {
+          "lemma": "عشرة",
+          "vocalized": "عَشْرَة"
+        },
+        "es": {
+          "lemma": "diez",
+          "ipa": "ˈdjeθ"
+        },
+        "ca": {
+          "lemma": "deu",
+          "ipa": "dɛu"
+        },
+        "it": {
+          "lemma": "dieci",
+          "ipa": "ˈdjɛːtʃi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Diez and deu, from Latin decem."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Dix and dieci share the Latin decem, but French kept the older form."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's already ten o'clock.",
+            "fr": "Il est déjà dix heures.",
+            "ar": "الساعة العاشرة بالفعل.",
+            "es": "Ya son [las diez].",
+            "ca": "Ja són [les deu].",
+            "it": "Sono già [le dieci]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The course lasts ten weeks.",
+            "fr": "Le cours dure dix semaines.",
+            "ar": "تدوم الدورة عشرة أسابيع.",
+            "es": "El curso dura [diez] semanas.",
+            "ca": "El curs dura [deu] setmanes.",
+            "it": "Il corso dura [dieci] settimane."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.eleven",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "1️⃣1️⃣",
+      "gloss_en": "eleven",
+      "packs": [],
+      "note": "From eleven to fifteen the Spanish, Catalan and Italian forms are irregular. Learn them as chunks.",
+      "forms": {
+        "en": {
+          "lemma": "eleven"
+        },
+        "fr": {
+          "lemma": "onze"
+        },
+        "ar": {
+          "lemma": "أحد عشر",
+          "vocalized": "أَحَدَ عَشَرَ"
+        },
+        "es": {
+          "lemma": "once",
+          "ipa": "ˈonθe"
+        },
+        "ca": {
+          "lemma": "onze",
+          "ipa": "ˈɔnzə"
+        },
+        "it": {
+          "lemma": "undici",
+          "ipa": "ˈunditʃi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Once and onze, from Latin undecim."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "divergent",
+          "note": "French 'onze' and Italian 'undici' from the same Latin root but different vowels."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The class starts at eleven.",
+            "fr": "Le cours commence à onze heures.",
+            "ar": "تبدأ المحاضرة في الحادية عشرة.",
+            "es": "La clase empieza a [las once].",
+            "ca": "La classe comença a [les onze].",
+            "it": "La lezione inizia alle [undici]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We have eleven students in the group.",
+            "fr": "On a onze étudiants dans le groupe.",
+            "ar": "عندنا أحد عشر طالبا في المجموعة.",
+            "es": "Somos [once] estudiantes en el grupo.",
+            "ca": "Som [onze] estudiants al grup.",
+            "it": "Siamo [undici] studenti nel gruppo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.twelve",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "1️⃣2️⃣",
+      "gloss_en": "twelve",
+      "packs": [],
+      "note": "Twelve is also 'midday' and 'midnight' in many phrases: 'a las doce', 'a mezzogiorno'.",
+      "forms": {
+        "en": {
+          "lemma": "twelve"
+        },
+        "fr": {
+          "lemma": "douze"
+        },
+        "ar": {
+          "lemma": "اثنا عشر",
+          "vocalized": "اِثْنَا عَشَرَ"
+        },
+        "es": {
+          "lemma": "doce",
+          "ipa": "ˈdoθe"
+        },
+        "ca": {
+          "lemma": "dotze",
+          "ipa": "ˈdɔdzə"
+        },
+        "it": {
+          "lemma": "dodici",
+          "ipa": "ˈdɔːditʃi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "cognate",
+          "note": "Douze and doce."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bakery opens at twelve.",
+            "fr": "La boulangerie ouvre à douze heures.",
+            "ar": "يفتح المخبز في الثانية عشرة.",
+            "es": "La panadería abre a [las doce].",
+            "ca": "El forn obre a [les dotze].",
+            "it": "Il forno apre alle [dodici]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We need twelve eggs for the cake.",
+            "fr": "Il nous faut douze œufs pour le gâteau.",
+            "ar": "نحتاج اثنتي عشرة بيضة للكعكة.",
+            "es": "Necesitamos [doce] huevos para la tarta.",
+            "ca": "Ens cal [dotze] ous per al pastís.",
+            "it": "Ci servono [dodici] uova per la torta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.twenty",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "2️⃣0️⃣",
+      "gloss_en": "twenty",
+      "packs": [],
+      "note": "Spanish 'veinte' is one word; Italian 'venti' and Catalan 'vint' are short and easy to catch in prices.",
+      "forms": {
+        "en": {
+          "lemma": "twenty"
+        },
+        "fr": {
+          "lemma": "vingt"
+        },
+        "ar": {
+          "lemma": "عشرون",
+          "vocalized": "عِشْرُونَ"
+        },
+        "es": {
+          "lemma": "veinte",
+          "ipa": "ˈbeinte"
+        },
+        "ca": {
+          "lemma": "vint",
+          "ipa": "bin"
+        },
+        "it": {
+          "lemma": "venti",
+          "ipa": "ˈventi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Veinte and vingt, from Latin viginti."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It costs twenty euros.",
+            "fr": "Ça coûte vingt euros.",
+            "ar": "يكلف عشرين يورو.",
+            "es": "Cuesta [veinte] euros.",
+            "ca": "Costa [vint] euros.",
+            "it": "Costa [venti] euro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm twenty years old.",
+            "fr": "J'ai vingt ans.",
+            "ar": "عمري عشرون سنة.",
+            "es": "Tengo [veinte] años.",
+            "ca": "Tinc [vint] anys.",
+            "it": "Ho [venti] anni."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.thirty",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "3️⃣0️⃣",
+      "gloss_en": "thirty",
+      "packs": [],
+      "note": "Tens follow the pattern thirty, forty, fifty. Spanish and Italian forms are close: treinta and trenta.",
+      "forms": {
+        "en": {
+          "lemma": "thirty"
+        },
+        "fr": {
+          "lemma": "trente"
+        },
+        "ar": {
+          "lemma": "ثلاثون",
+          "vocalized": "ثَلَاثُونَ"
+        },
+        "es": {
+          "lemma": "treinta",
+          "ipa": "ˈtɾejnta"
+        },
+        "ca": {
+          "lemma": "trenta",
+          "ipa": "ˈtɾɛnta"
+        },
+        "it": {
+          "lemma": "trenta",
+          "ipa": "ˈtrenta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The flat is thirty square metres.",
+            "fr": "L'appartement fait trente mètres carrés.",
+            "ar": "مساحة الشقة ثلاثون مترا مربعا.",
+            "es": "El piso tiene [treinta] metros cuadrados.",
+            "ca": "El pis fa [trenta] metres quadrats.",
+            "it": "L'appartamento è di [trenta] metri quadrati."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The train takes thirty minutes.",
+            "fr": "Le train met trente minutes.",
+            "ar": "يستغرق القطار ثلاثين دقيقة.",
+            "es": "El tren tarda [treinta] minutos.",
+            "ca": "El tren triga [trenta] minuts.",
+            "it": "Il treno ci mette [trenta] minuti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.hundred",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💯",
+      "gloss_en": "one hundred",
+      "packs": [],
+      "note": "Spanish says 'cien' for exactly 100 and before nouns ('cien euros'), and 'ciento' for 101 to 199. Italian uses 'cento' for all.",
+      "forms": {
+        "en": {
+          "lemma": "one hundred",
+          "alt": [
+            "a hundred"
+          ]
+        },
+        "fr": {
+          "lemma": "cent"
+        },
+        "ar": {
+          "lemma": "مائة",
+          "vocalized": "مِئَةٌ"
+        },
+        "es": {
+          "lemma": "cien",
+          "ipa": "ˈθjen",
+          "alt": [
+            "ciento"
+          ]
+        },
+        "ca": {
+          "lemma": "cent",
+          "ipa": "sɛnt"
+        },
+        "it": {
+          "lemma": "cento",
+          "ipa": "ˈtʃɛnto"
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Cent in both, from Latin centum."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's about one hundred metres from here.",
+            "fr": "C'est à environ cent mètres d'ici.",
+            "ar": "هو على بعد مائة متر تقريبا من هنا.",
+            "es": "Está a unos [cien] metros de aquí.",
+            "ca": "És a uns [cent] metres d'aquí.",
+            "it": "È a circa [cento] metri da qui."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It costs a hundred euros a month.",
+            "fr": "Ça coûte cent euros par mois.",
+            "ar": "يكلف مائة يورو في الشهر.",
+            "es": "Son [cien] euros al mes.",
+            "ca": "Són [cent] euros al mes.",
+            "it": "Sono [cento] euro al mese."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.thousand",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🔢",
+      "gloss_en": "one thousand",
+      "packs": [],
+      "note": "Spanish 'mil' stays the same in every position and is used for years: 'mil novecientos noventa' (1990). Italian says 'mille' for one thousand and 'mila' for several thousand.",
+      "forms": {
+        "en": {
+          "lemma": "one thousand",
+          "alt": [
+            "a thousand"
+          ]
+        },
+        "fr": {
+          "lemma": "mille"
+        },
+        "ar": {
+          "lemma": "ألف",
+          "vocalized": "أَلْف"
+        },
+        "es": {
+          "lemma": "mil",
+          "ipa": "mil"
+        },
+        "ca": {
+          "lemma": "mil",
+          "ipa": "mil"
+        },
+        "it": {
+          "lemma": "mille",
+          "ipa": "ˈmille"
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "cognate",
+          "note": "Mille and mil, from Latin mille."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The contract is for one thousand euros a year.",
+            "fr": "Le contrat coûte mille euros par an.",
+            "ar": "العقد بألف يورو في السنة.",
+            "es": "El contrato es de [mil] euros al año.",
+            "ca": "El contracte és de [mil] euros l'any.",
+            "it": "Il contratto è di [mille] euro all'anno."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The city has more than a thousand bars.",
+            "fr": "La ville compte plus de mille bars.",
+            "ar": "تضم المدينة أكثر من ألف حانة.",
+            "es": "La ciudad tiene más de [mil] bares.",
+            "ca": "La ciutat té més de [mil] bars.",
+            "it": "La città ha più di [mille] bar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.first",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🥇",
+      "gloss_en": "first",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'primero' shortens to 'primer' before a masculine noun ('primer piso'). Italian 'primo' is masculine, 'prima' feminine. Catalan 'primer' works the same way.",
+      "forms": {
+        "en": {
+          "lemma": "first"
+        },
+        "fr": {
+          "lemma": "premier",
+          "alt": [
+            "première"
+          ]
+        },
+        "ar": {
+          "lemma": "أول",
+          "vocalized": "أَوَّلُ"
+        },
+        "es": {
+          "lemma": "primero",
+          "ipa": "pɾiˈmeɾo",
+          "alt": [
+            "primer",
+            "primera"
+          ]
+        },
+        "ca": {
+          "lemma": "primer",
+          "ipa": "pɾiˈmɛ",
+          "alt": [
+            "primera"
+          ]
+        },
+        "it": {
+          "lemma": "primo",
+          "ipa": "ˈpriːmo",
+          "alt": [
+            "prima"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Primero and premier, same Latin primus."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I live on the first floor.",
+            "fr": "J'habite au premier étage.",
+            "ar": "أسكن في الطابق الأول.",
+            "es": "Vivo en el [primer] piso.",
+            "ca": "Visc al [primer] pis.",
+            "it": "Abito al [primo] piano."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Our first meeting is on Monday.",
+            "fr": "Notre première réunion est lundi.",
+            "ar": "اجتماعنا الأول يوم الاثنين.",
+            "es": "La [primera] reunión es el lunes.",
+            "ca": "La [primera] reunió és dilluns.",
+            "it": "La [prima] riunione è lunedì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.second",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥈",
+      "gloss_en": "second",
+      "packs": [],
+      "note": "Spanish 'segundo' also means 'second' as in time unit. For a floor or street, use the ordinal as in 'segundo piso'.",
+      "forms": {
+        "en": {
+          "lemma": "second"
+        },
+        "fr": {
+          "lemma": "deuxième",
+          "alt": [
+            "second"
+          ]
+        },
+        "ar": {
+          "lemma": "ثاني",
+          "vocalized": "ثَانِي"
+        },
+        "es": {
+          "lemma": "segundo",
+          "ipa": "seˈɣundo",
+          "alt": [
+            "segunda"
+          ]
+        },
+        "ca": {
+          "lemma": "segon",
+          "ipa": "səˈɣon",
+          "alt": [
+            "segona"
+          ]
+        },
+        "it": {
+          "lemma": "secondo",
+          "ipa": "seˈkondo",
+          "alt": [
+            "seconda"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Segundo and secondo, from Latin secundus."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Turn left at the second street.",
+            "fr": "Tournez à gauche à la deuxième rue.",
+            "ar": "انعطف يسارا عند الشارع الثاني.",
+            "es": "Gira a la izquierda en la [segunda] calle.",
+            "ca": "Gira a l'esquerra al [segon] carrer.",
+            "it": "Gira a sinistra nella [seconda] strada."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's the second time I've come here.",
+            "fr": "C'est la deuxième fois que je viens ici.",
+            "ar": "هذه هي المرة الثانية التي آتي فيها إلى هنا.",
+            "es": "Es la [segunda] vez que vengo aquí.",
+            "ca": "És la [segona] vegada que hi vinc.",
+            "it": "È la [seconda] volta che vengo qui."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.third",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🥉",
+      "gloss_en": "third",
+      "packs": [],
+      "note": "Spanish 'tercero' shortens to 'tercer' before a masculine noun ('tercer piso'). Catalan 'tercer' follows the same rule.",
+      "forms": {
+        "en": {
+          "lemma": "third"
+        },
+        "fr": {
+          "lemma": "troisième"
+        },
+        "ar": {
+          "lemma": "ثالث",
+          "vocalized": "ثَالِث"
+        },
+        "es": {
+          "lemma": "tercero",
+          "ipa": "teɾˈθeɾo",
+          "alt": [
+            "tercer",
+            "tercera"
+          ]
+        },
+        "ca": {
+          "lemma": "tercer",
+          "ipa": "təɾˈsɛ",
+          "alt": [
+            "tercera"
+          ]
+        },
+        "it": {
+          "lemma": "terzo",
+          "ipa": "ˈtɛrtso",
+          "alt": [
+            "terza"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Tercero and terzo, from Latin tertius."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The third floor has a lovely view.",
+            "fr": "Le troisième étage a une belle vue.",
+            "ar": "للطابق الثالث منظر جميل.",
+            "es": "El [tercer] piso tiene unas vistas preciosas.",
+            "ca": "El [tercer] pis té unes vistes precioses.",
+            "it": "Il [terzo] piano ha una bella vista."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This is my third year at university.",
+            "fr": "C'est ma troisième année à l'université.",
+            "ar": "هذه سنتي الثالثة في الجامعة.",
+            "es": "Es mi [tercer] año en la universidad.",
+            "ca": "És el meu [tercer] any a la universitat.",
+            "it": "È il mio [terzo] anno all'università."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.fourth",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "4️⃣",
+      "gloss_en": "fourth",
+      "packs": [],
+      "note": "Trap: Spanish 'cuarto' also means 'room' (el cuarto de baño = the bathroom). 'Cuarto piso' is the fourth floor; 'cuarto' alone can be a room.",
+      "forms": {
+        "en": {
+          "lemma": "fourth"
+        },
+        "fr": {
+          "lemma": "quatrième"
+        },
+        "ar": {
+          "lemma": "رابع",
+          "vocalized": "رَابِع"
+        },
+        "es": {
+          "lemma": "cuarto",
+          "ipa": "ˈkwaɾto",
+          "alt": [
+            "cuarta"
+          ]
+        },
+        "ca": {
+          "lemma": "quart",
+          "ipa": "kwaɾt",
+          "alt": [
+            "quarta"
+          ]
+        },
+        "it": {
+          "lemma": "quarto",
+          "ipa": "ˈkwarto",
+          "alt": [
+            "quarta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "Spanish 'cuarto' means room, not quarter. 'Quarter' in Spanish is 'cuarto' only as a fraction (un cuarto)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The flat is on the fourth floor.",
+            "fr": "L'appartement est au quatrième étage.",
+            "ar": "الشقة في الطابق الرابع.",
+            "es": "El piso está en el [cuarto] piso.",
+            "ca": "El pis és al [quart] pis.",
+            "it": "L'appartamento è al [quarto] piano."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This is my fourth time here.",
+            "fr": "C'est la quatrième fois que je viens.",
+            "ar": "هذه هي المرة الرابعة التي آتي فيها.",
+            "es": "Es la [cuarta] vez que vengo.",
+            "ca": "És la [quarta] vegada que hi vinc.",
+            "it": "È la [quarta] volta che vengo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.fifth",
+      "subtheme": "numbers",
+      "pos": "num",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "5️⃣",
+      "gloss_en": "fifth",
+      "packs": [],
+      "note": "Catalan 'cinquè' is the only one of these that is very different from Spanish 'quinto'. Italian 'quinto' is close.",
+      "forms": {
+        "en": {
+          "lemma": "fifth"
+        },
+        "fr": {
+          "lemma": "cinquième"
+        },
+        "ar": {
+          "lemma": "خامس",
+          "vocalized": "خَامِس"
+        },
+        "es": {
+          "lemma": "quinto",
+          "ipa": "ˈkinto",
+          "alt": [
+            "quinta"
+          ]
+        },
+        "ca": {
+          "lemma": "cinquè",
+          "ipa": "siŋˈkɛ",
+          "alt": [
+            "cinquena"
+          ]
+        },
+        "it": {
+          "lemma": "quinto",
+          "ipa": "ˈkwinto",
+          "alt": [
+            "quinta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Quinto and quinto, from Latin quintus."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'cinquè' comes from 'cinc' (five) and does not follow the Spanish 'quinto' pattern."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's on the fifth floor.",
+            "fr": "C'est au cinquième étage.",
+            "ar": "إنها في الطابق الخامس.",
+            "es": "Está en el [quinto] piso.",
+            "ca": "És al [cinquè] pis.",
+            "it": "È al [quinto] piano."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Today is my fifth day here.",
+            "fr": "C'est mon cinquième jour ici.",
+            "ar": "هذا يومي الخامس هنا.",
+            "es": "Es mi [quinto] día aquí.",
+            "ca": "És el meu [cinquè] dia aquí.",
+            "it": "È il mio [quinto] giorno qui."
+          }
+        }
+      ]
+    }
+  ]
+}

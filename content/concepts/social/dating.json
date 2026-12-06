@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "theme": "social",
+  "concepts": [
+    {
+      "id": "social.flirt",
+      "subtheme": "dating",
+      "pos": "verb",
+      "cefr": "B1",
+      "freq": 3,
+      "gloss_en": "to flirt / to hit on",
+      "packs": [],
+      "note": "Informal in Spain. Spanish 'ligar' also means 'to tie' or 'to bind' in other contexts. 'Lligar' is the Catalan form.",
+      "forms": {
+        "en": {
+          "lemma": "To flirt"
+        },
+        "fr": {
+          "lemma": "Draguer",
+          "register": "informal"
+        },
+        "ar": {
+          "lemma": "يغازل",
+          "vocalized": "يُغَازِلُ"
+        },
+        "es": {
+          "lemma": "Ligar",
+          "register": "informal",
+          "ipa": "liˈɣaɾ"
+        },
+        "ca": {
+          "lemma": "Lligar",
+          "register": "informal",
+          "ipa": "ʎiˈɣa"
+        },
+        "it": {
+          "lemma": "Rimorchiare",
+          "register": "slang",
+          "ipa": "rimorˈkjare"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'ligar' (to tie, then to flirt) and French 'draguer' (to dredge, then to flirt) are different roots for the same act."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did he flirt with you?",
+            "fr": "Il t'a dragué ?",
+            "ar": "هل غازلك؟",
+            "es": "¿Te ha [ligado]?",
+            "ca": "T'ha [lligat]?",
+            "it": "Ti ha [rimorchiato]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't flirt with my friend!",
+            "fr": "Ne drague pas mon amie !",
+            "ar": "لا تغازل صديقتي!",
+            "es": "¡No [ligues] con mi amiga!",
+            "ca": "No [lliguis] amb la meva amiga!",
+            "it": "Non [rimorchiare] la mia amica!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.go_on_a_date",
+      "subtheme": "dating",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "to go on a date",
+      "packs": [],
+      "note": "Spanish 'tener una cita' is the romantic meaning. Italian 'uscire con qualcuno' (go out with someone) is the normal dating phrase.",
+      "forms": {
+        "en": {
+          "lemma": "Go on a date"
+        },
+        "fr": {
+          "lemma": "Sortir avec quelqu'un"
+        },
+        "ar": {
+          "lemma": "يخرج مع شخص",
+          "vocalized": "يَخْرُجُ مَعَ شَخْصٍ"
+        },
+        "es": {
+          "lemma": "Tener una cita",
+          "ipa": "teˈneɾ ˈuna ˈθita"
+        },
+        "ca": {
+          "lemma": "Tenir una cita",
+          "ipa": "təˈɲiɾ ˈunə ˈsitə"
+        },
+        "it": {
+          "lemma": "Uscire con qualcuno",
+          "ipa": "uʃˈʃiːre kon kwalˈkuno"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Italian 'uscire' (from exire) and French 'sortir' (from sortir) both mean 'go out'. Different roots, same dating phrase."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Tomorrow I'm going on a date.",
+            "fr": "Demain je sors avec quelqu'un.",
+            "ar": "غداً سأخرج مع شخص.",
+            "es": "Mañana [tengo una cita].",
+            "ca": "Demà [tinc una cita].",
+            "it": "Domani [esco con qualcuno]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did you go on a date last night?",
+            "fr": "Tu es sorti avec quelqu'un hier soir ?",
+            "ar": "هل خرجت مع أحد البارحة؟",
+            "es": "¿[Tuviste una cita] anoche?",
+            "ca": "[Vas tenir una cita] anit?",
+            "it": "[Sei uscito con qualcuno] ieri sera?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.boyfriend",
+      "subtheme": "dating",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "boyfriend",
+      "packs": [],
+      "note": "Spanish 'novio' can also mean fiancé or groom. In Italy 'fidanzato' often means a committed partner. French 'copain' also means friend.",
+      "forms": {
+        "en": {
+          "lemma": "Boyfriend"
+        },
+        "fr": {
+          "lemma": "Copain",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "صديق",
+          "vocalized": "صَدِيقٌ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "Novio",
+          "alt": [
+            "Chico"
+          ],
+          "gender": "m",
+          "article": "el",
+          "plural": "novios",
+          "ipa": "ˈnoβjo"
+        },
+        "ca": {
+          "lemma": "Nòvio",
+          "gender": "m",
+          "article": "el",
+          "plural": "nòvios",
+          "ipa": "ˈnɔβiu"
+        },
+        "it": {
+          "lemma": "Fidanzato",
+          "gender": "m",
+          "article": "il",
+          "plural": "fidanzati",
+          "ipa": "fidanˈtato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'novio' is a casual boyfriend. Italian 'fidanzato' implies a serious, committed relationship."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This is my boyfriend, Jorge.",
+            "fr": "C'est mon copain, Julien.",
+            "ar": "هذا صديقي، جورج.",
+            "es": "Este es mi [novio], Jorge.",
+            "ca": "Aquest és el meu [nòvio], en Jordi.",
+            "it": "Questo è il mio [fidanzato], Giorgio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Are you together? Is he your boyfriend?",
+            "fr": "Vous êtes ensemble ? C'est ton copain ?",
+            "ar": "هل أنتما معاً؟ هل هو صديقك؟",
+            "es": "¿Estáis juntos? ¿Es tu [novio]?",
+            "ca": "Esteu junts? És el teu [nòvio]?",
+            "it": "State insieme? È il tuo [fidanzato]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.break_up",
+      "subtheme": "dating",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "gloss_en": "to break up with someone",
+      "packs": [],
+      "note": "Spanish 'romper con alguien'. Catalan 'deixar algú' (to leave someone). Italian 'lasciarsi' is the reflexive form: 'si sono lasciati'.",
+      "forms": {
+        "en": {
+          "lemma": "Break up with someone"
+        },
+        "fr": {
+          "lemma": "Rompre avec quelqu'un"
+        },
+        "ar": {
+          "lemma": "انفصل عن",
+          "vocalized": "اِنْفَصَلَ عَنْ"
+        },
+        "es": {
+          "lemma": "Romper con alguien",
+          "ipa": "romˈpeɾ kon alˈɣjen"
+        },
+        "ca": {
+          "lemma": "Deixar algú",
+          "ipa": "dəˈʃa əlˈɣu"
+        },
+        "it": {
+          "lemma": "Lasciarsi",
+          "ipa": "laʃˈʃarsi"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "rumpere",
+          "gloss": "to break",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "romper and rompre both come from Latin rumpere."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She broke up with me last month.",
+            "fr": "Elle a rompu avec moi le mois dernier.",
+            "ar": "انفصلت عني الشهر الماضي.",
+            "es": "Ella [rompió conmigo] el mes pasado.",
+            "ca": "Ella [va deixar-me] el mes passat.",
+            "it": "Lei [mi ha lasciato] il mese scorso."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Did they break up? I thought they were perfect.",
+            "fr": "Ils ont rompu ? Je croyais qu'ils étaient parfaits.",
+            "ar": "هل انفصلا؟ ظننتهما مثاليين.",
+            "es": "¿[Rompieron]? Pensaba que eran perfectos.",
+            "ca": "[Han deixat]? Pensava que eren perfectes.",
+            "it": "[Si sono lasciati]? Pensavo fossero perfetti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.crush",
+      "subtheme": "dating",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "to have a crush on someone",
+      "packs": [],
+      "note": "Spanish 'gustar' (me gusta) and Catalan 'agradar' (m'agrada) are different verbs. Italian uses 'piacere'.",
+      "forms": {
+        "en": {
+          "lemma": "Have a crush on someone"
+        },
+        "fr": {
+          "lemma": "Avoir le béguin pour quelqu'un"
+        },
+        "ar": {
+          "lemma": "أعجب بشخص",
+          "vocalized": "أُعْجِبُ بِشَخْصٍ"
+        },
+        "es": {
+          "lemma": "Me gusta alguien",
+          "ipa": "me ˈɣusta alˈɣjen"
+        },
+        "ca": {
+          "lemma": "M'agrada algú",
+          "ipa": "məˈɣɾaðə əɫˈɣu"
+        },
+        "it": {
+          "lemma": "Mi piace qualcuno",
+          "ipa": "mi ˈpjatʃe kwalˈkuno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'gustar' and Catalan 'agradar' are different verbs. 'M'agrada' is the Catalan crush phrase."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you have a crush on someone?",
+            "fr": "Tu as le béguin pour quelqu'un ?",
+            "ar": "هل تُعجب بأحد؟",
+            "es": "¿[Te gusta alguien]?",
+            "ca": "[T'agrada algú]?",
+            "it": "[Ti piace qualcuno]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I think I have a crush on my neighbour.",
+            "fr": "Je crois que j'ai le béguin pour mon voisin.",
+            "ar": "أظن أنني معجب بجاري.",
+            "es": "Creo que [me gusta alguien] del piso de abajo.",
+            "ca": "Crec que [m'agrada algú] del pis de sota.",
+            "it": "Penso che [mi piaccia qualcuno] del piano di sotto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.first_date",
+      "subtheme": "dating",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "first date",
+      "packs": [],
+      "note": "In Spain 'primera cita' is the everyday term. Italians say 'primo appuntamento'.",
+      "forms": {
+        "en": {
+          "lemma": "First date"
+        },
+        "fr": {
+          "lemma": "Premier rendez-vous"
+        },
+        "ar": {
+          "lemma": "أول موعد",
+          "vocalized": "أَوَّلُ مَوْعِدٍ"
+        },
+        "es": {
+          "lemma": "Primera cita",
+          "ipa": "ˈpɾimeɾa ˈθita"
+        },
+        "ca": {
+          "lemma": "Primera cita",
+          "ipa": "ˈpɾimərə ˈsitə"
+        },
+        "it": {
+          "lemma": "Primo appuntamento",
+          "ipa": "ˈprimo appuntaˈmento"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "primus",
+          "gloss": "first",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "primera and première both come from Latin primus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Our first date was in a tapas bar.",
+            "fr": "Notre premier rendez-vous était dans un bar à tapas.",
+            "ar": "كان أول موعد لنا في حانة.",
+            "es": "Nuestra [primera cita] fue en un bar de tapas.",
+            "ca": "La nostra [primera cita] va ser en un bar de tapes.",
+            "it": "Il nostro [primo appuntamento] è stato in un bar di tapas."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "How was your first date?",
+            "fr": "Comment s'est passé ton premier rendez-vous ?",
+            "ar": "كيف كان أول موعد؟",
+            "es": "¿Qué tal la [primera cita]?",
+            "ca": "Què tal la [primera cita]?",
+            "it": "Com è andato il [primo appuntamento]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.kiss",
+      "subtheme": "dating",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "kiss",
+      "packs": [],
+      "note": "In Spain and Catalonia, a friendly greeting is often two kisses on the cheek ('dos besos', 'dos petons').",
+      "forms": {
+        "en": {
+          "lemma": "Kiss"
+        },
+        "fr": {
+          "lemma": "Bisou",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قبلة",
+          "vocalized": "قُبْلَةٌ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "Beso",
+          "gender": "m",
+          "article": "el",
+          "plural": "besos",
+          "ipa": "ˈbeso"
+        },
+        "ca": {
+          "lemma": "Petó",
+          "alt": [
+            "Bes"
+          ],
+          "gender": "m",
+          "article": "el",
+          "plural": "petons",
+          "ipa": "pəˈto"
+        },
+        "it": {
+          "lemma": "Bacio",
+          "gender": "m",
+          "article": "il",
+          "plural": "baci",
+          "ipa": "ˈbatʃo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'petó' is the everyday word. 'Bes' exists but is less common."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "beso and bacio both come from Latin basium."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Goodbye, two kisses on the cheek.",
+            "fr": "Au revoir, deux bises sur les joues.",
+            "ar": "وداعاً، قبلتان على الخد.",
+            "es": "Adiós, [dos besos] en la mejilla.",
+            "ca": "Adéu, [dos petons] a la galta.",
+            "it": "Ciao, [due baci] sulla guancia."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I give you a kiss?",
+            "fr": "Je peux t'embrasser ?",
+            "ar": "هل أقبّلك؟",
+            "es": "¿Puedo darte [un beso]?",
+            "ca": "Et puc fer [un petó]?",
+            "it": "Posso darti [un bacio]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.i_like_you",
+      "subtheme": "dating",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "I like you",
+      "packs": [],
+      "note": "Spanish 'Me gustas' is the flirting line. Italian 'Mi piaci' is the same structure.",
+      "forms": {
+        "en": {
+          "lemma": "I like you"
+        },
+        "fr": {
+          "lemma": "Je t'aime bien"
+        },
+        "ar": {
+          "lemma": "أعجبتني",
+          "vocalized": "أَعْجَبْتَنِي"
+        },
+        "es": {
+          "lemma": "Me gustas",
+          "ipa": "me ˈɣustas"
+        },
+        "ca": {
+          "lemma": "M'agrades",
+          "ipa": "məˈɣɾaðəs"
+        },
+        "it": {
+          "lemma": "Mi piaci",
+          "ipa": "mi ˈpjatʃi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'gustar' and Catalan 'agradar' are different verbs. 'M'agrades' is the Catalan form."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I like you a lot, do you want to go out with me?",
+            "fr": "Je t'aime bien, tu veux sortir avec moi ?",
+            "ar": "أعجبتني كثيراً، هل تريد أن نخرج معاً؟",
+            "es": "[Me gustas] mucho, ¿quieres salir conmigo?",
+            "ca": "[M'agrades] molt, vols sortir amb mi?",
+            "it": "[Mi piaci] molto, vuoi uscire con me?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I think you're lovely. I like you.",
+            "fr": "Je trouve que tu es adorable. Je t'aime bien.",
+            "ar": "أظن أنك لطيفة جداً. أعجبتني.",
+            "es": "Creo que eres encantadora. [Me gustas].",
+            "ca": "Crec que ets encantadora. [M'agrades].",
+            "it": "Penso che tu sia adorabile. [Mi piaci]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.romantic",
+      "subtheme": "dating",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "romantic",
+      "packs": [],
+      "note": "Used for places and moods as well as people: 'un restaurante romántico'.",
+      "forms": {
+        "en": {
+          "lemma": "Romantic"
+        },
+        "fr": {
+          "lemma": "Romantique"
+        },
+        "ar": {
+          "lemma": "رومانسي",
+          "vocalized": "رُومَانْسِيٌّ"
+        },
+        "es": {
+          "lemma": "Romántico",
+          "ipa": "romanˈtiko"
+        },
+        "ca": {
+          "lemma": "Romàntic",
+          "ipa": "ruˈmantik"
+        },
+        "it": {
+          "lemma": "Romantico",
+          "ipa": "romanˈtiko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "romántico and romantique come from the same word for the romance languages."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's a romantic restaurant with candles.",
+            "fr": "C'est un restaurant romantique avec des bougies.",
+            "ar": "إنه مطعم رومانسي بالشموع.",
+            "es": "Es un restaurante muy [romántico], con velas.",
+            "ca": "És un restaurant molt [romàntic], amb espelmes.",
+            "it": "È un ristorante molto [romantico], con le candele."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "What a romantic evening.",
+            "fr": "Quelle soirée romantique.",
+            "ar": "يا لها من أمسية رومانسية.",
+            "es": "¡Qué noche tan [romántica]!",
+            "ca": "Quina nit tan [romàntica]!",
+            "it": "Che serata [romantica]!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.love_at_first_sight",
+      "subtheme": "dating",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 2,
+      "gloss_en": "love at first sight",
+      "packs": [],
+      "note": "French 'coup de foudre' is a lightning strike, a sudden love. Spanish and Italian use the phrase with 'primera vista' / 'prima vista'.",
+      "forms": {
+        "en": {
+          "lemma": "Love at first sight"
+        },
+        "fr": {
+          "lemma": "Coup de foudre"
+        },
+        "ar": {
+          "lemma": "حب من أول نظرة",
+          "vocalized": "حُبٌّ مِنْ أَوَّلِ نَظْرَةٍ"
+        },
+        "es": {
+          "lemma": "Amor a primera vista",
+          "ipa": "ˈamoɾ a ˈpɾimeɾa ˈβista"
+        },
+        "ca": {
+          "lemma": "Amor a primera vista",
+          "ipa": "əˈmoɾ ə ˈpɾimərə ˈβistə"
+        },
+        "it": {
+          "lemma": "Amore a prima vista",
+          "ipa": "aˈmore a ˈprima ˈvista"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'amor a primera vista' is literal. French 'coup de foudre' is an image: the lightning strike."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We met on a train. Love at first sight!",
+            "fr": "On s'est rencontrés dans un train. Coup de foudre !",
+            "ar": "تعارفنا في القطار. حب من أول نظرة!",
+            "es": "Nos conocimos en un tren. [Amor a primera vista].",
+            "ca": "Ens vam conèixer en un tren. [Amor a primera vista].",
+            "it": "Ci siamo conosciuti in treno. [Amore a prima vista]."
+          }
+        }
+      ]
+    }
+  ]
+}

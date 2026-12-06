@@ -1,209 +1,1090 @@
-{"schema_version":1,"theme":"core","concepts":[
-{"id":"core.what","subtheme":"questions","pos":"pron","cefr":"A1","freq":5,"emoji":"❓","gloss_en":"what","packs":["first_72h"],
-"note":"'Qué' goes with a noun ('¿qué documentos?'); 'cuál' is for choosing from a set. In Italy 'che cosa' is used in speech; 'cosa' alone is common too.",
-"forms":{
-"en":{"lemma":"what"},
-"fr":{"lemma":"quoi","alt":["que"]},
-"ar":{"lemma":"ماذا","vocalized":"مَاذَا"},
-"es":{"lemma":"qué","ipa":"ke","alt":["cuál"]},
-"ca":{"lemma":"què","ipa":"kɛ"},
-"it":{"lemma":"che cosa","ipa":"ke ˈkɔːza","alt":["cosa"]}},
-"links":[
-{"a":"en","b":"es","type":"cognate","note":"Both come from the old root *kʷo- (wh- and qu-)."},
-{"a":"fr","b":"it","type":"cognate","note":"'Que' and 'che', from the Latin quod / quid family."}],
-"examples":[
-{"register":"formal","text":{"en":"What documents do I need for the application?","fr":"Qu'est-ce qu'il me faut comme documents pour la demande ?","ar":"ما الوثائق التي أحتاجها للطلب؟","es":"¿[Qué] documentos necesito para la solicitud?","ca":"[Quins] documents necessito per a la sol·licitud?","it":"[Che cosa] mi serve per la domanda?"}},
-{"register":"informal","text":{"en":"What is this?","fr":"C'est quoi, ça ?","ar":"ما هذا؟","es":"¿[Qué] es esto?","ca":"[Què] és això?","it":"[Che cosa] è questo?"}}]},
-{"id":"core.who","subtheme":"questions","pos":"pron","cefr":"A1","freq":4,"emoji":"🧑","gloss_en":"who","packs":[],
-"note":"Use '¿quién?' for people and '¿quiénes?' for plural. In Catalan and French 'qui' is the same word, so the form is easy to remember.",
-"forms":{
-"en":{"lemma":"who"},
-"fr":{"lemma":"qui"},
-"ar":{"lemma":"من","vocalized":"مَنْ"},
-"es":{"lemma":"quién","ipa":"kjen","alt":["quiénes"]},
-"ca":{"lemma":"qui","ipa":"ki"},
-"it":{"lemma":"chi","ipa":"ki"}},
-"links":[
-{"a":"fr","b":"ca","type":"cognate","note":"'Qui' in both."},
-{"a":"es","b":"it","type":"partial_cognate","note":"Spanish 'quién' keeps the Latin accusative 'quem'; Italian 'chi' comes from 'qui'. Same question, different roots."}],
-"examples":[
-{"register":"formal","text":{"en":"Who is the landlord?","fr":"Qui est le propriétaire ?","ar":"من المالك؟","es":"¿[Quién] es el propietario?","ca":"[Qui] és el propietari?","it":"[Chi] è il proprietario?"}},
-{"register":"informal","text":{"en":"Who's coming tonight?","fr":"Qui vient ce soir ?","ar":"من سيأتي الليلة؟","es":"¿[Quién] viene esta noche?","ca":"[Qui] ve aquesta nit?","it":"[Chi] viene stasera?"}}]},
-{"id":"core.where","subtheme":"questions","pos":"adv","cefr":"A1","freq":5,"emoji":"📍","gloss_en":"where","packs":["first_72h"],
-"note":"False friend alert: Catalan 'on' means 'where', not 'on' (English). 'On és?' = 'Where is it?'",
-"forms":{
-"en":{"lemma":"where"},
-"fr":{"lemma":"où"},
-"ar":{"lemma":"أين","vocalized":"أَيْنَ"},
-"es":{"lemma":"dónde","ipa":"ˈdonde","alt":["adónde"]},
-"ca":{"lemma":"on","ipa":"on"},
-"it":{"lemma":"dove","ipa":"ˈdove"}},
-"links":[
-{"a":"en","b":"ca","type":"false_friend","note":"Catalan 'on' = where. English 'on' = sur. Don't say 'on' to mean 'on' in Catalan."},
-{"a":"es","b":"ca","type":"divergent","note":"Spanish 'dónde' and Catalan 'on' come from different Latin roots (ubi / unde)."},
-{"a":"fr","b":"ca","type":"partial_cognate","note":"Both 'où' and 'on' go back to Latin, but the sounds don't match."}],
-"examples":[
-{"register":"neutral","text":{"en":"Where is the station?","fr":"Où est la gare ?","ar":"أين المحطة؟","es":"¿[Dónde] está la estación?","ca":"[On] és l'estació?","it":"[Dov'è] la stazione?"}},
-{"register":"informal","text":{"en":"Where do you live?","fr":"Où habites-tu ?","ar":"أين تسكن؟","es":"¿[Dónde] vives?","ca":"[On] vius?","it":"[Dove] abiti?"}}]},
-{"id":"core.when","subtheme":"questions","pos":"adv","cefr":"A1","freq":5,"emoji":"🗓️","gloss_en":"when","packs":[],
-"note":"'Cuándo' and 'quando' are close cousins from the same Latin word. Spanish has accent on the first a: '¿cuándo?'.",
-"forms":{
-"en":{"lemma":"when"},
-"fr":{"lemma":"quand"},
-"ar":{"lemma":"متى","vocalized":"مَتَى"},
-"es":{"lemma":"cuándo","ipa":"ˈkwando"},
-"ca":{"lemma":"quan","ipa":"kwan"},
-"it":{"lemma":"quando","ipa":"ˈkwando"}},
-"links":[
-{"a":"es","b":"it","type":"cognate"},
-{"a":"es","b":"ca","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"When does the bus leave?","fr":"Quand part le bus ?","ar":"متى تنطلق الحافلة؟","es":"¿[Cuándo] sale el autobús?","ca":"[Quan] surt l'autobús?","it":"[Quando] parte l'autobus?"}},
-{"register":"informal","text":{"en":"When can I come and see the flat?","fr":"Quand puis-je passer voir l'appartement ?","ar":"متى يمكنني أن آتي لأرى الشقة؟","es":"¿[Cuándo] puedo pasar a ver el piso?","ca":"[Quan] puc passar a veure el pis?","it":"[Quando] posso passare a vedere l'appartamento?"}}]},
-{"id":"core.why","subtheme":"questions","pos":"adv","cefr":"A1","freq":4,"emoji":"🤔","gloss_en":"why","packs":[],
-"note":"Two words in Spanish: '¿por qué?' asks why; 'porque' (one word) answers it. Catalan 'per què' and 'perquè' follow the same split, and Italian writes 'perché' for both.",
-"forms":{
-"en":{"lemma":"why"},
-"fr":{"lemma":"pourquoi"},
-"ar":{"lemma":"لماذا","vocalized":"لِمَاذَا"},
-"es":{"lemma":"por qué","ipa":"poɾ ˈke"},
-"ca":{"lemma":"per què","ipa":"pəɾ ˈkɛ"},
-"it":{"lemma":"perché","ipa":"perˈke"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Por qué and per què, same words."},
-{"a":"fr","b":"it","type":"divergent","note":"French 'pourquoi' (for what) and Italian 'perché' (for which reason) are built differently."}],
-"examples":[
-{"register":"informal","text":{"en":"Why did you move here?","fr":"Pourquoi tu as déménagé ici ?","ar":"لماذا انتقلت إلى هنا؟","es":"¿[Por qué] te has mudado aquí?","ca":"[Per què] t'has mudat aquí?","it":"[Perché] ti sei trasferito qui?"}},
-{"register":"neutral","text":{"en":"Why is the rent so high here?","fr":"Pourquoi le loyer est-il si cher ici ?","ar":"لماذا الإيجار مرتفع جدا هنا؟","es":"¿[Por qué] el alquiler es tan caro aquí?","ca":"[Per què] el lloguer és tan car aquí?","it":"[Perché] l'affitto è così alto qui?"}}]},
-{"id":"core.how","subtheme":"questions","pos":"adv","cefr":"A1","freq":5,"emoji":"🧭","gloss_en":"how","packs":["first_72h"],
-"note":"'¿Cómo?' also means 'pardon?' when you did not hear. Use '¿Cómo se llega...?' to ask for directions.",
-"forms":{
-"en":{"lemma":"how"},
-"fr":{"lemma":"comment"},
-"ar":{"lemma":"كيف","vocalized":"كَيْفَ"},
-"es":{"lemma":"cómo","ipa":"ˈkomo"},
-"ca":{"lemma":"com","ipa":"kom"},
-"it":{"lemma":"come","ipa":"ˈkome"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate"},
-{"a":"es","b":"it","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"How do I get to the centre?","fr":"Comment je vais au centre ?","ar":"كيف أصل إلى المركز؟","es":"¿[Cómo] llego al centro?","ca":"[Com] hi arribo al centre?","it":"[Come] arrivo al centro?"}},
-{"register":"neutral","text":{"en":"How does this machine work?","fr":"Comment fonctionne cette machine ?","ar":"كيف تعمل هذه الآلة؟","es":"¿[Cómo] funciona esta máquina?","ca":"[Com] funciona aquesta màquina?","it":"[Come] funziona questa macchina?"}}]},
-{"id":"core.which","subtheme":"questions","pos":"pron","cefr":"A1","freq":3,"emoji":"🔀","gloss_en":"which (one)","packs":[],
-"note":"Use it when there is a choice: 'which bus', 'which one'. In Spain the plural is 'cuáles'.",
-"forms":{
-"en":{"lemma":"which"},
-"fr":{"lemma":"lequel","alt":["laquelle","quel"]},
-"ar":{"lemma":"أي","vocalized":"أَيُّ"},
-"es":{"lemma":"cuál","ipa":"kwal","alt":["cuáles"]},
-"ca":{"lemma":"quin","ipa":"kin","alt":["quina"]},
-"it":{"lemma":"quale","ipa":"ˈkwale","alt":["quali"]}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"Cuál and quale, same Latin qualis."}],
-"examples":[
-{"register":"neutral","text":{"en":"Which bus goes to the university?","fr":"Quel bus va à l'université ?","ar":"أي حافلة تذهب إلى الجامعة؟","es":"¿[Cuál] de los autobuses va a la universidad?","ca":"[Quin] autobús va a la universitat?","it":"[Quale] autobus va all'università?"}},
-{"register":"informal","text":{"en":"Which one do you prefer?","fr":"Lequel tu préfères ?","ar":"أيهما تفضل؟","es":"¿[Cuál] prefieres?","ca":"[Quin] prefereixes?","it":"[Quale] preferisci?"}}]},
-{"id":"core.how_much","subtheme":"questions","pos":"adv","cefr":"A1","freq":5,"emoji":"💶","gloss_en":"how much","packs":["first_72h"],
-"note":"'¿Cuánto cuesta?' is how you ask a price in Spain. Agreement matters: 'cuánto' goes with masculine or invariable, 'cuánta' with feminine nouns ('¿cuánta agua?').",
-"forms":{
-"en":{"lemma":"how much"},
-"fr":{"lemma":"combien"},
-"ar":{"lemma":"كم","vocalized":"كَمْ"},
-"es":{"lemma":"cuánto","ipa":"ˈkwanto","alt":["cuánta"]},
-"ca":{"lemma":"quant","ipa":"kwan","alt":["quanta"]},
-"it":{"lemma":"quanto","ipa":"ˈkwanto","alt":["quanta"]}},
-"links":[
-{"a":"es","b":"it","type":"cognate"},
-{"a":"es","b":"ca","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"How much is the monthly rent?","fr":"Combien coûte le loyer mensuel ?","ar":"كم هو الإيجار الشهري؟","es":"¿[Cuánto] es el alquiler al mes?","ca":"[Quant] és el lloguer al mes?","it":"[Quanto] costa l'affitto al mese?"}},
-{"register":"informal","text":{"en":"How much do I owe you?","fr":"Je vous dois combien ?","ar":"كم أدين لك؟","es":"¿[Cuánto] te debo?","ca":"[Quant] et dec?","it":"[Quanto] ti devo?"}}]},
-{"id":"core.how_many","subtheme":"questions","pos":"det","cefr":"A1","freq":3,"emoji":"🔢","gloss_en":"how many","packs":[],
-"note":"Agreement: 'cuántos' with masculine plurals, 'cuántas' with feminine. Catalan 'quants/quantes' and Italian 'quanti/quante' follow the same pattern.",
-"forms":{
-"en":{"lemma":"how many"},
-"fr":{"lemma":"combien de"},
-"ar":{"lemma":"كم","vocalized":"كَمْ"},
-"es":{"lemma":"cuántos","ipa":"ˈkwantos","alt":["cuántas"]},
-"ca":{"lemma":"quants","ipa":"ˈkwants","alt":["quantes"]},
-"it":{"lemma":"quanti","ipa":"ˈkwanti","alt":["quante"]}},
-"links":[
-{"a":"es","b":"it","type":"cognate"}],
-"examples":[
-{"register":"neutral","text":{"en":"How many students are in the class?","fr":"Combien d'étudiants y a-t-il dans la classe ?","ar":"كم طالبا في الفصل؟","es":"¿[Cuántos] estudiantes hay en la clase?","ca":"[Quants] estudiants hi ha a la classe?","it":"[Quanti] studenti ci sono in classe?"}},
-{"register":"neutral","text":{"en":"How many people live in the flat?","fr":"Combien de personnes vivent dans l'appartement ?","ar":"كم شخصا يسكن الشقة؟","es":"¿[Cuántas] personas viven en el piso?","ca":"[Quantes] persones viuen al pis?","it":"[Quante] persone vivono nell'appartamento?"}}]},
-{"id":"core.what_time","subtheme":"questions","pos":"phrase","cefr":"A1","freq":4,"emoji":"⏰","gloss_en":"what time is it? / at what time?","packs":["first_72h"],
-"note":"'¿Qué hora es?' is the time question. For 'at what time', Spanish uses '¿a qué hora?'. Italian uses 'che ore sono?' with the plural 'ore'.",
-"forms":{
-"en":{"lemma":"what time is it","alt":["what time"]},
-"fr":{"lemma":"quelle heure est-il"},
-"ar":{"lemma":"كم الساعة","vocalized":"كَمِ السَّاعَةُ؟"},
-"es":{"lemma":"qué hora es","ipa":"ke ˈoɾa es"},
-"ca":{"lemma":"quina hora és","ipa":"ˈkinə ˈoɾə ˈes"},
-"it":{"lemma":"che ore sono","ipa":"ke ˈoːre ˈsono"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Hora in both, from Latin hora."},
-{"a":"es","b":"it","type":"divergent","note":"Italian uses the plural 'ore' (what hours are they?), Spanish the singular 'hora'."}],
-"examples":[
-{"register":"informal","text":{"en":"What time is it? I'm late!","fr":"Quelle heure est-il ? Je suis en retard !","ar":"كم الساعة الآن؟ أنا متأخر!","es":"¿[Qué hora es]? ¡Llego tarde!","ca":"[Quina hora és]? Arribo tard!","it":"[Che ore sono]? Sono in ritardo!"}},
-{"register":"neutral","text":{"en":"What time does the library close?","fr":"À quelle heure ferme la bibliothèque ?","ar":"متى تغلق المكتبة؟","es":"¿A [qué hora] cierra la biblioteca?","ca":"A [quina hora] tanca la biblioteca?","it":"A [che ora] chiude la biblioteca?"}}]},
-{"id":"core.how_do_you_say","subtheme":"questions","pos":"phrase","cefr":"A1","freq":4,"emoji":"🗣️","gloss_en":"how do you say ...?","packs":["first_72h"],
-"note":"Your most useful survival chunk. Say the word in English, then add 'en español' or 'in italiano'.",
-"forms":{
-"en":{"lemma":"how do you say ...?"},
-"fr":{"lemma":"comment dit-on ... ?"},
-"ar":{"lemma":"كيف يقال","vocalized":"كَيْفَ يُقَالُ"},
-"es":{"lemma":"cómo se dice","ipa":"ˈkomo se ˈðiθe"},
-"ca":{"lemma":"com es diu","ipa":"kom əz ˈdiw"},
-"it":{"lemma":"come si dice","ipa":"ˈkome si ˈdiːtʃe"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Both use the verb decir / dir."}],
-"examples":[
-{"register":"neutral","text":{"en":"How do you say 'landlord' in Italian?","fr":"Comment dit-on « propriétaire » en italien ?","ar":"كيف نقول «مالك» بالإيطالية؟","es":"¿[Cómo se dice] «propietario» en italiano?","ca":"[Com es diu] «propietari» en italià?","it":"[Come si dice] «proprietario» in spagnolo?"}},
-{"register":"informal","text":{"en":"Sorry, how do you say 'bin' in Catalan?","fr":"Pardon, comment dit-on « poubelle » en catalan ?","ar":"عفوا، كيف نقول «سلة المهملات» بالكتالانية؟","es":"Perdona, ¿[cómo se dice] «papelera» en catalán?","ca":"Perdona, [com es diu] «paperera» en castellà?","it":"Scusa, [come si dice] «cestino» in catalano?"}}]},
-{"id":"core.can_you_repeat","subtheme":"questions","pos":"phrase","cefr":"A1","freq":5,"emoji":"🔁","gloss_en":"can you repeat?","packs":["first_72h"],
-"note":"'¿Puede repetir?' (usted) and '¿Puedes repetir?' (tú) both work in Spain. In Barcelona 'pots repetir?' is the friendly form.",
-"forms":{
-"en":{"lemma":"can you repeat?"},
-"fr":{"lemma":"pouvez-vous répéter ?","alt":["tu peux répéter ?"]},
-"ar":{"lemma":"هل يمكنك أن تعيد؟","vocalized":"هَلْ يُمْكِنُكَ أَنْ تُعِيدَ؟"},
-"es":{"lemma":"¿puede repetir?","ipa":"ˈpweðe ɾepeˈtiɾ","alt":["¿puedes repetir?"]},
-"ca":{"lemma":"pot repetir?","ipa":"pot ɾəpəˈtiɾ","alt":["pots repetir?"]},
-"it":{"lemma":"può ripetere?","ipa":"pwɔ ripeˈtere","alt":["puoi ripetere?"]}},
-"links":[
-{"a":"es","b":"it","type":"divergent","note":"Spanish 'repetir' and Italian 'ripetere' share the root but Italian uses the formal 'può' as the default question."}],
-"examples":[
-{"register":"formal","text":{"en":"Can you repeat the address, please?","fr":"Pouvez-vous répéter l'adresse, s'il vous plaît ?","ar":"هل يمكنك أن تعيد العنوان من فضلك؟","es":"¿[Puede repetir] la dirección, por favor?","ca":"[Pot repetir] l'adreça, si us plau?","it":"[Può ripetere] l'indirizzo, per favore?"}},
-{"register":"informal","text":{"en":"I didn't catch that. Can you repeat?","fr":"Je n'ai pas compris. Vous pouvez répéter ?","ar":"لم أفهم. هل يمكنك أن تعيد؟","es":"No he entendido. ¿[Puedes repetir]?","ca":"No he entès. [Pots repetir]?","it":"Non ho capito. [Puoi ripetere]?"}}]},
-{"id":"core.dont_understand","subtheme":"questions","pos":"phrase","cefr":"A1","freq":5,"emoji":"😵","gloss_en":"I don't understand","packs":["first_72h"],
-"note":"Say it early and often: it is the most useful sentence of your first month. Add 'Perdone' or 'Scusi' before it to be polite.",
-"forms":{
-"en":{"lemma":"I don't understand"},
-"fr":{"lemma":"je ne comprends pas"},
-"ar":{"lemma":"لا أفهم","vocalized":"لَا أَفْهَمُ"},
-"es":{"lemma":"no entiendo","ipa":"no enˈtjendo"},
-"ca":{"lemma":"no ho entenc","ipa":"nu u ənˈtɛnk"},
-"it":{"lemma":"non capisco","ipa":"non kaˈpisko"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Entender and entendre: same Latin root (intendere)."},
-{"a":"it","b":"fr","type":"divergent","note":"Italian 'capire' and French 'comprendre' use different roots. Don't expect one to match the other."}],
-"examples":[
-{"register":"neutral","text":{"en":"Sorry, I don't understand the question.","fr":"Désolé, je ne comprends pas la question.","ar":"آسف، لا أفهم السؤال.","es":"Perdone, [no entiendo] la pregunta.","ca":"Perdoni, [no ho entenc] la pregunta.","it":"Scusi, [non capisco] la domanda."}},
-{"register":"informal","text":{"en":"I don't understand, what does that mean?","fr":"Je ne comprends pas, ça veut dire quoi ?","ar":"لا أفهم، ماذا يعني ذلك؟","es":"[No entiendo], ¿qué significa?","ca":"[No ho entenc], què vol dir?","it":"[Non capisco], che cosa vuol dire?"}}]},
-{"id":"core.do_you_speak_english","subtheme":"questions","pos":"phrase","cefr":"A1","freq":5,"emoji":"🇬🇧","gloss_en":"do you speak English?","packs":["first_72h"],
-"note":"Start with this in Spain or Italy: many people speak some English, but asking first is polite. Catalan 'parles anglès?' works with bilingual Barcelona speakers.",
-"forms":{
-"en":{"lemma":"do you speak English?"},
-"fr":{"lemma":"vous parlez anglais ?","alt":["tu parles anglais ?"]},
-"ar":{"lemma":"هل تتحدث الإنجليزية؟","vocalized":"هَلْ تَتَحَدَّثُ الْإِنْجِلِيزِيَّةَ؟"},
-"es":{"lemma":"¿habla inglés?","ipa":"ˈaβla iŋˈɡles","alt":["¿hablas inglés?"]},
-"ca":{"lemma":"parla anglès?","ipa":"ˈparlə əŋˈɡlɛs","alt":["parles anglès?"]},
-"it":{"lemma":"parla inglese?","ipa":"ˈparla ineŋˈɡleːse","alt":["parli inglese?"]}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Hablar / parlar, from Latin fabulari (to talk)."},
-{"a":"es","b":"it","type":"cognate","note":"Hablar / parlare, same root."}],
-"examples":[
-{"register":"neutral","text":{"en":"Do you speak English? I'm still learning.","fr":"Vous parlez anglais ? J'apprends encore.","ar":"هل تتحدث الإنجليزية؟ ما زلت أتعلم.","es":"¿[Habla inglés]? Todavía estoy aprendiendo.","ca":"[Parla anglès]? Encara estic aprenent.","it":"[Parla inglese]? Sto ancora imparando."}},
-{"register":"informal","text":{"en":"Excuse me, do you speak English?","fr":"Excusez-moi, vous parlez anglais ?","ar":"معذرة، هل تتحدث الإنجليزية؟","es":"Perdona, ¿[hablas inglés]?","ca":"Perdona, [parles anglès]?","it":"Scusa, [parli inglese]?"}}]}
-]}
+{
+  "schema_version": 1,
+  "theme": "core",
+  "concepts": [
+    {
+      "id": "core.what",
+      "subtheme": "questions",
+      "pos": "pron",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "❓",
+      "gloss_en": "what",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Qué' goes with a noun ('¿qué documentos?'); 'cuál' is for choosing from a set. In Italy 'che cosa' is used in speech; 'cosa' alone is common too.",
+      "forms": {
+        "en": {
+          "lemma": "what"
+        },
+        "fr": {
+          "lemma": "quoi",
+          "alt": [
+            "que"
+          ]
+        },
+        "ar": {
+          "lemma": "ماذا",
+          "vocalized": "مَاذَا"
+        },
+        "es": {
+          "lemma": "qué",
+          "ipa": "ke",
+          "alt": [
+            "cuál"
+          ]
+        },
+        "ca": {
+          "lemma": "què",
+          "ipa": "kɛ"
+        },
+        "it": {
+          "lemma": "che cosa",
+          "ipa": "ke ˈkɔːza",
+          "alt": [
+            "cosa"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "es",
+          "type": "cognate",
+          "note": "Both come from the old root *kʷo- (wh- and qu-)."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Que' and 'che', from the Latin quod / quid family."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What documents do I need for the application?",
+            "fr": "Qu'est-ce qu'il me faut comme documents pour la demande ?",
+            "ar": "ما الوثائق التي أحتاجها للطلب؟",
+            "es": "¿[Qué] documentos necesito para la solicitud?",
+            "ca": "[Quins] documents necessito per a la sol·licitud?",
+            "it": "[Che cosa] mi serve per la domanda?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "What is this?",
+            "fr": "C'est quoi, ça ?",
+            "ar": "ما هذا؟",
+            "es": "¿[Qué] es esto?",
+            "ca": "[Què] és això?",
+            "it": "[Che cosa] è questo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.who",
+      "subtheme": "questions",
+      "pos": "pron",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧑",
+      "gloss_en": "who",
+      "packs": [],
+      "note": "Use '¿quién?' for people and '¿quiénes?' for plural. In Catalan and French 'qui' is the same word, so the form is easy to remember.",
+      "forms": {
+        "en": {
+          "lemma": "who"
+        },
+        "fr": {
+          "lemma": "qui"
+        },
+        "ar": {
+          "lemma": "من",
+          "vocalized": "مَنْ"
+        },
+        "es": {
+          "lemma": "quién",
+          "ipa": "kjen",
+          "alt": [
+            "quiénes"
+          ]
+        },
+        "ca": {
+          "lemma": "qui",
+          "ipa": "ki"
+        },
+        "it": {
+          "lemma": "chi",
+          "ipa": "ki"
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'Qui' in both."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Spanish 'quién' keeps the Latin accusative 'quem'; Italian 'chi' comes from 'qui'. Same question, different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Who is the landlord?",
+            "fr": "Qui est le propriétaire ?",
+            "ar": "من المالك؟",
+            "es": "¿[Quién] es el propietario?",
+            "ca": "[Qui] és el propietari?",
+            "it": "[Chi] è il proprietario?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Who's coming tonight?",
+            "fr": "Qui vient ce soir ?",
+            "ar": "من سيأتي الليلة؟",
+            "es": "¿[Quién] viene esta noche?",
+            "ca": "[Qui] ve aquesta nit?",
+            "it": "[Chi] viene stasera?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.where",
+      "subtheme": "questions",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📍",
+      "gloss_en": "where",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "False friend alert: Catalan 'on' means 'where', not 'on' (English). 'On és?' = 'Where is it?'",
+      "forms": {
+        "en": {
+          "lemma": "where"
+        },
+        "fr": {
+          "lemma": "où"
+        },
+        "ar": {
+          "lemma": "أين",
+          "vocalized": "أَيْنَ"
+        },
+        "es": {
+          "lemma": "dónde",
+          "ipa": "ˈdonde",
+          "alt": [
+            "adónde"
+          ]
+        },
+        "ca": {
+          "lemma": "on",
+          "ipa": "on"
+        },
+        "it": {
+          "lemma": "dove",
+          "ipa": "ˈdove"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "ca",
+          "type": "false_friend",
+          "note": "Catalan 'on' = where. English 'on' = sur. Don't say 'on' to mean 'on' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'dónde' and Catalan 'on' come from different Latin roots (ubi / unde)."
+        },
+        {
+          "a": "fr",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "Both 'où' and 'on' go back to Latin, but the sounds don't match."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where is the station?",
+            "fr": "Où est la gare ?",
+            "ar": "أين المحطة؟",
+            "es": "¿[Dónde] está la estación?",
+            "ca": "[On] és l'estació?",
+            "it": "[Dov'è] la stazione?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where do you live?",
+            "fr": "Où habites-tu ?",
+            "ar": "أين تسكن؟",
+            "es": "¿[Dónde] vives?",
+            "ca": "[On] vius?",
+            "it": "[Dove] abiti?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.when",
+      "subtheme": "questions",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🗓️",
+      "gloss_en": "when",
+      "packs": [],
+      "note": "'Cuándo' and 'quando' are close cousins from the same Latin word. Spanish has accent on the first a: '¿cuándo?'.",
+      "forms": {
+        "en": {
+          "lemma": "when"
+        },
+        "fr": {
+          "lemma": "quand"
+        },
+        "ar": {
+          "lemma": "متى",
+          "vocalized": "مَتَى"
+        },
+        "es": {
+          "lemma": "cuándo",
+          "ipa": "ˈkwando"
+        },
+        "ca": {
+          "lemma": "quan",
+          "ipa": "kwan"
+        },
+        "it": {
+          "lemma": "quando",
+          "ipa": "ˈkwando"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "When does the bus leave?",
+            "fr": "Quand part le bus ?",
+            "ar": "متى تنطلق الحافلة؟",
+            "es": "¿[Cuándo] sale el autobús?",
+            "ca": "[Quan] surt l'autobús?",
+            "it": "[Quando] parte l'autobus?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "When can I come and see the flat?",
+            "fr": "Quand puis-je passer voir l'appartement ?",
+            "ar": "متى يمكنني أن آتي لأرى الشقة؟",
+            "es": "¿[Cuándo] puedo pasar a ver el piso?",
+            "ca": "[Quan] puc passar a veure el pis?",
+            "it": "[Quando] posso passare a vedere l'appartamento?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.why",
+      "subtheme": "questions",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🤔",
+      "gloss_en": "why",
+      "packs": [],
+      "note": "Two words in Spanish: '¿por qué?' asks why; 'porque' (one word) answers it. Catalan 'per què' and 'perquè' follow the same split, and Italian writes 'perché' for both.",
+      "forms": {
+        "en": {
+          "lemma": "why"
+        },
+        "fr": {
+          "lemma": "pourquoi"
+        },
+        "ar": {
+          "lemma": "لماذا",
+          "vocalized": "لِمَاذَا"
+        },
+        "es": {
+          "lemma": "por qué",
+          "ipa": "poɾ ˈke"
+        },
+        "ca": {
+          "lemma": "per què",
+          "ipa": "pəɾ ˈkɛ"
+        },
+        "it": {
+          "lemma": "perché",
+          "ipa": "perˈke"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Por qué and per què, same words."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "divergent",
+          "note": "French 'pourquoi' (for what) and Italian 'perché' (for which reason) are built differently."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Why did you move here?",
+            "fr": "Pourquoi tu as déménagé ici ?",
+            "ar": "لماذا انتقلت إلى هنا؟",
+            "es": "¿[Por qué] te has mudado aquí?",
+            "ca": "[Per què] t'has mudat aquí?",
+            "it": "[Perché] ti sei trasferito qui?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Why is the rent so high here?",
+            "fr": "Pourquoi le loyer est-il si cher ici ?",
+            "ar": "لماذا الإيجار مرتفع جدا هنا؟",
+            "es": "¿[Por qué] el alquiler es tan caro aquí?",
+            "ca": "[Per què] el lloguer és tan car aquí?",
+            "it": "[Perché] l'affitto è così alto qui?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.how",
+      "subtheme": "questions",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧭",
+      "gloss_en": "how",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'¿Cómo?' also means 'pardon?' when you did not hear. Use '¿Cómo se llega...?' to ask for directions.",
+      "forms": {
+        "en": {
+          "lemma": "how"
+        },
+        "fr": {
+          "lemma": "comment"
+        },
+        "ar": {
+          "lemma": "كيف",
+          "vocalized": "كَيْفَ"
+        },
+        "es": {
+          "lemma": "cómo",
+          "ipa": "ˈkomo"
+        },
+        "ca": {
+          "lemma": "com",
+          "ipa": "kom"
+        },
+        "it": {
+          "lemma": "come",
+          "ipa": "ˈkome"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How do I get to the centre?",
+            "fr": "Comment je vais au centre ?",
+            "ar": "كيف أصل إلى المركز؟",
+            "es": "¿[Cómo] llego al centro?",
+            "ca": "[Com] hi arribo al centre?",
+            "it": "[Come] arrivo al centro?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How does this machine work?",
+            "fr": "Comment fonctionne cette machine ?",
+            "ar": "كيف تعمل هذه الآلة؟",
+            "es": "¿[Cómo] funciona esta máquina?",
+            "ca": "[Com] funciona aquesta màquina?",
+            "it": "[Come] funziona questa macchina?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.which",
+      "subtheme": "questions",
+      "pos": "pron",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🔀",
+      "gloss_en": "which (one)",
+      "packs": [],
+      "note": "Use it when there is a choice: 'which bus', 'which one'. In Spain the plural is 'cuáles'.",
+      "forms": {
+        "en": {
+          "lemma": "which"
+        },
+        "fr": {
+          "lemma": "lequel",
+          "alt": [
+            "laquelle",
+            "quel"
+          ]
+        },
+        "ar": {
+          "lemma": "أي",
+          "vocalized": "أَيُّ"
+        },
+        "es": {
+          "lemma": "cuál",
+          "ipa": "kwal",
+          "alt": [
+            "cuáles"
+          ]
+        },
+        "ca": {
+          "lemma": "quin",
+          "ipa": "kin",
+          "alt": [
+            "quina"
+          ]
+        },
+        "it": {
+          "lemma": "quale",
+          "ipa": "ˈkwale",
+          "alt": [
+            "quali"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Cuál and quale, same Latin qualis."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Which bus goes to the university?",
+            "fr": "Quel bus va à l'université ?",
+            "ar": "أي حافلة تذهب إلى الجامعة؟",
+            "es": "¿[Cuál] de los autobuses va a la universidad?",
+            "ca": "[Quin] autobús va a la universitat?",
+            "it": "[Quale] autobus va all'università?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Which one do you prefer?",
+            "fr": "Lequel tu préfères ?",
+            "ar": "أيهما تفضل؟",
+            "es": "¿[Cuál] prefieres?",
+            "ca": "[Quin] prefereixes?",
+            "it": "[Quale] preferisci?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.how_much",
+      "subtheme": "questions",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💶",
+      "gloss_en": "how much",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'¿Cuánto cuesta?' is how you ask a price in Spain. Agreement matters: 'cuánto' goes with masculine or invariable, 'cuánta' with feminine nouns ('¿cuánta agua?').",
+      "forms": {
+        "en": {
+          "lemma": "how much"
+        },
+        "fr": {
+          "lemma": "combien"
+        },
+        "ar": {
+          "lemma": "كم",
+          "vocalized": "كَمْ"
+        },
+        "es": {
+          "lemma": "cuánto",
+          "ipa": "ˈkwanto",
+          "alt": [
+            "cuánta"
+          ]
+        },
+        "ca": {
+          "lemma": "quant",
+          "ipa": "kwan",
+          "alt": [
+            "quanta"
+          ]
+        },
+        "it": {
+          "lemma": "quanto",
+          "ipa": "ˈkwanto",
+          "alt": [
+            "quanta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How much is the monthly rent?",
+            "fr": "Combien coûte le loyer mensuel ?",
+            "ar": "كم هو الإيجار الشهري؟",
+            "es": "¿[Cuánto] es el alquiler al mes?",
+            "ca": "[Quant] és el lloguer al mes?",
+            "it": "[Quanto] costa l'affitto al mese?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "How much do I owe you?",
+            "fr": "Je vous dois combien ?",
+            "ar": "كم أدين لك؟",
+            "es": "¿[Cuánto] te debo?",
+            "ca": "[Quant] et dec?",
+            "it": "[Quanto] ti devo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.how_many",
+      "subtheme": "questions",
+      "pos": "det",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🔢",
+      "gloss_en": "how many",
+      "packs": [],
+      "note": "Agreement: 'cuántos' with masculine plurals, 'cuántas' with feminine. Catalan 'quants/quantes' and Italian 'quanti/quante' follow the same pattern.",
+      "forms": {
+        "en": {
+          "lemma": "how many"
+        },
+        "fr": {
+          "lemma": "combien de"
+        },
+        "ar": {
+          "lemma": "كم",
+          "vocalized": "كَمْ"
+        },
+        "es": {
+          "lemma": "cuántos",
+          "ipa": "ˈkwantos",
+          "alt": [
+            "cuántas"
+          ]
+        },
+        "ca": {
+          "lemma": "quants",
+          "ipa": "ˈkwants",
+          "alt": [
+            "quantes"
+          ]
+        },
+        "it": {
+          "lemma": "quanti",
+          "ipa": "ˈkwanti",
+          "alt": [
+            "quante"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How many students are in the class?",
+            "fr": "Combien d'étudiants y a-t-il dans la classe ?",
+            "ar": "كم طالبا في الفصل؟",
+            "es": "¿[Cuántos] estudiantes hay en la clase?",
+            "ca": "[Quants] estudiants hi ha a la classe?",
+            "it": "[Quanti] studenti ci sono in classe?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How many people live in the flat?",
+            "fr": "Combien de personnes vivent dans l'appartement ?",
+            "ar": "كم شخصا يسكن الشقة؟",
+            "es": "¿[Cuántas] personas viven en el piso?",
+            "ca": "[Quantes] persones viuen al pis?",
+            "it": "[Quante] persone vivono nell'appartamento?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.what_time",
+      "subtheme": "questions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "⏰",
+      "gloss_en": "what time is it? / at what time?",
+      "packs": [],
+      "note": "'¿Qué hora es?' is the time question. For 'at what time', Spanish uses '¿a qué hora?'. Italian uses 'che ore sono?' with the plural 'ore'.",
+      "forms": {
+        "en": {
+          "lemma": "what time is it",
+          "alt": [
+            "what time"
+          ]
+        },
+        "fr": {
+          "lemma": "quelle heure est-il"
+        },
+        "ar": {
+          "lemma": "كم الساعة",
+          "vocalized": "كَمِ السَّاعَةُ؟"
+        },
+        "es": {
+          "lemma": "qué hora es",
+          "ipa": "ke ˈoɾa es"
+        },
+        "ca": {
+          "lemma": "quina hora és",
+          "ipa": "ˈkinə ˈoɾə ˈes"
+        },
+        "it": {
+          "lemma": "che ore sono",
+          "ipa": "ke ˈoːre ˈsono"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Hora in both, from Latin hora."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses the plural 'ore' (what hours are they?), Spanish the singular 'hora'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "What time is it? I'm late!",
+            "fr": "Quelle heure est-il ? Je suis en retard !",
+            "ar": "كم الساعة الآن؟ أنا متأخر!",
+            "es": "¿[Qué hora es]? ¡Llego tarde!",
+            "ca": "[Quina hora és]? Arribo tard!",
+            "it": "[Che ore sono]? Sono in ritardo!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What time does the library close?",
+            "fr": "À quelle heure ferme la bibliothèque ?",
+            "ar": "متى تغلق المكتبة؟",
+            "es": "¿A [qué hora] cierra la biblioteca?",
+            "ca": "A [quina hora] tanca la biblioteca?",
+            "it": "A [che ora] chiude la biblioteca?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.how_do_you_say",
+      "subtheme": "questions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🗣️",
+      "gloss_en": "how do you say ...?",
+      "packs": [],
+      "note": "Your most useful survival chunk. Say the word in English, then add 'en español' or 'in italiano'.",
+      "forms": {
+        "en": {
+          "lemma": "how do you say ...?"
+        },
+        "fr": {
+          "lemma": "comment dit-on ... ?"
+        },
+        "ar": {
+          "lemma": "كيف يقال",
+          "vocalized": "كَيْفَ يُقَالُ"
+        },
+        "es": {
+          "lemma": "cómo se dice",
+          "ipa": "ˈkomo se ˈðiθe"
+        },
+        "ca": {
+          "lemma": "com es diu",
+          "ipa": "kom əz ˈdiw"
+        },
+        "it": {
+          "lemma": "come si dice",
+          "ipa": "ˈkome si ˈdiːtʃe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Both use the verb decir / dir."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How do you say 'landlord' in Italian?",
+            "fr": "Comment dit-on « propriétaire » en italien ?",
+            "ar": "كيف نقول «مالك» بالإيطالية؟",
+            "es": "¿[Cómo se dice] «propietario» en italiano?",
+            "ca": "[Com es diu] «propietari» en italià?",
+            "it": "[Come si dice] «proprietario» in spagnolo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Sorry, how do you say 'bin' in Catalan?",
+            "fr": "Pardon, comment dit-on « poubelle » en catalan ?",
+            "ar": "عفوا، كيف نقول «سلة المهملات» بالكتالانية؟",
+            "es": "Perdona, ¿[cómo se dice] «papelera» en catalán?",
+            "ca": "Perdona, [com es diu] «paperera» en castellà?",
+            "it": "Scusa, [come si dice] «cestino» in catalano?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.can_you_repeat",
+      "subtheme": "questions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔁",
+      "gloss_en": "can you repeat?",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'¿Puede repetir?' (usted) and '¿Puedes repetir?' (tú) both work in Spain. In Barcelona 'pots repetir?' is the friendly form.",
+      "forms": {
+        "en": {
+          "lemma": "can you repeat?"
+        },
+        "fr": {
+          "lemma": "pouvez-vous répéter ?",
+          "alt": [
+            "tu peux répéter ?"
+          ]
+        },
+        "ar": {
+          "lemma": "هل يمكنك أن تعيد؟",
+          "vocalized": "هَلْ يُمْكِنُكَ أَنْ تُعِيدَ؟"
+        },
+        "es": {
+          "lemma": "¿puede repetir?",
+          "ipa": "ˈpweðe ɾepeˈtiɾ",
+          "alt": [
+            "¿puedes repetir?"
+          ]
+        },
+        "ca": {
+          "lemma": "pot repetir?",
+          "ipa": "pot ɾəpəˈtiɾ",
+          "alt": [
+            "pots repetir?"
+          ]
+        },
+        "it": {
+          "lemma": "può ripetere?",
+          "ipa": "pwɔ ripeˈtere",
+          "alt": [
+            "puoi ripetere?"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'repetir' and Italian 'ripetere' share the root but Italian uses the formal 'può' as the default question."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can you repeat the address, please?",
+            "fr": "Pouvez-vous répéter l'adresse, s'il vous plaît ?",
+            "ar": "هل يمكنك أن تعيد العنوان من فضلك؟",
+            "es": "¿[Puede repetir] la dirección, por favor?",
+            "ca": "[Pot repetir] l'adreça, si us plau?",
+            "it": "[Può ripetere] l'indirizzo, per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I didn't catch that. Can you repeat?",
+            "fr": "Je n'ai pas compris. Vous pouvez répéter ?",
+            "ar": "لم أفهم. هل يمكنك أن تعيد؟",
+            "es": "No he entendido. ¿[Puedes repetir]?",
+            "ca": "No he entès. [Pots repetir]?",
+            "it": "Non ho capito. [Puoi ripetere]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.dont_understand",
+      "subtheme": "questions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "😵",
+      "gloss_en": "I don't understand",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Say it early and often: it is the most useful sentence of your first month. Add 'Perdone' or 'Scusi' before it to be polite.",
+      "forms": {
+        "en": {
+          "lemma": "I don't understand"
+        },
+        "fr": {
+          "lemma": "je ne comprends pas"
+        },
+        "ar": {
+          "lemma": "لا أفهم",
+          "vocalized": "لَا أَفْهَمُ"
+        },
+        "es": {
+          "lemma": "no entiendo",
+          "ipa": "no enˈtjendo"
+        },
+        "ca": {
+          "lemma": "no ho entenc",
+          "ipa": "nu u ənˈtɛnk"
+        },
+        "it": {
+          "lemma": "non capisco",
+          "ipa": "non kaˈpisko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Entender and entendre: same Latin root (intendere)."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Italian 'capire' and French 'comprendre' use different roots. Don't expect one to match the other."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, I don't understand the question.",
+            "fr": "Désolé, je ne comprends pas la question.",
+            "ar": "آسف، لا أفهم السؤال.",
+            "es": "Perdone, [no entiendo] la pregunta.",
+            "ca": "Perdoni, [no ho entenc] la pregunta.",
+            "it": "Scusi, [non capisco] la domanda."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I don't understand, what does that mean?",
+            "fr": "Je ne comprends pas, ça veut dire quoi ?",
+            "ar": "لا أفهم، ماذا يعني ذلك؟",
+            "es": "[No entiendo], ¿qué significa?",
+            "ca": "[No ho entenc], què vol dir?",
+            "it": "[Non capisco], che cosa vuol dire?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.do_you_speak_english",
+      "subtheme": "questions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🇬🇧",
+      "gloss_en": "do you speak English?",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Start with this in Spain or Italy: many people speak some English, but asking first is polite. Catalan 'parles anglès?' works with bilingual Barcelona speakers.",
+      "forms": {
+        "en": {
+          "lemma": "do you speak English?"
+        },
+        "fr": {
+          "lemma": "vous parlez anglais ?",
+          "alt": [
+            "tu parles anglais ?"
+          ]
+        },
+        "ar": {
+          "lemma": "هل تتحدث الإنجليزية؟",
+          "vocalized": "هَلْ تَتَحَدَّثُ الْإِنْجِلِيزِيَّةَ؟"
+        },
+        "es": {
+          "lemma": "¿habla inglés?",
+          "ipa": "ˈaβla iŋˈɡles",
+          "alt": [
+            "¿hablas inglés?"
+          ]
+        },
+        "ca": {
+          "lemma": "parla anglès?",
+          "ipa": "ˈparlə əŋˈɡlɛs",
+          "alt": [
+            "parles anglès?"
+          ]
+        },
+        "it": {
+          "lemma": "parla inglese?",
+          "ipa": "ˈparla ineŋˈɡleːse",
+          "alt": [
+            "parli inglese?"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Hablar / parlar, from Latin fabulari (to talk)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Hablar / parlare, same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you speak English? I'm still learning.",
+            "fr": "Vous parlez anglais ? J'apprends encore.",
+            "ar": "هل تتحدث الإنجليزية؟ ما زلت أتعلم.",
+            "es": "¿[Habla inglés]? Todavía estoy aprendiendo.",
+            "ca": "[Parla anglès]? Encara estic aprenent.",
+            "it": "[Parla inglese]? Sto ancora imparando."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Excuse me, do you speak English?",
+            "fr": "Excusez-moi, vous parlez anglais ?",
+            "ar": "معذرة، هل تتحدث الإنجليزية؟",
+            "es": "Perdona, ¿[hablas inglés]?",
+            "ca": "Perdona, [parles anglès]?",
+            "it": "Scusa, [parli inglese]?"
+          }
+        }
+      ]
+    }
+  ]
+}

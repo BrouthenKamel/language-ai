@@ -10,35 +10,71 @@
       "freq": 5,
       "emoji": "🧭",
       "gloss_en": "how do I get to…?",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "The first question you'll ask. Add the place at the end. Catalan speakers say 'arribar' more than 'anar', and Spaniards say 'llegar' ('llego'), not 'arribar'.",
       "forms": {
-        "en": {"lemma": "how do I get to…?"},
-        "fr": {"lemma": "comment aller à…?"},
-        "ar": {"lemma": "كيف أصل إلى…؟", "vocalized": "كَيْفَ أَصِلُ إِلَى…؟"},
-        "es": {"lemma": "¿Cómo llego a…?", "ipa": "ˈkomo ˈʎego a"},
-        "ca": {"lemma": "Com puc arribar a…?", "ipa": "kəm ˈpuk əɾiˈβa a"},
-        "it": {"lemma": "Come arrivo a…?", "ipa": "ˈkome arˈrivo a"}
+        "en": {
+          "lemma": "how do I get to…?"
+        },
+        "fr": {
+          "lemma": "comment aller à…?"
+        },
+        "ar": {
+          "lemma": "كيف أصل إلى…؟",
+          "vocalized": "كَيْفَ أَصِلُ إِلَى…؟"
+        },
+        "es": {
+          "lemma": "¿Cómo llego a…?",
+          "ipa": "ˈkomo ˈʎego a"
+        },
+        "ca": {
+          "lemma": "Com puc arribar a…?",
+          "ipa": "kəm ˈpuk əɾiˈβa a"
+        },
+        "it": {
+          "lemma": "Come arrivo a…?",
+          "ipa": "ˈkome arˈrivo a"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'llegar' and Catalan 'arribar' are different verbs. Don't say 'llegar' in Catalan."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "arribar ~ arrivare. Same root, so 'arribo' is easy to recognise."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'llegar' and Catalan 'arribar' are different verbs. Don't say 'llegar' in Catalan."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "arribar ~ arrivare. Same root, so 'arribo' is easy to recognise."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Excuse me, how do I get to the train station?",
-          "fr": "Excusez-moi, comment aller à la gare, s'il vous plaît ?",
-          "ar": "عفواً، كيف أصل إلى محطة القطار؟",
-          "es": "Perdone, [¿cómo llego a] la estación de tren?",
-          "ca": "Perdoni, [com puc arribar a] l'estació de tren?",
-          "it": "Scusi, [come arrivo a] la stazione dei treni?"}},
-        {"register": "informal", "text": {
-          "en": "Sorry, how do I get to the cathedral from here?",
-          "fr": "Pardon, comment on va à la cathédrale d'ici ?",
-          "ar": "معذرة، كيف أصل إلى الكاتدرائية من هنا؟",
-          "es": "Perdona, [¿cómo llego a] la catedral desde aquí?",
-          "ca": "Perdona, [com puc arribar a] la catedral des d'aquí?",
-          "it": "Scusa, [come arrivo a] la cattedrale da qui?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me, how do I get to the train station?",
+            "fr": "Excusez-moi, comment aller à la gare, s'il vous plaît ?",
+            "ar": "عفواً، كيف أصل إلى محطة القطار؟",
+            "es": "Perdone, [¿cómo llego a] la estación de tren?",
+            "ca": "Perdoni, [com puc arribar a] l'estació de tren?",
+            "it": "Scusi, [come arrivo a] la stazione dei treni?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Sorry, how do I get to the cathedral from here?",
+            "fr": "Pardon, comment on va à la cathédrale d'ici ?",
+            "ar": "معذرة، كيف أصل إلى الكاتدرائية من هنا؟",
+            "es": "Perdona, [¿cómo llego a] la catedral desde aquí?",
+            "ca": "Perdona, [com puc arribar a] la catedral des d'aquí?",
+            "it": "Scusa, [come arrivo a] la cattedrale da qui?"
+          }
+        }
       ]
     },
     {
@@ -49,35 +85,71 @@
       "freq": 5,
       "emoji": "⬅️",
       "gloss_en": "to the left",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "Divergent: es 'a la izquierda', ca 'a l'esquerra', it 'a sinistra' (Latin sinister). Don't say 'sinistra' in Spanish or Catalan. In Italy 'a sinistra' is also a political word, so use it for directions only.",
       "forms": {
-        "en": {"lemma": "to the left"},
-        "fr": {"lemma": "à gauche"},
-        "ar": {"lemma": "إلى اليسار", "vocalized": "إِلَى الْيَسَار"},
-        "es": {"lemma": "a la izquierda", "ipa": "a la iθˈkjeɾða"},
-        "ca": {"lemma": "a l'esquerra", "ipa": "ə lesˈkɛra"},
-        "it": {"lemma": "a sinistra", "ipa": "a siˈnistra"}
+        "en": {
+          "lemma": "to the left"
+        },
+        "fr": {
+          "lemma": "à gauche"
+        },
+        "ar": {
+          "lemma": "إلى اليسار",
+          "vocalized": "إِلَى الْيَسَار"
+        },
+        "es": {
+          "lemma": "a la izquierda",
+          "ipa": "a la iθˈkjeɾða"
+        },
+        "ca": {
+          "lemma": "a l'esquerra",
+          "ipa": "ə lesˈkɛra"
+        },
+        "it": {
+          "lemma": "a sinistra",
+          "ipa": "a siˈnistra"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "es 'izquierda' and it 'sinistra' are different words. Italian 'sinistra' comes from Latin sinister."},
-        {"a": "ca", "b": "it", "type": "divergent", "note": "ca 'esquerra' and it 'sinistra' are different. Don't mix them."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "es 'izquierda' and it 'sinistra' are different words. Italian 'sinistra' comes from Latin sinister."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "divergent",
+          "note": "ca 'esquerra' and it 'sinistra' are different. Don't mix them."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Turn left at the traffic lights, then keep walking.",
-          "fr": "Tournez à gauche au feu, puis continuez à marcher.",
-          "ar": "انعطف يساراً عند إشارة المرور ثم واصل المشي.",
-          "es": "Gire [a la izquierda] en el semáforo y siga caminando.",
-          "ca": "Giri [a l'esquerra] al semàfor i continuï caminant.",
-          "it": "Giri [a sinistra] al semaforo e continui a camminare."}},
-        {"register": "informal", "text": {
-          "en": "The bakery is just on the left after the bridge.",
-          "fr": "La boulangerie est juste à gauche après le pont.",
-          "ar": "المخبز على اليسار بعد الجسر مباشرة.",
-          "es": "La panadería está justo [a la izquierda] después del puente.",
-          "ca": "La fleca és just [a l'esquerra] després del pont.",
-          "it": "Il forno è proprio [a sinistra] dopo il ponte."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Turn left at the traffic lights, then keep walking.",
+            "fr": "Tournez à gauche au feu, puis continuez à marcher.",
+            "ar": "انعطف يساراً عند إشارة المرور ثم واصل المشي.",
+            "es": "Gire [a la izquierda] en el semáforo y siga caminando.",
+            "ca": "Giri [a l'esquerra] al semàfor i continuï caminant.",
+            "it": "Giri [a sinistra] al semaforo e continui a camminare."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The bakery is just on the left after the bridge.",
+            "fr": "La boulangerie est juste à gauche après le pont.",
+            "ar": "المخبز على اليسار بعد الجسر مباشرة.",
+            "es": "La panadería está justo [a la izquierda] después del puente.",
+            "ca": "La fleca és just [a l'esquerra] després del pont.",
+            "it": "Il forno è proprio [a sinistra] dopo il ponte."
+          }
+        }
       ]
     },
     {
@@ -88,35 +160,71 @@
       "freq": 5,
       "emoji": "➡️",
       "gloss_en": "to the right",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "Spanish 'derecha' and Catalan 'dreta' come from Latin directus. Italian 'destra' comes from Latin dexter, so it's a different word. Italian 'destra' also means the political right.",
       "forms": {
-        "en": {"lemma": "to the right"},
-        "fr": {"lemma": "à droite"},
-        "ar": {"lemma": "إلى اليمين", "vocalized": "إِلَى الْيَمِين"},
-        "es": {"lemma": "a la derecha", "ipa": "a la ðeˈɾetʃa"},
-        "ca": {"lemma": "a la dreta", "ipa": "ə la ˈdɾɛta"},
-        "it": {"lemma": "a destra", "ipa": "a ˈdɛstra"}
+        "en": {
+          "lemma": "to the right"
+        },
+        "fr": {
+          "lemma": "à droite"
+        },
+        "ar": {
+          "lemma": "إلى اليمين",
+          "vocalized": "إِلَى الْيَمِين"
+        },
+        "es": {
+          "lemma": "a la derecha",
+          "ipa": "a la ðeˈɾetʃa"
+        },
+        "ca": {
+          "lemma": "a la dreta",
+          "ipa": "ə la ˈdɾɛta"
+        },
+        "it": {
+          "lemma": "a destra",
+          "ipa": "a ˈdɛstra"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "derecha / dreta: both from Latin directus."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'destra' is a different word (from Latin dexter)."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "derecha / dreta: both from Latin directus."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'destra' is a different word (from Latin dexter)."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "It's on the right of the pharmacy, next to the bank.",
-          "fr": "C'est à droite de la pharmacie, à côté de la banque.",
-          "ar": "إنه على يمين الصيدلية بجوار البنك.",
-          "es": "Está [a la derecha] de la farmacia, al lado del banco.",
-          "ca": "És [a la dreta] de la farmàcia, al costat del banc.",
-          "it": "È [a destra] della farmacia, accanto alla banca."}},
-        {"register": "informal", "text": {
-          "en": "Go right at the corner and you'll see it.",
-          "fr": "Tourne à droite au coin et tu le verras.",
-          "ar": "انعطف يميناً عند الزاوية وسترى المكان.",
-          "es": "Gira [a la derecha] en la esquina y lo verás.",
-          "ca": "Gira [a la dreta] a la cantonada i ho veuràs.",
-          "it": "Gira [a destra] all'angolo e lo vedrai."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's on the right of the pharmacy, next to the bank.",
+            "fr": "C'est à droite de la pharmacie, à côté de la banque.",
+            "ar": "إنه على يمين الصيدلية بجوار البنك.",
+            "es": "Está [a la derecha] de la farmacia, al lado del banco.",
+            "ca": "És [a la dreta] de la farmàcia, al costat del banc.",
+            "it": "È [a destra] della farmacia, accanto alla banca."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Go right at the corner and you'll see it.",
+            "fr": "Tourne à droite au coin et tu le verras.",
+            "ar": "انعطف يميناً عند الزاوية وسترى المكان.",
+            "es": "Gira [a la derecha] en la esquina y lo verás.",
+            "ca": "Gira [a la dreta] a la cantonada i ho veuràs.",
+            "it": "Gira [a destra] all'angolo e lo vedrai."
+          }
+        }
       ]
     },
     {
@@ -127,36 +235,77 @@
       "freq": 5,
       "emoji": "⬆️",
       "gloss_en": "straight ahead",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "Spanish 'todo recto' and Catalan 'tot recte' come from Latin rectus. Italian 'sempre dritto' is a different root. In Spain 'todo derecho' is also heard.",
       "forms": {
-        "en": {"lemma": "straight ahead"},
-        "fr": {"lemma": "tout droit"},
-        "ar": {"lemma": "مستقيماً", "vocalized": "مُسْتَقِيمًا"},
-        "es": {"lemma": "todo recto", "ipa": "ˈtodo ˈreɣto"},
-        "ca": {"lemma": "tot recte", "ipa": "tot ˈrɛkt(ə)"},
-        "it": {"lemma": "sempre dritto", "ipa": "ˈsempre ˈdritto"}
+        "en": {
+          "lemma": "straight ahead"
+        },
+        "fr": {
+          "lemma": "tout droit"
+        },
+        "ar": {
+          "lemma": "مستقيماً",
+          "vocalized": "مُسْتَقِيمًا"
+        },
+        "es": {
+          "lemma": "todo recto",
+          "ipa": "ˈtodo ˈreɣto"
+        },
+        "ca": {
+          "lemma": "tot recte",
+          "ipa": "tot ˈrɛkt(ə)"
+        },
+        "it": {
+          "lemma": "sempre dritto",
+          "ipa": "ˈsempre ˈdritto"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "recto / recte: same Latin root (rectus)."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'dritto' (from Latin directus) is a different word from Spanish 'recto'."},
-        {"a": "fr", "b": "it", "type": "cognate", "note": "droit ~ dritto: both from Latin directus."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "recto / recte: same Latin root (rectus)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'dritto' (from Latin directus) is a different word from Spanish 'recto'."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "cognate",
+          "note": "droit ~ dritto: both from Latin directus."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Keep going straight to the end of the street, then turn.",
-          "fr": "Continuez tout droit jusqu'au bout de la rue, puis tournez.",
-          "ar": "تابع مستقيماً حتى نهاية الشارع ثم استدر.",
-          "es": "Siga [todo recto] hasta el final de la calle y luego gire.",
-          "ca": "Continuï [tot recte] fins al final del carrer i després giri.",
-          "it": "Continui [sempre dritto] fino alla fine della strada, poi giri."}},
-        {"register": "neutral", "text": {
-          "en": "Just go straight, you can't miss it.",
-          "fr": "Va tout droit, tu ne peux pas le rater.",
-          "ar": "فقط تابع مستقيماً، لن تفوّته.",
-          "es": "Vaya [todo recto], no tiene pérdida.",
-          "ca": "Vagi [tot recte], no el perdrà.",
-          "it": "Vada [sempre dritto], non può sbagliare."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Keep going straight to the end of the street, then turn.",
+            "fr": "Continuez tout droit jusqu'au bout de la rue, puis tournez.",
+            "ar": "تابع مستقيماً حتى نهاية الشارع ثم استدر.",
+            "es": "Siga [todo recto] hasta el final de la calle y luego gire.",
+            "ca": "Continuï [tot recte] fins al final del carrer i després giri.",
+            "it": "Continui [sempre dritto] fino alla fine della strada, poi giri."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Just go straight, you can't miss it.",
+            "fr": "Va tout droit, tu ne peux pas le rater.",
+            "ar": "فقط تابع مستقيماً، لن تفوّته.",
+            "es": "Vaya [todo recto], no tiene pérdida.",
+            "ca": "Vagi [tot recte], no el perdrà.",
+            "it": "Vada [sempre dritto], non può sbagliare."
+          }
+        }
       ]
     },
     {
@@ -167,35 +316,81 @@
       "freq": 4,
       "emoji": "📐",
       "gloss_en": "corner (street corner)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'esquina' and Catalan 'cantonada' are different words. In Italian 'angolo' is also a corner of a room. 'Al angolo' is not a common way to say it in Spanish.",
       "forms": {
-        "en": {"lemma": "corner"},
-        "fr": {"lemma": "coin", "gender": "m", "article": "le"},
-        "ar": {"lemma": "زاوية", "vocalized": "زَاوِيَة", "gender": "f"},
-        "es": {"lemma": "esquina", "gender": "f", "article": "la", "plural": "esquinas", "ipa": "esˈkina"},
-        "ca": {"lemma": "cantonada", "gender": "f", "article": "la", "plural": "cantonades", "ipa": "kanˈtonadə"},
-        "it": {"lemma": "angolo", "gender": "m", "article": "l'", "plural": "angoli", "ipa": "ˈaŋɡolo"}
+        "en": {
+          "lemma": "corner"
+        },
+        "fr": {
+          "lemma": "coin",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "زاوية",
+          "vocalized": "زَاوِيَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "esquina",
+          "gender": "f",
+          "article": "la",
+          "plural": "esquinas",
+          "ipa": "esˈkina"
+        },
+        "ca": {
+          "lemma": "cantonada",
+          "gender": "f",
+          "article": "la",
+          "plural": "cantonades",
+          "ipa": "kanˈtonadə"
+        },
+        "it": {
+          "lemma": "angolo",
+          "gender": "m",
+          "article": "l'",
+          "plural": "angoli",
+          "ipa": "ˈaŋɡolo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "esquina and cantonada are different words. Use 'cantonada' in Catalan."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'angolo' and Spanish 'esquina' are different roots."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "esquina and cantonada are different words. Use 'cantonada' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'angolo' and Spanish 'esquina' are different roots."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The pharmacy is on the corner of the street.",
-          "fr": "La pharmacie est au coin de la rue.",
-          "ar": "الصيدلية في زاوية الشارع.",
-          "es": "La farmacia está en la [esquina] de la calle.",
-          "ca": "La farmàcia és a la [cantonada] del carrer.",
-          "it": "La farmacia è all'[angolo] della strada."}},
-        {"register": "neutral", "text": {
-          "en": "Meet me on the corner by the bakery at ten.",
-          "fr": "Retrouve-moi au coin de la boulangerie à dix heures.",
-          "ar": "قابلني عند زاوية المخبز في العاشرة.",
-          "es": "Nos vemos en la [esquina] de la panadería a las diez.",
-          "ca": "Ens veiem a la [cantonada] de la fleca a les deu.",
-          "it": "Ci vediamo all'[angolo] del forno alle dieci."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The pharmacy is on the corner of the street.",
+            "fr": "La pharmacie est au coin de la rue.",
+            "ar": "الصيدلية في زاوية الشارع.",
+            "es": "La farmacia está en la [esquina] de la calle.",
+            "ca": "La farmàcia és a la [cantonada] del carrer.",
+            "it": "La farmacia è all'[angolo] della strada."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Meet me on the corner by the bakery at ten.",
+            "fr": "Retrouve-moi au coin de la boulangerie à dix heures.",
+            "ar": "قابلني عند زاوية المخبز في العاشرة.",
+            "es": "Nos vemos en la [esquina] de la panadería a las diez.",
+            "ca": "Ens veiem a la [cantonada] de la fleca a les deu.",
+            "it": "Ci vediamo all'[angolo] del forno alle dieci."
+          }
+        }
       ]
     },
     {
@@ -209,32 +404,78 @@
       "packs": [],
       "note": "In Barcelona 'cruïlla' is the everyday word for a junction. Spanish 'cruce' and Italian 'incrocio' both come from Latin crux.",
       "forms": {
-        "en": {"lemma": "junction"},
-        "fr": {"lemma": "carrefour", "gender": "m", "article": "le"},
-        "ar": {"lemma": "تقاطع", "vocalized": "تَقَاطُع", "gender": "m"},
-        "es": {"lemma": "cruce", "gender": "m", "article": "el", "plural": "cruces", "ipa": "ˈkɾuθe"},
-        "ca": {"lemma": "cruïlla", "gender": "f", "article": "la", "plural": "cruïlles", "ipa": "kɾuˈiʎə"},
-        "it": {"lemma": "incrocio", "gender": "m", "article": "l'", "plural": "incroci", "ipa": "iŋˈkrɔːtʃo"}
+        "en": {
+          "lemma": "junction"
+        },
+        "fr": {
+          "lemma": "carrefour",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تقاطع",
+          "vocalized": "تَقَاطُع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cruce",
+          "gender": "m",
+          "article": "el",
+          "plural": "cruces",
+          "ipa": "ˈkɾuθe"
+        },
+        "ca": {
+          "lemma": "cruïlla",
+          "gender": "f",
+          "article": "la",
+          "plural": "cruïlles",
+          "ipa": "kɾuˈiʎə"
+        },
+        "it": {
+          "lemma": "incrocio",
+          "gender": "m",
+          "article": "l'",
+          "plural": "incroci",
+          "ipa": "iŋˈkrɔːtʃo"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "cruce / incrocio: both from Latin crux (cross)."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'carrefour' is a different word. Don't say 'carrefour' for a Spanish junction."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cruce / incrocio: both from Latin crux (cross)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'carrefour' is a different word. Don't say 'carrefour' for a Spanish junction."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "At the next junction, turn left.",
-          "fr": "Au prochain carrefour, tournez à gauche.",
-          "ar": "عند التقاطع التالي، انعطف يساراً.",
-          "es": "Gire a la izquierda en el próximo [cruce].",
-          "ca": "Giri a l'esquerra a la propera [cruïlla].",
-          "it": "Al prossimo [incrocio] giri a sinistra."}},
-        {"register": "neutral", "text": {
-          "en": "The junction by the station is always busy.",
-          "fr": "Le carrefour près de la gare est toujours très encombré.",
-          "ar": "التقاطع قرب المحطة مزدحم دائماً.",
-          "es": "El [cruce] junto a la estación siempre está lleno.",
-          "ca": "La [cruïlla] de prop de l'estació sempre està plena.",
-          "it": "L'[incrocio] vicino alla stazione è sempre trafficato."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "At the next junction, turn left.",
+            "fr": "Au prochain carrefour, tournez à gauche.",
+            "ar": "عند التقاطع التالي، انعطف يساراً.",
+            "es": "Gire a la izquierda en el próximo [cruce].",
+            "ca": "Giri a l'esquerra a la propera [cruïlla].",
+            "it": "Al prossimo [incrocio] giri a sinistra."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The junction by the station is always busy.",
+            "fr": "Le carrefour près de la gare est toujours très encombré.",
+            "ar": "التقاطع قرب المحطة مزدحم دائماً.",
+            "es": "El [cruce] junto a la estación siempre está lleno.",
+            "ca": "La [cruïlla] de prop de l'estació sempre està plena.",
+            "it": "L'[incrocio] vicino alla stazione è sempre trafficato."
+          }
+        }
       ]
     },
     {
@@ -248,32 +489,78 @@
       "packs": [],
       "note": "Trap: in Catalan 'illa' is a city block (especially in Barcelona's Eixample), but 'illa' also means island. In Spanish 'manzana' means both a city block and an apple.",
       "forms": {
-        "en": {"lemma": "block"},
-        "fr": {"lemma": "pâté de maisons", "gender": "m", "article": "le"},
-        "ar": {"lemma": "مربع سكني", "vocalized": "مُرَبَّع سَكَنِيّ", "gender": "m"},
-        "es": {"lemma": "manzana", "gender": "f", "article": "la", "plural": "manzanas", "ipa": "manˈθana"},
-        "ca": {"lemma": "illa", "gender": "f", "article": "l'", "plural": "illes", "ipa": "ˈiʎə"},
-        "it": {"lemma": "isolato", "gender": "m", "article": "l'", "plural": "isolati", "ipa": "izoˈlato"}
+        "en": {
+          "lemma": "block"
+        },
+        "fr": {
+          "lemma": "pâté de maisons",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مربع سكني",
+          "vocalized": "مُرَبَّع سَكَنِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "manzana",
+          "gender": "f",
+          "article": "la",
+          "plural": "manzanas",
+          "ipa": "manˈθana"
+        },
+        "ca": {
+          "lemma": "illa",
+          "gender": "f",
+          "article": "l'",
+          "plural": "illes",
+          "ipa": "ˈiʎə"
+        },
+        "it": {
+          "lemma": "isolato",
+          "gender": "m",
+          "article": "l'",
+          "plural": "isolati",
+          "ipa": "izoˈlato"
+        }
       },
       "links": [
-        {"a": "ca", "b": "es", "type": "false_friend", "note": "Catalan 'illa' (block) looks like Spanish 'isla' (island). In Barcelona an 'illa' is a block of houses, not an island."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "illa / isolato: the block words both come from the word for island (Latin insula, Italian isola)."}
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "false_friend",
+          "note": "Catalan 'illa' (block) looks like Spanish 'isla' (island). In Barcelona an 'illa' is a block of houses, not an island."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "illa / isolato: the block words both come from the word for island (Latin insula, Italian isola)."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "We drove around the block to find a parking space.",
-          "fr": "On a tourné autour du pâté de maisons pour trouver une place.",
-          "ar": "دُرنا حول المربع السكني لنجد مكاناً للسيارة.",
-          "es": "Dimos la vuelta a la [manzana] para buscar aparcamiento.",
-          "ca": "Donem la volta a l'[illa] per buscar aparcament.",
-          "it": "Abbiamo girato intorno all'[isolato] per cercare parcheggio."}},
-        {"register": "informal", "text": {
-          "en": "Our flat is on the other side of the block.",
-          "fr": "Notre appartement est de l'autre côté du pâté de maisons.",
-          "ar": "شقتنا على الجانب الآخر من المربع.",
-          "es": "Nuestro piso está al otro lado de la [manzana].",
-          "ca": "El nostre pis és a l'altre costat de l'[illa].",
-          "it": "Il nostro appartamento è dall'altra parte dell'[isolato]."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We drove around the block to find a parking space.",
+            "fr": "On a tourné autour du pâté de maisons pour trouver une place.",
+            "ar": "دُرنا حول المربع السكني لنجد مكاناً للسيارة.",
+            "es": "Dimos la vuelta a la [manzana] para buscar aparcamiento.",
+            "ca": "Donem la volta a l'[illa] per buscar aparcament.",
+            "it": "Abbiamo girato intorno all'[isolato] per cercare parcheggio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Our flat is on the other side of the block.",
+            "fr": "Notre appartement est de l'autre côté du pâté de maisons.",
+            "ar": "شقتنا على الجانب الآخر من المربع.",
+            "es": "Nuestro piso está al otro lado de la [manzana].",
+            "ca": "El nostre pis és a l'altre costat de l'[illa].",
+            "it": "Il nostro appartamento è dall'altra parte dell'[isolato]."
+          }
+        }
       ]
     },
     {
@@ -287,31 +574,63 @@
       "packs": [],
       "note": "Catalan 'davant' also means 'in front of'. Spanish 'enfrente' is never used for 'before' in time.",
       "forms": {
-        "en": {"lemma": "opposite"},
-        "fr": {"lemma": "en face"},
-        "ar": {"lemma": "مُقَابِل", "vocalized": "مُقَابِلَ"},
-        "es": {"lemma": "enfrente", "ipa": "enˈfɾente", "alt": ["enfrente de"]},
-        "ca": {"lemma": "davant", "ipa": "dəˈvan"},
-        "it": {"lemma": "di fronte", "ipa": "di ˈfronte"}
+        "en": {
+          "lemma": "opposite"
+        },
+        "fr": {
+          "lemma": "en face"
+        },
+        "ar": {
+          "lemma": "مُقَابِل",
+          "vocalized": "مُقَابِلَ"
+        },
+        "es": {
+          "lemma": "enfrente",
+          "ipa": "enˈfɾente",
+          "alt": [
+            "enfrente de"
+          ]
+        },
+        "ca": {
+          "lemma": "davant",
+          "ipa": "dəˈvan"
+        },
+        "it": {
+          "lemma": "di fronte",
+          "ipa": "di ˈfronte"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'enfrente' and Catalan 'davant' are different words. 'Davant' is the everyday Catalan word."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'enfrente' and Catalan 'davant' are different words. 'Davant' is the everyday Catalan word."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The supermarket is opposite the station.",
-          "fr": "Le supermarché est en face de la gare.",
-          "ar": "السوبرماركت مقابل المحطة.",
-          "es": "El supermercado está [enfrente] de la estación.",
-          "ca": "El supermercat és [davant] de l'estació.",
-          "it": "Il supermercato è [di fronte] alla stazione."}},
-        {"register": "informal", "text": {
-          "en": "The bakery is right opposite my building.",
-          "fr": "La boulangerie est juste en face de mon immeuble.",
-          "ar": "المخبز مقابل مبنايَ مباشرةً.",
-          "es": "La panadería está justo [enfrente] de mi edificio.",
-          "ca": "La fleca és just [davant] del meu edifici.",
-          "it": "Il forno è proprio [di fronte] al mio palazzo."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The supermarket is opposite the station.",
+            "fr": "Le supermarché est en face de la gare.",
+            "ar": "السوبرماركت مقابل المحطة.",
+            "es": "El supermercado está [enfrente] de la estación.",
+            "ca": "El supermercat és [davant] de l'estació.",
+            "it": "Il supermercato è [di fronte] alla stazione."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The bakery is right opposite my building.",
+            "fr": "La boulangerie est juste en face de mon immeuble.",
+            "ar": "المخبز مقابل مبنايَ مباشرةً.",
+            "es": "La panadería está justo [enfrente] de mi edificio.",
+            "ca": "La fleca és just [davant] del meu edifici.",
+            "it": "Il forno è proprio [di fronte] al mio palazzo."
+          }
+        }
       ]
     },
     {
@@ -322,34 +641,65 @@
       "freq": 4,
       "emoji": "📍",
       "gloss_en": "next to, beside",
-      "packs": ["flat_hunt"],
+      "packs": [
+        "flat_hunt"
+      ],
       "note": "Use these to describe where a flat or a shop is. Catalan 'al costat de' is the everyday phrase.",
       "forms": {
-        "en": {"lemma": "next to"},
-        "fr": {"lemma": "à côté de"},
-        "ar": {"lemma": "بجانب", "vocalized": "بِجَانِب"},
-        "es": {"lemma": "al lado de", "ipa": "al ˈlaðo ðe"},
-        "ca": {"lemma": "al costat de", "ipa": "əl kuˈstat ðə"},
-        "it": {"lemma": "accanto a", "ipa": "akˈkanto a"}
+        "en": {
+          "lemma": "next to"
+        },
+        "fr": {
+          "lemma": "à côté de"
+        },
+        "ar": {
+          "lemma": "بجانب",
+          "vocalized": "بِجَانِب"
+        },
+        "es": {
+          "lemma": "al lado de",
+          "ipa": "al ˈlaðo ðe"
+        },
+        "ca": {
+          "lemma": "al costat de",
+          "ipa": "əl kuˈstat ðə"
+        },
+        "it": {
+          "lemma": "accanto a",
+          "ipa": "akˈkanto a"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "'al lado de' (es) and 'al costat de' (ca) are different words. 'Costat' is the Catalan one."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "'al lado de' (es) and 'al costat de' (ca) are different words. 'Costat' is the Catalan one."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The bakery is next to my flat.",
-          "fr": "La boulangerie est à côté de chez moi.",
-          "ar": "المخبز بجانب بيتي.",
-          "es": "La panadería está [al lado de] mi casa.",
-          "ca": "La fleca és [al costat de] casa meva.",
-          "it": "Il forno è [accanto a] casa mia."}},
-        {"register": "neutral", "text": {
-          "en": "The metro entrance is next to the cinema.",
-          "fr": "L'entrée du métro est à côté du cinéma.",
-          "ar": "مدخل المترو بجانب السينما.",
-          "es": "La entrada del metro está [al lado de] el cine.",
-          "ca": "L'entrada del metro és [al costat de] el cinema.",
-          "it": "L'ingresso della metro è [accanto a] il cinema."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bakery is next to my flat.",
+            "fr": "La boulangerie est à côté de chez moi.",
+            "ar": "المخبز بجانب بيتي.",
+            "es": "La panadería está [al lado de] mi casa.",
+            "ca": "La fleca és [al costat de] casa meva.",
+            "it": "Il forno è [accanto a] casa mia."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The metro entrance is next to the cinema.",
+            "fr": "L'entrée du métro est à côté du cinéma.",
+            "ar": "مدخل المترو بجانب السينما.",
+            "es": "La entrada del metro está [al lado de] el cine.",
+            "ca": "L'entrada del metro és [al costat de] el cinema.",
+            "it": "L'ingresso della metro è [accanto a] il cinema."
+          }
+        }
       ]
     },
     {
@@ -360,35 +710,69 @@
       "freq": 4,
       "emoji": "🚶",
       "gloss_en": "to cross the street",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'cruzar' and Catalan 'creuar' share a root. French 'traverser' is a different word, so don't mix them.",
       "forms": {
-        "en": {"lemma": "to cross the street"},
-        "fr": {"lemma": "traverser la rue"},
-        "ar": {"lemma": "عبور الشارع", "vocalized": "عُبُور الشَّارِع"},
-        "es": {"lemma": "cruzar la calle", "ipa": "kɾuˈθaɾ la ˈkaʎe"},
-        "ca": {"lemma": "creuar el carrer", "ipa": "kɾəˈwa əl kəˈɾe"},
-        "it": {"lemma": "attraversare la strada", "ipa": "attɾaversˈare la ˈstrada"}
+        "en": {
+          "lemma": "to cross the street"
+        },
+        "fr": {
+          "lemma": "traverser la rue"
+        },
+        "ar": {
+          "lemma": "عبور الشارع",
+          "vocalized": "عُبُور الشَّارِع"
+        },
+        "es": {
+          "lemma": "cruzar la calle",
+          "ipa": "kɾuˈθaɾ la ˈkaʎe"
+        },
+        "ca": {
+          "lemma": "creuar el carrer",
+          "ipa": "kɾəˈwa əl kəˈɾe"
+        },
+        "it": {
+          "lemma": "attraversare la strada",
+          "ipa": "attɾaversˈare la ˈstrada"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "cruzar / creuar: same root."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'traverser' has a different root from Spanish 'cruzar'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cruzar / creuar: same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'traverser' has a different root from Spanish 'cruzar'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Look both ways before you cross the street.",
-          "fr": "Regarde des deux côtés avant de traverser la rue.",
-          "ar": "انظر إلى الجانبين قبل أن تعبر الشارع.",
-          "es": "Mira a los dos lados antes de [cruzar la calle].",
-          "ca": "Mira a banda i banda abans de [creuar el carrer].",
-          "it": "Guarda a destra e a sinistra prima di [attraversare la strada]."}},
-        {"register": "informal", "text": {
-          "en": "You have to be careful crossing the street here.",
-          "fr": "Il faut faire attention en traversant la rue ici.",
-          "ar": "يجب أن تكون حذراً عند عبور الشارع هنا.",
-          "es": "Hay que tener cuidado al [cruzar la calle] por aquí.",
-          "ca": "Cal tenir cura en [creuar el carrer] per aquí.",
-          "it": "Bisogna fare attenzione quando si [attraversa la strada] qui."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Look both ways before you cross the street.",
+            "fr": "Regarde des deux côtés avant de traverser la rue.",
+            "ar": "انظر إلى الجانبين قبل أن تعبر الشارع.",
+            "es": "Mira a los dos lados antes de [cruzar la calle].",
+            "ca": "Mira a banda i banda abans de [creuar el carrer].",
+            "it": "Guarda a destra e a sinistra prima di [attraversare la strada]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "You have to be careful crossing the street here.",
+            "fr": "Il faut faire attention en traversant la rue ici.",
+            "ar": "يجب أن تكون حذراً عند عبور الشارع هنا.",
+            "es": "Hay que tener cuidado al [cruzar la calle] por aquí.",
+            "ca": "Cal tenir cura en [creuar el carrer] per aquí.",
+            "it": "Bisogna fare attenzione quando si [attraversa la strada] qui."
+          }
+        }
       ]
     },
     {
@@ -399,35 +783,81 @@
       "freq": 3,
       "emoji": "🦓",
       "gloss_en": "pedestrian crossing (zebra crossing)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Use it. Drivers in Barcelona and Italian cities don't always stop, but fines for jaywalking are real in some cities.",
       "forms": {
-        "en": {"lemma": "pedestrian crossing"},
-        "fr": {"lemma": "passage piéton", "gender": "m", "article": "le"},
-        "ar": {"lemma": "معبر المشاة", "vocalized": "مَعْبَر الْمُشَاة", "gender": "m"},
-        "es": {"lemma": "paso de peatones", "gender": "m", "article": "el", "plural": "pasos de peatones", "ipa": "ˈpaso ðe peaˈtones"},
-        "ca": {"lemma": "pas de vianants", "gender": "m", "article": "el", "plural": "passos de vianants", "ipa": "pas ðə bi̯əˈnants"},
-        "it": {"lemma": "strisce pedonali", "gender": "f", "article": "le", "plural": "strisce pedonali", "ipa": "ˈstriʃʃe pedoˈnali"}
+        "en": {
+          "lemma": "pedestrian crossing"
+        },
+        "fr": {
+          "lemma": "passage piéton",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "معبر المشاة",
+          "vocalized": "مَعْبَر الْمُشَاة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "paso de peatones",
+          "gender": "m",
+          "article": "el",
+          "plural": "pasos de peatones",
+          "ipa": "ˈpaso ðe peaˈtones"
+        },
+        "ca": {
+          "lemma": "pas de vianants",
+          "gender": "m",
+          "article": "el",
+          "plural": "passos de vianants",
+          "ipa": "pas ðə bi̯əˈnants"
+        },
+        "it": {
+          "lemma": "strisce pedonali",
+          "gender": "f",
+          "article": "le",
+          "plural": "strisce pedonali",
+          "ipa": "ˈstriʃʃe pedoˈnali"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "paso / pas: same root."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'strisce pedonali' (the stripes) is a different construction from 'paso de peatones'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "paso / pas: same root."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'strisce pedonali' (the stripes) is a different construction from 'paso de peatones'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Always cross at the pedestrian crossing, it's safer.",
-          "fr": "Traverse toujours au passage piéton, c'est plus sûr.",
-          "ar": "اعبر دائماً من معبر المشاة، فهو أكثر أماناً.",
-          "es": "Cruza siempre por el [paso de peatones], que es más seguro.",
-          "ca": "Creua sempre pel [pas de vianants], que és més segur.",
-          "it": "Attraversa sempre sulle [strisce pedonali], è più sicuro."}},
-        {"register": "neutral", "text": {
-          "en": "The pedestrian crossing is just after the next junction.",
-          "fr": "Le passage piéton est juste après le prochain carrefour.",
-          "ar": "معبر المشاة يقع بعد التقاطع التالي مباشرة.",
-          "es": "El [paso de peatones] está justo después del próximo cruce.",
-          "ca": "El [pas de vianants] és just després de la propera cruïlla.",
-          "it": "Le [strisce pedonali] sono appena dopo il prossimo incrocio."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Always cross at the pedestrian crossing, it's safer.",
+            "fr": "Traverse toujours au passage piéton, c'est plus sûr.",
+            "ar": "اعبر دائماً من معبر المشاة، فهو أكثر أماناً.",
+            "es": "Cruza siempre por el [paso de peatones], que es más seguro.",
+            "ca": "Creua sempre pel [pas de vianants], que és més segur.",
+            "it": "Attraversa sempre sulle [strisce pedonali], è più sicuro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The pedestrian crossing is just after the next junction.",
+            "fr": "Le passage piéton est juste après le prochain carrefour.",
+            "ar": "معبر المشاة يقع بعد التقاطع التالي مباشرة.",
+            "es": "El [paso de peatones] está justo después del próximo cruce.",
+            "ca": "El [pas de vianants] és just després de la propera cruïlla.",
+            "it": "Le [strisce pedonali] sono appena dopo il prossimo incrocio."
+          }
+        }
       ]
     },
     {
@@ -438,74 +868,87 @@
       "freq": 4,
       "emoji": "🚦",
       "gloss_en": "traffic light",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "French 'feu' means fire and also light, so 'feu tricolore' is the traffic light. Spanish, Catalan and Italian all use the Greek-based word.",
       "forms": {
-        "en": {"lemma": "traffic light"},
-        "fr": {"lemma": "feu tricolore", "gender": "m", "article": "le"},
-        "ar": {"lemma": "إشارة المرور", "vocalized": "إِشَارَة الْمُرُور", "gender": "f"},
-        "es": {"lemma": "semáforo", "gender": "m", "article": "el", "plural": "semáforos", "ipa": "seˈmafoɾo"},
-        "ca": {"lemma": "semàfor", "gender": "m", "article": "el", "plural": "semàfors", "ipa": "səˈmafɔɾ"},
-        "it": {"lemma": "semaforo", "gender": "m", "article": "il", "plural": "semafori", "ipa": "seˈmaforo"}
+        "en": {
+          "lemma": "traffic light"
+        },
+        "fr": {
+          "lemma": "feu tricolore",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "إشارة المرور",
+          "vocalized": "إِشَارَة الْمُرُور",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "semáforo",
+          "gender": "m",
+          "article": "el",
+          "plural": "semáforos",
+          "ipa": "seˈmafoɾo"
+        },
+        "ca": {
+          "lemma": "semàfor",
+          "gender": "m",
+          "article": "el",
+          "plural": "semàfors",
+          "ipa": "səˈmafɔɾ"
+        },
+        "it": {
+          "lemma": "semaforo",
+          "gender": "m",
+          "article": "il",
+          "plural": "semafori",
+          "ipa": "seˈmaforo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "semáforo / semàfor: same word."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "semáforo / semaforo: identical."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'feu' means fire or light. Don't say 'feu' for a Spanish 'semáforo'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "semáforo / semàfor: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "semáforo / semaforo: identical."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'feu' means fire or light. Don't say 'feu' for a Spanish 'semáforo'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Turn right after the traffic lights.",
-          "fr": "Tournez à droite après le feu tricolore.",
-          "ar": "انعطف يميناً بعد إشارة المرور.",
-          "es": "Gira a la derecha después del [semáforo].",
-          "ca": "Gira a la dreta després del [semàfor].",
-          "it": "Gira a destra dopo il [semaforo]."}},
-        {"register": "informal", "text": {
-          "en": "The traffic light at this corner takes forever.",
-          "fr": "Le feu de ce carrefour met une éternité.",
-          "ar": "إشارة المرور عند هذه الزاوية تستغرق وقتاً طويلاً.",
-          "es": "El [semáforo] de esta esquina tarda muchísimo.",
-          "ca": "El [semàfor] d'aquesta cantonada triga molt.",
-          "it": "Il [semaforo] di questo angolo ci mette una vita."}}
-      ]
-    },
-    {
-      "id": "city.near",
-      "subtheme": "directions",
-      "pos": "adv",
-      "cefr": "A1",
-      "freq": 5,
-      "emoji": "📏",
-      "gloss_en": "near, close by",
-      "packs": ["first_72h", "flat_hunt"],
-      "note": "Spanish 'cerca' is from Latin circa (around). Italian 'vicino' is related to 'vecino' (neighbour). Catalan 'a prop' is the everyday phrase.",
-      "forms": {
-        "en": {"lemma": "near"},
-        "fr": {"lemma": "près"},
-        "ar": {"lemma": "قريب", "vocalized": "قَرِيب"},
-        "es": {"lemma": "cerca", "ipa": "ˈθeɾka", "alt": ["cerca de"]},
-        "ca": {"lemma": "a prop", "ipa": "a ˈpɾɔp"},
-        "it": {"lemma": "vicino", "ipa": "viˈtʃino"}
-      },
-      "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'cerca' and Italian 'vicino' are different words. 'Vicino' is related to Spanish 'vecino'."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "Is there a pharmacy near here?",
-          "fr": "Il y a une pharmacie près d'ici ?",
-          "ar": "هل توجد صيدلية قريبة من هنا؟",
-          "es": "¿Hay una farmacia [cerca] de aquí?",
-          "ca": "Hi ha una farmàcia [a prop] d'aquí?",
-          "it": "C'è una farmacia [vicino] qui?"}},
-        {"register": "neutral", "text": {
-          "en": "Is the metro station near the flat very far?",
-          "fr": "La station de métro près de l'appartement est-elle très loin ?",
-          "ar": "هل محطة المترو القريبة من الشقة بعيدة جداً؟",
-          "es": "¿La estación de metro está [cerca] del piso o está lejos?",
-          "ca": "L'estació de metro està [a prop] del pis o és lluny?",
-          "it": "La stazione della metro è [vicino] all'appartamento o è lontana?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Turn right after the traffic lights.",
+            "fr": "Tournez à droite après le feu tricolore.",
+            "ar": "انعطف يميناً بعد إشارة المرور.",
+            "es": "Gira a la derecha después del [semáforo].",
+            "ca": "Gira a la dreta després del [semàfor].",
+            "it": "Gira a destra dopo il [semaforo]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The traffic light at this corner takes forever.",
+            "fr": "Le feu de ce carrefour met une éternité.",
+            "ar": "إشارة المرور عند هذه الزاوية تستغرق وقتاً طويلاً.",
+            "es": "El [semáforo] de esta esquina tarda muchísimo.",
+            "ca": "El [semàfor] d'aquesta cantonada triga molt.",
+            "it": "Il [semaforo] di questo angolo ci mette una vita."
+          }
+        }
       ]
     }
   ]

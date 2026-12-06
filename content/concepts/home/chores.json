@@ -1,0 +1,1021 @@
+{
+  "schema_version": 1,
+  "theme": "home",
+  "concepts": [
+    {
+      "id": "home.clean",
+      "subtheme": "chores",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧽",
+      "gloss_en": "to clean",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Don't say 'limpiar' in Catalan: use 'netejar'. In Italy 'pulire' is the everyday word.",
+      "forms": {
+        "en": {
+          "lemma": "to clean"
+        },
+        "fr": {
+          "lemma": "nettoyer"
+        },
+        "ar": {
+          "lemma": "نظّف",
+          "vocalized": "نَظَّفَ"
+        },
+        "es": {
+          "lemma": "limpiar",
+          "ipa": "limˈpjaɾ"
+        },
+        "ca": {
+          "lemma": "netejar",
+          "ipa": "nəˈtəʒa"
+        },
+        "it": {
+          "lemma": "pulire",
+          "ipa": "puˈliːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "limpiar vs netejar. Don't say 'limpiar' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Who cleans the bathroom this week?",
+            "fr": "Qui nettoie la salle de bain cette semaine ?",
+            "ar": "من ينظف الحمام هذا الأسبوع؟",
+            "es": "¿Quién [limpia] el baño esta semana?",
+            "ca": "Qui [neteja] el bany aquesta setmana?",
+            "it": "Chi [pulisce] il bagno questa settimana?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll clean the kitchen if you do the floor.",
+            "fr": "Je nettoie la cuisine si tu fais le sol.",
+            "ar": "سأنظف المطبخ إذا نظفت الأرض.",
+            "es": "Yo [limpio] la cocina si tú barres el suelo.",
+            "ca": "Jo [neteja] la cuina si tu fas el terra.",
+            "it": "Io [pulisco] la cucina se tu lavi il pavimento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.tidy",
+      "subtheme": "chores",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🗄️",
+      "gloss_en": "to tidy up",
+      "packs": [],
+      "note": "'Ordenar' means to put in order, so it is for tidying up. French uses 'ranger' for putting things away.",
+      "forms": {
+        "en": {
+          "lemma": "to tidy up"
+        },
+        "fr": {
+          "lemma": "ranger"
+        },
+        "ar": {
+          "lemma": "رتّب",
+          "vocalized": "رَتَّبَ"
+        },
+        "es": {
+          "lemma": "ordenar",
+          "ipa": "oɾðeˈnaɾ"
+        },
+        "ca": {
+          "lemma": "ordenar",
+          "ipa": "uɾdəˈna"
+        },
+        "it": {
+          "lemma": "riordinare",
+          "ipa": "riordiˈnaːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'ranger' means to put things away, not 'ordonner' (which means to order or command)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "ordenar ~ riordinare: same root (ordinare)"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Please tidy up your room before the guests come.",
+            "fr": "Range ta chambre avant l'arrivée des invités, s'il te plaît.",
+            "ar": "رتب غرفتك قبل وصول الضيوف، من فضلك.",
+            "es": "[Ordena] tu cuarto antes de que lleguen los invitados.",
+            "ca": "[Ordena] la teva habitació abans que arribin els convidats.",
+            "it": "[Riordina] la tua stanza prima che arrivino gli ospiti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I tidied the living room this morning.",
+            "fr": "J'ai rangé le salon ce matin.",
+            "ar": "رتبت غرفة الجلوس هذا الصباح.",
+            "es": "Esta mañana he [ordenado] el salón.",
+            "ca": "Aquest matí he [ordenat] la sala d'estar.",
+            "it": "Stamattina ho [riordinato] il soggiorno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.wash_dishes",
+      "subtheme": "chores",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍽️",
+      "gloss_en": "to wash the dishes",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spain: 'fregar los platos'. Barcelona: 'rentar els plats'. Italy: 'lavare i piatti'. Dishwasher loading is an everyday flatmate argument, so agree a method.",
+      "forms": {
+        "en": {
+          "lemma": "to wash the dishes"
+        },
+        "fr": {
+          "lemma": "faire la vaisselle"
+        },
+        "ar": {
+          "lemma": "غسل الصحون",
+          "vocalized": "غَسَلَ الصُّحُون"
+        },
+        "es": {
+          "lemma": "fregar los platos",
+          "ipa": "fɾeˈɣaɾ los ˈplatos"
+        },
+        "ca": {
+          "lemma": "rentar els plats",
+          "ipa": "rənˈta əls ˈplats"
+        },
+        "it": {
+          "lemma": "lavare i piatti",
+          "ipa": "laˈvaːre i ˈpjatti"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "fregar vs rentar. Use 'rentar' in Barcelona."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Whose turn is it to wash the dishes?",
+            "fr": "C'est à qui de faire la vaisselle ?",
+            "ar": "من دوره ليغسل الصحون؟",
+            "es": "¿A quién le toca [fregar los platos]?",
+            "ca": "A qui li toca [rentar els plats]?",
+            "it": "A chi tocca [lavare i piatti]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll wash the dishes tonight.",
+            "fr": "Je ferai la vaisselle ce soir.",
+            "ar": "سأغسل الصحون الليلة.",
+            "es": "Esta noche [friego los platos] yo.",
+            "ca": "Aquesta nit [rento els plats] jo.",
+            "it": "Stasera [lavo i piatti] io."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.vacuum_cleaner",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧹",
+      "gloss_en": "vacuum cleaner",
+      "packs": [],
+      "note": "Spanish and Catalan 'aspiradora' are the same word. Italians say 'aspirapolvere' (literally dust-sucker).",
+      "forms": {
+        "en": {
+          "lemma": "vacuum cleaner"
+        },
+        "fr": {
+          "lemma": "aspirateur",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مكنسة كهربائية",
+          "vocalized": "مِكْنَسَة كَهْرَبَائِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "aspiradora",
+          "gender": "f",
+          "article": "la",
+          "plural": "aspiradoras",
+          "ipa": "aspiɾaˈðoɾa"
+        },
+        "ca": {
+          "lemma": "aspiradora",
+          "gender": "f",
+          "article": "l'",
+          "plural": "aspiradores",
+          "ipa": "aspiɾəˈðoɾə"
+        },
+        "it": {
+          "lemma": "aspirapolvere",
+          "gender": "m",
+          "article": "l'",
+          "plural": "aspirapolvere",
+          "ipa": "aspiraˈpolvere"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "aspiradora in both"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "aspiradora ~ aspirateur"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The vacuum cleaner is in the cupboard by the door.",
+            "fr": "L'aspirateur est dans le placard près de la porte.",
+            "ar": "المكنسة الكهربائية في الخزانة بجانب الباب.",
+            "es": "La [aspiradora] está en el armario de la entrada.",
+            "ca": "L'[aspiradora] és a l'armari de l'entrada.",
+            "it": "L'[aspirapolvere] è nell'armadio vicino alla porta."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I borrow the vacuum cleaner?",
+            "fr": "Je peux emprunter l'aspirateur ?",
+            "ar": "هل أستطيع استعارة المكنسة الكهربائية؟",
+            "es": "¿Me dejas la [aspiradora]?",
+            "ca": "Em deixes l'[aspiradora]?",
+            "it": "Mi presti l'[aspirapolvere]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.broom",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧹",
+      "gloss_en": "broom",
+      "packs": [],
+      "note": "Gender flip: Spanish 'la escoba' is feminine, French 'le balai' is masculine. Catalan 'escombra' is feminine too.",
+      "forms": {
+        "en": {
+          "lemma": "broom"
+        },
+        "fr": {
+          "lemma": "balai",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مكنسة",
+          "vocalized": "مِكْنَسَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "escoba",
+          "gender": "f",
+          "article": "la",
+          "plural": "escobas",
+          "ipa": "esˈkoβa"
+        },
+        "ca": {
+          "lemma": "escombra",
+          "gender": "f",
+          "article": "l'",
+          "plural": "escombres",
+          "ipa": "esˈkombɾə"
+        },
+        "it": {
+          "lemma": "scopa",
+          "gender": "f",
+          "article": "la",
+          "plural": "scope",
+          "ipa": "ˈskɔːpa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Gender flip: 'la escoba' vs 'le balai'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The broom is behind the kitchen door.",
+            "fr": "Le balai est derrière la porte de la cuisine.",
+            "ar": "المكنسة خلف باب المطبخ.",
+            "es": "La [escoba] está detrás de la puerta de la cocina.",
+            "ca": "L'[escombra] és darrere de la porta de la cuina.",
+            "it": "La [scopa] è dietro la porta della cucina."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Grab the broom, there's glass on the floor.",
+            "fr": "Prends le balai, il y a du verre par terre.",
+            "ar": "خذ المكنسة، هناك زجاج على الأرض.",
+            "es": "Coge la [escoba], hay cristales en el suelo.",
+            "ca": "Agafa l'[escombra], hi ha vidres a terra.",
+            "it": "Prendi la [scopa], c'è vetro per terra."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.rubbish",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🗑️",
+      "gloss_en": "rubbish / garbage",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Barcelona 'escombraries' is the everyday word. Bins go out on set nights; ask which day. Don't use 'brossa' for rubbish, it means dust, bits or rubbish in a loose sense.",
+      "forms": {
+        "en": {
+          "lemma": "rubbish"
+        },
+        "fr": {
+          "lemma": "ordures",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "قمامة",
+          "vocalized": "قُمَامَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "basura",
+          "gender": "f",
+          "article": "la",
+          "plural": "basuras",
+          "ipa": "baˈsuɾa"
+        },
+        "ca": {
+          "lemma": "escombraries",
+          "gender": "f",
+          "article": "les",
+          "plural": "escombraries",
+          "ipa": "əskumˈbɾiəs"
+        },
+        "it": {
+          "lemma": "spazzatura",
+          "gender": "f",
+          "article": "la",
+          "plural": "spazzature",
+          "ipa": "spattsaˈtuːra"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "basura vs escombraries: Catalan has its own word. Use 'escombraries' in Barcelona."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Take the rubbish out on Tuesday night.",
+            "fr": "Sors les ordures mardi soir.",
+            "ar": "أخرج القمامة مساء الثلاثاء.",
+            "es": "Saca la [basura] el martes por la noche.",
+            "ca": "Treu les [escombraries] el dimarts a la nit.",
+            "it": "Porta fuori la [spazzatura] martedì sera."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The rubbish is overflowing again.",
+            "fr": "Les ordures débordent encore.",
+            "ar": "القمامة تفيض مرة أخرى.",
+            "es": "La [basura] está rebosando otra vez.",
+            "ca": "Les [escombraries] tornen a desbordar-se.",
+            "it": "La [spazzatura] trabocca di nuovo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.recycling",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "♻️",
+      "gloss_en": "recycling",
+      "packs": [],
+      "note": "Bins are colour coded and rules vary by city. Check the local guide before you throw anything away; in doubt, ask your flatmates.",
+      "forms": {
+        "en": {
+          "lemma": "recycling"
+        },
+        "fr": {
+          "lemma": "recyclage",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "إعادة التدوير",
+          "vocalized": "إِعَادَة التَّدْوِير",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "reciclaje",
+          "gender": "m",
+          "article": "el",
+          "plural": "reciclajes",
+          "ipa": "reθiˈklaxe"
+        },
+        "ca": {
+          "lemma": "reciclatge",
+          "gender": "m",
+          "article": "el",
+          "plural": "reciclatges",
+          "ipa": "rəsiˈklɐdʒə"
+        },
+        "it": {
+          "lemma": "riciclaggio",
+          "gender": "m",
+          "article": "il",
+          "plural": "riciclaggi",
+          "ipa": "ritʃiˈkladdʒo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "reciclaje ~ recyclage"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where is the recycling bin in this building?",
+            "fr": "Où est le bac de recyclage dans cet immeuble ?",
+            "ar": "أين حاوية إعادة التدوير في هذا المبنى؟",
+            "es": "¿Dónde está el contenedor de [reciclaje] en este edificio?",
+            "ca": "On és el contenidor de [reciclatge] en aquest edifici?",
+            "it": "Dov'è il cassonetto del [riciclaggio] in questo palazzo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't put glass in the normal bin.",
+            "fr": "Ne mets pas le verre dans la poubelle normale.",
+            "ar": "لا تضع الزجاج في الحاوية العادية.",
+            "es": "No eches el vidrio en el contenedor normal, que es de [reciclaje].",
+            "ca": "No tiris el vidre al contenidor normal, és de [reciclatge].",
+            "it": "Non buttare il vetro nel bidone normale, è da [riciclaggio]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.rota",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📅",
+      "gloss_en": "rota (chore schedule)",
+      "packs": [],
+      "note": "A written weekly cleaning rota avoids most flatmate disputes. Make it fair, with each person's tasks listed.",
+      "forms": {
+        "en": {
+          "lemma": "rota"
+        },
+        "fr": {
+          "lemma": "planning",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دور",
+          "vocalized": "دَوْر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "turno",
+          "gender": "m",
+          "article": "el",
+          "plural": "turnos",
+          "ipa": "ˈtuɾno"
+        },
+        "ca": {
+          "lemma": "torn",
+          "gender": "m",
+          "article": "el",
+          "plural": "torns",
+          "ipa": "ˈtɔɾn"
+        },
+        "it": {
+          "lemma": "turno",
+          "gender": "m",
+          "article": "il",
+          "plural": "turni",
+          "ipa": "ˈturno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "turno in both, same word and meaning"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "turno vs torn. Catalan has its own word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Who is on the cleaning rota this week?",
+            "fr": "Qui est de corvée de ménage cette semaine ?",
+            "ar": "من عليه دور التنظيف هذا الأسبوع؟",
+            "es": "¿Quién le toca el [turno] de limpieza esta semana?",
+            "ca": "Qui té el [torn] de neteja aquesta setmana?",
+            "it": "Chi è di [turno] per le pulizie questa settimana?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's your turn to do the bins.",
+            "fr": "C'est ton tour de sortir les poubelles.",
+            "ar": "دورك في إخراج القمامة.",
+            "es": "Te toca a ti el [turno] de sacar la basura.",
+            "ca": "Et toca a tu el [torn] de treure les escombraries.",
+            "it": "Tocca a te il [turno] di portare fuori la spazzatura."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.dust",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌫️",
+      "gloss_en": "dust",
+      "packs": [],
+      "note": "Dust builds up fast in a shared flat. A quick cloth on surfaces each week is enough.",
+      "forms": {
+        "en": {
+          "lemma": "dust"
+        },
+        "fr": {
+          "lemma": "poussière",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "غبار",
+          "vocalized": "غُبَار",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "polvo",
+          "gender": "m",
+          "article": "el",
+          "plural": "polvos",
+          "ipa": "ˈpolβo"
+        },
+        "ca": {
+          "lemma": "pols",
+          "gender": "m",
+          "article": "el",
+          "plural": "pols",
+          "ipa": "pols"
+        },
+        "it": {
+          "lemma": "polvere",
+          "gender": "f",
+          "article": "la",
+          "plural": "polveri",
+          "ipa": "ˈpolvere"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "polvo ~ polvere, both from Latin pulvis"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There is dust on the shelves.",
+            "fr": "Il y a de la poussière sur les étagères.",
+            "ar": "يوجد غبار على الرفوف.",
+            "es": "Hay [polvo] en las estanterías.",
+            "ca": "Hi ha [pols] a les prestatgeries.",
+            "it": "C'è [polvere] sugli scaffali."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Wipe off the dust before you dust the table.",
+            "fr": "Enlève la poussière avant de passer sur la table.",
+            "ar": "امسح الغبار قبل أن تنظف الطاولة.",
+            "es": "Quita el [polvo] antes de limpiar la mesa.",
+            "ca": "Treu el [pols] abans de netejar la taula.",
+            "it": "Togli la [polvere] prima di pulire il tavolo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.laundry",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "👕",
+      "gloss_en": "laundry (washing and clothes to wash)",
+      "packs": [],
+      "note": "Spanish 'hacer la colada', Catalan 'fer la bugada', Italian 'fare il bucato'. Don't translate 'colada' into Catalan: 'bugada' is the word.",
+      "forms": {
+        "en": {
+          "lemma": "laundry"
+        },
+        "fr": {
+          "lemma": "lessive",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "غسيل",
+          "vocalized": "غَسِيل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "colada",
+          "gender": "f",
+          "article": "la",
+          "plural": "coladas",
+          "ipa": "koˈlaða"
+        },
+        "ca": {
+          "lemma": "bugada",
+          "gender": "f",
+          "article": "la",
+          "plural": "bugades",
+          "ipa": "buˈɣadə"
+        },
+        "it": {
+          "lemma": "bucato",
+          "gender": "m",
+          "article": "il",
+          "plural": "bucati",
+          "ipa": "buˈkaːto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "colada vs bugada. Use 'bugada' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm doing the laundry on Saturday.",
+            "fr": "Je fais la lessive samedi.",
+            "ar": "سأغسل الملابس يوم السبت.",
+            "es": "Hago la [colada] el sábado.",
+            "ca": "Faig la [bugada] el dissabte.",
+            "it": "Faccio il [bucato] sabato."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The laundry is still in the machine.",
+            "fr": "Le linge est encore dans la machine.",
+            "ar": "الغسيل ما زال في الغسالة.",
+            "es": "La [colada] sigue en la lavadora.",
+            "ca": "La [bugada] encara és a la rentadora.",
+            "it": "Il [bucato] è ancora nella lavatrice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.iron",
+      "subtheme": "chores",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "👔",
+      "gloss_en": "to iron",
+      "packs": [],
+      "note": "Spanish 'planchar' and Catalan 'planxar' are cognates. Italian 'stirare' and French 'repasser' are different words.",
+      "forms": {
+        "en": {
+          "lemma": "to iron"
+        },
+        "fr": {
+          "lemma": "repasser"
+        },
+        "ar": {
+          "lemma": "كوى",
+          "vocalized": "كَوَى"
+        },
+        "es": {
+          "lemma": "planchar",
+          "ipa": "planˈtʃaɾ"
+        },
+        "ca": {
+          "lemma": "planxar",
+          "ipa": "pləŋˈʃa"
+        },
+        "it": {
+          "lemma": "stirare",
+          "ipa": "stiˈraːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "planchar ~ planxar"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "planchar vs stirare. Different verbs."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to iron my shirt for the interview.",
+            "fr": "Je dois repasser ma chemise pour l'entretien.",
+            "ar": "أحتاج إلى كي قميصي للمقابلة.",
+            "es": "Tengo que [planchar] la camisa para la entrevista.",
+            "ca": "He de [planxar] la camisa per a l'entrevista.",
+            "it": "Devo [stirare] la camicia per il colloquio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't iron that now, it's late.",
+            "fr": "Ne repasse pas ça maintenant, il est tard.",
+            "ar": "لا تكوه الآن، الوقت متأخر.",
+            "es": "No [planches] eso ahora, es tarde.",
+            "ca": "No [planxis] això ara, és tard.",
+            "it": "Non [stirare] quello adesso, è tardi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.dishwasher",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🍽️",
+      "gloss_en": "dishwasher",
+      "packs": [],
+      "note": "Gender flip: Spanish 'el lavavajillas' is masculine, Italian 'la lavastoviglie' feminine. Ask whether the flat has one before you agree to a rota for washing up.",
+      "forms": {
+        "en": {
+          "lemma": "dishwasher"
+        },
+        "fr": {
+          "lemma": "lave-vaisselle",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "غسالة أطباق",
+          "vocalized": "غَسَّالَة أَطْبَاق",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "lavavajillas",
+          "gender": "m",
+          "article": "el",
+          "plural": "lavavajillas",
+          "ipa": "laβaβaˈxiʎas"
+        },
+        "ca": {
+          "lemma": "rentavaixelles",
+          "gender": "m",
+          "article": "el",
+          "plural": "rentavaixelles",
+          "ipa": "rəntəβəʃˈeʎəs"
+        },
+        "it": {
+          "lemma": "lavastoviglie",
+          "gender": "f",
+          "article": "la",
+          "plural": "lavastoviglie",
+          "ipa": "lavastoˈviʎʎe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Gender flip: 'el lavavajillas' vs 'la lavastoviglie'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The dishwasher is full, please put the plates in it.",
+            "fr": "Le lave-vaisselle est plein, mets les assiettes dedans.",
+            "ar": "غسالة الأطباق ممتلئة، ضع الصحون فيها من فضلك.",
+            "es": "El [lavavajillas] está lleno, pon los platos, por favor.",
+            "ca": "El [rentavaixelles] està ple, posa els plats, si us plau.",
+            "it": "La [lavastoviglie] è piena, metti i piatti dentro, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Does the dishwasher actually work?",
+            "fr": "Le lave-vaisselle marche vraiment ?",
+            "ar": "هل تعمل غسالة الأطباق فعلا؟",
+            "es": "¿El [lavavajillas] funciona de verdad?",
+            "ca": "El [rentavaixelles] funciona de veritat?",
+            "it": "La [lavastoviglie] funziona davvero?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.oven",
+      "subtheme": "chores",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "♨️",
+      "gloss_en": "oven",
+      "packs": [],
+      "note": "Check the oven before you move in, and ask who cleans it. It is the most-hated chore in shared kitchens.",
+      "forms": {
+        "en": {
+          "lemma": "oven"
+        },
+        "fr": {
+          "lemma": "four",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "فرن",
+          "vocalized": "فُرْن",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "horno",
+          "gender": "m",
+          "article": "el",
+          "plural": "hornos",
+          "ipa": "ˈoɾno"
+        },
+        "ca": {
+          "lemma": "forn",
+          "gender": "m",
+          "article": "el",
+          "plural": "forns",
+          "ipa": "fɔɾn"
+        },
+        "it": {
+          "lemma": "forno",
+          "gender": "m",
+          "article": "il",
+          "plural": "forni",
+          "ipa": "ˈfɔrno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "horno ~ forno, both from Latin furnus"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "horno ~ four, both from Latin furnus"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Turn the oven off after you use it.",
+            "fr": "Éteins le four après l'avoir utilisé.",
+            "ar": "أطفئ الفرن بعد استعماله.",
+            "es": "Apaga el [horno] después de usarlo.",
+            "ca": "Apaga el [forn] després d'usar-lo.",
+            "it": "Spegni il [forno] dopo averlo usato."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Who left the oven on again?",
+            "fr": "Qui a encore laissé le four allumé ?",
+            "ar": "من ترك الفرن مشتعلا مرة أخرى؟",
+            "es": "¿Quién ha dejado el [horno] encendido otra vez?",
+            "ca": "Qui ha deixat el [forn] encès un altre cop?",
+            "it": "Chi ha lasciato il [forno] acceso di nuovo?"
+          }
+        }
+      ]
+    }
+  ]
+}

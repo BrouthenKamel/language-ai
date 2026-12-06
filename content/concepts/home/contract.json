@@ -1,189 +1,999 @@
-{"schema_version":1,"theme":"home","concepts":[
-{"id":"home.contract","subtheme":"contract","pos":"noun","cefr":"A2","freq":5,"emoji":"📜","gloss_en":"(rental) contract","packs":["flat_hunt","first_72h"],
-"note":"Read the whole contract before you sign it. Ask for a copy in a language you understand, and check the duration, the deposit, who pays which bills, and how notice works.",
-"forms":{
-"en":{"lemma":"contract"},
-"fr":{"lemma":"contrat","gender":"m","article":"le"},
-"ar":{"lemma":"عقد","vocalized":"عَقْد","gender":"m"},
-"es":{"lemma":"contrato","gender":"m","article":"el","plural":"contratos","ipa":"kontɾaˈto","alt":["contrato de alquiler"]},
-"ca":{"lemma":"contracte","gender":"m","article":"el","plural":"contractes","ipa":"kənˈtɾaktə"},
-"it":{"lemma":"contratto","gender":"m","article":"il","plural":"contratti","ipa":"konˈtratto"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"contrato ~ contracte"},
-{"a":"it","b":"fr","type":"cognate","note":"contratto ~ contrat"}],
-"examples":[
-{"register":"formal","text":{"en":"Can I read the contract before I sign it?","fr":"Puis-je lire le contrat avant de le signer ?","ar":"هل يمكنني قراءة العقد قبل أن أوقعه؟","es":"¿Puedo leer el [contrato] antes de firmarlo?","ca":"Puc llegir el [contracte] abans de signar-lo?","it":"Posso leggere il [contratto] prima di firmarlo?"}},
-{"register":"neutral","text":{"en":"The contract lasts one year and renews automatically.","fr":"Le contrat dure un an et se renouvelle automatiquement.","ar":"العقد مدته سنة ويتجدد تلقائياً.","es":"El [contrato] dura un año y se renueva solo.","ca":"El [contracte] dura un any i es renova sol.","it":"Il [contratto] dura un anno e si rinnova automaticamente."}}]},
-
-{"id":"home.deposit","subtheme":"contract","pos":"noun","cefr":"A2","freq":5,"emoji":"🔐","gloss_en":"deposit (paid to the landlord at signing)","packs":["flat_hunt","first_72h"],
-"note":"In Spain 'fianza' is the deposit legally held for the lease, usually one month's rent. In Catalonia it is 'fiança'. Get a receipt. Don't confuse it with the 'señal' or 'caparra' paid to reserve a flat.",
-"forms":{
-"en":{"lemma":"deposit"},
-"fr":{"lemma":"dépôt de garantie","gender":"m","article":"le"},
-"ar":{"lemma":"وديعة","vocalized":"وَدِيعَة","gender":"f"},
-"es":{"lemma":"fianza","gender":"f","article":"la","plural":"fianzas","ipa":"ˈfjanθa"},
-"ca":{"lemma":"fiança","gender":"f","article":"la","plural":"fiances","ipa":"fiˈansə"},
-"it":{"lemma":"cauzione","gender":"f","article":"la","plural":"cauzioni","ipa":"kawˈtsjoːne"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"fianza ~ fiança"},
-{"a":"es","b":"it","type":"divergent","note":"Italy: 'cauzione' is the rental deposit. Don't say 'fianza' in Italy."}],
-"examples":[
-{"register":"formal","text":{"en":"The deposit is one month's rent.","fr":"Le dépôt de garantie correspond à un mois de loyer.","ar":"الوديعة تساوي إيجار شهر واحد.","es":"La [fianza] es de un mes de alquiler.","ca":"La [fiança] és d'un mes de lloguer.","it":"La [cauzione] è di un mese di affitto."}},
-{"register":"informal","text":{"en":"When do I get the deposit back?","fr":"Quand est-ce que je récupère le dépôt ?","ar":"متى أسترد الوديعة؟","es":"¿Cuándo me devuelven la [fianza]?","ca":"Quan em tornen la [fiança]?","it":"Quando mi restituiscono la [cauzione]?"}}]},
-
-{"id":"home.reservation_deposit","subtheme":"contract","pos":"noun","cefr":"A2","freq":4,"emoji":"🧾","gloss_en":"reservation deposit (to hold a flat)","packs":["flat_hunt"],
-"note":"Paid to hold a flat before signing. Ask if it is refundable and what happens if you change your mind. Spain: 'señal'. Italy: 'caparra' also used. Not the same as the 'fianza'.",
-"forms":{
-"en":{"lemma":"reservation deposit"},
-"fr":{"lemma":"arrhes","gender":"f","article":"les"},
-"ar":{"lemma":"عربون","vocalized":"عُرْبُون","gender":"m"},
-"es":{"lemma":"señal","gender":"f","article":"la","plural":"señales","ipa":"seˈɲal","alt":["caparra"]},
-"ca":{"lemma":"caparra","gender":"f","article":"la","plural":"caparres","ipa":"kəˈpaɾə","alt":["paga i senyal"]},
-"it":{"lemma":"caparra","gender":"f","article":"la","plural":"caparre","ipa":"kaˈparra"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"caparra is the same word in Spanish, Catalan and Italian"},
-{"a":"es","b":"ca","type":"divergent","note":"Spanish 'señal' is common for a reservation. In Catalan use 'caparra' or 'paga i senyal'."}],
-"examples":[
-{"register":"formal","text":{"en":"Do I have to pay a reservation deposit to hold the flat?","fr":"Faut-il verser des arrhes pour réserver l'appartement ?","ar":"هل علي دفع عربون لحجز الشقة؟","es":"¿Tengo que dejar una [señal] para reservar el piso?","ca":"He de deixar una [caparra] per reservar el pis?","it":"Devo lasciare una [caparra] per prenotare l'appartamento?"}},
-{"register":"neutral","text":{"en":"The reservation deposit is refundable if you cancel today.","fr":"Les arrhes sont remboursables si vous annulez aujourd'hui.","ar":"العربون مسترد إذا ألغيت اليوم.","es":"La [señal] se devuelve si cancelas hoy.","ca":"La [caparra] es torna si cancel·les avui.","it":"La [caparra] è rimborsabile se annulli oggi."}}]},
-
-{"id":"home.signing","subtheme":"contract","pos":"verb","cefr":"A2","freq":4,"emoji":"🖊️","gloss_en":"to sign","packs":["flat_hunt"],
-"note":"Never sign what you don't understand. Ask for time to read it or for a translation.",
-"forms":{
-"en":{"lemma":"to sign"},
-"fr":{"lemma":"signer"},
-"ar":{"lemma":"وقّع","vocalized":"وَقَّعَ"},
-"es":{"lemma":"firmar","ipa":"fiɾˈmaɾ"},
-"ca":{"lemma":"signar","ipa":"siɣˈnaɾ"},
-"it":{"lemma":"firmare","ipa":"firˈmaːre"}},
-"links":[
-{"a":"es","b":"fr","type":"partial_cognate","note":"firmar ~ signer. Same idea, different Latin root (firmare vs signare)."},
-{"a":"es","b":"ca","type":"divergent","note":"Catalan uses 'signar' where Spanish uses 'firmar'."}],
-"examples":[
-{"register":"formal","text":{"en":"Before you sign, please check the bills section.","fr":"Avant de signer, vérifiez la partie sur les charges, s'il vous plaît.","ar":"قبل أن توقع، رجاء تحقق من قسم الفواتير.","es":"Antes de [firmar], revise por favor la parte de los gastos.","ca":"Abans de [signar], revisi la part de les despeses, si us plau.","it":"Prima di [firmare], controlli per favore la parte sulle spese."}},
-{"register":"informal","text":{"en":"We signed the contract yesterday.","fr":"On a signé le contrat hier.","ar":"وقعنا العقد أمس.","es":"Ayer [firmamos] el contrato.","ca":"Ahir [vam signar] el contracte.","it":"Ieri abbiamo [firmato] il contratto."}}]},
-
-{"id":"home.duration","subtheme":"contract","pos":"noun","cefr":"A2","freq":4,"emoji":"⏳","gloss_en":"duration (length of a lease)","packs":["flat_hunt"],
-"note":"Typical leases run for one year, sometimes with an extension. Check whether it renews automatically and what the minimum stay is.",
-"forms":{
-"en":{"lemma":"duration"},
-"fr":{"lemma":"durée","gender":"f","article":"la"},
-"ar":{"lemma":"مدة","vocalized":"مُدَّة","gender":"f"},
-"es":{"lemma":"duración","gender":"f","article":"la","plural":"duraciones","ipa":"duɾaˈθjon"},
-"ca":{"lemma":"durada","gender":"f","article":"la","plural":"durades","ipa":"duˈɾaðə"},
-"it":{"lemma":"durata","gender":"f","article":"la","plural":"durate","ipa":"duˈraːta"}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"duración ~ durée, both from Latin durare"},
-{"a":"ca","b":"it","type":"cognate","note":"durada ~ durata"}],
-"examples":[
-{"register":"neutral","text":{"en":"What is the duration of the contract?","fr":"Quelle est la durée du contrat ?","ar":"ما مدة العقد؟","es":"¿Cuál es la [duración] del contrato?","ca":"Quina és la [durada] del contracte?","it":"Qual è la [durata] del contratto?"}},
-{"register":"informal","text":{"en":"A one-year lease is the most common.","fr":"Un bail d'un an est le plus courant.","ar":"عقد لمدة سنة هو الأكثر شيوعا.","es":"Lo más común es una [duración] de un año.","ca":"Lo més habitual és una [durada] d'un any.","it":"La [durata] più comune è di un anno."}}]},
-
-{"id":"home.guarantor","subtheme":"contract","pos":"noun","cefr":"B1","freq":3,"emoji":"🤝","gloss_en":"guarantor","packs":["flat_hunt"],
-"note":"Landlords sometimes ask for a guarantor, especially from non-residents. Ask early if that's required, so you have time to organise it.",
-"forms":{
-"en":{"lemma":"guarantor"},
-"fr":{"lemma":"garant","gender":"m","article":"le"},
-"ar":{"lemma":"كفيل","vocalized":"كَفِيل","gender":"m"},
-"es":{"lemma":"avalista","gender":"mf","article":"el","plural":"avalistas","ipa":"abaˈlista","alt":["aval"]},
-"ca":{"lemma":"avalador","gender":"m","article":"el","plural":"avaladors","ipa":"əβəlɐˈðo"},
-"it":{"lemma":"garante","gender":"mf","article":"il","plural":"garanti","ipa":"ɡaˈrante"}},
-"links":[
-{"a":"es","b":"it","type":"partial_cognate","note":"avalista vs garante: both mean guarantor, different roots"}],
-"examples":[
-{"register":"formal","text":{"en":"Do I need a guarantor for this flat?","fr":"Ai-je besoin d'un garant pour cet appartement ?","ar":"هل أحتاج إلى كفيل لهذه الشقة؟","es":"¿Necesito un [avalista] para este piso?","ca":"Necessito un [avalador] per aquest pis?","it":"Ho bisogno di un [garante] per questo appartamento?"}},
-{"register":"neutral","text":{"en":"My parents will be the guarantor.","fr":"Mes parents seront les garants.","ar":"سيكون والداي كفيلين.","es":"Mis padres serán los [avalistas].","ca":"Els meus pares seran els [avaladors].","it":"I miei genitori saranno i [garanti]."}}]},
-
-{"id":"home.inventory","subtheme":"contract","pos":"noun","cefr":"B1","freq":4,"emoji":"📋","gloss_en":"inventory / check-in report (condition of the flat)","packs":["flat_hunt"],
-"note":"Take dated photos of every room on move-in and sign the condition report (in France 'état des lieux'). At move-out this protects your deposit.",
-"forms":{
-"en":{"lemma":"inventory"},
-"fr":{"lemma":"état des lieux","gender":"m","article":"l'"},
-"ar":{"lemma":"جرد","vocalized":"جَرْد","gender":"m"},
-"es":{"lemma":"inventario","gender":"m","article":"el","plural":"inventarios","ipa":"imbenˈtaɾjo","alt":["estado de conservación"]},
-"ca":{"lemma":"inventari","gender":"m","article":"l'","plural":"inventaris","ipa":"inbənˈtaɾi"},
-"it":{"lemma":"inventario","gender":"m","article":"l'","plural":"inventari","ipa":"inventaˈrjo"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"inventario in both"},
-{"a":"es","b":"fr","type":"divergent","note":"French uses 'état des lieux' for the condition report."}],
-"examples":[
-{"register":"formal","text":{"en":"Please write every scratch in the inventory.","fr":"Notez toutes les rayures dans l'état des lieux, s'il vous plaît.","ar":"رجاء اكتب كل خدش في الجرد.","es":"Por favor, anote cada arañazo en el [inventario].","ca":"Si us plau, apunteu cada ratllada a l'[inventari].","it":"Per favore, segni ogni graffio nell'[inventario]."}},
-{"register":"informal","text":{"en":"Take photos now, it's for the deposit later.","fr":"Prends des photos maintenant, c'est pour le dépôt après.","ar":"التقط صوراً الآن، فهي لاسترداد الوديعة لاحقاً.","es":"Haz fotos ahora, es para la [fianza] después.","ca":"Fes fotos ara, és per a la [fiança] després.","it":"Fai delle foto ora, servono per la [cauzione] dopo."}}]},
-
-{"id":"home.bills_included","subtheme":"contract","pos":"phrase","cefr":"A2","freq":5,"emoji":"✅","gloss_en":"bills included","packs":["flat_hunt","first_72h"],
-"note":"Ask exactly which bills are included: water, electricity, gas, internet, community fees. 'Gastos no incluidos' means you pay extra on top of the rent.",
-"forms":{
-"en":{"lemma":"bills included"},
-"fr":{"lemma":"charges comprises","gender":"f","article":"les"},
-"ar":{"lemma":"المصاريف مشمولة","vocalized":"المَصَارِيف مَشْمُولَة"},
-"es":{"lemma":"gastos incluidos","ipa":"ˈɡastos inkluˈiðos","alt":["gastos incluidos en el alquiler"]},
-"ca":{"lemma":"despeses incloses","ipa":"dəsˈpezəs iŋˈkluzəs"},
-"it":{"lemma":"spese incluse","ipa":"ˈspeze inˈkluːse"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"incluidos ~ incluse, both from Latin includere"}],
-"examples":[
-{"register":"formal","text":{"en":"Are the bills included in the rent?","fr":"Les charges sont-elles comprises dans le loyer ?","ar":"هل الفواتير مشمولة في الإيجار؟","es":"¿El alquiler incluye [gastos incluidos]?","ca":"El lloguer inclou [despeses incloses]?","it":"L'affitto include [spese incluse]?"}},
-{"register":"informal","text":{"en":"Great, the bills are included.","fr":"Super, les charges sont comprises.","ar":"ممتاز، الفواتير مشمولة.","es":"Genial, los [gastos incluidos].","ca":"Perfecte, [despeses incloses].","it":"Perfetto, [spese incluse]."}}]},
-
-{"id":"home.notice","subtheme":"contract","pos":"noun","cefr":"B1","freq":4,"emoji":"📆","gloss_en":"notice period (warning before leaving)","packs":["flat_hunt"],
-"note":"You usually must give written notice before moving out. Check the period in your contract: it is often one or two months. Send it in writing.",
-"forms":{
-"en":{"lemma":"notice"},
-"fr":{"lemma":"préavis","gender":"m","article":"le"},
-"ar":{"lemma":"إشعار مسبق","vocalized":"إِشْعَار مُسْبَق","gender":"m"},
-"es":{"lemma":"preaviso","gender":"m","article":"el","plural":"preavisos","ipa":"preaˈβiso"},
-"ca":{"lemma":"preavís","gender":"m","article":"el","plural":"preavisos","ipa":"pɾəəˈβis"},
-"it":{"lemma":"preavviso","gender":"m","article":"il","plural":"preavvisi","ipa":"preˈavviso"}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"preaviso ~ préavis"},
-{"a":"ca","b":"it","type":"cognate","note":"preavís ~ preavviso"}],
-"examples":[
-{"register":"formal","text":{"en":"I must give two months' notice in writing.","fr":"Je dois donner un préavis de deux mois par écrit.","ar":"يجب أن أعطي إشعاراً مسبقاً مدته شهران كتابةً.","es":"Tengo que dar dos meses de [preaviso] por escrito.","ca":"He de donar dos mesos de [preavís] per escrit.","it":"Devo dare due mesi di [preavviso] per iscritto."}},
-{"register":"neutral","text":{"en":"Is there a notice period if I leave early?","fr":"Y a-t-il un préavis si je pars tôt ?","ar":"هل هناك مهلة إشعار إذا غادرت مبكرا؟","es":"¿Hay [preaviso] si me voy antes?","ca":"Hi ha [preavís] si me'n vaig abans?","it":"C'è un [preavviso] se me ne vado prima?"}}]},
-
-{"id":"home.rent_increase","subtheme":"contract","pos":"phrase","cefr":"B1","freq":3,"emoji":"📈","gloss_en":"rent increase","packs":["flat_hunt"],
-"note":"In Spain, annual rent rises are limited by law and tied to an index. Ask how and when any increase will apply and get it in writing.",
-"forms":{
-"en":{"lemma":"rent increase"},
-"fr":{"lemma":"hausse du loyer","gender":"f","article":"la"},
-"ar":{"lemma":"زيادة الإيجار","vocalized":"زِيَادَة الإِيجَار","gender":"f"},
-"es":{"lemma":"subida del alquiler","ipa":"suˈβiða ðel alkiˈleɾ"},
-"ca":{"lemma":"pujada del lloguer","ipa":"puˈʒaðə ðəl ʎuˈɣe"},
-"it":{"lemma":"aumento dell'affitto","ipa":"auˈmento delˈlaffitto"}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"Spanish 'subida' vs Catalan 'pujada'. Both are fine, but say 'pujada' in Barcelona."}],
-"examples":[
-{"register":"formal","text":{"en":"Can you explain the rent increase for next year?","fr":"Pouvez-vous expliquer la hausse du loyer pour l'an prochain ?","ar":"هل يمكنك شرح زيادة الإيجار للعام القادم؟","es":"¿Puede explicarme la [subida del alquiler] del año que viene?","ca":"Pot explicar-me la [pujada del lloguer] de l'any que ve?","it":"Può spiegarmi l'[aumento dell'affitto] per l'anno prossimo?"}},
-{"register":"informal","text":{"en":"Did they say how much the rent goes up?","fr":"Ils ont dit de combien le loyer augmente ?","ar":"هل قالوا بكم ستزيد الإيجار؟","es":"¿Te dijeron cuánto [sube] el alquiler?","ca":"T'han dit quant [puja] el lloguer?","it":"Ti hanno detto di quanto sale [l'affitto]?"}}]},
-
-{"id":"home.clause","subtheme":"contract","pos":"noun","cefr":"B1","freq":3,"emoji":"⚖️","gloss_en":"clause (a rule in the contract)","packs":["flat_hunt"],
-"note":"Look for clauses on pets, subletting, guests, painting, and early departure. If a clause is unclear, ask for it to be explained in writing.",
-"forms":{
-"en":{"lemma":"clause"},
-"fr":{"lemma":"clause","gender":"f","article":"la"},
-"ar":{"lemma":"بند","vocalized":"بَنْد","gender":"m"},
-"es":{"lemma":"cláusula","gender":"f","article":"la","plural":"cláusulas","ipa":"ˈklausula"},
-"ca":{"lemma":"clàusula","gender":"f","article":"la","plural":"clàusules","ipa":"ˈklawzulə"},
-"it":{"lemma":"clausola","gender":"f","article":"la","plural":"clausole","ipa":"ˈklaːuzola"}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"cláusula ~ clause"}],
-"examples":[
-{"register":"formal","text":{"en":"This clause forbids subletting the room.","fr":"Cette clause interdit de sous-louer la chambre.","ar":"يمنع هذا البند تأجير الغرفة من الباطن.","es":"Esta [cláusula] prohíbe subarrendar la habitación.","ca":"Aquesta [clàusula] prohibeix subarrendar l'habitació.","it":"Questa [clausola] vieta di subaffittare la stanza."}},
-{"register":"neutral","text":{"en":"Is there a clause about guests?","fr":"Y a-t-il une clause sur les invités ?","ar":"هل يوجد بند عن الضيوف؟","es":"¿Hay alguna [cláusula] sobre los invitados?","ca":"Hi ha alguna [clàusula] sobre els convidats?","it":"C'è una [clausola] sugli ospiti?"}}]},
-
-{"id":"home.pet","subtheme":"contract","pos":"noun","cefr":"A2","freq":3,"emoji":"🐾","gloss_en":"pet","packs":["flat_hunt"],
-"note":"Many landlords forbid pets or ask for a deposit for them. Ask before you bring an animal. 'Mascota' is the everyday word in Spain.",
-"forms":{
-"en":{"lemma":"pet"},
-"fr":{"lemma":"animal de compagnie","gender":"m","article":"l'"},
-"ar":{"lemma":"حيوان أليف","vocalized":"حَيَوَان أَلِيف","gender":"m"},
-"es":{"lemma":"mascota","gender":"f","article":"la","plural":"mascotas","ipa":"masˈkota"},
-"ca":{"lemma":"mascota","gender":"f","article":"la","plural":"mascotes","ipa":"məsˈkɔtə"},
-"it":{"lemma":"animale domestico","gender":"m","article":"l'","plural":"animali domestici","ipa":"aniˈmaːle doˈmɛstiko"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"mascota in both"},
-{"a":"es","b":"fr","type":"divergent","note":"French says 'animal de compagnie'. Don't translate 'mascota' literally."}],
-"examples":[
-{"register":"formal","text":{"en":"Are pets allowed in this building?","fr":"Les animaux de compagnie sont-ils autorisés dans cet immeuble ?","ar":"هل الحيوانات الأليفة مسموح بها في هذا المبنى؟","es":"¿Se permiten [mascotas] en este edificio?","ca":"Es permeten [mascotes] en aquest edifici?","it":"Sono ammessi [animali domestici] in questo palazzo?"}},
-{"register":"informal","text":{"en":"We have a cat, is that a problem?","fr":"On a un chat, c'est un problème ?","ar":"لدينا قطة، هل هذا مشكلة؟","es":"Tenemos un gato, ¿es un problema con la [mascota]?","ca":"Tenim un gat, és un problema per a la [mascota]?","it":"Abbiamo un gatto, è un problema per l'[animale domestico]?"}}]}
-]}
+{
+  "schema_version": 1,
+  "theme": "home",
+  "concepts": [
+    {
+      "id": "home.contract",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "📜",
+      "gloss_en": "(rental) contract",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Read the whole contract before you sign it. Ask for a copy in a language you understand, and check the duration, the deposit, who pays which bills, and how notice works.",
+      "forms": {
+        "en": {
+          "lemma": "contract"
+        },
+        "fr": {
+          "lemma": "contrat",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عقد",
+          "vocalized": "عَقْد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "contrato",
+          "gender": "m",
+          "article": "el",
+          "plural": "contratos",
+          "ipa": "kontɾaˈto",
+          "alt": [
+            "contrato de alquiler"
+          ]
+        },
+        "ca": {
+          "lemma": "contracte",
+          "gender": "m",
+          "article": "el",
+          "plural": "contractes",
+          "ipa": "kənˈtɾaktə"
+        },
+        "it": {
+          "lemma": "contratto",
+          "gender": "m",
+          "article": "il",
+          "plural": "contratti",
+          "ipa": "konˈtratto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "contrato ~ contracte"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "contratto ~ contrat"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can I read the contract before I sign it?",
+            "fr": "Puis-je lire le contrat avant de le signer ?",
+            "ar": "هل يمكنني قراءة العقد قبل أن أوقعه؟",
+            "es": "¿Puedo leer el [contrato] antes de firmarlo?",
+            "ca": "Puc llegir el [contracte] abans de signar-lo?",
+            "it": "Posso leggere il [contratto] prima di firmarlo?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The contract lasts one year and renews automatically.",
+            "fr": "Le contrat dure un an et se renouvelle automatiquement.",
+            "ar": "العقد مدته سنة ويتجدد تلقائياً.",
+            "es": "El [contrato] dura un año y se renueva solo.",
+            "ca": "El [contracte] dura un any i es renova sol.",
+            "it": "Il [contratto] dura un anno e si rinnova automaticamente."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.deposit",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🔐",
+      "gloss_en": "deposit (paid to the landlord at signing)",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Spain 'fianza' is the deposit legally held for the lease, usually one month's rent. In Catalonia it is 'fiança'. Get a receipt. Don't confuse it with the 'señal' or 'caparra' paid to reserve a flat.",
+      "forms": {
+        "en": {
+          "lemma": "deposit"
+        },
+        "fr": {
+          "lemma": "dépôt de garantie",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "وديعة",
+          "vocalized": "وَدِيعَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "fianza",
+          "gender": "f",
+          "article": "la",
+          "plural": "fianzas",
+          "ipa": "ˈfjanθa"
+        },
+        "ca": {
+          "lemma": "fiança",
+          "gender": "f",
+          "article": "la",
+          "plural": "fiances",
+          "ipa": "fiˈansə"
+        },
+        "it": {
+          "lemma": "cauzione",
+          "gender": "f",
+          "article": "la",
+          "plural": "cauzioni",
+          "ipa": "kawˈtsjoːne"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "fianza ~ fiança"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italy: 'cauzione' is the rental deposit. Don't say 'fianza' in Italy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "The deposit is one month's rent.",
+            "fr": "Le dépôt de garantie correspond à un mois de loyer.",
+            "ar": "الوديعة تساوي إيجار شهر واحد.",
+            "es": "La [fianza] es de un mes de alquiler.",
+            "ca": "La [fiança] és d'un mes de lloguer.",
+            "it": "La [cauzione] è di un mese di affitto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "When do I get the deposit back?",
+            "fr": "Quand est-ce que je récupère le dépôt ?",
+            "ar": "متى أسترد الوديعة؟",
+            "es": "¿Cuándo me devuelven la [fianza]?",
+            "ca": "Quan em tornen la [fiança]?",
+            "it": "Quando mi restituiscono la [cauzione]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.reservation_deposit",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🧾",
+      "gloss_en": "reservation deposit (to hold a flat)",
+      "packs": [],
+      "note": "Paid to hold a flat before signing. Ask if it is refundable and what happens if you change your mind. Spain: 'señal'. Italy: 'caparra' also used. Not the same as the 'fianza'.",
+      "forms": {
+        "en": {
+          "lemma": "reservation deposit"
+        },
+        "fr": {
+          "lemma": "arrhes",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "عربون",
+          "vocalized": "عُرْبُون",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "señal",
+          "gender": "f",
+          "article": "la",
+          "plural": "señales",
+          "ipa": "seˈɲal",
+          "alt": [
+            "caparra"
+          ]
+        },
+        "ca": {
+          "lemma": "caparra",
+          "gender": "f",
+          "article": "la",
+          "plural": "caparres",
+          "ipa": "kəˈpaɾə",
+          "alt": [
+            "paga i senyal"
+          ]
+        },
+        "it": {
+          "lemma": "caparra",
+          "gender": "f",
+          "article": "la",
+          "plural": "caparre",
+          "ipa": "kaˈparra"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "caparra is the same word in Spanish, Catalan and Italian"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'señal' is common for a reservation. In Catalan use 'caparra' or 'paga i senyal'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do I have to pay a reservation deposit to hold the flat?",
+            "fr": "Faut-il verser des arrhes pour réserver l'appartement ?",
+            "ar": "هل علي دفع عربون لحجز الشقة؟",
+            "es": "¿Tengo que dejar una [señal] para reservar el piso?",
+            "ca": "He de deixar una [caparra] per reservar el pis?",
+            "it": "Devo lasciare una [caparra] per prenotare l'appartamento?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The reservation deposit is refundable if you cancel today.",
+            "fr": "Les arrhes sont remboursables si vous annulez aujourd'hui.",
+            "ar": "العربون مسترد إذا ألغيت اليوم.",
+            "es": "La [señal] se devuelve si cancelas hoy.",
+            "ca": "La [caparra] es torna si cancel·les avui.",
+            "it": "La [caparra] è rimborsabile se annulli oggi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.signing",
+      "subtheme": "contract",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🖊️",
+      "gloss_en": "to sign",
+      "packs": [
+        "flat_hunt",
+        "italy_paperwork",
+        "spain_paperwork"
+      ],
+      "note": "Never sign what you don't understand. Ask for time to read it or for a translation.",
+      "forms": {
+        "en": {
+          "lemma": "to sign"
+        },
+        "fr": {
+          "lemma": "signer"
+        },
+        "ar": {
+          "lemma": "وقّع",
+          "vocalized": "وَقَّعَ"
+        },
+        "es": {
+          "lemma": "firmar",
+          "ipa": "fiɾˈmaɾ"
+        },
+        "ca": {
+          "lemma": "signar",
+          "ipa": "siɣˈnaɾ"
+        },
+        "it": {
+          "lemma": "firmare",
+          "ipa": "firˈmaːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "firmar ~ signer. Same idea, different Latin root (firmare vs signare)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan uses 'signar' where Spanish uses 'firmar'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Before you sign, please check the bills section.",
+            "fr": "Avant de signer, vérifiez la partie sur les charges, s'il vous plaît.",
+            "ar": "قبل أن توقع، رجاء تحقق من قسم الفواتير.",
+            "es": "Antes de [firmar], revise por favor la parte de los gastos.",
+            "ca": "Abans de [signar], revisi la part de les despeses, si us plau.",
+            "it": "Prima di [firmare], controlli per favore la parte sulle spese."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We signed the contract yesterday.",
+            "fr": "On a signé le contrat hier.",
+            "ar": "وقعنا العقد أمس.",
+            "es": "Ayer [firmamos] el contrato.",
+            "ca": "Ahir [vam signar] el contracte.",
+            "it": "Ieri abbiamo [firmato] il contratto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.duration",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "⏳",
+      "gloss_en": "duration (length of a lease)",
+      "packs": [],
+      "note": "Typical leases run for one year, sometimes with an extension. Check whether it renews automatically and what the minimum stay is.",
+      "forms": {
+        "en": {
+          "lemma": "duration"
+        },
+        "fr": {
+          "lemma": "durée",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مدة",
+          "vocalized": "مُدَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "duración",
+          "gender": "f",
+          "article": "la",
+          "plural": "duraciones",
+          "ipa": "duɾaˈθjon"
+        },
+        "ca": {
+          "lemma": "durada",
+          "gender": "f",
+          "article": "la",
+          "plural": "durades",
+          "ipa": "duˈɾaðə"
+        },
+        "it": {
+          "lemma": "durata",
+          "gender": "f",
+          "article": "la",
+          "plural": "durate",
+          "ipa": "duˈraːta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "duración ~ durée, both from Latin durare"
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "durada ~ durata"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What is the duration of the contract?",
+            "fr": "Quelle est la durée du contrat ?",
+            "ar": "ما مدة العقد؟",
+            "es": "¿Cuál es la [duración] del contrato?",
+            "ca": "Quina és la [durada] del contracte?",
+            "it": "Qual è la [durata] del contratto?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "A one-year lease is the most common.",
+            "fr": "Un bail d'un an est le plus courant.",
+            "ar": "عقد لمدة سنة هو الأكثر شيوعا.",
+            "es": "Lo más común es una [duración] de un año.",
+            "ca": "Lo més habitual és una [durada] d'un any.",
+            "it": "La [durata] più comune è di un anno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.guarantor",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🤝",
+      "gloss_en": "guarantor",
+      "packs": [],
+      "note": "Landlords sometimes ask for a guarantor, especially from non-residents. Ask early if that's required, so you have time to organise it.",
+      "forms": {
+        "en": {
+          "lemma": "guarantor"
+        },
+        "fr": {
+          "lemma": "garant",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "كفيل",
+          "vocalized": "كَفِيل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "avalista",
+          "gender": "mf",
+          "article": "el",
+          "plural": "avalistas",
+          "ipa": "abaˈlista",
+          "alt": [
+            "aval"
+          ]
+        },
+        "ca": {
+          "lemma": "avalador",
+          "gender": "m",
+          "article": "l'",
+          "plural": "avaladors",
+          "ipa": "əβəlɐˈðo"
+        },
+        "it": {
+          "lemma": "garante",
+          "gender": "mf",
+          "article": "il",
+          "plural": "garanti",
+          "ipa": "ɡaˈrante"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "avalista vs garante: both mean guarantor, different roots"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do I need a guarantor for this flat?",
+            "fr": "Ai-je besoin d'un garant pour cet appartement ?",
+            "ar": "هل أحتاج إلى كفيل لهذه الشقة؟",
+            "es": "¿Necesito un [avalista] para este piso?",
+            "ca": "Necessito un [avalador] per aquest pis?",
+            "it": "Ho bisogno di un [garante] per questo appartamento?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My parents will be the guarantor.",
+            "fr": "Mes parents seront les garants.",
+            "ar": "سيكون والداي كفيلين.",
+            "es": "Mis padres serán los [avalistas].",
+            "ca": "Els meus pares seran els [avaladors].",
+            "it": "I miei genitori saranno i [garanti]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.inventory",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "📋",
+      "gloss_en": "inventory / check-in report (condition of the flat)",
+      "packs": [],
+      "note": "Take dated photos of every room on move-in and sign the condition report (in France 'état des lieux'). At move-out this protects your deposit.",
+      "forms": {
+        "en": {
+          "lemma": "inventory"
+        },
+        "fr": {
+          "lemma": "état des lieux",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "جرد",
+          "vocalized": "جَرْد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "inventario",
+          "gender": "m",
+          "article": "el",
+          "plural": "inventarios",
+          "ipa": "imbenˈtaɾjo",
+          "alt": [
+            "estado de conservación"
+          ]
+        },
+        "ca": {
+          "lemma": "inventari",
+          "gender": "m",
+          "article": "l'",
+          "plural": "inventaris",
+          "ipa": "inbənˈtaɾi"
+        },
+        "it": {
+          "lemma": "inventario",
+          "gender": "m",
+          "article": "l'",
+          "plural": "inventari",
+          "ipa": "inventaˈrjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "inventario in both"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French uses 'état des lieux' for the condition report."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please write every scratch in the inventory.",
+            "fr": "Notez toutes les rayures dans l'état des lieux, s'il vous plaît.",
+            "ar": "رجاء اكتب كل خدش في الجرد.",
+            "es": "Por favor, anote cada arañazo en el [inventario].",
+            "ca": "Si us plau, apunteu cada ratllada a l'[inventari].",
+            "it": "Per favore, segni ogni graffio nell'[inventario]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Take photos now, it's for the deposit later.",
+            "fr": "Prends des photos maintenant, c'est pour le dépôt après.",
+            "ar": "التقط صوراً الآن، فهي لاسترداد الوديعة لاحقاً.",
+            "es": "Haz fotos ahora, es para la [fianza] después.",
+            "ca": "Fes fotos ara, és per a la [fiança] després.",
+            "it": "Fai delle foto ora, servono per la [cauzione] dopo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.bills_included",
+      "subtheme": "contract",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "✅",
+      "gloss_en": "bills included",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Ask exactly which bills are included: water, electricity, gas, internet, community fees. 'Gastos no incluidos' means you pay extra on top of the rent.",
+      "forms": {
+        "en": {
+          "lemma": "bills included"
+        },
+        "fr": {
+          "lemma": "charges comprises",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "المصاريف مشمولة",
+          "vocalized": "المَصَارِيف مَشْمُولَة"
+        },
+        "es": {
+          "lemma": "gastos incluidos",
+          "ipa": "ˈɡastos inkluˈiðos",
+          "alt": [
+            "gastos incluidos en el alquiler"
+          ]
+        },
+        "ca": {
+          "lemma": "despeses incloses",
+          "ipa": "dəsˈpezəs iŋˈkluzəs"
+        },
+        "it": {
+          "lemma": "spese incluse",
+          "ipa": "ˈspeze inˈkluːse"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "incluidos ~ incluse, both from Latin includere"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Are the bills included in the rent?",
+            "fr": "Les charges sont-elles comprises dans le loyer ?",
+            "ar": "هل الفواتير مشمولة في الإيجار؟",
+            "es": "¿El alquiler incluye [gastos incluidos]?",
+            "ca": "El lloguer inclou [despeses incloses]?",
+            "it": "L'affitto include [spese incluse]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Great, the bills are included.",
+            "fr": "Super, les charges sont comprises.",
+            "ar": "ممتاز، الفواتير مشمولة.",
+            "es": "Genial, los [gastos incluidos].",
+            "ca": "Perfecte, [despeses incloses].",
+            "it": "Perfetto, [spese incluse]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.notice",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "📆",
+      "gloss_en": "notice period (warning before leaving)",
+      "packs": [],
+      "note": "You usually must give written notice before moving out. Check the period in your contract: it is often one or two months. Send it in writing.",
+      "forms": {
+        "en": {
+          "lemma": "notice"
+        },
+        "fr": {
+          "lemma": "préavis",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "إشعار مسبق",
+          "vocalized": "إِشْعَار مُسْبَق",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "preaviso",
+          "gender": "m",
+          "article": "el",
+          "plural": "preavisos",
+          "ipa": "preaˈβiso"
+        },
+        "ca": {
+          "lemma": "preavís",
+          "gender": "m",
+          "article": "el",
+          "plural": "preavisos",
+          "ipa": "pɾəəˈβis"
+        },
+        "it": {
+          "lemma": "preavviso",
+          "gender": "m",
+          "article": "il",
+          "plural": "preavvisi",
+          "ipa": "preˈavviso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "preaviso ~ préavis"
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "preavís ~ preavviso"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "I must give two months' notice in writing.",
+            "fr": "Je dois donner un préavis de deux mois par écrit.",
+            "ar": "يجب أن أعطي إشعاراً مسبقاً مدته شهران كتابةً.",
+            "es": "Tengo que dar dos meses de [preaviso] por escrito.",
+            "ca": "He de donar dos mesos de [preavís] per escrit.",
+            "it": "Devo dare due mesi di [preavviso] per iscritto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a notice period if I leave early?",
+            "fr": "Y a-t-il un préavis si je pars tôt ?",
+            "ar": "هل هناك مهلة إشعار إذا غادرت مبكرا؟",
+            "es": "¿Hay [preaviso] si me voy antes?",
+            "ca": "Hi ha [preavís] si me'n vaig abans?",
+            "it": "C'è un [preavviso] se me ne vado prima?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.rent_increase",
+      "subtheme": "contract",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📈",
+      "gloss_en": "rent increase",
+      "packs": [],
+      "note": "In Spain, annual rent rises are limited by law and tied to an index. Ask how and when any increase will apply and get it in writing.",
+      "forms": {
+        "en": {
+          "lemma": "rent increase"
+        },
+        "fr": {
+          "lemma": "hausse du loyer",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "زيادة الإيجار",
+          "vocalized": "زِيَادَة الإِيجَار",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "subida del alquiler",
+          "ipa": "suˈβiða ðel alkiˈleɾ"
+        },
+        "ca": {
+          "lemma": "pujada del lloguer",
+          "ipa": "puˈʒaðə ðəl ʎuˈɣe"
+        },
+        "it": {
+          "lemma": "aumento dell'affitto",
+          "ipa": "auˈmento delˈlaffitto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'subida' vs Catalan 'pujada'. Both are fine, but say 'pujada' in Barcelona."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can you explain the rent increase for next year?",
+            "fr": "Pouvez-vous expliquer la hausse du loyer pour l'an prochain ?",
+            "ar": "هل يمكنك شرح زيادة الإيجار للعام القادم؟",
+            "es": "¿Puede explicarme la [subida del alquiler] del año que viene?",
+            "ca": "Pot explicar-me la [pujada del lloguer] de l'any que ve?",
+            "it": "Può spiegarmi l'[aumento dell'affitto] per l'anno prossimo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did they say how much the rent goes up?",
+            "fr": "Ils ont dit de combien le loyer augmente ?",
+            "ar": "هل قالوا بكم ستزيد الإيجار؟",
+            "es": "¿Te dijeron cuánto [sube] el alquiler?",
+            "ca": "T'han dit quant [puja] el lloguer?",
+            "it": "Ti hanno detto di quanto sale [l'affitto]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.clause",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "⚖️",
+      "gloss_en": "clause (a rule in the contract)",
+      "packs": [],
+      "note": "Look for clauses on pets, subletting, guests, painting, and early departure. If a clause is unclear, ask for it to be explained in writing.",
+      "forms": {
+        "en": {
+          "lemma": "clause"
+        },
+        "fr": {
+          "lemma": "clause",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "بند",
+          "vocalized": "بَنْد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cláusula",
+          "gender": "f",
+          "article": "la",
+          "plural": "cláusulas",
+          "ipa": "ˈklausula"
+        },
+        "ca": {
+          "lemma": "clàusula",
+          "gender": "f",
+          "article": "la",
+          "plural": "clàusules",
+          "ipa": "ˈklawzulə"
+        },
+        "it": {
+          "lemma": "clausola",
+          "gender": "f",
+          "article": "la",
+          "plural": "clausole",
+          "ipa": "ˈklaːuzola"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cláusula ~ clause"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "This clause forbids subletting the room.",
+            "fr": "Cette clause interdit de sous-louer la chambre.",
+            "ar": "يمنع هذا البند تأجير الغرفة من الباطن.",
+            "es": "Esta [cláusula] prohíbe subarrendar la habitación.",
+            "ca": "Aquesta [clàusula] prohibeix subarrendar l'habitació.",
+            "it": "Questa [clausola] vieta di subaffittare la stanza."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a clause about guests?",
+            "fr": "Y a-t-il une clause sur les invités ?",
+            "ar": "هل يوجد بند عن الضيوف؟",
+            "es": "¿Hay alguna [cláusula] sobre los invitados?",
+            "ca": "Hi ha alguna [clàusula] sobre els convidats?",
+            "it": "C'è una [clausola] sugli ospiti?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.pet",
+      "subtheme": "contract",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🐾",
+      "gloss_en": "pet",
+      "packs": [],
+      "note": "Many landlords forbid pets or ask for a deposit for them. Ask before you bring an animal. 'Mascota' is the everyday word in Spain.",
+      "forms": {
+        "en": {
+          "lemma": "pet"
+        },
+        "fr": {
+          "lemma": "animal de compagnie",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "حيوان أليف",
+          "vocalized": "حَيَوَان أَلِيف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "mascota",
+          "gender": "f",
+          "article": "la",
+          "plural": "mascotas",
+          "ipa": "masˈkota"
+        },
+        "ca": {
+          "lemma": "mascota",
+          "gender": "f",
+          "article": "la",
+          "plural": "mascotes",
+          "ipa": "məsˈkɔtə"
+        },
+        "it": {
+          "lemma": "animale domestico",
+          "gender": "m",
+          "article": "l'",
+          "plural": "animali domestici",
+          "ipa": "aniˈmaːle doˈmɛstiko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "mascota in both"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French says 'animal de compagnie'. Don't translate 'mascota' literally."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Are pets allowed in this building?",
+            "fr": "Les animaux de compagnie sont-ils autorisés dans cet immeuble ?",
+            "ar": "هل الحيوانات الأليفة مسموح بها في هذا المبنى؟",
+            "es": "¿Se permiten [mascotas] en este edificio?",
+            "ca": "Es permeten [mascotes] en aquest edifici?",
+            "it": "Sono ammessi [animali domestici] in questo palazzo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We have a cat, is that a problem?",
+            "fr": "On a un chat, c'est un problème ?",
+            "ar": "لدينا قطة، هل هذا مشكلة؟",
+            "es": "Tenemos un gato, ¿es un problema con la [mascota]?",
+            "ca": "Tenim un gat, és un problema per a la [mascota]?",
+            "it": "Abbiamo un gatto, è un problema per l'[animale domestico]?"
+          }
+        }
+      ]
+    }
+  ]
+}

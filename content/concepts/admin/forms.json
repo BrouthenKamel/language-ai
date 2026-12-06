@@ -1,0 +1,1366 @@
+{
+  "schema_version": 1,
+  "theme": "admin",
+  "concepts": [
+    {
+      "id": "admin.surname",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧾",
+      "gloss_en": "surname",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spanish forms ask for two surnames, usually the father's first, then the mother's. Italian has one surname (cognome).",
+      "forms": {
+        "en": {
+          "lemma": "surname"
+        },
+        "fr": {
+          "lemma": "nom de famille",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "اسم العائلة",
+          "vocalized": "اِسْم اَلْعَائِلَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "apellido",
+          "gender": "m",
+          "article": "el",
+          "plural": "apellidos",
+          "ipa": "apeˈʎiðo"
+        },
+        "ca": {
+          "lemma": "cognom",
+          "gender": "m",
+          "article": "el",
+          "plural": "cognoms",
+          "ipa": "kuɲˈom"
+        },
+        "it": {
+          "lemma": "cognome",
+          "gender": "m",
+          "article": "il",
+          "plural": "cognomi",
+          "ipa": "koɲˈɲome"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "cognom / cognome: both from Latin cognomen."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish apellido (from 'appellare', to call) is not the same root. Don't say 'cognome' in Spanish."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your surname?",
+            "fr": "Quel est votre nom de famille ?",
+            "ar": "ما هو اسم عائلتك؟",
+            "es": "¿Cuál es su [apellido]?",
+            "ca": "Quin és el seu [cognom]?",
+            "it": "Qual è il suo [cognome]?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Write your first surname in capitals.",
+            "fr": "Écrivez votre premier nom de famille en majuscules.",
+            "ar": "اكتب اسم عائلتك الأول بالأحرف الكبيرة.",
+            "es": "Escriba su primer [apellido] en mayúsculas.",
+            "ca": "Escrigui el seu primer [cognom] en majúscules.",
+            "it": "Scriva il suo primo [cognome] in stampatello."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.given_name",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🪪",
+      "gloss_en": "first name (given name)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "On forms 'nombre' is your first name. Full name is 'nombre y apellidos'.",
+      "forms": {
+        "en": {
+          "lemma": "first name"
+        },
+        "fr": {
+          "lemma": "prénom",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "الاسم الأول",
+          "vocalized": "اَلِاسْم اَلْأَوَّل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "nombre",
+          "gender": "m",
+          "article": "el",
+          "plural": "nombres",
+          "ipa": "ˈnombɾe",
+          "alt": [
+            "nombre de pila"
+          ]
+        },
+        "ca": {
+          "lemma": "nom",
+          "gender": "m",
+          "article": "el",
+          "plural": "noms",
+          "ipa": "ˈnom",
+          "alt": [
+            "nom de pila"
+          ]
+        },
+        "it": {
+          "lemma": "nome",
+          "gender": "m",
+          "article": "il",
+          "plural": "nomi",
+          "ipa": "ˈnome"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Spanish 'nombre' is a first name. French 'nom' means surname. In a French form, 'nom' is your surname."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "nom / nome: the same Latin nomen."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your name?",
+            "fr": "Quel est votre prénom ?",
+            "ar": "ما هو اسمك؟",
+            "es": "¿Cuál es su [nombre]?",
+            "ca": "Quin és el seu [nom]?",
+            "it": "Qual è il suo [nome]?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Write your first name and surnames.",
+            "fr": "Écrivez votre prénom et vos noms de famille.",
+            "ar": "اكتب اسمك الأول وألقابك.",
+            "es": "Escriba su [nombre] y sus apellidos.",
+            "ca": "Escrigui el seu [nom] i els seus cognoms.",
+            "it": "Scriva il suo [nome] e i suoi cognomi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.date_of_birth",
+      "subtheme": "forms",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🎂",
+      "gloss_en": "date of birth",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spain and Italy write dates day/month/year. Use the format the form shows, e.g. 03/04/1999.",
+      "forms": {
+        "en": {
+          "lemma": "date of birth"
+        },
+        "fr": {
+          "lemma": "date de naissance"
+        },
+        "ar": {
+          "lemma": "تاريخ الميلاد",
+          "vocalized": "تَارِيخ اَلْمِيلَاد"
+        },
+        "es": {
+          "lemma": "fecha de nacimiento",
+          "ipa": "ˈfetʃa ðe naθiˈmjento"
+        },
+        "ca": {
+          "lemma": "data de naixement",
+          "ipa": "ˈdatə ðə nəʃəˈmɛnt"
+        },
+        "it": {
+          "lemma": "data di nascita",
+          "ipa": "ˈdata di naʃˈʃita"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "fecha (ES) vs data (IT): the same Latin datum idea, two different words in use."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your date of birth?",
+            "fr": "Quelle est votre date de naissance ?",
+            "ar": "ما هو تاريخ ميلادك؟",
+            "es": "¿Cuál es su [fecha de nacimiento]?",
+            "ca": "Quina és la seva [data de naixement]?",
+            "it": "Qual è la sua [data di nascita]?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Write the date of birth in this format.",
+            "fr": "Écrivez la date de naissance dans ce format.",
+            "ar": "اكتب تاريخ الميلاد بهذا الشكل.",
+            "es": "Escriba la [fecha de nacimiento] en este formato.",
+            "ca": "Escrigui la [data de naixement] en aquest format.",
+            "it": "Scriva la [data di nascita] in questo formato."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.nationality",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🌐",
+      "gloss_en": "nationality",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Asked on most forms. Write the country you hold a passport from.",
+      "forms": {
+        "en": {
+          "lemma": "nationality"
+        },
+        "fr": {
+          "lemma": "nationalité",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "جنسية",
+          "vocalized": "جِنْسِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "nacionalidad",
+          "gender": "f",
+          "article": "la",
+          "plural": "nacionalidades",
+          "ipa": "naθjonaliˈðað"
+        },
+        "ca": {
+          "lemma": "nacionalitat",
+          "gender": "f",
+          "article": "la",
+          "plural": "nacionalitats",
+          "ipa": "nasiunaliˈtat"
+        },
+        "it": {
+          "lemma": "nazionalità",
+          "gender": "f",
+          "article": "la",
+          "plural": "nazionalità",
+          "ipa": "nattsjonaliˈta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your nationality?",
+            "fr": "Quelle est votre nationalité ?",
+            "ar": "ما هي جنسيتك؟",
+            "es": "¿Cuál es su [nacionalidad]?",
+            "ca": "Quina és la seva [nacionalitat]?",
+            "it": "Qual è la sua [nazionalità]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My nationality is on my passport.",
+            "fr": "Ma nationalité figure sur mon passeport.",
+            "ar": "جنسيتي مذكورة في جواز سفري.",
+            "es": "Mi [nacionalidad] aparece en el pasaporte.",
+            "ca": "La meva [nacionalitat] apareix al passaport.",
+            "it": "La mia [nazionalità] compare sul passaporto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.address",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📍",
+      "gloss_en": "address (home address)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spain: 'domicilio' is the official home address on forms; 'dirección' is the everyday word. Italy: 'indirizzo' is the everyday word; 'domicilio' is legal.",
+      "forms": {
+        "en": {
+          "lemma": "address"
+        },
+        "fr": {
+          "lemma": "adresse",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "عنوان",
+          "vocalized": "عُنْوَان",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "domicilio",
+          "gender": "m",
+          "article": "el",
+          "plural": "domicilios",
+          "ipa": "ðomiˈsiljo",
+          "alt": [
+            "dirección"
+          ]
+        },
+        "ca": {
+          "lemma": "domicili",
+          "gender": "m",
+          "article": "el",
+          "plural": "domicilis",
+          "ipa": "dumiˈsili",
+          "alt": [
+            "adreça"
+          ]
+        },
+        "it": {
+          "lemma": "indirizzo",
+          "gender": "m",
+          "article": "l'",
+          "plural": "indirizzi",
+          "ipa": "indiˈrittso",
+          "alt": [
+            "domicilio"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "domicilio ~ domicile. French 'domicile' just means home, not the legal address."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "domicilio (ES) vs indirizzo (IT): the everyday address word differs."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your current address?",
+            "fr": "Quelle est votre adresse actuelle ?",
+            "ar": "ما هو عنوانك الحالي؟",
+            "es": "¿Cuál es su [domicilio] actual?",
+            "ca": "Quin és el seu [domicili] actual?",
+            "it": "Qual è il suo [indirizzo] attuale?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Write your address with street and number.",
+            "fr": "Écrivez votre adresse avec la rue et le numéro.",
+            "ar": "اكتب عنوانك مع اسم الشارع والرقم.",
+            "es": "Escriba su [domicilio] con calle y número.",
+            "ca": "Escrigui el seu [domicili] amb carrer i número.",
+            "it": "Scriva il suo [indirizzo] con via e numero civico."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.signature",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "✍️",
+      "gloss_en": "signature",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Sign with the same signature as on your ID or passport. Officials sometimes compare them.",
+      "forms": {
+        "en": {
+          "lemma": "signature"
+        },
+        "fr": {
+          "lemma": "signature",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "توقيع",
+          "vocalized": "تَوْقِيع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "firma",
+          "gender": "f",
+          "article": "la",
+          "plural": "firmas",
+          "ipa": "ˈfiɾma"
+        },
+        "ca": {
+          "lemma": "signatura",
+          "gender": "f",
+          "article": "la",
+          "plural": "signatures",
+          "ipa": "siɣnəˈtuɾə"
+        },
+        "it": {
+          "lemma": "firma",
+          "gender": "f",
+          "article": "la",
+          "plural": "firme",
+          "ipa": "ˈfirma"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "firma is the same word in Spanish and Italian."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "signatura / signature."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please sign here.",
+            "fr": "Signez ici, s'il vous plaît.",
+            "ar": "ضع توقيعك هنا من فضلك.",
+            "es": "Ponga aquí su [firma], por favor.",
+            "ca": "Posi aquí la seva [signatura], si us plau.",
+            "it": "Metta qui la sua [firma], per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Your signature is missing on the last page.",
+            "fr": "Il manque votre signature à la dernière page.",
+            "ar": "توقيعك مفقود في الصفحة الأخيرة.",
+            "es": "Falta su [firma] en la última página.",
+            "ca": "Falta la seva [signatura] a la darrera pàgina.",
+            "it": "Manca la sua [firma] nell'ultima pagina."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.to_fill_in",
+      "subtheme": "forms",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "✏️",
+      "gloss_en": "to fill in (a form)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spanish 'cumplimentar' is the formal word for filling in a form. Catalan 'omplir' and Italian 'compilare' are the everyday words.",
+      "forms": {
+        "en": {
+          "lemma": "to fill in"
+        },
+        "fr": {
+          "lemma": "remplir"
+        },
+        "ar": {
+          "lemma": "ملأ",
+          "vocalized": "مَلَأَ"
+        },
+        "es": {
+          "lemma": "rellenar",
+          "ipa": "reʎeˈnaɾ",
+          "alt": [
+            "cumplimentar"
+          ]
+        },
+        "ca": {
+          "lemma": "omplir",
+          "ipa": "umˈpliɾ"
+        },
+        "it": {
+          "lemma": "compilare",
+          "ipa": "kompiˈlare"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "rellenar / remplir: both from Latin replere."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "rellenar (ES) vs omplir (CA)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "rellenar (ES) vs compilare (IT)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please fill in this form.",
+            "fr": "Remplissez ce formulaire, s'il vous plaît.",
+            "ar": "املأ هذا النموذج من فضلك.",
+            "es": "[Rellene] este formulario, por favor.",
+            "ca": "[Ompli] aquest formulari, si us plau.",
+            "it": "[Compili] questo modulo, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You have to fill in all the boxes.",
+            "fr": "Il faut remplir toutes les cases.",
+            "ar": "عليك أن تملأ كل الخانات.",
+            "es": "Tienes que [rellenar] todas las casillas.",
+            "ca": "Has d'[omplir] totes les caselles.",
+            "it": "Devi [compilare] tutte le caselle."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.form",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📋",
+      "gloss_en": "form (document to fill in)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Italy: 'modulo' is the usual word for a form. Spain: 'impreso' is also used for a printed form.",
+      "forms": {
+        "en": {
+          "lemma": "form"
+        },
+        "fr": {
+          "lemma": "formulaire",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "استمارة",
+          "vocalized": "اِسْتِمَارَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "formulario",
+          "gender": "m",
+          "article": "el",
+          "plural": "formularios",
+          "ipa": "formuˈlaɾjo",
+          "alt": [
+            "impreso"
+          ]
+        },
+        "ca": {
+          "lemma": "formulari",
+          "gender": "m",
+          "article": "el",
+          "plural": "formularis",
+          "ipa": "fumuˈlaɾi"
+        },
+        "it": {
+          "lemma": "modulo",
+          "gender": "m",
+          "article": "il",
+          "plural": "moduli",
+          "ipa": "ˈmɔdulo",
+          "alt": [
+            "formulario"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "formulario (ES) vs modulo (IT). Italian 'formulario' exists but is less common on paper."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you give me a form, please?",
+            "fr": "Pourriez-vous me donner un formulaire ?",
+            "ar": "هل يمكن أن تعطيني استمارة؟",
+            "es": "¿Me puede dar un [formulario], por favor?",
+            "ca": "Em pot donar un [formulari], si us plau?",
+            "it": "Mi può dare un [modulo], per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This form is in Spanish and English.",
+            "fr": "Ce formulaire est en espagnol et en anglais.",
+            "ar": "هذه الاستمارة بالإسبانية والإنجليزية.",
+            "es": "Este [formulario] está en español e inglés.",
+            "ca": "Aquest [formulari] és en castellà i en anglès.",
+            "it": "Questo [modulo] è in italiano e in inglese."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.pen",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🖋️",
+      "gloss_en": "pen (ballpoint)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Bring a black or blue ballpoint. Many offices do not provide one.",
+      "forms": {
+        "en": {
+          "lemma": "pen"
+        },
+        "fr": {
+          "lemma": "stylo",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قلم",
+          "vocalized": "قَلَم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "bolígrafo",
+          "gender": "m",
+          "article": "el",
+          "plural": "bolígrafos",
+          "ipa": "boˈliɣɾafo"
+        },
+        "ca": {
+          "lemma": "bolígraf",
+          "gender": "m",
+          "article": "el",
+          "plural": "bolígrafs",
+          "ipa": "buˈliɣɾaf"
+        },
+        "it": {
+          "lemma": "penna",
+          "gender": "f",
+          "article": "la",
+          "plural": "penne",
+          "ipa": "ˈpenna",
+          "alt": [
+            "biro"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "bolígrafo (ES) vs penna (IT). Italian 'biro' is the ballpoint brand word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have a pen?",
+            "fr": "Vous avez un stylo ?",
+            "ar": "هل لديك قلم؟",
+            "es": "¿Tiene un [bolígrafo]?",
+            "ca": "Té un [bolígraf]?",
+            "it": "Ha una [penna]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I forgot my pen at home.",
+            "fr": "J'ai oublié mon stylo à la maison.",
+            "ar": "نسيت قلمي في البيت.",
+            "es": "Me he olvidado el [bolígrafo] en casa.",
+            "ca": "M'he oblidat el [bolígraf] a casa.",
+            "it": "Ho dimenticato la [penna] a casa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.block_letters",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔠",
+      "gloss_en": "block capitals (print letters)",
+      "packs": [
+        "italy_paperwork"
+      ],
+      "note": "Forms often say 'en letra de imprenta' or 'a stampatello'. Print in capitals when asked.",
+      "forms": {
+        "en": {
+          "lemma": "block capitals"
+        },
+        "fr": {
+          "lemma": "majuscules d'imprimerie",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "أحرف كبيرة مطبوعة",
+          "vocalized": "أَحْرُف كَبِيرَة مَطْبُوعَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "letra de imprenta",
+          "gender": "f",
+          "article": "la",
+          "plural": "letras de imprenta",
+          "ipa": "ˈletɾa de imˈpɾenta"
+        },
+        "ca": {
+          "lemma": "lletra d'impremta",
+          "gender": "f",
+          "article": "la",
+          "plural": "lletres d'impremta",
+          "ipa": "ˈʎɛtɾə dimˈpɾɛmtə"
+        },
+        "it": {
+          "lemma": "stampatello",
+          "gender": "m",
+          "article": "lo",
+          "plural": "stampatelli",
+          "ipa": "stampaˈtɛllo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "imprenta (ES) vs stampatello (IT): different words for printed capitals."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please write in block capitals.",
+            "fr": "Écrivez en majuscules d'imprimerie, s'il vous plaît.",
+            "ar": "اكتب بالأحرف الكبيرة المطبوعة من فضلك.",
+            "es": "Escriba en [letra de imprenta], por favor.",
+            "ca": "Escrigui en [lletra d'impremta], si us plau.",
+            "it": "Scriva in [stampatello], per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Writing in block capitals makes it easier to read.",
+            "fr": "Écrire en majuscules facilite la lecture.",
+            "ar": "الكتابة بالأحرف الكبيرة تُسهّل القراءة.",
+            "es": "Escribir en [letra de imprenta] facilita la lectura.",
+            "ca": "Escriure en [lletra d'impremta] facilita la lectura.",
+            "it": "Scrivere in [stampatello] facilita la lettura."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.contact_number",
+      "subtheme": "forms",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📞",
+      "gloss_en": "contact number (phone for the office to reach you)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "A mobile number is usually fine. Add the country code (+34 or +39) if the form asks for an international number.",
+      "forms": {
+        "en": {
+          "lemma": "contact number"
+        },
+        "fr": {
+          "lemma": "numéro de téléphone"
+        },
+        "ar": {
+          "lemma": "رقم الاتصال",
+          "vocalized": "رَقْم اَلِاتِّصَال"
+        },
+        "es": {
+          "lemma": "teléfono de contacto",
+          "ipa": "teˈlefono ðe konˈtakto"
+        },
+        "ca": {
+          "lemma": "telèfon de contacte",
+          "ipa": "təˈlɛfun də kənˈtaktə"
+        },
+        "it": {
+          "lemma": "numero di telefono",
+          "ipa": "ˈnumero di teleˈfono"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "teléfono / telèfon: the same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can I have your contact number?",
+            "fr": "Puis-je avoir votre numéro de téléphone ?",
+            "ar": "هل يمكنني الحصول على رقم اتصالك؟",
+            "es": "¿Me deja su [teléfono de contacto]?",
+            "ca": "Em deixa el seu [telèfon de contacte]?",
+            "it": "Mi lascia il suo [numero di telefono]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Put your contact number here.",
+            "fr": "Mettez votre numéro ici.",
+            "ar": "ضع رقم اتصالك هنا.",
+            "es": "Ponga aquí su [teléfono de contacto].",
+            "ca": "Posi aquí el seu [telèfon de contacte].",
+            "it": "Scriva qui il suo [numero di telefono]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.marital_status",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "💍",
+      "gloss_en": "marital status",
+      "packs": [],
+      "note": "Forms list options such as single, married, divorced. Tick the one that applies.",
+      "forms": {
+        "en": {
+          "lemma": "marital status"
+        },
+        "fr": {
+          "lemma": "état civil",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "الحالة الاجتماعية",
+          "vocalized": "اَلْحَالَة اَلِاجْتِمَاعِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "estado civil",
+          "gender": "m",
+          "article": "el",
+          "plural": "estados civiles",
+          "ipa": "esˈtaðo θiˈβil"
+        },
+        "ca": {
+          "lemma": "estat civil",
+          "gender": "m",
+          "article": "l'",
+          "plural": "estats civils",
+          "ipa": "əsˈtat siˈβil"
+        },
+        "it": {
+          "lemma": "stato civile",
+          "gender": "m",
+          "article": "lo",
+          "plural": "stati civili",
+          "ipa": "ˈstato tʃiˈvile"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "estado civil / état civil: same term."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "estado / stato: the same Latin status."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your marital status?",
+            "fr": "Quel est votre état civil ?",
+            "ar": "ما هي حالتك الاجتماعية؟",
+            "es": "¿Cuál es su [estado civil]?",
+            "ca": "Quin és el seu [estat civil]?",
+            "it": "Qual è il suo [stato civile]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Tick the box for your marital status.",
+            "fr": "Cochez la case de votre état civil.",
+            "ar": "ضع علامة على الخانة الخاصة بحالتك الاجتماعية.",
+            "es": "Marque la casilla de su [estado civil].",
+            "ca": "Marqui la casella del seu [estat civil].",
+            "it": "Segni la casella dello [stato civile]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.sex",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🚻",
+      "gloss_en": "sex (as recorded on forms)",
+      "packs": [],
+      "note": "Forms usually offer M and F boxes. Some offices use 'sexo' or 'sesso' on the form itself.",
+      "forms": {
+        "en": {
+          "lemma": "sex"
+        },
+        "fr": {
+          "lemma": "sexe",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "جنس",
+          "vocalized": "جِنْس",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "sexo",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈsekso"
+        },
+        "ca": {
+          "lemma": "sexe",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈsɛksə"
+        },
+        "it": {
+          "lemma": "sesso",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈsesso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "sexo / sesso: the same Latin sexus."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please indicate your sex.",
+            "fr": "Indiquez votre sexe, s'il vous plaît.",
+            "ar": "يرجى تحديد جنسك.",
+            "es": "Indique su [sexo], por favor.",
+            "ca": "Indiqui el seu [sexe], si us plau.",
+            "it": "Indichi il suo [sesso], per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Mark your sex with an X.",
+            "fr": "Marquez votre sexe avec une croix.",
+            "ar": "ضع علامة X أمام جنسك.",
+            "es": "Marque con una X su [sexo].",
+            "ca": "Marqui amb una X el seu [sexe].",
+            "it": "Segni con una X il suo [sesso]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.personal_details",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📇",
+      "gloss_en": "personal details",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "The section on most forms. In Spain 'datos personales', in Catalan 'dades personals', in Italy 'dati personali'.",
+      "forms": {
+        "en": {
+          "lemma": "personal details"
+        },
+        "fr": {
+          "lemma": "données personnelles",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "البيانات الشخصية",
+          "vocalized": "اَلْبَيَانَات اَلشَّخْصِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "datos personales",
+          "gender": "m",
+          "article": "los",
+          "plural": "datos personales",
+          "ipa": "ˈdatos personˈales"
+        },
+        "ca": {
+          "lemma": "dades personals",
+          "gender": "f",
+          "article": "les",
+          "plural": "dades personals",
+          "ipa": "ˈdaðes pərsuˈnals"
+        },
+        "it": {
+          "lemma": "dati personali",
+          "gender": "m",
+          "article": "i",
+          "plural": "dati personali",
+          "ipa": "ˈdati personˈali"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "datos / dati: the same Latin data."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "dades / données."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please confirm your personal details.",
+            "fr": "Confirmez vos données personnelles, s'il vous plaît.",
+            "ar": "يرجى تأكيد بياناتك الشخصية.",
+            "es": "Confirme sus [datos personales], por favor.",
+            "ca": "Confirmi les seves [dades personals], si us plau.",
+            "it": "Confermi i suoi [dati personali], per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Check the details before signing.",
+            "fr": "Vérifiez les données avant de signer.",
+            "ar": "راجع البيانات قبل التوقيع.",
+            "es": "Revise los [datos] antes de firmar.",
+            "ca": "Revisi les [dades] abans de signar.",
+            "it": "Controlli i [dati] prima di firmare."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.box",
+      "subtheme": "forms",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "☑️",
+      "gloss_en": "box (on a form, to tick or fill)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Tick the correct box, or fill in the box for the answer. Some boxes are compulsory.",
+      "forms": {
+        "en": {
+          "lemma": "box"
+        },
+        "fr": {
+          "lemma": "case",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "خانة",
+          "vocalized": "خَانَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "casilla",
+          "gender": "f",
+          "article": "la",
+          "plural": "casillas",
+          "ipa": "kaˈsiʎa"
+        },
+        "ca": {
+          "lemma": "casella",
+          "gender": "f",
+          "article": "la",
+          "plural": "caselles",
+          "ipa": "kəˈzɛʎə"
+        },
+        "it": {
+          "lemma": "casella",
+          "gender": "f",
+          "article": "la",
+          "plural": "caselle",
+          "ipa": "kaˈzɛlla"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "casilla / casella: both from Latin casella, small house."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Tick the correct box.",
+            "fr": "Cochez la case correspondante.",
+            "ar": "ضع علامة في الخانة المناسبة.",
+            "es": "Marque la [casilla] correspondiente.",
+            "ca": "Marqui la [casella] corresponent.",
+            "it": "Spunti la [casella] corrispondente."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This box is compulsory.",
+            "fr": "Cette case est obligatoire.",
+            "ar": "هذه الخانة إلزامية.",
+            "es": "Esta [casilla] es obligatoria.",
+            "ca": "Aquesta [casella] és obligatòria.",
+            "it": "Questa [casella] è obbligatoria."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.place_of_birth",
+      "subtheme": "forms",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏙️",
+      "gloss_en": "place of birth",
+      "packs": [],
+      "note": "Write the town and the country, not only the region or the province.",
+      "forms": {
+        "en": {
+          "lemma": "place of birth"
+        },
+        "fr": {
+          "lemma": "lieu de naissance"
+        },
+        "ar": {
+          "lemma": "مكان الميلاد",
+          "vocalized": "مَكَان اَلْمِيلَاد"
+        },
+        "es": {
+          "lemma": "lugar de nacimiento",
+          "ipa": "ˈlugaɾ ðe naθiˈmjento"
+        },
+        "ca": {
+          "lemma": "lloc de naixement",
+          "ipa": "ˈʎɔk də nəʃəˈmɛnt"
+        },
+        "it": {
+          "lemma": "luogo di nascita",
+          "ipa": "ˈlwɔːɡo di naʃˈʃita"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "lugar (ES) vs lloc (CA): different words for place."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your place of birth?",
+            "fr": "Quel est votre lieu de naissance ?",
+            "ar": "ما هو مكان ميلادك؟",
+            "es": "¿Cuál es su [lugar de nacimiento]?",
+            "ca": "Quin és el seu [lloc de naixement]?",
+            "it": "Qual è il suo [luogo di nascita]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Write the city in the place-of-birth box.",
+            "fr": "Écrivez la ville dans la case du lieu de naissance.",
+            "ar": "اكتب اسم المدينة في خانة مكان الميلاد.",
+            "es": "Escriba la ciudad en el [lugar de nacimiento].",
+            "ca": "Escrigui la ciutat al [lloc de naixement].",
+            "it": "Scriva la città nel [luogo di nascita]."
+          }
+        }
+      ]
+    }
+  ]
+}

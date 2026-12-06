@@ -1,588 +1,1477 @@
-{"schema_version":1,"theme":"food","concepts":[
 {
-  "id": "food.oil",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A1",
-  "freq": 4,
-  "emoji": "🫒",
-  "gloss_en": "oil (cooking / olive oil)",
-  "packs": ["first_72h"],
-  "note": "In Spain 'aceite' almost always means olive oil (aceite de oliva). Breakfast classic: pan con tomate y aceite.",
-  "forms": {
-    "en": {"lemma": "oil"},
-    "fr": {"lemma": "huile", "gender": "f", "article": "l'"},
-    "ar": {"lemma": "زيت", "vocalized": "زَيْت", "gender": "m"},
-    "es": {"lemma": "aceite", "gender": "m", "article": "el", "plural": "aceites", "ipa": "aˈθejte"},
-    "ca": {"lemma": "oli", "gender": "m", "article": "l'", "plural": "olis", "ipa": "ˈɔli"},
-    "it": {"lemma": "olio", "gender": "m", "article": "l'", "plural": "oli", "ipa": "ˈɔːljo"}
-  },
-  "etymology": [
-    {"langs": ["es"], "source_lang": "ar", "form": "az-zayt", "form_native": "الزيت", "gloss": "the oil", "note": "Andalusi Arabic loan: the article al- fused into the word, like in azúcar, aceituna, almohada.", "confidence": "high"},
-    {"langs": ["ca", "it", "fr", "en"], "source_lang": "la", "form": "oleum", "gloss": "olive oil", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "ar", "type": "loan", "note": "aceite = al-zayt → az-zayt. Your Arabic gives you this one for free."},
-    {"a": "ca", "b": "it", "type": "cognate"},
-    {"a": "ca", "b": "fr", "type": "cognate", "note": "oli ~ huile (both from oleum)"},
-    {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish took the Arabic word, Catalan kept the Latin one. Don't say 'aceite' in Catalan."}
-  ],
-  "examples": [
-    {"register": "informal", "text": {
-      "en": "Can you pass me the oil?",
-      "fr": "Tu peux me passer l'huile ?",
-      "ar": "هل يمكنك أن تناولني الزيت؟",
-      "es": "¿Me pasas el [aceite]?",
-      "ca": "Em passes l'[oli]?",
-      "it": "Mi passi l'[olio]?"}},
-    {"register": "neutral", "text": {
-      "en": "We cook everything with olive oil.",
-      "fr": "On cuisine tout à l'huile d'olive.",
-      "ar": "نطبخ كل شيء بزيت الزيتون.",
-      "es": "Cocinamos todo con [aceite] de oliva.",
-      "ca": "Cuinem tot amb [oli] d'oliva.",
-      "it": "Cuciniamo tutto con l'[olio] d'oliva."}}
-  ]
-},
-{
-  "id": "food.salt",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A1",
-  "freq": 5,
-  "emoji": "🧂",
-  "gloss_en": "salt",
-  "packs": ["first_72h"],
-  "forms": {
-    "en": {"lemma": "salt"},
-    "fr": {"lemma": "sel", "gender": "m", "article": "le"},
-    "ar": {"lemma": "ملح", "vocalized": "مِلْح", "gender": "m"},
-    "es": {"lemma": "sal", "gender": "f", "article": "la", "plural": "sales", "ipa": "sal"},
-    "ca": {"lemma": "sal", "gender": "f", "article": "la", "plural": "sals", "ipa": "sal"},
-    "it": {"lemma": "sale", "gender": "m", "article": "il", "plural": "sali", "ipa": "ˈsaːle"}
-  },
-  "etymology": [
-    {"langs": ["es", "ca", "it", "fr", "en"], "source_lang": "la", "form": "sal", "gloss": "salt", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "fr", "type": "cognate", "note": "sal ~ sel (same Latin root)"},
-    {"a": "es", "b": "it", "type": "cognate", "note": "sal ~ sale. Gender differs: la sal, il sale."}
-  ],
-  "examples": [
-    {"register": "informal", "text": {
-      "en": "Can you pass the salt, please?",
-      "fr": "Tu peux me passer le sel, s'il te plaît ?",
-      "ar": "هل يمكنك أن تناولني الملح من فضلك؟",
-      "es": "¿Me pasas la [sal], por favor?",
-      "ca": "Em passes la [sal], si us plau?",
-      "it": "Mi passi il [sale], per favore?"}},
-    {"register": "neutral", "text": {
-      "en": "Add a little salt to the boiling water.",
-      "fr": "Ajoute un peu de sel dans l'eau bouillante.",
-      "ar": "أضف قليلاً من الملح إلى الماء المغلي.",
-      "es": "Añade un poco de [sal] al agua hirviendo.",
-      "ca": "Afegeix una mica de [sal] a l'aigua bullent.",
-      "it": "Aggiungi un po' di [sale] all'acqua bollente."}}
-  ]
-},
-{
-  "id": "food.sugar",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A1",
-  "freq": 4,
-  "emoji": "🍬",
-  "gloss_en": "sugar",
-  "packs": ["first_72h"],
-  "note": "Ask for 'sin azúcar' for coffee without sugar. Italian bars usually leave sugar sachets on the counter.",
-  "forms": {
-    "en": {"lemma": "sugar"},
-    "fr": {"lemma": "sucre", "gender": "m", "article": "le"},
-    "ar": {"lemma": "سكر", "vocalized": "سُكَّر", "gender": "m"},
-    "es": {"lemma": "azúcar", "gender": "m", "article": "el", "plural": "azúcares", "ipa": "aˈθukaɾ"},
-    "ca": {"lemma": "sucre", "gender": "m", "article": "el", "plural": "sucres", "ipa": "ˈsukɾə"},
-    "it": {"lemma": "zucchero", "gender": "m", "article": "lo", "plural": "zuccheri", "ipa": "ˈtsukkero"}
-  },
-  "etymology": [
-    {"langs": ["es"], "source_lang": "ar", "form": "as-sukkar", "form_native": "السكر", "gloss": "sugar", "note": "The article al- fused into azúcar, as in aceite and aceituna.", "confidence": "high"},
-    {"langs": ["ca", "fr", "it"], "source_lang": "ar", "form": "sukkar", "form_native": "سُكَّر", "gloss": "sugar", "note": "Same Arabic root, carried into Europe via Italian and Provençal.", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "ar", "type": "loan", "note": "azúcar = as-sukkar. The Arabic is almost the same word."},
-    {"a": "es", "b": "ca", "type": "cognate", "note": "azúcar ~ sucre. Same Arabic source; Catalan dropped the az-."},
-    {"a": "es", "b": "fr", "type": "cognate", "note": "azúcar ~ sucre. Watch the gender: el azúcar, le sucre."},
-    {"a": "es", "b": "it", "type": "partial_cognate", "note": "zucchero is the same Arabic word on a different path. Hard to spot, so learn it as a new word."}
-  ],
-  "examples": [
-    {"register": "neutral", "text": {
-      "en": "Do you want sugar in your coffee?",
-      "fr": "Vous voulez du sucre dans votre café ?",
-      "ar": "هل تريد سكرًا في قهوتك؟",
-      "es": "¿Le echo [azúcar] al café?",
-      "ca": "Vols [sucre] al cafè?",
-      "it": "Vuole lo [zucchero] nel caffè?"}},
-    {"register": "informal", "text": {
-      "en": "I don't take sugar, thanks.",
-      "fr": "Je ne prends pas de sucre, merci.",
-      "ar": "لا أضع سكرًا، شكرًا.",
-      "es": "No tomo [azúcar], gracias.",
-      "ca": "No en prenc de [sucre], gràcies.",
-      "it": "Non prendo lo [zucchero], grazie."}}
-  ]
-},
-{
-  "id": "food.rice",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A1",
-  "freq": 4,
-  "emoji": "🍚",
-  "gloss_en": "rice",
-  "packs": ["first_72h"],
-  "note": "Spanish and Catalan rice dishes (paella, arròs negre) use short grain. Italian risotto uses different rice (arborio, carnaroli).",
-  "forms": {
-    "en": {"lemma": "rice"},
-    "fr": {"lemma": "riz", "gender": "m", "article": "le"},
-    "ar": {"lemma": "أرز", "vocalized": "أُرْزّ", "gender": "m"},
-    "es": {"lemma": "arroz", "gender": "m", "article": "el", "plural": "arroces", "ipa": "aˈroθ"},
-    "ca": {"lemma": "arròs", "gender": "m", "article": "l'", "ipa": "əˈrɔs"},
-    "it": {"lemma": "riso", "gender": "m", "article": "il", "plural": "risi", "ipa": "ˈriːzo"}
-  },
-  "etymology": [
-    {"langs": ["es", "ca"], "source_lang": "ar", "form": "ar-ruzz", "form_native": "الرُّزّ", "gloss": "rice", "confidence": "high"},
-    {"langs": ["it", "fr"], "source_lang": "la", "form": "oryza", "gloss": "rice (via Greek)", "note": "Italian riso comes from Latin oryza, not from Arabic. French riz is borrowed from Italian.", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "ar", "type": "loan", "note": "arroz = ar-ruzz. Your Arabic gives you this one for free."},
-    {"a": "es", "b": "ca", "type": "cognate", "note": "arroz ~ arròs"},
-    {"a": "es", "b": "it", "type": "divergent", "note": "Spanish arroz is Arabic, Italian riso is Latin. Don't expect a match."},
-    {"a": "it", "b": "fr", "type": "cognate", "note": "riso ~ riz. The French word came from Italian."}
-  ],
-  "examples": [
-    {"register": "neutral", "text": {
-      "en": "I'd like rice with vegetables, please.",
-      "fr": "Je voudrais du riz avec des légumes, s'il vous plaît.",
-      "ar": "أريد أرزًا مع الخضروات من فضلك.",
-      "es": "Quiero [arroz] con verduras, por favor.",
-      "ca": "Voldria [arròs] amb verdures, si us plau.",
-      "it": "Vorrei del [riso] con le verdure, per favore."}},
-    {"register": "informal", "text": {
-      "en": "We're having rice and beans tonight.",
-      "fr": "On mange du riz et des haricots ce soir.",
-      "ar": "سنتناول الأرز والفاصوليا الليلة.",
-      "es": "Esta noche comemos [arroz] con alubias.",
-      "ca": "Aquesta nit sopem [arròs] amb mongetes.",
-      "it": "Stasera mangiamo del [riso] con i fagioli."}}
-  ]
-},
-{
-  "id": "food.flour",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A2",
-  "freq": 3,
-  "emoji": "🌾",
-  "gloss_en": "flour",
-  "packs": [],
-  "forms": {
-    "en": {"lemma": "flour"},
-    "fr": {"lemma": "farine", "gender": "f", "article": "la"},
-    "ar": {"lemma": "دقيق", "vocalized": "دَقِيق", "gender": "m"},
-    "es": {"lemma": "harina", "gender": "f", "article": "la", "plural": "harinas", "ipa": "aˈɾina"},
-    "ca": {"lemma": "farina", "gender": "f", "article": "la", "plural": "farines", "ipa": "fəˈɾinə"},
-    "it": {"lemma": "farina", "gender": "f", "article": "la", "plural": "farine", "ipa": "faˈriːna"}
-  },
-  "etymology": [
-    {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "farina", "gloss": "meal, flour", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "fr", "type": "cognate", "note": "harina ~ farine"},
-    {"a": "ca", "b": "it", "type": "cognate", "note": "farina is the same word in both"}
-  ],
-  "examples": [
-    {"register": "neutral", "text": {
-      "en": "I need flour to make bread.",
-      "fr": "Il me faut de la farine pour faire du pain.",
-      "ar": "أحتاج إلى دقيق لأصنع الخبز.",
-      "es": "Necesito [harina] para hacer pan.",
-      "ca": "Necessito [farina] per fer pa.",
-      "it": "Mi serve della [farina] per fare il pane."}},
-    {"register": "informal", "text": {
-      "en": "Is this flour for cakes or for bread?",
-      "fr": "Cette farine, c'est pour les gâteaux ou pour le pain ?",
-      "ar": "هل هذا الدقيق للكعك أم للخبز؟",
-      "es": "¿Esta [harina] es para bizcochos o para pan?",
-      "ca": "Aquesta [farina] és per a pastissos o per a pa?",
-      "it": "Questa [farina] è per torte o per il pane?"}}
-  ]
-},
-{
-  "id": "food.pasta",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A1",
-  "freq": 4,
-  "emoji": "🍝",
-  "gloss_en": "pasta",
-  "packs": ["first_72h"],
-  "note": "In Spain 'la pasta' also means money, in slang. In Italy 'la pasta' is the dish's base; pasta fresca is fresh.",
-  "forms": {
-    "en": {"lemma": "pasta"},
-    "fr": {"lemma": "pâtes", "gender": "f", "article": "les", "note": "Always plural in French."},
-    "ar": {"lemma": "معكرونة", "vocalized": "مَعْكَرُونَة", "gender": "f"},
-    "es": {"lemma": "pasta", "gender": "f", "article": "la", "plural": "pastas", "ipa": "ˈpasta"},
-    "ca": {"lemma": "pasta", "gender": "f", "article": "la", "plural": "pastes", "ipa": "ˈpastə"},
-    "it": {"lemma": "pasta", "gender": "f", "article": "la", "plural": "paste", "ipa": "ˈpasta"}
-  },
-  "etymology": [
-    {"langs": ["es", "ca", "it", "fr", "en"], "source_lang": "grc", "form": "pastē", "gloss": "barley porridge, paste", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "it", "type": "cognate", "note": "pasta ~ pasta. Same word, same gender."},
-    {"a": "ca", "b": "it", "type": "cognate"},
-    {"a": "es", "b": "fr", "type": "partial_cognate", "note": "French says 'des pâtes' (plural, no accent-free pasta). Same root, different form."}
-  ],
-  "examples": [
-    {"register": "informal", "text": {
-      "en": "Tonight I'm making pasta with tomato.",
-      "fr": "Ce soir, je fais des pâtes à la tomate.",
-      "ar": "سأعد المعكرونة بالطماطم الليلة.",
-      "es": "Esta noche hago [pasta] con tomate.",
-      "ca": "Aquesta nit faig [pasta] amb tomàquet.",
-      "it": "Stasera preparo la [pasta] al pomodoro."}},
-    {"register": "neutral", "text": {
-      "en": "Cook the pasta for eight minutes, then drain it.",
-      "fr": "Faites cuire les pâtes huit minutes, puis égouttez-les.",
-      "ar": "اطبخ المعكرونة ثماني دقائق ثم صفّها.",
-      "es": "Cuece la [pasta] ocho minutos y escúrrela.",
-      "ca": "Cou la [pasta] vuit minuts i escorre-la.",
-      "it": "Cuoci la [pasta] otto minuti e scolala."}}
-  ]
-},
-{
-  "id": "food.couscous",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A2",
-  "freq": 2,
-  "emoji": "🥣",
-  "gloss_en": "couscous",
-  "packs": [],
-  "forms": {
-    "en": {"lemma": "couscous"},
-    "fr": {"lemma": "couscous", "gender": "m", "article": "le"},
-    "ar": {"lemma": "كسكس", "vocalized": "كُسْكُس", "gender": "m"},
-    "es": {"lemma": "cuscús", "gender": "m", "article": "el", "plural": "cuscuses", "ipa": "kusˈkus"},
-    "ca": {"lemma": "cuscús", "gender": "m", "article": "el", "ipa": "kusˈkus"},
-    "it": {"lemma": "cous cous", "gender": "m", "article": "il", "ipa": "ˈkus kus"}
-  },
-  "etymology": [
-    {"langs": ["es", "ca", "it", "fr", "en"], "source_lang": "ar", "form": "kuskus", "form_native": "كُسْكُس", "gloss": "couscous", "note": "Maghrebi Arabic word. It may be older and come from Berber; this part is not certain.", "confidence": "medium"}
-  ],
-  "links": [
-    {"a": "es", "b": "ar", "type": "loan", "note": "cuscús from Maghrebi Arabic kuskus."},
-    {"a": "es", "b": "fr", "type": "cognate", "note": "cuscús ~ couscous. Same word, French spelling."}
-  ],
-  "examples": [
-    {"register": "informal", "text": {
-      "en": "Tonight we're having couscous with vegetables.",
-      "fr": "Ce soir, on mange du couscous aux légumes.",
-      "ar": "سنتعشى الليلة كُسْكُسًا مع الخضروات.",
-      "es": "Esta noche cenamos [cuscús] con verduras.",
-      "ca": "Aquesta nit sopem [cuscús] amb verdures.",
-      "it": "Stasera prepariamo del [cous cous] con verdure."}}
-  ]
-},
-{
-  "id": "food.lentils",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A2",
-  "freq": 3,
-  "emoji": "🫘",
-  "gloss_en": "lentils",
-  "packs": [],
-  "note": "Spanish 'lentejas' is always plural in use, with 'las'. Spanish stews with lentils often include chorizo.",
-  "forms": {
-    "en": {"lemma": "lentils"},
-    "fr": {"lemma": "lentilles", "gender": "f", "article": "les"},
-    "ar": {"lemma": "عدس", "vocalized": "عَدَس", "gender": "m"},
-    "es": {"lemma": "lentejas", "gender": "f", "article": "las", "ipa": "lenˈtexas"},
-    "ca": {"lemma": "llenties", "gender": "f", "article": "les", "ipa": "ʎənˈties"},
-    "it": {"lemma": "lenticchie", "gender": "f", "article": "le", "ipa": "lenˈtikkje"}
-  },
-  "etymology": [
-    {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "lenticula", "gloss": "lentil", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "fr", "type": "cognate", "note": "lentejas ~ lentilles"},
-    {"a": "es", "b": "ca", "type": "cognate", "note": "lentejas ~ llenties"},
-    {"a": "es", "b": "it", "type": "partial_cognate", "note": "lenticchie is from the same Latin word, but the Italian sounds more different."}
-  ],
-  "examples": [
-    {"register": "informal", "text": {
-      "en": "Today we're making a lentil stew with sausage.",
-      "fr": "Aujourd'hui on fait un ragoût de lentilles avec de la saucisse.",
-      "ar": "سنعد اليوم طبقاً من العدس مع السجق.",
-      "es": "Hoy hacemos un guiso de [lentejas] con chorizo.",
-      "ca": "Avui fem un guisat de [llenties] amb botifarra.",
-      "it": "Oggi preparo una zuppa di [lenticchie] con la salsiccia."}},
-    {"register": "neutral", "text": {
-      "en": "Lentils are cheap and very good for you.",
-      "fr": "Les lentilles sont bon marché et très bonnes pour la santé.",
-      "ar": "العدس رخيص وصحي جدًا.",
-      "es": "Las [lentejas] son baratas y muy sanas.",
-      "ca": "Les [llenties] són barates i molt sanes.",
-      "it": "Le [lenticchie] costano poco e fanno molto bene."}}
-  ]
-},
-{
-  "id": "food.chickpeas",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A2",
-  "freq": 3,
-  "emoji": "🫛",
-  "gloss_en": "chickpeas",
-  "packs": [],
-  "note": "In Spain 'garbanzos' is used for the dried and cooked peas; cocido madrileño is built on them.",
-  "forms": {
-    "en": {"lemma": "chickpeas"},
-    "fr": {"lemma": "pois chiches", "gender": "m", "article": "les", "note": "'Pois' alone means peas."},
-    "ar": {"lemma": "حمص", "vocalized": "حِمَّص", "gender": "m"},
-    "es": {"lemma": "garbanzos", "gender": "m", "article": "los", "ipa": "ɡarˈβanθos"},
-    "ca": {"lemma": "cigrons", "gender": "m", "article": "els", "ipa": "siˈɣɾons"},
-    "it": {"lemma": "ceci", "gender": "m", "article": "i", "ipa": "ˈtʃɛːtʃi"}
-  },
-  "links": [
-    {"a": "es", "b": "ca", "type": "divergent", "note": "garbanzos and cigrons are different words. Don't mix them."},
-    {"a": "fr", "b": "en", "type": "false_friend", "note": "'pois' looks like the English 'peas', but chickpeas are 'pois chiches'."},
-    {"a": "es", "b": "ar", "type": "loan", "note": "Arabic ḥummuṣ is the same plant. The Spanish word is not an Arabic loan, so this link is only about the name."}
-  ],
-  "examples": [
-    {"register": "neutral", "text": {
-      "en": "There are chickpeas in the salad.",
-      "fr": "Il y a des pois chiches dans la salade.",
-      "ar": "في السلطة حمص.",
-      "es": "Hoy hay cocido con [garbanzos] y chorizo.",
-      "ca": "Avui fem una sopa de [cigrons] amb verdura.",
-      "it": "Oggi preparo una zuppa di [ceci] con le verdure."}},
-    {"register": "informal", "text": {
-      "en": "Can you buy chickpeas when you go to the shop?",
-      "fr": "Tu peux acheter des pois chiches quand tu vas au magasin ?",
-      "ar": "هل يمكنك شراء الحمص عندما تذهب إلى المتجر؟",
-      "es": "¿Puedes comprar [garbanzos] cuando vayas a la tienda?",
-      "ca": "Pots comprar [cigrons] quan vagis a la botiga?",
-      "it": "Puoi comprare dei [ceci] quando vai al negozio?"}}
-  ]
-},
-{
-  "id": "food.beans",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A2",
-  "freq": 3,
-  "emoji": "🫘",
-  "gloss_en": "white beans (dried)",
-  "packs": [],
-  "note": "Spain says 'alubias' or 'judías'; Barcelona says 'mongetes'. Don't say 'frijoles' in Spain: that is the Latin American word.",
-  "forms": {
-    "en": {"lemma": "beans"},
-    "fr": {"lemma": "haricots blancs", "gender": "m", "article": "les"},
-    "ar": {"lemma": "فاصوليا", "vocalized": "فَاصُولْيَا"},
-    "es": {"lemma": "alubias", "gender": "f", "article": "las", "ipa": "aˈluβjas"},
-    "ca": {"lemma": "mongetes", "gender": "f", "article": "les", "ipa": "mʊnˈʒɛtəs"},
-    "it": {"lemma": "fagioli", "gender": "m", "article": "i", "ipa": "faˈdʒɔli"}
-  },
-  "etymology": [
-    {"langs": ["es"], "source_lang": "ar", "form": "al-lūbiyā", "form_native": "اللوبيا", "gloss": "black-eyed bean, cowpea", "note": "Given in dictionaries as an Arabic loan; less certain than the others.", "confidence": "medium"}
-  ],
-  "links": [
-    {"a": "es", "b": "ca", "type": "divergent", "note": "alubias vs mongetes: different roots. Don't expect a match."},
-    {"a": "es", "b": "it", "type": "divergent", "note": "Spanish alubias, Italian fagioli: different roots."},
-    {"a": "es", "b": "fr", "type": "divergent", "note": "French haricots, Spanish judías/alubias. The French word is used for green beans too."}
-  ],
-  "examples": [
-    {"register": "neutral", "text": {
-      "en": "I'll cook white beans with garlic and olive oil.",
-      "fr": "Je vais cuisiner des haricots blancs à l'ail et à l'huile d'olive.",
-      "ar": "سأطبخ الفاصوليا البيضاء بالثوم وزيت الزيتون.",
-      "es": "Cocino [alubias] blancas con ajo y aceite.",
-      "ca": "Cuinaré [mongetes] blanques amb all i oli.",
-      "it": "Cucino dei [fagioli] bianchi con aglio e olio."}},
-    {"register": "informal", "text": {
-      "en": "We ate beans and bread for dinner.",
-      "fr": "On a mangé des haricots et du pain au dîner.",
-      "ar": "أكلنا الفاصوليا والخبز على العشاء.",
-      "es": "Cenamos [alubias] con pan.",
-      "ca": "Vam sopar [mongetes] amb pa.",
-      "it": "A cena abbiamo mangiato dei [fagioli] con il pane."}}
-  ]
-},
-{
-  "id": "food.vinegar",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A2",
-  "freq": 3,
-  "emoji": "🍶",
-  "gloss_en": "vinegar",
-  "packs": [],
-  "note": "Italian 'aceto' is vinegar, not oil. Oil in Italy is 'olio'.",
-  "forms": {
-    "en": {"lemma": "vinegar"},
-    "fr": {"lemma": "vinaigre", "gender": "m", "article": "le"},
-    "ar": {"lemma": "خل", "vocalized": "خَلّ", "gender": "m"},
-    "es": {"lemma": "vinagre", "gender": "m", "article": "el", "plural": "vinagres", "ipa": "biˈnaɣɾe"},
-    "ca": {"lemma": "vinagre", "gender": "m", "article": "el", "ipa": "biˈnaɣɾə"},
-    "it": {"lemma": "aceto", "gender": "m", "article": "l'", "plural": "aceti", "ipa": "aˈtʃeːto"}
-  },
-  "etymology": [
-    {"langs": ["es", "ca", "fr", "en"], "source_lang": "la", "form": "vinum acre", "gloss": "sour wine", "confidence": "high"},
-    {"langs": ["it"], "source_lang": "la", "form": "acetum", "gloss": "vinegar", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "ca", "type": "cognate", "note": "vinagre is the same word."},
-    {"a": "es", "b": "fr", "type": "cognate", "note": "vinagre ~ vinaigre"},
-    {"a": "es", "b": "it", "type": "false_friend", "note": "Italian aceto is vinegar. Spanish aceite is oil, Italian olio is oil. Don't mix aceto and aceite."}
-  ],
-  "examples": [
-    {"register": "informal", "text": {
-      "en": "Can you pass the vinegar?",
-      "fr": "Tu peux me passer le vinaigre ?",
-      "ar": "هل يمكنك أن تناولني الخل؟",
-      "es": "¿Me pasas el [vinagre]?",
-      "ca": "Em passes el [vinagre], si us plau?",
-      "it": "Mi passi l'[aceto], per favore?"}},
-    {"register": "neutral", "text": {
-      "en": "Dress the salad with oil and vinegar.",
-      "fr": "Assaisonnez la salade avec de l'huile et du vinaigre.",
-      "ar": "تبَّل السلطة بالزيت والخل.",
-      "es": "Aliña la ensalada con aceite y [vinagre].",
-      "ca": "Posa oli i [vinagre] a l'amanida.",
-      "it": "Condisci l'insalata con olio e [aceto]."}}
-  ]
-},
-{
-  "id": "food.black_pepper",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A2",
-  "freq": 3,
-  "emoji": "🌶️",
-  "gloss_en": "black pepper (spice)",
-  "packs": [],
-  "note": "Careful: 'pimiento' is the vegetable (bell pepper). 'Pimienta' is the spice. Catalan 'pebre' is the spice too.",
-  "forms": {
-    "en": {"lemma": "black pepper"},
-    "fr": {"lemma": "poivre", "gender": "m", "article": "le"},
-    "ar": {"lemma": "فلفل", "vocalized": "فِلْفِل", "gender": "m"},
-    "es": {"lemma": "pimienta", "gender": "f", "article": "la", "plural": "pimientas", "ipa": "piˈmjenta"},
-    "ca": {"lemma": "pebre", "gender": "m", "article": "el", "ipa": "ˈpɛβɾə"},
-    "it": {"lemma": "pepe", "gender": "m", "article": "il", "ipa": "ˈpeːpe"}
-  },
-  "etymology": [
-    {"langs": ["ca", "it", "fr", "en"], "source_lang": "la", "form": "piper", "gloss": "pepper", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "ca", "type": "divergent", "note": "pimienta vs pebre: Catalan comes from Latin piper, Spanish pimienta does not. Don't say 'pimienta' in Catalan."},
-    {"a": "ca", "b": "it", "type": "cognate", "note": "pebre ~ pepe"}
-  ],
-  "examples": [
-    {"register": "neutral", "text": {
-      "en": "Do you want some pepper on it?",
-      "fr": "Vous voulez du poivre dessus ?",
-      "ar": "هل تريد فلفلاً عليه؟",
-      "es": "¿Le pongo [pimienta]?",
-      "ca": "Hi poso una mica de [pebre]?",
-      "it": "Vuole un po' di [pepe]?"}},
-    {"register": "informal", "text": {
-      "en": "Add a bit of black pepper to the eggs.",
-      "fr": "Ajoute un peu de poivre aux œufs.",
-      "ar": "أضف القليل من الفلفل الأسود إلى البيض.",
-      "es": "Echa un poco de [pimienta] a los huevos.",
-      "ca": "Posa una mica de [pebre] als ous.",
-      "it": "Metti un po' di [pepe] nelle uova."}}
-  ]
-},
-{
-  "id": "food.saffron",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "B1",
-  "freq": 2,
-  "emoji": "🌼",
-  "gloss_en": "saffron",
-  "packs": [],
-  "note": "Saffron is the expensive spice in paella and risotto. In Spain it is sold in small packets (hebras = threads).",
-  "forms": {
-    "en": {"lemma": "saffron"},
-    "fr": {"lemma": "safran", "gender": "m", "article": "le"},
-    "ar": {"lemma": "زعفران", "vocalized": "زَعْفَرَان", "gender": "m"},
-    "es": {"lemma": "azafrán", "gender": "m", "article": "el", "plural": "azafranes", "ipa": "aθaˈfɾan"},
-    "ca": {"lemma": "safrà", "gender": "m", "article": "el", "ipa": "səˈfɾa"},
-    "it": {"lemma": "zafferano", "gender": "m", "article": "lo", "ipa": "dzaffeˈraːno"}
-  },
-  "etymology": [
-    {"langs": ["es"], "source_lang": "ar", "form": "az-za'farān", "form_native": "الزعفران", "gloss": "saffron", "note": "The article al- fused, like in azúcar and aceite.", "confidence": "high"},
-    {"langs": ["ca", "fr", "it", "en"], "source_lang": "ar", "form": "za'farān", "form_native": "زَعْفَرَان", "gloss": "saffron", "note": "Same Arabic root, reached these languages by a different route.", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "ar", "type": "loan", "note": "azafrán = az-za'farān. Your Arabic gives you this one."},
-    {"a": "es", "b": "ca", "type": "cognate", "note": "azafrán ~ safrà. Catalan dropped the az-."},
-    {"a": "es", "b": "it", "type": "partial_cognate", "note": "zafferano comes from the same Arabic root, but the Italian sound is different."},
-    {"a": "fr", "b": "en", "type": "cognate", "note": "safran ~ saffron"}
-  ],
-  "examples": [
-    {"register": "neutral", "text": {
-      "en": "This paella has saffron in it.",
-      "fr": "Cette paella contient du safran.",
-      "ar": "هذه الباييلا فيها الزعفران.",
-      "es": "Esta paella lleva [azafrán].",
-      "ca": "Aquest arròs du [safrà].",
-      "it": "Questo risotto ha lo [zafferano]."}}
-  ]
-},
-{
-  "id": "food.honey",
-  "subtheme": "staples",
-  "pos": "noun",
-  "cefr": "A2",
-  "freq": 3,
-  "emoji": "🍯",
-  "gloss_en": "honey",
-  "packs": [],
-  "forms": {
-    "en": {"lemma": "honey"},
-    "fr": {"lemma": "miel", "gender": "m", "article": "le"},
-    "ar": {"lemma": "عسل", "vocalized": "عَسَل", "gender": "m"},
-    "es": {"lemma": "miel", "gender": "f", "article": "la", "plural": "mieles", "ipa": "ˈmjel"},
-    "ca": {"lemma": "mel", "gender": "f", "article": "la", "plural": "meles", "ipa": "mɛl"},
-    "it": {"lemma": "miele", "gender": "m", "article": "il", "plural": "mieli", "ipa": "ˈmjɛːle"}
-  },
-  "etymology": [
-    {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "mel", "gloss": "honey", "confidence": "high"}
-  ],
-  "links": [
-    {"a": "es", "b": "fr", "type": "cognate", "note": "miel is identical in Spanish and French. Gender differs: la miel (es) vs le miel (fr)."},
-    {"a": "es", "b": "ca", "type": "cognate", "note": "miel ~ mel"},
-    {"a": "es", "b": "it", "type": "partial_cognate", "note": "miele is the Italian form. Gender flip: la miel vs il miele."}
-  ],
-  "examples": [
-    {"register": "informal", "text": {
-      "en": "I drink tea with honey when I have a cough.",
-      "fr": "Je bois du thé au miel quand j'ai toux.",
-      "ar": "أشرب الشاي بالعسل عندما أسعل.",
-      "es": "Tomo té con [miel] cuando tengo tos.",
-      "ca": "Bec te amb [mel] quan tinc tos.",
-      "it": "Bevo il tè con il [miele] quando ho la tosse."}},
-    {"register": "neutral", "text": {
-      "en": "Is there rosemary honey at the supermarket?",
-      "fr": "Il y a du miel de romarin au supermarché ?",
-      "ar": "هل يوجد عسل إكليل الجبل في السوبر ماركت؟",
-      "es": "¿Hay [miel] de romero en el supermercado?",
-      "ca": "Hi ha [mel] de romaní al supermercat?",
-      "it": "C'è del [miele] di rosmarino al supermercato?"}}
+  "schema_version": 1,
+  "theme": "food",
+  "concepts": [
+    {
+      "id": "food.oil",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🫒",
+      "gloss_en": "oil (cooking / olive oil)",
+      "packs": [],
+      "note": "In Spain 'aceite' almost always means olive oil (aceite de oliva). Breakfast classic: pan con tomate y aceite.",
+      "forms": {
+        "en": {
+          "lemma": "oil"
+        },
+        "fr": {
+          "lemma": "huile",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "زيت",
+          "vocalized": "زَيْت",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "aceite",
+          "gender": "m",
+          "article": "el",
+          "plural": "aceites",
+          "ipa": "aˈθejte"
+        },
+        "ca": {
+          "lemma": "oli",
+          "gender": "m",
+          "article": "l'",
+          "plural": "olis",
+          "ipa": "ˈɔli"
+        },
+        "it": {
+          "lemma": "olio",
+          "gender": "m",
+          "article": "l'",
+          "plural": "oli",
+          "ipa": "ˈɔːljo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "az-zayt",
+          "form_native": "الزيت",
+          "gloss": "the oil",
+          "note": "Andalusi Arabic loan: the article al- fused into the word, like in azúcar, aceituna, almohada.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "oleum",
+          "gloss": "olive oil",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "aceite = al-zayt → az-zayt. Your Arabic gives you this one for free."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "oli ~ huile (both from oleum)"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish took the Arabic word, Catalan kept the Latin one. Don't say 'aceite' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you pass me the oil?",
+            "fr": "Tu peux me passer l'huile ?",
+            "ar": "هل يمكنك أن تناولني الزيت؟",
+            "es": "¿Me pasas el [aceite]?",
+            "ca": "Em passes l'[oli]?",
+            "it": "Mi passi l'[olio]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We cook everything with olive oil.",
+            "fr": "On cuisine tout à l'huile d'olive.",
+            "ar": "نطبخ كل شيء بزيت الزيتون.",
+            "es": "Cocinamos todo con [aceite] de oliva.",
+            "ca": "Cuinem tot amb [oli] d'oliva.",
+            "it": "Cuciniamo tutto con l'[olio] d'oliva."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.salt",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧂",
+      "gloss_en": "salt",
+      "packs": [],
+      "forms": {
+        "en": {
+          "lemma": "salt"
+        },
+        "fr": {
+          "lemma": "sel",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ملح",
+          "vocalized": "مِلْح",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "sal",
+          "gender": "f",
+          "article": "la",
+          "plural": "sales",
+          "ipa": "sal"
+        },
+        "ca": {
+          "lemma": "sal",
+          "gender": "f",
+          "article": "la",
+          "plural": "sals",
+          "ipa": "sal"
+        },
+        "it": {
+          "lemma": "sale",
+          "gender": "m",
+          "article": "il",
+          "plural": "sali",
+          "ipa": "ˈsaːle"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "sal",
+          "gloss": "salt",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "sal ~ sel (same Latin root)"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "sal ~ sale. Gender differs: la sal, il sale."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you pass the salt, please?",
+            "fr": "Tu peux me passer le sel, s'il te plaît ?",
+            "ar": "هل يمكنك أن تناولني الملح من فضلك؟",
+            "es": "¿Me pasas la [sal], por favor?",
+            "ca": "Em passes la [sal], si us plau?",
+            "it": "Mi passi il [sale], per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Add a little salt to the boiling water.",
+            "fr": "Ajoute un peu de sel dans l'eau bouillante.",
+            "ar": "أضف قليلاً من الملح إلى الماء المغلي.",
+            "es": "Añade un poco de [sal] al agua hirviendo.",
+            "ca": "Afegeix una mica de [sal] a l'aigua bullent.",
+            "it": "Aggiungi un po' di [sale] all'acqua bollente."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.sugar",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍬",
+      "gloss_en": "sugar",
+      "packs": [],
+      "note": "Ask for 'sin azúcar' for coffee without sugar. Italian bars usually leave sugar sachets on the counter.",
+      "forms": {
+        "en": {
+          "lemma": "sugar"
+        },
+        "fr": {
+          "lemma": "sucre",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "سكر",
+          "vocalized": "سُكَّر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "azúcar",
+          "gender": "m",
+          "article": "el",
+          "plural": "azúcares",
+          "ipa": "aˈθukaɾ"
+        },
+        "ca": {
+          "lemma": "sucre",
+          "gender": "m",
+          "article": "el",
+          "plural": "sucres",
+          "ipa": "ˈsukɾə"
+        },
+        "it": {
+          "lemma": "zucchero",
+          "gender": "m",
+          "article": "lo",
+          "plural": "zuccheri",
+          "ipa": "ˈtsukkero"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "as-sukkar",
+          "form_native": "السكر",
+          "gloss": "sugar",
+          "note": "The article al- fused into azúcar, as in aceite and aceituna.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca",
+            "fr",
+            "it"
+          ],
+          "source_lang": "ar",
+          "form": "sukkar",
+          "form_native": "سُكَّر",
+          "gloss": "sugar",
+          "note": "Same Arabic root, carried into Europe via Italian and Provençal.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "azúcar = as-sukkar. The Arabic is almost the same word."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "azúcar ~ sucre. Same Arabic source; Catalan dropped the az-."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "azúcar ~ sucre. Watch the gender: el azúcar, le sucre."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "zucchero is the same Arabic word on a different path. Hard to spot, so learn it as a new word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you want sugar in your coffee?",
+            "fr": "Vous voulez du sucre dans votre café ?",
+            "ar": "هل تريد سكرًا في قهوتك؟",
+            "es": "¿Le echo [azúcar] al café?",
+            "ca": "Vols [sucre] al cafè?",
+            "it": "Vuole lo [zucchero] nel caffè?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I don't take sugar, thanks.",
+            "fr": "Je ne prends pas de sucre, merci.",
+            "ar": "لا أضع سكرًا، شكرًا.",
+            "es": "No tomo [azúcar], gracias.",
+            "ca": "No en prenc de [sucre], gràcies.",
+            "it": "Non prendo lo [zucchero], grazie."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.rice",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍚",
+      "gloss_en": "rice",
+      "packs": [],
+      "note": "Spanish and Catalan rice dishes (paella, arròs negre) use short grain. Italian risotto uses different rice (arborio, carnaroli).",
+      "forms": {
+        "en": {
+          "lemma": "rice"
+        },
+        "fr": {
+          "lemma": "riz",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "أرز",
+          "vocalized": "أُرْزّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "arroz",
+          "gender": "m",
+          "article": "el",
+          "plural": "arroces",
+          "ipa": "aˈroθ"
+        },
+        "ca": {
+          "lemma": "arròs",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "əˈrɔs"
+        },
+        "it": {
+          "lemma": "riso",
+          "gender": "m",
+          "article": "il",
+          "plural": "risi",
+          "ipa": "ˈriːzo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "ar",
+          "form": "ar-ruzz",
+          "form_native": "الرُّزّ",
+          "gloss": "rice",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "oryza",
+          "gloss": "rice (via Greek)",
+          "note": "Italian riso comes from Latin oryza, not from Arabic. French riz is borrowed from Italian.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "arroz = ar-ruzz. Your Arabic gives you this one for free."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "arroz ~ arròs"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish arroz is Arabic, Italian riso is Latin. Don't expect a match."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "riso ~ riz. The French word came from Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like rice with vegetables, please.",
+            "fr": "Je voudrais du riz avec des légumes, s'il vous plaît.",
+            "ar": "أريد أرزًا مع الخضروات من فضلك.",
+            "es": "Quiero [arroz] con verduras, por favor.",
+            "ca": "Voldria [arròs] amb verdures, si us plau.",
+            "it": "Vorrei del [riso] con le verdure, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We're having rice and beans tonight.",
+            "fr": "On mange du riz et des haricots ce soir.",
+            "ar": "سنتناول الأرز والفاصوليا الليلة.",
+            "es": "Esta noche comemos [arroz] con alubias.",
+            "ca": "Aquesta nit sopem [arròs] amb mongetes.",
+            "it": "Stasera mangiamo del [riso] con i fagioli."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.flour",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌾",
+      "gloss_en": "flour",
+      "packs": [],
+      "forms": {
+        "en": {
+          "lemma": "flour"
+        },
+        "fr": {
+          "lemma": "farine",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "دقيق",
+          "vocalized": "دَقِيق",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "harina",
+          "gender": "f",
+          "article": "la",
+          "plural": "harinas",
+          "ipa": "aˈɾina"
+        },
+        "ca": {
+          "lemma": "farina",
+          "gender": "f",
+          "article": "la",
+          "plural": "farines",
+          "ipa": "fəˈɾinə"
+        },
+        "it": {
+          "lemma": "farina",
+          "gender": "f",
+          "article": "la",
+          "plural": "farine",
+          "ipa": "faˈriːna"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "farina",
+          "gloss": "meal, flour",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "harina ~ farine"
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "farina is the same word in both"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need flour to make bread.",
+            "fr": "Il me faut de la farine pour faire du pain.",
+            "ar": "أحتاج إلى دقيق لأصنع الخبز.",
+            "es": "Necesito [harina] para hacer pan.",
+            "ca": "Necessito [farina] per fer pa.",
+            "it": "Mi serve della [farina] per fare il pane."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is this flour for cakes or for bread?",
+            "fr": "Cette farine, c'est pour les gâteaux ou pour le pain ?",
+            "ar": "هل هذا الدقيق للكعك أم للخبز؟",
+            "es": "¿Esta [harina] es para bizcochos o para pan?",
+            "ca": "Aquesta [farina] és per a pastissos o per a pa?",
+            "it": "Questa [farina] è per torte o per il pane?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.pasta",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍝",
+      "gloss_en": "pasta",
+      "packs": [],
+      "note": "In Spain 'la pasta' also means money, in slang. In Italy 'la pasta' is the dish's base; pasta fresca is fresh.",
+      "forms": {
+        "en": {
+          "lemma": "pasta"
+        },
+        "fr": {
+          "lemma": "pâtes",
+          "gender": "f",
+          "article": "les",
+          "note": "Always plural in French."
+        },
+        "ar": {
+          "lemma": "معكرونة",
+          "vocalized": "مَعْكَرُونَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "pasta",
+          "gender": "f",
+          "article": "la",
+          "plural": "pastas",
+          "ipa": "ˈpasta"
+        },
+        "ca": {
+          "lemma": "pasta",
+          "gender": "f",
+          "article": "la",
+          "plural": "pastes",
+          "ipa": "ˈpastə"
+        },
+        "it": {
+          "lemma": "pasta",
+          "gender": "f",
+          "article": "la",
+          "plural": "paste",
+          "ipa": "ˈpasta"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "grc",
+          "form": "pastē",
+          "gloss": "barley porridge, paste",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pasta ~ pasta. Same word, same gender."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French says 'des pâtes' (plural, no accent-free pasta). Same root, different form."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Tonight I'm making pasta with tomato.",
+            "fr": "Ce soir, je fais des pâtes à la tomate.",
+            "ar": "سأعد المعكرونة بالطماطم الليلة.",
+            "es": "Esta noche hago [pasta] con tomate.",
+            "ca": "Aquesta nit faig [pasta] amb tomàquet.",
+            "it": "Stasera preparo la [pasta] al pomodoro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Cook the pasta for eight minutes, then drain it.",
+            "fr": "Faites cuire les pâtes huit minutes, puis égouttez-les.",
+            "ar": "اطبخ المعكرونة ثماني دقائق ثم صفّها.",
+            "es": "Cuece la [pasta] ocho minutos y escúrrela.",
+            "ca": "Cou la [pasta] vuit minuts i escorre-la.",
+            "it": "Cuoci la [pasta] otto minuti e scolala."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.couscous",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🥣",
+      "gloss_en": "couscous",
+      "packs": [],
+      "forms": {
+        "en": {
+          "lemma": "couscous"
+        },
+        "fr": {
+          "lemma": "couscous",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "كسكس",
+          "vocalized": "كُسْكُس",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cuscús",
+          "gender": "m",
+          "article": "el",
+          "plural": "cuscuses",
+          "ipa": "kusˈkus"
+        },
+        "ca": {
+          "lemma": "cuscús",
+          "gender": "m",
+          "article": "el",
+          "ipa": "kusˈkus"
+        },
+        "it": {
+          "lemma": "cous cous",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈkus kus"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "ar",
+          "form": "kuskus",
+          "form_native": "كُسْكُس",
+          "gloss": "couscous",
+          "note": "Maghrebi Arabic word. It may be older and come from Berber; this part is not certain.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "cuscús from Maghrebi Arabic kuskus."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cuscús ~ couscous. Same word, French spelling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Tonight we're having couscous with vegetables.",
+            "fr": "Ce soir, on mange du couscous aux légumes.",
+            "ar": "سنتعشى الليلة كُسْكُسًا مع الخضروات.",
+            "es": "Esta noche cenamos [cuscús] con verduras.",
+            "ca": "Aquesta nit sopem [cuscús] amb verdures.",
+            "it": "Stasera prepariamo del [cous cous] con verdure."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.lentils",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🫘",
+      "gloss_en": "lentils",
+      "packs": [],
+      "note": "Spanish 'lentejas' is always plural in use, with 'las'. Spanish stews with lentils often include chorizo.",
+      "forms": {
+        "en": {
+          "lemma": "lentils"
+        },
+        "fr": {
+          "lemma": "lentilles",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "عدس",
+          "vocalized": "عَدَس",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "lentejas",
+          "gender": "f",
+          "article": "las",
+          "ipa": "lenˈtexas"
+        },
+        "ca": {
+          "lemma": "llenties",
+          "gender": "f",
+          "article": "les",
+          "ipa": "ʎənˈties"
+        },
+        "it": {
+          "lemma": "lenticchie",
+          "gender": "f",
+          "article": "le",
+          "ipa": "lenˈtikkje"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "lenticula",
+          "gloss": "lentil",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "lentejas ~ lentilles"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "lentejas ~ llenties"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "lenticchie is from the same Latin word, but the Italian sounds more different."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Today we're making a lentil stew with sausage.",
+            "fr": "Aujourd'hui on fait un ragoût de lentilles avec de la saucisse.",
+            "ar": "سنعد اليوم طبقاً من العدس مع السجق.",
+            "es": "Hoy hacemos un guiso de [lentejas] con chorizo.",
+            "ca": "Avui fem un guisat de [llenties] amb botifarra.",
+            "it": "Oggi preparo una zuppa di [lenticchie] con la salsiccia."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Lentils are cheap and very good for you.",
+            "fr": "Les lentilles sont bon marché et très bonnes pour la santé.",
+            "ar": "العدس رخيص وصحي جدًا.",
+            "es": "Las [lentejas] son baratas y muy sanas.",
+            "ca": "Les [llenties] són barates i molt sanes.",
+            "it": "Le [lenticchie] costano poco e fanno molto bene."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.chickpeas",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🫛",
+      "gloss_en": "chickpeas",
+      "packs": [],
+      "note": "In Spain 'garbanzos' is used for the dried and cooked peas; cocido madrileño is built on them.",
+      "forms": {
+        "en": {
+          "lemma": "chickpeas"
+        },
+        "fr": {
+          "lemma": "pois chiches",
+          "gender": "m",
+          "article": "les",
+          "note": "'Pois' alone means peas."
+        },
+        "ar": {
+          "lemma": "حمص",
+          "vocalized": "حِمَّص",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "garbanzos",
+          "gender": "m",
+          "article": "los",
+          "ipa": "ɡarˈβanθos"
+        },
+        "ca": {
+          "lemma": "cigrons",
+          "gender": "m",
+          "article": "els",
+          "ipa": "siˈɣɾons"
+        },
+        "it": {
+          "lemma": "ceci",
+          "gender": "m",
+          "article": "i",
+          "ipa": "ˈtʃɛːtʃi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "garbanzos and cigrons are different words. Don't mix them."
+        },
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "false_friend",
+          "note": "'pois' looks like the English 'peas', but chickpeas are 'pois chiches'."
+        },
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "Arabic ḥummuṣ is the same plant. The Spanish word is not an Arabic loan, so this link is only about the name."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There are chickpeas in the salad.",
+            "fr": "Il y a des pois chiches dans la salade.",
+            "ar": "في السلطة حمص.",
+            "es": "Hoy hay cocido con [garbanzos] y chorizo.",
+            "ca": "Avui fem una sopa de [cigrons] amb verdura.",
+            "it": "Oggi preparo una zuppa di [ceci] con le verdure."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you buy chickpeas when you go to the shop?",
+            "fr": "Tu peux acheter des pois chiches quand tu vas au magasin ?",
+            "ar": "هل يمكنك شراء الحمص عندما تذهب إلى المتجر؟",
+            "es": "¿Puedes comprar [garbanzos] cuando vayas a la tienda?",
+            "ca": "Pots comprar [cigrons] quan vagis a la botiga?",
+            "it": "Puoi comprare dei [ceci] quando vai al negozio?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.beans",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🫘",
+      "gloss_en": "white beans (dried)",
+      "packs": [],
+      "note": "Spain says 'alubias' or 'judías'; Barcelona says 'mongetes'. Don't say 'frijoles' in Spain: that is the Latin American word.",
+      "forms": {
+        "en": {
+          "lemma": "beans"
+        },
+        "fr": {
+          "lemma": "haricots blancs",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "فاصوليا",
+          "vocalized": "فَاصُولْيَا"
+        },
+        "es": {
+          "lemma": "alubias",
+          "gender": "f",
+          "article": "las",
+          "ipa": "aˈluβjas"
+        },
+        "ca": {
+          "lemma": "mongetes",
+          "gender": "f",
+          "article": "les",
+          "ipa": "mʊnˈʒɛtəs"
+        },
+        "it": {
+          "lemma": "fagioli",
+          "gender": "m",
+          "article": "i",
+          "ipa": "faˈdʒɔli"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "al-lūbiyā",
+          "form_native": "اللوبيا",
+          "gloss": "black-eyed bean, cowpea",
+          "note": "Given in dictionaries as an Arabic loan; less certain than the others.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "alubias vs mongetes: different roots. Don't expect a match."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish alubias, Italian fagioli: different roots."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French haricots, Spanish judías/alubias. The French word is used for green beans too."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll cook white beans with garlic and olive oil.",
+            "fr": "Je vais cuisiner des haricots blancs à l'ail et à l'huile d'olive.",
+            "ar": "سأطبخ الفاصوليا البيضاء بالثوم وزيت الزيتون.",
+            "es": "Cocino [alubias] blancas con ajo y aceite.",
+            "ca": "Cuinaré [mongetes] blanques amb all i oli.",
+            "it": "Cucino dei [fagioli] bianchi con aglio e olio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We ate beans and bread for dinner.",
+            "fr": "On a mangé des haricots et du pain au dîner.",
+            "ar": "أكلنا الفاصوليا والخبز على العشاء.",
+            "es": "Cenamos [alubias] con pan.",
+            "ca": "Vam sopar [mongetes] amb pa.",
+            "it": "A cena abbiamo mangiato dei [fagioli] con il pane."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.vinegar",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍶",
+      "gloss_en": "vinegar",
+      "packs": [],
+      "note": "Italian 'aceto' is vinegar, not oil. Oil in Italy is 'olio'.",
+      "forms": {
+        "en": {
+          "lemma": "vinegar"
+        },
+        "fr": {
+          "lemma": "vinaigre",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "خل",
+          "vocalized": "خَلّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "vinagre",
+          "gender": "m",
+          "article": "el",
+          "plural": "vinagres",
+          "ipa": "biˈnaɣɾe"
+        },
+        "ca": {
+          "lemma": "vinagre",
+          "gender": "m",
+          "article": "el",
+          "ipa": "biˈnaɣɾə"
+        },
+        "it": {
+          "lemma": "aceto",
+          "gender": "m",
+          "article": "l'",
+          "plural": "aceti",
+          "ipa": "aˈtʃeːto"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "vinum acre",
+          "gloss": "sour wine",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "acetum",
+          "gloss": "vinegar",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "vinagre is the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "vinagre ~ vinaigre"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Italian aceto is vinegar. Spanish aceite is oil, Italian olio is oil. Don't mix aceto and aceite."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you pass the vinegar?",
+            "fr": "Tu peux me passer le vinaigre ?",
+            "ar": "هل يمكنك أن تناولني الخل؟",
+            "es": "¿Me pasas el [vinagre]?",
+            "ca": "Em passes el [vinagre], si us plau?",
+            "it": "Mi passi l'[aceto], per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Dress the salad with oil and vinegar.",
+            "fr": "Assaisonnez la salade avec de l'huile et du vinaigre.",
+            "ar": "تبَّل السلطة بالزيت والخل.",
+            "es": "Aliña la ensalada con aceite y [vinagre].",
+            "ca": "Posa oli i [vinagre] a l'amanida.",
+            "it": "Condisci l'insalata con olio e [aceto]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.black_pepper",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌶️",
+      "gloss_en": "black pepper (spice)",
+      "packs": [],
+      "note": "Careful: 'pimiento' is the vegetable (bell pepper). 'Pimienta' is the spice. Catalan 'pebre' is the spice too.",
+      "forms": {
+        "en": {
+          "lemma": "black pepper"
+        },
+        "fr": {
+          "lemma": "poivre",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "فلفل",
+          "vocalized": "فِلْفِل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pimienta",
+          "gender": "f",
+          "article": "la",
+          "plural": "pimientas",
+          "ipa": "piˈmjenta"
+        },
+        "ca": {
+          "lemma": "pebre",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈpɛβɾə"
+        },
+        "it": {
+          "lemma": "pepe",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈpeːpe"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "piper",
+          "gloss": "pepper",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "pimienta vs pebre: Catalan comes from Latin piper, Spanish pimienta does not. Don't say 'pimienta' in Catalan."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "pebre ~ pepe"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you want some pepper on it?",
+            "fr": "Vous voulez du poivre dessus ?",
+            "ar": "هل تريد فلفلاً عليه؟",
+            "es": "¿Le pongo [pimienta]?",
+            "ca": "Hi poso una mica de [pebre]?",
+            "it": "Vuole un po' di [pepe]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Add a bit of black pepper to the eggs.",
+            "fr": "Ajoute un peu de poivre aux œufs.",
+            "ar": "أضف القليل من الفلفل الأسود إلى البيض.",
+            "es": "Echa un poco de [pimienta] a los huevos.",
+            "ca": "Posa una mica de [pebre] als ous.",
+            "it": "Metti un po' di [pepe] nelle uova."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.saffron",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🌼",
+      "gloss_en": "saffron",
+      "packs": [],
+      "note": "Saffron is the expensive spice in paella and risotto. In Spain it is sold in small packets (hebras = threads).",
+      "forms": {
+        "en": {
+          "lemma": "saffron"
+        },
+        "fr": {
+          "lemma": "safran",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "زعفران",
+          "vocalized": "زَعْفَرَان",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "azafrán",
+          "gender": "m",
+          "article": "el",
+          "plural": "azafranes",
+          "ipa": "aθaˈfɾan"
+        },
+        "ca": {
+          "lemma": "safrà",
+          "gender": "m",
+          "article": "el",
+          "ipa": "səˈfɾa"
+        },
+        "it": {
+          "lemma": "zafferano",
+          "gender": "m",
+          "article": "lo",
+          "ipa": "dzaffeˈraːno"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "az-za'farān",
+          "form_native": "الزعفران",
+          "gloss": "saffron",
+          "note": "The article al- fused, like in azúcar and aceite.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca",
+            "fr",
+            "it",
+            "en"
+          ],
+          "source_lang": "ar",
+          "form": "za'farān",
+          "form_native": "زَعْفَرَان",
+          "gloss": "saffron",
+          "note": "Same Arabic root, reached these languages by a different route.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "azafrán = az-za'farān. Your Arabic gives you this one."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "azafrán ~ safrà. Catalan dropped the az-."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "zafferano comes from the same Arabic root, but the Italian sound is different."
+        },
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "cognate",
+          "note": "safran ~ saffron"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This paella has saffron in it.",
+            "fr": "Cette paella contient du safran.",
+            "ar": "هذه الباييلا فيها الزعفران.",
+            "es": "Esta paella lleva [azafrán].",
+            "ca": "Aquest arròs du [safrà].",
+            "it": "Questo risotto ha lo [zafferano]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.honey",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍯",
+      "gloss_en": "honey",
+      "packs": [],
+      "forms": {
+        "en": {
+          "lemma": "honey"
+        },
+        "fr": {
+          "lemma": "miel",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عسل",
+          "vocalized": "عَسَل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "miel",
+          "gender": "f",
+          "article": "la",
+          "plural": "mieles",
+          "ipa": "ˈmjel"
+        },
+        "ca": {
+          "lemma": "mel",
+          "gender": "f",
+          "article": "la",
+          "plural": "meles",
+          "ipa": "mɛl"
+        },
+        "it": {
+          "lemma": "miele",
+          "gender": "m",
+          "article": "il",
+          "plural": "mieli",
+          "ipa": "ˈmjɛːle"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "mel",
+          "gloss": "honey",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "miel is identical in Spanish and French. Gender differs: la miel (es) vs le miel (fr)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "miel ~ mel"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "miele is the Italian form. Gender flip: la miel vs il miele."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I drink tea with honey when I have a cough.",
+            "fr": "Je bois du thé au miel quand j'ai toux.",
+            "ar": "أشرب الشاي بالعسل عندما أسعل.",
+            "es": "Tomo té con [miel] cuando tengo tos.",
+            "ca": "Bec te amb [mel] quan tinc tos.",
+            "it": "Bevo il tè con il [miele] quando ho la tosse."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there rosemary honey at the supermarket?",
+            "fr": "Il y a du miel de romarin au supermarché ?",
+            "ar": "هل يوجد عسل إكليل الجبل في السوبر ماركت؟",
+            "es": "¿Hay [miel] de romero en el supermercado?",
+            "ca": "Hi ha [mel] de romaní al supermercat?",
+            "it": "C'è del [miele] di rosmarino al supermercato?"
+          }
+        }
+      ]
+    }
   ]
 }
-]}

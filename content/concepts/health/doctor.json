@@ -1,0 +1,1219 @@
+{
+  "schema_version": 1,
+  "theme": "health",
+  "concepts": [
+    {
+      "id": "health.doctor",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧑‍⚕️",
+      "gloss_en": "doctor",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Spain you address a doctor as 'doctor/doctora' or 'doctor' + surname, and 'médico' is the job. In Italy 'dottore/dottoressa' is the polite form.",
+      "forms": {
+        "en": {
+          "lemma": "doctor"
+        },
+        "fr": {
+          "lemma": "médecin",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "طبيب",
+          "vocalized": "طَبِيب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "médico",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "doctor"
+          ],
+          "plural": "médicos",
+          "ipa": "ˈmeðiko"
+        },
+        "ca": {
+          "lemma": "metge",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "doctor"
+          ],
+          "plural": "metges",
+          "ipa": "ˈmɛdʒə"
+        },
+        "it": {
+          "lemma": "medico",
+          "gender": "m",
+          "article": "il",
+          "alt": [
+            "dottore"
+          ],
+          "plural": "medici",
+          "ipa": "ˈmɛːdiko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "médico ~ médecin, both from Latin medicus. Spanish has the word for 'doctor' too."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll ask the doctor about it tomorrow.",
+            "fr": "Je demanderai au médecin demain.",
+            "ar": "سأسأل الطبيب عن ذلك غدا.",
+            "es": "Mañana voy a preguntárselo al [médico].",
+            "ca": "Demà ho preguntaré al [metge].",
+            "it": "Domani lo chiederò al [medico]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is the doctor in? I have an appointment at ten.",
+            "fr": "Le médecin est là ? J'ai rendez-vous à dix heures.",
+            "ar": "هل الطبيب موجود؟ لدي موعد في العاشرة.",
+            "es": "¿Está el [médico]? Tengo cita a las diez.",
+            "ca": "Hi és el [metge]? Tinc cita a les deu.",
+            "it": "C'è il [medico]? Ho un appuntamento alle dieci."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.gp",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🩺",
+      "gloss_en": "family doctor / GP",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Spain you register with a 'médico de cabecera' at your health centre; you should always see them first. In Italy the 'medico di base' is assigned to you through the ASL (local health authority).",
+      "forms": {
+        "en": {
+          "lemma": "GP"
+        },
+        "fr": {
+          "lemma": "médecin généraliste",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "طبيب الأسرة",
+          "vocalized": "طَبِيب الأُسْرَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "médico de cabecera",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "médico de familia"
+          ],
+          "ipa": "ˈmeðiko ðe kaβeˈθeɾa"
+        },
+        "ca": {
+          "lemma": "metge de capçalera",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "metge de família"
+          ],
+          "ipa": "ˈmɛdʒə ðə kəpsəˈlɛɾə"
+        },
+        "it": {
+          "lemma": "medico di base",
+          "gender": "m",
+          "article": "il",
+          "alt": [
+            "medico di famiglia"
+          ],
+          "ipa": "ˈmɛːdiko di ˈbaːze"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cabecera ~ capçalera, both from the same Latin root (caput)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish says 'cabecera' (headboard) and Italian says 'base'. The same job, different metaphors."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My family doctor will refer me to a specialist.",
+            "fr": "Mon médecin généraliste va m'orienter vers un spécialiste.",
+            "ar": "سيحيلني طبيب الأسرة إلى أخصائي.",
+            "es": "Mi [médico de cabecera] me derivará a un especialista.",
+            "ca": "El meu [metge de capçalera] m'derivarà a un especialista.",
+            "it": "Il mio [medico di base] mi manderà da uno specialista."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Did you register with a GP when you arrived?",
+            "fr": "Vous êtes-vous inscrit chez un médecin généraliste en arrivant ?",
+            "ar": "هل سجلت لدى طبيب أسرة عند وصولك؟",
+            "es": "¿Te has registrado ya con un [médico de cabecera]?",
+            "ca": "Ja t'has registrat amb un [metge de capçalera]?",
+            "it": "Ti sei già registrato con un [medico di base]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.health_centre",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🏥",
+      "gloss_en": "health centre / primary care clinic",
+      "packs": [
+        "doctor_pharmacy",
+        "spain_paperwork"
+      ],
+      "note": "In Barcelona everyone says 'el CAP' (Centre d'Atenció Primària), spelled and said letter by letter. In Italy the 'ambulatorio' is a local clinic run by the ASL.",
+      "forms": {
+        "en": {
+          "lemma": "health centre"
+        },
+        "fr": {
+          "lemma": "centre de santé",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مركز صحي",
+          "vocalized": "مَرْكَز صِحِّيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "centro de salud",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "ambulatorio"
+          ],
+          "ipa": "ˈθentɾo ðe ˈsalud"
+        },
+        "ca": {
+          "lemma": "CAP",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "centre d'atenció primària"
+          ],
+          "ipa": "seaˈpe"
+        },
+        "it": {
+          "lemma": "ambulatorio",
+          "gender": "m",
+          "article": "l'",
+          "alt": [
+            "poliambulatorio"
+          ],
+          "ipa": "ambulaˈtɔːrjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish says 'centro de salud' and Catalan uses the acronym CAP. You'll hear 'centre de salut' in some places, but CAP is the everyday word in Barcelona."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italy's 'ambulatorio' is a clinic, not a health centre in the Spanish sense."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I go to the health centre on my street for check-ups.",
+            "fr": "Je vais au centre de santé de ma rue pour les contrôles.",
+            "ar": "أذهب إلى المركز الصحي في شارعي من أجل الفحوصات.",
+            "es": "Voy al [centro de salud] de mi barrio para los chequeos.",
+            "ca": "Vaig al [CAP] del meu barri per als controls.",
+            "it": "Vado all'[ambulatorio] del mio quartiere per i controlli."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the health centre open on Saturday mornings?",
+            "fr": "Le centre de santé est-il ouvert le samedi matin ?",
+            "ar": "هل المركز الصحي مفتوح صباح يوم السبت؟",
+            "es": "¿El [centro de salud] abre los sábados por la mañana?",
+            "ca": "El [CAP] obre els dissabtes al matí?",
+            "it": "L'[ambulatorio] è aperto il sabato mattina?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.medical_appointment",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📅",
+      "gloss_en": "medical appointment",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Book by phone, through the regional health app, or in person. 'Cita previa' is the general word; 'cita médica' is the one for a doctor.",
+      "forms": {
+        "en": {
+          "lemma": "medical appointment"
+        },
+        "fr": {
+          "lemma": "rendez-vous médical",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "موعد طبي",
+          "vocalized": "مَوْعِد طِبِّيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cita médica",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "cita con el médico"
+          ],
+          "ipa": "ˈθita ˈmeðika"
+        },
+        "ca": {
+          "lemma": "cita mèdica",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "cita amb el metge"
+          ],
+          "ipa": "ˈsitə ˈmɛdikə"
+        },
+        "it": {
+          "lemma": "appuntamento medico",
+          "gender": "m",
+          "article": "l'",
+          "alt": [
+            "visita medica"
+          ],
+          "ipa": "appuntaˈmɛnto ˈmɛːdiko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cita ~ cita: identical in both. Watch the Italian 'appuntamento', which is a different word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have a medical appointment on Thursday at ten.",
+            "fr": "J'ai un rendez-vous médical jeudi à dix heures.",
+            "ar": "لدي موعد طبي يوم الخميس في العاشرة.",
+            "es": "Tengo una [cita médica] el jueves a las diez.",
+            "ca": "Tinc una [cita mèdica] dijous a les deu.",
+            "it": "Ho un [appuntamento medico] giovedì alle dieci."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can I book a medical appointment for this week?",
+            "fr": "Puis-je prendre un rendez-vous médical pour cette semaine ?",
+            "ar": "هل يمكنني حجز موعد طبي لهذا الأسبوع؟",
+            "es": "¿Puedo pedir una [cita médica] para esta semana?",
+            "ca": "Puc demanar una [cita mèdica] per aquesta setmana?",
+            "it": "Posso fissare un [appuntamento medico] per questa settimana?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.specialist",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "👨‍⚕️",
+      "gloss_en": "specialist",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Spain you usually need a referral (derivación) from your GP before you see a specialist. Ask for it at the health centre.",
+      "forms": {
+        "en": {
+          "lemma": "specialist"
+        },
+        "fr": {
+          "lemma": "spécialiste",
+          "gender": "mf",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "أخصائي",
+          "vocalized": "أَخِصَّائِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "especialista",
+          "gender": "mf",
+          "article": "el",
+          "plural": "especialistas",
+          "ipa": "espeθjaˈlista"
+        },
+        "ca": {
+          "lemma": "especialista",
+          "gender": "mf",
+          "article": "l'",
+          "plural": "especialistes",
+          "ipa": "əspəsiəˈlistə"
+        },
+        "it": {
+          "lemma": "specialista",
+          "gender": "mf",
+          "article": "lo",
+          "plural": "specialisti",
+          "ipa": "spetʃaˈlista"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "especialista ~ specialista. Italian 'specialista' is the same word, with a different 'e' at the start."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My doctor sent me to a heart specialist.",
+            "fr": "Mon médecin m'a envoyé chez un spécialiste du cœur.",
+            "ar": "أرسلني طبيبي إلى أخصائي في أمراض القلب.",
+            "es": "Mi médico me ha derivado a un [especialista] de cardiología.",
+            "ca": "El meu metge m'ha derivat a un [especialista] de cardiologia.",
+            "it": "Il mio medico mi ha mandato da uno [specialista] di cardiologia."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "How long is the wait to see the specialist?",
+            "fr": "Combien de temps faut-il attendre pour voir le spécialiste ?",
+            "ar": "كم من الوقت يجب أن ننتظر لنرى الأخصائي؟",
+            "es": "¿Cuánto hay que esperar para ver al [especialista]?",
+            "ca": "Quant s'ha d'esperar per veure l'[especialista]?",
+            "it": "Quanto bisogna aspettare per vedere lo [specialista]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.nurse",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "👩‍⚕️",
+      "gloss_en": "nurse",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Spain 'enfermero/a' is the nurse, and in Catalan 'infermer/a'. Tell apart from the Italian 'infermiere', which is the same word for either gender.",
+      "forms": {
+        "en": {
+          "lemma": "nurse"
+        },
+        "fr": {
+          "lemma": "infirmier",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ممرض",
+          "vocalized": "مُمَرِّض",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "enfermero",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "enfermera"
+          ],
+          "ipa": "enfeɾˈmeɾo"
+        },
+        "ca": {
+          "lemma": "infermer",
+          "gender": "m",
+          "article": "l'",
+          "alt": [
+            "infermera"
+          ],
+          "ipa": "imfərˈme"
+        },
+        "it": {
+          "lemma": "infermiere",
+          "gender": "m",
+          "article": "l'",
+          "alt": [
+            "infermiera"
+          ],
+          "ipa": "infeɾˈmjɛːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "enfermero ~ infirmier. The French word comes from Latin infirmus, the Spanish from enfermo (ill)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The nurse took my blood pressure.",
+            "fr": "L'infirmière m'a pris la tension.",
+            "ar": "قاست الممرضة ضغط دمي.",
+            "es": "La [enfermera] me ha tomado la tensión.",
+            "ca": "La [infermera] m'ha pres la tensió.",
+            "it": "La [infermiera] mi ha misurato la pressione."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The nurse will call you when it's your turn.",
+            "fr": "L'infirmier vous appellera quand ce sera votre tour.",
+            "ar": "ستناديك الممرضة عندما يحين دورك.",
+            "es": "El [enfermero] te llamará cuando sea tu turno.",
+            "ca": "L'[infermer] et cridarà quan et toqui.",
+            "it": "L'[infermiere] ti chiamerà quando sarà il tuo turno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.health_card",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🪪",
+      "gloss_en": "health card",
+      "packs": [
+        "doctor_pharmacy",
+        "italy_paperwork",
+        "spain_paperwork"
+      ],
+      "note": "Show it at every visit and at the pharmacy. In Spain it's tied to your empadronamiento; in Italy the 'tessera sanitaria' also carries your codice fiscale.",
+      "forms": {
+        "en": {
+          "lemma": "health card"
+        },
+        "fr": {
+          "lemma": "carte Vitale",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "بطاقة صحية",
+          "vocalized": "بِطَاقَة صِحِّيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tarjeta sanitaria",
+          "gender": "f",
+          "article": "la",
+          "ipa": "taɾˈxeta saniˈtaɾja"
+        },
+        "ca": {
+          "lemma": "targeta sanitària",
+          "gender": "f",
+          "article": "la",
+          "ipa": "təɾˈɣɛtə sənitˈaɾiə"
+        },
+        "it": {
+          "lemma": "tessera sanitaria",
+          "gender": "f",
+          "article": "la",
+          "ipa": "tesˈsɛːra sanniˈtaːrja"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "tarjeta ~ targeta, same word. 'Sanitaria' and 'sanitària' also match."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Where do I have to show my health card?",
+            "fr": "Où dois-je présenter ma carte Vitale ?",
+            "ar": "أين يجب أن أعرض بطاقتي الصحية؟",
+            "es": "¿Dónde tengo que presentar la [tarjeta sanitaria]?",
+            "ca": "On he de presentar la [targeta sanitària]?",
+            "it": "Dove devo mostrare la [tessera sanitaria]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Don't forget your health card for the appointment.",
+            "fr": "N'oublie pas ta carte Vitale pour le rendez-vous.",
+            "ar": "لا تنس بطاقتك الصحية من أجل الموعد.",
+            "es": "No olvides la [tarjeta sanitaria] para la cita.",
+            "ca": "No oblidis la [targeta sanitària] per a la cita.",
+            "it": "Non dimenticare la [tessera sanitaria] per l'appuntamento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.blood_test",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🩸",
+      "gloss_en": "blood test",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In France people say 'prise de sang', which is shorter than the Spanish or Italian. Use 'análisis de sangre' for a test in Spain.",
+      "forms": {
+        "en": {
+          "lemma": "blood test"
+        },
+        "fr": {
+          "lemma": "prise de sang",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "تحليل الدم",
+          "vocalized": "تَحْلِيل الدَّم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "análisis de sangre",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "analítica"
+          ],
+          "ipa": "aˈnalisis ðe ˈsaŋɡɾe"
+        },
+        "ca": {
+          "lemma": "anàlisi de sang",
+          "gender": "f",
+          "article": "l'",
+          "alt": [
+            "analítica de sang"
+          ],
+          "ipa": "əˈnalizi ðə ˈsaŋ"
+        },
+        "it": {
+          "lemma": "analisi del sangue",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "aˈnaːlizi del ˈsandʒwe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "análisis ~ anàlisi, same Greek root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to have a blood test tomorrow morning.",
+            "fr": "Je dois faire une prise de sang demain matin.",
+            "ar": "يجب أن أجري تحليل دم صباح الغد.",
+            "es": "Mañana por la mañana tengo que hacerme un [análisis de sangre].",
+            "ca": "Demà al matí m'han de fer una [anàlisi de sang].",
+            "it": "Domani mattina devo fare un'[analisi del sangue]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "They've asked me for a blood test for tomorrow.",
+            "fr": "On m'a demandé une prise de sang pour demain.",
+            "ar": "طلبوا مني تحليل دم لغد.",
+            "es": "Me han pedido un [análisis de sangre] para mañana.",
+            "ca": "M'han demanat una [anàlisi de sang] per demà.",
+            "it": "Mi hanno chiesto un'[analisi del sangue] per domani."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.hospital",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🏨",
+      "gloss_en": "hospital",
+      "packs": [
+        "emergency"
+      ],
+      "note": "For urgent care see 'urgencias' (Spain), 'urgències' (Catalonia) or 'pronto soccorso' (Italy). The hospital itself is the larger building.",
+      "forms": {
+        "en": {
+          "lemma": "hospital"
+        },
+        "fr": {
+          "lemma": "hôpital",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مستشفى",
+          "vocalized": "مُسْتَشْفَى",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "hospital",
+          "gender": "m",
+          "article": "el",
+          "plural": "hospitales",
+          "ipa": "osˈpital"
+        },
+        "ca": {
+          "lemma": "hospital",
+          "gender": "m",
+          "article": "l'",
+          "plural": "hospitals",
+          "ipa": "uspiˈtal"
+        },
+        "it": {
+          "lemma": "ospedale",
+          "gender": "m",
+          "article": "l'",
+          "plural": "ospedali",
+          "ipa": "ospeˈdaːle"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "hospital ~ hôpital. French lost the 's', which Spanish kept."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish and Catalan share 'hospital'; Italian uses 'ospedale'. Don't say 'hospitale'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The hospital is ten minutes' walk from here.",
+            "fr": "L'hôpital est à dix minutes à pied d'ici.",
+            "ar": "المستشفى على بعد عشر دقائق سيرا من هنا.",
+            "es": "El [hospital] está a diez minutos andando.",
+            "ca": "L'[hospital] és a deu minuts caminant.",
+            "it": "L'[ospedale] è a dieci minuti a piedi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Which hospital is the closest to the flat?",
+            "fr": "Quel est l'hôpital le plus proche de l'appartement ?",
+            "ar": "ما المستشفى الأقرب إلى الشقة؟",
+            "es": "¿Cuál es el [hospital] más cercano al piso?",
+            "ca": "Quin és l'[hospital] més proper al pis?",
+            "it": "Qual è l'[ospedale] più vicino all'appartamento?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.sick_leave",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📄",
+      "gloss_en": "sick note / sick leave",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Spain the doctor issues a 'parte de baja' and you're 'de baja'. In Italy you need a 'certificato medico' from the doctor for work or school.",
+      "forms": {
+        "en": {
+          "lemma": "sick note"
+        },
+        "fr": {
+          "lemma": "arrêt maladie",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "إجازة مرضية",
+          "vocalized": "إِجَازَة مَرَضِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "baja",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "baja médica"
+          ],
+          "plural": "bajas",
+          "ipa": "ˈbaxa"
+        },
+        "ca": {
+          "lemma": "baixa",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "baixa mèdica"
+          ],
+          "plural": "baixes",
+          "ipa": "ˈbaʃə"
+        },
+        "it": {
+          "lemma": "certificato medico",
+          "gender": "m",
+          "article": "il",
+          "plural": "certificati medici",
+          "ipa": "tʃertifiˈkaːto ˈmɛːdiko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "baja ~ baixa: same word with a 'x' sound."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spain's 'baja' is the status of being off sick; Italy speaks of the 'certificato'. Use the Italian noun for the document."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The doctor has given me sick leave for two weeks.",
+            "fr": "Le médecin m'a mis en arrêt maladie pour deux semaines.",
+            "ar": "منحني الطبيب إجازة مرضية لمدة أسبوعين.",
+            "es": "El médico me ha dado la [baja] por dos semanas.",
+            "ca": "El metge m'ha donat la [baixa] per dues setmanes.",
+            "it": "Ho ancora il [certificato medico], quindi devo stare a casa."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm still off sick, so I have to stay at home.",
+            "fr": "Je suis toujours en arrêt, donc je reste à la maison.",
+            "ar": "ما زلت في إجازة مرضية، لذلك عليّ البقاء في البيت.",
+            "es": "Sigo de [baja], así que tengo que quedarme en casa.",
+            "ca": "Continuo de [baixa], així que he de quedar-me a casa.",
+            "it": "Sono ancora in [malattia], quindi devo stare a casa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.take_temperature",
+      "subtheme": "doctor",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌡️",
+      "gloss_en": "to take someone's temperature",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "In Italy you 'misurare la febbre', literally measure the fever. In Spain 'tomar la temperatura' or 'tomarse la temperatura' (reflexive for yourself).",
+      "forms": {
+        "en": {
+          "lemma": "to take someone's temperature"
+        },
+        "fr": {
+          "lemma": "prendre la température"
+        },
+        "ar": {
+          "lemma": "قياس الحرارة",
+          "vocalized": "قِيَاسُ الْحَرَارَةِ"
+        },
+        "es": {
+          "lemma": "tomar la temperatura",
+          "alt": [
+            "tomarse la temperatura"
+          ],
+          "ipa": "toˈmaɾ la tempeɾaˈtuɾa"
+        },
+        "ca": {
+          "lemma": "prendre la temperatura",
+          "ipa": "ˈpɾɛndɾə la təmpəɾaˈtuɾə"
+        },
+        "it": {
+          "lemma": "misurare la febbre",
+          "ipa": "misuˈraːre la ˈfɛbbre"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "prendre la temperatura ~ prendre la température. Same verb, same phrasing."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'tomar' and Italian 'misurare' use different verbs for the same action."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can I take your temperature, please?",
+            "fr": "Puis-je vous prendre la température ?",
+            "ar": "هل أستطيع قياس حرارتك من فضلك؟",
+            "es": "¿Le puedo [tomar la temperatura]?",
+            "ca": "Li puc [prendre la temperatura]?",
+            "it": "Posso [misurarle la febbre]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Have you taken your temperature this morning?",
+            "fr": "Tu as pris ta température ce matin ?",
+            "ar": "هل قست حرارتك هذا الصباح؟",
+            "es": "¿Te has [tomado la temperatura] esta mañana?",
+            "ca": "T'has [pres la temperatura] aquest matí?",
+            "it": "Ti sei [misurato la febbre] stamattina?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.where_does_it_hurt",
+      "subtheme": "doctor",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "❓",
+      "gloss_en": "where does it hurt?",
+      "packs": [
+        "doctor_pharmacy",
+        "emergency"
+      ],
+      "note": "The question a doctor or nurse asks first. Answer with 'me duele aquí' and point, or 'em fa mal aquí' in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "where does it hurt?"
+        },
+        "fr": {
+          "lemma": "où avez-vous mal ?"
+        },
+        "ar": {
+          "lemma": "أين يؤلمك؟",
+          "vocalized": "أَيْنَ يُؤْلِمُكَ؟"
+        },
+        "es": {
+          "lemma": "¿Dónde le duele?",
+          "alt": [
+            "¿Dónde le duele exactamente?"
+          ],
+          "ipa": "ˈdonde le ˈdwele"
+        },
+        "ca": {
+          "lemma": "On li fa mal?",
+          "alt": [
+            "On li fa mal exactament?"
+          ],
+          "ipa": "on li fa mal"
+        },
+        "it": {
+          "lemma": "Dove sente dolore?",
+          "alt": [
+            "Dove le fa male?"
+          ],
+          "ipa": "ˈdɔːve ˈsɛnte doˈloːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'le duele' (formal 'le') and Italian 'sente dolore' use different verbs. Italian 'dove le fa male' is also natural."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Good morning, where does it hurt?",
+            "fr": "Bonjour, où avez-vous mal ?",
+            "ar": "صباح الخير، أين يؤلمك؟",
+            "es": "Buenos días, [¿dónde le duele]?",
+            "ca": "Bon dia, [on li fa mal]?",
+            "it": "Buongiorno, [dove sente dolore]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Show me where it hurts, please.",
+            "fr": "Montrez-moi où vous avez mal, s'il vous plaît.",
+            "ar": "أرِني أين يؤلمك، من فضلك.",
+            "es": "Enséñeme dónde [le duele], por favor.",
+            "ca": "Ensenyi'm on [li fa mal], si us plau.",
+            "it": "Mi faccia vedere dove [sente dolore], per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.waiting_room",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🪑",
+      "gloss_en": "waiting room",
+      "packs": [
+        "doctor_pharmacy",
+        "italy_paperwork",
+        "spain_paperwork"
+      ],
+      "note": "At a Spanish health centre you'll often be told to wait in the 'sala de espera' and listen for your name. In Italy, look for the 'sala d'attesa' at the ASL.",
+      "forms": {
+        "en": {
+          "lemma": "waiting room"
+        },
+        "fr": {
+          "lemma": "salle d'attente",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "قاعة الانتظار",
+          "vocalized": "قَاعَةُ الاِنْتِظَارِ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "sala de espera",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈsala ðe esˈpeɾa"
+        },
+        "ca": {
+          "lemma": "sala d'espera",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈsalə ðesˈpɛɾə"
+        },
+        "it": {
+          "lemma": "sala d'attesa",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈsaːla dattˈeːza"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "sala de espera ~ sala d'espera, identical structure."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please wait in the waiting room, the doctor will call you.",
+            "fr": "Attendez dans la salle d'attente, le médecin vous appellera.",
+            "ar": "انتظر في قاعة الانتظار، سينادي عليك الطبيب.",
+            "es": "Espere en la [sala de espera], por favor, le llamaremos.",
+            "ca": "Espereu a la [sala d'espera], si us plau, us cridarem.",
+            "it": "Attenda nella [sala d'attesa], per favore, la chiameremo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There are many people in the waiting room today.",
+            "fr": "Il y a beaucoup de monde dans la salle d'attente aujourd'hui.",
+            "ar": "هناك كثير من الناس في قاعة الانتظار اليوم.",
+            "es": "Hay mucha gente en la [sala de espera] hoy.",
+            "ca": "Hi ha molta gent a la [sala d'espera] avui.",
+            "it": "C'è tanta gente nella [sala d'attesa] oggi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.vaccine",
+      "subtheme": "doctor",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "💉",
+      "gloss_en": "vaccine",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Vacuna' comes from Latin vacca (cow), via Jenner's cowpox experiments. Italians say 'vaccino', French 'vaccin'.",
+      "forms": {
+        "en": {
+          "lemma": "vaccine"
+        },
+        "fr": {
+          "lemma": "vaccin",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "لقاح",
+          "vocalized": "لِقَاح",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "vacuna",
+          "gender": "f",
+          "article": "la",
+          "plural": "vacunas",
+          "ipa": "baˈkuna"
+        },
+        "ca": {
+          "lemma": "vacuna",
+          "gender": "f",
+          "article": "la",
+          "plural": "vacunes",
+          "ipa": "vəˈkunə"
+        },
+        "it": {
+          "lemma": "vaccino",
+          "gender": "m",
+          "article": "il",
+          "plural": "vaccini",
+          "ipa": "vatˈtʃiːno"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "vacca",
+          "gloss": "cow",
+          "note": "Via Edward Jenner's cowpox (vaccinia) vaccine. Italian 'vaccino' comes from the same Latin base.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "vacuna ~ vacuna: identical."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'vacuna' (f) and Italian 'vaccino' (m). Same Latin root, different gender."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have the tetanus vaccine up to date?",
+            "fr": "Votre vaccin contre le tétanos est-il à jour ?",
+            "ar": "هل لقاح الكزاز عندك محدّث؟",
+            "es": "¿Tiene ya puesta la [vacuna] del tétanos?",
+            "ca": "Ja té posada la [vacuna] del tètanus?",
+            "it": "Ha già fatto il [vaccino] antitetanico?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My child needs a vaccine before school starts.",
+            "fr": "Mon enfant a besoin d'un vaccin avant la rentrée.",
+            "ar": "يحتاج طفلي إلى لقاح قبل بداية المدرسة.",
+            "es": "Mi hijo necesita una [vacuna] antes de empezar el colegio.",
+            "ca": "El meu fill necessita una [vacuna] abans de començar el col·legi.",
+            "it": "Mio figlio ha bisogno di un [vaccino] prima dell'inizio della scuola."
+          }
+        }
+      ]
+    }
+  ]
+}

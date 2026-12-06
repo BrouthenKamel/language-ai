@@ -1,0 +1,1152 @@
+{
+  "schema_version": 1,
+  "theme": "health",
+  "concepts": [
+    {
+      "id": "health.pharmacy",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💊",
+      "gloss_en": "pharmacy",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Look for the green cross. Pharmacies are where you get most medicines in Spain and Italy; many sell basic first aid and cosmetics too.",
+      "forms": {
+        "en": {
+          "lemma": "pharmacy"
+        },
+        "fr": {
+          "lemma": "pharmacie",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "صيدلية",
+          "vocalized": "صَيْدَلِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "farmacia",
+          "gender": "f",
+          "article": "la",
+          "plural": "farmacias",
+          "ipa": "faɾˈmaθja"
+        },
+        "ca": {
+          "lemma": "farmàcia",
+          "gender": "f",
+          "article": "la",
+          "plural": "farmàcies",
+          "ipa": "fərˈmasiə"
+        },
+        "it": {
+          "lemma": "farmacia",
+          "gender": "f",
+          "article": "la",
+          "plural": "farmacie",
+          "ipa": "farmaˈtʃiːa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "farmacia ~ pharmacie, both from Greek pharmakeia."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "farmacia is identical in Spanish and Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where is the nearest pharmacy, please?",
+            "fr": "Où est la pharmacie la plus proche, s'il vous plaît ?",
+            "ar": "أين أقرب صيدلية من فضلك؟",
+            "es": "¿Dónde está la [farmacia] más cercana, por favor?",
+            "ca": "On és la [farmàcia] més propera, si us plau?",
+            "it": "Dov'è la [farmacia] più vicina, per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The pharmacy closes at nine tonight.",
+            "fr": "La pharmacie ferme à vingt-et-une heures ce soir.",
+            "ar": "تغلق الصيدلية أبوابها عند التاسعة مساء اليوم.",
+            "es": "La [farmacia] cierra a las nueve esta noche.",
+            "ca": "La [farmàcia] tanca a les nou aquesta nit.",
+            "it": "La [farmacia] chiude alle nove stasera."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.on_duty_pharmacy",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🌙",
+      "gloss_en": "on-duty pharmacy (night or Sunday)",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Every pharmacy posts the rota ('turno') on its door. The open one is listed in the window or on the rota sheet; in Spain you can also ask the 112 or check a pharmacy app.",
+      "forms": {
+        "en": {
+          "lemma": "on-duty pharmacy"
+        },
+        "fr": {
+          "lemma": "pharmacie de garde",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "صيدلية المناوبة",
+          "vocalized": "صَيْدَلِيَّة الْمُنَاوَبَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "farmacia de guardia",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "farmacia de urgencia"
+          ],
+          "ipa": "faɾˈmaθja ðe ɣwaɾˈðia"
+        },
+        "ca": {
+          "lemma": "farmàcia de guàrdia",
+          "gender": "f",
+          "article": "la",
+          "ipa": "fərˈmasiə də ɣwˈaɾdiə"
+        },
+        "it": {
+          "lemma": "farmacia di turno",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "farmacia notturna"
+          ],
+          "ipa": "farmaˈtʃiːa di ˈturno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "guardia ~ guàrdia, same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'guardia' (on watch) and Italian 'turno' (rota). Same service, different idea."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is there an on-duty pharmacy around here?",
+            "fr": "Y a-t-il une pharmacie de garde par ici ?",
+            "ar": "هل توجد صيدلية مناوبة في الجوار؟",
+            "es": "¿Hay alguna [farmacia de guardia] por aquí cerca?",
+            "ca": "Hi ha alguna [farmàcia de guàrdia] per aquí a prop?",
+            "it": "C'è una [farmacia di turno] qui vicino?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where is the on-duty pharmacy tonight?",
+            "fr": "Où se trouve la pharmacie de garde ce soir ?",
+            "ar": "أين توجد الصيدلية المناوبة الليلة؟",
+            "es": "Esta noche, ¿dónde está la [farmacia de guardia]?",
+            "ca": "Aquesta nit, on és la [farmàcia de guàrdia]?",
+            "it": "Stanotte, dov'è la [farmacia di turno]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.medicine",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💊",
+      "gloss_en": "medicine (drug)",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "'Medicina' in Spanish is also the subject and profession. For a pill or drug, say 'medicamento'. Italians say 'medicinale' for the same thing.",
+      "forms": {
+        "en": {
+          "lemma": "medicine"
+        },
+        "fr": {
+          "lemma": "médicament",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دواء",
+          "vocalized": "دَوَاء",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "medicamento",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "fármaco",
+            "medicina"
+          ],
+          "plural": "medicamentos",
+          "ipa": "medikaˈmento"
+        },
+        "ca": {
+          "lemma": "medicament",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "medicina"
+          ],
+          "plural": "medicaments",
+          "ipa": "məðikəˈmen"
+        },
+        "it": {
+          "lemma": "medicinale",
+          "gender": "m",
+          "article": "il",
+          "alt": [
+            "farmaco"
+          ],
+          "plural": "medicinali",
+          "ipa": "meditʃiˈnaːle"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "medicamento ~ médicament, both from Latin medicamentum."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'medicina' is the science or the subject. Say 'medicinale' in Italy for the medicine you take."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you give me something for a cough?",
+            "fr": "Vous pouvez me donner un médicament contre la toux ?",
+            "ar": "هل يمكنك أن تعطيني دواء للسعال؟",
+            "es": "¿Me puede dar un [medicamento] para la tos?",
+            "ca": "Em pot donar un [medicament] per a la tos?",
+            "it": "Mi può dare un [medicinale] per la tosse?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Take this medicine twice a day, after meals.",
+            "fr": "Prenez ce médicament deux fois par jour, après les repas.",
+            "ar": "تناول هذا الدواء مرتين يوميا بعد الوجبات.",
+            "es": "Tome este [medicamento] dos veces al día, después de las comidas.",
+            "ca": "Preneu aquest [medicament] dues vegades al dia, després dels àpats.",
+            "it": "Prenda questo [medicinale] due volte al giorno, dopo i pasti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.tablet",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💊",
+      "gloss_en": "tablet / pill",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Careful with 'pastilla' in Spanish: it's a pill, while French 'pastille' is a lozenge or throat sweet. In Catalan 'comprimit' is the official word; 'pastilla' is common in speech.",
+      "forms": {
+        "en": {
+          "lemma": "tablet"
+        },
+        "fr": {
+          "lemma": "comprimé",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قرص",
+          "vocalized": "قُرْص",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pastilla",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "comprimido"
+          ],
+          "plural": "pastillas",
+          "ipa": "pasˈtiʎa"
+        },
+        "ca": {
+          "lemma": "comprimit",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "pastilla"
+          ],
+          "plural": "comprimits",
+          "ipa": "kumpɾiˈmit"
+        },
+        "it": {
+          "lemma": "compressa",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "pastiglia"
+          ],
+          "plural": "compresse",
+          "ipa": "komˈprɛssa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Spanish 'pastilla' is a pill or tablet. French 'pastille' is a lozenge or sweet. For a pill in France say 'comprimé'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'pastilla' vs Italian 'compressa' (tablet). Italian 'pastiglia' is a lozenge, like the French 'pastille'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Take one tablet every eight hours, after food.",
+            "fr": "Prenez un comprimé toutes les huit heures, après les repas.",
+            "ar": "خذ قرصا كل ثماني ساعات بعد الطعام.",
+            "es": "Tome una [pastilla] cada ocho horas, después de comer.",
+            "ca": "Preneu un [comprimit] cada vuit hores, després de menjar.",
+            "it": "Prenda una [compressa] ogni otto ore, dopo i pasti."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Don't take the tablet on an empty stomach.",
+            "fr": "Ne prenez pas le comprimé à jeun.",
+            "ar": "لا تتناول القرص على معدة فارغة.",
+            "es": "No tome la [pastilla] con el estómago vacío.",
+            "ca": "No preneu el [comprimit] amb l'estómac buit.",
+            "it": "Non prenda la [compressa] a stomaco vuoto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.syrup",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍯",
+      "gloss_en": "syrup",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "A word from Arabic 'sharāb' (drink), which travelled through medieval Latin into all these languages. Spanish 'jarabe' and Catalan 'xarop' show the Arabic shape most clearly.",
+      "forms": {
+        "en": {
+          "lemma": "syrup"
+        },
+        "fr": {
+          "lemma": "sirop",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "شراب",
+          "vocalized": "شَرَاب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "jarabe",
+          "gender": "m",
+          "article": "el",
+          "plural": "jarabes",
+          "ipa": "xaˈɾaβe"
+        },
+        "ca": {
+          "lemma": "xarop",
+          "gender": "m",
+          "article": "el",
+          "plural": "xaropis",
+          "ipa": "ʃəˈɾɔp"
+        },
+        "it": {
+          "lemma": "sciroppo",
+          "gender": "m",
+          "article": "lo",
+          "plural": "sciroppi",
+          "ipa": "ʃiˈrɔppo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "ar",
+          "form": "sharāb",
+          "form_native": "شراب",
+          "gloss": "drink",
+          "note": "Via medieval Latin siropus. Spanish 'jarabe' keeps the Arabic shape more visibly.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "jarabe ← sharāb (drink). Your Arabic gives you the root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "jarabe ~ xarop, same Arabic source. Different spellings, same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "jarabe ~ sirop: both from the same Arabic source, but the shapes diverged."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a syrup for a dry cough?",
+            "fr": "Avez-vous un sirop pour la toux sèche ?",
+            "ar": "هل عندكم شراب للسعال الجاف؟",
+            "es": "¿Tiene algún [jarabe] para la tos seca?",
+            "ca": "Té algun [xarop] per a la tos seca?",
+            "it": "Ha qualche [sciroppo] per la tosse secca?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The syrup is very sweet, kids love it.",
+            "fr": "Le sirop est très sucré, les enfants adorent.",
+            "ar": "الشراب حلو جدا، والأطفال يحبونه.",
+            "es": "El [jarabe] sabe muy dulce, a los niños les gusta.",
+            "ca": "El [xarop] té un gust molt dolç, als nens els agrada.",
+            "it": "Lo [sciroppo] ha un sapore molto dolce, piace ai bambini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.painkiller",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "💊",
+      "gloss_en": "painkiller / analgesic",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Pharmacists will ask what it's for and how often you take it. 'Analgésico' is the formal word; 'calmante' is common in everyday talk.",
+      "forms": {
+        "en": {
+          "lemma": "painkiller"
+        },
+        "fr": {
+          "lemma": "antalgique",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مسكن",
+          "vocalized": "مُسَكِّن",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "analgésico",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "calmante"
+          ],
+          "plural": "analgésicos",
+          "ipa": "analˈxesiko"
+        },
+        "ca": {
+          "lemma": "analgèsic",
+          "gender": "m",
+          "article": "l'",
+          "plural": "analgèsics",
+          "ipa": "ənəlˈʒɛzik"
+        },
+        "it": {
+          "lemma": "antidolorifico",
+          "gender": "m",
+          "article": "l'",
+          "plural": "antidolorifici",
+          "ipa": "antidoloˈriːfiko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "analgésico ~ analgésique exists in French, but the usual word is 'antalgique'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'analgésico' and Italian 'antidolorifico' (anti + dolore). Same job, different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a gentle painkiller I can take with food?",
+            "fr": "Y a-t-il un antalgique doux que je peux prendre avec de la nourriture ?",
+            "ar": "هل يوجد مسكن لطيف يمكنني تناوله مع الطعام؟",
+            "es": "¿Tiene algún [analgésico] suave que pueda tomar?",
+            "ca": "Té algun [analgèsic] suau que pugui prendre?",
+            "it": "Ha un [antidolorifico] leggero che posso prendere?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Take the painkiller after meals, never on an empty stomach.",
+            "fr": "Prenez l'antalgique après les repas, jamais à jeun.",
+            "ar": "تناول المسكن بعد الوجبات، ولا تتناوله أبدا على معدة فارغة.",
+            "es": "Tome el [analgésico] después de comer, nunca en ayunas.",
+            "ca": "Preneu l'[analgèsic] després de menjar, mai en dejú.",
+            "it": "Prenda l'[antidolorifico] dopo i pasti, mai a stomaco vuoto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.antibiotic",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🦠",
+      "gloss_en": "antibiotic",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Antibiotics need a prescription in Spain and Italy. Pharmacists won't sell them without one, so bring the 'receta' or 'ricetta'.",
+      "forms": {
+        "en": {
+          "lemma": "antibiotic"
+        },
+        "fr": {
+          "lemma": "antibiotique",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مضاد حيوي",
+          "vocalized": "مُضَادّ حَيَوِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "antibiótico",
+          "gender": "m",
+          "article": "el",
+          "plural": "antibióticos",
+          "ipa": "antiˈβjotiko"
+        },
+        "ca": {
+          "lemma": "antibiòtic",
+          "gender": "m",
+          "article": "l'",
+          "plural": "antibiòtics",
+          "ipa": "əntibiˈɔtik"
+        },
+        "it": {
+          "lemma": "antibiotico",
+          "gender": "m",
+          "article": "l'",
+          "plural": "antibiotici",
+          "ipa": "antiˈbiɔːtiko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "antibiótico ~ antibiotique, same Greek roots anti + bios."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The doctor prescribed an antibiotic for seven days.",
+            "fr": "Le médecin m'a prescrit un antibiotique pendant sept jours.",
+            "ar": "وصف الطبيب مضادا حيويا لمدة سبعة أيام.",
+            "es": "El médico me ha recetado un [antibiótico] durante siete días.",
+            "ca": "El metge m'ha receptat un [antibiòtic] durant set dies.",
+            "it": "Il medico mi ha prescritto un [antibiotico] per sette giorni."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do I need a prescription for the antibiotic?",
+            "fr": "Ai-je besoin d'une ordonnance pour l'antibiotique ?",
+            "ar": "هل أحتاج إلى وصفة طبية للمضاد الحيوي؟",
+            "es": "¿Hace falta receta para el [antibiótico]?",
+            "ca": "Cal recepta per a l'[antibiòtic]?",
+            "it": "Serve la ricetta per l'[antibiotico]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.paracetamol",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "💊",
+      "gloss_en": "paracetamol",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "The everyday fever and pain reliever. In Italy you'll often hear the brand Tachipirina; ask for 'paracetamolo' and the pharmacist will know. Check the dose on the box.",
+      "forms": {
+        "en": {
+          "lemma": "paracetamol"
+        },
+        "fr": {
+          "lemma": "paracétamol",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "باراسيتامول",
+          "vocalized": "بَارَاسِيتَامُول",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "paracetamol",
+          "gender": "m",
+          "article": "el",
+          "plural": "paracetamoles",
+          "ipa": "paɾaθeˈtamol"
+        },
+        "ca": {
+          "lemma": "paracetamol",
+          "gender": "m",
+          "article": "el",
+          "ipa": "pərəsəˈtamul"
+        },
+        "it": {
+          "lemma": "paracetamolo",
+          "gender": "m",
+          "article": "il",
+          "plural": "paracetamoli",
+          "ipa": "paratʃeˈtaːmolo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "paracetamol ~ paracétamol, same word with the French accent."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "paracetamol ~ paracetamolo: same chemical name, Italian adds the -o."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you recommend paracetamol for my fever?",
+            "fr": "Vous me conseillez du paracétamol pour la fièvre ?",
+            "ar": "هل تنصحني بالباراسيتامول من أجل الحمى؟",
+            "es": "¿Me recomienda algo de [paracetamol] para la fiebre?",
+            "ca": "Em recomana [paracetamol] per a la febre?",
+            "it": "Mi consiglia del [paracetamolo] per la febbre?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Take one paracetamol every six hours.",
+            "fr": "Prenez un paracétamol toutes les six heures.",
+            "ar": "تناول قرصا من الباراسيتامول كل ست ساعات.",
+            "es": "Tome un [paracetamol] cada seis horas.",
+            "ca": "Preneu un [paracetamol] cada sis hores.",
+            "it": "Prenda un [paracetamolo] ogni sei ore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.thermometer",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌡️",
+      "gloss_en": "thermometer",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Digital thermometers are cheap in any pharmacy. Under the tongue is standard in Spain and Italy; under the arm is also common for children.",
+      "forms": {
+        "en": {
+          "lemma": "thermometer"
+        },
+        "fr": {
+          "lemma": "thermomètre",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ميزان الحرارة",
+          "vocalized": "مِيزَان الْحَرَارَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "termómetro",
+          "gender": "m",
+          "article": "el",
+          "plural": "termómetros",
+          "ipa": "teɾˈmometɾo"
+        },
+        "ca": {
+          "lemma": "termòmetre",
+          "gender": "m",
+          "article": "el",
+          "plural": "termòmetres",
+          "ipa": "təɾˈmɔmətɾə"
+        },
+        "it": {
+          "lemma": "termometro",
+          "gender": "m",
+          "article": "il",
+          "plural": "termometri",
+          "ipa": "tɛrˈmɛːmetro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "termómetro ~ thermomètre, same Greek roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have a digital thermometer, please?",
+            "fr": "Avez-vous un thermomètre numérique, s'il vous plaît ?",
+            "ar": "هل عندكم ميزان حرارة رقمي من فضلكم؟",
+            "es": "¿Tiene un [termómetro] digital, por favor?",
+            "ca": "Té un [termòmetre] digital, si us plau?",
+            "it": "Ha un [termometro] digitale, per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Put the thermometer under your tongue for a minute.",
+            "fr": "Mets le thermomètre sous la langue pendant une minute.",
+            "ar": "ضع ميزان الحرارة تحت لسانك لمدة دقيقة.",
+            "es": "Ponte el [termómetro] debajo de la lengua un minuto.",
+            "ca": "Posa't el [termòmetre] sota la llengua un minut.",
+            "it": "Mettiti il [termometro] sotto la lingua per un minuto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.prescription",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📝",
+      "gloss_en": "prescription",
+      "packs": [
+        "doctor_pharmacy",
+        "italy_paperwork"
+      ],
+      "note": "In Italian 'ricetta' also means recipe, which is the same word in Spanish 'receta' too. The context always tells you which one. The prescription is needed for many medicines.",
+      "forms": {
+        "en": {
+          "lemma": "prescription"
+        },
+        "fr": {
+          "lemma": "ordonnance",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "وصفة طبية",
+          "vocalized": "وَصْفَة طِبِّيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "receta",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "receta médica"
+          ],
+          "plural": "recetas",
+          "ipa": "reˈθeta"
+        },
+        "ca": {
+          "lemma": "recepta",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "recepta mèdica"
+          ],
+          "plural": "receptes",
+          "ipa": "rəˈsɛptə"
+        },
+        "it": {
+          "lemma": "ricetta",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "ricetta medica"
+          ],
+          "plural": "ricette",
+          "ipa": "ritˈtʃetta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "receta ~ ricetta: same Latin root recepta. Both also mean recipe in cooking."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'recette' is the recipe; the prescription is 'ordonnance'. Don't use 'recette' at the pharmacy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need the prescription from the doctor for this antibiotic.",
+            "fr": "J'ai besoin de l'ordonnance du médecin pour cet antibiotique.",
+            "ar": "أحتاج وصفة الطبيب لهذا المضاد الحيوي.",
+            "es": "Necesito la [receta] del médico para este antibiótico.",
+            "ca": "Necessito la [recepta] del metge per a aquest antibiòtic.",
+            "it": "Mi serve la [ricetta] del medico per questo antibiotico."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "This medicine needs a prescription, I can't sell it without one.",
+            "fr": "Ce médicament nécessite une ordonnance, je ne peux pas le vendre sans.",
+            "ar": "هذا الدواء يحتاج إلى وصفة، لا أستطيع بيعه بدونها.",
+            "es": "Este medicamento necesita [receta], no lo puedo vender sin ella.",
+            "ca": "Aquest medicament necessita [recepta], no el puc vendre sense.",
+            "it": "Questo medicinale richiede la [ricetta], non posso venderlo senza."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.have_something_for",
+      "subtheme": "pharmacy",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🗣️",
+      "gloss_en": "do you have something for...?",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "The pharmacist's key question. Add the complaint after 'para' / 'per al' / 'per il': 'para el dolor de cabeza', 'per al mal de cap', 'per il mal di testa'.",
+      "forms": {
+        "en": {
+          "lemma": "do you have something for...?"
+        },
+        "fr": {
+          "lemma": "vous avez quelque chose pour... ?"
+        },
+        "ar": {
+          "lemma": "هل عندكم شيء لـ...؟",
+          "vocalized": "هَلْ عِنْدَكُمْ شَيْءٌ لِـ...؟"
+        },
+        "es": {
+          "lemma": "¿tiene algo para...?",
+          "alt": [
+            "¿tiene algo contra..."
+          ],
+          "ipa": "ˈtjene ˈalɣo paɾa"
+        },
+        "ca": {
+          "lemma": "té alguna cosa per a...?",
+          "alt": [
+            "té alguna cosa contra..."
+          ],
+          "ipa": "tɛ alˈɣunə ˈkɔzə pəɾ a"
+        },
+        "it": {
+          "lemma": "ha qualcosa per...?",
+          "alt": [
+            "avete qualcosa per...?"
+          ],
+          "ipa": "a kwalˈkɔːza per"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "calque",
+          "note": "'tiene algo para' and 'vous avez quelque chose pour': the same pattern, so you can build it from French."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Good morning, do you have anything for a headache?",
+            "fr": "Bonjour, vous avez quelque chose pour le mal de tête ?",
+            "ar": "صباح الخير، هل عندكم شيء لصداع الرأس؟",
+            "es": "Buenos días, [¿tiene algo para] el dolor de cabeza?",
+            "ca": "Bon dia, [té alguna cosa per a] el mal de cap?",
+            "it": "Buongiorno, [ha qualcosa per] il mal di testa?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hi, do you have something for a cough? I've had it for a week.",
+            "fr": "Salut, vous avez quelque chose pour la toux ? Ça dure depuis une semaine.",
+            "ar": "مرحبا، هل عندكم شيء للسعال؟ أعاني منه منذ أسبوع.",
+            "es": "Hola, [¿tiene algo para] la tos? Llevo una semana con ella.",
+            "ca": "Bones, [té alguna cosa per a] la tos? Fa una setmana.",
+            "it": "Buongiorno, [ha qualcosa per] la tosse? Ce l'ho da una settimana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.dose",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "⚖️",
+      "gloss_en": "dose",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Spanish 'la dosis' is feminine. Doses are usually written as 'cada 8 horas' (every 8 hours) on the box, and that's the phrase to look for.",
+      "forms": {
+        "en": {
+          "lemma": "dose"
+        },
+        "fr": {
+          "lemma": "dose",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "جرعة",
+          "vocalized": "جُرْعَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "dosis",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈdosis"
+        },
+        "ca": {
+          "lemma": "dosi",
+          "gender": "f",
+          "article": "la",
+          "plural": "dosis",
+          "ipa": "ˈdɔzi"
+        },
+        "it": {
+          "lemma": "dose",
+          "gender": "f",
+          "article": "la",
+          "plural": "dosi",
+          "ipa": "ˈdɔːze"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "dosis ~ dose, both from Greek dosis (giving)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What is the adult dose for this medicine?",
+            "fr": "Quelle est la dose pour un adulte ?",
+            "ar": "ما الجرعة المناسبة للبالغ؟",
+            "es": "¿Cuál es la [dosis] para un adulto?",
+            "ca": "Quina és la [dosi] per a un adult?",
+            "it": "Qual è la [dose] per un adulto?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Respect the dose written on the packet.",
+            "fr": "Respectez la dose indiquée sur la boîte.",
+            "ar": "التزم بالجرعة المكتوبة على العلبة.",
+            "es": "Respete la [dosis] indicada en el envase.",
+            "ca": "Respecteu la [dosi] indicada a l'envàs.",
+            "it": "Rispetti la [dose] indicata sulla confezione."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.side_effect",
+      "subtheme": "pharmacy",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "⚠️",
+      "gloss_en": "side effect",
+      "packs": [
+        "doctor_pharmacy"
+      ],
+      "note": "Ask 'tiene efectos secundarios?' when you're given something new. The leaflet (prospecto) lists them.",
+      "forms": {
+        "en": {
+          "lemma": "side effect"
+        },
+        "fr": {
+          "lemma": "effet secondaire",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "أثر جانبي",
+          "vocalized": "أَثَر جَانِبِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "efecto secundario",
+          "gender": "m",
+          "article": "el",
+          "alt": [
+            "efecto adverso"
+          ],
+          "plural": "efectos secundarios",
+          "ipa": "eˈfekto sekunˈdaɾjo"
+        },
+        "ca": {
+          "lemma": "efecte secundari",
+          "gender": "m",
+          "article": "l'",
+          "plural": "efectes secundaris",
+          "ipa": "əˈfɛktə səkunˈdaɾi"
+        },
+        "it": {
+          "lemma": "effetto collaterale",
+          "gender": "m",
+          "article": "l'",
+          "plural": "effetti collaterali",
+          "ipa": "efˈfɛtto kolateˈraːle"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "efecto ~ effet, both from Latin effectus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is this side effect normal with this medicine?",
+            "fr": "Cet effet secondaire est-il normal avec ce médicament ?",
+            "ar": "هل هذا الأثر الجانبي طبيعي مع هذا الدواء؟",
+            "es": "¿Es normal este [efecto secundario] con el medicamento?",
+            "ca": "És normal aquest [efecte secundari] amb el medicament?",
+            "it": "È normale questo [effetto collaterale] con il medicinale?"
+          }
+        }
+      ]
+    }
+  ]
+}

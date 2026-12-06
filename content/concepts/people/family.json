@@ -1,196 +1,1253 @@
-{"schema_version":1,"theme":"people","concepts":[
-{"id":"people.family","subtheme":"family","pos":"noun","cefr":"A1","freq":5,"emoji":"👨‍👩‍👧","gloss_en":"family","packs":["first_72h"],
- "note":"'La familia' in Spain often means the whole extended family, and Sunday lunch with them is a real institution. In Barcelona 'la família' can also mean your household.",
- "forms":{"en":{"lemma":"family"},
-  "fr":{"lemma":"famille","gender":"f","article":"la"},
-  "ar":{"lemma":"عائلة","vocalized":"عَائِلَة","gender":"f"},
-  "es":{"lemma":"familia","gender":"f","article":"la","plural":"familias","ipa":"faˈmilja"},
-  "ca":{"lemma":"família","gender":"f","article":"la","plural":"famílies","ipa":"fəˈmiliə"},
-  "it":{"lemma":"famiglia","gender":"f","article":"la","plural":"famiglie","ipa":"faˈmiʎʎa"}},
- "links":[{"a":"es","b":"fr","type":"cognate","note":"familia ~ famille, both from Latin familia."},{"a":"ca","b":"it","type":"cognate","note":"família ~ famiglia."}],
- "examples":[
-  {"register":"informal","text":{"en":"My family lives in Valencia.","fr":"Ma famille habite à Valence.","ar":"تسكن عائلتي في فالنسيا.","es":"Mi [familia] vive en Valencia.","ca":"La meva [família] viu a València.","it":"La mia [famiglia] vive a Valencia."}},
-  {"register":"neutral","text":{"en":"Do you have family in Barcelona?","fr":"Tu as de la famille à Barcelone ?","ar":"هل لديك عائلة في برشلونة؟","es":"¿Tienes [familia] en Barcelona?","ca":"Tens [família] a Barcelona?","it":"Hai [famiglia] a Barcelona?"}}
- ]},
-{"id":"people.father","subtheme":"family","pos":"noun","cefr":"A1","freq":4,"emoji":"👨","gloss_en":"father","packs":["first_72h"],
- "note":"Use 'padre' only in Spanish and Italian; Catalan speakers say 'pare'. The formal 'su padre' with usted is the polite way to ask about someone's father.",
- "forms":{"en":{"lemma":"father"},
-  "fr":{"lemma":"père","gender":"m","article":"le"},
-  "ar":{"lemma":"أب","vocalized":"أَبٌ","gender":"m"},
-  "es":{"lemma":"padre","gender":"m","article":"el","plural":"padres","ipa":"ˈpaðɾe"},
-  "ca":{"lemma":"pare","gender":"m","article":"el","plural":"pares","ipa":"ˈpaɾə"},
-  "it":{"lemma":"padre","gender":"m","article":"il","plural":"padri","ipa":"ˈpaːdre"}},
- "links":[{"a":"es","b":"fr","type":"partial_cognate","note":"padre ~ père: both from Latin pater."},{"a":"ca","b":"es","type":"divergent","note":"Catalan says 'pare'. 'Padre' in Catalan is a leak from Spanish."}],
- "examples":[
-  {"register":"informal","text":{"en":"My father works in a hospital.","fr":"Mon père travaille dans un hôpital.","ar":"يعمل أبي في مستشفى.","es":"Mi [padre] trabaja en un hospital.","ca":"El meu [pare] treballa en un hospital.","it":"Mio [padre] lavora in un ospedale."}},
-  {"register":"formal","text":{"en":"Is your father at home?","fr":"Votre père est-il à la maison ?","ar":"هل والدك في المنزل؟","es":"¿Está su [padre] en casa?","ca":"Està el seu [pare] a casa?","it":"Suo [padre] è in casa?"}}
- ]},
-{"id":"people.mother","subtheme":"family","pos":"noun","cefr":"A1","freq":4,"emoji":"👩","gloss_en":"mother","packs":["first_72h"],
- "note":"Children say 'mamá' / 'mama'; adults say 'mi madre' / 'la meva mare'. In Catalan 'mama' is informal, 'mare' is the standard word.",
- "forms":{"en":{"lemma":"mother"},
-  "fr":{"lemma":"mère","gender":"f","article":"la"},
-  "ar":{"lemma":"أم","vocalized":"أُمٌّ","gender":"f"},
-  "es":{"lemma":"madre","gender":"f","article":"la","plural":"madres","ipa":"ˈmaðɾe","alt":["mamá"]},
-  "ca":{"lemma":"mare","gender":"f","article":"la","plural":"mares","ipa":"ˈmaɾə","alt":["mama"]},
-  "it":{"lemma":"madre","gender":"f","article":"la","plural":"madri","ipa":"ˈmaːdre"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"madre ~ madre: same word in Spanish and Italian."},{"a":"es","b":"fr","type":"partial_cognate","note":"madre ~ mère: both from Latin mater."}],
- "examples":[
-  {"register":"informal","text":{"en":"My mother calls me every Sunday.","fr":"Ma mère m'appelle tous les dimanches.","ar":"تتصل بي أمي كل يوم أحد.","es":"Mi [madre] me llama todos los domingos.","ca":"La meva [mare] em truca cada diumenge.","it":"Mia [madre] mi chiama ogni domenica."}},
-  {"register":"formal","text":{"en":"Is your mother still living in Madrid?","fr":"Votre mère vit-elle encore à Madrid ?","ar":"هل ما زالت والدتك تعيش في مدريد؟","es":"¿Su [madre] sigue viviendo en Madrid?","ca":"La seva [mare] encara viu a Madrid?","it":"Sua [madre] vive ancora a Madrid?"}}
- ]},
-{"id":"people.parents","subtheme":"family","pos":"noun","cefr":"A1","freq":3,"emoji":"👪","gloss_en":"parents","packs":["first_72h"],
- "note":"'Parents' means mother and father only. For the wider family, use 'relative' (Italian 'parenti' is a trap for French and English speakers, see the next concept).",
- "forms":{"en":{"lemma":"parents"},
-  "fr":{"lemma":"parents","gender":"m","article":"les"},
-  "ar":{"lemma":"الوالدان","vocalized":"الْوَالِدَانِ","gender":"m"},
-  "es":{"lemma":"padres","gender":"m","article":"los","ipa":"ˈpaðɾes"},
-  "ca":{"lemma":"pares","gender":"m","article":"els","ipa":"ˈpaɾəs"},
-  "it":{"lemma":"genitori","gender":"m","article":"i","ipa":"dʒeniˈtoːri"}},
- "links":[{"a":"es","b":"fr","type":"divergent","note":"Same meaning, different roots: Spanish 'padres' comes from pater, French 'parents' from parens."},{"a":"it","b":"es","type":"divergent","note":"Italian uses 'genitori' for parents. 'Parenti' means relatives, see the next concept."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My parents live in a small village.","fr":"Mes parents vivent dans un petit village.","ar":"يعيش والداي في قرية صغيرة.","es":"Mis [padres] viven en un pueblo pequeño.","ca":"Els meus [pares] viuen en un poble petit.","it":"I miei [genitori] vivono in un paese piccolo."}},
-  {"register":"formal","text":{"en":"Are your parents coming to the graduation?","fr":"Vos parents viennent-ils à la remise des diplômes ?","ar":"هل سيحضر والداك حفل التخرج؟","es":"¿Vienen sus [padres] a la graduación?","ca":"Vénen els seus [pares] a la graduació?","it":"Vengono i suoi [genitori] alla laurea?"}}
- ]},
-{"id":"people.relative","subtheme":"family","pos":"noun","cefr":"A2","freq":3,"emoji":"🧑‍🤝‍🧑","gloss_en":"relative (family member)","packs":[],
- "note":"A relative is not a parent. Spanish 'pariente' is less common in daily speech than 'familiar', and Spaniards say 'un familiar' at the hospital. The plural 'parientes' is fine but sounds formal.",
- "forms":{"en":{"lemma":"relative"},
-  "fr":{"lemma":"parent","gender":"mf","article":"le/la"},
-  "ar":{"lemma":"قريب","vocalized":"قَرِيب","gender":"m"},
-  "es":{"lemma":"pariente","gender":"mf","article":"el/la","plural":"parientes","ipa":"paˈɾjente","alt":["familiar"]},
-  "ca":{"lemma":"parent","gender":"m","article":"el","plural":"parents","ipa":"pəˈɾen"},
-  "it":{"lemma":"parente","gender":"mf","article":"il/la","plural":"parenti","ipa":"paˈrɛnte"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"pariente ~ parente."},{"a":"it","b":"fr","type":"false_friend","note":"Italian plural 'parenti' means relatives. French 'parents' means parents. 'I miei parenti' is 'my relatives', never 'mes parents'."}],
- "examples":[
-  {"register":"neutral","text":{"en":"We have relatives in Italy and in Argentina.","fr":"Nous avons de la famille en Italie et en Argentine.","ar":"لدينا أقارب في إيطاليا والأرجنتين.","es":"Tenemos [parientes] en Italia y en Argentina.","ca":"Tenim [parents] a Itàlia i a l'Argentina.","it":"Abbiamo [parenti] in Italia e in Argentina."}},
-  {"register":"formal","text":{"en":"Is there a relative who can sign this form?","fr":"Y a-t-il un parent qui peut signer ce formulaire ?","ar":"هل يوجد قريب يستطيع توقيع هذا النموذج؟","es":"¿Hay algún [pariente] que pueda firmar este formulario?","ca":"Hi ha algun [parent] que pugui signar aquest formulari?","it":"C'è un [parente] che possa firmare questo modulo?"}}
- ]},
-{"id":"people.brother","subtheme":"family","pos":"noun","cefr":"A1","freq":4,"emoji":"👬","gloss_en":"brother","packs":[],
- "note":"'Hermano' is also used as an informal address, like 'bro' or 'mate', in Spain: '¡Hermano!' Catalan 'germà' is the normal word, not 'germano'.",
- "forms":{"en":{"lemma":"brother"},
-  "fr":{"lemma":"frère","gender":"m","article":"le"},
-  "ar":{"lemma":"أخ","vocalized":"أَخٌ","gender":"m"},
-  "es":{"lemma":"hermano","gender":"m","article":"el","plural":"hermanos","ipa":"eɾˈmano"},
-  "ca":{"lemma":"germà","gender":"m","article":"el","plural":"germans","ipa":"ʒəɾˈma"},
-  "it":{"lemma":"fratello","gender":"m","article":"il","plural":"fratelli","ipa":"fraˈtɛllo"}},
- "links":[{"a":"es","b":"it","type":"divergent","note":"Spanish 'hermano' and Catalan 'germà' come from Latin germanus. Italian 'fratello' and French 'frère' come from frater. Different roots."},{"a":"ca","b":"es","type":"cognate","note":"germà ~ hermano, same root."}],
- "examples":[
-  {"register":"informal","text":{"en":"My brother lives with me in Bologna.","fr":"Mon frère vit avec moi à Bologne.","ar":"يعيش أخي معي في بولونيا.","es":"Mi [hermano] vive conmigo en Bolonia.","ca":"El meu [germà] viu amb mi a Bolonya.","it":"Mio [fratello] vive con me a Bologna."}},
-  {"register":"neutral","text":{"en":"Do you have any brothers or sisters?","fr":"Tu as des frères ou des sœurs ?","ar":"هل لديك إخوة أو أخوات؟","es":"¿Tienes algún [hermano] o alguna hermana?","ca":"Tens algun [germà] o alguna germana?","it":"Hai qualche [fratello] o sorella?"}}
- ]},
-{"id":"people.sister","subtheme":"family","pos":"noun","cefr":"A1","freq":4,"emoji":"👭","gloss_en":"sister","packs":[],
- "note":"Spain says 'hermana' for sister. Italian 'sorella' is the everyday word; 'suora' means nun, a trap for Spanish speakers who hear 'suora' in Italy.",
- "forms":{"en":{"lemma":"sister"},
-  "fr":{"lemma":"sœur","gender":"f","article":"la"},
-  "ar":{"lemma":"أخت","vocalized":"أُخْتٌ","gender":"f"},
-  "es":{"lemma":"hermana","gender":"f","article":"la","plural":"hermanas","ipa":"eɾˈmana"},
-  "ca":{"lemma":"germana","gender":"f","article":"la","plural":"germanes","ipa":"ʒəɾˈmanə"},
-  "it":{"lemma":"sorella","gender":"f","article":"la","plural":"sorelle","ipa":"soˈrɛlla"}},
- "links":[{"a":"es","b":"it","type":"divergent","note":"Spanish 'hermana' (from germana) and Italian 'sorella' (from soror) use different roots for the same person."},{"a":"es","b":"ca","type":"cognate","note":"hermana ~ germana."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My sister works as a nurse in Madrid.","fr":"Ma sœur travaille comme infirmière à Madrid.","ar":"تعمل أختي ممرضة في مدريد.","es":"Mi [hermana] trabaja de enfermera en Madrid.","ca":"La meva [germana] treballa d'infermera a Madrid.","it":"Mia [sorella] lavora come infermiera a Madrid."}},
-  {"register":"informal","text":{"en":"How old is your sister?","fr":"Quel âge a ta sœur ?","ar":"كم عمر أختك؟","es":"¿Cuántos años tiene tu [hermana]?","ca":"Quants anys té la teva [germana]?","it":"Quanti anni ha tua [sorella]?"}}
- ]},
-{"id":"people.son","subtheme":"family","pos":"noun","cefr":"A1","freq":3,"emoji":"👦","gloss_en":"son","packs":[],
- "note":"'Hijo' is also used as an affectionate 'mijo' or 'hijo' by older speakers to a young person. Catalan 'fill' and Spanish 'hijo' come from the same Latin word, but the sounds went different ways.",
- "forms":{"en":{"lemma":"son"},
-  "fr":{"lemma":"fils","gender":"m","article":"le"},
-  "ar":{"lemma":"ابن","vocalized":"اِبْنٌ","gender":"m"},
-  "es":{"lemma":"hijo","gender":"m","article":"el","plural":"hijos","ipa":"ˈixo"},
-  "ca":{"lemma":"fill","gender":"m","article":"el","plural":"fills","ipa":"fiʎ"},
-  "it":{"lemma":"figlio","gender":"m","article":"il","plural":"figli","ipa":"ˈfiʎʎo"}},
- "links":[{"a":"ca","b":"fr","type":"cognate","note":"fill ~ fils, both from Latin filius."},{"a":"es","b":"ca","type":"partial_cognate","note":"hijo ~ fill: same Latin root, different sounds."}],
- "examples":[
-  {"register":"neutral","text":{"en":"Our son starts school next September.","fr":"Notre fils commence l'école en septembre.","ar":"يبدأ ابننا المدرسة في سبتمبر.","es":"Nuestro [hijo] empieza el colegio en septiembre.","ca":"El nostre [fill] comença l'escola el setembre.","it":"Nostro [figlio] inizia la scuola a settembre."}},
-  {"register":"informal","text":{"en":"Do you have a son?","fr":"Tu as un fils ?","ar":"هل لديك ابن؟","es":"¿Tienes algún [hijo]?","ca":"Tens algun [fill]?","it":"Hai un [figlio]?"}}
- ]},
-{"id":"people.daughter","subtheme":"family","pos":"noun","cefr":"A1","freq":3,"emoji":"👧","gloss_en":"daughter","packs":[],
- "note":"'Hija' is the normal word in Spain, and 'mija' is the affectionate form. Catalan 'filla' is the same word as 'fill' with -a for feminine.",
- "forms":{"en":{"lemma":"daughter"},
-  "fr":{"lemma":"fille","gender":"f","article":"la"},
-  "ar":{"lemma":"ابنة","vocalized":"اِبْنَةٌ","gender":"f"},
-  "es":{"lemma":"hija","gender":"f","article":"la","plural":"hijas","ipa":"ˈixa"},
-  "ca":{"lemma":"filla","gender":"f","article":"la","plural":"filles","ipa":"ˈfiʎə"},
-  "it":{"lemma":"figlia","gender":"f","article":"la","plural":"figlie","ipa":"ˈfiʎʎa"}},
- "links":[{"a":"ca","b":"fr","type":"cognate","note":"filla ~ fille."}],
- "examples":[
-  {"register":"neutral","text":{"en":"Our daughter is learning Italian at school.","fr":"Notre fille apprend l'italien à l'école.","ar":"تتعلم ابنتنا الإيطالية في المدرسة.","es":"Nuestra [hija] estudia italiano en el colegio.","ca":"La nostra [filla] estudia italià a l'escola.","it":"Nostra [figlia] studia italiano a scuola."}},
-  {"register":"informal","text":{"en":"Is your daughter still in the same class?","fr":"Ta fille va toujours à la même école ?","ar":"هل ما زالت ابنتك في نفس المدرسة؟","es":"¿Tu [hija] sigue en el mismo colegio?","ca":"La teva [filla] encara va a la mateixa escola?","it":"Tua [figlia] va ancora alla stessa scuola?"}}
- ]},
-{"id":"people.grandparents","subtheme":"family","pos":"noun","cefr":"A2","freq":3,"emoji":"👴","gloss_en":"grandparents","packs":[],
- "note":"In Spain 'los abuelos' also means the grandparents who look after the kids on weekdays, a very common arrangement. In Italy 'i nonni' is the standard word.",
- "forms":{"en":{"lemma":"grandparents"},
-  "fr":{"lemma":"grands-parents","gender":"m","article":"les"},
-  "ar":{"lemma":"الجد والجدة","vocalized":"الْجَدُّ وَالْجَدَّةُ","gender":"m"},
-  "es":{"lemma":"abuelos","gender":"m","article":"los","plural":"abuelos","ipa":"aˈβwelos"},
-  "ca":{"lemma":"avis","gender":"m","article":"els","ipa":"əˈβis"},
-  "it":{"lemma":"nonni","gender":"m","article":"i","ipa":"ˈnɔnni"}},
- "links":[{"a":"fr","b":"en","type":"calque","note":"grands-parents and grandparents are built the same way: grand + parent."},{"a":"es","b":"ca","type":"divergent","note":"Catalan 'avis' is not 'abuelos'. Don't say 'abuelos' in Catalan."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My grandparents still live in the village.","fr":"Mes grands-parents vivent encore au village.","ar":"ما زال جدّي وجدّتي يعيشان في القرية.","es":"Mis [abuelos] todavía viven en el pueblo.","ca":"Els meus [avis] encara viuen al poble.","it":"I miei [nonni] vivono ancora in paese."}},
-  {"register":"informal","text":{"en":"Do your grandparents speak English?","fr":"Tes grands-parents parlent-ils anglais ?","ar":"هل يتحدث جدّاك الإنجليزية؟","es":"¿Tus [abuelos] hablan inglés?","ca":"Els teus [avis] parlen anglès?","it":"I tuoi [nonni] parlano inglese?"}}
- ]},
-{"id":"people.uncle","subtheme":"family","pos":"noun","cefr":"A1","freq":3,"emoji":"👨‍🦳","gloss_en":"uncle","packs":[],
- "note":"In Spain '¡Tío!' is everyday slang for 'mate' or 'dude', so don't be surprised when a friend calls you that. Catalan 'oncle' is close to French.",
- "forms":{"en":{"lemma":"uncle"},
-  "fr":{"lemma":"oncle","gender":"m","article":"l'"},
-  "ar":{"lemma":"عم","vocalized":"عَمٌّ","gender":"m"},
-  "es":{"lemma":"tío","gender":"m","article":"el","plural":"tíos","ipa":"ˈtio"},
-  "ca":{"lemma":"oncle","gender":"m","article":"l'","plural":"oncles","ipa":"ˈuŋklə"},
-  "it":{"lemma":"zio","gender":"m","article":"lo","plural":"zii","ipa":"ˈdzio"}},
- "links":[{"a":"ca","b":"fr","type":"cognate","note":"oncle ~ oncle."},{"a":"es","b":"ca","type":"divergent","note":"Spanish 'tío' and Catalan 'oncle' are different words. Don't say 'tío' for uncle in Catalan."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My uncle lives near the beach in Valencia.","fr":"Mon oncle habite près de la plage à Valence.","ar":"يعيش عمّي قرب الشاطئ في فالنسيا.","es":"Mi [tío] vive cerca de la playa en Valencia.","ca":"El meu [oncle] viu prop de la platja a València.","it":"Mio [zio] vive vicino alla spiaggia a Valencia."}},
-  {"register":"informal","text":{"en":"Please thank your uncle for the present.","fr":"Remercie ton oncle pour le cadeau.","ar":"اشكر عمك على الهدية.","es":"Dale las gracias a tu [tío] por el regalo.","ca":"Digues-li gràcies al teu [oncle] pel regal.","it":"Ringrazia tuo [zio] per il regalo."}}
- ]},
-{"id":"people.aunt","subtheme":"family","pos":"noun","cefr":"A1","freq":3,"emoji":"👩‍🦳","gloss_en":"aunt","packs":[],
- "note":"In Spain '¡Tía!' is informal for 'hey, girl' or 'mate', used by both men and women. Catalan 'tieta' is the normal word for aunt.",
- "forms":{"en":{"lemma":"aunt"},
-  "fr":{"lemma":"tante","gender":"f","article":"la"},
-  "ar":{"lemma":"عمة","vocalized":"عَمَّةٌ","gender":"f"},
-  "es":{"lemma":"tía","gender":"f","article":"la","plural":"tías","ipa":"ˈtia"},
-  "ca":{"lemma":"tieta","gender":"f","article":"la","plural":"tietes","ipa":"tiˈɛtə"},
-  "it":{"lemma":"zia","gender":"f","article":"la","plural":"zie","ipa":"ˈdzia"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"tía ~ zia, both from Latin tia."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My aunt makes the best paella in the family.","fr":"Ma tante fait la meilleure paella de la famille.","ar":"تصنع عمتي أفضل باييلا في العائلة.","es":"Mi [tía] hace la mejor paella de la familia.","ca":"La meva [tieta] fa la millor paella de la família.","it":"Mia [zia] fa la migliore paella della famiglia."}},
-  {"register":"formal","text":{"en":"Have you met my aunt from Milan?","fr":"Tu connais ma tante de Milan ?","ar":"هل تعرف عمتي من ميلانو؟","es":"¿Conoces a mi [tía] de Milán?","ca":"Coneixes la meva [tieta] de Milà?","it":"Conosci mia [zia] di Milano?"}}
- ]},
-{"id":"people.cousin","subtheme":"family","pos":"noun","cefr":"A2","freq":2,"emoji":"🧑‍🤝‍🧑","gloss_en":"cousin","packs":[],
- "note":"Spanish 'primo' also means 'gullible' or 'fool' in slang, so 'eres un primo' can sound insulting. Use 'prima' for a female cousin.",
- "forms":{"en":{"lemma":"cousin"},
-  "fr":{"lemma":"cousin","gender":"m","article":"le"},
-  "ar":{"lemma":"ابن العم","vocalized":"اِبْنُ الْعَمِّ","gender":"m"},
-  "es":{"lemma":"primo","gender":"m","article":"el","plural":"primos","ipa":"ˈpɾimo"},
-  "ca":{"lemma":"cosí","gender":"m","article":"el","plural":"cosins","ipa":"kuˈzi"},
-  "it":{"lemma":"cugino","gender":"m","article":"il","plural":"cugini","ipa":"kuˈdʒiːno"}},
- "links":[{"a":"en","b":"fr","type":"cognate","note":"cousin is the same word in English and French."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My cousin is getting married in June.","fr":"Mon cousin se marie en juin.","ar":"يتزوج ابن عمّي في يونيو.","es":"Mi [primo] se casa en junio.","ca":"El meu [cosí] es casa al juny.","it":"Mio [cugino] si sposa a giugno."}}
- ]},
-{"id":"people.husband","subtheme":"family","pos":"noun","cefr":"A1","freq":3,"emoji":"💍","gloss_en":"husband","packs":[],
- "note":"In Spain 'mi marido' is the everyday word. 'Esposo' is more formal, and is used on official forms and by news reporters.",
- "forms":{"en":{"lemma":"husband"},
-  "fr":{"lemma":"mari","gender":"m","article":"le"},
-  "ar":{"lemma":"زوج","vocalized":"زَوْجٌ","gender":"m"},
-  "es":{"lemma":"marido","gender":"m","article":"el","plural":"maridos","ipa":"maˈɾiðo","alt":["esposo"]},
-  "ca":{"lemma":"marit","gender":"m","article":"el","plural":"marits","ipa":"məˈɾit"},
-  "it":{"lemma":"marito","gender":"m","article":"il","plural":"mariti","ipa":"maˈriːto"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"marido ~ marito, both from Latin maritus."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My husband is from Cádiz.","fr":"Mon mari est de Cadix.","ar":"زوجي من قادس.","es":"Mi [marido] es de Cádiz.","ca":"El meu [marit] és de Cadis.","it":"Mio [marito] è di Cadice."}},
-  {"register":"informal","text":{"en":"Will your husband come to the party?","fr":"Ton mari vient-il à la fête ?","ar":"هل سيأتي زوجك إلى الحفلة؟","es":"¿Viene tu [marido] a la fiesta?","ca":"Vindrà el teu [marit] a la festa?","it":"Viene tuo [marito] alla festa?"}}
- ]},
-{"id":"people.wife","subtheme":"family","pos":"noun","cefr":"A1","freq":3,"emoji":"👰","gloss_en":"wife","packs":[],
- "note":"Spanish 'mi mujer' is the normal way to say 'my wife', but 'mujer' also means 'woman', so say 'mi mujer' only with context. Catalan 'la meva dona' is the everyday word.",
- "forms":{"en":{"lemma":"wife"},
-  "fr":{"lemma":"femme","gender":"f","article":"la"},
-  "ar":{"lemma":"زوجة","vocalized":"زَوْجَةٌ","gender":"f"},
-  "es":{"lemma":"mujer","gender":"f","article":"la","plural":"mujeres","ipa":"muˈxeɾ","alt":["esposa"]},
-  "ca":{"lemma":"dona","gender":"f","article":"la","plural":"dones","ipa":"ˈdonə","alt":["muller"]},
-  "it":{"lemma":"moglie","gender":"f","article":"la","plural":"mogli","ipa":"ˈmɔʎʎe"}},
- "links":[{"a":"es","b":"fr","type":"divergent","note":"'Mujer' and 'femme' both mean woman and wife, from different Latin roots (mulier, femina). Don't expect a match."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My wife works at the university.","fr":"Ma femme travaille à l'université.","ar":"تعمل زوجتي في الجامعة.","es":"Mi [mujer] trabaja en la universidad.","ca":"La meva [dona] treballa a la universitat.","it":"Mia [moglie] lavora all'università."}},
-  {"register":"neutral","text":{"en":"My wife and I are going to Lisbon.","fr":"Ma femme et moi allons à Lisbonne.","ar":"زوجتي وأنا نذهب إلى لشبونة.","es":"Mi [mujer] y yo vamos a Lisboa.","ca":"La meva [dona] i jo anem a Lisboa.","it":"Io e mia [moglie] andiamo a Lisbona."}}
- ]}
-]}
+{
+  "schema_version": 1,
+  "theme": "people",
+  "concepts": [
+    {
+      "id": "people.family",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "👨‍👩‍👧",
+      "gloss_en": "family",
+      "packs": [],
+      "note": "'La familia' in Spain often means the whole extended family, and Sunday lunch with them is a real institution. In Barcelona 'la família' can also mean your household.",
+      "forms": {
+        "en": {
+          "lemma": "family"
+        },
+        "fr": {
+          "lemma": "famille",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "عائلة",
+          "vocalized": "عَائِلَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "familia",
+          "gender": "f",
+          "article": "la",
+          "plural": "familias",
+          "ipa": "faˈmilja"
+        },
+        "ca": {
+          "lemma": "família",
+          "gender": "f",
+          "article": "la",
+          "plural": "famílies",
+          "ipa": "fəˈmiliə"
+        },
+        "it": {
+          "lemma": "famiglia",
+          "gender": "f",
+          "article": "la",
+          "plural": "famiglie",
+          "ipa": "faˈmiʎʎa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "familia ~ famille, both from Latin familia."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "família ~ famiglia."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "My family lives in Valencia.",
+            "fr": "Ma famille habite à Valence.",
+            "ar": "تسكن عائلتي في فالنسيا.",
+            "es": "Mi [familia] vive en Valencia.",
+            "ca": "La meva [família] viu a València.",
+            "it": "La mia [famiglia] vive a Valencia."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have family in Barcelona?",
+            "fr": "Tu as de la famille à Barcelone ?",
+            "ar": "هل لديك عائلة في برشلونة؟",
+            "es": "¿Tienes [familia] en Barcelona?",
+            "ca": "Tens [família] a Barcelona?",
+            "it": "Hai [famiglia] a Barcelona?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.father",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👨",
+      "gloss_en": "father",
+      "packs": [],
+      "note": "Use 'padre' only in Spanish and Italian; Catalan speakers say 'pare'. The formal 'su padre' with usted is the polite way to ask about someone's father.",
+      "forms": {
+        "en": {
+          "lemma": "father"
+        },
+        "fr": {
+          "lemma": "père",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "أب",
+          "vocalized": "أَبٌ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "padre",
+          "gender": "m",
+          "article": "el",
+          "plural": "padres",
+          "ipa": "ˈpaðɾe"
+        },
+        "ca": {
+          "lemma": "pare",
+          "gender": "m",
+          "article": "el",
+          "plural": "pares",
+          "ipa": "ˈpaɾə"
+        },
+        "it": {
+          "lemma": "padre",
+          "gender": "m",
+          "article": "il",
+          "plural": "padri",
+          "ipa": "ˈpaːdre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "padre ~ père: both from Latin pater."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "divergent",
+          "note": "Catalan says 'pare'. 'Padre' in Catalan is a leak from Spanish."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "My father works in a hospital.",
+            "fr": "Mon père travaille dans un hôpital.",
+            "ar": "يعمل أبي في مستشفى.",
+            "es": "Mi [padre] trabaja en un hospital.",
+            "ca": "El meu [pare] treballa en un hospital.",
+            "it": "Mio [padre] lavora in un ospedale."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is your father at home?",
+            "fr": "Votre père est-il à la maison ?",
+            "ar": "هل والدك في المنزل؟",
+            "es": "¿Está su [padre] en casa?",
+            "ca": "Està el seu [pare] a casa?",
+            "it": "Suo [padre] è in casa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.mother",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👩",
+      "gloss_en": "mother",
+      "packs": [],
+      "note": "Children say 'mamá' / 'mama'; adults say 'mi madre' / 'la meva mare'. In Catalan 'mama' is informal, 'mare' is the standard word.",
+      "forms": {
+        "en": {
+          "lemma": "mother"
+        },
+        "fr": {
+          "lemma": "mère",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "أم",
+          "vocalized": "أُمٌّ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "madre",
+          "gender": "f",
+          "article": "la",
+          "plural": "madres",
+          "ipa": "ˈmaðɾe",
+          "alt": [
+            "mamá"
+          ]
+        },
+        "ca": {
+          "lemma": "mare",
+          "gender": "f",
+          "article": "la",
+          "plural": "mares",
+          "ipa": "ˈmaɾə",
+          "alt": [
+            "mama"
+          ]
+        },
+        "it": {
+          "lemma": "madre",
+          "gender": "f",
+          "article": "la",
+          "plural": "madri",
+          "ipa": "ˈmaːdre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "madre ~ madre: same word in Spanish and Italian."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "madre ~ mère: both from Latin mater."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "My mother calls me every Sunday.",
+            "fr": "Ma mère m'appelle tous les dimanches.",
+            "ar": "تتصل بي أمي كل يوم أحد.",
+            "es": "Mi [madre] me llama todos los domingos.",
+            "ca": "La meva [mare] em truca cada diumenge.",
+            "it": "Mia [madre] mi chiama ogni domenica."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is your mother still living in Madrid?",
+            "fr": "Votre mère vit-elle encore à Madrid ?",
+            "ar": "هل ما زالت والدتك تعيش في مدريد؟",
+            "es": "¿Su [madre] sigue viviendo en Madrid?",
+            "ca": "La seva [mare] encara viu a Madrid?",
+            "it": "Sua [madre] vive ancora a Madrid?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.parents",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👪",
+      "gloss_en": "parents",
+      "packs": [],
+      "note": "'Parents' means mother and father only. For the wider family, use 'relative' (Italian 'parenti' is a trap for French and English speakers, see the next concept).",
+      "forms": {
+        "en": {
+          "lemma": "parents"
+        },
+        "fr": {
+          "lemma": "parents",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "الوالدان",
+          "vocalized": "الْوَالِدَانِ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "padres",
+          "gender": "m",
+          "article": "los",
+          "ipa": "ˈpaðɾes"
+        },
+        "ca": {
+          "lemma": "pares",
+          "gender": "m",
+          "article": "els",
+          "ipa": "ˈpaɾəs"
+        },
+        "it": {
+          "lemma": "genitori",
+          "gender": "m",
+          "article": "i",
+          "ipa": "dʒeniˈtoːri"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Same meaning, different roots: Spanish 'padres' comes from pater, French 'parents' from parens."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "Italian uses 'genitori' for parents. 'Parenti' means relatives, see the next concept."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My parents live in a small village.",
+            "fr": "Mes parents vivent dans un petit village.",
+            "ar": "يعيش والداي في قرية صغيرة.",
+            "es": "Mis [padres] viven en un pueblo pequeño.",
+            "ca": "Els meus [pares] viuen en un poble petit.",
+            "it": "I miei [genitori] vivono in un paese piccolo."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Are your parents coming to the graduation?",
+            "fr": "Vos parents viennent-ils à la remise des diplômes ?",
+            "ar": "هل سيحضر والداك حفل التخرج؟",
+            "es": "¿Vienen sus [padres] a la graduación?",
+            "ca": "Vénen els seus [pares] a la graduació?",
+            "it": "Vengono i suoi [genitori] alla laurea?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.relative",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧑‍🤝‍🧑",
+      "gloss_en": "relative (family member)",
+      "packs": [],
+      "note": "A relative is not a parent. Spanish 'pariente' is less common in daily speech than 'familiar', and Spaniards say 'un familiar' at the hospital. The plural 'parientes' is fine but sounds formal.",
+      "forms": {
+        "en": {
+          "lemma": "relative"
+        },
+        "fr": {
+          "lemma": "parent",
+          "gender": "mf",
+          "article": "le/la"
+        },
+        "ar": {
+          "lemma": "قريب",
+          "vocalized": "قَرِيب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pariente",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "parientes",
+          "ipa": "paˈɾjente",
+          "alt": [
+            "familiar"
+          ]
+        },
+        "ca": {
+          "lemma": "parent",
+          "gender": "m",
+          "article": "el",
+          "plural": "parents",
+          "ipa": "pəˈɾen"
+        },
+        "it": {
+          "lemma": "parente",
+          "gender": "mf",
+          "article": "il/la",
+          "plural": "parenti",
+          "ipa": "paˈrɛnte"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pariente ~ parente."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Italian plural 'parenti' means relatives. French 'parents' means parents. 'I miei parenti' is 'my relatives', never 'mes parents'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We have relatives in Italy and in Argentina.",
+            "fr": "Nous avons de la famille en Italie et en Argentine.",
+            "ar": "لدينا أقارب في إيطاليا والأرجنتين.",
+            "es": "Tenemos [parientes] en Italia y en Argentina.",
+            "ca": "Tenim [parents] a Itàlia i a l'Argentina.",
+            "it": "Abbiamo [parenti] in Italia e in Argentina."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is there a relative who can sign this form?",
+            "fr": "Y a-t-il un parent qui peut signer ce formulaire ?",
+            "ar": "هل يوجد قريب يستطيع توقيع هذا النموذج؟",
+            "es": "¿Hay algún [pariente] que pueda firmar este formulario?",
+            "ca": "Hi ha algun [parent] que pugui signar aquest formulari?",
+            "it": "C'è un [parente] che possa firmare questo modulo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.brother",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👬",
+      "gloss_en": "brother",
+      "packs": [],
+      "note": "'Hermano' is also used as an informal address, like 'bro' or 'mate', in Spain: '¡Hermano!' Catalan 'germà' is the normal word, not 'germano'.",
+      "forms": {
+        "en": {
+          "lemma": "brother"
+        },
+        "fr": {
+          "lemma": "frère",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "أخ",
+          "vocalized": "أَخٌ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "hermano",
+          "gender": "m",
+          "article": "el",
+          "plural": "hermanos",
+          "ipa": "eɾˈmano"
+        },
+        "ca": {
+          "lemma": "germà",
+          "gender": "m",
+          "article": "el",
+          "plural": "germans",
+          "ipa": "ʒəɾˈma"
+        },
+        "it": {
+          "lemma": "fratello",
+          "gender": "m",
+          "article": "il",
+          "plural": "fratelli",
+          "ipa": "fraˈtɛllo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'hermano' and Catalan 'germà' come from Latin germanus. Italian 'fratello' and French 'frère' come from frater. Different roots."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "cognate",
+          "note": "germà ~ hermano, same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "My brother lives with me in Bologna.",
+            "fr": "Mon frère vit avec moi à Bologne.",
+            "ar": "يعيش أخي معي في بولونيا.",
+            "es": "Mi [hermano] vive conmigo en Bolonia.",
+            "ca": "El meu [germà] viu amb mi a Bolonya.",
+            "it": "Mio [fratello] vive con me a Bologna."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have any brothers or sisters?",
+            "fr": "Tu as des frères ou des sœurs ?",
+            "ar": "هل لديك إخوة أو أخوات؟",
+            "es": "¿Tienes algún [hermano] o alguna hermana?",
+            "ca": "Tens algun [germà] o alguna germana?",
+            "it": "Hai qualche [fratello] o sorella?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.sister",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👭",
+      "gloss_en": "sister",
+      "packs": [],
+      "note": "Spain says 'hermana' for sister. Italian 'sorella' is the everyday word; 'suora' means nun, a trap for Spanish speakers who hear 'suora' in Italy.",
+      "forms": {
+        "en": {
+          "lemma": "sister"
+        },
+        "fr": {
+          "lemma": "sœur",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "أخت",
+          "vocalized": "أُخْتٌ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "hermana",
+          "gender": "f",
+          "article": "la",
+          "plural": "hermanas",
+          "ipa": "eɾˈmana"
+        },
+        "ca": {
+          "lemma": "germana",
+          "gender": "f",
+          "article": "la",
+          "plural": "germanes",
+          "ipa": "ʒəɾˈmanə"
+        },
+        "it": {
+          "lemma": "sorella",
+          "gender": "f",
+          "article": "la",
+          "plural": "sorelle",
+          "ipa": "soˈrɛlla"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'hermana' (from germana) and Italian 'sorella' (from soror) use different roots for the same person."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "hermana ~ germana."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My sister works as a nurse in Madrid.",
+            "fr": "Ma sœur travaille comme infirmière à Madrid.",
+            "ar": "تعمل أختي ممرضة في مدريد.",
+            "es": "Mi [hermana] trabaja de enfermera en Madrid.",
+            "ca": "La meva [germana] treballa d'infermera a Madrid.",
+            "it": "Mia [sorella] lavora come infermiera a Madrid."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "How old is your sister?",
+            "fr": "Quel âge a ta sœur ?",
+            "ar": "كم عمر أختك؟",
+            "es": "¿Cuántos años tiene tu [hermana]?",
+            "ca": "Quants anys té la teva [germana]?",
+            "it": "Quanti anni ha tua [sorella]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.son",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👦",
+      "gloss_en": "son",
+      "packs": [],
+      "note": "'Hijo' is also used as an affectionate 'mijo' or 'hijo' by older speakers to a young person. Catalan 'fill' and Spanish 'hijo' come from the same Latin word, but the sounds went different ways.",
+      "forms": {
+        "en": {
+          "lemma": "son"
+        },
+        "fr": {
+          "lemma": "fils",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ابن",
+          "vocalized": "اِبْنٌ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "hijo",
+          "gender": "m",
+          "article": "el",
+          "plural": "hijos",
+          "ipa": "ˈixo"
+        },
+        "ca": {
+          "lemma": "fill",
+          "gender": "m",
+          "article": "el",
+          "plural": "fills",
+          "ipa": "fiʎ"
+        },
+        "it": {
+          "lemma": "figlio",
+          "gender": "m",
+          "article": "il",
+          "plural": "figli",
+          "ipa": "ˈfiʎʎo"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "fill ~ fils, both from Latin filius."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "hijo ~ fill: same Latin root, different sounds."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Our son starts school next September.",
+            "fr": "Notre fils commence l'école en septembre.",
+            "ar": "يبدأ ابننا المدرسة في سبتمبر.",
+            "es": "Nuestro [hijo] empieza el colegio en septiembre.",
+            "ca": "El nostre [fill] comença l'escola el setembre.",
+            "it": "Nostro [figlio] inizia la scuola a settembre."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you have a son?",
+            "fr": "Tu as un fils ?",
+            "ar": "هل لديك ابن؟",
+            "es": "¿Tienes algún [hijo]?",
+            "ca": "Tens algun [fill]?",
+            "it": "Hai un [figlio]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.daughter",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👧",
+      "gloss_en": "daughter",
+      "packs": [],
+      "note": "'Hija' is the normal word in Spain, and 'mija' is the affectionate form. Catalan 'filla' is the same word as 'fill' with -a for feminine.",
+      "forms": {
+        "en": {
+          "lemma": "daughter"
+        },
+        "fr": {
+          "lemma": "fille",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "ابنة",
+          "vocalized": "اِبْنَةٌ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "hija",
+          "gender": "f",
+          "article": "la",
+          "plural": "hijas",
+          "ipa": "ˈixa"
+        },
+        "ca": {
+          "lemma": "filla",
+          "gender": "f",
+          "article": "la",
+          "plural": "filles",
+          "ipa": "ˈfiʎə"
+        },
+        "it": {
+          "lemma": "figlia",
+          "gender": "f",
+          "article": "la",
+          "plural": "figlie",
+          "ipa": "ˈfiʎʎa"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "filla ~ fille."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Our daughter is learning Italian at school.",
+            "fr": "Notre fille apprend l'italien à l'école.",
+            "ar": "تتعلم ابنتنا الإيطالية في المدرسة.",
+            "es": "Nuestra [hija] estudia italiano en el colegio.",
+            "ca": "La nostra [filla] estudia italià a l'escola.",
+            "it": "Nostra [figlia] studia italiano a scuola."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is your daughter still in the same class?",
+            "fr": "Ta fille va toujours à la même école ?",
+            "ar": "هل ما زالت ابنتك في نفس المدرسة؟",
+            "es": "¿Tu [hija] sigue en el mismo colegio?",
+            "ca": "La teva [filla] encara va a la mateixa escola?",
+            "it": "Tua [figlia] va ancora alla stessa scuola?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.grandparents",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "👴",
+      "gloss_en": "grandparents",
+      "packs": [],
+      "note": "In Spain 'los abuelos' also means the grandparents who look after the kids on weekdays, a very common arrangement. In Italy 'i nonni' is the standard word.",
+      "forms": {
+        "en": {
+          "lemma": "grandparents"
+        },
+        "fr": {
+          "lemma": "grands-parents",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "الجد والجدة",
+          "vocalized": "الْجَدُّ وَالْجَدَّةُ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "abuelos",
+          "gender": "m",
+          "article": "los",
+          "plural": "abuelos",
+          "ipa": "aˈβwelos"
+        },
+        "ca": {
+          "lemma": "avis",
+          "gender": "m",
+          "article": "els",
+          "ipa": "əˈβis"
+        },
+        "it": {
+          "lemma": "nonni",
+          "gender": "m",
+          "article": "i",
+          "ipa": "ˈnɔnni"
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "calque",
+          "note": "grands-parents and grandparents are built the same way: grand + parent."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'avis' is not 'abuelos'. Don't say 'abuelos' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My grandparents still live in the village.",
+            "fr": "Mes grands-parents vivent encore au village.",
+            "ar": "ما زال جدّي وجدّتي يعيشان في القرية.",
+            "es": "Mis [abuelos] todavía viven en el pueblo.",
+            "ca": "Els meus [avis] encara viuen al poble.",
+            "it": "I miei [nonni] vivono ancora in paese."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do your grandparents speak English?",
+            "fr": "Tes grands-parents parlent-ils anglais ?",
+            "ar": "هل يتحدث جدّاك الإنجليزية؟",
+            "es": "¿Tus [abuelos] hablan inglés?",
+            "ca": "Els teus [avis] parlen anglès?",
+            "it": "I tuoi [nonni] parlano inglese?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.uncle",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👨‍🦳",
+      "gloss_en": "uncle",
+      "packs": [],
+      "note": "In Spain '¡Tío!' is everyday slang for 'mate' or 'dude', so don't be surprised when a friend calls you that. Catalan 'oncle' is close to French.",
+      "forms": {
+        "en": {
+          "lemma": "uncle"
+        },
+        "fr": {
+          "lemma": "oncle",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "عم",
+          "vocalized": "عَمٌّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "tío",
+          "gender": "m",
+          "article": "el",
+          "plural": "tíos",
+          "ipa": "ˈtio"
+        },
+        "ca": {
+          "lemma": "oncle",
+          "gender": "m",
+          "article": "l'",
+          "plural": "oncles",
+          "ipa": "ˈuŋklə"
+        },
+        "it": {
+          "lemma": "zio",
+          "gender": "m",
+          "article": "lo",
+          "plural": "zii",
+          "ipa": "ˈdzio"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "oncle ~ oncle."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'tío' and Catalan 'oncle' are different words. Don't say 'tío' for uncle in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My uncle lives near the beach in Valencia.",
+            "fr": "Mon oncle habite près de la plage à Valence.",
+            "ar": "يعيش عمّي قرب الشاطئ في فالنسيا.",
+            "es": "Mi [tío] vive cerca de la playa en Valencia.",
+            "ca": "El meu [oncle] viu prop de la platja a València.",
+            "it": "Mio [zio] vive vicino alla spiaggia a Valencia."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Please thank your uncle for the present.",
+            "fr": "Remercie ton oncle pour le cadeau.",
+            "ar": "اشكر عمك على الهدية.",
+            "es": "Dale las gracias a tu [tío] por el regalo.",
+            "ca": "Digues-li gràcies al teu [oncle] pel regal.",
+            "it": "Ringrazia tuo [zio] per il regalo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.aunt",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👩‍🦳",
+      "gloss_en": "aunt",
+      "packs": [],
+      "note": "In Spain '¡Tía!' is informal for 'hey, girl' or 'mate', used by both men and women. Catalan 'tieta' is the normal word for aunt.",
+      "forms": {
+        "en": {
+          "lemma": "aunt"
+        },
+        "fr": {
+          "lemma": "tante",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "عمة",
+          "vocalized": "عَمَّةٌ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tía",
+          "gender": "f",
+          "article": "la",
+          "plural": "tías",
+          "ipa": "ˈtia"
+        },
+        "ca": {
+          "lemma": "tieta",
+          "gender": "f",
+          "article": "la",
+          "plural": "tietes",
+          "ipa": "tiˈɛtə"
+        },
+        "it": {
+          "lemma": "zia",
+          "gender": "f",
+          "article": "la",
+          "plural": "zie",
+          "ipa": "ˈdzia"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tía ~ zia, both from Latin tia."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My aunt makes the best paella in the family.",
+            "fr": "Ma tante fait la meilleure paella de la famille.",
+            "ar": "تصنع عمتي أفضل باييلا في العائلة.",
+            "es": "Mi [tía] hace la mejor paella de la familia.",
+            "ca": "La meva [tieta] fa la millor paella de la família.",
+            "it": "Mia [zia] fa la migliore paella della famiglia."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Have you met my aunt from Milan?",
+            "fr": "Tu connais ma tante de Milan ?",
+            "ar": "هل تعرف عمتي من ميلانو؟",
+            "es": "¿Conoces a mi [tía] de Milán?",
+            "ca": "Coneixes la meva [tieta] de Milà?",
+            "it": "Conosci mia [zia] di Milano?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.cousin",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🧑‍🤝‍🧑",
+      "gloss_en": "cousin",
+      "packs": [],
+      "note": "Spanish 'primo' also means 'gullible' or 'fool' in slang, so 'eres un primo' can sound insulting. Use 'prima' for a female cousin.",
+      "forms": {
+        "en": {
+          "lemma": "cousin"
+        },
+        "fr": {
+          "lemma": "cousin",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ابن العم",
+          "vocalized": "اِبْنُ الْعَمِّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "primo",
+          "gender": "m",
+          "article": "el",
+          "plural": "primos",
+          "ipa": "ˈpɾimo"
+        },
+        "ca": {
+          "lemma": "cosí",
+          "gender": "m",
+          "article": "el",
+          "plural": "cosins",
+          "ipa": "kuˈzi"
+        },
+        "it": {
+          "lemma": "cugino",
+          "gender": "m",
+          "article": "il",
+          "plural": "cugini",
+          "ipa": "kuˈdʒiːno"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cousin is the same word in English and French."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My cousin is getting married in June.",
+            "fr": "Mon cousin se marie en juin.",
+            "ar": "يتزوج ابن عمّي في يونيو.",
+            "es": "Mi [primo] se casa en junio.",
+            "ca": "El meu [cosí] es casa al juny.",
+            "it": "Mio [cugino] si sposa a giugno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.husband",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "💍",
+      "gloss_en": "husband",
+      "packs": [],
+      "note": "In Spain 'mi marido' is the everyday word. 'Esposo' is more formal, and is used on official forms and by news reporters.",
+      "forms": {
+        "en": {
+          "lemma": "husband"
+        },
+        "fr": {
+          "lemma": "mari",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "زوج",
+          "vocalized": "زَوْجٌ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "marido",
+          "gender": "m",
+          "article": "el",
+          "plural": "maridos",
+          "ipa": "maˈɾiðo",
+          "alt": [
+            "esposo"
+          ]
+        },
+        "ca": {
+          "lemma": "marit",
+          "gender": "m",
+          "article": "el",
+          "plural": "marits",
+          "ipa": "məˈɾit"
+        },
+        "it": {
+          "lemma": "marito",
+          "gender": "m",
+          "article": "il",
+          "plural": "mariti",
+          "ipa": "maˈriːto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "marido ~ marito, both from Latin maritus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My husband is from Cádiz.",
+            "fr": "Mon mari est de Cadix.",
+            "ar": "زوجي من قادس.",
+            "es": "Mi [marido] es de Cádiz.",
+            "ca": "El meu [marit] és de Cadis.",
+            "it": "Mio [marito] è di Cadice."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Will your husband come to the party?",
+            "fr": "Ton mari vient-il à la fête ?",
+            "ar": "هل سيأتي زوجك إلى الحفلة؟",
+            "es": "¿Viene tu [marido] a la fiesta?",
+            "ca": "Vindrà el teu [marit] a la festa?",
+            "it": "Viene tuo [marito] alla festa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.wife",
+      "subtheme": "family",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👰",
+      "gloss_en": "wife",
+      "packs": [],
+      "note": "Spanish 'mi mujer' is the normal way to say 'my wife', but 'mujer' also means 'woman', so say 'mi mujer' only with context. Catalan 'la meva dona' is the everyday word.",
+      "forms": {
+        "en": {
+          "lemma": "wife"
+        },
+        "fr": {
+          "lemma": "femme",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "زوجة",
+          "vocalized": "زَوْجَةٌ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "mujer",
+          "gender": "f",
+          "article": "la",
+          "plural": "mujeres",
+          "ipa": "muˈxeɾ",
+          "alt": [
+            "esposa"
+          ]
+        },
+        "ca": {
+          "lemma": "dona",
+          "gender": "f",
+          "article": "la",
+          "plural": "dones",
+          "ipa": "ˈdonə",
+          "alt": [
+            "muller"
+          ]
+        },
+        "it": {
+          "lemma": "moglie",
+          "gender": "f",
+          "article": "la",
+          "plural": "mogli",
+          "ipa": "ˈmɔʎʎe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "'Mujer' and 'femme' both mean woman and wife, from different Latin roots (mulier, femina). Don't expect a match."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My wife works at the university.",
+            "fr": "Ma femme travaille à l'université.",
+            "ar": "تعمل زوجتي في الجامعة.",
+            "es": "Mi [mujer] trabaja en la universidad.",
+            "ca": "La meva [dona] treballa a la universitat.",
+            "it": "Mia [moglie] lavora all'università."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My wife and I are going to Lisbon.",
+            "fr": "Ma femme et moi allons à Lisbonne.",
+            "ar": "زوجتي وأنا نذهب إلى لشبونة.",
+            "es": "Mi [mujer] y yo vamos a Lisboa.",
+            "ca": "La meva [dona] i jo anem a Lisboa.",
+            "it": "Io e mia [moglie] andiamo a Lisbona."
+          }
+        }
+      ]
+    }
+  ]
+}

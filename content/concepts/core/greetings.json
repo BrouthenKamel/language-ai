@@ -10,38 +10,100 @@
       "freq": 5,
       "emoji": "👋",
       "gloss_en": "hello, hi",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "Spanish 'hola' and Catalan 'hola' work with anyone, even at the bank; Spaniards often stack it: 'Hola, buenos días'. 'Buenas' is the relaxed Spanish hi. Italian 'ciao' is informal only (friends, classmates, people your age). With shop staff, officials or professors say 'buongiorno' / 'buonasera', or 'salve', the safe neutral hello when you are unsure.",
       "forms": {
-        "en": {"lemma": "hello", "alt": ["hi"]},
-        "fr": {"lemma": "bonjour", "alt": ["salut"]},
-        "ar": {"lemma": "مرحبا", "vocalized": "مَرْحَبًا"},
-        "es": {"lemma": "hola", "ipa": "ˈola", "alt": ["buenas"]},
-        "ca": {"lemma": "hola", "ipa": "ˈɔlə", "alt": ["bones"]},
-        "it": {"lemma": "ciao", "ipa": "ˈtʃaːo", "register": "informal", "alt": ["salve"], "note": "'Salve' (from Latin salvere, 'be well') is the polite neutral hello."}
+        "en": {
+          "lemma": "hello",
+          "alt": [
+            "hi"
+          ]
+        },
+        "fr": {
+          "lemma": "bonjour",
+          "alt": [
+            "salut"
+          ]
+        },
+        "ar": {
+          "lemma": "مرحبا",
+          "vocalized": "مَرْحَبًا"
+        },
+        "es": {
+          "lemma": "hola",
+          "ipa": "ˈola",
+          "alt": [
+            "buenas"
+          ]
+        },
+        "ca": {
+          "lemma": "hola",
+          "ipa": "ˈɔlə",
+          "alt": [
+            "bones"
+          ]
+        },
+        "it": {
+          "lemma": "ciao",
+          "ipa": "ˈtʃaːo",
+          "register": "informal",
+          "alt": [
+            "salve"
+          ],
+          "note": "'Salve' (from Latin salvere, 'be well') is the polite neutral hello."
+        }
       },
       "etymology": [
-        {"langs": ["it"], "source_lang": "it", "form": "s-ciào (Venetian)", "gloss": "(your) slave, at your service", "note": "From Venetian s-ciào vostro 'I am your servant', from Medieval Latin sclavus. A servile formula that became the most casual greeting.", "confidence": "high"}
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "it",
+          "form": "s-ciào (Venetian)",
+          "gloss": "(your) slave, at your service",
+          "note": "From Venetian s-ciào vostro 'I am your servant', from Medieval Latin sclavus. A servile formula that became the most casual greeting.",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "Same word, but Catalan says it with an open o and a reduced final vowel: ˈɔlə."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian has no 'hola'. And 'ciao' in Spain means goodbye ('chao'), not hello."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same word, but Catalan says it with an open o and a reduced final vowel: ˈɔlə."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian has no 'hola'. And 'ciao' in Spain means goodbye ('chao'), not hello."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Hi, how's it going? I'm the new flatmate.",
-          "fr": "Salut, ça va ? Je suis le nouveau colocataire.",
-          "ar": "مرحبا، كيف الحال؟ أنا شريك السكن الجديد.",
-          "es": "[Hola], ¿qué tal? Soy el nuevo compañero de piso.",
-          "ca": "[Hola], com va? Sóc el nou company de pis.",
-          "it": "[Ciao], come va? Sono il nuovo coinquilino."}},
-        {"register": "informal", "text": {
-          "en": "Hi everyone, I'm Sara and I'm doing the economics master's.",
-          "fr": "Salut tout le monde, je suis Sara et je fais le master d'économie.",
-          "ar": "مرحبا بالجميع، أنا سارة وأدرس الماجستير في الاقتصاد.",
-          "es": "[Hola] a todos, soy Sara y hago el máster de economía.",
-          "ca": "[Hola] a tothom, sóc la Sara i faig el màster d'economia.",
-          "it": "[Ciao] a tutti, sono Sara e faccio il master in economia."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hi, how's it going? I'm the new flatmate.",
+            "fr": "Salut, ça va ? Je suis le nouveau colocataire.",
+            "ar": "مرحبا، كيف الحال؟ أنا شريك السكن الجديد.",
+            "es": "[Hola], ¿qué tal? Soy el nuevo compañero de piso.",
+            "ca": "[Hola], com va? Sóc el nou company de pis.",
+            "it": "[Ciao], come va? Sono il nuovo coinquilino."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hi everyone, I'm Sara and I'm doing the economics master's.",
+            "fr": "Salut tout le monde, je suis Sara et je fais le master d'économie.",
+            "ar": "مرحبا بالجميع، أنا سارة وأدرس الماجستير في الاقتصاد.",
+            "es": "[Hola] a todos, soy Sara y hago el máster de economía.",
+            "ca": "[Hola] a tothom, sóc la Sara i faig el màster d'economia.",
+            "it": "[Ciao] a tutti, sono Sara e faccio il master in economia."
+          }
+        }
       ]
     },
     {
@@ -52,36 +114,81 @@
       "freq": 5,
       "emoji": "🌅",
       "gloss_en": "good morning (also: hello, until lunch)",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "The Spanish 'morning' lasts until lunch, around 2 pm, so 'buenos días' is correct at 1 pm. Spanish uses the plural (días), unlike fr bonjour, ca bon dia and it buongiorno. In Italy 'buongiorno' is the polite default when entering any shop, café or office. Saying nothing when you walk in is considered rude in all three countries.",
       "forms": {
-        "en": {"lemma": "good morning"},
-        "fr": {"lemma": "bonjour"},
-        "ar": {"lemma": "صباح الخير", "vocalized": "صَبَاحُ الْخَيْرِ", "note": "Reply: صباح النور."},
-        "es": {"lemma": "buenos días", "ipa": "ˈbwenos ˈdias"},
-        "ca": {"lemma": "bon dia", "ipa": "ˈbɔn ˈdiə"},
-        "it": {"lemma": "buongiorno", "ipa": "bwonˈdʒorno", "alt": ["buon giorno"]}
+        "en": {
+          "lemma": "good morning"
+        },
+        "fr": {
+          "lemma": "bonjour"
+        },
+        "ar": {
+          "lemma": "صباح الخير",
+          "vocalized": "صَبَاحُ الْخَيْرِ",
+          "note": "Reply: صباح النور."
+        },
+        "es": {
+          "lemma": "buenos días",
+          "ipa": "ˈbwenos ˈdias"
+        },
+        "ca": {
+          "lemma": "bon dia",
+          "ipa": "ˈbɔn ˈdiə"
+        },
+        "it": {
+          "lemma": "buongiorno",
+          "ipa": "bwonˈdʒorno",
+          "alt": [
+            "buon giorno"
+          ]
+        }
       },
       "links": [
-        {"a": "ca", "b": "fr", "type": "calque", "note": "bon dia = bon + jour, built exactly like bonjour."},
-        {"a": "it", "b": "fr", "type": "calque", "note": "buongiorno = bonjour, written as one word."},
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "Spanish pluralises: buenos días. Catalan is singular: bon dia."}
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "calque",
+          "note": "bon dia = bon + jour, built exactly like bonjour."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "calque",
+          "note": "buongiorno = bonjour, written as one word."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "Spanish pluralises: buenos días. Catalan is singular: bon dia."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Good morning, I have an appointment at ten.",
-          "fr": "Bonjour, j'ai rendez-vous à dix heures.",
-          "ar": "صباح الخير، عندي موعد في الساعة العاشرة.",
-          "es": "[Buenos días], tengo cita a las diez.",
-          "ca": "[Bon dia], tinc hora a les deu.",
-          "it": "[Buongiorno], ho un appuntamento alle dieci."}},
-        {"register": "neutral", "text": {
-          "en": "Good morning! A white coffee and a croissant, please.",
-          "fr": "Bonjour ! Un café au lait et un croissant, s'il vous plaît.",
-          "ar": "صباح الخير! قهوة بالحليب وكرواسون من فضلك.",
-          "es": "¡[Buenos días]! Un café con leche y un cruasán, por favor.",
-          "ca": "[Bon dia]! Un cafè amb llet i un croissant, si us plau.",
-          "it": "[Buongiorno]! Un cappuccino e un cornetto, per favore."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Good morning, I have an appointment at ten.",
+            "fr": "Bonjour, j'ai rendez-vous à dix heures.",
+            "ar": "صباح الخير، عندي موعد في الساعة العاشرة.",
+            "es": "[Buenos días], tengo cita a las diez.",
+            "ca": "[Bon dia], tinc hora a les deu.",
+            "it": "[Buongiorno], ho un appuntamento alle dieci."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Good morning! A white coffee and a croissant, please.",
+            "fr": "Bonjour ! Un café au lait et un croissant, s'il vous plaît.",
+            "ar": "صباح الخير! قهوة بالحليب وكرواسون من فضلك.",
+            "es": "¡[Buenos días]! Un café con leche y un cruasán, por favor.",
+            "ca": "[Bon dia]! Un cafè amb llet i un croissant, si us plau.",
+            "it": "[Buongiorno]! Un cappuccino e un cornetto, per favore."
+          }
+        }
       ]
     },
     {
@@ -92,36 +199,76 @@
       "freq": 4,
       "emoji": "☀️",
       "gloss_en": "good afternoon (after lunch until dark)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spain and Catalonia switch to 'buenas tardes' / 'bona tarda' after lunch (2–3 pm) and keep it until dark, often 9 pm in summer. Italian is different: 'buon pomeriggio' is mostly said when leaving; as a greeting Italians say 'buongiorno' until early afternoon and switch to 'buonasera' from about 4–5 pm. Arabic works like Italian: مساء الخير starts in the afternoon.",
       "forms": {
-        "en": {"lemma": "good afternoon"},
-        "fr": {"lemma": "bon après-midi", "note": "In French this is a farewell; the greeting stays 'bonjour'."},
-        "ar": {"lemma": "مساء الخير", "vocalized": "مَسَاءُ الْخَيْرِ"},
-        "es": {"lemma": "buenas tardes", "ipa": "ˈbwenas ˈtaɾdes"},
-        "ca": {"lemma": "bona tarda", "ipa": "ˈbɔnə ˈtaɾdə"},
-        "it": {"lemma": "buon pomeriggio", "ipa": "bwɔn pomeˈriddʒo"}
+        "en": {
+          "lemma": "good afternoon"
+        },
+        "fr": {
+          "lemma": "bon après-midi",
+          "note": "In French this is a farewell; the greeting stays 'bonjour'."
+        },
+        "ar": {
+          "lemma": "مساء الخير",
+          "vocalized": "مَسَاءُ الْخَيْرِ"
+        },
+        "es": {
+          "lemma": "buenas tardes",
+          "ipa": "ˈbwenas ˈtaɾdes"
+        },
+        "ca": {
+          "lemma": "bona tarda",
+          "ipa": "ˈbɔnə ˈtaɾdə"
+        },
+        "it": {
+          "lemma": "buon pomeriggio",
+          "ipa": "bwɔn pomeˈriddʒo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "tarde / tarda: both mean afternoon AND late. Feminine in both."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'tardi' only means late; afternoon is 'pomeriggio' (post meridiem)."},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "es tarde ~ fr tard (late), but French afternoon is après-midi."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "tarde / tarda: both mean afternoon AND late. Feminine in both."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'tardi' only means late; afternoon is 'pomeriggio' (post meridiem)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "es tarde ~ fr tard (late), but French afternoon is après-midi."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Good afternoon, is the office still open?",
-          "fr": "Bonjour, le bureau est encore ouvert ?",
-          "ar": "مساء الخير، هل المكتب ما زال مفتوحا؟",
-          "es": "[Buenas tardes], ¿la oficina sigue abierta?",
-          "ca": "[Bona tarda], l'oficina encara és oberta?",
-          "it": "[Buon pomeriggio], l'ufficio è ancora aperto?"}},
-        {"register": "neutral", "text": {
-          "en": "Thanks for everything, have a good afternoon!",
-          "fr": "Merci pour tout, bon après-midi !",
-          "ar": "شكرا على كل شيء، مساء سعيد!",
-          "es": "Gracias por todo, ¡[buenas tardes]!",
-          "ca": "Gràcies per tot, [bona tarda]!",
-          "it": "Grazie di tutto, [buon pomeriggio]!"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Good afternoon, is the office still open?",
+            "fr": "Bonjour, le bureau est encore ouvert ?",
+            "ar": "مساء الخير، هل المكتب ما زال مفتوحا؟",
+            "es": "[Buenas tardes], ¿la oficina sigue abierta?",
+            "ca": "[Bona tarda], l'oficina encara és oberta?",
+            "it": "[Buon pomeriggio], l'ufficio è ancora aperto?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Thanks for everything, have a good afternoon!",
+            "fr": "Merci pour tout, bon après-midi !",
+            "ar": "شكرا على كل شيء، مساء سعيد!",
+            "es": "Gracias por todo, ¡[buenas tardes]!",
+            "ca": "Gràcies per tot, [bona tarda]!",
+            "it": "Grazie di tutto, [buon pomeriggio]!"
+          }
+        }
       ]
     },
     {
@@ -132,36 +279,89 @@
       "freq": 4,
       "emoji": "🌙",
       "gloss_en": "good evening / good night (after dark)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'buenas noches' and Catalan 'bona nit' are both a greeting after dark and a goodbye at bedtime. Italian splits them: 'buonasera' to greet (from late afternoon), 'buonanotte' only when going to bed or leaving very late. Walking into a bar at 9 pm saying 'buonanotte' sounds like you are leaving. Catalan 'bon vespre' exists but is rarer in Barcelona speech.",
       "forms": {
-        "en": {"lemma": "good evening", "alt": ["good night"]},
-        "fr": {"lemma": "bonsoir", "alt": ["bonne nuit"]},
-        "ar": {"lemma": "مساء الخير", "vocalized": "مَسَاءُ الْخَيْرِ", "note": "Bedtime: تصبح على خير."},
-        "es": {"lemma": "buenas noches", "ipa": "ˈbwenas ˈnotʃes"},
-        "ca": {"lemma": "bona nit", "ipa": "ˈbɔnə ˈnit", "alt": ["bon vespre"]},
-        "it": {"lemma": "buonasera", "ipa": "bwonaˈseːra", "alt": ["buona sera"], "note": "Bedtime: buonanotte."}
+        "en": {
+          "lemma": "good evening",
+          "alt": [
+            "good night"
+          ]
+        },
+        "fr": {
+          "lemma": "bonsoir",
+          "alt": [
+            "bonne nuit"
+          ]
+        },
+        "ar": {
+          "lemma": "مساء الخير",
+          "vocalized": "مَسَاءُ الْخَيْرِ",
+          "note": "Bedtime: تصبح على خير."
+        },
+        "es": {
+          "lemma": "buenas noches",
+          "ipa": "ˈbwenas ˈnotʃes"
+        },
+        "ca": {
+          "lemma": "bona nit",
+          "ipa": "ˈbɔnə ˈnit",
+          "alt": [
+            "bon vespre"
+          ]
+        },
+        "it": {
+          "lemma": "buonasera",
+          "ipa": "bwonaˈseːra",
+          "alt": [
+            "buona sera"
+          ],
+          "note": "Bedtime: buonanotte."
+        }
       },
       "links": [
-        {"a": "it", "b": "fr", "type": "calque", "note": "buonasera = bonsoir (sera ~ soir)."},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "noche ~ nuit, but 'buenas noches' also greets, like bonsoir, not only 'bonne nuit'."},
-        {"a": "ca", "b": "fr", "type": "partial_cognate", "note": "nit ~ nuit: same root, Catalan clipped the ending."}
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "calque",
+          "note": "buonasera = bonsoir (sera ~ soir)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "noche ~ nuit, but 'buenas noches' also greets, like bonsoir, not only 'bonne nuit'."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "nit ~ nuit: same root, Catalan clipped the ending."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Good evening, do you have a table for two?",
-          "fr": "Bonsoir, vous avez une table pour deux ?",
-          "ar": "مساء الخير، هل لديكم طاولة لشخصين؟",
-          "es": "[Buenas noches], ¿tienen mesa para dos?",
-          "ca": "[Bona nit], teniu taula per a dos?",
-          "it": "[Buonasera], avete un tavolo per due?"}},
-        {"register": "informal", "text": {
-          "en": "I'm off to bed, I have class early. Good night!",
-          "fr": "Je vais me coucher, j'ai cours tôt. Bonne nuit !",
-          "ar": "سأذهب إلى النوم، عندي محاضرة باكرا. تصبحون على خير!",
-          "es": "Me voy a dormir, que tengo clase pronto. ¡[Buenas noches]!",
-          "ca": "Me'n vaig a dormir, que tinc classe d'hora. [Bona nit]!",
-          "it": "Vado a letto, domani ho lezione presto. [Buonasera] a tutti e buonanotte!"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Good evening, do you have a table for two?",
+            "fr": "Bonsoir, vous avez une table pour deux ?",
+            "ar": "مساء الخير، هل لديكم طاولة لشخصين؟",
+            "es": "[Buenas noches], ¿tienen mesa para dos?",
+            "ca": "[Bona nit], teniu taula per a dos?",
+            "it": "[Buonasera], avete un tavolo per due?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm off to bed, I have class early. Good night!",
+            "fr": "Je vais me coucher, j'ai cours tôt. Bonne nuit !",
+            "ar": "سأذهب إلى النوم، عندي محاضرة باكرا. تصبحون على خير!",
+            "es": "Me voy a dormir, que tengo clase pronto. ¡[Buenas noches]!",
+            "ca": "Me'n vaig a dormir, que tinc classe d'hora. [Bona nit]!",
+            "it": "Vado a letto, domani ho lezione presto. [Buonasera] a tutti e buonanotte!"
+          }
+        }
       ]
     },
     {
@@ -172,36 +372,97 @@
       "freq": 5,
       "emoji": "🙂",
       "gloss_en": "how are you? / how's it going?",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "Often just part of the greeting, not a real question: 'Hola, ¿qué tal?' expects 'Bien, ¿y tú?'. Formal versions use the third person: es '¿Cómo está (usted)?', ca 'Com està (vostè)?', it 'Come sta (Lei)?'. Italian 'come stai?' uses stare, not essere, like Spanish 'estar'.",
       "forms": {
-        "en": {"lemma": "how are you?", "alt": ["how's it going?"]},
-        "fr": {"lemma": "ça va ?", "alt": ["comment ça va ?", "comment allez-vous ?"]},
-        "ar": {"lemma": "كيف حالك؟", "vocalized": "كَيْفَ حَالُكَ؟"},
-        "es": {"lemma": "¿qué tal?", "ipa": "ke ˈtal", "alt": ["¿cómo estás?", "¿cómo está?"]},
-        "ca": {"lemma": "com va?", "ipa": "ˈkɔm ˈba", "alt": ["què tal?", "com estàs?", "com està?"]},
-        "it": {"lemma": "come va?", "ipa": "ˈkoːme ˈva", "alt": ["come stai?", "come sta?"]}
+        "en": {
+          "lemma": "how are you?",
+          "alt": [
+            "how's it going?"
+          ]
+        },
+        "fr": {
+          "lemma": "ça va ?",
+          "alt": [
+            "comment ça va ?",
+            "comment allez-vous ?"
+          ]
+        },
+        "ar": {
+          "lemma": "كيف حالك؟",
+          "vocalized": "كَيْفَ حَالُكَ؟"
+        },
+        "es": {
+          "lemma": "¿qué tal?",
+          "ipa": "ke ˈtal",
+          "alt": [
+            "¿cómo estás?",
+            "¿cómo está?"
+          ]
+        },
+        "ca": {
+          "lemma": "com va?",
+          "ipa": "ˈkɔm ˈba",
+          "alt": [
+            "què tal?",
+            "com estàs?",
+            "com està?"
+          ]
+        },
+        "it": {
+          "lemma": "come va?",
+          "ipa": "ˈkoːme ˈva",
+          "alt": [
+            "come stai?",
+            "come sta?"
+          ]
+        }
       },
       "links": [
-        {"a": "ca", "b": "fr", "type": "calque", "note": "com va? ≈ comment ça va? — the verb 'go' carries the question, as in French."},
-        {"a": "it", "b": "fr", "type": "calque", "note": "come va? ≈ comment ça va?"},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "Catalan also says 'què tal?' — same chunk, with an accent on què."}
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "calque",
+          "note": "com va? ≈ comment ça va? — the verb 'go' carries the question, as in French."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "calque",
+          "note": "come va? ≈ comment ça va?"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Catalan also says 'què tal?' — same chunk, with an accent on què."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Hey Marta! How's it going? Long time no see.",
-          "fr": "Salut Marta ! Ça va ? Ça fait longtemps.",
-          "ar": "مرحبا مارتا! كيف حالك؟ لم أرك منذ مدة.",
-          "es": "¡Hola, Marta! ¿[Qué tal]? Cuánto tiempo sin verte.",
-          "ca": "Hola, Marta! [Com va]? Quant de temps sense veure't.",
-          "it": "Ciao Marta! [Come va]? È da tanto che non ci vediamo."}},
-        {"register": "formal", "text": {
-          "en": "Good morning, professor, how are you?",
-          "fr": "Bonjour, monsieur le professeur, comment allez-vous ?",
-          "ar": "صباح الخير يا أستاذ، كيف حالك؟",
-          "es": "Buenos días, profesor, ¿[cómo está]?",
-          "ca": "Bon dia, professor, [com està]?",
-          "it": "Buongiorno, professore, [come sta]?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hey Marta! How's it going? Long time no see.",
+            "fr": "Salut Marta ! Ça va ? Ça fait longtemps.",
+            "ar": "مرحبا مارتا! كيف حالك؟ لم أرك منذ مدة.",
+            "es": "¡Hola, Marta! ¿[Qué tal]? Cuánto tiempo sin verte.",
+            "ca": "Hola, Marta! [Com va]? Quant de temps sense veure't.",
+            "it": "Ciao Marta! [Come va]? È da tanto che non ci vediamo."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Good morning, professor, how are you?",
+            "fr": "Bonjour, monsieur le professeur, comment allez-vous ?",
+            "ar": "صباح الخير يا أستاذ، كيف حالك؟",
+            "es": "Buenos días, profesor, ¿[cómo está]?",
+            "ca": "Bon dia, professor, [com està]?",
+            "it": "Buongiorno, professore, [come sta]?"
+          }
+        }
       ]
     },
     {
@@ -212,36 +473,93 @@
       "freq": 5,
       "emoji": "👍",
       "gloss_en": "fine, thanks — and you?",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "The standard reply. In Spain people answer honestly more often than in English: 'Pues muy liado, la verdad' (pretty busy, honestly) is normal. Formal 'and you?' is es '¿y usted?', ca 'i vostè?', it 'e Lei?'.",
       "forms": {
-        "en": {"lemma": "fine, thanks, and you?"},
-        "fr": {"lemma": "bien, merci, et toi ?", "alt": ["ça va, et toi ?"]},
-        "ar": {"lemma": "بخير، وأنت؟", "vocalized": "بِخَيْرٍ، وَأَنْتَ؟", "note": "Common addition: الحمد لله."},
-        "es": {"lemma": "bien, ¿y tú?", "ipa": "ˈbjen i ˈtu", "alt": ["bien, gracias, ¿y tú?", "bien, ¿y usted?"]},
-        "ca": {"lemma": "bé, i tu?", "ipa": "ˈbe i ˈtu", "alt": ["bé, gràcies, i tu?", "bé, i vostè?"]},
-        "it": {"lemma": "bene, e tu?", "ipa": "ˈbɛːne e ˈtu", "alt": ["bene, grazie, e tu?", "bene, e Lei?"]}
+        "en": {
+          "lemma": "fine, thanks, and you?"
+        },
+        "fr": {
+          "lemma": "bien, merci, et toi ?",
+          "alt": [
+            "ça va, et toi ?"
+          ]
+        },
+        "ar": {
+          "lemma": "بخير، وأنت؟",
+          "vocalized": "بِخَيْرٍ، وَأَنْتَ؟",
+          "note": "Common addition: الحمد لله."
+        },
+        "es": {
+          "lemma": "bien, ¿y tú?",
+          "ipa": "ˈbjen i ˈtu",
+          "alt": [
+            "bien, gracias, ¿y tú?",
+            "bien, ¿y usted?"
+          ]
+        },
+        "ca": {
+          "lemma": "bé, i tu?",
+          "ipa": "ˈbe i ˈtu",
+          "alt": [
+            "bé, gràcies, i tu?",
+            "bé, i vostè?"
+          ]
+        },
+        "it": {
+          "lemma": "bene, e tu?",
+          "ipa": "ˈbɛːne e ˈtu",
+          "alt": [
+            "bene, grazie, e tu?",
+            "bene, e Lei?"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "bien = bien, same spelling (Spanish says it as one syllable: bjen)."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "bé / bene, both from Latin bene."},
-        {"a": "ca", "b": "es", "type": "partial_cognate", "note": "Catalan 'and' is i, not y — 'i tu?' never 'y tu?'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "bien = bien, same spelling (Spanish says it as one syllable: bjen)."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "bé / bene, both from Latin bene."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "partial_cognate",
+          "note": "Catalan 'and' is i, not y — 'i tu?' never 'y tu?'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "— How's it going? — Fine, and you? Ready for the exam?",
-          "fr": "— Ça va ? — Bien, et toi ? Prêt pour l'examen ?",
-          "ar": "— كيف حالك؟ — بخير، وأنت؟ هل أنت مستعد للامتحان؟",
-          "es": "— ¿Qué tal? — [Bien, ¿y tú?] ¿Listo para el examen?",
-          "ca": "— Com va? — [Bé, i tu?] A punt per a l'examen?",
-          "it": "— Come va? — [Bene, e tu?] Pronto per l'esame?"}},
-        {"register": "formal", "text": {
-          "en": "Very well, thank you. And you?",
-          "fr": "Très bien, merci. Et vous ?",
-          "ar": "بخير، شكرا. وأنت؟",
-          "es": "Muy [bien, gracias, ¿y usted?]",
-          "ca": "Molt [bé, gràcies, i vostè?]",
-          "it": "Molto [bene, grazie, e Lei?]"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "— How's it going? — Fine, and you? Ready for the exam?",
+            "fr": "— Ça va ? — Bien, et toi ? Prêt pour l'examen ?",
+            "ar": "— كيف حالك؟ — بخير، وأنت؟ هل أنت مستعد للامتحان؟",
+            "es": "— ¿Qué tal? — [Bien, ¿y tú?] ¿Listo para el examen?",
+            "ca": "— Com va? — [Bé, i tu?] A punt per a l'examen?",
+            "it": "— Come va? — [Bene, e tu?] Pronto per l'esame?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Very well, thank you. And you?",
+            "fr": "Très bien, merci. Et vous ?",
+            "ar": "بخير، شكرا. وأنت؟",
+            "es": "Muy [bien, gracias, ¿y usted?]",
+            "ca": "Molt [bé, gràcies, i vostè?]",
+            "it": "Molto [bene, grazie, e Lei?]"
+          }
+        }
       ]
     },
     {
@@ -252,36 +570,93 @@
       "freq": 4,
       "emoji": "🤝",
       "gloss_en": "nice to meet you",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish and Catalan agree with the speaker: a woman says 'encantada', a man 'encantado'. Spain greets with two kisses (right cheek first) between women and between men and women; men usually shake hands. Italian 'piacere' never changes and often comes with your name: 'Piacere, Karim'. Spanish 'mucho gusto' sounds Latin American or very formal in Spain.",
       "forms": {
-        "en": {"lemma": "nice to meet you"},
-        "fr": {"lemma": "enchanté", "alt": ["enchantée"]},
-        "ar": {"lemma": "تشرفنا", "vocalized": "تَشَرَّفْنَا", "alt": ["فرصة سعيدة"]},
-        "es": {"lemma": "encantado", "ipa": "eŋkanˈtado", "alt": ["encantada", "mucho gusto"]},
-        "ca": {"lemma": "encantat", "ipa": "əŋkənˈtat", "alt": ["encantada", "molt de gust"]},
-        "it": {"lemma": "piacere", "ipa": "pjaˈtʃeːre", "alt": ["piacere di conoscerti", "molto piacere"]}
+        "en": {
+          "lemma": "nice to meet you"
+        },
+        "fr": {
+          "lemma": "enchanté",
+          "alt": [
+            "enchantée"
+          ]
+        },
+        "ar": {
+          "lemma": "تشرفنا",
+          "vocalized": "تَشَرَّفْنَا",
+          "alt": [
+            "فرصة سعيدة"
+          ]
+        },
+        "es": {
+          "lemma": "encantado",
+          "ipa": "eŋkanˈtado",
+          "alt": [
+            "encantada",
+            "mucho gusto"
+          ]
+        },
+        "ca": {
+          "lemma": "encantat",
+          "ipa": "əŋkənˈtat",
+          "alt": [
+            "encantada",
+            "molt de gust"
+          ]
+        },
+        "it": {
+          "lemma": "piacere",
+          "ipa": "pjaˈtʃeːre",
+          "alt": [
+            "piacere di conoscerti",
+            "molto piacere"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "encantado = enchanté, with the same -ado/-é agreement for women: encantada / enchantée."},
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "encantat / encantada ~ enchanté / enchantée."},
-        {"a": "it", "b": "fr", "type": "cognate", "note": "piacere ~ plaisir: Italian says 'pleasure' where French says 'enchanted'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "encantado = enchanté, with the same -ado/-é agreement for women: encantada / enchantée."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "encantat / encantada ~ enchanté / enchantée."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "piacere ~ plaisir: Italian says 'pleasure' where French says 'enchanted'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "— This is Laura, my flatmate. — Nice to meet you!",
-          "fr": "— Je te présente Laura, ma coloc. — Enchanté !",
-          "ar": "— هذه لورا، شريكتي في السكن. — تشرفنا!",
-          "es": "— Te presento a Laura, mi compañera de piso. — ¡[Encantado]!",
-          "ca": "— Et presento la Laura, la meva companya de pis. — [Encantat]!",
-          "it": "— Ti presento Laura, la mia coinquilina. — [Piacere]!"}},
-        {"register": "formal", "text": {
-          "en": "Nice to meet you, I'm the new student from Morocco.",
-          "fr": "Enchantée, je suis la nouvelle étudiante marocaine.",
-          "ar": "تشرفنا، أنا الطالبة الجديدة من المغرب.",
-          "es": "[Encantada], soy la nueva estudiante de Marruecos.",
-          "ca": "[Encantada], sóc la nova estudiant del Marroc.",
-          "it": "[Piacere], sono la nuova studentessa marocchina."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "— This is Laura, my flatmate. — Nice to meet you!",
+            "fr": "— Je te présente Laura, ma coloc. — Enchanté !",
+            "ar": "— هذه لورا، شريكتي في السكن. — تشرفنا!",
+            "es": "— Te presento a Laura, mi compañera de piso. — ¡[Encantado]!",
+            "ca": "— Et presento la Laura, la meva companya de pis. — [Encantat]!",
+            "it": "— Ti presento Laura, la mia coinquilina. — [Piacere]!"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Nice to meet you, I'm the new student from Morocco.",
+            "fr": "Enchantée, je suis la nouvelle étudiante marocaine.",
+            "ar": "تشرفنا، أنا الطالبة الجديدة من المغرب.",
+            "es": "[Encantada], soy la nueva estudiante de Marruecos.",
+            "ca": "[Encantada], sóc la nova estudiant del Marroc.",
+            "it": "[Piacere], sono la nuova studentessa marocchina."
+          }
+        }
       ]
     },
     {
@@ -295,33 +670,90 @@
       "packs": [],
       "note": "Agrees with the person welcomed: es bienvenido / bienvenida / bienvenidos, ca benvingut / benvinguda / benvinguts, it benvenuto / benvenuta / benvenuti. Groups of mixed gender take the masculine plural. Do not confuse with 'you're welcome' (de nada / de res / prego).",
       "forms": {
-        "en": {"lemma": "welcome"},
-        "fr": {"lemma": "bienvenue"},
-        "ar": {"lemma": "أهلا وسهلا", "vocalized": "أَهْلًا وَسَهْلًا", "alt": ["مرحبا بك"]},
-        "es": {"lemma": "bienvenido", "ipa": "bjembeˈnido", "alt": ["bienvenida", "bienvenidos", "bienvenidas"]},
-        "ca": {"lemma": "benvingut", "ipa": "bəmbiŋˈgut", "alt": ["benvinguda", "benvinguts", "benvingudes"]},
-        "it": {"lemma": "benvenuto", "ipa": "benveˈnuːto", "alt": ["benvenuta", "benvenuti", "benvenute"]}
+        "en": {
+          "lemma": "welcome"
+        },
+        "fr": {
+          "lemma": "bienvenue"
+        },
+        "ar": {
+          "lemma": "أهلا وسهلا",
+          "vocalized": "أَهْلًا وَسَهْلًا",
+          "alt": [
+            "مرحبا بك"
+          ]
+        },
+        "es": {
+          "lemma": "bienvenido",
+          "ipa": "bjembeˈnido",
+          "alt": [
+            "bienvenida",
+            "bienvenidos",
+            "bienvenidas"
+          ]
+        },
+        "ca": {
+          "lemma": "benvingut",
+          "ipa": "bəmbiŋˈgut",
+          "alt": [
+            "benvinguda",
+            "benvinguts",
+            "benvingudes"
+          ]
+        },
+        "it": {
+          "lemma": "benvenuto",
+          "ipa": "benveˈnuːto",
+          "alt": [
+            "benvenuta",
+            "benvenuti",
+            "benvenute"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "bienvenido ~ bienvenue: 'well come', same build. French doesn't change for gender here; Spanish does."},
-        {"a": "it", "b": "fr", "type": "cognate", "note": "benvenuto ~ bienvenu."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "Catalan benvingut uses the past participle of venir (vingut)."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "bienvenido ~ bienvenue: 'well come', same build. French doesn't change for gender here; Spanish does."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "benvenuto ~ bienvenu."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "Catalan benvingut uses the past participle of venir (vingut)."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Welcome to the faculty! Here's your student card.",
-          "fr": "Bienvenue à la fac ! Voici ta carte d'étudiant.",
-          "ar": "أهلا وسهلا بك في الكلية! هذه بطاقتك الجامعية.",
-          "es": "¡[Bienvenida] a la facultad! Aquí tienes tu carné de estudiante.",
-          "ca": "[Benvinguda] a la facultat! Aquí tens el carnet d'estudiant.",
-          "it": "[Benvenuta] in facoltà! Ecco il tuo tesserino universitario."}},
-        {"register": "informal", "text": {
-          "en": "Come in, come in! Welcome to the flat.",
-          "fr": "Entrez, entrez ! Bienvenue à l'appart.",
-          "ar": "تفضلوا، تفضلوا! أهلا وسهلا بكم في الشقة.",
-          "es": "¡Pasad, pasad! [Bienvenidos] al piso.",
-          "ca": "Passeu, passeu! [Benvinguts] al pis.",
-          "it": "Entrate, entrate! [Benvenuti] a casa."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Welcome to the faculty! Here's your student card.",
+            "fr": "Bienvenue à la fac ! Voici ta carte d'étudiant.",
+            "ar": "أهلا وسهلا بك في الكلية! هذه بطاقتك الجامعية.",
+            "es": "¡[Bienvenida] a la facultad! Aquí tienes tu carné de estudiante.",
+            "ca": "[Benvinguda] a la facultat! Aquí tens el carnet d'estudiant.",
+            "it": "[Benvenuta] in facoltà! Ecco il tuo tesserino universitario."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come in, come in! Welcome to the flat.",
+            "fr": "Entrez, entrez ! Bienvenue à l'appart.",
+            "ar": "تفضلوا، تفضلوا! أهلا وسهلا بكم في الشقة.",
+            "es": "¡Pasad, pasad! [Bienvenidos] al piso.",
+            "ca": "Passeu, passeu! [Benvinguts] al pis.",
+            "it": "Entrate, entrate! [Benvenuti] a casa."
+          }
+        }
       ]
     },
     {
@@ -332,40 +764,116 @@
       "freq": 5,
       "emoji": "👋",
       "gloss_en": "goodbye, bye",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "Spanish 'adiós' and Catalan 'adéu' are everyday 'bye' — not dramatic like French 'adieu'. In Spain you also say 'adiós' when passing someone you won't stop to talk to. Italian 'arrivederci' is the polite goodbye (formal: 'arrivederLa'); with friends just 'ciao'. In Barcelona 'adéu' is often doubled: 'adéu, adéu!'.",
       "forms": {
-        "en": {"lemma": "goodbye", "alt": ["bye"]},
-        "fr": {"lemma": "au revoir", "alt": ["salut"]},
-        "ar": {"lemma": "مع السلامة", "vocalized": "مَعَ السَّلَامَةِ"},
-        "es": {"lemma": "adiós", "ipa": "aˈdjos", "alt": ["chao"]},
-        "ca": {"lemma": "adéu", "ipa": "əˈdew", "alt": ["a reveure", "adéu-siau"]},
-        "it": {"lemma": "arrivederci", "ipa": "arriveˈdertʃi", "alt": ["ciao", "arrivederla"]}
+        "en": {
+          "lemma": "goodbye",
+          "alt": [
+            "bye"
+          ]
+        },
+        "fr": {
+          "lemma": "au revoir",
+          "alt": [
+            "salut"
+          ]
+        },
+        "ar": {
+          "lemma": "مع السلامة",
+          "vocalized": "مَعَ السَّلَامَةِ"
+        },
+        "es": {
+          "lemma": "adiós",
+          "ipa": "aˈdjos",
+          "alt": [
+            "chao"
+          ]
+        },
+        "ca": {
+          "lemma": "adéu",
+          "ipa": "əˈdew",
+          "alt": [
+            "a reveure",
+            "adéu-siau"
+          ]
+        },
+        "it": {
+          "lemma": "arrivederci",
+          "ipa": "arriveˈdertʃi",
+          "alt": [
+            "ciao",
+            "arrivederla"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es", "ca"], "source_lang": "la", "form": "ad Deum", "gloss": "to God", "note": "Short for 'I commend you to God', exactly like fr adieu and it addio.", "confidence": "high"},
-        {"langs": ["it"], "source_lang": "it", "form": "a rivederci", "gloss": "until we see each other again", "confidence": "high"}
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "ad Deum",
+          "gloss": "to God",
+          "note": "Short for 'I commend you to God', exactly like fr adieu and it addio.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "it",
+          "form": "a rivederci",
+          "gloss": "until we see each other again",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "fr", "type": "false_friend", "note": "adiós looks like adieu (farewell forever), but it's a neutral daily 'bye'. Use it freely."},
-        {"a": "it", "b": "fr", "type": "calque", "note": "arrivederci = au revoir: 'to the seeing again'. Catalan 'a reveure' is the same build."},
-        {"a": "ca", "b": "es", "type": "cognate", "note": "adéu ~ adiós (both from a Deu / a Dios)."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "adiós looks like adieu (farewell forever), but it's a neutral daily 'bye'. Use it freely."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "calque",
+          "note": "arrivederci = au revoir: 'to the seeing again'. Catalan 'a reveure' is the same build."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "cognate",
+          "note": "adéu ~ adiós (both from a Deu / a Dios)."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Thank you very much. Goodbye!",
-          "fr": "Merci beaucoup. Au revoir !",
-          "ar": "شكرا جزيلا. مع السلامة!",
-          "es": "Muchas gracias. ¡[Adiós]!",
-          "ca": "Moltes gràcies. [Adéu]!",
-          "it": "Grazie mille. [Arrivederci]!"}},
-        {"register": "informal", "text": {
-          "en": "Bye, see you on Monday in class.",
-          "fr": "Salut, à lundi en cours.",
-          "ar": "مع السلامة، أراك يوم الاثنين في المحاضرة.",
-          "es": "[Adiós], nos vemos el lunes en clase.",
-          "ca": "[Adéu], ens veiem dilluns a classe.",
-          "it": "[Ciao], ci vediamo lunedì a lezione."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Thank you very much. Goodbye!",
+            "fr": "Merci beaucoup. Au revoir !",
+            "ar": "شكرا جزيلا. مع السلامة!",
+            "es": "Muchas gracias. ¡[Adiós]!",
+            "ca": "Moltes gràcies. [Adéu]!",
+            "it": "Grazie mille. [Arrivederci]!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Bye, see you on Monday in class.",
+            "fr": "Salut, à lundi en cours.",
+            "ar": "مع السلامة، أراك يوم الاثنين في المحاضرة.",
+            "es": "[Adiós], nos vemos el lunes en clase.",
+            "ca": "[Adéu], ens veiem dilluns a classe.",
+            "it": "[Ciao], ci vediamo lunedì a lezione."
+          }
+        }
       ]
     },
     {
@@ -376,40 +884,114 @@
       "freq": 5,
       "emoji": "🔜",
       "gloss_en": "see you later / bye",
-      "packs": ["first_72h"],
+      "packs": [
+        "first_72h"
+      ],
       "note": "In Spain 'hasta luego' is the default goodbye in shops and lifts, even if you will never see the person again. Shop staff say it as you leave; just say it back. Catalan 'fins ara' (literally 'until now') means see you in a moment; 'fins després' is later today. Italian 'a dopo' implies you really will meet again later.",
       "forms": {
-        "en": {"lemma": "see you later"},
-        "fr": {"lemma": "à plus tard", "alt": ["à tout à l'heure", "à plus"]},
-        "ar": {"lemma": "أراك لاحقا", "vocalized": "أَرَاكَ لَاحِقًا"},
-        "es": {"lemma": "hasta luego", "ipa": "ˈasta ˈlweɡo", "alt": ["hasta ahora"]},
-        "ca": {"lemma": "fins després", "ipa": "ˈfinz dəsˈpɾes", "alt": ["fins ara", "fins aviat"]},
-        "it": {"lemma": "a dopo", "ipa": "a ˈdɔːpo", "alt": ["a più tardi", "ci vediamo dopo"]}
+        "en": {
+          "lemma": "see you later"
+        },
+        "fr": {
+          "lemma": "à plus tard",
+          "alt": [
+            "à tout à l'heure",
+            "à plus"
+          ]
+        },
+        "ar": {
+          "lemma": "أراك لاحقا",
+          "vocalized": "أَرَاكَ لَاحِقًا"
+        },
+        "es": {
+          "lemma": "hasta luego",
+          "ipa": "ˈasta ˈlweɡo",
+          "alt": [
+            "hasta ahora"
+          ]
+        },
+        "ca": {
+          "lemma": "fins després",
+          "ipa": "ˈfinz dəsˈpɾes",
+          "alt": [
+            "fins ara",
+            "fins aviat"
+          ]
+        },
+        "it": {
+          "lemma": "a dopo",
+          "ipa": "a ˈdɔːpo",
+          "alt": [
+            "a più tardi",
+            "ci vediamo dopo"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es"], "source_lang": "ar", "form": "ḥattā", "form_native": "حتى", "gloss": "until, up to", "note": "Andalusi Arabic ḥattá gave Old Spanish 'fasta / hata', modern 'hasta'. You already use this preposition every day in Arabic.", "confidence": "high"},
-        {"langs": ["ca"], "source_lang": "la", "form": "fines", "gloss": "limits, ends", "confidence": "medium"}
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "ḥattā",
+          "form_native": "حتى",
+          "gloss": "until, up to",
+          "note": "Andalusi Arabic ḥattá gave Old Spanish 'fasta / hata', modern 'hasta'. You already use this preposition every day in Arabic.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "fines",
+          "gloss": "limits, ends",
+          "confidence": "medium"
+        }
       ],
       "links": [
-        {"a": "es", "b": "ar", "type": "loan", "note": "hasta ← حتى (ḥattā): same meaning, 'until'. 'Hasta luego' ≈ 'until later'."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan does NOT use 'hasta': it's 'fins'. 'Fins després', 'fins demà', 'fins aviat'."},
-        {"a": "it", "b": "fr", "type": "partial_cognate", "note": "dopo ~ fr après? No — dopo comes from Latin de post. 'À plus tard' is closer to 'a più tardi'."}
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "hasta ← حتى (ḥattā): same meaning, 'until'. 'Hasta luego' ≈ 'until later'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan does NOT use 'hasta': it's 'fins'. 'Fins després', 'fins demà', 'fins aviat'."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "dopo ~ fr après? No — dopo comes from Latin de post. 'À plus tard' is closer to 'a più tardi'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Thanks, see you later! (to the shop assistant)",
-          "fr": "Merci, bonne journée ! (au vendeur)",
-          "ar": "شكرا، إلى اللقاء! (للبائع)",
-          "es": "Gracias, ¡[hasta luego]!",
-          "ca": "Gràcies, [fins després]!",
-          "it": "Grazie, [a dopo]!"}},
-        {"register": "informal", "text": {
-          "en": "I'm going to the library, see you later at home.",
-          "fr": "Je vais à la bibliothèque, à tout à l'heure à la maison.",
-          "ar": "سأذهب إلى المكتبة، أراك لاحقا في البيت.",
-          "es": "Me voy a la biblioteca, [hasta luego], nos vemos en casa.",
-          "ca": "Me'n vaig a la biblioteca, [fins després], ens veiem a casa.",
-          "it": "Vado in biblioteca, [a dopo] a casa."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Thanks, see you later! (to the shop assistant)",
+            "fr": "Merci, bonne journée ! (au vendeur)",
+            "ar": "شكرا، إلى اللقاء! (للبائع)",
+            "es": "Gracias, ¡[hasta luego]!",
+            "ca": "Gràcies, [fins després]!",
+            "it": "Grazie, [a dopo]!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm going to the library, see you later at home.",
+            "fr": "Je vais à la bibliothèque, à tout à l'heure à la maison.",
+            "ar": "سأذهب إلى المكتبة، أراك لاحقا في البيت.",
+            "es": "Me voy a la biblioteca, [hasta luego], nos vemos en casa.",
+            "ca": "Me'n vaig a la biblioteca, [fins després], ens veiem a casa.",
+            "it": "Vado in biblioteca, [a dopo] a casa."
+          }
+        }
       ]
     },
     {
@@ -423,37 +1005,100 @@
       "packs": [],
       "note": "The pattern is productive: es 'hasta + day' (hasta el lunes, hasta la semana que viene), ca 'fins + day' (fins dilluns, fins la setmana que ve), it 'a + day' (a lunedì, alla prossima). Same as French 'à demain', 'à lundi'.",
       "forms": {
-        "en": {"lemma": "see you tomorrow"},
-        "fr": {"lemma": "à demain"},
-        "ar": {"lemma": "أراك غدا", "vocalized": "أَرَاكَ غَدًا", "alt": ["إلى اللقاء غدا"]},
-        "es": {"lemma": "hasta mañana", "ipa": "ˈasta maˈɲana"},
-        "ca": {"lemma": "fins demà", "ipa": "ˈfinz dəˈma"},
-        "it": {"lemma": "a domani", "ipa": "a doˈmaːni"}
+        "en": {
+          "lemma": "see you tomorrow"
+        },
+        "fr": {
+          "lemma": "à demain"
+        },
+        "ar": {
+          "lemma": "أراك غدا",
+          "vocalized": "أَرَاكَ غَدًا",
+          "alt": [
+            "إلى اللقاء غدا"
+          ]
+        },
+        "es": {
+          "lemma": "hasta mañana",
+          "ipa": "ˈasta maˈɲana"
+        },
+        "ca": {
+          "lemma": "fins demà",
+          "ipa": "ˈfinz dəˈma"
+        },
+        "it": {
+          "lemma": "a domani",
+          "ipa": "a doˈmaːni"
+        }
       },
       "etymology": [
-        {"langs": ["es"], "source_lang": "ar", "form": "ḥattā", "form_native": "حتى", "gloss": "until", "note": "Same Arabic 'hasta' as in 'hasta luego'.", "confidence": "high"},
-        {"langs": ["ca", "it", "fr"], "source_lang": "la", "form": "de mane", "gloss": "from the morning", "note": "Catalan demà, Italian domani and French demain all come from Late Latin de mane. Spanish mañana comes from a related form (maneana).", "confidence": "high"}
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "ḥattā",
+          "form_native": "حتى",
+          "gloss": "until",
+          "note": "Same Arabic 'hasta' as in 'hasta luego'.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "de mane",
+          "gloss": "from the morning",
+          "note": "Catalan demà, Italian domani and French demain all come from Late Latin de mane. Spanish mañana comes from a related form (maneana).",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "ar", "type": "loan", "note": "hasta ← حتى. Spanish 'mañana' means both 'tomorrow' and 'morning'."},
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "fins demà ~ à demain: demà = demain."},
-        {"a": "it", "b": "fr", "type": "calque", "note": "a domani = à demain, word for word."}
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "hasta ← حتى. Spanish 'mañana' means both 'tomorrow' and 'morning'."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "fins demà ~ à demain: demà = demain."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "calque",
+          "note": "a domani = à demain, word for word."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I'm off, I'm exhausted. See you tomorrow!",
-          "fr": "Je m'en vais, je suis crevé. À demain !",
-          "ar": "سأذهب، أنا متعب جدا. أراك غدا!",
-          "es": "Me voy, que estoy muerto. ¡[Hasta mañana]!",
-          "ca": "Me'n vaig, que estic mort. [Fins demà]!",
-          "it": "Me ne vado, sono distrutto. [A domani]!"}},
-        {"register": "neutral", "text": {
-          "en": "See you tomorrow at nine at the library entrance.",
-          "fr": "À demain à neuf heures à l'entrée de la bibliothèque.",
-          "ar": "أراك غدا في التاسعة عند مدخل المكتبة.",
-          "es": "[Hasta mañana] a las nueve en la entrada de la biblioteca.",
-          "ca": "[Fins demà] a les nou a l'entrada de la biblioteca.",
-          "it": "[A domani] alle nove all'ingresso della biblioteca."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm off, I'm exhausted. See you tomorrow!",
+            "fr": "Je m'en vais, je suis crevé. À demain !",
+            "ar": "سأذهب، أنا متعب جدا. أراك غدا!",
+            "es": "Me voy, que estoy muerto. ¡[Hasta mañana]!",
+            "ca": "Me'n vaig, que estic mort. [Fins demà]!",
+            "it": "Me ne vado, sono distrutto. [A domani]!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "See you tomorrow at nine at the library entrance.",
+            "fr": "À demain à neuf heures à l'entrée de la bibliothèque.",
+            "ar": "أراك غدا في التاسعة عند مدخل المكتبة.",
+            "es": "[Hasta mañana] a las nueve en la entrada de la biblioteca.",
+            "ca": "[Fins demà] a les nou a l'entrada de la biblioteca.",
+            "it": "[A domani] alle nove all'ingresso della biblioteca."
+          }
+        }
       ]
     },
     {
@@ -467,33 +1112,79 @@
       "packs": [],
       "note": "A friendly goodbye between people who will meet again. All three use the reciprocal 'see each other': nos vemos / ens veiem / ci vediamo, often with a time: 'nos vemos el viernes', 'ens veiem demà', 'ci vediamo stasera'.",
       "forms": {
-        "en": {"lemma": "see you", "alt": ["see you around"]},
-        "fr": {"lemma": "à plus", "alt": ["on se voit"]},
-        "ar": {"lemma": "إلى اللقاء", "vocalized": "إِلَى اللِّقَاءِ", "note": "Literally 'until the meeting' — the same build as hasta luego."},
-        "es": {"lemma": "nos vemos", "ipa": "nos ˈbemos"},
-        "ca": {"lemma": "ens veiem", "ipa": "ənz bəˈjɛm"},
-        "it": {"lemma": "ci vediamo", "ipa": "tʃi veˈdjaːmo"}
+        "en": {
+          "lemma": "see you",
+          "alt": [
+            "see you around"
+          ]
+        },
+        "fr": {
+          "lemma": "à plus",
+          "alt": [
+            "on se voit"
+          ]
+        },
+        "ar": {
+          "lemma": "إلى اللقاء",
+          "vocalized": "إِلَى اللِّقَاءِ",
+          "note": "Literally 'until the meeting' — the same build as hasta luego."
+        },
+        "es": {
+          "lemma": "nos vemos",
+          "ipa": "nos ˈbemos"
+        },
+        "ca": {
+          "lemma": "ens veiem",
+          "ipa": "ənz bəˈjɛm"
+        },
+        "it": {
+          "lemma": "ci vediamo",
+          "ipa": "tʃi veˈdjaːmo"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "calque", "note": "nos vemos = on se voit (literally 'we see each other')."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "veiem / vediamo: same verb (veure / vedere), same 'we' form."},
-        {"a": "ca", "b": "es", "type": "partial_cognate", "note": "Catalan reflexive 'ens' = Spanish 'nos'. In central Catalan the v sounds like b."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "calque",
+          "note": "nos vemos = on se voit (literally 'we see each other')."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "veiem / vediamo: same verb (veure / vedere), same 'we' form."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "partial_cognate",
+          "note": "Catalan reflexive 'ens' = Spanish 'nos'. In central Catalan the v sounds like b."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Great, see you on Friday at the party.",
-          "fr": "Super, on se voit vendredi à la fête.",
-          "ar": "رائع، إلى اللقاء يوم الجمعة في الحفلة.",
-          "es": "Genial, [nos vemos] el viernes en la fiesta.",
-          "ca": "Genial, [ens veiem] divendres a la festa.",
-          "it": "Perfetto, [ci vediamo] venerdì alla festa."}},
-        {"register": "informal", "text": {
-          "en": "See you tonight, text me when you get there.",
-          "fr": "On se voit ce soir, envoie-moi un message quand tu arrives.",
-          "ar": "إلى اللقاء الليلة، أرسل لي رسالة عندما تصل.",
-          "es": "[Nos vemos] esta noche, escríbeme cuando llegues.",
-          "ca": "[Ens veiem] aquesta nit, escriu-me quan arribis.",
-          "it": "[Ci vediamo] stasera, scrivimi quando arrivi."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Great, see you on Friday at the party.",
+            "fr": "Super, on se voit vendredi à la fête.",
+            "ar": "رائع، إلى اللقاء يوم الجمعة في الحفلة.",
+            "es": "Genial, [nos vemos] el viernes en la fiesta.",
+            "ca": "Genial, [ens veiem] divendres a la festa.",
+            "it": "Perfetto, [ci vediamo] venerdì alla festa."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "See you tonight, text me when you get there.",
+            "fr": "On se voit ce soir, envoie-moi un message quand tu arrives.",
+            "ar": "إلى اللقاء الليلة، أرسل لي رسالة عندما تصل.",
+            "es": "[Nos vemos] esta noche, escríbeme cuando llegues.",
+            "ca": "[Ens veiem] aquesta nit, escriu-me quan arribis.",
+            "it": "[Ci vediamo] stasera, scrivimi quando arrivi."
+          }
+        }
       ]
     },
     {
@@ -507,33 +1198,89 @@
       "packs": [],
       "note": "Barcelona's signature goodbye is 'Que vagi bé!' (may it go well): you hear it in every shop, pharmacy and taxi. Spanish uses 'Que vaya bien' or 'Que tengas un buen día'. Italians say 'Buona giornata' in the day and 'Buona serata' in the evening — the same -ata pattern as French journée / soirée.",
       "forms": {
-        "en": {"lemma": "have a nice day"},
-        "fr": {"lemma": "bonne journée", "alt": ["bonne soirée"]},
-        "ar": {"lemma": "أتمنى لك يوما سعيدا", "vocalized": "أَتَمَنَّى لَكَ يَوْمًا سَعِيدًا", "alt": ["يومك سعيد"]},
-        "es": {"lemma": "que tengas un buen día", "ipa": "ke ˈteŋɡas um ˈbwen ˈdia", "alt": ["que vaya bien", "que tenga un buen día"]},
-        "ca": {"lemma": "que vagi bé", "ipa": "kə ˈbaʒi ˈbe", "alt": ["que tinguis un bon dia", "que vagi molt bé"]},
-        "it": {"lemma": "buona giornata", "ipa": "ˈbwɔːna dʒorˈnaːta", "alt": ["buona serata"]}
+        "en": {
+          "lemma": "have a nice day"
+        },
+        "fr": {
+          "lemma": "bonne journée",
+          "alt": [
+            "bonne soirée"
+          ]
+        },
+        "ar": {
+          "lemma": "أتمنى لك يوما سعيدا",
+          "vocalized": "أَتَمَنَّى لَكَ يَوْمًا سَعِيدًا",
+          "alt": [
+            "يومك سعيد"
+          ]
+        },
+        "es": {
+          "lemma": "que tengas un buen día",
+          "ipa": "ke ˈteŋɡas um ˈbwen ˈdia",
+          "alt": [
+            "que vaya bien",
+            "que tenga un buen día"
+          ]
+        },
+        "ca": {
+          "lemma": "que vagi bé",
+          "ipa": "kə ˈbaʒi ˈbe",
+          "alt": [
+            "que tinguis un bon dia",
+            "que vagi molt bé"
+          ]
+        },
+        "it": {
+          "lemma": "buona giornata",
+          "ipa": "ˈbwɔːna dʒorˈnaːta",
+          "alt": [
+            "buona serata"
+          ]
+        }
       },
       "links": [
-        {"a": "it", "b": "fr", "type": "calque", "note": "buona giornata = bonne journée; buona serata = bonne soirée."},
-        {"a": "ca", "b": "es", "type": "cognate", "note": "que vagi bé ≈ que vaya bien (subjunctive of anar / ir)."},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "Spanish has no single word for journée: it's just 'día'."}
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "calque",
+          "note": "buona giornata = bonne journée; buona serata = bonne soirée."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "cognate",
+          "note": "que vagi bé ≈ que vaya bien (subjunctive of anar / ir)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Spanish has no single word for journée: it's just 'día'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Here's your change. Have a nice day!",
-          "fr": "Voici votre monnaie. Bonne journée !",
-          "ar": "تفضل الباقي. أتمنى لك يوما سعيدا!",
-          "es": "Aquí tiene el cambio. ¡[Que vaya bien]!",
-          "ca": "Aquí té el canvi. [Que vagi bé]!",
-          "it": "Ecco il resto. [Buona giornata]!"}},
-        {"register": "informal", "text": {
-          "en": "Good luck with the interview, have a great day!",
-          "fr": "Bonne chance pour l'entretien, bonne journée !",
-          "ar": "بالتوفيق في المقابلة، أتمنى لك يوما سعيدا!",
-          "es": "Suerte con la entrevista, ¡[que tengas un buen día]!",
-          "ca": "Molta sort amb l'entrevista, [que vagi bé]!",
-          "it": "In bocca al lupo per il colloquio, [buona giornata]!"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Here's your change. Have a nice day!",
+            "fr": "Voici votre monnaie. Bonne journée !",
+            "ar": "تفضل الباقي. أتمنى لك يوما سعيدا!",
+            "es": "Aquí tiene el cambio. ¡[Que vaya bien]!",
+            "ca": "Aquí té el canvi. [Que vagi bé]!",
+            "it": "Ecco il resto. [Buona giornata]!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Good luck with the interview, have a great day!",
+            "fr": "Bonne chance pour l'entretien, bonne journée !",
+            "ar": "بالتوفيق في المقابلة، أتمنى لك يوما سعيدا!",
+            "es": "Suerte con la entrevista, ¡[que tengas un buen día]!",
+            "ca": "Molta sort amb l'entrevista, [que vagi bé]!",
+            "it": "In bocca al lupo per il colloquio, [buona giornata]!"
+          }
+        }
       ]
     },
     {
@@ -541,38 +1288,85 @@
       "subtheme": "greetings",
       "pos": "phrase",
       "cefr": "A2",
-      "freq": 3,
+      "freq": 4,
       "emoji": "💛",
       "gloss_en": "take care",
       "packs": [],
       "note": "A warm goodbye to friends, or to someone who is ill or travelling. Spanish and Catalan attach the pronoun to the imperative: cuída-te → cuídate, cuida-te → cuida't. Italian 'stammi bene' (literally 'stay well for me') is affectionate; 'abbi cura di te' is more serious.",
       "forms": {
-        "en": {"lemma": "take care"},
-        "fr": {"lemma": "prends soin de toi", "alt": ["fais attention à toi"]},
-        "ar": {"lemma": "اعتن بنفسك", "vocalized": "اِعْتَنِ بِنَفْسِكَ"},
-        "es": {"lemma": "cuídate", "ipa": "ˈkwidate", "alt": ["cuídese"]},
-        "ca": {"lemma": "cuida't", "ipa": "ˈkuiðət", "alt": ["cuida't molt"]},
-        "it": {"lemma": "stammi bene", "ipa": "ˈstammi ˈbɛːne", "alt": ["abbi cura di te", "riguardati"]}
+        "en": {
+          "lemma": "take care"
+        },
+        "fr": {
+          "lemma": "prends soin de toi",
+          "alt": [
+            "fais attention à toi"
+          ]
+        },
+        "ar": {
+          "lemma": "اعتن بنفسك",
+          "vocalized": "اِعْتَنِ بِنَفْسِكَ"
+        },
+        "es": {
+          "lemma": "cuídate",
+          "ipa": "ˈkwidate",
+          "alt": [
+            "cuídese"
+          ]
+        },
+        "ca": {
+          "lemma": "cuida't",
+          "ipa": "ˈkuiðət",
+          "alt": [
+            "cuida't molt"
+          ]
+        },
+        "it": {
+          "lemma": "stammi bene",
+          "ipa": "ˈstammi ˈbɛːne",
+          "alt": [
+            "abbi cura di te",
+            "riguardati"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "cuídate / cuida't: same verb, same attached pronoun; Catalan elides it to 't."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'curare' = to treat (medically); for this goodbye use 'stammi bene' or 'abbi cura di te'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cuídate / cuida't: same verb, same attached pronoun; Catalan elides it to 't."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'curare' = to treat (medically); for this goodbye use 'stammi bene' or 'abbi cura di te'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Get well soon and take care, OK?",
-          "fr": "Rétablis-toi vite et prends soin de toi, d'accord ?",
-          "ar": "أتمنى لك الشفاء العاجل، واعتن بنفسك.",
-          "es": "Que te mejores y [cuídate], ¿vale?",
-          "ca": "Que et milloris i [cuida't], d'acord?",
-          "it": "Guarisci presto e [stammi bene], va bene?"}},
-        {"register": "informal", "text": {
-          "en": "Have a good trip back to Rabat. Take care!",
-          "fr": "Bon retour à Rabat. Prends soin de toi !",
-          "ar": "رحلة سعيدة إلى الرباط. اعتن بنفسك!",
-          "es": "Buen viaje de vuelta a Rabat. ¡[Cuídate]!",
-          "ca": "Bon viatge de tornada a Rabat. [Cuida't]!",
-          "it": "Buon rientro a Rabat. [Stammi bene]!"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Get well soon and take care, OK?",
+            "fr": "Rétablis-toi vite et prends soin de toi, d'accord ?",
+            "ar": "أتمنى لك الشفاء العاجل، واعتن بنفسك.",
+            "es": "Que te mejores y [cuídate], ¿vale?",
+            "ca": "Que et milloris i [cuida't], d'acord?",
+            "it": "Guarisci presto e [stammi bene], va bene?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Have a good trip back to Rabat. Take care!",
+            "fr": "Bon retour à Rabat. Prends soin de toi !",
+            "ar": "رحلة سعيدة إلى الرباط. اعتن بنفسك!",
+            "es": "Buen viaje de vuelta a Rabat. ¡[Cuídate]!",
+            "ca": "Bon viatge de tornada a Rabat. [Cuida't]!",
+            "it": "Buon rientro a Rabat. [Stammi bene]!"
+          }
+        }
       ]
     }
   ]

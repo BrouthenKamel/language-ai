@@ -1,0 +1,1083 @@
+{
+  "schema_version": 1,
+  "theme": "eating_out",
+  "concepts": [
+    {
+      "id": "eating_out.tap_water",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🚰",
+      "gloss_en": "tap water",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "In Spain, tap water is free and safe, but restaurants may not bring it unless you ask. In Barcelona the tap water is drinkable. In Italy many places will charge you for bottled water instead, so ask for tap water explicitly.",
+      "forms": {
+        "en": {
+          "lemma": "tap water"
+        },
+        "fr": {
+          "lemma": "eau du robinet",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ماء الصنبور",
+          "vocalized": "مَاءُ الصُّنْبُور",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "agua del grifo",
+          "gender": "f",
+          "article": "el",
+          "plural": "aguas del grifo",
+          "ipa": "ˈaɣwa ðel ˈɡɾifo"
+        },
+        "ca": {
+          "lemma": "aigua de l'aixeta",
+          "gender": "f",
+          "article": "l'",
+          "plural": "aigües de l'aixeta",
+          "ipa": "ˈɐjɣwə ðə ləˈʃɛtə"
+        },
+        "it": {
+          "lemma": "acqua del rubinetto",
+          "gender": "f",
+          "article": "l'",
+          "plural": "acque del rubinetto",
+          "ipa": "ˈakkwa del rubiˈnetto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'Agua' and 'aigua' come from the same Latin root (aqua)."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Aigua' and 'acqua' both come from Latin aqua, but the Catalan form keeps the old diphthong."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could we have a jug of tap water, please?",
+            "fr": "Pourrait-on avoir une carafe d'eau du robinet, s'il vous plaît ?",
+            "ar": "هل يمكننا الحصول على إبريق من ماء الصنبور من فضلك؟",
+            "es": "¿Nos trae una jarra de [agua del grifo], por favor?",
+            "ca": "Ens porta una gerra d'[aigua de l'aixeta], si us plau?",
+            "it": "Ci porta una caraffa d'[acqua del rubinetto], per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll just have tap water, I'm not thirsty for bottled.",
+            "fr": "Je vais juste prendre de l'eau du robinet, je n'ai pas soif d'eau en bouteille.",
+            "ar": "سأكتفي بماء الصنبور، لست عطشانًا لماء معلب.",
+            "es": "Solo quiero [agua del grifo], no necesito embotellada.",
+            "ca": "Només vull [aigua de l'aixeta], no necessito d'ampolla.",
+            "it": "Voglio solo [acqua del rubinetto], non mi serve quella in bottiglia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.still_water",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💧",
+      "gloss_en": "still water (no bubbles)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Ask for 'sin gas' (es), 'sense gas' (ca) or 'naturale' (it). Bottled water is usually the default in Italian restaurants.",
+      "forms": {
+        "en": {
+          "lemma": "still water"
+        },
+        "fr": {
+          "lemma": "eau plate",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ماء بدون غاز",
+          "vocalized": "مَاءٌ بِدُونِ غَازٍ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "agua sin gas",
+          "gender": "f",
+          "article": "el",
+          "plural": "aguas sin gas",
+          "ipa": "ˈaɣwa sin ɣas"
+        },
+        "ca": {
+          "lemma": "aigua sense gas",
+          "gender": "f",
+          "article": "l'",
+          "plural": "aigües sense gas",
+          "ipa": "ˈɐjɣwə ˈsɛnsə ɡas"
+        },
+        "it": {
+          "lemma": "acqua naturale",
+          "gender": "f",
+          "article": "l'",
+          "plural": "acque naturali",
+          "ipa": "ˈakkwa natuˈrale"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'naturale' means still water. 'Sin gas' is the Spanish phrase and 'senza gas' is not used in Italy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A bottle of still water, please, and two glasses.",
+            "fr": "Une bouteille d'eau plate, s'il vous plaît, et deux verres.",
+            "ar": "زجاجة ماء بدون غاز من فضلك، وكأسان.",
+            "es": "Una botella de [agua sin gas], por favor, y dos vasos.",
+            "ca": "Una ampolla d'[aigua sense gas], si us plau, i dos gots.",
+            "it": "Una bottiglia d'[acqua naturale], per favore, e due bicchieri."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Still water for the table, please, it's hot today.",
+            "fr": "De l'eau plate pour la table, s'il vous plaît, il fait chaud.",
+            "ar": "ماء بدون غاز للطاولة من فضلكم، الجو حار اليوم.",
+            "es": "Una [agua sin gas] para la mesa, por favor, hace calor.",
+            "ca": "Una [aigua sense gas] per a la taula, si us plau, fa calor.",
+            "it": "Un'[acqua naturale] per il tavolo, per favore, fa caldo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.sparkling_water",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🫧",
+      "gloss_en": "sparkling water (fizzy)",
+      "packs": [],
+      "note": "In Spain 'agua con gas' is fizzy; 'agua de Vichy' is lightly sparkling. Italians say 'frizzante' for fizzy and 'gassata' for very fizzy.",
+      "forms": {
+        "en": {
+          "lemma": "sparkling water"
+        },
+        "fr": {
+          "lemma": "eau gazeuse",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ماء غازي",
+          "vocalized": "مَاءٌ غَازِيٌّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "agua con gas",
+          "gender": "f",
+          "article": "el",
+          "plural": "aguas con gas",
+          "ipa": "ˈaɣwa kon ɡas"
+        },
+        "ca": {
+          "lemma": "aigua amb gas",
+          "gender": "f",
+          "article": "l'",
+          "plural": "aigües amb gas",
+          "ipa": "ˈɐjɣwə əm ɡas"
+        },
+        "it": {
+          "lemma": "acqua frizzante",
+          "gender": "f",
+          "article": "l'",
+          "plural": "acque frizzanti",
+          "ipa": "ˈakkwa fridˈdzante"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'gazeuse' and Spanish 'con gas' describe the same thing with different words."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sparkling or still water? Sparkling, please.",
+            "fr": "Eau gazeuse ou plate ? Gazeuse, s'il vous plaît.",
+            "ar": "ماء غازي أم بدون غاز؟ غازي من فضلك.",
+            "es": "¿Agua sin gas o [con gas]? Con gas, por favor.",
+            "ca": "Aigua sense gas o [amb gas]? Amb gas, si us plau.",
+            "it": "Acqua naturale o [frizzante]? Frizzante, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like the sparkling water, not the still one.",
+            "fr": "Je voudrais l'eau gazeuse, pas l'eau plate.",
+            "ar": "أود الماء الغازي، لا الماء بدون غاز.",
+            "es": "Quisiera el [agua con gas], no la sin gas.",
+            "ca": "Voldria l'[aigua amb gas], no la sense gas.",
+            "it": "Vorrei l'[acqua frizzante], non quella naturale."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.beer",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍺",
+      "gloss_en": "beer",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "In Spain 'una caña' is a small draught beer. In Barcelona 'un quart' is the local small beer. A 'cerveza' is the general word.",
+      "forms": {
+        "en": {
+          "lemma": "beer"
+        },
+        "fr": {
+          "lemma": "bière",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "بيرة",
+          "vocalized": "بِيرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "cerveza",
+          "gender": "f",
+          "article": "la",
+          "plural": "cervezas",
+          "ipa": "θeɾˈβeθa"
+        },
+        "ca": {
+          "lemma": "cervesa",
+          "gender": "f",
+          "article": "la",
+          "plural": "cerveses",
+          "ipa": "səɾˈβɛzə"
+        },
+        "it": {
+          "lemma": "birra",
+          "gender": "f",
+          "article": "la",
+          "plural": "birre",
+          "ipa": "ˈbirra"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two beers and a bowl of olives, please.",
+            "fr": "Deux bières et un bol d'olives, s'il vous plaît.",
+            "ar": "بيرتان وصحن من الزيتون من فضلك.",
+            "es": "Dos [cervezas] y un cuenco de aceitunas, por favor.",
+            "ca": "Dues [cerveses] i un bol d'olives, si us plau.",
+            "it": "Due [birre] e una ciotola di olive, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "A cold beer after work is my favourite thing here.",
+            "fr": "Une bière fraîche après le travail, c'est mon plaisir ici.",
+            "ar": "بيرة باردة بعد العمل هي متعتي المفضلة هنا.",
+            "es": "Una [cerveza] fría después del trabajo es lo que más me gusta.",
+            "ca": "Una [cervesa] freda després de la feina és el que més m'agrada.",
+            "it": "Una [birra] fresca dopo il lavoro è la cosa che preferisco qui."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.cana",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍻",
+      "gloss_en": "small draught beer (caña, quart)",
+      "packs": [],
+      "note": "A small draught beer, often served with a tapa. Asking for 'una caña' in Barcelona may get a blank look; there, say 'un quart' or 'una cervesa petita'.",
+      "forms": {
+        "en": {
+          "lemma": "small draught beer"
+        },
+        "fr": {
+          "lemma": "demi",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "كأس بيرة صغيرة",
+          "vocalized": "كَأْس بِيرَة صَغِيرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "caña",
+          "gender": "f",
+          "article": "la",
+          "plural": "cañas",
+          "ipa": "ˈkaɲa"
+        },
+        "ca": {
+          "lemma": "quart",
+          "gender": "m",
+          "article": "el",
+          "plural": "quarts",
+          "ipa": "kwaɾt"
+        },
+        "it": {
+          "lemma": "birra alla spina",
+          "gender": "f",
+          "article": "la",
+          "plural": "birre alla spina",
+          "ipa": "ˈbirra alla ˈspina"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'caña' and Catalan 'quart' are different words for the same small beer. In Barcelona use 'quart', 'cervesa' or 'canya' with care."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italy has no direct word; 'birra alla spina' is draught beer in general."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two small beers and some tapas, please.",
+            "fr": "Deux petites bières pression et quelques tapas, s'il vous plaît.",
+            "ar": "كأسا بيرة صغيرتان وبعض التابس من فضلك.",
+            "es": "Dos [cañas] y unas tapas, por favor.",
+            "ca": "Dos [quarts] i unes tapes, si us plau.",
+            "it": "Due [birre alla spina] e qualche stuzzichino, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll have a small beer, nothing too strong.",
+            "fr": "Je prendrai une petite bière, rien de trop fort.",
+            "ar": "سأطلب كأس بيرة صغيرة، لا شيء قوي.",
+            "es": "Me tomo una [caña], nada fuerte.",
+            "ca": "Em prenc un [quart], res de fort.",
+            "it": "Prendo una [birra alla spina], niente di forte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.vermut",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🥃",
+      "gloss_en": "vermouth (aperitif wine, often on Sunday)",
+      "packs": [],
+      "note": "In Barcelona 'el vermut' is a Sunday late-morning ritual, served with olives, anchovies and crisps. It is an aperitif, not a sweet dessert wine.",
+      "forms": {
+        "en": {
+          "lemma": "vermouth"
+        },
+        "fr": {
+          "lemma": "vermouth",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "فيرموت",
+          "vocalized": "فِيرْمُوت",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "vermut",
+          "gender": "m",
+          "article": "el",
+          "plural": "vermuts",
+          "alt": [
+            "vermú"
+          ],
+          "ipa": "beɾˈmut"
+        },
+        "ca": {
+          "lemma": "vermut",
+          "gender": "m",
+          "article": "el",
+          "plural": "vermuts",
+          "ipa": "bəɾˈmut"
+        },
+        "it": {
+          "lemma": "vermut",
+          "gender": "m",
+          "article": "il",
+          "plural": "vermut",
+          "alt": [
+            "vermouth"
+          ],
+          "ipa": "vɛrˈmut"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate",
+          "note": "Same word, with the spelling changed in English to 'vermouth'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "On Sunday we go for a vermouth before lunch.",
+            "fr": "Le dimanche, on prend un vermouth avant le déjeuner.",
+            "ar": "يوم الأحد نذهب لتناول الفيرموت قبل الغداء.",
+            "es": "Los domingos vamos a tomar un [vermut] antes de comer.",
+            "ca": "Els diumenges anem a prendre un [vermut] abans de dinar.",
+            "it": "La domenica andiamo a bere un [vermut] prima di pranzo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A vermouth with orange and olives, please.",
+            "fr": "Un vermouth à l'orange et des olives, s'il vous plaît.",
+            "ar": "فيرموت بالبرتقال والزيتون من فضلك.",
+            "es": "Un [vermut] con naranja y aceitunas, por favor.",
+            "ca": "Un [vermut] amb taronja i olives, si us plau.",
+            "it": "Un [vermut] con arancia e olive, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.spritz",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍊",
+      "gloss_en": "spritz (fizzy orange aperitif)",
+      "packs": [],
+      "note": "A spritz is a fizzy aperitif with prosecco, soda and a bitter like Aperol or Campari. It is Venetian in origin and is a standard aperitivo in Italy.",
+      "forms": {
+        "en": {
+          "lemma": "spritz"
+        },
+        "fr": {
+          "lemma": "spritz",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "سبريتز",
+          "vocalized": "سِبْرِيتْز",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "spritz",
+          "gender": "m",
+          "article": "el",
+          "plural": "spritz",
+          "ipa": "esˈpɾit"
+        },
+        "ca": {
+          "lemma": "spritz",
+          "gender": "m",
+          "article": "el",
+          "plural": "spritz",
+          "ipa": "spɾit"
+        },
+        "it": {
+          "lemma": "spritz",
+          "gender": "m",
+          "article": "lo",
+          "plural": "spritz",
+          "ipa": "spritts"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same drink, with the German-Italian word spritzen (to splash)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two Aperol spritzes, please, with lots of ice.",
+            "fr": "Deux spritz à l'Aperol, s'il vous plaît, avec beaucoup de glace.",
+            "ar": "سبريتز أبيرول اثنان من فضلك، مع الكثير من الثلج.",
+            "es": "Dos [spritz] de Aperol, por favor, con mucho hielo.",
+            "ca": "Dos [spritz] d'Aperol, si us plau, amb molt de gel.",
+            "it": "Due [spritz] all'Aperol, per favore, con tanto ghiaccio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's have a spritz before dinner, it's aperitivo time.",
+            "fr": "Prenons un spritz avant le dîner, c'est l'heure de l'apéritif.",
+            "ar": "لنشرب سبريتز قبل العشاء، إنه وقت الأبيريتيفو.",
+            "es": "Tomemos un [spritz] antes de cenar, es hora del aperitivo.",
+            "ca": "Fem un [spritz] abans de sopar, és hora de l'aperitiu.",
+            "it": "Prendiamo uno [spritz] prima di cena, è ora dell'aperitivo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.aperitivo",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🥂",
+      "gloss_en": "aperitivo (pre-dinner drink, often with snacks)",
+      "packs": [],
+      "note": "In Italy the aperitivo is a before-dinner drink, often with a free buffet of snacks. In Barcelona 'aperitiu' is the same idea, but it's less of a ritual.",
+      "forms": {
+        "en": {
+          "lemma": "aperitif"
+        },
+        "fr": {
+          "lemma": "apéritif",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "أبيريتيف",
+          "vocalized": "أَبِيرِيتِيف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "aperitivo",
+          "gender": "m",
+          "article": "el",
+          "plural": "aperitivos",
+          "ipa": "aperiˈtiβo"
+        },
+        "ca": {
+          "lemma": "aperitiu",
+          "gender": "m",
+          "article": "l'",
+          "plural": "aperitius",
+          "ipa": "əpəɾiˈtiw"
+        },
+        "it": {
+          "lemma": "aperitivo",
+          "gender": "m",
+          "article": "l'",
+          "plural": "aperitivi",
+          "ipa": "aperiˈtivo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same word. In Italy the aperitivo is a social ritual with food; in Spain it is simply a drink."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French 'apéritif' is the drink; it has an accent and no food tradition attached."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "We'll go for an aperitivo at six and have dinner later.",
+            "fr": "On ira prendre un apéritif à six heures et on dînera plus tard.",
+            "ar": "سنذهب لتناول الأبيريتيفو في السادسة ونتعشى لاحقًا.",
+            "es": "Vamos a tomar un [aperitivo] a las seis y cenamos más tarde.",
+            "ca": "Anem a fer un [aperitiu] a les sis i sopem més tard.",
+            "it": "Andiamo a fare un [aperitivo] alle sei e ceniamo più tardi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The aperitivo includes a free buffet with each drink.",
+            "fr": "L'apéritif comprend un buffet gratuit avec chaque boisson.",
+            "ar": "الأبيريتيفو يشمل بوفيهًا مجانيًا مع كل مشروب.",
+            "es": "El [aperitivo] incluye un bufé gratis con cada bebida.",
+            "ca": "L'[aperitiu] inclou un bufet gratuït amb cada beguda.",
+            "it": "L'[aperitivo] include un buffet gratuito con ogni bevanda."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.wine",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍷",
+      "gloss_en": "wine",
+      "packs": [],
+      "note": "Ordering a glass of house wine is 'una copa de vino' in Spain, 'un vi' in Barcelona and 'un bicchiere di vino' in Italy. Always ask for 'de la casa' for the house wine.",
+      "forms": {
+        "en": {
+          "lemma": "wine"
+        },
+        "fr": {
+          "lemma": "vin",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "نبيذ",
+          "vocalized": "نَبِيذ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "vino",
+          "gender": "m",
+          "article": "el",
+          "plural": "vinos",
+          "ipa": "ˈbino"
+        },
+        "ca": {
+          "lemma": "vi",
+          "gender": "m",
+          "article": "el",
+          "plural": "vins",
+          "ipa": "bi"
+        },
+        "it": {
+          "lemma": "vino",
+          "gender": "m",
+          "article": "il",
+          "plural": "vini",
+          "ipa": "ˈvino"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "'Vi' and 'vin' are closer to the Latin vinum than Spanish 'vino'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A glass of house wine, please.",
+            "fr": "Un verre de vin de la maison, s'il vous plaît.",
+            "ar": "كأس من نبيذ البيت من فضلك.",
+            "es": "Una copa de [vino] de la casa, por favor.",
+            "ca": "Una copa de [vi] de la casa, si us plau.",
+            "it": "Un bicchiere di [vino] della casa, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have any local wine?",
+            "fr": "Vous avez du vin local ?",
+            "ar": "هل لديكم نبيذ محلي؟",
+            "es": "¿Tienen algún [vino] de la zona?",
+            "ca": "Teniu algun [vi] de la zona?",
+            "it": "Avete qualche [vino] della zona?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.red_wine",
+      "subtheme": "drinks",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🍷",
+      "gloss_en": "red wine",
+      "packs": [],
+      "note": "In Barcelona you'll hear 'vi negre' (black wine) for red. Spanish 'vino tinto' is not used in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "red wine"
+        },
+        "fr": {
+          "lemma": "vin rouge"
+        },
+        "ar": {
+          "lemma": "نبيذ أحمر",
+          "vocalized": "نَبِيذٌ أَحْمَرُ"
+        },
+        "es": {
+          "lemma": "vino tinto",
+          "ipa": "ˈbino ˈtinto"
+        },
+        "ca": {
+          "lemma": "vi negre",
+          "ipa": "bi ˈnɛɣɾə"
+        },
+        "it": {
+          "lemma": "vino rosso",
+          "ipa": "ˈvino ˈrosso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'tinto' (dark red) and Catalan 'negre' (black) describe red wine in different ways."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A glass of red wine, please, from this region.",
+            "fr": "Un verre de vin rouge, s'il vous plaît, de cette région.",
+            "ar": "كأس من النبيذ الأحمر من هذه المنطقة من فضلك.",
+            "es": "Una copa de [vino tinto] de esta zona, por favor.",
+            "ca": "Una copa de [vi negre] d'aquesta zona, si us plau.",
+            "it": "Un bicchiere di [vino rosso] di questa zona, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We'll have a bottle of red wine with the meat.",
+            "fr": "On prendra une bouteille de vin rouge avec la viande.",
+            "ar": "سنطلب زجاجة نبيذ أحمر مع اللحم.",
+            "es": "Nos traen una botella de [vino tinto] con la carne.",
+            "ca": "Ens porten una ampolla de [vi negre] amb la carn.",
+            "it": "Prendiamo una bottiglia di [vino rosso] con la carne."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.tea",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🍵",
+      "gloss_en": "tea",
+      "packs": [],
+      "note": "Bars in Spain and Italy often serve tea in a bag with hot water. Ask for 'una infusión' (Spain) or 'una tisana' (Italy) for herbal tea.",
+      "forms": {
+        "en": {
+          "lemma": "tea"
+        },
+        "fr": {
+          "lemma": "thé",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "شاي",
+          "vocalized": "شَاي",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "té",
+          "gender": "m",
+          "article": "el",
+          "plural": "tés",
+          "ipa": "te"
+        },
+        "ca": {
+          "lemma": "te",
+          "gender": "m",
+          "article": "el",
+          "plural": "tes",
+          "ipa": "te"
+        },
+        "it": {
+          "lemma": "tè",
+          "gender": "m",
+          "article": "il",
+          "plural": "tè",
+          "ipa": "tɛ"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Same word in Italian and French, from the Chinese root via Dutch."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Tea with lemon, please, and a little sugar.",
+            "fr": "Un thé au citron, s'il vous plaît, et un peu de sucre.",
+            "ar": "شاي بالليمون من فضلك، ومعه القليل من السكر.",
+            "es": "Un [té] con limón, por favor, y un poco de azúcar.",
+            "ca": "Un [te] amb llimona, si us plau, i una mica de sucre.",
+            "it": "Un [tè] con limone, per favore, e un po' di zucchero."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A green tea, please, without milk.",
+            "fr": "Un thé vert, s'il vous plaît, sans lait.",
+            "ar": "شاي أخضر من فضلك، بدون حليب.",
+            "es": "Un [té] verde, por favor, sin leche.",
+            "ca": "Un [te] verd, si us plau, sense llet.",
+            "it": "Un [tè] verde, per favore, senza latte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.juice",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🧃",
+      "gloss_en": "juice",
+      "packs": [],
+      "note": "'Zumo' is fresh juice in Spain. In Barcelona 'suc' is the word. Fresh orange juice is 'zumo de naranja' or 'suc de taronja'; ask for 'natural' if you want it fresh.",
+      "forms": {
+        "en": {
+          "lemma": "juice"
+        },
+        "fr": {
+          "lemma": "jus",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عصير",
+          "vocalized": "عَصِير",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "zumo",
+          "gender": "m",
+          "article": "el",
+          "plural": "zumos",
+          "alt": [
+            "jugo"
+          ],
+          "ipa": "ˈθumo"
+        },
+        "ca": {
+          "lemma": "suc",
+          "gender": "m",
+          "article": "el",
+          "plural": "sucs",
+          "ipa": "suk"
+        },
+        "it": {
+          "lemma": "succo",
+          "gender": "m",
+          "article": "il",
+          "plural": "succhi",
+          "ipa": "ˈsukko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "Both come from Latin sucus. Spanish 'zumo' has a different sound, while Catalan 'suc' matches Italian 'succo' more closely."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A fresh orange juice, please, without sugar.",
+            "fr": "Un jus d'orange pressé, s'il vous plaît, sans sucre.",
+            "ar": "عصير برتقال طازج من فضلك، بدون سكر.",
+            "es": "Un [zumo] de naranja natural, por favor, sin azúcar.",
+            "ca": "Un [suc] de taronja natural, si us plau, sense sucre.",
+            "it": "Un [succo] d'arancia fresco, per favore, senza zucchero."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Orange juice for the kids, please, freshly squeezed.",
+            "fr": "Un jus d'orange pour les enfants, s'il vous plaît, pressé.",
+            "ar": "عصير برتقال للأطفال من فضلكم، طازج.",
+            "es": "Un [zumo] de naranja para los niños, recién exprimido.",
+            "ca": "Un [suc] de taronja per als nens, acabat de fer.",
+            "it": "Un [succo] d'arancia per i bambini, appena spremuto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.ice",
+      "subtheme": "drinks",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧊",
+      "gloss_en": "ice (cubes in a drink)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In France 'glace' is ice cream and ice cubes both. In Spain, Catalonia and Italy it's 'hielo', 'gel' and 'ghiaccio'. Use 'sin hielo' to say no ice.",
+      "forms": {
+        "en": {
+          "lemma": "ice"
+        },
+        "fr": {
+          "lemma": "glace",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "ثلج",
+          "vocalized": "ثَلْج",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "hielo",
+          "gender": "m",
+          "article": "el",
+          "plural": "hielos",
+          "ipa": "ˈjelo"
+        },
+        "ca": {
+          "lemma": "gel",
+          "gender": "m",
+          "article": "el",
+          "plural": "gels",
+          "ipa": "ʒɛl"
+        },
+        "it": {
+          "lemma": "ghiaccio",
+          "gender": "m",
+          "article": "il",
+          "plural": "ghiacci",
+          "ipa": "ˈɡjattʃo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'hielo' and Catalan 'gel' both come from Latin gelu, but they are different shapes. Catalan 'gel' also means shower gel, so context matters."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'glace' is ice cream too, so don't ask for 'glace' for ice cubes in Spain or Italy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A coke with ice, please, and a slice of lemon.",
+            "fr": "Un coca avec des glaçons, s'il vous plaît, et une rondelle de citron.",
+            "ar": "كولا مع الثلج من فضلك، وشريحة ليمون.",
+            "es": "Una coca-cola con [hielo], por favor, y una rodaja de limón.",
+            "ca": "Una coca-cola amb [gel], si us plau, i una llimona.",
+            "it": "Una coca-cola con [ghiaccio], per favore, e una fetta di limone."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could you put less ice in my drink?",
+            "fr": "Vous pourriez mettre moins de glaçons dans mon verre ?",
+            "ar": "هل يمكنك أن تضع ثلجًا أقل في مشروبي؟",
+            "es": "¿Puede poner menos [hielo] en la bebida?",
+            "ca": "Pot posar menys [gel] a la beguda?",
+            "it": "Può mettere meno [ghiaccio] nella bevanda?"
+          }
+        }
+      ]
+    }
+  ]
+}

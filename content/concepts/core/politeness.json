@@ -1,200 +1,1118 @@
-{"schema_version":1,"theme":"core","concepts":[
-{"id":"core.please","subtheme":"politeness","pos":"phrase","cefr":"A1","freq":5,"emoji":"🙏","gloss_en":"please","packs":["first_72h"],
-"note":"'Por favor' is everywhere in Spain; 'porfa' is the casual version with friends. In Barcelona 'si us plau' is the standard Catalan form, and you will also hear 'per favor'. Italians say 'per favore' or the more formal 'per cortesia'.",
-"forms":{
-"en":{"lemma":"please"},
-"fr":{"lemma":"s'il vous plaît","alt":["s'il te plaît"]},
-"ar":{"lemma":"من فضلك","vocalized":"مِنْ فَضْلِكَ","alt":["لو سمحت"]},
-"es":{"lemma":"por favor","ipa":"poɾ faˈβoɾ","alt":["porfa"]},
-"ca":{"lemma":"si us plau","ipa":"si us ˈplau","alt":["per favor"]},
-"it":{"lemma":"per favore","ipa":"per faˈvoːre","alt":["per cortesia"]}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"Catalan does not say 'por favor' in writing or at a counter. Use 'si us plau'."},
-{"a":"es","b":"it","type":"cognate","note":"'Por favor' and 'per favore' follow the same pattern: preposition plus favour."}],
-"examples":[
-{"register":"informal","text":{"en":"Two coffees, please.","fr":"Deux cafés, s'il vous plaît.","ar":"قهوتان من فضلك.","es":"Dos cafés, [por favor].","ca":"Dos cafès, [si us plau].","it":"Due caffè, [per favore]."}},
-{"register":"formal","text":{"en":"Could you speak more slowly, please?","fr":"Pourriez-vous parler plus lentement, s'il vous plaît ?","ar":"هل يمكنك أن تتكلم ببطء أكثر من فضلك؟","es":"¿Puede hablar más despacio, [por favor]?","ca":"Pot parlar més a poc a poc, [si us plau]?","it":"Può parlare più lentamente, [per favore]?"}}]},
-{"id":"core.thank_you","subtheme":"politeness","pos":"interj","cefr":"A1","freq":5,"emoji":"🙂","gloss_en":"thank you, thanks","packs":["first_72h"],
-"note":"'Gracias' and 'gràcies' come from the same Latin word. The French 'merci' has a different root: it comes from 'merces' (reward), so do not expect a match. In Spain 'muchas gracias' is the warm version.",
-"forms":{
-"en":{"lemma":"thank you","alt":["thanks"]},
-"fr":{"lemma":"merci"},
-"ar":{"lemma":"شكرا","vocalized":"شُكْرًا","alt":["شكرًا جزيلًا"]},
-"es":{"lemma":"gracias","ipa":"ˈɡɾaθjas","alt":["muchas gracias"]},
-"ca":{"lemma":"gràcies","ipa":"ˈɡɾasiəs","alt":["moltes gràcies"]},
-"it":{"lemma":"grazie","ipa":"ˈɡrattsje","alt":["grazie mille"]}},
-"etymology":[{"langs":["es","ca","it"],"source_lang":"la","form":"gratias","gloss":"thanks","confidence":"high"}],
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Same Latin source (gratias). Catalan keeps the 'ies' ending as 'gràcies'."},
-{"a":"es","b":"it","type":"cognate"},
-{"a":"es","b":"fr","type":"divergent","note":"French 'merci' comes from 'merces' (reward), not from the Latin root of 'gracias'."}],
-"examples":[
-{"register":"informal","text":{"en":"Thanks, see you tomorrow!","fr":"Merci, à demain !","ar":"شكرا، أراك غدا!","es":"[Gracias], hasta mañana.","ca":"[Gràcies], fins demà.","it":"[Grazie], a domani."}},
-{"register":"neutral","text":{"en":"Thank you for your help with the forms.","fr":"Merci pour ton aide avec les papiers.","ar":"شكرا لمساعدتك في الأوراق.","es":"Muchas [gracias] por tu ayuda con los papeles.","ca":"Moltes [gràcies] per l'ajuda amb els papers.","it":"[Grazie] mille per l'aiuto con i documenti."}}]},
-{"id":"core.you_are_welcome","subtheme":"politeness","pos":"phrase","cefr":"A1","freq":4,"emoji":"🤝","gloss_en":"you're welcome, don't mention it","packs":[],
-"note":"'De nada' literally means 'of nothing', and Catalan says 'de res'. In Italy 'prego' also means 'go ahead' or 'after you', so it can answer a thank you or hold a door.",
-"forms":{
-"en":{"lemma":"you're welcome","alt":["no problem"]},
-"fr":{"lemma":"de rien","alt":["je vous en prie"]},
-"ar":{"lemma":"عفوا","vocalized":"عَفْوًا"},
-"es":{"lemma":"de nada","ipa":"ðe ˈnaða","alt":["no hay de qué"]},
-"ca":{"lemma":"de res","ipa":"ðə ˈɾes"},
-"it":{"lemma":"prego","ipa":"ˈprɛːɡo","alt":["di niente"]}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"'Nada' (nothing) versus 'res' (nothing). Catalan 'de res' is never 'de nada'."},
-{"a":"es","b":"fr","type":"calque","note":"Same structure: 'of nothing' in Spanish and French."},
-{"a":"es","b":"it","type":"divergent","note":"Italian 'prego' is not related to 'de nada'; it is a one-word courtesy."}],
-"examples":[
-{"register":"neutral","text":{"en":"Thanks for the lift. You're welcome.","fr":"Merci pour le trajet. De rien.","ar":"شكرا على التوصيل. عفوا.","es":"Gracias por traerme. [De nada].","ca":"Gràcies per portar-me. [De res].","it":"Grazie del passaggio. [Prego]."}},
-{"register":"informal","text":{"en":"Thanks for dinner. You're welcome, it was a pleasure.","fr":"Merci pour le dîner. De rien, avec plaisir.","ar":"شكرا على العشاء. عفوا، على الرحب والسعة.","es":"Gracias por la cena. [De nada], un placer.","ca":"Gràcies pel sopar. [De res], un plaer.","it":"Grazie per la cena. [Prego], è stato un piacere."}}]},
-{"id":"core.sorry","subtheme":"politeness","pos":"phrase","cefr":"A1","freq":5,"emoji":"😔","gloss_en":"sorry, I'm sorry","packs":["first_72h"],
-"note":"'Lo siento' can also mean 'I feel sorry' or 'I'm sad to hear that'. For a small slip, 'perdón' or 'perdona' is enough. In Italy 'scusa' is the everyday apology; 'mi dispiace' expresses real regret.",
-"forms":{
-"en":{"lemma":"sorry","alt":["I'm sorry"]},
-"fr":{"lemma":"désolé","alt":["pardon"]},
-"ar":{"lemma":"آسف","vocalized":"آسِفٌ"},
-"es":{"lemma":"lo siento","ipa":"lo ˈsjento","alt":["perdón"]},
-"ca":{"lemma":"ho sento","ipa":"u ˈsɛntu","alt":["perdó"]},
-"it":{"lemma":"mi dispiace","ipa":"mi disˈpjatʃe","alt":["scusa"]}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Both come from the verb sentir (to feel). Catalan says 'ho sento' (I feel it)."},
-{"a":"es","b":"it","type":"divergent","note":"Italian 'mi dispiace' (it displeases me) is a different structure. Don't translate 'lo siento' literally."}],
-"examples":[
-{"register":"neutral","text":{"en":"Sorry, I didn't see you there.","fr":"Désolé, je ne vous avais pas vu.","ar":"آسف، لم أرك هناك.","es":"[Lo siento], no te había visto.","ca":"[Ho sento], no t'havia vist.","it":"[Mi dispiace], non ti avevo visto."}},
-{"register":"informal","text":{"en":"I'm sorry, I'm late. The metro stopped.","fr":"Désolé, je suis en retard. Le métro s'est arrêté.","ar":"آسف، أنا متأخر. توقف المترو.","es":"[Lo siento], llego tarde. Se ha parado el metro.","ca":"[Ho sento], arribo tard. S'ha aturat el metro.","it":"[Scusa], sono in ritardo. La metro si è fermata."}}]},
-{"id":"core.excuse_me","subtheme":"politeness","pos":"phrase","cefr":"A1","freq":5,"emoji":"🚶","gloss_en":"excuse me (to get attention or pass)","packs":["first_72h"],
-"note":"'Perdone' is for usted, 'perdona' for friends. To get past someone in a crowd, 'perdón' or 'permiso' works. Italians say 'permesso' when they push past.",
-"forms":{
-"en":{"lemma":"excuse me","alt":["pardon me"]},
-"fr":{"lemma":"excusez-moi","alt":["pardon"]},
-"ar":{"lemma":"معذرة","vocalized":"مَعْذِرَةً"},
-"es":{"lemma":"perdone","ipa":"perˈðone","alt":["perdona","disculpe"]},
-"ca":{"lemma":"perdoni","ipa":"pərˈðoni","alt":["perdona"]},
-"it":{"lemma":"scusi","ipa":"ˈskuːzi","alt":["scusa","permesso"]}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Perdone / perdoni, same verb perdonar in the formal form."},
-{"a":"es","b":"it","type":"divergent","note":"Italian uses 'scusi' (from 'scusare'), Spanish uses 'perdone'. The idea is the same."},
-{"a":"en","b":"fr","type":"cognate"}],
-"examples":[
-{"register":"formal","text":{"en":"Excuse me, is this seat free?","fr":"Excusez-moi, cette place est libre ?","ar":"معذرة، هل هذا المقعد فارغ؟","es":"[Perdone], ¿está libre este asiento?","ca":"[Perdoni], està lliure aquest seient?","it":"[Scusi], è libero questo posto?"}},
-{"register":"informal","text":{"en":"Excuse me, I need to get past.","fr":"Excusez-moi, je dois passer.","ar":"معذرة، أريد أن أمر.","es":"[Perdona], ¿me dejas pasar?","ca":"[Perdona], em deixes passar?","it":"[Scusa], mi fai passare?"}}]},
-{"id":"core.sorry_to_bother","subtheme":"politeness","pos":"phrase","cefr":"A2","freq":3,"emoji":"🙇","gloss_en":"sorry to bother you (before asking a favour)","packs":[],
-"note":"Use it before you ask a stranger something: a shop, an office, a neighbour. 'Disculpe' and 'perdone' both work in Spain.",
-"forms":{
-"en":{"lemma":"sorry to bother you"},
-"fr":{"lemma":"désolé de vous déranger"},
-"ar":{"lemma":"آسف على الإزعاج","vocalized":"آسِفٌ عَلَى الْإِزْعَاجِ"},
-"es":{"lemma":"disculpe la molestia","ipa":"disˈkulpe la moˈlestja","alt":["perdone la molestia"]},
-"ca":{"lemma":"perdoni la molèstia","ipa":"pərˈðoni la muˈlɛstjə"},
-"it":{"lemma":"scusi il disturbo","ipa":"ˈskuːzi il diˈsturbo"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Molestia / molèstia share the Latin root molestia."},
-{"a":"es","b":"it","type":"divergent","note":"Italian says 'disturbo' (disturbance) where Spanish says 'molestia' (bother)."}],
-"examples":[
-{"register":"formal","text":{"en":"Sorry to bother you, is the office open today?","fr":"Désolé de vous déranger, le bureau est ouvert aujourd'hui ?","ar":"آسف على الإزعاج، هل المكتب مفتوح اليوم؟","es":"[Disculpe la molestia], ¿está abierta hoy la oficina?","ca":"[Perdoni la molèstia], està obert avui l'oficina?","it":"[Scusi il disturbo], l'ufficio è aperto oggi?"}},
-{"register":"formal","text":{"en":"Sorry to bother you, could I ask a question?","fr":"Désolé de vous déranger, puis-je poser une question ?","ar":"آسف على الإزعاج، هل يمكنني أن أسأل سؤالا؟","es":"[Perdone la molestia], ¿puedo hacerle una pregunta?","ca":"[Perdoni la molèstia], puc fer-li una pregunta?","it":"[Scusi il disturbo], posso farle una domanda?"}}]},
-{"id":"core.pardon_what","subtheme":"politeness","pos":"phrase","cefr":"A1","freq":4,"emoji":"👂","gloss_en":"sorry? pardon? (asking someone to repeat)","packs":[],
-"note":"'¿Cómo?' sounds a bit blunt in Spain; '¿Perdón?' is the polite version. 'Com?' is common in Barcelona. In Italy 'come?' can sound sharp, so 'scusi?' is safer with officials.",
-"forms":{
-"en":{"lemma":"sorry?","alt":["pardon?"]},
-"fr":{"lemma":"pardon ?","alt":["comment ?"]},
-"ar":{"lemma":"عفوا؟","vocalized":"عَفْوًا؟"},
-"es":{"lemma":"¿perdón?","ipa":"perˈðon","alt":["¿cómo?"]},
-"ca":{"lemma":"perdó?","ipa":"pərˈdɔ","alt":["com?"]},
-"it":{"lemma":"come?","ipa":"ˈkome","alt":["scusi?"]}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Perdón / perdó, same word."},
-{"a":"en","b":"fr","type":"cognate","note":"'Pardon?' is the same in English and French."},
-{"a":"es","b":"it","type":"divergent"}],
-"examples":[
-{"register":"neutral","text":{"en":"Sorry? I didn't catch the price.","fr":"Pardon ? Je n'ai pas entendu le prix.","ar":"عفوا؟ لم أسمع السعر.","es":"[¿Perdón?] No he oído el precio.","ca":"[Perdó?] No n'he sentit el preu.","it":"[Scusi?] Non ho sentito il prezzo."}},
-{"register":"neutral","text":{"en":"Sorry? Could you say that again?","fr":"Pardon ? Vous pouvez répéter ?","ar":"عفوا؟ هل يمكنك أن تكرر؟","es":"[¿Cómo?] ¿Puede repetirlo?","ca":"[Com?] Pot repetir-ho?","it":"[Come?] Può ripetere?"}}]},
-{"id":"core.no_problem","subtheme":"politeness","pos":"phrase","cefr":"A1","freq":4,"emoji":"👌","gloss_en":"no problem, it's nothing","packs":[],
-"note":"'No pasa nada' is the Spanish answer to 'sorry': it means 'nothing happens'. In Barcelona 'no passa res' does the same job. In Italy 'figurati' is a warm reply to thanks.",
-"forms":{
-"en":{"lemma":"no problem","alt":["no worries"]},
-"fr":{"lemma":"pas de problème"},
-"ar":{"lemma":"لا مشكلة","vocalized":"لَا مُشْكِلَةَ"},
-"es":{"lemma":"no pasa nada","ipa":"no ˈpasa ˈnaða","alt":["no hay problema"]},
-"ca":{"lemma":"no passa res","ipa":"nu ˈpasə ˈɾes","alt":["no hi ha problema"]},
-"it":{"lemma":"non c'è problema","ipa":"non tʃɛ probˈlɛːma","alt":["figurati"]}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"'Nada' (Spanish) and 'res' (Catalan) both mean nothing. Don't mix them."}],
-"examples":[
-{"register":"neutral","text":{"en":"Sorry I'm late. No problem.","fr":"Désolé pour le retard. Pas de problème.","ar":"آسف على التأخير. لا مشكلة.","es":"Perdona el retraso. [No pasa nada].","ca":"Perdona el retard. [No passa res].","it":"Scusa il ritardo. [Non c'è problema]."}},
-{"register":"neutral","text":{"en":"Can I park my car here? No problem.","fr":"Je peux garer ma voiture ici ? Pas de problème.","ar":"هل يمكنني ركن سيارتي هنا؟ لا مشكلة.","es":"¿Puedo aparcar aquí? [No pasa nada].","ca":"Puc aparcar aquí? [No passa res].","it":"Posso parcheggiare qui? [Non c'è problema]."}}]},
-{"id":"core.with_pleasure","subtheme":"politeness","pos":"phrase","cefr":"A2","freq":3,"emoji":"😊","gloss_en":"with pleasure, gladly","packs":[],
-"note":"A warm yes to an offer or request. In Italy 'con piacere' is also the answer to 'nice to meet you'.",
-"forms":{
-"en":{"lemma":"with pleasure","alt":["my pleasure"]},
-"fr":{"lemma":"avec plaisir"},
-"ar":{"lemma":"بكل سرور","vocalized":"بِكُلِّ سُرُورٍ"},
-"es":{"lemma":"con mucho gusto","ipa":"kon ˈmutʃo ˈɣusto"},
-"ca":{"lemma":"amb molt de gust","ipa":"əm ˈmɔl də ˈɡust"},
-"it":{"lemma":"con piacere","ipa":"kon pjaˈtʃere"}},
-"links":[
-{"a":"es","b":"it","type":"divergent","note":"Spanish builds it on 'gusto' (taste, pleasure); Italian on 'piacere' (pleasure, also 'nice to meet you')."}],
-"examples":[
-{"register":"informal","text":{"en":"Could you help me move on Saturday? With pleasure.","fr":"Tu peux m'aider à déménager samedi ? Avec plaisir.","ar":"هل يمكنك أن تساعدني في الانتقال يوم السبت؟ بكل سرور.","es":"¿Me ayudas a mudarme el sábado? [Con mucho gusto].","ca":"M'ajudes a mudar-me dissabte? [Amb molt de gust].","it":"Mi aiuti a traslocare sabato? [Con piacere]."}},
-{"register":"informal","text":{"en":"Would you like to join us for dinner? With pleasure.","fr":"Tu veux dîner avec nous ? Avec plaisir.","ar":"هل تريد أن تتعشى معنا؟ بكل سرور.","es":"¿Te apetece cenar con nosotros? [Con mucho gusto].","ca":"T'agradaria sopar amb nosaltres? [Amb molt de gust].","it":"Ti va di cenare con noi? [Con piacere]."}}]},
-{"id":"core.enjoy_your_meal","subtheme":"politeness","pos":"phrase","cefr":"A1","freq":3,"emoji":"🍽️","gloss_en":"enjoy your meal, bon appetit","packs":["bar_cafe"],
-"note":"Said to anyone about to eat, even at the next table. Italians say 'buon appetito' mostly at home or with friends; in restaurants a nod is enough.",
-"forms":{
-"en":{"lemma":"enjoy your meal","alt":["bon appetit"]},
-"fr":{"lemma":"bon appétit"},
-"ar":{"lemma":"بالهناء والشفاء","vocalized":"بِالْهَنَاءِ وَالشِّفَاءِ"},
-"es":{"lemma":"buen provecho","ipa":"bwen pɾoˈβetʃo"},
-"ca":{"lemma":"bon profit","ipa":"bon pɾuˈfit"},
-"it":{"lemma":"buon appetito","ipa":"bwon appeˈtiːto"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Provecho and profit both come from the Latin profectus (progress, gain)."},
-{"a":"fr","b":"it","type":"cognate","note":"Appétit and appetito, the same Latin root."}],
-"examples":[
-{"register":"neutral","text":{"en":"The soup is ready. Enjoy your meal!","fr":"La soupe est prête. Bon appétit !","ar":"الحساء جاهز. بالهناء والشفاء!","es":"La sopa está lista. ¡[Buen provecho]!","ca":"La sopa ja és a taula. [Bon profit]!","it":"La zuppa è pronta. [Buon appetito]!"}},
-{"register":"neutral","text":{"en":"Enjoy your meal, the bread is fresh.","fr":"Bon appétit, le pain est frais.","ar":"بالهناء والشفاء، الخبز طازج.","es":"[Buen provecho], el pan está recién hecho.","ca":"[Bon profit], el pa és acabat de fer.","it":"[Buon appetito], il pane è appena fatto."}}]},
-{"id":"core.cheers","subtheme":"politeness","pos":"interj","cefr":"A1","freq":3,"emoji":"🥂","gloss_en":"cheers! (toast)","packs":["bar_cafe"],
-"note":"In Catalan 'salut' also means hello and bye. With a glass raised it means cheers. Spaniards clink and say '¡salud!'; Italians say 'salute!' or 'cin cin'.",
-"forms":{
-"en":{"lemma":"cheers","alt":["to your health"]},
-"fr":{"lemma":"santé"},
-"ar":{"lemma":"صحتين","vocalized":"صِحَّتَيْنِ"},
-"es":{"lemma":"salud","ipa":"saˈlud"},
-"ca":{"lemma":"salut","ipa":"səˈlut"},
-"it":{"lemma":"salute","ipa":"saˈlute","alt":["cin cin"]}},
-"links":[
-{"a":"es","b":"ca","type":"cognate"},
-{"a":"es","b":"fr","type":"partial_cognate","note":"Salud and santé come from Latin salus (health); French has the form that developed through 'sanitas'."}],
-"examples":[
-{"register":"informal","text":{"en":"Cheers! To the new flat.","fr":"Santé ! À la nouvelle maison.","ar":"صحتين! لمنزلكم الجديد.","es":"¡[Salud]! Por el piso nuevo.","ca":"[Salut]! Pel pis nou.","it":"[Salute]! Alla casa nuova."}},
-{"register":"informal","text":{"en":"Cheers, to a good semester!","fr":"Santé, à un bon semestre !","ar":"صحتين، لفصل دراسي موفق!","es":"¡[Salud]!, por un buen semestre.","ca":"[Salut]!, per un bon semestre.","it":"[Salute]!, per un buon semestre."}}]},
-{"id":"core.good_luck","subtheme":"politeness","pos":"phrase","cefr":"A1","freq":4,"emoji":"🍀","gloss_en":"good luck","packs":[],
-"note":"Italians say 'in bocca al lupo' (into the wolf's mouth) before an exam or interview, and reply 'crepi' (may it die). In Spain 'mucha suerte' is also common.",
-"forms":{
-"en":{"lemma":"good luck","alt":["best of luck"]},
-"fr":{"lemma":"bonne chance"},
-"ar":{"lemma":"حظا سعيدا","vocalized":"حَظًّا سَعِيدًا"},
-"es":{"lemma":"buena suerte","ipa":"ˈbwena ˈswɛɾte","alt":["mucha suerte"]},
-"ca":{"lemma":"bona sort","ipa":"ˈbɔnə ˈsɔɾt","alt":["molta sort"]},
-"it":{"lemma":"in bocca al lupo","ipa":"in ˈbokka al ˈluːpo","alt":["buona fortuna"]}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"Suerte and sort both come from the Latin sors (lot, fate)."},
-{"a":"es","b":"it","type":"divergent","note":"'In bocca al lupo' is an idiom. Do not answer it with 'buena suerte'; reply 'crepi'."}],
-"examples":[
-{"register":"neutral","text":{"en":"Good luck with the interview tomorrow!","fr":"Bonne chance pour l'entretien demain !","ar":"حظا سعيدا في المقابلة غدا!","es":"¡[Buena suerte] con la entrevista mañana!","ca":"[Bona sort] amb l'entrevista demà!","it":"[In bocca al lupo] per il colloquio domani!"}},
-{"register":"neutral","text":{"en":"Good luck with the exam, you'll be fine.","fr":"Bonne chance pour l'examen, tu vas y arriver.","ar":"حظا سعيدا في الامتحان، ستنجح.","es":"[Mucha suerte] con el examen, lo harás bien.","ca":"[Molta sort] amb l'examen, ho faràs bé.","it":"[In bocca al lupo] per l'esame, andrà bene."}}]},
-{"id":"core.congratulations","subtheme":"politeness","pos":"interj","cefr":"A2","freq":3,"emoji":"🎉","gloss_en":"congratulations","packs":[],
-"note":"In Spain 'enhorabuena' is the word for congratulations on an achievement; 'felicidades' is used for birthdays. Italians say 'complimenti' for a good result.",
-"forms":{
-"en":{"lemma":"congratulations","alt":["congrats"]},
-"fr":{"lemma":"félicitations"},
-"ar":{"lemma":"مبروك","vocalized":"مَبْرُوكٌ"},
-"es":{"lemma":"enhorabuena","ipa":"enoɾaˈβwena"},
-"ca":{"lemma":"felicitats","ipa":"fəlisiˈtats"},
-"it":{"lemma":"congratulazioni","ipa":"kongratulatˈtsjoni","alt":["complimenti"]}},
-"links":[
-{"a":"fr","b":"ca","type":"cognate","note":"Félicitations and felicitats, same Latin root."},
-{"a":"es","b":"ca","type":"divergent","note":"Spanish 'enhorabuena' has no link to 'felicitats'. Don't translate word for word."}],
-"examples":[
-{"register":"neutral","text":{"en":"Congratulations on the new job!","fr":"Félicitations pour le nouveau poste !","ar":"مبروك على الوظيفة الجديدة!","es":"¡[Enhorabuena] por el nuevo trabajo!","ca":"[Felicitats] per la feina nova!","it":"[Congratulazioni] per il nuovo lavoro!"}},
-{"register":"neutral","text":{"en":"Congratulations, you passed the exam!","fr":"Félicitations, tu as réussi l'examen !","ar":"مبروك، نجحت في الامتحان!","es":"¡[Enhorabuena]!, has aprobado el examen.","ca":"[Felicitats]!, has aprovat l'examen.","it":"[Complimenti]!, hai passato l'esame."}}]}
-]}
+{
+  "schema_version": 1,
+  "theme": "core",
+  "concepts": [
+    {
+      "id": "core.please",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙏",
+      "gloss_en": "please",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Por favor' is everywhere in Spain; 'porfa' is the casual version with friends. In Barcelona 'si us plau' is the standard Catalan form, and you will also hear 'per favor'. Italians say 'per favore' or the more formal 'per cortesia'.",
+      "forms": {
+        "en": {
+          "lemma": "please"
+        },
+        "fr": {
+          "lemma": "s'il vous plaît",
+          "alt": [
+            "s'il te plaît"
+          ]
+        },
+        "ar": {
+          "lemma": "من فضلك",
+          "vocalized": "مِنْ فَضْلِكَ",
+          "alt": [
+            "لو سمحت"
+          ]
+        },
+        "es": {
+          "lemma": "por favor",
+          "ipa": "poɾ faˈβoɾ",
+          "alt": [
+            "porfa"
+          ]
+        },
+        "ca": {
+          "lemma": "si us plau",
+          "ipa": "si us ˈplau",
+          "alt": [
+            "per favor"
+          ]
+        },
+        "it": {
+          "lemma": "per favore",
+          "ipa": "per faˈvoːre",
+          "alt": [
+            "per cortesia"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan does not say 'por favor' in writing or at a counter. Use 'si us plau'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Por favor' and 'per favore' follow the same pattern: preposition plus favour."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two coffees, please.",
+            "fr": "Deux cafés, s'il vous plaît.",
+            "ar": "قهوتان من فضلك.",
+            "es": "Dos cafés, [por favor].",
+            "ca": "Dos cafès, [si us plau].",
+            "it": "Due caffè, [per favore]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you speak more slowly, please?",
+            "fr": "Pourriez-vous parler plus lentement, s'il vous plaît ?",
+            "ar": "هل يمكنك أن تتكلم ببطء أكثر من فضلك؟",
+            "es": "¿Puede hablar más despacio, [por favor]?",
+            "ca": "Pot parlar més a poc a poc, [si us plau]?",
+            "it": "Può parlare più lentamente, [per favore]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.thank_you",
+      "subtheme": "politeness",
+      "pos": "interj",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙂",
+      "gloss_en": "thank you, thanks",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Gracias' and 'gràcies' come from the same Latin word. The French 'merci' has a different root: it comes from 'merces' (reward), so do not expect a match. In Spain 'muchas gracias' is the warm version.",
+      "forms": {
+        "en": {
+          "lemma": "thank you",
+          "alt": [
+            "thanks"
+          ]
+        },
+        "fr": {
+          "lemma": "merci"
+        },
+        "ar": {
+          "lemma": "شكرا",
+          "vocalized": "شُكْرًا",
+          "alt": [
+            "شكرًا جزيلًا"
+          ]
+        },
+        "es": {
+          "lemma": "gracias",
+          "ipa": "ˈɡɾaθjas",
+          "alt": [
+            "muchas gracias"
+          ]
+        },
+        "ca": {
+          "lemma": "gràcies",
+          "ipa": "ˈɡɾasiəs",
+          "alt": [
+            "moltes gràcies"
+          ]
+        },
+        "it": {
+          "lemma": "grazie",
+          "ipa": "ˈɡrattsje",
+          "alt": [
+            "grazie mille"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "gratias",
+          "gloss": "thanks",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same Latin source (gratias). Catalan keeps the 'ies' ending as 'gràcies'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'merci' comes from 'merces' (reward), not from the Latin root of 'gracias'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Thanks, see you tomorrow!",
+            "fr": "Merci, à demain !",
+            "ar": "شكرا، أراك غدا!",
+            "es": "[Gracias], hasta mañana.",
+            "ca": "[Gràcies], fins demà.",
+            "it": "[Grazie], a domani."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Thank you for your help with the forms.",
+            "fr": "Merci pour ton aide avec les papiers.",
+            "ar": "شكرا لمساعدتك في الأوراق.",
+            "es": "Muchas [gracias] por tu ayuda con los papeles.",
+            "ca": "Moltes [gràcies] per l'ajuda amb els papers.",
+            "it": "[Grazie] mille per l'aiuto con i documenti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.you_are_welcome",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🤝",
+      "gloss_en": "you're welcome, don't mention it",
+      "packs": [],
+      "note": "'De nada' literally means 'of nothing', and Catalan says 'de res'. In Italy 'prego' also means 'go ahead' or 'after you', so it can answer a thank you or hold a door.",
+      "forms": {
+        "en": {
+          "lemma": "you're welcome",
+          "alt": [
+            "no problem"
+          ]
+        },
+        "fr": {
+          "lemma": "de rien",
+          "alt": [
+            "je vous en prie"
+          ]
+        },
+        "ar": {
+          "lemma": "عفوا",
+          "vocalized": "عَفْوًا"
+        },
+        "es": {
+          "lemma": "de nada",
+          "ipa": "ðe ˈnaða",
+          "alt": [
+            "no hay de qué"
+          ]
+        },
+        "ca": {
+          "lemma": "de res",
+          "ipa": "ðə ˈɾes"
+        },
+        "it": {
+          "lemma": "prego",
+          "ipa": "ˈprɛːɡo",
+          "alt": [
+            "di niente"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "'Nada' (nothing) versus 'res' (nothing). Catalan 'de res' is never 'de nada'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "calque",
+          "note": "Same structure: 'of nothing' in Spanish and French."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'prego' is not related to 'de nada'; it is a one-word courtesy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Thanks for the lift. You're welcome.",
+            "fr": "Merci pour le trajet. De rien.",
+            "ar": "شكرا على التوصيل. عفوا.",
+            "es": "Gracias por traerme. [De nada].",
+            "ca": "Gràcies per portar-me. [De res].",
+            "it": "Grazie del passaggio. [Prego]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Thanks for dinner. You're welcome, it was a pleasure.",
+            "fr": "Merci pour le dîner. De rien, avec plaisir.",
+            "ar": "شكرا على العشاء. عفوا، على الرحب والسعة.",
+            "es": "Gracias por la cena. [De nada], un placer.",
+            "ca": "Gràcies pel sopar. [De res], un plaer.",
+            "it": "Grazie per la cena. [Prego], è stato un piacere."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.sorry",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "😔",
+      "gloss_en": "sorry, I'm sorry",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Lo siento' can also mean 'I feel sorry' or 'I'm sad to hear that'. For a small slip, 'perdón' or 'perdona' is enough. In Italy 'scusa' is the everyday apology; 'mi dispiace' expresses real regret.",
+      "forms": {
+        "en": {
+          "lemma": "sorry",
+          "alt": [
+            "I'm sorry"
+          ]
+        },
+        "fr": {
+          "lemma": "désolé",
+          "alt": [
+            "pardon"
+          ]
+        },
+        "ar": {
+          "lemma": "آسف",
+          "vocalized": "آسِفٌ"
+        },
+        "es": {
+          "lemma": "lo siento",
+          "ipa": "lo ˈsjento",
+          "alt": [
+            "perdón"
+          ]
+        },
+        "ca": {
+          "lemma": "ho sento",
+          "ipa": "u ˈsɛntu",
+          "alt": [
+            "perdó"
+          ]
+        },
+        "it": {
+          "lemma": "mi dispiace",
+          "ipa": "mi disˈpjatʃe",
+          "alt": [
+            "scusa"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Both come from the verb sentir (to feel). Catalan says 'ho sento' (I feel it)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'mi dispiace' (it displeases me) is a different structure. Don't translate 'lo siento' literally."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, I didn't see you there.",
+            "fr": "Désolé, je ne vous avais pas vu.",
+            "ar": "آسف، لم أرك هناك.",
+            "es": "[Lo siento], no te había visto.",
+            "ca": "[Ho sento], no t'havia vist.",
+            "it": "[Mi dispiace], non ti avevo visto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm sorry, I'm late. The metro stopped.",
+            "fr": "Désolé, je suis en retard. Le métro s'est arrêté.",
+            "ar": "آسف، أنا متأخر. توقف المترو.",
+            "es": "[Lo siento], llego tarde. Se ha parado el metro.",
+            "ca": "[Ho sento], arribo tard. S'ha aturat el metro.",
+            "it": "[Scusa], sono in ritardo. La metro si è fermata."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.excuse_me",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🚶",
+      "gloss_en": "excuse me (to get attention or pass)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Perdone' is for usted, 'perdona' for friends. To get past someone in a crowd, 'perdón' or 'permiso' works. Italians say 'permesso' when they push past.",
+      "forms": {
+        "en": {
+          "lemma": "excuse me",
+          "alt": [
+            "pardon me"
+          ]
+        },
+        "fr": {
+          "lemma": "excusez-moi",
+          "alt": [
+            "pardon"
+          ]
+        },
+        "ar": {
+          "lemma": "معذرة",
+          "vocalized": "مَعْذِرَةً"
+        },
+        "es": {
+          "lemma": "perdone",
+          "ipa": "perˈðone",
+          "alt": [
+            "perdona",
+            "disculpe"
+          ]
+        },
+        "ca": {
+          "lemma": "perdoni",
+          "ipa": "pərˈðoni",
+          "alt": [
+            "perdona"
+          ]
+        },
+        "it": {
+          "lemma": "scusi",
+          "ipa": "ˈskuːzi",
+          "alt": [
+            "scusa",
+            "permesso"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Perdone / perdoni, same verb perdonar in the formal form."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'scusi' (from 'scusare'), Spanish uses 'perdone'. The idea is the same."
+        },
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me, is this seat free?",
+            "fr": "Excusez-moi, cette place est libre ?",
+            "ar": "معذرة، هل هذا المقعد فارغ؟",
+            "es": "[Perdone], ¿está libre este asiento?",
+            "ca": "[Perdoni], està lliure aquest seient?",
+            "it": "[Scusi], è libero questo posto?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Excuse me, I need to get past.",
+            "fr": "Excusez-moi, je dois passer.",
+            "ar": "معذرة، أريد أن أمر.",
+            "es": "[Perdona], ¿me dejas pasar?",
+            "ca": "[Perdona], em deixes passar?",
+            "it": "[Scusa], mi fai passare?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.sorry_to_bother",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🙇",
+      "gloss_en": "sorry to bother you (before asking a favour)",
+      "packs": [],
+      "note": "Use it before you ask a stranger something: a shop, an office, a neighbour. 'Disculpe' and 'perdone' both work in Spain.",
+      "forms": {
+        "en": {
+          "lemma": "sorry to bother you"
+        },
+        "fr": {
+          "lemma": "désolé de vous déranger"
+        },
+        "ar": {
+          "lemma": "آسف على الإزعاج",
+          "vocalized": "آسِفٌ عَلَى الْإِزْعَاجِ"
+        },
+        "es": {
+          "lemma": "disculpe la molestia",
+          "ipa": "disˈkulpe la moˈlestja",
+          "alt": [
+            "perdone la molestia"
+          ]
+        },
+        "ca": {
+          "lemma": "perdoni la molèstia",
+          "ipa": "pərˈðoni la muˈlɛstjə"
+        },
+        "it": {
+          "lemma": "scusi il disturbo",
+          "ipa": "ˈskuːzi il diˈsturbo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Molestia / molèstia share the Latin root molestia."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian says 'disturbo' (disturbance) where Spanish says 'molestia' (bother)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Sorry to bother you, is the office open today?",
+            "fr": "Désolé de vous déranger, le bureau est ouvert aujourd'hui ?",
+            "ar": "آسف على الإزعاج، هل المكتب مفتوح اليوم؟",
+            "es": "[Disculpe la molestia], ¿está abierta hoy la oficina?",
+            "ca": "[Perdoni la molèstia], està obert avui l'oficina?",
+            "it": "[Scusi il disturbo], l'ufficio è aperto oggi?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Sorry to bother you, could I ask a question?",
+            "fr": "Désolé de vous déranger, puis-je poser une question ?",
+            "ar": "آسف على الإزعاج، هل يمكنني أن أسأل سؤالا؟",
+            "es": "[Perdone la molestia], ¿puedo hacerle una pregunta?",
+            "ca": "[Perdoni la molèstia], puc fer-li una pregunta?",
+            "it": "[Scusi il disturbo], posso farle una domanda?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.pardon_what",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👂",
+      "gloss_en": "sorry? pardon? (asking someone to repeat)",
+      "packs": [],
+      "note": "'¿Cómo?' sounds a bit blunt in Spain; '¿Perdón?' is the polite version. 'Com?' is common in Barcelona. In Italy 'come?' can sound sharp, so 'scusi?' is safer with officials.",
+      "forms": {
+        "en": {
+          "lemma": "sorry?",
+          "alt": [
+            "pardon?"
+          ]
+        },
+        "fr": {
+          "lemma": "pardon ?",
+          "alt": [
+            "comment ?"
+          ]
+        },
+        "ar": {
+          "lemma": "عفوا؟",
+          "vocalized": "عَفْوًا؟"
+        },
+        "es": {
+          "lemma": "¿perdón?",
+          "ipa": "perˈðon",
+          "alt": [
+            "¿cómo?"
+          ]
+        },
+        "ca": {
+          "lemma": "perdó?",
+          "ipa": "pərˈdɔ",
+          "alt": [
+            "com?"
+          ]
+        },
+        "it": {
+          "lemma": "come?",
+          "ipa": "ˈkome",
+          "alt": [
+            "scusi?"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Perdón / perdó, same word."
+        },
+        {
+          "a": "en",
+          "b": "fr",
+          "type": "cognate",
+          "note": "'Pardon?' is the same in English and French."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry? I didn't catch the price.",
+            "fr": "Pardon ? Je n'ai pas entendu le prix.",
+            "ar": "عفوا؟ لم أسمع السعر.",
+            "es": "[¿Perdón?] No he oído el precio.",
+            "ca": "[Perdó?] No n'he sentit el preu.",
+            "it": "[Scusi?] Non ho sentito il prezzo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry? Could you say that again?",
+            "fr": "Pardon ? Vous pouvez répéter ?",
+            "ar": "عفوا؟ هل يمكنك أن تكرر؟",
+            "es": "[¿Cómo?] ¿Puede repetirlo?",
+            "ca": "[Com?] Pot repetir-ho?",
+            "it": "[Come?] Può ripetere?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.no_problem",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👌",
+      "gloss_en": "no problem, it's nothing",
+      "packs": [],
+      "note": "'No pasa nada' is the Spanish answer to 'sorry': it means 'nothing happens'. In Barcelona 'no passa res' does the same job. In Italy 'figurati' is a warm reply to thanks.",
+      "forms": {
+        "en": {
+          "lemma": "no problem",
+          "alt": [
+            "no worries"
+          ]
+        },
+        "fr": {
+          "lemma": "pas de problème"
+        },
+        "ar": {
+          "lemma": "لا مشكلة",
+          "vocalized": "لَا مُشْكِلَةَ"
+        },
+        "es": {
+          "lemma": "no pasa nada",
+          "ipa": "no ˈpasa ˈnaða",
+          "alt": [
+            "no hay problema"
+          ]
+        },
+        "ca": {
+          "lemma": "no passa res",
+          "ipa": "nu ˈpasə ˈɾes",
+          "alt": [
+            "no hi ha problema"
+          ]
+        },
+        "it": {
+          "lemma": "non c'è problema",
+          "ipa": "non tʃɛ probˈlɛːma",
+          "alt": [
+            "figurati"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "'Nada' (Spanish) and 'res' (Catalan) both mean nothing. Don't mix them."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry I'm late. No problem.",
+            "fr": "Désolé pour le retard. Pas de problème.",
+            "ar": "آسف على التأخير. لا مشكلة.",
+            "es": "Perdona el retraso. [No pasa nada].",
+            "ca": "Perdona el retard. [No passa res].",
+            "it": "Scusa il ritardo. [Non c'è problema]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I park my car here? No problem.",
+            "fr": "Je peux garer ma voiture ici ? Pas de problème.",
+            "ar": "هل يمكنني ركن سيارتي هنا؟ لا مشكلة.",
+            "es": "¿Puedo aparcar aquí? [No pasa nada].",
+            "ca": "Puc aparcar aquí? [No passa res].",
+            "it": "Posso parcheggiare qui? [Non c'è problema]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.with_pleasure",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "😊",
+      "gloss_en": "with pleasure, gladly",
+      "packs": [],
+      "note": "A warm yes to an offer or request. In Italy 'con piacere' is also the answer to 'nice to meet you'.",
+      "forms": {
+        "en": {
+          "lemma": "with pleasure",
+          "alt": [
+            "my pleasure"
+          ]
+        },
+        "fr": {
+          "lemma": "avec plaisir"
+        },
+        "ar": {
+          "lemma": "بكل سرور",
+          "vocalized": "بِكُلِّ سُرُورٍ"
+        },
+        "es": {
+          "lemma": "con mucho gusto",
+          "ipa": "kon ˈmutʃo ˈɣusto"
+        },
+        "ca": {
+          "lemma": "amb molt de gust",
+          "ipa": "əm ˈmɔl də ˈɡust"
+        },
+        "it": {
+          "lemma": "con piacere",
+          "ipa": "kon pjaˈtʃere"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish builds it on 'gusto' (taste, pleasure); Italian on 'piacere' (pleasure, also 'nice to meet you')."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Could you help me move on Saturday? With pleasure.",
+            "fr": "Tu peux m'aider à déménager samedi ? Avec plaisir.",
+            "ar": "هل يمكنك أن تساعدني في الانتقال يوم السبت؟ بكل سرور.",
+            "es": "¿Me ayudas a mudarme el sábado? [Con mucho gusto].",
+            "ca": "M'ajudes a mudar-me dissabte? [Amb molt de gust].",
+            "it": "Mi aiuti a traslocare sabato? [Con piacere]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Would you like to join us for dinner? With pleasure.",
+            "fr": "Tu veux dîner avec nous ? Avec plaisir.",
+            "ar": "هل تريد أن تتعشى معنا؟ بكل سرور.",
+            "es": "¿Te apetece cenar con nosotros? [Con mucho gusto].",
+            "ca": "T'agradaria sopar amb nosaltres? [Amb molt de gust].",
+            "it": "Ti va di cenare con noi? [Con piacere]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.enjoy_your_meal",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🍽️",
+      "gloss_en": "enjoy your meal, bon appetit",
+      "packs": [],
+      "note": "Said to anyone about to eat, even at the next table. Italians say 'buon appetito' mostly at home or with friends; in restaurants a nod is enough.",
+      "forms": {
+        "en": {
+          "lemma": "enjoy your meal",
+          "alt": [
+            "bon appetit"
+          ]
+        },
+        "fr": {
+          "lemma": "bon appétit"
+        },
+        "ar": {
+          "lemma": "بالهناء والشفاء",
+          "vocalized": "بِالْهَنَاءِ وَالشِّفَاءِ"
+        },
+        "es": {
+          "lemma": "buen provecho",
+          "ipa": "bwen pɾoˈβetʃo"
+        },
+        "ca": {
+          "lemma": "bon profit",
+          "ipa": "bon pɾuˈfit"
+        },
+        "it": {
+          "lemma": "buon appetito",
+          "ipa": "bwon appeˈtiːto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Provecho and profit both come from the Latin profectus (progress, gain)."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "cognate",
+          "note": "Appétit and appetito, the same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The soup is ready. Enjoy your meal!",
+            "fr": "La soupe est prête. Bon appétit !",
+            "ar": "الحساء جاهز. بالهناء والشفاء!",
+            "es": "La sopa está lista. ¡[Buen provecho]!",
+            "ca": "La sopa ja és a taula. [Bon profit]!",
+            "it": "La zuppa è pronta. [Buon appetito]!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Enjoy your meal, the bread is fresh.",
+            "fr": "Bon appétit, le pain est frais.",
+            "ar": "بالهناء والشفاء، الخبز طازج.",
+            "es": "[Buen provecho], el pan está recién hecho.",
+            "ca": "[Bon profit], el pa és acabat de fer.",
+            "it": "[Buon appetito], il pane è appena fatto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.cheers",
+      "subtheme": "politeness",
+      "pos": "interj",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🥂",
+      "gloss_en": "cheers! (toast)",
+      "packs": [],
+      "note": "In Catalan 'salut' also means hello and bye. With a glass raised it means cheers. Spaniards clink and say '¡salud!'; Italians say 'salute!' or 'cin cin'.",
+      "forms": {
+        "en": {
+          "lemma": "cheers",
+          "alt": [
+            "to your health"
+          ]
+        },
+        "fr": {
+          "lemma": "santé"
+        },
+        "ar": {
+          "lemma": "صحتين",
+          "vocalized": "صِحَّتَيْنِ"
+        },
+        "es": {
+          "lemma": "salud",
+          "ipa": "saˈlud"
+        },
+        "ca": {
+          "lemma": "salut",
+          "ipa": "səˈlut"
+        },
+        "it": {
+          "lemma": "salute",
+          "ipa": "saˈlute",
+          "alt": [
+            "cin cin"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Salud and santé come from Latin salus (health); French has the form that developed through 'sanitas'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Cheers! To the new flat.",
+            "fr": "Santé ! À la nouvelle maison.",
+            "ar": "صحتين! لمنزلكم الجديد.",
+            "es": "¡[Salud]! Por el piso nuevo.",
+            "ca": "[Salut]! Pel pis nou.",
+            "it": "[Salute]! Alla casa nuova."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Cheers, to a good semester!",
+            "fr": "Santé, à un bon semestre !",
+            "ar": "صحتين، لفصل دراسي موفق!",
+            "es": "¡[Salud]!, por un buen semestre.",
+            "ca": "[Salut]!, per un bon semestre.",
+            "it": "[Salute]!, per un buon semestre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.good_luck",
+      "subtheme": "politeness",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍀",
+      "gloss_en": "good luck",
+      "packs": [],
+      "note": "Italians say 'in bocca al lupo' (into the wolf's mouth) before an exam or interview, and reply 'crepi' (may it die). In Spain 'mucha suerte' is also common.",
+      "forms": {
+        "en": {
+          "lemma": "good luck",
+          "alt": [
+            "best of luck"
+          ]
+        },
+        "fr": {
+          "lemma": "bonne chance"
+        },
+        "ar": {
+          "lemma": "حظا سعيدا",
+          "vocalized": "حَظًّا سَعِيدًا"
+        },
+        "es": {
+          "lemma": "buena suerte",
+          "ipa": "ˈbwena ˈswɛɾte",
+          "alt": [
+            "mucha suerte"
+          ]
+        },
+        "ca": {
+          "lemma": "bona sort",
+          "ipa": "ˈbɔnə ˈsɔɾt",
+          "alt": [
+            "molta sort"
+          ]
+        },
+        "it": {
+          "lemma": "in bocca al lupo",
+          "ipa": "in ˈbokka al ˈluːpo",
+          "alt": [
+            "buona fortuna"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Suerte and sort both come from the Latin sors (lot, fate)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "'In bocca al lupo' is an idiom. Do not answer it with 'buena suerte'; reply 'crepi'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Good luck with the interview tomorrow!",
+            "fr": "Bonne chance pour l'entretien demain !",
+            "ar": "حظا سعيدا في المقابلة غدا!",
+            "es": "¡[Buena suerte] con la entrevista mañana!",
+            "ca": "[Bona sort] amb l'entrevista demà!",
+            "it": "[In bocca al lupo] per il colloquio domani!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Good luck with the exam, you'll be fine.",
+            "fr": "Bonne chance pour l'examen, tu vas y arriver.",
+            "ar": "حظا سعيدا في الامتحان، ستنجح.",
+            "es": "[Mucha suerte] con el examen, lo harás bien.",
+            "ca": "[Molta sort] amb l'examen, ho faràs bé.",
+            "it": "[In bocca al lupo] per l'esame, andrà bene."
+          }
+        }
+      ]
+    },
+    {
+      "id": "core.congratulations",
+      "subtheme": "politeness",
+      "pos": "interj",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🎉",
+      "gloss_en": "congratulations",
+      "packs": [],
+      "note": "In Spain 'enhorabuena' is the word for congratulations on an achievement; 'felicidades' is used for birthdays. Italians say 'complimenti' for a good result.",
+      "forms": {
+        "en": {
+          "lemma": "congratulations",
+          "alt": [
+            "congrats"
+          ]
+        },
+        "fr": {
+          "lemma": "félicitations"
+        },
+        "ar": {
+          "lemma": "مبروك",
+          "vocalized": "مَبْرُوكٌ"
+        },
+        "es": {
+          "lemma": "enhorabuena",
+          "ipa": "enoɾaˈβwena"
+        },
+        "ca": {
+          "lemma": "felicitats",
+          "ipa": "fəlisiˈtats"
+        },
+        "it": {
+          "lemma": "congratulazioni",
+          "ipa": "kongratulatˈtsjoni",
+          "alt": [
+            "complimenti"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Félicitations and felicitats, same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'enhorabuena' has no link to 'felicitats'. Don't translate word for word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Congratulations on the new job!",
+            "fr": "Félicitations pour le nouveau poste !",
+            "ar": "مبروك على الوظيفة الجديدة!",
+            "es": "¡[Enhorabuena] por el nuevo trabajo!",
+            "ca": "[Felicitats] per la feina nova!",
+            "it": "[Congratulazioni] per il nuovo lavoro!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Congratulations, you passed the exam!",
+            "fr": "Félicitations, tu as réussi l'examen !",
+            "ar": "مبروك، نجحت في الامتحان!",
+            "es": "¡[Enhorabuena]!, has aprobado el examen.",
+            "ca": "[Felicitats]!, has aprovat l'examen.",
+            "it": "[Complimenti]!, hai passato l'esame."
+          }
+        }
+      ]
+    }
+  ]
+}

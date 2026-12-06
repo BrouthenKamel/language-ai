@@ -1,0 +1,1085 @@
+{
+  "schema_version": 1,
+  "theme": "describe",
+  "concepts": [
+    {
+      "id": "describe.already",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "already",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'ya' and Italian 'già' are both from Latin 'iam'. Catalan 'ja' too. In Spain 'ya' also means 'yeah, I know' in a reply. 'Ya no' means no longer (see 'no longer').",
+      "forms": {
+        "en": {
+          "lemma": "already"
+        },
+        "fr": {
+          "lemma": "déjà"
+        },
+        "ar": {
+          "lemma": "بالفعل",
+          "vocalized": "بِالْفِعْل"
+        },
+        "es": {
+          "lemma": "ya",
+          "ipa": "ʝˈa"
+        },
+        "ca": {
+          "lemma": "ja",
+          "ipa": "ʒˈa"
+        },
+        "it": {
+          "lemma": "già",
+          "ipa": "dʒˈa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ya ~ ja, both from Latin iam."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ya ~ già, both from Latin iam."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've already paid the enrolment, and you?",
+            "fr": "J'ai déjà payé l'inscription, et toi ?",
+            "ar": "لقد دفعت رسوم التسجيل بالفعل، وأنت؟",
+            "es": "[Ya] he pagado la matrícula, ¿y tú?",
+            "ca": "[Ja] he pagat la matrícula, i tu?",
+            "it": "Ho [già] pagato l'iscrizione, e tu?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Have you finished already? I'm still eating.",
+            "fr": "Tu as déjà fini ? Moi je mange encore.",
+            "ar": "هل انتهيت بالفعل؟ أنا ما زلت آكل.",
+            "es": "¿[Ya] has terminado? Yo todavía estoy comiendo.",
+            "ca": "[Ja] has acabat? Jo encara estic menjant.",
+            "it": "Hai [già] finito? Io sto ancora mangiando."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.still",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "still, yet",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Spanish 'todavía' is a different root from the Catalan 'encara' and Italian 'ancora', which share a Latin source. Don't use 'todavía' in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "still"
+        },
+        "fr": {
+          "lemma": "encore"
+        },
+        "ar": {
+          "lemma": "لا يزال",
+          "vocalized": "لَا يَزَالُ"
+        },
+        "es": {
+          "lemma": "todavía",
+          "ipa": "todaβˈia",
+          "alt": [
+            "aún"
+          ]
+        },
+        "ca": {
+          "lemma": "encara",
+          "ipa": "ənˈkaɾə",
+          "alt": [
+            "encara mai"
+          ]
+        },
+        "it": {
+          "lemma": "ancora",
+          "ipa": "aŋkˈɔːra",
+          "alt": [
+            "ancor"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "encara ~ ancora, both from a Latin phrase meaning 'at this hour'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "todavía vs encara. Spanish 'todavía' and Catalan 'encara' don't share a root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Are you still studying at the university?",
+            "fr": "Tu étudies encore à l'université ?",
+            "ar": "هل ما زلت تدرس في الجامعة؟",
+            "es": "¿[Todavía] estudias en la universidad?",
+            "ca": "[Encara] estudies a la universitat?",
+            "it": "[Ancora] studi all'università?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "No, not yet, but I'll finish soon.",
+            "fr": "Non, pas encore, mais je vais bientôt finir.",
+            "ar": "لا، ليس بعد، لكنني سأنتهي قريبًا.",
+            "es": "No, [todavía] no, pero terminaré pronto.",
+            "ca": "No, [encara] no, però acabaré aviat.",
+            "it": "No, [ancora] no, ma finirò presto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.not_yet",
+      "subtheme": "time_adverbs",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "not yet",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "This is a fixed chunk: 'todavía no' (es), 'encara no' (ca), 'non ancora' (it). The 'no' comes after the adverb in Spanish and Catalan, and before it in Italian.",
+      "forms": {
+        "en": {
+          "lemma": "not yet"
+        },
+        "fr": {
+          "lemma": "pas encore"
+        },
+        "ar": {
+          "lemma": "ليس بعد",
+          "vocalized": "لَيْسَ بَعْدُ"
+        },
+        "es": {
+          "lemma": "todavía no",
+          "ipa": "todaβˈia no"
+        },
+        "ca": {
+          "lemma": "encara no",
+          "ipa": "ənˈkaɾə nˈo"
+        },
+        "it": {
+          "lemma": "non ancora",
+          "ipa": "non aŋkˈɔːra"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "encara no ~ non ancora: same 'still/yet' word, different 'no' position."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Have you signed the contract? Not yet.",
+            "fr": "Tu as signé le contrat ? Pas encore.",
+            "ar": "هل وقعت العقد؟ ليس بعد.",
+            "es": "¿Has firmado el contrato? [Todavía no].",
+            "ca": "Has signat el contracte? [Encara no].",
+            "it": "Hai firmato il contratto? [Non ancora]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.no_longer",
+      "subtheme": "time_adverbs",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "no longer, not any more",
+      "packs": [],
+      "note": "Spanish 'ya no' and Catalan 'ja no' are the same structure. Italian 'non più' uses 'più' (more) instead of a word for 'already', so don't translate 'ya' straight into Italian here.",
+      "forms": {
+        "en": {
+          "lemma": "no longer"
+        },
+        "fr": {
+          "lemma": "ne plus"
+        },
+        "ar": {
+          "lemma": "لم يعد",
+          "vocalized": "لَمْ يَعُدْ"
+        },
+        "es": {
+          "lemma": "ya no",
+          "ipa": "ʝˈa no"
+        },
+        "ca": {
+          "lemma": "ja no",
+          "ipa": "ʒˈa nˈo"
+        },
+        "it": {
+          "lemma": "non più",
+          "ipa": "non pjˈu"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ya no ~ ja no, same structure."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "ya no vs non più: Italian uses 'più' (more) for 'no longer'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I no longer live in Madrid, I moved to Seville.",
+            "fr": "Je ne vis plus à Madrid, j'ai déménagé à Séville.",
+            "ar": "لم أعد أعيش في مدريد، لقد انتقلت إلى إشبيلية.",
+            "es": "[Ya no] vivo en Madrid, me mudé a Sevilla.",
+            "ca": "[Ja no] visc a Madrid, em vaig mudar a Sevilla.",
+            "it": "[Non più] vivo a Madrid, mi sono trasferito a Siviglia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.soon",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "soon",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "BIG TRAP: Spanish 'pronto' means SOON. Italian 'pronto' means READY (and is the phone greeting). Italian 'presto' means soon, and also early. Catalan 'aviat' means soon. Don't say 'pronto' in Italy to mean soon.",
+      "forms": {
+        "en": {
+          "lemma": "soon"
+        },
+        "fr": {
+          "lemma": "bientôt"
+        },
+        "ar": {
+          "lemma": "قريبًا",
+          "vocalized": "قَرِيبًا"
+        },
+        "es": {
+          "lemma": "pronto",
+          "ipa": "prˈonto",
+          "alt": [
+            "en breve"
+          ]
+        },
+        "ca": {
+          "lemma": "aviat",
+          "ipa": "əβˈiat",
+          "alt": [
+            "d'aquí a poc"
+          ]
+        },
+        "it": {
+          "lemma": "presto",
+          "ipa": "prˈɛsto",
+          "alt": [
+            "fra poco"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "es 'pronto' = soon, but it 'pronto' = ready or quick. Italian 'presto' is the word for soon."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "pronto vs aviat: the Catalan word for soon is 'aviat'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll call you soon, I'm on the metro now.",
+            "fr": "Je t'appelle bientôt, je suis dans le métro.",
+            "ar": "سأتصل بك قريبًا، أنا في المترو الآن.",
+            "es": "Te llamo [pronto], ahora estoy en el metro.",
+            "ca": "Et truco [aviat], ara estic al metro.",
+            "it": "Ti chiamo [presto], adesso sono in metro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I hope the technician comes soon, it's very cold.",
+            "fr": "J'espère que le technicien viendra bientôt, il fait très froid.",
+            "ar": "آمل أن يأتي الفني قريبًا، فالجو بارد جدًّا.",
+            "es": "Espero que el técnico venga [pronto], hace mucho frío.",
+            "ca": "Espero que el tècnic vingui [aviat], fa molt fred.",
+            "it": "Spero che il tecnico arrivi [presto], fa molto freddo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.never",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "never",
+      "packs": [],
+      "note": "Spanish 'nunca' goes with 'no' after the verb (no lo sé nunca is wrong; 'nunca lo sé' is fine). Catalan 'mai' and Italian 'mai' both do the job: 'non ... mai' in Italian, 'mai' alone in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "never"
+        },
+        "fr": {
+          "lemma": "jamais"
+        },
+        "ar": {
+          "lemma": "أبدًا",
+          "vocalized": "أَبَدًا"
+        },
+        "es": {
+          "lemma": "nunca",
+          "ipa": "nˈuŋka",
+          "alt": [
+            "jamás"
+          ]
+        },
+        "ca": {
+          "lemma": "mai",
+          "ipa": "mˈai",
+          "alt": [
+            "mai més"
+          ]
+        },
+        "it": {
+          "lemma": "mai",
+          "ipa": "mˈai",
+          "alt": [
+            "giammai"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "mai ~ mai: the same word and meaning."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "nunca vs mai. Catalan uses 'mai' for 'never' and for 'ever' in questions."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I never arrive late, I promise.",
+            "fr": "Je n'arrive jamais en retard, je te le promets.",
+            "ar": "لا أصل متأخرًا أبدًا، أعدك.",
+            "es": "[Nunca] llego tarde a clase, lo prometo.",
+            "ca": "[Mai] arribo tard a classe, ho prometo.",
+            "it": "[Mai] arrivo in ritardo a lezione, lo prometto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've never tried octopus, have you?",
+            "fr": "Je n'ai jamais goûté le poulpe, et toi ?",
+            "ar": "لم أجرب الأخطبوط أبدًا، وأنت؟",
+            "es": "No he probado [nunca] el pulpo, ¿y tú?",
+            "ca": "No he tastat [mai] el pop, i tu?",
+            "it": "Non ho [mai] provato il polpo, e tu?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.always",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "always",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'siempre', Catalan 'sempre' and Italian 'sempre' are the same word from Latin 'semper'. Italian 'sempre' can also mean 'still'.",
+      "forms": {
+        "en": {
+          "lemma": "always"
+        },
+        "fr": {
+          "lemma": "toujours"
+        },
+        "ar": {
+          "lemma": "دائمًا",
+          "vocalized": "دَائِمًا"
+        },
+        "es": {
+          "lemma": "siempre",
+          "ipa": "sjˈempɾe"
+        },
+        "ca": {
+          "lemma": "sempre",
+          "ipa": "sˈempɾə"
+        },
+        "it": {
+          "lemma": "sempre",
+          "ipa": "sˈɛmpre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "siempre ~ sempre, same Latin word (semper)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "siempre vs toujours: French 'toujours' also means 'still'. Spanish and Italian use 'siempre'/'sempre'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I always arrive on time, but the traffic is terrible.",
+            "fr": "J'arrive toujours à l'heure, mais le trafic est terrible.",
+            "ar": "أصل دائمًا في الوقت، لكن الزحام فظيع.",
+            "es": "[Siempre] llego puntual, pero el tráfico es terrible.",
+            "ca": "[Sempre] arribo puntual, però el trànsit és horrible.",
+            "it": "[Sempre] arrivo puntuale, ma il traffico è terribile."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My flatmate always cleans the kitchen.",
+            "fr": "Ma colocataire nettoie toujours la cuisine.",
+            "ar": "زميلتي في السكن تنظف المطبخ دائمًا.",
+            "es": "Mi compañera de piso [siempre] limpia la cocina.",
+            "ca": "La meva companya de pis [sempre] neteja la cuina.",
+            "it": "La mia coinquilina [sempre] pulisce la cucina."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.sometimes",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "sometimes",
+      "packs": [],
+      "note": "Spanish 'a veces' and Catalan 'a vegades' come from the same Latin word for 'time' (vicem). Italian 'a volte' is the same idea.",
+      "forms": {
+        "en": {
+          "lemma": "sometimes"
+        },
+        "fr": {
+          "lemma": "parfois"
+        },
+        "ar": {
+          "lemma": "أحيانًا",
+          "vocalized": "أَحْيَانًا"
+        },
+        "es": {
+          "lemma": "a veces",
+          "ipa": "a βˈeθes",
+          "alt": [
+            "algunas veces"
+          ]
+        },
+        "ca": {
+          "lemma": "a vegades",
+          "ipa": "ə βəɣˈaðəs",
+          "alt": [
+            "de vegades"
+          ]
+        },
+        "it": {
+          "lemma": "a volte",
+          "ipa": "a vˈolte",
+          "alt": [
+            "qualche volta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "a veces ~ a vegades: the same phrase, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sometimes I drink tea, but mostly coffee.",
+            "fr": "Parfois je bois du thé, mais surtout du café.",
+            "ar": "أشرب الشاي أحيانًا، لكن القهوة في الغالب.",
+            "es": "[A veces] tomo té, pero casi siempre café.",
+            "ca": "[A vegades] prenc te, però quasi sempre cafè.",
+            "it": "[A volte] prendo il tè, ma di solito caffè."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The trains sometimes arrive late, so be patient.",
+            "fr": "Les trains arrivent parfois en retard, sois patient.",
+            "ar": "تصل القطارات متأخرة أحيانًا، فكن صبورًا.",
+            "es": "Los trenes [a veces] llegan con retraso, ten paciencia.",
+            "ca": "Els trens [a vegades] arriben tard, tingues paciència.",
+            "it": "I treni [a volte] arrivano in ritardo, abbi pazienza."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.now",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "now",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'ahora' and Catalan 'ara' come from Latin 'hac hora'. Italian 'adesso' is a different word; 'ora' also means 'now' but also 'hour'. Use 'ahora mismo' or 'ara mateix' for 'right now'.",
+      "forms": {
+        "en": {
+          "lemma": "now"
+        },
+        "fr": {
+          "lemma": "maintenant"
+        },
+        "ar": {
+          "lemma": "الآن",
+          "vocalized": "الْآنَ"
+        },
+        "es": {
+          "lemma": "ahora",
+          "ipa": "aˈora",
+          "alt": [
+            "ahora mismo"
+          ]
+        },
+        "ca": {
+          "lemma": "ara",
+          "ipa": "ˈaɾə",
+          "alt": [
+            "ara mateix"
+          ]
+        },
+        "it": {
+          "lemma": "adesso",
+          "ipa": "adˈɛsso",
+          "alt": [
+            "ora"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ahora ~ ara, same Latin phrase."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "ahora vs adesso: different roots. Italian 'ora' is the hour, so don't say 'ora' for 'now' in a shop."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I can't talk now, I'm at work.",
+            "fr": "Je ne peux pas parler maintenant, je suis au travail.",
+            "ar": "لا أستطيع الكلام الآن، أنا في العمل.",
+            "es": "[Ahora] no puedo hablar, estoy en el trabajo.",
+            "ca": "[Ara] no puc parlar, estic a la feina.",
+            "it": "[Adesso] non posso parlare, sono al lavoro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "And now what do we do with the keys?",
+            "fr": "Et maintenant, qu'est-ce qu'on fait avec les clés ?",
+            "ar": "والآن، ماذا نفعل بالمفاتيح؟",
+            "es": "¿Y [ahora] qué hacemos con las llaves?",
+            "ca": "I [ara] què fem amb les claus?",
+            "it": "E [adesso] che facciamo con le chiavi?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.before",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "before, earlier",
+      "packs": [],
+      "note": "Spanish 'antes' and Catalan 'abans' come from Latin 'ante'. Italian 'prima' is different; 'prima di' takes a noun or verb. 'Antes de' takes a verb (antes de comer).",
+      "forms": {
+        "en": {
+          "lemma": "before"
+        },
+        "fr": {
+          "lemma": "avant"
+        },
+        "ar": {
+          "lemma": "قبل",
+          "vocalized": "قَبْل"
+        },
+        "es": {
+          "lemma": "antes",
+          "ipa": "ˈantes"
+        },
+        "ca": {
+          "lemma": "abans",
+          "ipa": "əˈbans"
+        },
+        "it": {
+          "lemma": "prima",
+          "ipa": "prˈima"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "antes ~ abans, both from Latin ante."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "antes vs prima: Italian uses a different root for 'before'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Wash your hands before you eat, please.",
+            "fr": "Lave-toi les mains avant de manger, s'il te plaît.",
+            "ar": "اغسل يديك قبل الأكل، من فضلك.",
+            "es": "Lávate las manos [antes] de comer, por favor.",
+            "ca": "Renta't les mans [abans] de menjar, si us plau.",
+            "it": "Lavati le mani [prima] di mangiare, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Had you been to this café before?",
+            "fr": "Tu étais déjà venu dans ce café avant ?",
+            "ar": "هل زرت هذا المقهى من قبل؟",
+            "es": "¿Habías estado [antes] en esta cafetería?",
+            "ca": "Havies estat [abans] en aquesta cafeteria?",
+            "it": "Eri già stato [prima] in questa caffetteria?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.after",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "after, later",
+      "packs": [],
+      "note": "Spanish 'después' and Catalan 'després' are cognates. Italian 'dopo' is a different root and also means 'then'. 'Después de' takes a noun or verb, 'després de' the same in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "after"
+        },
+        "fr": {
+          "lemma": "après"
+        },
+        "ar": {
+          "lemma": "بعد",
+          "vocalized": "بَعْد"
+        },
+        "es": {
+          "lemma": "después",
+          "ipa": "despwˈes"
+        },
+        "ca": {
+          "lemma": "després",
+          "ipa": "dəspɾˈes"
+        },
+        "it": {
+          "lemma": "dopo",
+          "ipa": "dˈopo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "después ~ després."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "después vs dopo: different roots. Italian 'dopo' also means 'then'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We can go to the park after lunch.",
+            "fr": "On peut aller au parc après le déjeuner.",
+            "ar": "يمكننا الذهاب إلى الحديقة بعد الغداء.",
+            "es": "Podemos ir al parque [después] de comer.",
+            "ca": "Podem anar al parc [després] de dinar.",
+            "it": "Possiamo andare al parco [dopo] pranzo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "See you later in the library, OK?",
+            "fr": "On se voit après à la bibliothèque, d'accord ?",
+            "ar": "أراك لاحقًا في المكتبة، حسنًا؟",
+            "es": "Nos vemos [después] en la biblioteca, ¿vale?",
+            "ca": "Ens veiem [després] a la biblioteca, d'acord?",
+            "it": "Ci vediamo [dopo] in biblioteca, va bene?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.late",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "late",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "TRAP: Spanish 'tarde' means late AND afternoon ('buenas tardes'). Catalan 'tard' is only 'late'; afternoon is 'la tarda'. Italian 'tardi' is late; afternoon is 'pomeriggio'.",
+      "forms": {
+        "en": {
+          "lemma": "late"
+        },
+        "fr": {
+          "lemma": "tard"
+        },
+        "ar": {
+          "lemma": "متأخر",
+          "vocalized": "مُتَأَخِّر"
+        },
+        "es": {
+          "lemma": "tarde",
+          "ipa": "tˈaɾde",
+          "alt": [
+            "con retraso"
+          ]
+        },
+        "ca": {
+          "lemma": "tard",
+          "ipa": "tˈaɾt",
+          "alt": [
+            "amb retard"
+          ]
+        },
+        "it": {
+          "lemma": "tardi",
+          "ipa": "tˈaɾdi",
+          "alt": [
+            "in ritardo"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "tarde ~ tard, both from Latin tardus."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tarde ~ tardi, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, I'm a bit late, there was a lot of traffic.",
+            "fr": "Désolé, je suis un peu en retard, il y avait beaucoup de circulation.",
+            "ar": "آسف، أنا متأخر قليلًا، كان هناك زحام كبير.",
+            "es": "Perdona, llego un poco [tarde], había mucho tráfico.",
+            "ca": "Perdona, arribo una mica [tard], hi havia molt trànsit.",
+            "it": "Scusa, arrivo un po' [tardi], c'era molto traffico."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's too late to go to the cinema now, isn't it?",
+            "fr": "Il est trop tard pour aller au cinéma, non ?",
+            "ar": "لقد تأخر الوقت للذهاب إلى السينما الآن، أليس كذلك؟",
+            "es": "Es muy [tarde] para ir al cine, ¿no crees?",
+            "ca": "És molt [tard] per anar al cinema, no creus?",
+            "it": "È molto [tardi] per andare al cinema, non credi?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.early",
+      "subtheme": "time_adverbs",
+      "pos": "adv",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "early",
+      "packs": [],
+      "note": "Spanish 'temprano' is early; Catalan 'd'hora' is early. Don't use 'aviat' for early, it means soon. Italian 'presto' means early (and soon), so context helps.",
+      "forms": {
+        "en": {
+          "lemma": "early"
+        },
+        "fr": {
+          "lemma": "tôt"
+        },
+        "ar": {
+          "lemma": "مبكر",
+          "vocalized": "مُبَكِّر"
+        },
+        "es": {
+          "lemma": "temprano",
+          "ipa": "tempɾˈano",
+          "alt": [
+            "pronto"
+          ]
+        },
+        "ca": {
+          "lemma": "d'hora",
+          "ipa": "dˈɔɾə",
+          "alt": [
+            "aviat"
+          ]
+        },
+        "it": {
+          "lemma": "presto",
+          "ipa": "prˈɛsto",
+          "alt": [
+            "di buon'ora"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "temprano vs d'hora: Catalan uses 'd'hora' for early, not 'aviat' (soon)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "temprano vs presto: Italian 'presto' also means soon."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to get up early tomorrow, at seven.",
+            "fr": "Je dois me lever tôt demain, à sept heures.",
+            "ar": "يجب أن أستيقظ مبكرًا غدًا، في السابعة.",
+            "es": "Mañana tengo que levantarme [temprano], a las siete.",
+            "ca": "Demà m'haig d'aixecar [d'hora], a les set.",
+            "it": "Domani devo alzarmi [presto], alle sette."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We arrived very early, the library isn't open yet.",
+            "fr": "Nous sommes arrivés très tôt, la bibliothèque n'est pas encore ouverte.",
+            "ar": "وصلنا مبكرين جدًّا، المكتبة ليست مفتوحة بعد.",
+            "es": "Llegamos muy [temprano], la biblioteca aún no abre.",
+            "ca": "Hi arribem molt [d'hora], la biblioteca encara no obre.",
+            "it": "Siamo arrivati molto [presto], la biblioteca non apre ancora."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.until",
+      "subtheme": "time_adverbs",
+      "pos": "prep",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "until, up to",
+      "packs": [],
+      "note": "Never say 'hasta' in Catalan: it's 'fins' (or 'fins a'). Italian 'fino a' is the same idea. Spanish 'hasta' is the Arabic word 'hattā'.",
+      "forms": {
+        "en": {
+          "lemma": "until"
+        },
+        "fr": {
+          "lemma": "jusqu'à"
+        },
+        "ar": {
+          "lemma": "حتى",
+          "vocalized": "حَتَّى"
+        },
+        "es": {
+          "lemma": "hasta",
+          "ipa": "ˈasta",
+          "alt": [
+            "hasta que"
+          ]
+        },
+        "ca": {
+          "lemma": "fins",
+          "ipa": "fins",
+          "alt": [
+            "fins a"
+          ]
+        },
+        "it": {
+          "lemma": "fino a",
+          "ipa": "fˈino a",
+          "alt": [
+            "fino"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "ḥattā",
+          "form_native": "حتى",
+          "gloss": "until, up to",
+          "note": "Arabic ḥattā, the same word as 'until' in your Arabic. Catalan kept a Latin word ('fins').",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "hasta comes from Arabic ḥattā. You already know this word from your own language."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "hasta vs fins: never use 'hasta' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "hasta vs fino: different roots, Italian kept a Latin word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The library is open until ten in the evening.",
+            "fr": "La bibliothèque est ouverte jusqu'à dix heures du soir.",
+            "ar": "المكتبة مفتوحة حتى العاشرة مساءً.",
+            "es": "La biblioteca abre [hasta] las diez de la noche.",
+            "ca": "La biblioteca obre [fins] a les deu de la nit.",
+            "it": "La biblioteca apre [fino] alle dieci di sera."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I work until five, then I go home.",
+            "fr": "Je travaille jusqu'à cinq heures, puis je rentre.",
+            "ar": "أعمل حتى الخامسة، ثم أعود إلى البيت.",
+            "es": "Trabajo [hasta] las cinco, luego voy a casa.",
+            "ca": "Treballo [fins] a les cinc, després vaig a casa.",
+            "it": "Lavoro [fino] alle cinque, poi vado a casa."
+          }
+        }
+      ]
+    }
+  ]
+}

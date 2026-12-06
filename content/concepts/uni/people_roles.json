@@ -10,36 +10,94 @@
       "freq": 5,
       "emoji": "👩‍🏫",
       "gloss_en": "professor",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "'Profe' or 'prof' is the casual version. Spanish 'catedrático' is a full chair professor, and Italian 'professore' is used for any uni teacher. In Arabic أستاذ also means a teacher or mentor, so use the title.",
       "forms": {
-        "en": {"lemma": "professor"},
-        "fr": {"lemma": "professeur", "gender": "m", "article": "le", "plural": "professeurs", "alt": ["prof"]},
-        "ar": {"lemma": "أستاذ", "vocalized": "أُسْتَاذ", "gender": "m"},
-        "es": {"lemma": "profesor", "gender": "m", "article": "el", "plural": "profesores", "ipa": "pɾofeˈsoɾ", "alt": ["profe"]},
-        "ca": {"lemma": "professor", "gender": "m", "article": "el", "plural": "professors", "ipa": "pɾufəˈsɔɾ"},
-        "it": {"lemma": "professore", "gender": "m", "article": "il", "plural": "professori", "ipa": "profesˈsore", "alt": ["prof"]}
+        "en": {
+          "lemma": "professor"
+        },
+        "fr": {
+          "lemma": "professeur",
+          "gender": "m",
+          "article": "le",
+          "plural": "professeurs",
+          "alt": [
+            "prof"
+          ]
+        },
+        "ar": {
+          "lemma": "أستاذ",
+          "vocalized": "أُسْتَاذ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "profesor",
+          "gender": "m",
+          "article": "el",
+          "plural": "profesores",
+          "ipa": "pɾofeˈsoɾ",
+          "alt": [
+            "profe"
+          ]
+        },
+        "ca": {
+          "lemma": "professor",
+          "gender": "m",
+          "article": "el",
+          "plural": "professors",
+          "ipa": "pɾufəˈsɔɾ"
+        },
+        "it": {
+          "lemma": "professore",
+          "gender": "m",
+          "article": "il",
+          "plural": "professori",
+          "ipa": "profesˈsore",
+          "alt": [
+            "prof"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "profesor ~ professeur, both from Latin professor."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "profesor ~ professore."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "profesor ~ professeur, both from Latin professor."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "profesor ~ professore."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "The statistics professor is very clear.",
-          "fr": "La prof de stats est très claire.",
-          "ar": "أستاذة الإحصاء واضحة جدًا.",
-          "es": "La [profesora] de estadística es muy clara.",
-          "ca": "La [professora] d'estadística és molt clara.",
-          "it": "La [professoressa] di statistica è molto chiara."}},
-        {"register": "neutral", "text": {
-          "en": "The professor sent us the reading list by email.",
-          "fr": "Le professeur nous a envoyé la bibliographie par mail.",
-          "ar": "أرسل لنا الأستاذ قائمة القراءات بالبريد الإلكتروني.",
-          "es": "El [profesor] nos ha enviado la bibliografía por correo.",
-          "ca": "El [professor] ens ha passat la bibliografia per correu.",
-          "it": "Il [professore] ci ha mandato la bibliografia per mail."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "The statistics professor is very clear.",
+            "fr": "La prof de stats est très claire.",
+            "ar": "أستاذة الإحصاء واضحة جدًا.",
+            "es": "La [profesora] de estadística es muy clara.",
+            "ca": "La [professora] d'estadística és molt clara.",
+            "it": "La [professoressa] di statistica è molto chiara."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The professor sent us the reading list by email.",
+            "fr": "Le professeur nous a envoyé la bibliographie par mail.",
+            "ar": "أرسل لنا الأستاذ قائمة القراءات بالبريد الإلكتروني.",
+            "es": "El [profesor] nos ha enviado la bibliografía por correo.",
+            "ca": "El [professor] ens ha passat la bibliografia per correu.",
+            "it": "Il [professore] ci ha mandato la bibliografia per mail."
+          }
+        }
       ]
     },
     {
@@ -53,33 +111,80 @@
       "packs": [],
       "note": "'Docente' is the general word for a teacher or lecturer, and you'll see it on uni websites and in formal letters. French 'enseignant' is the equivalent.",
       "forms": {
-        "en": {"lemma": "lecturer"},
-        "fr": {"lemma": "enseignant", "gender": "m", "article": "l'", "plural": "enseignants"},
-        "ar": {"lemma": "محاضر", "vocalized": "مُحَاضِر", "gender": "m"},
-        "es": {"lemma": "docente", "gender": "mf", "article": "el/la", "plural": "docentes", "ipa": "doˈθente"},
-        "ca": {"lemma": "docent", "gender": "mf", "article": "el/la", "plural": "docents", "ipa": "duˈsen"},
-        "it": {"lemma": "docente", "gender": "mf", "article": "il/la", "plural": "docenti", "ipa": "doˈtʃente"}
+        "en": {
+          "lemma": "lecturer"
+        },
+        "fr": {
+          "lemma": "enseignant",
+          "gender": "m",
+          "article": "l'",
+          "plural": "enseignants"
+        },
+        "ar": {
+          "lemma": "محاضر",
+          "vocalized": "مُحَاضِر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "docente",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "docentes",
+          "ipa": "doˈθente"
+        },
+        "ca": {
+          "lemma": "docent",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "docents",
+          "ipa": "duˈsen"
+        },
+        "it": {
+          "lemma": "docente",
+          "gender": "mf",
+          "article": "il/la",
+          "plural": "docenti",
+          "ipa": "doˈtʃente"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "docente is the same word in Spanish and Italian."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "docente vs enseignant. French doesn't use the cognate."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "docente is the same word in Spanish and Italian."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "docente vs enseignant. French doesn't use the cognate."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "The lecturer for this module is very demanding.",
-          "fr": "Le prof de ce cours est très exigeant.",
-          "ar": "المحاضر في هذه المادة صارم جدًا.",
-          "es": "El [docente] de la asignatura es muy exigente.",
-          "ca": "El [docent] de l'assignatura és molt exigent.",
-          "it": "Il [docente] del corso è molto esigente."}},
-        {"register": "formal", "text": {
-          "en": "You need to email the lecturer in advance.",
-          "fr": "Il faut écrire à l'enseignant à l'avance.",
-          "ar": "يجب مراسلة المحاضر مسبقًا.",
-          "es": "Hay que escribir al [docente] con antelación.",
-          "ca": "Cal escriure al [docent] amb antelació.",
-          "it": "Bisogna scrivere al [docente] in anticipo."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "The lecturer for this module is very demanding.",
+            "fr": "Le prof de ce cours est très exigeant.",
+            "ar": "المحاضر في هذه المادة صارم جدًا.",
+            "es": "El [docente] de la asignatura es muy exigente.",
+            "ca": "El [docent] de l'assignatura és molt exigent.",
+            "it": "Il [docente] del corso è molto esigente."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "You need to email the lecturer in advance.",
+            "fr": "Il faut écrire à l'enseignant à l'avance.",
+            "ar": "يجب مراسلة المحاضر مسبقًا.",
+            "es": "Hay que escribir al [docente] con antelación.",
+            "ca": "Cal escriure al [docent] amb antelació.",
+            "it": "Bisogna scrivere al [docente] in anticipo."
+          }
+        }
       ]
     },
     {
@@ -90,36 +195,91 @@
       "freq": 5,
       "emoji": "🧑‍🎓",
       "gloss_en": "student (university)",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "'Estudiante' is the universal word. At school Spain says 'alumno', and Italy uses 'studente' at uni too (with 'studentessa' for a woman). In French 'étudiant' means a uni student only; school pupils are 'élèves'.",
       "forms": {
-        "en": {"lemma": "student"},
-        "fr": {"lemma": "étudiant", "gender": "m", "article": "l'", "plural": "étudiants", "alt": ["étudiante"]},
-        "ar": {"lemma": "طالب", "vocalized": "طَالِب", "gender": "m"},
-        "es": {"lemma": "estudiante", "gender": "mf", "article": "el/la", "plural": "estudiantes", "ipa": "estuˈðjante"},
-        "ca": {"lemma": "estudiant", "gender": "mf", "article": "l'", "plural": "estudiants", "ipa": "estuˈðjant"},
-        "it": {"lemma": "studente", "gender": "m", "article": "lo", "plural": "studenti", "ipa": "stuˈdɛnte", "alt": ["studentessa"]}
+        "en": {
+          "lemma": "student"
+        },
+        "fr": {
+          "lemma": "étudiant",
+          "gender": "m",
+          "article": "l'",
+          "plural": "étudiants",
+          "alt": [
+            "étudiante"
+          ]
+        },
+        "ar": {
+          "lemma": "طالب",
+          "vocalized": "طَالِب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "estudiante",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "estudiantes",
+          "ipa": "estuˈðjante"
+        },
+        "ca": {
+          "lemma": "estudiant",
+          "gender": "mf",
+          "article": "l'",
+          "plural": "estudiants",
+          "ipa": "estuˈðjant"
+        },
+        "it": {
+          "lemma": "studente",
+          "gender": "m",
+          "article": "lo",
+          "plural": "studenti",
+          "ipa": "stuˈdɛnte",
+          "alt": [
+            "studentessa"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "estudiante ~ étudiant. In French it's only for uni."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "estudiante ~ studente."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "estudiante ~ étudiant. In French it's only for uni."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "estudiante ~ studente."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "We're first-year students, like you.",
-          "fr": "On est étudiants en première année, comme toi.",
-          "ar": "نحن طلاب في السنة الأولى، مثلك.",
-          "es": "Somos [estudiantes] de primero, como tú.",
-          "ca": "Som [estudiants] de primer, com tu.",
-          "it": "Siamo [studenti] del primo anno, come te."}},
-        {"register": "neutral", "text": {
-          "en": "As a student you get a discount on transport.",
-          "fr": "En tant qu'étudiant, tu as une réduction dans les transports.",
-          "ar": "بصفتك طالبًا تحصل على تخفيض في المواصلات.",
-          "es": "Como [estudiante] tienes descuento en el transporte.",
-          "ca": "Com a [estudiant] tens descompte al transport.",
-          "it": "Come [studente] hai diritto a sconti sui trasporti."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "We're first-year students, like you.",
+            "fr": "On est étudiants en première année, comme toi.",
+            "ar": "نحن طلاب في السنة الأولى، مثلك.",
+            "es": "Somos [estudiantes] de primero, como tú.",
+            "ca": "Som [estudiants] de primer, com tu.",
+            "it": "Siamo [studenti] del primo anno, come te."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "As a student you get a discount on transport.",
+            "fr": "En tant qu'étudiant, tu as une réduction dans les transports.",
+            "ar": "بصفتك طالبًا تحصل على تخفيض في المواصلات.",
+            "es": "Como [estudiante] tienes descuento en el transporte.",
+            "ca": "Com a [estudiant] tens descompte al transport.",
+            "it": "Come [studente] hai diritto a sconti sui trasporti."
+          }
+        }
       ]
     },
     {
@@ -133,33 +293,80 @@
       "packs": [],
       "note": "In Catalan 'company' means a classmate or mate, not a business company (that's 'companyia'). Spanish 'compañero' can also mean partner, so say 'de clase' to be clear.",
       "forms": {
-        "en": {"lemma": "classmate"},
-        "fr": {"lemma": "camarade de classe", "gender": "mf", "article": "le/la", "plural": "camarades de classe"},
-        "ar": {"lemma": "زميل الدراسة", "vocalized": "زَمِيل اَلدِّرَاسَة", "gender": "m"},
-        "es": {"lemma": "compañero de clase", "gender": "mf", "article": "el/la", "plural": "compañeros de clase", "ipa": "kompaˈɲeɾo ðe ˈklase"},
-        "ca": {"lemma": "company de classe", "gender": "mf", "article": "el/la", "plural": "companys de classe", "ipa": "kumˈpaɲi də ˈklasə"},
-        "it": {"lemma": "compagno di corso", "gender": "mf", "article": "il/la", "plural": "compagni di corso", "ipa": "komˈpaɲo di ˈkorso"}
+        "en": {
+          "lemma": "classmate"
+        },
+        "fr": {
+          "lemma": "camarade de classe",
+          "gender": "mf",
+          "article": "le/la",
+          "plural": "camarades de classe"
+        },
+        "ar": {
+          "lemma": "زميل الدراسة",
+          "vocalized": "زَمِيل اَلدِّرَاسَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "compañero de clase",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "compañeros de clase",
+          "ipa": "kompaˈɲeɾo ðe ˈklase"
+        },
+        "ca": {
+          "lemma": "company de classe",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "companys de classe",
+          "ipa": "kumˈpaɲi də ˈklasə"
+        },
+        "it": {
+          "lemma": "compagno di corso",
+          "gender": "mf",
+          "article": "il/la",
+          "plural": "compagni di corso",
+          "ipa": "komˈpaɲo di ˈkorso"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "ca", "b": "en", "type": "false_friend", "note": "ca 'company' = classmate or mate. en 'company' = a business. Say 'company de classe' only for the person."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "compañero ~ compagno, both from Latin companio (someone you share bread with)."}
+        {
+          "a": "ca",
+          "b": "en",
+          "type": "false_friend",
+          "note": "ca 'company' = classmate or mate. en 'company' = a business. Say 'company de classe' only for the person."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "compañero ~ compagno, both from Latin companio (someone you share bread with)."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "My classmate lends me her notes.",
-          "fr": "Ma camarade de classe me prête ses notes.",
-          "ar": "زميلتي في الدراسة تعيرني ملاحظاتها.",
-          "es": "Mi [compañera de clase] me presta sus apuntes.",
-          "ca": "La meva [companya de classe] em deixa els apunts.",
-          "it": "La mia [compagna di corso] mi presta gli appunti."}},
-        {"register": "neutral", "text": {
-          "en": "Find a classmate to do the group project with.",
-          "fr": "Cherche un camarade de classe pour le travail de groupe.",
-          "ar": "ابحث عن زميل دراسة للعمل على المشروع الجماعي.",
-          "es": "Busca un [compañero de clase] para hacer el trabajo en grupo.",
-          "ca": "Busca un [company de classe] per fer el treball en grup.",
-          "it": "Cerca un [compagno di corso] per il lavoro di gruppo."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "My classmate lends me her notes.",
+            "fr": "Ma camarade de classe me prête ses notes.",
+            "ar": "زميلتي في الدراسة تعيرني ملاحظاتها.",
+            "es": "Mi [compañera de clase] me presta sus apuntes.",
+            "ca": "La meva [companya de classe] em deixa els apunts.",
+            "it": "La mia [compagna di corso] mi presta gli appunti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Find a classmate to do the group project with.",
+            "fr": "Cherche un camarade de classe pour le travail de groupe.",
+            "ar": "ابحث عن زميل دراسة للعمل على المشروع الجماعي.",
+            "es": "Busca un [compañero de clase] para hacer el trabajo en grupo.",
+            "ca": "Busca un [company de classe] per fer el treball en grup.",
+            "it": "Cerca un [compagno di corso] per il lavoro di gruppo."
+          }
+        }
       ]
     },
     {
@@ -170,36 +377,91 @@
       "freq": 5,
       "emoji": "🕑",
       "gloss_en": "office hours (one-to-one time with a professor)",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "The 'tutoría' is when the professor sees students one to one. Book by email and come with a clear question. Trap: en 'tutorial' is a practical class and 'tutor' is a mentor. Spanish 'tutoría' can also mean a personal academic mentoring meeting. In Italy it's the 'ricevimento', and French 'réception' is a different word.",
       "forms": {
-        "en": {"lemma": "office hours"},
-        "fr": {"lemma": "permanence", "gender": "f", "article": "la", "plural": "permanences"},
-        "ar": {"lemma": "ساعات الاستقبال", "vocalized": "سَاعَات اَلِاسْتِقْبَال", "gender": "f"},
-        "es": {"lemma": "tutoría", "gender": "f", "article": "la", "plural": "tutorías", "ipa": "tutoˈɾia", "alt": ["horario de tutorías"]},
-        "ca": {"lemma": "tutoria", "gender": "f", "article": "la", "plural": "tutories", "ipa": "tutuˈɾiə"},
-        "it": {"lemma": "ricevimento", "gender": "m", "article": "il", "plural": "ricevimenti", "ipa": "ritʃeviˈmento", "alt": ["orario di ricevimento"]}
+        "en": {
+          "lemma": "office hours"
+        },
+        "fr": {
+          "lemma": "permanence",
+          "gender": "f",
+          "article": "la",
+          "plural": "permanences"
+        },
+        "ar": {
+          "lemma": "ساعات الاستقبال",
+          "vocalized": "سَاعَات اَلِاسْتِقْبَال",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tutoría",
+          "gender": "f",
+          "article": "la",
+          "plural": "tutorías",
+          "ipa": "tutoˈɾia",
+          "alt": [
+            "horario de tutorías"
+          ]
+        },
+        "ca": {
+          "lemma": "tutoria",
+          "gender": "f",
+          "article": "la",
+          "plural": "tutories",
+          "ipa": "tutuˈɾiə"
+        },
+        "it": {
+          "lemma": "ricevimento",
+          "gender": "m",
+          "article": "il",
+          "plural": "ricevimenti",
+          "ipa": "ritʃeviˈmento",
+          "alt": [
+            "orario di ricevimento"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "en", "type": "false_friend", "note": "es 'tutoría' = office hours. en 'tutorial' = a practical class. Ask for the 'tutoría' with the professor."},
-        {"a": "it", "b": "fr", "type": "false_friend", "note": "it 'ricevimento' = office hours. fr 'réception' = reception desk or a party."}
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "es 'tutoría' = office hours. en 'tutorial' = a practical class. Ask for the 'tutoría' with the professor."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "it 'ricevimento' = office hours. fr 'réception' = reception desk or a party."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "When are the professor's office hours?",
-          "fr": "C'est quand, la permanence du prof ?",
-          "ar": "متى ساعات استقبال الأستاذ؟",
-          "es": "¿Cuándo es la [tutoría] del profesor?",
-          "ca": "Quan és la [tutoria] del professor?",
-          "it": "Quando è il [ricevimento] del professore?"}},
-        {"register": "neutral", "text": {
-          "en": "I'd suggest going to office hours with specific questions.",
-          "fr": "Je te conseille d'aller à la permanence avec des questions précises.",
-          "ar": "أنصحك بزيارة ساعات الاستقبال بأسئلة محددة.",
-          "es": "Te recomiendo ir a la [tutoría] con preguntas concretas.",
-          "ca": "Et recomano anar a la [tutoria] amb preguntes concretes.",
-          "it": "Ti consiglio di andare al [ricevimento] con domande precise."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "When are the professor's office hours?",
+            "fr": "C'est quand, la permanence du prof ?",
+            "ar": "متى ساعات استقبال الأستاذ؟",
+            "es": "¿Cuándo es la [tutoría] del profesor?",
+            "ca": "Quan és la [tutoria] del professor?",
+            "it": "Quando è il [ricevimento] del professore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd suggest going to office hours with specific questions.",
+            "fr": "Je te conseille d'aller à la permanence avec des questions précises.",
+            "ar": "أنصحك بزيارة ساعات الاستقبال بأسئلة محددة.",
+            "es": "Te recomiendo ir a la [tutoría] con preguntas concretas.",
+            "ca": "Et recomano anar a la [tutoria] amb preguntes concretes.",
+            "it": "Ti consiglio di andare al [ricevimento] con domande precise."
+          }
+        }
       ]
     },
     {
@@ -213,26 +475,72 @@
       "packs": [],
       "note": "Spanish 'decano' heads a faculty, and 'rector' heads the whole university. Italian 'preside' heads a faculty and 'rettore' the university. Don't translate 'preside' as 'president'.",
       "forms": {
-        "en": {"lemma": "dean"},
-        "fr": {"lemma": "doyen", "gender": "m", "article": "le", "plural": "doyens"},
-        "ar": {"lemma": "عميد", "vocalized": "عَمِيد", "gender": "m"},
-        "es": {"lemma": "decano", "gender": "m", "article": "el", "plural": "decanos", "ipa": "deˈkano", "alt": ["decana"]},
-        "ca": {"lemma": "degà", "gender": "m", "article": "el", "plural": "degans", "ipa": "dəˈɡa"},
-        "it": {"lemma": "preside", "gender": "m", "article": "il", "plural": "presidi", "ipa": "preˈzide"}
+        "en": {
+          "lemma": "dean"
+        },
+        "fr": {
+          "lemma": "doyen",
+          "gender": "m",
+          "article": "le",
+          "plural": "doyens"
+        },
+        "ar": {
+          "lemma": "عميد",
+          "vocalized": "عَمِيد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "decano",
+          "gender": "m",
+          "article": "el",
+          "plural": "decanos",
+          "ipa": "deˈkano",
+          "alt": [
+            "decana"
+          ]
+        },
+        "ca": {
+          "lemma": "degà",
+          "gender": "m",
+          "article": "el",
+          "plural": "degans",
+          "ipa": "dəˈɡa"
+        },
+        "it": {
+          "lemma": "preside",
+          "gender": "m",
+          "article": "il",
+          "plural": "presidi",
+          "ipa": "preˈzide"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "it", "b": "en", "type": "false_friend", "note": "it 'preside' = dean of a faculty. en 'president' = head of a state or company. Don't mix them up."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "decano ~ doyen, both from Latin decanus (head of ten)."}
+        {
+          "a": "it",
+          "b": "en",
+          "type": "false_friend",
+          "note": "it 'preside' = dean of a faculty. en 'president' = head of a state or company. Don't mix them up."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "decano ~ doyen, both from Latin decanus (head of ten)."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The dean sees us on Tuesday.",
-          "fr": "Le doyen nous reçoit mardi.",
-          "ar": "يستقبلنا العميد يوم الثلاثاء.",
-          "es": "El [decano] nos recibe el martes.",
-          "ca": "El [degà] ens rep el dimarts.",
-          "it": "Il [preside] ci riceve martedì."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The dean sees us on Tuesday.",
+            "fr": "Le doyen nous reçoit mardi.",
+            "ar": "يستقبلنا العميد يوم الثلاثاء.",
+            "es": "El [decano] nos recibe el martes.",
+            "ca": "El [degà] ens rep el dimarts.",
+            "it": "Il [preside] ci riceve martedì."
+          }
+        }
       ]
     },
     {
@@ -246,26 +554,78 @@
       "packs": [],
       "note": "Librarians can help you find articles and reserve books. Ask them about the online databases ('bases de datos' in Spain, 'banche dati' in Italy) for academic articles.",
       "forms": {
-        "en": {"lemma": "librarian"},
-        "fr": {"lemma": "bibliothécaire", "gender": "m", "article": "le", "plural": "bibliothécaires"},
-        "ar": {"lemma": "أمين المكتبة", "vocalized": "أَمِين اَلْمَكْتَبَة", "gender": "m"},
-        "es": {"lemma": "bibliotecario", "gender": "m", "article": "el", "plural": "bibliotecarios", "ipa": "biβlioteˈkaɾjo", "alt": ["bibliotecaria"]},
-        "ca": {"lemma": "bibliotecari", "gender": "m", "article": "el", "plural": "bibliotecaris", "ipa": "bibliotəˈkaɾi", "alt": ["bibliotecària"]},
-        "it": {"lemma": "bibliotecario", "gender": "m", "article": "il", "plural": "bibliotecari", "ipa": "bibliotekaˈrjo", "alt": ["bibliotecaria"]}
+        "en": {
+          "lemma": "librarian"
+        },
+        "fr": {
+          "lemma": "bibliothécaire",
+          "gender": "m",
+          "article": "le",
+          "plural": "bibliothécaires"
+        },
+        "ar": {
+          "lemma": "أمين المكتبة",
+          "vocalized": "أَمِين اَلْمَكْتَبَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "bibliotecario",
+          "gender": "m",
+          "article": "el",
+          "plural": "bibliotecarios",
+          "ipa": "biβlioteˈkaɾjo",
+          "alt": [
+            "bibliotecaria"
+          ]
+        },
+        "ca": {
+          "lemma": "bibliotecari",
+          "gender": "m",
+          "article": "el",
+          "plural": "bibliotecaris",
+          "ipa": "bibliotəˈkaɾi",
+          "alt": [
+            "bibliotecària"
+          ]
+        },
+        "it": {
+          "lemma": "bibliotecario",
+          "gender": "m",
+          "article": "il",
+          "plural": "bibliotecari",
+          "ipa": "bibliotekaˈrjo",
+          "alt": [
+            "bibliotecaria"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "bibliotecario ~ bibliotecario, the same word."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "bibliotecario ~ bibliothécaire."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "bibliotecario ~ bibliotecario, the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "bibliotecario ~ bibliothécaire."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The librarian showed me how to search for articles.",
-          "fr": "Le bibliothécaire m'a appris à chercher des articles.",
-          "ar": "علّمني أمين المكتبة كيف أبحث عن المقالات.",
-          "es": "El [bibliotecario] me ha enseñado a buscar artículos.",
-          "ca": "El [bibliotecari] m'ha ensenyat a buscar articles.",
-          "it": "Il [bibliotecario] mi ha insegnato a cercare articoli."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The librarian showed me how to search for articles.",
+            "fr": "Le bibliothécaire m'a appris à chercher des articles.",
+            "ar": "علّمني أمين المكتبة كيف أبحث عن المقالات.",
+            "es": "El [bibliotecario] me ha enseñado a buscar artículos.",
+            "ca": "El [bibliotecari] m'ha ensenyat a buscar articles.",
+            "it": "Il [bibliotecario] mi ha insegnato a cercare articoli."
+          }
+        }
       ]
     },
     {
@@ -279,33 +639,92 @@
       "packs": [],
       "note": "A 'doctorando' is working on a doctorate. Often they also teach practicals. Italian 'dottorato' is the PhD programme itself.",
       "forms": {
-        "en": {"lemma": "PhD student"},
-        "fr": {"lemma": "doctorant", "gender": "m", "article": "le", "plural": "doctorants", "alt": ["doctorante"]},
-        "ar": {"lemma": "طالب دكتوراه", "vocalized": "طَالِب دُكْتُورَاه", "gender": "m"},
-        "es": {"lemma": "doctorando", "gender": "mf", "article": "el/la", "plural": "doctorandos", "ipa": "doktoˈɾando", "alt": ["doctoranda"]},
-        "ca": {"lemma": "doctorand", "gender": "mf", "article": "el/la", "plural": "doctorands", "ipa": "duktuˈɾan", "alt": ["doctoranda"]},
-        "it": {"lemma": "dottorando", "gender": "m", "article": "il", "plural": "dottorandi", "ipa": "dottoˈrando", "alt": ["dottoranda"]}
+        "en": {
+          "lemma": "PhD student"
+        },
+        "fr": {
+          "lemma": "doctorant",
+          "gender": "m",
+          "article": "le",
+          "plural": "doctorants",
+          "alt": [
+            "doctorante"
+          ]
+        },
+        "ar": {
+          "lemma": "طالب دكتوراه",
+          "vocalized": "طَالِب دُكْتُورَاه",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "doctorando",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "doctorandos",
+          "ipa": "doktoˈɾando",
+          "alt": [
+            "doctoranda"
+          ]
+        },
+        "ca": {
+          "lemma": "doctorand",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "doctorands",
+          "ipa": "duktuˈɾan",
+          "alt": [
+            "doctoranda"
+          ]
+        },
+        "it": {
+          "lemma": "dottorando",
+          "gender": "m",
+          "article": "il",
+          "plural": "dottorandi",
+          "ipa": "dottoˈrando",
+          "alt": [
+            "dottoranda"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "doctorando ~ doctorant."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "doctorando ~ dottorando."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "doctorando ~ doctorant."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "doctorando ~ dottorando."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "My sister is a PhD student in biology.",
-          "fr": "Ma sœur est doctorante en biologie.",
-          "ar": "أختي طالبة دكتوراه في علم الأحياء.",
-          "es": "Mi hermana es [doctoranda] en biología.",
-          "ca": "La meva germana és [doctoranda] en biologia.",
-          "it": "Mia sorella è [dottoranda] in biologia."}},
-        {"register": "neutral", "text": {
-          "en": "The PhD student teaches the first-year practicals.",
-          "fr": "Le doctorant encadre les TD de première année.",
-          "ar": "يشرف طالب الدكتوراه على الحصص التطبيقية لطلاب السنة الأولى.",
-          "es": "El [doctorando] da las prácticas a los de primero.",
-          "ca": "El [doctorand] fa les pràctiques als de primer.",
-          "it": "Il [dottorando] tiene le esercitazioni del primo anno."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "My sister is a PhD student in biology.",
+            "fr": "Ma sœur est doctorante en biologie.",
+            "ar": "أختي طالبة دكتوراه في علم الأحياء.",
+            "es": "Mi hermana es [doctoranda] en biología.",
+            "ca": "La meva germana és [doctoranda] en biologia.",
+            "it": "Mia sorella è [dottoranda] in biologia."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The PhD student teaches the first-year practicals.",
+            "fr": "Le doctorant encadre les TD de première année.",
+            "ar": "يشرف طالب الدكتوراه على الحصص التطبيقية لطلاب السنة الأولى.",
+            "es": "El [doctorando] da las prácticas a los de primero.",
+            "ca": "El [doctorand] fa les pràctiques als de primer.",
+            "it": "Il [dottorando] tiene le esercitazioni del primo anno."
+          }
+        }
       ]
     },
     {
@@ -319,32 +738,64 @@
       "packs": [],
       "note": "The undergraduate degree (grado, grau, laurea triennale, licence) is the first degree, usually three or four years. Italian 'triennale' literally means three-year. The French 'licence' is a three-year degree.",
       "forms": {
-        "en": {"lemma": "undergraduate"},
-        "fr": {"lemma": "étudiant en licence"},
-        "ar": {"lemma": "طالب إجازة", "vocalized": "طَالِب إِجَازَة"},
-        "es": {"lemma": "estudiante de grado", "ipa": "estuˈðjante ðe ˈɣɾaðo", "alt": ["alumno de grado"]},
-        "ca": {"lemma": "estudiant de grau", "ipa": "estuˈðjant də ˈɡɾau"},
-        "it": {"lemma": "studente triennale", "ipa": "stuˈdɛnte trienˈnale"}
+        "en": {
+          "lemma": "undergraduate"
+        },
+        "fr": {
+          "lemma": "étudiant en licence"
+        },
+        "ar": {
+          "lemma": "طالب إجازة",
+          "vocalized": "طَالِب إِجَازَة"
+        },
+        "es": {
+          "lemma": "estudiante de grado",
+          "ipa": "estuˈðjante ðe ˈɣɾaðo",
+          "alt": [
+            "alumno de grado"
+          ]
+        },
+        "ca": {
+          "lemma": "estudiant de grau",
+          "ipa": "estuˈðjant də ˈɡɾau"
+        },
+        "it": {
+          "lemma": "studente triennale",
+          "ipa": "stuˈdɛnte trienˈnale"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "it", "b": "fr", "type": "partial_cognate", "note": "triennale ~ licence. Both mean the first three-year degree, but the names differ."}
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "triennale ~ licence. Both mean the first three-year degree, but the names differ."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I'm an undergraduate in my third year.",
-          "fr": "Je suis en troisième année de licence.",
-          "ar": "أنا طالب إجازة في السنة الثالثة.",
-          "es": "Soy [estudiante de grado] de tercero.",
-          "ca": "Sóc [estudiant de grau] de tercer.",
-          "it": "Sono [studente triennale] del terzo anno."}},
-        {"register": "neutral", "text": {
-          "en": "An undergraduate can apply for a mobility grant.",
-          "fr": "Un étudiant en licence peut demander une bourse de mobilité.",
-          "ar": "يمكن لطالب الإجازة أن يتقدم بطلب منحة تنقل.",
-          "es": "Un [estudiante de grado] puede pedir una beca de movilidad.",
-          "ca": "Un [estudiant de grau] pot demanar una beca de mobilitat.",
-          "it": "Uno [studente triennale] può chiedere una borsa di mobilità."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm an undergraduate in my third year.",
+            "fr": "Je suis en troisième année de licence.",
+            "ar": "أنا طالب إجازة في السنة الثالثة.",
+            "es": "Soy [estudiante de grado] de tercero.",
+            "ca": "Sóc [estudiant de grau] de tercer.",
+            "it": "Sono [studente triennale] del terzo anno."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "An undergraduate can apply for a mobility grant.",
+            "fr": "Un étudiant en licence peut demander une bourse de mobilité.",
+            "ar": "يمكن لطالب الإجازة أن يتقدم بطلب منحة تنقل.",
+            "es": "Un [estudiante de grado] puede pedir una beca de movilidad.",
+            "ca": "Un [estudiant de grau] pot demanar una beca de mobilitat.",
+            "it": "Uno [studente triennale] può chiedere una borsa di mobilità."
+          }
+        }
       ]
     },
     {
@@ -358,33 +809,86 @@
       "packs": [],
       "note": "A master's is postgraduate, usually one or two years. In Italy 'master' on its own is often a short non-degree course, and the official master's is the 'laurea magistrale'. Spain's 'máster oficial' is the official version.",
       "forms": {
-        "en": {"lemma": "master's degree"},
-        "fr": {"lemma": "master", "gender": "m", "article": "le", "plural": "masters"},
-        "ar": {"lemma": "ماجستير", "vocalized": "مَاجِسْتِير", "gender": "m"},
-        "es": {"lemma": "máster", "gender": "m", "article": "el", "plural": "másteres", "ipa": "ˈmaster", "alt": ["máster oficial"]},
-        "ca": {"lemma": "màster", "gender": "m", "article": "el", "plural": "màsters", "ipa": "ˈmastə"},
-        "it": {"lemma": "laurea magistrale", "gender": "f", "article": "la", "plural": "lauree magistrali", "ipa": "lauˈrea madʒisˈtrale", "alt": ["master"]}
+        "en": {
+          "lemma": "master's degree"
+        },
+        "fr": {
+          "lemma": "master",
+          "gender": "m",
+          "article": "le",
+          "plural": "masters"
+        },
+        "ar": {
+          "lemma": "ماجستير",
+          "vocalized": "مَاجِسْتِير",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "máster",
+          "gender": "m",
+          "article": "el",
+          "plural": "másteres",
+          "ipa": "ˈmaster",
+          "alt": [
+            "máster oficial"
+          ]
+        },
+        "ca": {
+          "lemma": "màster",
+          "gender": "m",
+          "article": "el",
+          "plural": "màsters",
+          "ipa": "ˈmastə"
+        },
+        "it": {
+          "lemma": "laurea magistrale",
+          "gender": "f",
+          "article": "la",
+          "plural": "lauree magistrali",
+          "ipa": "lauˈrea madʒisˈtrale",
+          "alt": [
+            "master"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "en", "type": "cognate", "note": "máster ~ master, the same word."},
-        {"a": "it", "b": "en", "type": "false_friend", "note": "it 'master' is often a short non-degree course. The official master's is 'laurea magistrale'."}
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate",
+          "note": "máster ~ master, the same word."
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "false_friend",
+          "note": "it 'master' is often a short non-degree course. The official master's is 'laurea magistrale'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I'm doing a master's in translation.",
-          "fr": "Je fais un master en traduction.",
-          "ar": "أدرس الماجستير في الترجمة.",
-          "es": "Estoy haciendo un [máster] en traducción.",
-          "ca": "Estic fent un [màster] en traducció.",
-          "it": "Sto facendo la [laurea magistrale] in traduzione."}},
-        {"register": "neutral", "text": {
-          "en": "A master's usually takes one or two years.",
-          "fr": "Le master dure un ou deux ans.",
-          "ar": "يستغرق الماجستير عادةً سنة أو سنتين.",
-          "es": "El [máster] suele durar uno o dos años.",
-          "ca": "El [màster] sol durar un o dos anys.",
-          "it": "La [laurea magistrale] dura due anni."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm doing a master's in translation.",
+            "fr": "Je fais un master en traduction.",
+            "ar": "أدرس الماجستير في الترجمة.",
+            "es": "Estoy haciendo un [máster] en traducción.",
+            "ca": "Estic fent un [màster] en traducció.",
+            "it": "Sto facendo la [laurea magistrale] in traduzione."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A master's usually takes one or two years.",
+            "fr": "Le master dure un ou deux ans.",
+            "ar": "يستغرق الماجستير عادةً سنة أو سنتين.",
+            "es": "El [máster] suele durar uno o dos años.",
+            "ca": "El [màster] sol durar un o dos anys.",
+            "it": "La [laurea magistrale] dura due anni."
+          }
+        }
       ]
     },
     {
@@ -398,26 +902,78 @@
       "packs": [],
       "note": "Careful: 'secretaría' (with accent) is the office; 'secretario/a' is the person. Italian 'segreteria' is the office and 'segretario/a' is the person.",
       "forms": {
-        "en": {"lemma": "secretary"},
-        "fr": {"lemma": "secrétaire", "gender": "mf", "article": "le/la", "plural": "secrétaires"},
-        "ar": {"lemma": "سكرتير", "vocalized": "سِكْرِتِير", "gender": "m"},
-        "es": {"lemma": "secretario", "gender": "mf", "article": "el/la", "plural": "secretarios", "ipa": "sekɾeˈtaɾjo", "alt": ["secretaria"]},
-        "ca": {"lemma": "secretari", "gender": "mf", "article": "el/la", "plural": "secretaris", "ipa": "səkɾəˈtaɾi", "alt": ["secretària"]},
-        "it": {"lemma": "segretario", "gender": "mf", "article": "il/la", "plural": "segretari", "ipa": "segreˈtarjo", "alt": ["segretaria"]}
+        "en": {
+          "lemma": "secretary"
+        },
+        "fr": {
+          "lemma": "secrétaire",
+          "gender": "mf",
+          "article": "le/la",
+          "plural": "secrétaires"
+        },
+        "ar": {
+          "lemma": "سكرتير",
+          "vocalized": "سِكْرِتِير",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "secretario",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "secretarios",
+          "ipa": "sekɾeˈtaɾjo",
+          "alt": [
+            "secretaria"
+          ]
+        },
+        "ca": {
+          "lemma": "secretari",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "secretaris",
+          "ipa": "səkɾəˈtaɾi",
+          "alt": [
+            "secretària"
+          ]
+        },
+        "it": {
+          "lemma": "segretario",
+          "gender": "mf",
+          "article": "il/la",
+          "plural": "segretari",
+          "ipa": "segreˈtarjo",
+          "alt": [
+            "segretaria"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "secretario ~ segretario."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "secretario ~ secrétaire."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "secretario ~ segretario."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "secretario ~ secrétaire."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Ask the secretary whether the grades are out yet.",
-          "fr": "Demande à la secrétaire si les notes sont sorties.",
-          "ar": "اسأل السكرتيرة إن كانت النتائج قد صدرت.",
-          "es": "Pregunta a la [secretaria] si ya han publicado las notas.",
-          "ca": "Pregunta a la [secretària] si ja han publicat les notes.",
-          "it": "Chiedi alla [segretaria] se hanno già pubblicato i voti."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Ask the secretary whether the grades are out yet.",
+            "fr": "Demande à la secrétaire si les notes sont sorties.",
+            "ar": "اسأل السكرتيرة إن كانت النتائج قد صدرت.",
+            "es": "Pregunta a la [secretaria] si ya han publicado las notas.",
+            "ca": "Pregunta a la [secretària] si ja han publicat les notes.",
+            "it": "Chiedi alla [segretaria] se hanno già pubblicato i voti."
+          }
+        }
       ]
     }
   ]

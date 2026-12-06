@@ -10,35 +10,83 @@
       "freq": 5,
       "emoji": "🍽️",
       "gloss_en": "restaurant",
-      "packs": ["bar_cafe", "first_72h"],
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
       "note": "In Italy 'trattoria' and 'osteria' are family-run and cheaper; 'ristorante' sounds more formal. Spanish 'restaurante' covers almost everything with tables.",
       "forms": {
-        "en": {"lemma": "restaurant"},
-        "fr": {"lemma": "restaurant", "gender": "m", "article": "le"},
-        "ar": {"lemma": "مطعم", "vocalized": "مَطْعَم", "gender": "m"},
-        "es": {"lemma": "restaurante", "gender": "m", "article": "el", "plural": "restaurantes", "ipa": "restauˈɾante"},
-        "ca": {"lemma": "restaurant", "gender": "m", "article": "el", "plural": "restaurants", "ipa": "rəstəwˈɾan"},
-        "it": {"lemma": "ristorante", "gender": "m", "article": "il", "plural": "ristoranti", "ipa": "ristoˈrante"}
+        "en": {
+          "lemma": "restaurant"
+        },
+        "fr": {
+          "lemma": "restaurant",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مطعم",
+          "vocalized": "مَطْعَم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "restaurante",
+          "gender": "m",
+          "article": "el",
+          "plural": "restaurantes",
+          "ipa": "restauˈɾante"
+        },
+        "ca": {
+          "lemma": "restaurant",
+          "gender": "m",
+          "article": "el",
+          "plural": "restaurants",
+          "ipa": "rəstəwˈɾan"
+        },
+        "it": {
+          "lemma": "ristorante",
+          "gender": "m",
+          "article": "il",
+          "plural": "ristoranti",
+          "ipa": "ristoˈrante"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate"},
-        {"a": "it", "b": "en", "type": "partial_cognate", "note": "Italian 'ristorante' is the restaurant; 'trattoria' is the local, cheaper version."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "partial_cognate",
+          "note": "Italian 'ristorante' is the restaurant; 'trattoria' is the local, cheaper version."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Is there a good restaurant near the station?",
-          "fr": "Y a-t-il un bon restaurant près de la gare ?",
-          "ar": "هل يوجد مطعم جيد قرب المحطة؟",
-          "es": "¿Hay algún buen [restaurante] cerca de la estación?",
-          "ca": "Hi ha algun bon [restaurant] a prop de l'estació?",
-          "it": "C'è un buon [ristorante] vicino alla stazione?"}},
-        {"register": "informal", "text": {
-          "en": "Let's try that new restaurant on Friday.",
-          "fr": "Essayons ce nouveau restaurant vendredi.",
-          "ar": "لنجرب ذلك المطعم الجديد يوم الجمعة.",
-          "es": "Probemos ese [restaurante] nuevo el viernes.",
-          "ca": "Provem aquest [restaurant] nou divendres.",
-          "it": "Proviamo quel nuovo [ristorante] venerdì."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a good restaurant near the station?",
+            "fr": "Y a-t-il un bon restaurant près de la gare ?",
+            "ar": "هل يوجد مطعم جيد قرب المحطة؟",
+            "es": "¿Hay algún buen [restaurante] cerca de la estación?",
+            "ca": "Hi ha algun bon [restaurant] a prop de l'estació?",
+            "it": "C'è un buon [ristorante] vicino alla stazione?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's try that new restaurant on Friday.",
+            "fr": "Essayons ce nouveau restaurant vendredi.",
+            "ar": "لنجرب ذلك المطعم الجديد يوم الجمعة.",
+            "es": "Probemos ese [restaurante] nuevo el viernes.",
+            "ca": "Provem aquest [restaurant] nou divendres.",
+            "it": "Proviamo quel nuovo [ristorante] venerdì."
+          }
+        }
       ]
     },
     {
@@ -49,35 +97,84 @@
       "freq": 5,
       "emoji": "📜",
       "gloss_en": "menu (the list of dishes)",
-      "packs": ["bar_cafe", "first_72h"],
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
       "note": "In Spain 'la carta' is the à la carte menu. 'El menú' is a fixed-price set meal. In Italy the word is 'il menù' and 'la carta' means the list of dishes too.",
       "forms": {
-        "en": {"lemma": "menu"},
-        "fr": {"lemma": "carte", "gender": "f", "article": "la"},
-        "ar": {"lemma": "قائمة الطعام", "vocalized": "قَائِمَة الطَّعَام", "gender": "f"},
-        "es": {"lemma": "carta", "gender": "f", "article": "la", "plural": "cartas", "ipa": "ˈkaɾta"},
-        "ca": {"lemma": "carta", "gender": "f", "article": "la", "plural": "cartes", "ipa": "ˈkaɾtə"},
-        "it": {"lemma": "menù", "gender": "m", "article": "il", "plural": "menù", "ipa": "meˈnu"}
+        "en": {
+          "lemma": "menu"
+        },
+        "fr": {
+          "lemma": "carte",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "قائمة الطعام",
+          "vocalized": "قَائِمَة الطَّعَام",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "carta",
+          "gender": "f",
+          "article": "la",
+          "plural": "cartas",
+          "ipa": "ˈkaɾta"
+        },
+        "ca": {
+          "lemma": "carta",
+          "gender": "f",
+          "article": "la",
+          "plural": "cartes",
+          "ipa": "ˈkaɾtə"
+        },
+        "it": {
+          "lemma": "menù",
+          "gender": "m",
+          "article": "il",
+          "plural": "menù",
+          "ipa": "meˈnu"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "'carta' and 'carte' both mean the menu in restaurant use."},
-        {"a": "es", "b": "it", "type": "false_friend", "note": "Italian 'carta' means paper or card, not the menu. In Italy say 'il menù' or 'la lista'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "'carta' and 'carte' both mean the menu in restaurant use."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Italian 'carta' means paper or card, not the menu. In Italy say 'il menù' or 'la lista'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Could we see the menu, please?",
-          "fr": "Pourrions-nous voir la carte, s'il vous plaît ?",
-          "ar": "هل يمكننا رؤية قائمة الطعام من فضلك؟",
-          "es": "¿Nos trae la [carta], por favor?",
-          "ca": "Ens porta la [carta], si us plau?",
-          "it": "Ci porta il [menù], per favore?"}},
-        {"register": "informal", "text": {
-          "en": "Is there anything vegetarian on the menu?",
-          "fr": "Y a-t-il quelque chose de végétarien sur la carte ?",
-          "ar": "هل توجد أطباق نباتية في القائمة؟",
-          "es": "¿Hay algo vegetariano en la [carta]?",
-          "ca": "Hi ha alguna cosa vegetariana a la [carta]?",
-          "it": "C'è qualcosa di vegetariano nel [menù]?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could we see the menu, please?",
+            "fr": "Pourrions-nous voir la carte, s'il vous plaît ?",
+            "ar": "هل يمكننا رؤية قائمة الطعام من فضلك؟",
+            "es": "¿Nos trae la [carta], por favor?",
+            "ca": "Ens porta la [carta], si us plau?",
+            "it": "Ci porta il [menù], per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is there anything vegetarian on the menu?",
+            "fr": "Y a-t-il quelque chose de végétarien sur la carte ?",
+            "ar": "هل توجد أطباق نباتية في القائمة؟",
+            "es": "¿Hay algo vegetariano en la [carta]?",
+            "ca": "Hi ha alguna cosa vegetariana a la [carta]?",
+            "it": "C'è qualcosa di vegetariano nel [menù]?"
+          }
+        }
       ]
     },
     {
@@ -88,112 +185,73 @@
       "freq": 5,
       "emoji": "🍲",
       "gloss_en": "set lunch menu (menu del día)",
-      "packs": ["bar_cafe", "first_72h"],
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
       "note": "The Spanish and Catalan 'menú del día' is a cheap weekday lunch: starter, main, dessert, bread and a drink, all for one fixed price. It is often not served at night or at weekends.",
       "forms": {
-        "en": {"lemma": "set lunch"},
-        "fr": {"lemma": "menu du jour", "gender": "m", "article": "le"},
-        "ar": {"lemma": "قائمة اليوم", "vocalized": "قَائِمَة اليَوْم", "gender": "f"},
-        "es": {"lemma": "menú del día", "gender": "m", "article": "el", "plural": "menús del día", "ipa": "meˈnu ðel ˈðia"},
-        "ca": {"lemma": "menú del dia", "gender": "m", "article": "el", "plural": "menús del dia", "ipa": "məˈnu del ˈdiə"},
-        "it": {"lemma": "menù del giorno", "gender": "m", "article": "il", "plural": "menù del giorno", "ipa": "meˈnu del ˈdʒorno"}
+        "en": {
+          "lemma": "set lunch"
+        },
+        "fr": {
+          "lemma": "menu du jour"
+        },
+        "ar": {
+          "lemma": "قائمة اليوم",
+          "vocalized": "قَائِمَة اليَوْم",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "menú del día",
+          "ipa": "meˈnu ðel ˈðia"
+        },
+        "ca": {
+          "lemma": "menú del dia",
+          "ipa": "məˈnu del ˈdiə"
+        },
+        "it": {
+          "lemma": "menù del giorno",
+          "ipa": "meˈnu del ˈdʒorno"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "Same structure in French: 'menu du jour'."},
-        {"a": "ca", "b": "it", "type": "divergent", "note": "Catalan 'menú del dia' is a standard lunch deal; Italian offers a similar 'menù del giorno' or 'menù fisso', and it is less common."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Same structure in French: 'menu du jour'."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "divergent",
+          "note": "Catalan 'menú del dia' is a standard lunch deal; Italian offers a similar 'menù del giorno' or 'menù fisso', and it is less common."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The set lunch includes bread, a drink and dessert.",
-          "fr": "Le menu du jour comprend le pain, une boisson et un dessert.",
-          "ar": "تشمل قائمة الغداء الخبز والمشروب والحلوى.",
-          "es": "El [menú del día] incluye pan, bebida y postre.",
-          "ca": "El [menú del dia] inclou pa, beguda i postres.",
-          "it": "Il [menù del giorno] include pane, bevanda e dolce."}},
-        {"register": "informal", "text": {
-          "en": "Let's get the set lunch, it's the cheapest thing here.",
-          "fr": "Prenons le menu du jour, c'est ce qui coûte le moins cher ici.",
-          "ar": "لنأخذ قائمة الغداء، إنها الأرخص هنا.",
-          "es": "Pedimos el [menú del día], es lo más barato de aquí.",
-          "ca": "Demanem el [menú del dia], és el més barat d'aquí.",
-          "it": "Prendiamo il [menù del giorno], è la cosa più economica qui."}}
-      ]
-    },
-    {
-      "id": "eating_out.table",
-      "subtheme": "restaurant",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 5,
-      "emoji": "🪑",
-      "gloss_en": "table",
-      "packs": ["bar_cafe", "first_72h"],
-      "note": "In Spain you can often sit anywhere and the waiter will ask 'Mesa para cuántos?' ('table for how many?'). In Italy you may need to wait to be seated.",
-      "forms": {
-        "en": {"lemma": "table"},
-        "fr": {"lemma": "table", "gender": "f", "article": "la"},
-        "ar": {"lemma": "طاولة", "vocalized": "طَاوِلَة", "gender": "f"},
-        "es": {"lemma": "mesa", "gender": "f", "article": "la", "plural": "mesas", "ipa": "ˈmesa"},
-        "ca": {"lemma": "taula", "gender": "f", "article": "la", "plural": "taules", "ipa": "ˈtawlə"},
-        "it": {"lemma": "tavolo", "gender": "m", "article": "il", "plural": "tavoli", "ipa": "ˈtavolo"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'mesa' comes from Latin mensa; Catalan 'taula' from Latin tabula, like French 'table'. Don't say 'mesa' in Barcelona."},
-        {"a": "ca", "b": "fr", "type": "cognate"}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "A table for two, by the window, please.",
-          "fr": "Une table pour deux, près de la fenêtre, s'il vous plaît.",
-          "ar": "طاولة لشخصين بجانب النافذة من فضلكم.",
-          "es": "Una [mesa] para dos, junto a la ventana, por favor.",
-          "ca": "Una [taula] per a dues persones, al costat de la finestra, si us plau.",
-          "it": "Un [tavolo] per due, vicino alla finestra, per favore."}},
-        {"register": "informal", "text": {
-          "en": "Is this table free, or is someone sitting here?",
-          "fr": "Cette table est libre, ou quelqu'un est assis ici ?",
-          "ar": "هل هذه الطاولة شاغرة، أم أن أحدًا يجلس هنا؟",
-          "es": "¿Está libre esta [mesa]?",
-          "ca": "Aquesta [taula] està lliure?",
-          "it": "Questo [tavolo] è libero?"}}
-      ]
-    },
-    {
-      "id": "eating_out.chair",
-      "subtheme": "restaurant",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 3,
-      "emoji": "🪑",
-      "gloss_en": "chair",
-      "packs": ["bar_cafe"],
-      "forms": {
-        "en": {"lemma": "chair"},
-        "fr": {"lemma": "chaise", "gender": "f", "article": "la"},
-        "ar": {"lemma": "كرسي", "vocalized": "كُرْسِيّ", "gender": "m"},
-        "es": {"lemma": "silla", "gender": "f", "article": "la", "plural": "sillas", "ipa": "ˈsiʎa"},
-        "ca": {"lemma": "cadira", "gender": "f", "article": "la", "plural": "cadires", "ipa": "kəˈðiɾə"},
-        "it": {"lemma": "sedia", "gender": "f", "article": "la", "plural": "sedie", "ipa": "ˈsɛːdja"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "'Silla' and 'cadira' have different roots. Use 'cadira' in Barcelona."},
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "'Cadira' and French 'chaise' both come from Latin cathedra."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "Is this chair free? Can I sit here?",
-          "fr": "Cette chaise est libre ? Je peux m'asseoir ici ?",
-          "ar": "هل هذا الكرسي شاغر؟ هل يمكنني الجلوس هنا؟",
-          "es": "¿Está libre esta [silla]? ¿Puedo sentarme aquí?",
-          "ca": "Aquesta [cadira] està lliure? Em puc asseure aquí?",
-          "it": "Questa [sedia] è libera? Posso sedermi qui?"}},
-        {"register": "informal", "text": {
-          "en": "Can you bring me one more chair, please?",
-          "fr": "Vous pouvez m'apporter une chaise de plus ?",
-          "ar": "هل يمكنك أن تحضر لي كرسيًا آخر من فضلك؟",
-          "es": "¿Me trae una [silla] más, por favor?",
-          "ca": "Em porta una [cadira] més, si us plau?",
-          "it": "Mi porta un'altra [sedia], per favore?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The set lunch includes bread, a drink and dessert.",
+            "fr": "Le menu du jour comprend le pain, une boisson et un dessert.",
+            "ar": "تشمل قائمة الغداء الخبز والمشروب والحلوى.",
+            "es": "El [menú del día] incluye pan, bebida y postre.",
+            "ca": "El [menú del dia] inclou pa, beguda i postres.",
+            "it": "Il [menù del giorno] include pane, bevanda e dolce."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's get the set lunch, it's the cheapest thing here.",
+            "fr": "Prenons le menu du jour, c'est ce qui coûte le moins cher ici.",
+            "ar": "لنأخذ قائمة الغداء، إنها الأرخص هنا.",
+            "es": "Pedimos el [menú del día], es lo más barato de aquí.",
+            "ca": "Demanem el [menú del dia], és el més barat d'aquí.",
+            "it": "Prendiamo il [menù del giorno], è la cosa più economica qui."
+          }
+        }
       ]
     },
     {
@@ -204,36 +262,98 @@
       "freq": 5,
       "emoji": "🤵",
       "gloss_en": "waiter",
-      "packs": ["bar_cafe", "first_72h"],
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
       "note": "Spanish 'camarero' (or 'camarera' for a woman) and Catalan 'cambrer' are the everyday words. Addressing staff by 'camarero' is normal; you don't need a title.",
       "forms": {
-        "en": {"lemma": "waiter"},
-        "fr": {"lemma": "serveur", "gender": "m", "article": "le"},
-        "ar": {"lemma": "نادل", "vocalized": "نَادِل", "gender": "m"},
-        "es": {"lemma": "camarero", "gender": "m", "article": "el", "plural": "camareros", "alt": ["camarera"], "ipa": "kamaˈɾeɾo"},
-        "ca": {"lemma": "cambrer", "gender": "m", "article": "el", "plural": "cambrers", "alt": ["cambrera"], "ipa": "kamˈbɾe"},
-        "it": {"lemma": "cameriere", "gender": "m", "article": "il", "plural": "camerieri", "alt": ["cameriera"], "ipa": "kameˈrjɛːre"}
+        "en": {
+          "lemma": "waiter"
+        },
+        "fr": {
+          "lemma": "serveur",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "نادل",
+          "vocalized": "نَادِل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "camarero",
+          "gender": "m",
+          "article": "el",
+          "plural": "camareros",
+          "alt": [
+            "camarera"
+          ],
+          "ipa": "kamaˈɾeɾo"
+        },
+        "ca": {
+          "lemma": "cambrer",
+          "gender": "m",
+          "article": "el",
+          "plural": "cambrers",
+          "alt": [
+            "cambrera"
+          ],
+          "ipa": "kamˈbɾe"
+        },
+        "it": {
+          "lemma": "cameriere",
+          "gender": "m",
+          "article": "il",
+          "plural": "camerieri",
+          "alt": [
+            "cameriera"
+          ],
+          "ipa": "kameˈrjɛːre"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "'Cambrer' and 'cameriere' both come from Latin camera (room)."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'serveur' is the usual word; 'garçon' sounds old-fashioned now."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Cambrer' and 'cameriere' both come from Latin camera (room)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'serveur' is the usual word; 'garçon' sounds old-fashioned now."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The waiter will be with you in a moment.",
-          "fr": "Le serveur va s'occuper de vous dans un instant.",
-          "ar": "سيكون النادل معكم بعد لحظة.",
-          "es": "El [camarero] les atiende enseguida.",
-          "ca": "El [cambrer] us atén ara mateix.",
-          "it": "Il [cameriere] vi serve subito."}},
-        {"register": "informal", "text": {
-          "en": "Excuse me, waiter, could you bring the bread?",
-          "fr": "Excusez-moi, serveur, vous pourriez apporter le pain ?",
-          "ar": "عفوًا أيها النادل، هل يمكنك إحضار الخبز؟",
-          "es": "Perdone, [camarero], ¿nos trae el pan?",
-          "ca": "Perdoni, [cambrer], ens porta el pa?",
-          "it": "Scusi, [cameriere], ci porta il pane?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The waiter will be with you in a moment.",
+            "fr": "Le serveur va s'occuper de vous dans un instant.",
+            "ar": "سيكون النادل معكم بعد لحظة.",
+            "es": "El [camarero] les atiende enseguida.",
+            "ca": "El [cambrer] us atén ara mateix.",
+            "it": "Il [cameriere] vi serve subito."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Excuse me, waiter, could you bring the bread?",
+            "fr": "Excusez-moi, serveur, vous pourriez apporter le pain ?",
+            "ar": "عفوًا أيها النادل، هل يمكنك إحضار الخبز؟",
+            "es": "Perdone, [camarero], ¿nos trae el pan?",
+            "ca": "Perdoni, [cambrer], ens porta el pa?",
+            "it": "Scusi, [cameriere], ci porta il pane?"
+          }
+        }
       ]
     },
     {
@@ -241,38 +361,85 @@
       "subtheme": "restaurant",
       "pos": "noun",
       "cefr": "A2",
-      "freq": 4,
+      "freq": 5,
       "emoji": "📅",
       "gloss_en": "reservation (booking)",
-      "packs": ["bar_cafe"],
+      "packs": [
+        "bar_cafe"
+      ],
       "note": "Popular restaurants in Spain and Italy often take bookings by phone or app only. In Italy 'prenotazione' is the common word.",
       "forms": {
-        "en": {"lemma": "reservation"},
-        "fr": {"lemma": "réservation", "gender": "f", "article": "la"},
-        "ar": {"lemma": "حجز", "vocalized": "حَجْز", "gender": "m"},
-        "es": {"lemma": "reserva", "gender": "f", "article": "la", "plural": "reservas", "ipa": "reˈsɛɾβa"},
-        "ca": {"lemma": "reserva", "gender": "f", "article": "la", "plural": "reserves", "ipa": "rəˈsɛrβə"},
-        "it": {"lemma": "prenotazione", "gender": "f", "article": "la", "plural": "prenotazioni", "ipa": "prenotatˈtsjone"}
+        "en": {
+          "lemma": "reservation"
+        },
+        "fr": {
+          "lemma": "réservation",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "حجز",
+          "vocalized": "حَجْز",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "reserva",
+          "gender": "f",
+          "article": "la",
+          "plural": "reservas",
+          "ipa": "reˈsɛɾβa"
+        },
+        "ca": {
+          "lemma": "reserva",
+          "gender": "f",
+          "article": "la",
+          "plural": "reserves",
+          "ipa": "rəˈsɛrβə"
+        },
+        "it": {
+          "lemma": "prenotazione",
+          "gender": "f",
+          "article": "la",
+          "plural": "prenotazioni",
+          "ipa": "prenotatˈtsjone"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italy uses 'prenotazione' (booking) rather than the 'reserva' root."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italy uses 'prenotazione' (booking) rather than the 'reserva' root."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Do I need a reservation for tonight?",
-          "fr": "Faut-il une réservation pour ce soir ?",
-          "ar": "هل أحتاج إلى حجز لهذا المساء؟",
-          "es": "¿Hace falta [reserva] para esta noche?",
-          "ca": "Cal [reserva] per a aquesta nit?",
-          "it": "Serve la [prenotazione] per stasera?"}},
-        {"register": "formal", "text": {
-          "en": "I'd like to make a reservation for four people on Saturday.",
-          "fr": "Je voudrais faire une réservation pour quatre personnes samedi.",
-          "ar": "أود أن أحجز لأربعة أشخاص يوم السبت.",
-          "es": "Quisiera hacer una [reserva] para cuatro personas el sábado.",
-          "ca": "Voldria fer una [reserva] per a quatre persones dissabte.",
-          "it": "Vorrei fare una [prenotazione] per quattro persone sabato."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do I need a reservation for tonight?",
+            "fr": "Faut-il une réservation pour ce soir ?",
+            "ar": "هل أحتاج إلى حجز لهذا المساء؟",
+            "es": "¿Hace falta [reserva] para esta noche?",
+            "ca": "Cal [reserva] per a aquesta nit?",
+            "it": "Serve la [prenotazione] per stasera?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "I'd like to make a reservation for four people on Saturday.",
+            "fr": "Je voudrais faire une réservation pour quatre personnes samedi.",
+            "ar": "أود أن أحجز لأربعة أشخاص يوم السبت.",
+            "es": "Quisiera hacer una [reserva] para cuatro personas el sábado.",
+            "ca": "Voldria fer una [reserva] per a quatre persones dissabte.",
+            "it": "Vorrei fare una [prenotazione] per quattro persone sabato."
+          }
+        }
       ]
     },
     {
@@ -283,26 +450,64 @@
       "freq": 4,
       "emoji": "📅",
       "gloss_en": "I have a reservation",
-      "packs": ["bar_cafe"],
+      "packs": [
+        "bar_cafe"
+      ],
       "forms": {
-        "en": {"lemma": "I have a reservation"},
-        "fr": {"lemma": "J'ai une réservation"},
-        "ar": {"lemma": "عندي حجز", "vocalized": "عِنْدِي حَجْزٌ"},
-        "es": {"lemma": "Tengo una reserva", "ipa": "ˈteŋɡo una reˈsɛɾβa"},
-        "ca": {"lemma": "Tinc una reserva", "ipa": "ˈtiŋk una rəˈsɛrβə"},
-        "it": {"lemma": "Ho una prenotazione", "ipa": "o una prenotatˈtsjone"}
+        "en": {
+          "lemma": "I have a reservation"
+        },
+        "fr": {
+          "lemma": "J'ai une réservation"
+        },
+        "ar": {
+          "lemma": "عندي حجز",
+          "vocalized": "عِنْدِي حَجْزٌ"
+        },
+        "es": {
+          "lemma": "Tengo una reserva",
+          "ipa": "ˈteŋɡo una reˈsɛɾβa"
+        },
+        "ca": {
+          "lemma": "Tinc una reserva",
+          "ipa": "ˈtiŋk una rəˈsɛrβə"
+        },
+        "it": {
+          "lemma": "Ho una prenotazione",
+          "ipa": "o una prenotatˈtsjone"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Same meaning, different root: 'tengo una reserva' vs 'ho una prenotazione'."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Same meaning, different root: 'tengo una reserva' vs 'ho una prenotazione'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Hello, I have a reservation under Martin.",
-          "fr": "Bonjour, j'ai une réservation au nom de Martin.",
-          "ar": "مرحبًا، عندي حجز باسم مارتن.",
-          "es": "Hola, [tengo una reserva] a nombre de Martin.",
-          "ca": "Bon dia, [tinc una reserva] a nom de Martin.",
-          "it": "Buonasera, [ho una prenotazione] a nome Martin."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Hello, I have a reservation under Martin.",
+            "fr": "Bonjour, j'ai une réservation au nom de Martin.",
+            "ar": "مرحبًا، عندي حجز باسم مارتن.",
+            "es": "Hola, [tengo una reserva] a nombre de Martin.",
+            "ca": "Bon dia, [tinc una reserva] a nom de Martin.",
+            "it": "Buonasera, [ho una prenotazione] a nome Martin."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hi, I have a reservation for two at eight.",
+            "fr": "Bonjour, j'ai une réservation pour deux à vingt heures.",
+            "ar": "مرحبًا، عندي حجز لشخصين في الثامنة.",
+            "es": "Hola, [tengo una reserva] para dos a las ocho.",
+            "ca": "Bon dia, [tinc una reserva] per a dues persones a les vuit.",
+            "it": "Buonasera, [ho una prenotazione] per due alle otto."
+          }
+        }
       ]
     },
     {
@@ -313,28 +518,69 @@
       "freq": 2,
       "emoji": "🧾",
       "gloss_en": "cover charge (per-person table fee, bread and service)",
-      "packs": ["bar_cafe"],
+      "packs": [],
       "note": "In Italy the 'coperto' is a per-person fee for bread and table, shown on the bill. It is legal and common. Spanish bars sometimes add 'pan y cubierto' in tourist places.",
       "forms": {
-        "en": {"lemma": "cover charge"},
-        "fr": {"lemma": "couvert", "gender": "m", "article": "le"},
-        "ar": {"lemma": "رسوم الخدمة", "vocalized": "رُسُوم الخِدْمَة", "gender": "f"},
-        "es": {"lemma": "cubierto", "gender": "m", "article": "el", "plural": "cubiertos", "ipa": "kuˈβjeɾto"},
-        "ca": {"lemma": "cobert", "gender": "m", "article": "el", "plural": "coberts", "ipa": "kuˈβɛɾt"},
-        "it": {"lemma": "coperto", "gender": "m", "article": "il", "plural": "coperti", "ipa": "koˈpɛrto"}
+        "en": {
+          "lemma": "cover charge"
+        },
+        "fr": {
+          "lemma": "couvert",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "رسوم الخدمة",
+          "vocalized": "رُسُوم الخِدْمَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "cubierto",
+          "gender": "m",
+          "article": "el",
+          "plural": "cubiertos",
+          "ipa": "kuˈβjeɾto"
+        },
+        "ca": {
+          "lemma": "cobert",
+          "gender": "m",
+          "article": "el",
+          "plural": "coberts",
+          "ipa": "kuˈβɛɾt"
+        },
+        "it": {
+          "lemma": "coperto",
+          "gender": "m",
+          "article": "il",
+          "plural": "coperti",
+          "ipa": "koˈpɛrto"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "Same root: 'cubierto' and 'coperto' both mean covered or place setting."},
-        {"a": "it", "b": "fr", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same root: 'cubierto' and 'coperto' both mean covered or place setting."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Why is there a cover charge on the bill?",
-          "fr": "Pourquoi y a-t-il un couvert sur l'addition ?",
-          "ar": "لماذا توجد رسوم خدمة في الفاتورة؟",
-          "es": "¿Por qué hay un [cubierto] en la cuenta?",
-          "ca": "Per què hi ha un [cobert] al compte?",
-          "it": "Perché c'è il [coperto] nel conto?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Why is there a cover charge on the bill?",
+            "fr": "Pourquoi y a-t-il un couvert sur l'addition ?",
+            "ar": "لماذا توجد رسوم خدمة في الفاتورة؟",
+            "es": "¿Por qué hay un [cubierto] en la cuenta?",
+            "ca": "Per què hi ha un [cobert] al compte?",
+            "it": "Perché c'è il [coperto] nel conto?"
+          }
+        }
       ]
     },
     {
@@ -345,104 +591,80 @@
       "freq": 3,
       "emoji": "🧻",
       "gloss_en": "napkin",
-      "packs": ["bar_cafe"],
+      "packs": [],
       "note": "French 'serviette' is a napkin, not a towel. Spanish 'servilleta' is the same thing.",
       "forms": {
-        "en": {"lemma": "napkin"},
-        "fr": {"lemma": "serviette", "gender": "f", "article": "la"},
-        "ar": {"lemma": "منديل", "vocalized": "مِنْدِيل", "gender": "m"},
-        "es": {"lemma": "servilleta", "gender": "f", "article": "la", "plural": "servilletas", "ipa": "seɾβiˈʎeta"},
-        "ca": {"lemma": "tovalló", "gender": "m", "article": "el", "plural": "tovalloles", "ipa": "tuβəˈʎɔ"},
-        "it": {"lemma": "tovagliolo", "gender": "m", "article": "il", "plural": "tovaglioli", "ipa": "tovaʎˈʎɔlo"}
+        "en": {
+          "lemma": "napkin"
+        },
+        "fr": {
+          "lemma": "serviette",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "منديل",
+          "vocalized": "مِنْدِيل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "servilleta",
+          "gender": "f",
+          "article": "la",
+          "plural": "servilletas",
+          "ipa": "seɾβiˈʎeta"
+        },
+        "ca": {
+          "lemma": "tovalló",
+          "gender": "m",
+          "article": "el",
+          "plural": "tovalloles",
+          "ipa": "tuβəˈʎɔ"
+        },
+        "it": {
+          "lemma": "tovagliolo",
+          "gender": "m",
+          "article": "il",
+          "plural": "tovaglioli",
+          "ipa": "tovaʎˈʎɔlo"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate"},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "'Tovalló' and 'tovagliolo' both come from Latin tovalea (towel)."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "'Tovalló' and 'tovagliolo' both come from Latin tovalea (towel)."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Could I have another napkin, please?",
-          "fr": "Je pourrais avoir une autre serviette, s'il vous plaît ?",
-          "ar": "هل يمكنني الحصول على منديل آخر من فضلك؟",
-          "es": "¿Me trae otra [servilleta], por favor?",
-          "ca": "Em porta un altre [tovalló], si us plau?",
-          "it": "Mi porta un altro [tovagliolo], per favore?"}},
-        {"register": "informal", "text": {
-          "en": "I spilled my coffee, can I get a napkin?",
-          "fr": "J'ai renversé mon café, tu peux me donner une serviette ?",
-          "ar": "انسكبت قهوتي، هل يمكنك أن تعطيني منديلًا؟",
-          "es": "Se me ha caído el café, ¿me das una [servilleta]?",
-          "ca": "M'ha caigut el cafè, em dones un [tovalló]?",
-          "it": "Ho rovesciato il caffè, mi dai un [tovagliolo]?"}}
-      ]
-    },
-    {
-      "id": "eating_out.fork",
-      "subtheme": "restaurant",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 3,
-      "emoji": "🍴",
-      "gloss_en": "fork",
-      "packs": ["bar_cafe"],
-      "forms": {
-        "en": {"lemma": "fork"},
-        "fr": {"lemma": "fourchette", "gender": "f", "article": "la"},
-        "ar": {"lemma": "شوكة", "vocalized": "شَوْكَة", "gender": "f"},
-        "es": {"lemma": "tenedor", "gender": "m", "article": "el", "plural": "tenedores", "ipa": "tenedˈoɾ"},
-        "ca": {"lemma": "forquilla", "gender": "f", "article": "la", "plural": "forquilles", "ipa": "fuɾˈkiʎə"},
-        "it": {"lemma": "forchetta", "gender": "f", "article": "la", "plural": "forchette", "ipa": "forˈketta"}
-      },
-      "links": [
-        {"a": "it", "b": "fr", "type": "cognate"},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'tenedor' and Catalan 'forquilla' are different words. 'Forquilla' is the local form."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "Can I have a clean fork, please?",
-          "fr": "Je peux avoir une fourchette propre, s'il vous plaît ?",
-          "ar": "هل يمكنني الحصول على شوكة نظيفة من فضلك؟",
-          "es": "¿Me trae un [tenedor] limpio, por favor?",
-          "ca": "Em porta una [forquilla] neta, si us plau?",
-          "it": "Mi porta una [forchetta] pulita, per favore?"}},
-        {"register": "informal", "text": {
-          "en": "Use the fork for the pasta, not your fingers.",
-          "fr": "Utilise la fourchette pour les pâtes, pas tes doigts.",
-          "ar": "استعمل الشوكة للمعكرونة، لا أصابعك.",
-          "es": "Usa el [tenedor] para la pasta, no los dedos.",
-          "ca": "Fes servir la [forquilla] per la pasta, no els dits.",
-          "it": "Usa la [forchetta] per la pasta, non le dita."}}
-      ]
-    },
-    {
-      "id": "eating_out.knife",
-      "subtheme": "restaurant",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 3,
-      "emoji": "🔪",
-      "gloss_en": "knife",
-      "packs": ["bar_cafe"],
-      "forms": {
-        "en": {"lemma": "knife"},
-        "fr": {"lemma": "couteau", "gender": "m", "article": "le"},
-        "ar": {"lemma": "سكين", "vocalized": "سِكِّين", "gender": "m"},
-        "es": {"lemma": "cuchillo", "gender": "m", "article": "el", "plural": "cuchillos", "ipa": "kuˈʧiʎo"},
-        "ca": {"lemma": "ganivet", "gender": "m", "article": "el", "plural": "ganivets", "ipa": "ɡəniˈβet"},
-        "it": {"lemma": "coltello", "gender": "m", "article": "il", "plural": "coltelli", "ipa": "kolˈtɛllo"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "'Cuchillo' and 'ganivet' are different words. In Catalan 'ganivet' is the usual word."},
-        {"a": "it", "b": "fr", "type": "divergent", "note": "Italian 'coltello' and French 'couteau' have different roots."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "Could you bring a knife for the steak?",
-          "fr": "Vous pourriez apporter un couteau pour le steak ?",
-          "ar": "هل يمكنك أن تحضر سكينًا للشريحة؟",
-          "es": "¿Nos trae un [cuchillo] para el filete?",
-          "ca": "Ens porta un [ganivet] per al filet?",
-          "it": "Ci porta un [coltello] per la bistecca?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could I have another napkin, please?",
+            "fr": "Je pourrais avoir une autre serviette, s'il vous plaît ?",
+            "ar": "هل يمكنني الحصول على منديل آخر من فضلك؟",
+            "es": "¿Me trae otra [servilleta], por favor?",
+            "ca": "Em porta un altre [tovalló], si us plau?",
+            "it": "Mi porta un altro [tovagliolo], per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I spilled my coffee, can I get a napkin?",
+            "fr": "J'ai renversé mon café, tu peux me donner une serviette ?",
+            "ar": "انسكبت قهوتي، هل يمكنك أن تعطيني منديلًا؟",
+            "es": "Se me ha caído el café, ¿me das una [servilleta]?",
+            "ca": "M'ha caigut el cafè, em dones un [tovalló]?",
+            "it": "Ho rovesciato il caffè, mi dai un [tovagliolo]?"
+          }
+        }
       ]
     },
     {
@@ -453,35 +675,86 @@
       "freq": 4,
       "emoji": "🥗",
       "gloss_en": "lunch (midday meal)",
-      "packs": ["bar_cafe", "first_72h"],
+      "packs": [
+        "bar_cafe"
+      ],
       "note": "Spain's main meal is at lunchtime (2–4 p.m.). In Barcelona 'dinar' means lunch, so do not say 'dinar' for dinner. It is a false friend for French speakers, whose 'dîner' means dinner.",
       "forms": {
-        "en": {"lemma": "lunch"},
-        "fr": {"lemma": "déjeuner", "gender": "m", "article": "le"},
-        "ar": {"lemma": "غداء", "vocalized": "غَدَاء", "gender": "m"},
-        "es": {"lemma": "comida", "gender": "f", "article": "la", "plural": "comidas", "alt": ["almuerzo"], "ipa": "koˈmiða"},
-        "ca": {"lemma": "dinar", "gender": "m", "article": "el", "plural": "dinars", "ipa": "diˈnaɾ"},
-        "it": {"lemma": "pranzo", "gender": "m", "article": "il", "plural": "pranzi", "ipa": "ˈprandzo"}
+        "en": {
+          "lemma": "lunch"
+        },
+        "fr": {
+          "lemma": "déjeuner",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "غداء",
+          "vocalized": "غَدَاء",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "comida",
+          "gender": "f",
+          "article": "la",
+          "plural": "comidas",
+          "alt": [
+            "almuerzo"
+          ],
+          "ipa": "koˈmiða"
+        },
+        "ca": {
+          "lemma": "dinar",
+          "gender": "m",
+          "article": "el",
+          "plural": "dinars",
+          "ipa": "diˈnaɾ"
+        },
+        "it": {
+          "lemma": "pranzo",
+          "gender": "m",
+          "article": "il",
+          "plural": "pranzi",
+          "ipa": "ˈprandzo"
+        }
       },
       "links": [
-        {"a": "ca", "b": "fr", "type": "false_friend", "note": "Catalan 'dinar' means lunch. French 'dîner' means dinner. Don't mix them up."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'comida' is lunch; Catalan 'dinar' is the same meal."}
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Catalan 'dinar' means lunch. French 'dîner' means dinner. Don't mix them up."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'comida' is lunch; Catalan 'dinar' is the same meal."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "What time do you usually have lunch?",
-          "fr": "À quelle heure déjeunes-tu d'habitude ?",
-          "ar": "في أي ساعة تتناول الغداء عادةً؟",
-          "es": "¿A qué hora haces la [comida] normalmente?",
-          "ca": "A quina hora feu el [dinar] normalment?",
-          "it": "A che ora fai di solito il [pranzo]?"}},
-        {"register": "informal", "text": {
-          "en": "Let's have a quick lunch before the afternoon class.",
-          "fr": "Mangeons vite fait avant le cours de l'après-midi.",
-          "ar": "لنتناول غداءً سريعًا قبل محاضرة بعد الظهر.",
-          "es": "Hagamos una [comida] rápida antes de la clase de la tarde.",
-          "ca": "Fem un [dinar] ràpid abans de la classe de la tarda.",
-          "it": "Facciamo un [pranzo] veloce prima della lezione del pomeriggio."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What time do you usually have lunch?",
+            "fr": "À quelle heure déjeunes-tu d'habitude ?",
+            "ar": "في أي ساعة تتناول الغداء عادةً؟",
+            "es": "¿A qué hora haces la [comida] normalmente?",
+            "ca": "A quina hora feu el [dinar] normalment?",
+            "it": "A che ora fai di solito il [pranzo]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's have a quick lunch before the afternoon class.",
+            "fr": "Mangeons vite fait avant le cours de l'après-midi.",
+            "ar": "لنتناول غداءً سريعًا قبل محاضرة بعد الظهر.",
+            "es": "Hagamos una [comida] rápida antes de la clase de la tarde.",
+            "ca": "Fem un [dinar] ràpid abans de la classe de la tarda.",
+            "it": "Facciamo un [pranzo] veloce prima della lezione del pomeriggio."
+          }
+        }
       ]
     },
     {
@@ -492,35 +765,83 @@
       "freq": 4,
       "emoji": "🌙",
       "gloss_en": "dinner (evening meal)",
-      "packs": ["bar_cafe"],
+      "packs": [
+        "bar_cafe"
+      ],
       "note": "Spaniards eat dinner late, often from 9 or 10 p.m. Catalan 'sopar' is dinner, not lunch. Italian 'cena' is dinner too, so 'cena' works in both Spain and Italy.",
       "forms": {
-        "en": {"lemma": "dinner"},
-        "fr": {"lemma": "dîner", "gender": "m", "article": "le"},
-        "ar": {"lemma": "عشاء", "vocalized": "عَشَاء", "gender": "m"},
-        "es": {"lemma": "cena", "gender": "f", "article": "la", "plural": "cenas", "ipa": "ˈθena"},
-        "ca": {"lemma": "sopar", "gender": "m", "article": "el", "plural": "sopars", "ipa": "suˈpa"},
-        "it": {"lemma": "cena", "gender": "f", "article": "la", "plural": "cene", "ipa": "ˈtʃena"}
+        "en": {
+          "lemma": "dinner"
+        },
+        "fr": {
+          "lemma": "dîner",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عشاء",
+          "vocalized": "عَشَاء",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cena",
+          "gender": "f",
+          "article": "la",
+          "plural": "cenas",
+          "ipa": "ˈθena"
+        },
+        "ca": {
+          "lemma": "sopar",
+          "gender": "m",
+          "article": "el",
+          "plural": "sopars",
+          "ipa": "suˈpa"
+        },
+        "it": {
+          "lemma": "cena",
+          "gender": "f",
+          "article": "la",
+          "plural": "cene",
+          "ipa": "ˈtʃena"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "Same word, same meaning: dinner."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan uses 'sopar' for dinner, not 'cena'."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same word, same meaning: dinner."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan uses 'sopar' for dinner, not 'cena'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "We're having dinner at nine tonight, if that's ok.",
-          "fr": "On dîne à neuf heures ce soir, si ça te va.",
-          "ar": "سنتناول العشاء في التاسعة هذا المساء، إن كان ذلك مناسبًا.",
-          "es": "[Cenamos] a las nueve esta noche, si te parece bien.",
-          "ca": "[Soparem] a les nou aquesta nit, si t'està bé.",
-          "it": "[Ceniamo] alle nove stasera, se va bene."}},
-        {"register": "neutral", "text": {
-          "en": "Dinner in Spain starts later than in England.",
-          "fr": "En Espagne, le dîner commence plus tard qu'en Angleterre.",
-          "ar": "العشاء في إسبانيا يبدأ متأخرًا أكثر منه في إنجلترا.",
-          "es": "La [cena] en España empieza mucho más tarde que en otros países.",
-          "ca": "El [sopar] a Espanya comença molt més tard que en altres països.",
-          "it": "La [cena] in Spagna inizia molto più tardi che in altri paesi."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We're having dinner at nine tonight, if that's ok.",
+            "fr": "On dîne à neuf heures ce soir, si ça te va.",
+            "ar": "سنتناول العشاء في التاسعة هذا المساء، إن كان ذلك مناسبًا.",
+            "es": "[Cenamos] a las nueve esta noche, si te parece bien.",
+            "ca": "[Soparem] a les nou aquesta nit, si t'està bé.",
+            "it": "[Ceniamo] alle nove stasera, se va bene."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Dinner in Spain starts later than in England.",
+            "fr": "En Espagne, le dîner commence plus tard qu'en Angleterre.",
+            "ar": "العشاء في إسبانيا يبدأ متأخرًا أكثر منه في إنجلترا.",
+            "es": "La [cena] en España empieza mucho más tarde que en otros países.",
+            "ca": "El [sopar] a Espanya comença molt més tard que en altres països.",
+            "it": "La [cena] in Spagna inizia molto più tardi che in altri paesi."
+          }
+        }
       ]
     }
   ]

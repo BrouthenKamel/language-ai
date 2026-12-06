@@ -437,9 +437,7 @@
       "freq": 3,
       "emoji": "☕",
       "gloss_en": "cappuccino (espresso with steamed milk and foam)",
-      "packs": [
-        "bar_cafe"
-      ],
+      "packs": [],
       "note": "In Italy the cappuccino is a morning drink; after around 11 a.m. locals usually order an espresso. Ordering one after a big meal raises eyebrows.",
       "forms": {
         "en": {
@@ -523,9 +521,7 @@
       "freq": 2,
       "emoji": "☕",
       "gloss_en": "decaf coffee",
-      "packs": [
-        "bar_cafe"
-      ],
+      "packs": [],
       "forms": {
         "en": {
           "lemma": "decaf"
@@ -608,8 +604,7 @@
       "emoji": "🥐",
       "gloss_en": "croissant (Italian style, often sweet)",
       "packs": [
-        "bar_cafe",
-        "italy_paperwork"
+        "bar_cafe"
       ],
       "note": "Italians say 'cornetto', not 'croissant'. It is usually sweet and sold at the bar in the morning, often with a coffee. Ask 'un cornetto con crema' or 'alla marmellata'.",
       "forms": {
@@ -870,8 +865,7 @@
       "emoji": "🥐",
       "gloss_en": "breakfast",
       "packs": [
-        "bar_cafe",
-        "first_72h"
+        "bar_cafe"
       ],
       "note": "Spaniards and Catalans often have a light breakfast at the bar, sometimes a second snack around 11. In Barcelona 'esmorzar' is breakfast or mid-morning; 'dinar' is lunch.",
       "forms": {
@@ -957,9 +951,7 @@
       "freq": 3,
       "emoji": "🍞",
       "gloss_en": "toast (toasted bread with butter, jam or tomato)",
-      "packs": [
-        "bar_cafe"
-      ],
+      "packs": [],
       "note": "In Spain a 'tostada' is toast with butter and jam, or with tomato. Italian 'toast' is a toasted sandwich, so ask for 'fetta biscottata' for plain toast.",
       "forms": {
         "en": {
@@ -1044,9 +1036,7 @@
       "freq": 3,
       "emoji": "🧑‍🍳",
       "gloss_en": "bartender, barman, barista",
-      "packs": [
-        "bar_cafe"
-      ],
+      "packs": [],
       "note": "In Italy the person making coffee behind the bar is 'il barista' (either gender). In Spain and Barcelona 'el barman' is the bartender, while 'el camarero' or 'el cambrer' is the waiter.",
       "forms": {
         "en": {

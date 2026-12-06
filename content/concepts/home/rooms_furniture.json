@@ -1,242 +1,1338 @@
-{"schema_version":1,"theme":"home","concepts":[
-{"id":"home.room","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":5,"emoji":"🚪","gloss_en":"room","packs":["flat_hunt","first_72h"],
-"note":"In Italian 'camera' means room, not camera. For any room in general Italians say 'stanza'. In Spain 'habitación' can mean bedroom in listings.",
-"forms":{
-"en":{"lemma":"room"},
-"fr":{"lemma":"chambre","gender":"f","article":"la"},
-"ar":{"lemma":"غرفة","vocalized":"غُرْفَة","gender":"f"},
-"es":{"lemma":"habitación","gender":"f","article":"la","plural":"habitaciones","ipa":"aβitaˈθjon","alt":["cuarto"]},
-"ca":{"lemma":"habitació","gender":"f","article":"l'","plural":"habitacions","ipa":"abitəˈsio"},
-"it":{"lemma":"stanza","gender":"f","article":"la","plural":"stanze","ipa":"ˈstantsa"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"habitación ~ habitació, from Latin habitatio"},
-{"a":"it","b":"es","type":"false_friend","note":"Italian 'camera' means room, and 'camera da letto' is bedroom. It does NOT mean Spanish 'cámara' (camera). Use 'stanza' for 'room' in Italy."}],
-"examples":[
-{"register":"neutral","text":{"en":"Which room is the bathroom in?","fr":"Dans quelle chambre se trouve la salle de bain ?","ar":"في أي غرفة يوجد الحمام؟","es":"¿En qué [habitación] está el baño?","ca":"En quina [habitació] és el bany?","it":"In quale [stanza] c'è il bagno?"}},
-{"register":"informal","text":{"en":"The room is small but quiet.","fr":"La chambre est petite mais calme.","ar":"الغرفة صغيرة لكنها هادئة.","es":"La [habitación] es pequeña pero tranquila.","ca":"L'[habitació] és petita però tranquil·la.","it":"La [stanza] è piccola ma tranquilla."}}]},
-
-{"id":"home.bedroom","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":4,"emoji":"🛌","gloss_en":"bedroom","packs":["flat_hunt"],
-"note":"Spain: 'dormitorio' or 'cuarto'; 'alcoba' sounds old-fashioned. Italy: 'camera da letto'. Careful: Italian 'camera' alone means room, not bedroom.",
-"forms":{
-"en":{"lemma":"bedroom"},
-"fr":{"lemma":"chambre","gender":"f","article":"la"},
-"ar":{"lemma":"غرفة نوم","vocalized":"غُرْفَة نَوْم","gender":"f"},
-"es":{"lemma":"dormitorio","gender":"m","article":"el","plural":"dormitorios","ipa":"doɾmiˈtoɾjo","alt":["cuarto","alcoba"]},
-"ca":{"lemma":"dormitori","gender":"m","article":"el","plural":"dormitoris","ipa":"doɾmiˈtoɾi"},
-"it":{"lemma":"camera da letto","gender":"f","article":"la","plural":"camere da letto","ipa":"ˈkaːmera da ˈlɛtto"}},
-"etymology":[],
-"links":[
-{"a":"it","b":"es","type":"false_friend","note":"'Camera' in Italian is a room, not 'cámara' (camera). Watch this in flat listings."},
-{"a":"es","b":"ca","type":"divergent","note":"'Dormitori' is also used in Catalan, but 'habitació' is the usual word."}],
-"examples":[
-{"register":"neutral","text":{"en":"The flat has two bedrooms and one bathroom.","fr":"L'appartement a deux chambres et une salle de bain.","ar":"الشقة فيها غرفتا نوم وحمام واحد.","es":"El piso tiene dos [dormitorios] y un baño.","ca":"El pis té dos [dormitoris] i un bany.","it":"L'appartamento ha due [camere da letto] e un bagno."}},
-{"register":"informal","text":{"en":"My bedroom faces the street, so it's noisy.","fr":"Ma chambre donne sur la rue, donc c'est bruyant.","ar":"غرفة نومي تطل على الشارع، لذلك هي صاخبة.","es":"Mi [dormitorio] da a la calle, así que hay ruido.","ca":"El meu [dormitori] dona al carrer, així que hi ha soroll.","it":"La mia [camera da letto] dà sulla strada, quindi è rumorosa."}}]},
-
-{"id":"home.bathroom","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":5,"emoji":"🛁","gloss_en":"bathroom","packs":["flat_hunt","first_72h"],
-"note":"In Spain 'aseo' or 'baño' both work. In Italy 'bagno' can also mean toilet, so ask 'dov'è il bagno?' only when you want the room with the shower.",
-"forms":{
-"en":{"lemma":"bathroom"},
-"fr":{"lemma":"salle de bain","gender":"f","article":"la"},
-"ar":{"lemma":"حمام","vocalized":"حَمَّام","gender":"m"},
-"es":{"lemma":"baño","gender":"m","article":"el","plural":"baños","ipa":"ˈbaɲo","alt":["aseo"]},
-"ca":{"lemma":"bany","gender":"m","article":"el","plural":"banys","ipa":"baɲ"},
-"it":{"lemma":"bagno","gender":"m","article":"il","plural":"bagni","ipa":"ˈbaɲːo"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"baño ~ bany, both from Latin balneum"},
-{"a":"es","b":"it","type":"cognate","note":"baño ~ bagno"}],
-"examples":[
-{"register":"neutral","text":{"en":"The bathroom has a shower but no bath.","fr":"La salle de bain a une douche mais pas de baignoire.","ar":"في الحمام دش لكن ليس فيه حوض استحمام.","es":"El [baño] tiene ducha pero no bañera.","ca":"El [bany] té dutxa però no banyera.","it":"Il [bagno] ha la doccia ma non la vasca."}},
-{"register":"informal","text":{"en":"Can I use the bathroom before we leave?","fr":"Je peux utiliser la salle de bain avant de partir ?","ar":"هل أستطيع استخدام الحمام قبل أن نذهب؟","es":"¿Puedo usar el [baño] antes de irnos?","ca":"Puc fer servir el [bany] abans de marxar?","it":"Posso usare il [bagno] prima di andare?"}}]},
-
-{"id":"home.kitchen","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":5,"emoji":"🍳","gloss_en":"kitchen","packs":["flat_hunt"],
-"note":"Shared kitchens are where most flatmate conflicts happen. Ask who cleans it and when.",
-"forms":{
-"en":{"lemma":"kitchen"},
-"fr":{"lemma":"cuisine","gender":"f","article":"la"},
-"ar":{"lemma":"مطبخ","vocalized":"مَطْبَخ","gender":"m"},
-"es":{"lemma":"cocina","gender":"f","article":"la","plural":"cocinas","ipa":"koˈθina"},
-"ca":{"lemma":"cuina","gender":"f","article":"la","plural":"cuines","ipa":"ˈkwinə"},
-"it":{"lemma":"cucina","gender":"f","article":"la","plural":"cucine","ipa":"kuˈtʃiːna"}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"cocina ~ cuisine, both from Latin coquina"},
-{"a":"es","b":"it","type":"cognate","note":"cocina ~ cucina"}],
-"examples":[
-{"register":"neutral","text":{"en":"The kitchen is shared by all four flatmates.","fr":"La cuisine est partagée par les quatre colocataires.","ar":"المطبخ مشترك بين زملاء السكن الأربعة.","es":"La [cocina] la compartimos los cuatro.","ca":"La [cuina] la compartim els quatre.","it":"La [cucina] la condividiamo in quattro."}},
-{"register":"informal","text":{"en":"Who left the kitchen like this?","fr":"Qui a laissé la cuisine dans cet état ?","ar":"من ترك المطبخ بهذا الشكل؟","es":"¿Quién ha dejado la [cocina] así?","ca":"Qui ha deixat la [cuina] així?","it":"Chi ha lasciato la [cucina] in questo stato?"}}]},
-
-{"id":"home.living_room","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":4,"emoji":"🛋️","gloss_en":"living room / lounge","packs":["flat_hunt"],
-"note":"In Spain 'salón' is the living room, the usual name in a flat. In Italy 'salone' is a big hall or showroom. Italian for living room is 'soggiorno'.",
-"forms":{
-"en":{"lemma":"living room"},
-"fr":{"lemma":"salon","gender":"m","article":"le"},
-"ar":{"lemma":"غرفة الجلوس","vocalized":"غُرْفَة الجُلُوس","gender":"f"},
-"es":{"lemma":"salón","gender":"m","article":"el","plural":"salones","ipa":"saˈlon","alt":["sala de estar"]},
-"ca":{"lemma":"sala d'estar","gender":"f","article":"la","plural":"sales d'estar","ipa":"ˈsala desˈtaɾ"},
-"it":{"lemma":"soggiorno","gender":"m","article":"il","plural":"soggiorni","ipa":"soˈdʒorno"}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"salón ~ salon"},
-{"a":"es","b":"it","type":"divergent","note":"Italian 'salone' is a big hall. Say 'soggiorno' for a living room."}],
-"examples":[
-{"register":"neutral","text":{"en":"The living room has a big window.","fr":"Le salon a une grande fenêtre.","ar":"غرفة الجلوس فيها نافذة كبيرة.","es":"El [salón] tiene una ventana grande.","ca":"La [sala d'estar] té una finestra gran.","it":"Il [soggiorno] ha una finestra grande."}},
-{"register":"informal","text":{"en":"We watch films in the living room.","fr":"On regarde des films dans le salon.","ar":"نشاهد الأفلام في غرفة الجلوس.","es":"Vemos pelis en el [salón].","ca":"Mirem pel·lis a la [sala d'estar].","it":"Guardiamo i film in [soggiorno]."}}]},
-
-{"id":"home.bed","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":5,"emoji":"🛏️","gloss_en":"bed","packs":["flat_hunt","first_72h"],
-"note":"Gender flip: Spanish 'la cama', French 'le lit', Italian 'il letto'. Always say the article with the word.",
-"forms":{
-"en":{"lemma":"bed"},
-"fr":{"lemma":"lit","gender":"m","article":"le"},
-"ar":{"lemma":"سرير","vocalized":"سَرِير","gender":"m"},
-"es":{"lemma":"cama","gender":"f","article":"la","plural":"camas","ipa":"ˈkama"},
-"ca":{"lemma":"llit","gender":"m","article":"el","plural":"llits","ipa":"ʎit"},
-"it":{"lemma":"letto","gender":"m","article":"il","plural":"letti","ipa":"ˈlɛtto"}},
-"links":[
-{"a":"es","b":"fr","type":"divergent","note":"Gender flip: 'la cama' vs 'le lit'."},
-{"a":"ca","b":"fr","type":"cognate","note":"llit ~ lit, both from Latin lectus"}],
-"examples":[
-{"register":"neutral","text":{"en":"The bed is too small for two people.","fr":"Le lit est trop petit pour deux personnes.","ar":"السرير صغير جدا لشخصين.","es":"La [cama] es demasiado pequeña para dos personas.","ca":"El [llit] és massa petit per a dues persones.","it":"Il [letto] è troppo piccolo per due persone."}},
-{"register":"informal","text":{"en":"I need to buy a bed this week.","fr":"Je dois acheter un lit cette semaine.","ar":"أحتاج إلى شراء سرير هذا الأسبوع.","es":"Tengo que comprar una [cama] esta semana.","ca":"He de comprar un [llit] aquesta setmana.","it":"Devo comprare un [letto] questa settimana."}}]},
-
-{"id":"home.wardrobe","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":4,"emoji":"🚪","gloss_en":"wardrobe / cupboard","packs":["flat_hunt"],
-"note":"In Spain 'armario' is a wardrobe. In Italy 'armadio' is a wardrobe. Careful: in Spain 'armario' can also be a cupboard in the kitchen.",
-"forms":{
-"en":{"lemma":"wardrobe"},
-"fr":{"lemma":"armoire","gender":"f","article":"l'"},
-"ar":{"lemma":"خزانة","vocalized":"خِزَانَة","gender":"f"},
-"es":{"lemma":"armario","gender":"m","article":"el","plural":"armarios","ipa":"aɾˈmaɾjo"},
-"ca":{"lemma":"armari","gender":"m","article":"l'","plural":"armaris","ipa":"əɾˈmaɾi"},
-"it":{"lemma":"armadio","gender":"m","article":"l'","plural":"armadi","ipa":"aɾˈmaːdjo"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"armario ~ armadio, both from Latin armarium"},
-{"a":"es","b":"fr","type":"divergent","note":"French 'armoire' is feminine, Spanish 'armario' is masculine."}],
-"examples":[
-{"register":"neutral","text":{"en":"The wardrobe is built into the wall.","fr":"L'armoire est intégrée au mur.","ar":"الخزانة مدمجة في الحائط.","es":"El [armario] está empotrado en la pared.","ca":"L'[armari] és encastat a la paret.","it":"L'[armadio] è incassato nel muro."}},
-{"register":"informal","text":{"en":"Put your clothes in the wardrobe, there's space.","fr":"Range tes vêtements dans l'armoire, il y a de la place.","ar":"ضع ملابسك في الخزانة، فهناك مساحة.","es":"Pon tu ropa en el [armario], hay sitio.","ca":"Posa la roba a l'[armari], hi ha lloc.","it":"Metti i vestiti nell'[armadio], c'è spazio."}}]},
-
-{"id":"home.sofa","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":4,"emoji":"🛋️","gloss_en":"sofa","packs":["flat_hunt"],
-"note":"In Italy 'divano' is the sofa. 'Sofà' is also used in Catalan. The French 'canapé' can also mean a sofa.",
-"forms":{
-"en":{"lemma":"sofa"},
-"fr":{"lemma":"canapé","gender":"m","article":"le"},
-"ar":{"lemma":"أريكة","vocalized":"أَرِيكَة","gender":"f"},
-"es":{"lemma":"sofá","gender":"m","article":"el","plural":"sofás","ipa":"soˈfa"},
-"ca":{"lemma":"sofà","gender":"m","article":"el","plural":"sofàs","ipa":"suˈfa"},
-"it":{"lemma":"divano","gender":"m","article":"il","plural":"divani","ipa":"diˈvaːno"}},
-"links":[
-{"a":"es","b":"it","type":"divergent","note":"Italian 'divano' vs Spanish 'sofá'. 'Sofa' in Italy is understood but 'divano' is normal."},
-{"a":"es","b":"ca","type":"cognate","note":"sofá ~ sofà"}],
-"examples":[
-{"register":"neutral","text":{"en":"The sofa is comfortable but very old.","fr":"Le canapé est confortable mais très vieux.","ar":"الأريكة مريحة لكنها قديمة جدا.","es":"El [sofá] es cómodo pero muy viejo.","ca":"El [sofà] és còmode però molt vell.","it":"Il [divano] è comodo ma molto vecchio."}},
-{"register":"informal","text":{"en":"Let's sit on the sofa and watch something.","fr":"On s'assoit sur le canapé et on regarde un truc.","ar":"لنجلس على الأريكة ونشاهد شيئاً ما.","es":"Nos sentamos en el [sofá] y vemos algo.","ca":"Seiem al [sofà] i mirem alguna cosa.","it":"Sediamoci sul [divano] e guardiamo qualcosa."}}]},
-
-{"id":"home.table","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":4,"emoji":"🪑","gloss_en":"table","packs":["flat_hunt"],
-"note":"Spanish 'mesa' comes from Latin mensa, Catalan 'taula' from Latin tabula. Don't mix them: say 'taula' in Barcelona.",
-"forms":{
-"en":{"lemma":"table"},
-"fr":{"lemma":"table","gender":"f","article":"la"},
-"ar":{"lemma":"طاولة","vocalized":"طَاوِلَة","gender":"f"},
-"es":{"lemma":"mesa","gender":"f","article":"la","plural":"mesas","ipa":"ˈmesa"},
-"ca":{"lemma":"taula","gender":"f","article":"la","plural":"taules","ipa":"ˈtawlə"},
-"it":{"lemma":"tavolo","gender":"m","article":"il","plural":"tavoli","ipa":"ˈtaːvolo"}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"mesa vs taula: different Latin roots. Don't say 'mesa' in Catalan."},
-{"a":"es","b":"it","type":"divergent","note":"Gender flip: 'la mesa' vs 'il tavolo'."}],
-"examples":[
-{"register":"neutral","text":{"en":"We eat at the table in the kitchen.","fr":"On mange à la table de la cuisine.","ar":"نأكل على الطاولة في المطبخ.","es":"Comemos en la [mesa] de la cocina.","ca":"Mengem a la [taula] de la cuina.","it":"Mangiamo al [tavolo] in cucina."}},
-{"register":"formal","text":{"en":"Is there a table for four?","fr":"Y a-t-il une table pour quatre ?","ar":"هل توجد طاولة لأربعة أشخاص؟","es":"¿Hay una [mesa] para cuatro personas?","ca":"Hi ha una [taula] per a quatre persones?","it":"C'è un [tavolo] per quattro persone?"}}]},
-
-{"id":"home.chair","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":3,"emoji":"🪑","gloss_en":"chair","packs":["flat_hunt"],
-"note":"Three different words: Spanish 'silla', Catalan 'cadira', Italian 'sedia'. A 'silla' is any chair; 'sillón' is an armchair.",
-"forms":{
-"en":{"lemma":"chair"},
-"fr":{"lemma":"chaise","gender":"f","article":"la"},
-"ar":{"lemma":"كرسي","vocalized":"كُرْسِيّ","gender":"m"},
-"es":{"lemma":"silla","gender":"f","article":"la","plural":"sillas","ipa":"ˈsiʎa"},
-"ca":{"lemma":"cadira","gender":"f","article":"la","plural":"cadires","ipa":"kəˈðiɾə"},
-"it":{"lemma":"sedia","gender":"f","article":"la","plural":"sedie","ipa":"ˈsɛːdja"}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"silla vs cadira. Use 'cadira' in Catalan."},
-{"a":"es","b":"it","type":"divergent","note":"silla vs sedia. Both are feminine, but the words differ."}],
-"examples":[
-{"register":"neutral","text":{"en":"There are only three chairs for four people.","fr":"Il n'y a que trois chaises pour quatre personnes.","ar":"لا توجد إلا ثلاثة كراسي لأربعة أشخاص.","es":"Solo hay tres [sillas] para cuatro personas.","ca":"Només hi ha tres [cadires] per a quatre persones.","it":"Ci sono solo tre [sedie] per quattro persone."}},
-{"register":"informal","text":{"en":"Grab a chair and sit down.","fr":"Prends une chaise et assieds-toi.","ar":"خذ كرسياً واجلس.","es":"Coge una [silla] y siéntate.","ca":"Agafa una [cadira] i seu.","it":"Prendi una [sedia] e siediti."}}]},
-
-{"id":"home.fridge","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":5,"emoji":"🧊","gloss_en":"fridge","packs":["flat_hunt","first_72h"],
-"note":"Spanish 'nevera' or 'frigorífico' (the formal word); Catalan 'nevera'; Italian 'frigorifero' or 'frigo'. Ask in the flat listing whether a fridge is included.",
-"forms":{
-"en":{"lemma":"fridge"},
-"fr":{"lemma":"réfrigérateur","gender":"m","article":"le"},
-"ar":{"lemma":"ثلاجة","vocalized":"ثَلَّاجَة","gender":"f"},
-"es":{"lemma":"nevera","gender":"f","article":"la","plural":"neveras","ipa":"neˈβeɾa","alt":["frigorífico"]},
-"ca":{"lemma":"nevera","gender":"f","article":"la","plural":"neveres","ipa":"nəˈβeɾə"},
-"it":{"lemma":"frigorifero","gender":"m","article":"il","plural":"frigoriferi","ipa":"frigoˈriːfero","alt":["frigo"]}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"nevera in both. Same word, same meaning."}],
-"examples":[
-{"register":"neutral","text":{"en":"Is there a fridge in the flat?","fr":"Y a-t-il un réfrigérateur dans l'appartement ?","ar":"هل توجد ثلاجة في الشقة؟","es":"¿Hay [nevera] en el piso?","ca":"Hi ha [nevera] al pis?","it":"C'è il [frigorifero] nell'appartamento?"}},
-{"register":"informal","text":{"en":"The fridge is full of old food.","fr":"Le frigo est plein de vieille nourriture.","ar":"الثلاجة مليئة بطعام قديم.","es":"La [nevera] está llena de comida vieja.","ca":"La [nevera] és plena de menjar vell.","it":"Il [frigo] è pieno di cibo vecchio."}}]},
-
-{"id":"home.washing_machine","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":4,"emoji":"🫧","gloss_en":"washing machine","packs":["flat_hunt"],
-"note":"In Barcelona people say 'rentadora', not 'lavadora'. In Italy 'lavatrice'. Check if a washing machine is included before you move in.",
-"forms":{
-"en":{"lemma":"washing machine"},
-"fr":{"lemma":"machine à laver","gender":"f","article":"la"},
-"ar":{"lemma":"غسالة","vocalized":"غَسَّالَة","gender":"f"},
-"es":{"lemma":"lavadora","gender":"f","article":"la","plural":"lavadoras","ipa":"laβaˈðoɾa"},
-"ca":{"lemma":"rentadora","gender":"f","article":"la","plural":"rentadores","ipa":"ɾəntəˈðoɾə"},
-"it":{"lemma":"lavatrice","gender":"f","article":"la","plural":"lavatrici","ipa":"lavaˈtriːtʃe"}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"lavadora vs rentadora. Barcelona uses 'rentadora'."},
-{"a":"es","b":"fr","type":"cognate","note":"lavadora and machine à laver both refer to the same appliance. Watch the French 'machine' word."}],
-"examples":[
-{"register":"neutral","text":{"en":"The flat has a washing machine in the bathroom.","fr":"L'appartement a une machine à laver dans la salle de bain.","ar":"في الشقة غسالة في الحمام.","es":"El piso tiene [lavadora] en el baño.","ca":"El pis té [rentadora] al bany.","it":"L'appartamento ha la [lavatrice] in bagno."}},
-{"register":"informal","text":{"en":"Can we run the washing machine tonight?","fr":"On peut lancer la machine à laver ce soir ?","ar":"هل يمكننا تشغيل الغسالة الليلة؟","es":"¿Ponemos la [lavadora] esta noche?","ca":"Posem la [rentadora] aquesta nit?","it":"Mettiamo in funzione la [lavatrice] stasera?"}}]},
-
-{"id":"home.key","subtheme":"rooms_furniture","pos":"noun","cefr":"A1","freq":5,"emoji":"🗝️","gloss_en":"key","packs":["first_72h","flat_hunt"],
-"note":"Get a copy of every key on the first day, and ask who has spare keys. Locks may be changed when a tenant leaves.",
-"forms":{
-"en":{"lemma":"key"},
-"fr":{"lemma":"clé","gender":"f","article":"la"},
-"ar":{"lemma":"مفتاح","vocalized":"مِفْتَاح","gender":"m"},
-"es":{"lemma":"llave","gender":"f","article":"la","plural":"llaves","ipa":"ˈʎaβe"},
-"ca":{"lemma":"clau","gender":"f","article":"la","plural":"claus","ipa":"klau"},
-"it":{"lemma":"chiave","gender":"f","article":"la","plural":"chiavi","ipa":"ˈkjaːve"}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"llave vs clau. Both mean key but use different words."},
-{"a":"it","b":"fr","type":"partial_cognate","note":"chiave and clé both derive from Latin clavis, but the forms diverged."}],
-"examples":[
-{"register":"neutral","text":{"en":"Here are your keys, the front door and the flat.","fr":"Voici tes clés : la porte d'entrée et l'appartement.","ar":"هذه مفاتيحك: باب المدخل والشقة.","es":"Aquí tienes las [llaves]: la puerta de la calle y el piso.","ca":"Aquí tens les [claus]: la porta del carrer i el pis.","it":"Ecco le [chiavi]: il portone e l'appartamento."}},
-{"register":"informal","text":{"en":"Did you lose your key already?","fr":"Tu as déjà perdu ta clé ?","ar":"هل فقدت مفتاحك بالفعل؟","es":"¿Ya has perdido la [llave]?","ca":"Ja has perdut la [clau]?","it":"Hai già perso la [chiave]?"}}]},
-
-{"id":"home.carpet","subtheme":"rooms_furniture","pos":"noun","cefr":"A2","freq":3,"emoji":"🧶","gloss_en":"carpet / rug","packs":["flat_hunt"],
-"note":"Spain: 'alfombra' is a rug or carpet. Catalan 'catifa' is a carpet; Italian 'tappeto' is a rug. Be careful with 'moqueta' (fitted carpet), a different word.",
-"etymology":[{"langs":["es"],"source_lang":"ar","form":"al-ḥanbal","form_native":"الحنبل","gloss":"carpet (uncertain form)","note":"Arabic origin is widely accepted for alfombra, but the exact source word is uncertain, so treat this as a hint, not a rule.","confidence":"low"}],
-"forms":{
-"en":{"lemma":"carpet"},
-"fr":{"lemma":"tapis","gender":"m","article":"le"},
-"ar":{"lemma":"سجادة","vocalized":"سَجَّادَة","gender":"f"},
-"es":{"lemma":"alfombra","gender":"f","article":"la","plural":"alfombras","ipa":"alˈfombɾa"},
-"ca":{"lemma":"catifa","gender":"f","article":"la","plural":"catifes","ipa":"kəˈtifə"},
-"it":{"lemma":"tappeto","gender":"m","article":"il","plural":"tappeti","ipa":"tapˈpɛːto"}},
-"links":[
-{"a":"es","b":"fr","type":"divergent","note":"Spanish 'alfombra' is a rug, French 'tapis' also. The 'moquette' is a fitted carpet."}],
-"examples":[
-{"register":"neutral","text":{"en":"There's a carpet in the living room.","fr":"Il y a un tapis dans le salon.","ar":"توجد سجادة في غرفة الجلوس.","es":"Hay una [alfombra] en el salón.","ca":"Hi ha una [catifa] a la sala d'estar.","it":"C'è un [tappeto] in soggiorno."}},
-{"register":"informal","text":{"en":"Take your shoes off, the carpet is new.","fr":"Enlève tes chaussures, le tapis est neuf.","ar":"اخلع حذاءك، فالسجادة جديدة.","es":"Quítate los zapatos, la [alfombra] es nueva.","ca":"Treu-te les sabates, la [catifa] és nova.","it":"Togliti le scarpe, il [tappeto] è nuovo."}}]},
-
-{"id":"home.pantry","subtheme":"rooms_furniture","pos":"noun","cefr":"B1","freq":2,"emoji":"🥫","gloss_en":"pantry / larder cupboard","packs":["flat_hunt"],
-"note":"A kitchen cupboard for dry food. A familiar Arabic loan in Spanish. Catalan 'rebost' is the storeroom for food.",
-"etymology":[{"langs":["es"],"source_lang":"ar","form":"al-khizāna","form_native":"الخزانة","gloss":"storeroom, cupboard","note":"Arabic loan: al- + khizāna (storeroom). Same al- pattern as alcoba and almohada.","confidence":"medium"}],
-"forms":{
-"en":{"lemma":"pantry"},
-"fr":{"lemma":"placard","gender":"m","article":"le"},
-"ar":{"lemma":"خزانة","vocalized":"خِزَانَة","gender":"f"},
-"es":{"lemma":"alacena","gender":"f","article":"la","plural":"alacenas","ipa":"alaˈθena","alt":["despensa"]},
-"ca":{"lemma":"rebost","gender":"m","article":"el","plural":"rebosts","ipa":"rəˈβɔst","alt":["armariet"]},
-"it":{"lemma":"dispensa","gender":"f","article":"la","plural":"dispense","ipa":"disˈpɛnsa"}},
-"links":[
-{"a":"es","b":"ar","type":"loan","note":"alacena comes from Arabic al-khizāna (storeroom), like the Arabic word for wardrobe."},
-{"a":"es","b":"ca","type":"divergent","note":"Catalan 'rebost' vs Spanish 'alacena': both food cupboards, different words."}],
-"examples":[
-{"register":"neutral","text":{"en":"The pasta is in the cupboard above the pantry.","fr":"Les pâtes sont dans le placard au-dessus.","ar":"المعكرونة في الخزانة فوق المطبخ.","es":"La pasta está en la [alacena] de arriba.","ca":"La pasta és al [rebost] de dalt.","it":"La pasta è nella [dispensa] di sopra."}},
-{"register":"informal","text":{"en":"There's rice in the pantry.","fr":"Il y a du riz dans le placard.","ar":"يوجد أرز في الخزانة.","es":"Hay arroz en la [alacena].","ca":"Hi ha arròs al [rebost].","it":"C'è del riso nella [dispensa]."}}]}
-]}
+{
+  "schema_version": 1,
+  "theme": "home",
+  "concepts": [
+    {
+      "id": "home.room",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🚪",
+      "gloss_en": "room",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Italian 'camera' means room, not camera. For any room in general Italians say 'stanza'. In Spain 'habitación' can mean bedroom in listings.",
+      "forms": {
+        "en": {
+          "lemma": "room"
+        },
+        "fr": {
+          "lemma": "chambre",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "غرفة",
+          "vocalized": "غُرْفَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "habitación",
+          "gender": "f",
+          "article": "la",
+          "plural": "habitaciones",
+          "ipa": "aβitaˈθjon",
+          "alt": [
+            "cuarto"
+          ]
+        },
+        "ca": {
+          "lemma": "habitació",
+          "gender": "f",
+          "article": "l'",
+          "plural": "habitacions",
+          "ipa": "abitəˈsio"
+        },
+        "it": {
+          "lemma": "stanza",
+          "gender": "f",
+          "article": "la",
+          "plural": "stanze",
+          "ipa": "ˈstantsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "habitación ~ habitació, from Latin habitatio"
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "Italian 'camera' means room, and 'camera da letto' is bedroom. It does NOT mean Spanish 'cámara' (camera). Use 'stanza' for 'room' in Italy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Which room is the bathroom in?",
+            "fr": "Dans quelle chambre se trouve la salle de bain ?",
+            "ar": "في أي غرفة يوجد الحمام؟",
+            "es": "¿En qué [habitación] está el baño?",
+            "ca": "En quina [habitació] és el bany?",
+            "it": "In quale [stanza] c'è il bagno?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The room is small but quiet.",
+            "fr": "La chambre est petite mais calme.",
+            "ar": "الغرفة صغيرة لكنها هادئة.",
+            "es": "La [habitación] es pequeña pero tranquila.",
+            "ca": "L'[habitació] és petita però tranquil·la.",
+            "it": "La [stanza] è piccola ma tranquilla."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.bedroom",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛌",
+      "gloss_en": "bedroom",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spain: 'dormitorio' or 'cuarto'; 'alcoba' sounds old-fashioned. Italy: 'camera da letto'. Careful: Italian 'camera' alone means room, not bedroom.",
+      "forms": {
+        "en": {
+          "lemma": "bedroom"
+        },
+        "fr": {
+          "lemma": "chambre",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "غرفة نوم",
+          "vocalized": "غُرْفَة نَوْم",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "dormitorio",
+          "gender": "m",
+          "article": "el",
+          "plural": "dormitorios",
+          "ipa": "doɾmiˈtoɾjo",
+          "alt": [
+            "cuarto",
+            "alcoba"
+          ]
+        },
+        "ca": {
+          "lemma": "dormitori",
+          "gender": "m",
+          "article": "el",
+          "plural": "dormitoris",
+          "ipa": "doɾmiˈtoɾi"
+        },
+        "it": {
+          "lemma": "camera da letto",
+          "gender": "f",
+          "article": "la",
+          "plural": "camere da letto",
+          "ipa": "ˈkaːmera da ˈlɛtto"
+        }
+      },
+      "etymology": [],
+      "links": [
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "'Camera' in Italian is a room, not 'cámara' (camera). Watch this in flat listings."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "'Dormitori' is also used in Catalan, but 'habitació' is the usual word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The flat has two bedrooms and one bathroom.",
+            "fr": "L'appartement a deux chambres et une salle de bain.",
+            "ar": "الشقة فيها غرفتا نوم وحمام واحد.",
+            "es": "El piso tiene dos [dormitorios] y un baño.",
+            "ca": "El pis té dos [dormitoris] i un bany.",
+            "it": "L'appartamento ha due [camere da letto] e un bagno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My bedroom faces the street, so it's noisy.",
+            "fr": "Ma chambre donne sur la rue, donc c'est bruyant.",
+            "ar": "غرفة نومي تطل على الشارع، لذلك هي صاخبة.",
+            "es": "Mi [dormitorio] da a la calle, así que hay ruido.",
+            "ca": "El meu [dormitori] dona al carrer, així que hi ha soroll.",
+            "it": "La mia [camera da letto] dà sulla strada, quindi è rumorosa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.bathroom",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🛁",
+      "gloss_en": "bathroom",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Spain 'aseo' or 'baño' both work. In Italy 'bagno' can also mean toilet, so ask 'dov'è il bagno?' only when you want the room with the shower.",
+      "forms": {
+        "en": {
+          "lemma": "bathroom"
+        },
+        "fr": {
+          "lemma": "salle de bain",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "حمام",
+          "vocalized": "حَمَّام",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "baño",
+          "gender": "m",
+          "article": "el",
+          "plural": "baños",
+          "ipa": "ˈbaɲo",
+          "alt": [
+            "aseo"
+          ]
+        },
+        "ca": {
+          "lemma": "bany",
+          "gender": "m",
+          "article": "el",
+          "plural": "banys",
+          "ipa": "baɲ"
+        },
+        "it": {
+          "lemma": "bagno",
+          "gender": "m",
+          "article": "il",
+          "plural": "bagni",
+          "ipa": "ˈbaɲːo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "baño ~ bany, both from Latin balneum"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "baño ~ bagno"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bathroom has a shower but no bath.",
+            "fr": "La salle de bain a une douche mais pas de baignoire.",
+            "ar": "في الحمام دش لكن ليس فيه حوض استحمام.",
+            "es": "El [baño] tiene ducha pero no bañera.",
+            "ca": "El [bany] té dutxa però no banyera.",
+            "it": "Il [bagno] ha la doccia ma non la vasca."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I use the bathroom before we leave?",
+            "fr": "Je peux utiliser la salle de bain avant de partir ?",
+            "ar": "هل أستطيع استخدام الحمام قبل أن نذهب؟",
+            "es": "¿Puedo usar el [baño] antes de irnos?",
+            "ca": "Puc fer servir el [bany] abans de marxar?",
+            "it": "Posso usare il [bagno] prima di andare?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.kitchen",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍳",
+      "gloss_en": "kitchen",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Shared kitchens are where most flatmate conflicts happen. Ask who cleans it and when.",
+      "forms": {
+        "en": {
+          "lemma": "kitchen"
+        },
+        "fr": {
+          "lemma": "cuisine",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مطبخ",
+          "vocalized": "مَطْبَخ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cocina",
+          "gender": "f",
+          "article": "la",
+          "plural": "cocinas",
+          "ipa": "koˈθina"
+        },
+        "ca": {
+          "lemma": "cuina",
+          "gender": "f",
+          "article": "la",
+          "plural": "cuines",
+          "ipa": "ˈkwinə"
+        },
+        "it": {
+          "lemma": "cucina",
+          "gender": "f",
+          "article": "la",
+          "plural": "cucine",
+          "ipa": "kuˈtʃiːna"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cocina ~ cuisine, both from Latin coquina"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cocina ~ cucina"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The kitchen is shared by all four flatmates.",
+            "fr": "La cuisine est partagée par les quatre colocataires.",
+            "ar": "المطبخ مشترك بين زملاء السكن الأربعة.",
+            "es": "La [cocina] la compartimos los cuatro.",
+            "ca": "La [cuina] la compartim els quatre.",
+            "it": "La [cucina] la condividiamo in quattro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Who left the kitchen like this?",
+            "fr": "Qui a laissé la cuisine dans cet état ?",
+            "ar": "من ترك المطبخ بهذا الشكل؟",
+            "es": "¿Quién ha dejado la [cocina] así?",
+            "ca": "Qui ha deixat la [cuina] així?",
+            "it": "Chi ha lasciato la [cucina] in questo stato?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.living_room",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛋️",
+      "gloss_en": "living room / lounge",
+      "packs": [],
+      "note": "In Spain 'salón' is the living room, the usual name in a flat. In Italy 'salone' is a big hall or showroom. Italian for living room is 'soggiorno'.",
+      "forms": {
+        "en": {
+          "lemma": "living room"
+        },
+        "fr": {
+          "lemma": "salon",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "غرفة الجلوس",
+          "vocalized": "غُرْفَة الجُلُوس",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "salón",
+          "gender": "m",
+          "article": "el",
+          "plural": "salones",
+          "ipa": "saˈlon",
+          "alt": [
+            "sala de estar"
+          ]
+        },
+        "ca": {
+          "lemma": "sala d'estar",
+          "gender": "f",
+          "article": "la",
+          "plural": "sales d'estar",
+          "ipa": "ˈsala desˈtaɾ"
+        },
+        "it": {
+          "lemma": "soggiorno",
+          "gender": "m",
+          "article": "il",
+          "plural": "soggiorni",
+          "ipa": "soˈdʒorno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "salón ~ salon"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'salone' is a big hall. Say 'soggiorno' for a living room."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The living room has a big window.",
+            "fr": "Le salon a une grande fenêtre.",
+            "ar": "غرفة الجلوس فيها نافذة كبيرة.",
+            "es": "El [salón] tiene una ventana grande.",
+            "ca": "La [sala d'estar] té una finestra gran.",
+            "it": "Il [soggiorno] ha una finestra grande."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We watch films in the living room.",
+            "fr": "On regarde des films dans le salon.",
+            "ar": "نشاهد الأفلام في غرفة الجلوس.",
+            "es": "Vemos pelis en el [salón].",
+            "ca": "Mirem pel·lis a la [sala d'estar].",
+            "it": "Guardiamo i film in [soggiorno]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.bed",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🛏️",
+      "gloss_en": "bed",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Gender flip: Spanish 'la cama', French 'le lit', Italian 'il letto'. Always say the article with the word.",
+      "forms": {
+        "en": {
+          "lemma": "bed"
+        },
+        "fr": {
+          "lemma": "lit",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "سرير",
+          "vocalized": "سَرِير",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cama",
+          "gender": "f",
+          "article": "la",
+          "plural": "camas",
+          "ipa": "ˈkama"
+        },
+        "ca": {
+          "lemma": "llit",
+          "gender": "m",
+          "article": "el",
+          "plural": "llits",
+          "ipa": "ʎit"
+        },
+        "it": {
+          "lemma": "letto",
+          "gender": "m",
+          "article": "il",
+          "plural": "letti",
+          "ipa": "ˈlɛtto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Gender flip: 'la cama' vs 'le lit'."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "llit ~ lit, both from Latin lectus"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bed is too small for two people.",
+            "fr": "Le lit est trop petit pour deux personnes.",
+            "ar": "السرير صغير جدا لشخصين.",
+            "es": "La [cama] es demasiado pequeña para dos personas.",
+            "ca": "El [llit] és massa petit per a dues persones.",
+            "it": "Il [letto] è troppo piccolo per due persone."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I need to buy a bed this week.",
+            "fr": "Je dois acheter un lit cette semaine.",
+            "ar": "أحتاج إلى شراء سرير هذا الأسبوع.",
+            "es": "Tengo que comprar una [cama] esta semana.",
+            "ca": "He de comprar un [llit] aquesta setmana.",
+            "it": "Devo comprare un [letto] questa settimana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.wardrobe",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🚪",
+      "gloss_en": "wardrobe / cupboard",
+      "packs": [],
+      "note": "In Spain 'armario' is a wardrobe. In Italy 'armadio' is a wardrobe. Careful: in Spain 'armario' can also be a cupboard in the kitchen.",
+      "forms": {
+        "en": {
+          "lemma": "wardrobe"
+        },
+        "fr": {
+          "lemma": "armoire",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "خزانة",
+          "vocalized": "خِزَانَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "armario",
+          "gender": "m",
+          "article": "el",
+          "plural": "armarios",
+          "ipa": "aɾˈmaɾjo"
+        },
+        "ca": {
+          "lemma": "armari",
+          "gender": "m",
+          "article": "l'",
+          "plural": "armaris",
+          "ipa": "əɾˈmaɾi"
+        },
+        "it": {
+          "lemma": "armadio",
+          "gender": "m",
+          "article": "l'",
+          "plural": "armadi",
+          "ipa": "aɾˈmaːdjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "armario ~ armadio, both from Latin armarium"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'armoire' is feminine, Spanish 'armario' is masculine."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The wardrobe is built into the wall.",
+            "fr": "L'armoire est intégrée au mur.",
+            "ar": "الخزانة مدمجة في الحائط.",
+            "es": "El [armario] está empotrado en la pared.",
+            "ca": "L'[armari] és encastat a la paret.",
+            "it": "L'[armadio] è incassato nel muro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Put your clothes in the wardrobe, there's space.",
+            "fr": "Range tes vêtements dans l'armoire, il y a de la place.",
+            "ar": "ضع ملابسك في الخزانة، فهناك مساحة.",
+            "es": "Pon tu ropa en el [armario], hay sitio.",
+            "ca": "Posa la roba a l'[armari], hi ha lloc.",
+            "it": "Metti i vestiti nell'[armadio], c'è spazio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.sofa",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛋️",
+      "gloss_en": "sofa",
+      "packs": [],
+      "note": "In Italy 'divano' is the sofa. 'Sofà' is also used in Catalan. The French 'canapé' can also mean a sofa.",
+      "forms": {
+        "en": {
+          "lemma": "sofa"
+        },
+        "fr": {
+          "lemma": "canapé",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "أريكة",
+          "vocalized": "أَرِيكَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "sofá",
+          "gender": "m",
+          "article": "el",
+          "plural": "sofás",
+          "ipa": "soˈfa"
+        },
+        "ca": {
+          "lemma": "sofà",
+          "gender": "m",
+          "article": "el",
+          "plural": "sofàs",
+          "ipa": "suˈfa"
+        },
+        "it": {
+          "lemma": "divano",
+          "gender": "m",
+          "article": "il",
+          "plural": "divani",
+          "ipa": "diˈvaːno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'divano' vs Spanish 'sofá'. 'Sofa' in Italy is understood but 'divano' is normal."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "sofá ~ sofà"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The sofa is comfortable but very old.",
+            "fr": "Le canapé est confortable mais très vieux.",
+            "ar": "الأريكة مريحة لكنها قديمة جدا.",
+            "es": "El [sofá] es cómodo pero muy viejo.",
+            "ca": "El [sofà] és còmode però molt vell.",
+            "it": "Il [divano] è comodo ma molto vecchio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's sit on the sofa and watch something.",
+            "fr": "On s'assoit sur le canapé et on regarde un truc.",
+            "ar": "لنجلس على الأريكة ونشاهد شيئاً ما.",
+            "es": "Nos sentamos en el [sofá] y vemos algo.",
+            "ca": "Seiem al [sofà] i mirem alguna cosa.",
+            "it": "Sediamoci sul [divano] e guardiamo qualcosa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.table",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🪑",
+      "gloss_en": "table",
+      "packs": [
+        "bar_cafe",
+        "flat_hunt"
+      ],
+      "note": "Spanish 'mesa' comes from Latin mensa, Catalan 'taula' from Latin tabula. Don't mix them: say 'taula' in Barcelona.",
+      "forms": {
+        "en": {
+          "lemma": "table"
+        },
+        "fr": {
+          "lemma": "table",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "طاولة",
+          "vocalized": "طَاوِلَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "mesa",
+          "gender": "f",
+          "article": "la",
+          "plural": "mesas",
+          "ipa": "ˈmesa"
+        },
+        "ca": {
+          "lemma": "taula",
+          "gender": "f",
+          "article": "la",
+          "plural": "taules",
+          "ipa": "ˈtawlə"
+        },
+        "it": {
+          "lemma": "tavolo",
+          "gender": "m",
+          "article": "il",
+          "plural": "tavoli",
+          "ipa": "ˈtaːvolo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "mesa vs taula: different Latin roots. Don't say 'mesa' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Gender flip: 'la mesa' vs 'il tavolo'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We eat at the table in the kitchen.",
+            "fr": "On mange à la table de la cuisine.",
+            "ar": "نأكل على الطاولة في المطبخ.",
+            "es": "Comemos en la [mesa] de la cocina.",
+            "ca": "Mengem a la [taula] de la cuina.",
+            "it": "Mangiamo al [tavolo] in cucina."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is there a table for four?",
+            "fr": "Y a-t-il une table pour quatre ?",
+            "ar": "هل توجد طاولة لأربعة أشخاص؟",
+            "es": "¿Hay una [mesa] para cuatro personas?",
+            "ca": "Hi ha una [taula] per a quatre persones?",
+            "it": "C'è un [tavolo] per quattro persone?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.chair",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🪑",
+      "gloss_en": "chair",
+      "packs": [],
+      "note": "Three different words: Spanish 'silla', Catalan 'cadira', Italian 'sedia'. A 'silla' is any chair; 'sillón' is an armchair.",
+      "forms": {
+        "en": {
+          "lemma": "chair"
+        },
+        "fr": {
+          "lemma": "chaise",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "كرسي",
+          "vocalized": "كُرْسِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "silla",
+          "gender": "f",
+          "article": "la",
+          "plural": "sillas",
+          "ipa": "ˈsiʎa"
+        },
+        "ca": {
+          "lemma": "cadira",
+          "gender": "f",
+          "article": "la",
+          "plural": "cadires",
+          "ipa": "kəˈðiɾə"
+        },
+        "it": {
+          "lemma": "sedia",
+          "gender": "f",
+          "article": "la",
+          "plural": "sedie",
+          "ipa": "ˈsɛːdja"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "silla vs cadira. Use 'cadira' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "silla vs sedia. Both are feminine, but the words differ."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There are only three chairs for four people.",
+            "fr": "Il n'y a que trois chaises pour quatre personnes.",
+            "ar": "لا توجد إلا ثلاثة كراسي لأربعة أشخاص.",
+            "es": "Solo hay tres [sillas] para cuatro personas.",
+            "ca": "Només hi ha tres [cadires] per a quatre persones.",
+            "it": "Ci sono solo tre [sedie] per quattro persone."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Grab a chair and sit down.",
+            "fr": "Prends une chaise et assieds-toi.",
+            "ar": "خذ كرسياً واجلس.",
+            "es": "Coge una [silla] y siéntate.",
+            "ca": "Agafa una [cadira] i seu.",
+            "it": "Prendi una [sedia] e siediti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.fridge",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧊",
+      "gloss_en": "fridge",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spanish 'nevera' or 'frigorífico' (the formal word); Catalan 'nevera'; Italian 'frigorifero' or 'frigo'. Ask in the flat listing whether a fridge is included.",
+      "forms": {
+        "en": {
+          "lemma": "fridge"
+        },
+        "fr": {
+          "lemma": "réfrigérateur",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ثلاجة",
+          "vocalized": "ثَلَّاجَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "nevera",
+          "gender": "f",
+          "article": "la",
+          "plural": "neveras",
+          "ipa": "neˈβeɾa",
+          "alt": [
+            "frigorífico"
+          ]
+        },
+        "ca": {
+          "lemma": "nevera",
+          "gender": "f",
+          "article": "la",
+          "plural": "neveres",
+          "ipa": "nəˈβeɾə"
+        },
+        "it": {
+          "lemma": "frigorifero",
+          "gender": "m",
+          "article": "il",
+          "plural": "frigoriferi",
+          "ipa": "frigoˈriːfero",
+          "alt": [
+            "frigo"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "nevera in both. Same word, same meaning."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a fridge in the flat?",
+            "fr": "Y a-t-il un réfrigérateur dans l'appartement ?",
+            "ar": "هل توجد ثلاجة في الشقة؟",
+            "es": "¿Hay [nevera] en el piso?",
+            "ca": "Hi ha [nevera] al pis?",
+            "it": "C'è il [frigorifero] nell'appartamento?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The fridge is full of old food.",
+            "fr": "Le frigo est plein de vieille nourriture.",
+            "ar": "الثلاجة مليئة بطعام قديم.",
+            "es": "La [nevera] está llena de comida vieja.",
+            "ca": "La [nevera] és plena de menjar vell.",
+            "it": "Il [frigo] è pieno di cibo vecchio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.washing_machine",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🫧",
+      "gloss_en": "washing machine",
+      "packs": [],
+      "note": "In Barcelona people say 'rentadora', not 'lavadora'. In Italy 'lavatrice'. Check if a washing machine is included before you move in.",
+      "forms": {
+        "en": {
+          "lemma": "washing machine"
+        },
+        "fr": {
+          "lemma": "machine à laver",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "غسالة",
+          "vocalized": "غَسَّالَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "lavadora",
+          "gender": "f",
+          "article": "la",
+          "plural": "lavadoras",
+          "ipa": "laβaˈðoɾa"
+        },
+        "ca": {
+          "lemma": "rentadora",
+          "gender": "f",
+          "article": "la",
+          "plural": "rentadores",
+          "ipa": "ɾəntəˈðoɾə"
+        },
+        "it": {
+          "lemma": "lavatrice",
+          "gender": "f",
+          "article": "la",
+          "plural": "lavatrici",
+          "ipa": "lavaˈtriːtʃe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "lavadora vs rentadora. Barcelona uses 'rentadora'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "lavadora and machine à laver both refer to the same appliance. Watch the French 'machine' word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The flat has a washing machine in the bathroom.",
+            "fr": "L'appartement a une machine à laver dans la salle de bain.",
+            "ar": "في الشقة غسالة في الحمام.",
+            "es": "El piso tiene [lavadora] en el baño.",
+            "ca": "El pis té [rentadora] al bany.",
+            "it": "L'appartamento ha la [lavatrice] in bagno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can we run the washing machine tonight?",
+            "fr": "On peut lancer la machine à laver ce soir ?",
+            "ar": "هل يمكننا تشغيل الغسالة الليلة؟",
+            "es": "¿Ponemos la [lavadora] esta noche?",
+            "ca": "Posem la [rentadora] aquesta nit?",
+            "it": "Mettiamo in funzione la [lavatrice] stasera?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.key",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🗝️",
+      "gloss_en": "key",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Get a copy of every key on the first day, and ask who has spare keys. Locks may be changed when a tenant leaves.",
+      "forms": {
+        "en": {
+          "lemma": "key"
+        },
+        "fr": {
+          "lemma": "clé",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مفتاح",
+          "vocalized": "مِفْتَاح",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "llave",
+          "gender": "f",
+          "article": "la",
+          "plural": "llaves",
+          "ipa": "ˈʎaβe"
+        },
+        "ca": {
+          "lemma": "clau",
+          "gender": "f",
+          "article": "la",
+          "plural": "claus",
+          "ipa": "klau"
+        },
+        "it": {
+          "lemma": "chiave",
+          "gender": "f",
+          "article": "la",
+          "plural": "chiavi",
+          "ipa": "ˈkjaːve"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "llave vs clau. Both mean key but use different words."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "chiave and clé both derive from Latin clavis, but the forms diverged."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Here are your keys, the front door and the flat.",
+            "fr": "Voici tes clés : la porte d'entrée et l'appartement.",
+            "ar": "هذه مفاتيحك: باب المدخل والشقة.",
+            "es": "Aquí tienes las [llaves]: la puerta de la calle y el piso.",
+            "ca": "Aquí tens les [claus]: la porta del carrer i el pis.",
+            "it": "Ecco le [chiavi]: il portone e l'appartamento."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did you lose your key already?",
+            "fr": "Tu as déjà perdu ta clé ?",
+            "ar": "هل فقدت مفتاحك بالفعل؟",
+            "es": "¿Ya has perdido la [llave]?",
+            "ca": "Ja has perdut la [clau]?",
+            "it": "Hai già perso la [chiave]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.carpet",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧶",
+      "gloss_en": "carpet / rug",
+      "packs": [],
+      "note": "Spain: 'alfombra' is a rug or carpet. Catalan 'catifa' is a carpet; Italian 'tappeto' is a rug. Be careful with 'moqueta' (fitted carpet), a different word.",
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "al-ḥanbal",
+          "form_native": "الحنبل",
+          "gloss": "carpet (uncertain form)",
+          "note": "Arabic origin is widely accepted for alfombra, but the exact source word is uncertain, so treat this as a hint, not a rule.",
+          "confidence": "low"
+        }
+      ],
+      "forms": {
+        "en": {
+          "lemma": "carpet"
+        },
+        "fr": {
+          "lemma": "tapis",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "سجادة",
+          "vocalized": "سَجَّادَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "alfombra",
+          "gender": "f",
+          "article": "la",
+          "plural": "alfombras",
+          "ipa": "alˈfombɾa"
+        },
+        "ca": {
+          "lemma": "catifa",
+          "gender": "f",
+          "article": "la",
+          "plural": "catifes",
+          "ipa": "kəˈtifə"
+        },
+        "it": {
+          "lemma": "tappeto",
+          "gender": "m",
+          "article": "il",
+          "plural": "tappeti",
+          "ipa": "tapˈpɛːto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'alfombra' is a rug, French 'tapis' also. The 'moquette' is a fitted carpet."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There's a carpet in the living room.",
+            "fr": "Il y a un tapis dans le salon.",
+            "ar": "توجد سجادة في غرفة الجلوس.",
+            "es": "Hay una [alfombra] en el salón.",
+            "ca": "Hi ha una [catifa] a la sala d'estar.",
+            "it": "C'è un [tappeto] in soggiorno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Take your shoes off, the carpet is new.",
+            "fr": "Enlève tes chaussures, le tapis est neuf.",
+            "ar": "اخلع حذاءك، فالسجادة جديدة.",
+            "es": "Quítate los zapatos, la [alfombra] es nueva.",
+            "ca": "Treu-te les sabates, la [catifa] és nova.",
+            "it": "Togliti le scarpe, il [tappeto] è nuovo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.pantry",
+      "subtheme": "rooms_furniture",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🥫",
+      "gloss_en": "pantry / larder cupboard",
+      "packs": [],
+      "note": "A kitchen cupboard for dry food. A familiar Arabic loan in Spanish. Catalan 'rebost' is the storeroom for food.",
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "al-khizāna",
+          "form_native": "الخزانة",
+          "gloss": "storeroom, cupboard",
+          "note": "Arabic loan: al- + khizāna (storeroom). Same al- pattern as alcoba and almohada.",
+          "confidence": "medium"
+        }
+      ],
+      "forms": {
+        "en": {
+          "lemma": "pantry"
+        },
+        "fr": {
+          "lemma": "placard",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "خزانة",
+          "vocalized": "خِزَانَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "alacena",
+          "gender": "f",
+          "article": "la",
+          "plural": "alacenas",
+          "ipa": "alaˈθena",
+          "alt": [
+            "despensa"
+          ]
+        },
+        "ca": {
+          "lemma": "rebost",
+          "gender": "m",
+          "article": "el",
+          "plural": "rebosts",
+          "ipa": "rəˈβɔst",
+          "alt": [
+            "armariet"
+          ]
+        },
+        "it": {
+          "lemma": "dispensa",
+          "gender": "f",
+          "article": "la",
+          "plural": "dispense",
+          "ipa": "disˈpɛnsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "alacena comes from Arabic al-khizāna (storeroom), like the Arabic word for wardrobe."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'rebost' vs Spanish 'alacena': both food cupboards, different words."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The pasta is in the cupboard above the pantry.",
+            "fr": "Les pâtes sont dans le placard au-dessus.",
+            "ar": "المعكرونة في الخزانة فوق المطبخ.",
+            "es": "La pasta está en la [alacena] de arriba.",
+            "ca": "La pasta és al [rebost] de dalt.",
+            "it": "La pasta è nella [dispensa] di sopra."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "There's rice in the pantry.",
+            "fr": "Il y a du riz dans le placard.",
+            "ar": "يوجد أرز في الخزانة.",
+            "es": "Hay arroz en la [alacena].",
+            "ca": "Hi ha arròs al [rebost].",
+            "it": "C'è del riso nella [dispensa]."
+          }
+        }
+      ]
+    }
+  ]
+}

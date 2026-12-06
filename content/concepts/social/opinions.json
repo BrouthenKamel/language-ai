@@ -1,0 +1,1039 @@
+{
+  "schema_version": 1,
+  "theme": "social",
+  "concepts": [
+    {
+      "id": "social.i_think_that",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "I think that",
+      "packs": [],
+      "note": "Spanish 'creo que' is a soft opinion. 'Pienso que' sounds firmer. Italian 'penso che' takes the subjunctive after it.",
+      "forms": {
+        "en": {
+          "lemma": "I think that"
+        },
+        "fr": {
+          "lemma": "Je pense que"
+        },
+        "ar": {
+          "lemma": "أعتقد أن",
+          "vocalized": "أَعْتَقِدُ أَنَّ"
+        },
+        "es": {
+          "lemma": "Creo que",
+          "ipa": "ˈkɾeo ke"
+        },
+        "ca": {
+          "lemma": "Crec que",
+          "ipa": "ˈkɾɛk kə"
+        },
+        "it": {
+          "lemma": "Penso che",
+          "ipa": "ˈpɛnso ke"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "credere",
+          "gloss": "to believe",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'creo que' (I believe) and Italian 'penso che' (I think) use different verbs. Keep 'creer' for opinions in Spanish."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I think that it's a good film.",
+            "fr": "Je pense que c'est un bon film.",
+            "ar": "أعتقد أنه فيلم جيد.",
+            "es": "[Creo que] es una buena película.",
+            "ca": "[Crec que] és una bona pel·lícula.",
+            "it": "[Penso che] sia un bel film."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I think that we should book a table.",
+            "fr": "Je pense qu'on devrait réserver une table.",
+            "ar": "أعتقد أنه ينبغي أن نحجز طاولة.",
+            "es": "[Creo que] deberíamos reservar una mesa.",
+            "ca": "[Crec que] hauríem de reservar una taula.",
+            "it": "[Penso che] dovremmo prenotare un tavolo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.in_my_opinion",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "in my opinion",
+      "packs": [],
+      "note": "Spanish 'para mí' is the casual version. Italian 'secondo me' literally means 'according to me'.",
+      "forms": {
+        "en": {
+          "lemma": "In my opinion"
+        },
+        "fr": {
+          "lemma": "À mon avis"
+        },
+        "ar": {
+          "lemma": "في رأيي",
+          "vocalized": "فِي رَأْيِي"
+        },
+        "es": {
+          "lemma": "En mi opinión",
+          "alt": [
+            "Para mí"
+          ],
+          "ipa": "en mi opiˈnjon"
+        },
+        "ca": {
+          "lemma": "Segons jo",
+          "alt": [
+            "Per a mi"
+          ],
+          "ipa": "səˈɣons ˈʒo"
+        },
+        "it": {
+          "lemma": "Secondo me",
+          "ipa": "seˈkondo me"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "opinión and opinion come from Latin opinio. Same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'secondo me' and Spanish 'para mí' are not word-for-word. Don't translate 'secondo' as 'segundo'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "In my opinion, the metro is faster than the bus.",
+            "fr": "À mon avis, le métro est plus rapide que le bus.",
+            "ar": "في رأيي، المترو أسرع من الحافلة.",
+            "es": "[En mi opinión], el metro es más rápido que el autobús.",
+            "ca": "[Segons jo], el metro és més ràpid que l'autobús.",
+            "it": "[Secondo me], il metrò è più veloce dell'autobus."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "For me, this is the best bar.",
+            "fr": "Pour moi, c'est le meilleur bar.",
+            "ar": "بالنسبة لي، هذا أفضل مقهى.",
+            "es": "[Para mí], este es el mejor bar.",
+            "ca": "[Per a mi], aquest és el millor bar.",
+            "it": "[Secondo me], questo è il miglior bar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.i_agree",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "I agree",
+      "packs": [],
+      "note": "Spanish uses 'estar de acuerdo' (estar, a state). Use 'estoy' with the verb 'estar' every time.",
+      "forms": {
+        "en": {
+          "lemma": "I agree"
+        },
+        "fr": {
+          "lemma": "Je suis d'accord"
+        },
+        "ar": {
+          "lemma": "أنا موافق",
+          "vocalized": "أَنَا مُوَافِقٌ"
+        },
+        "es": {
+          "lemma": "Estoy de acuerdo",
+          "ipa": "esˈtoj de aˈkweɾðo"
+        },
+        "ca": {
+          "lemma": "Estic d'acord",
+          "ipa": "əsˈtik dəˈkɔɾ"
+        },
+        "it": {
+          "lemma": "Sono d'accordo",
+          "ipa": "ˈsɔno dakˈkɔrdo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "accordare",
+          "gloss": "to agree, to tune",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "acuerdo and accordo both come from Latin accordare."
+        },
+        {
+          "a": "fr",
+          "b": "ca",
+          "type": "cognate",
+          "note": "d'accord and d'acord are the same phrase."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I agree with you, the bus is slow.",
+            "fr": "Je suis d'accord avec toi, le bus est lent.",
+            "ar": "أنا موافق معك، الحافلة بطيئة.",
+            "es": "[Estoy de acuerdo] contigo, el autobús es lento.",
+            "ca": "[Estic d'acord] amb tu, l'autobús és lent.",
+            "it": "[Sono d'accordo] con te, l'autobus è lento."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm not sure, but I agree with the decision.",
+            "fr": "Je ne suis pas sûr, mais je suis d'accord avec la décision.",
+            "ar": "لست متأكداً، لكنني موافق على القرار.",
+            "es": "No estoy seguro, pero [estoy de acuerdo] con la decisión.",
+            "ca": "No n'estic segur, però [estic d'acord] amb la decisió.",
+            "it": "Non sono sicuro, ma [sono d'accordo] con la decisione."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.i_disagree",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "I disagree",
+      "packs": [],
+      "note": "Soften it with a reason. In Spain you can say 'Pues no sé...' first.",
+      "forms": {
+        "en": {
+          "lemma": "I disagree"
+        },
+        "fr": {
+          "lemma": "Je ne suis pas d'accord"
+        },
+        "ar": {
+          "lemma": "لا أوافق",
+          "vocalized": "لَا أُوَافِقُ"
+        },
+        "es": {
+          "lemma": "No estoy de acuerdo",
+          "ipa": "no esˈtoj de aˈkweɾðo"
+        },
+        "ca": {
+          "lemma": "No estic d'acord",
+          "ipa": "nu əsˈtik dəˈkɔɾ"
+        },
+        "it": {
+          "lemma": "Non sono d'accordo",
+          "ipa": "non ˈsɔno dakˈkɔrdo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same structure as 'I agree': acuerdo and accordo come from accordare."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I disagree. The metro is more expensive.",
+            "fr": "Je ne suis pas d'accord. Le métro est plus cher.",
+            "ar": "لا أوافق. المترو أغلى.",
+            "es": "[No estoy de acuerdo]. El metro es más caro.",
+            "ca": "[No estic d'acord]. El metro és més car.",
+            "it": "[Non sono d'accordo]. Il metrò è più caro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, I disagree with you on that.",
+            "fr": "Désolé, je ne suis pas d'accord avec toi là-dessus.",
+            "ar": "آسف، لا أوافقك على ذلك.",
+            "es": "Perdona, [no estoy de acuerdo] contigo en eso.",
+            "ca": "Perdona, [no estic d'acord] amb tu en això.",
+            "it": "Scusa, [non sono d'accordo] con te su questo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.it_depends",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "it depends",
+      "packs": [],
+      "note": "A useful non-answer. Spanish 'depende' and Italian 'dipende' take 'de/da' after: 'depende del tiempo'.",
+      "forms": {
+        "en": {
+          "lemma": "It depends"
+        },
+        "fr": {
+          "lemma": "Ça dépend"
+        },
+        "ar": {
+          "lemma": "يتوقف على ذلك",
+          "vocalized": "يَتَوَقَّفُ عَلَى ذَلِكَ"
+        },
+        "es": {
+          "lemma": "Depende",
+          "ipa": "deˈpende"
+        },
+        "ca": {
+          "lemma": "Depèn",
+          "ipa": "dəˈpɛn"
+        },
+        "it": {
+          "lemma": "Dipende",
+          "ipa": "diˈpɛnde"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "depender and dipendere come from Latin dependere."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the flat expensive? It depends.",
+            "fr": "L'appartement est cher ? Ça dépend.",
+            "ar": "هل الشقة غالية؟ يتوقف على ذلك.",
+            "es": "¿El piso es caro? [Depende].",
+            "ca": "És car el pis? [Depèn].",
+            "it": "L'appartamento è caro? [Dipende]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do we walk or take the bus? It depends on the weather.",
+            "fr": "On y va à pied ou en bus ? Ça dépend du temps.",
+            "ar": "نذهب مشياً أم بالحافلة؟ يتوقف ذلك على الطقس.",
+            "es": "¿Vamos andando o en autobús? [Depende] del tiempo.",
+            "ca": "Anem caminant o amb autobús? [Depèn] del temps.",
+            "it": "Andiamo a piedi o in autobus? [Dipende] dal tempo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.no_way",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "no way!",
+      "packs": [],
+      "note": "Informal disbelief. Use it with friends, not in a formal setting.",
+      "forms": {
+        "en": {
+          "lemma": "No way!"
+        },
+        "fr": {
+          "lemma": "Sans blague !"
+        },
+        "ar": {
+          "lemma": "لا يُصدَّق!",
+          "vocalized": "لَا يُصَدَّقُ!"
+        },
+        "es": {
+          "lemma": "¡No me digas!",
+          "ipa": "no me ˈdiɣas"
+        },
+        "ca": {
+          "lemma": "No em diguis!",
+          "ipa": "nu əm ˈdiɣis"
+        },
+        "it": {
+          "lemma": "Ma dai!",
+          "ipa": "ma ˈdai"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'No me digas' (don't tell me) and French 'Sans blague' (no joke) are literal opposites in structure. Use the local phrase."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I passed the exam! No way!",
+            "fr": "J'ai réussi l'examen ! Sans blague !",
+            "ar": "نجحت في الامتحان! لا يُصدَّق!",
+            "es": "¡He aprobado! ¡[No me digas]!",
+            "ca": "He aprovat! [No em diguis]!",
+            "it": "Ho passato l'esame! [Ma dai]!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "She's moving to Madrid? No way!",
+            "fr": "Elle déménage à Madrid ? Sans blague !",
+            "ar": "هل ستنتقل إلى مدريد؟ لا يُصدَّق!",
+            "es": "¿Se va a Madrid? ¡[No me digas]!",
+            "ca": "Se'n va a Madrid? [No em diguis]!",
+            "it": "Si trasferisce a Madrid? [Ma dai]!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.cool",
+      "subtheme": "opinions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "cool",
+      "packs": [],
+      "note": "Slang for 'cool'. 'Guay' and 'mola' are informal in Spain. 'Figo' is Italian slang. Use these with friends only.",
+      "forms": {
+        "en": {
+          "lemma": "Cool"
+        },
+        "fr": {
+          "lemma": "Cool",
+          "alt": [
+            "Sympa"
+          ],
+          "register": "informal"
+        },
+        "ar": {
+          "lemma": "رائع",
+          "vocalized": "رَائِعٌ"
+        },
+        "es": {
+          "lemma": "Guay",
+          "alt": [
+            "Mola"
+          ],
+          "ipa": "ˈɣwaj",
+          "register": "informal"
+        },
+        "ca": {
+          "lemma": "Mola",
+          "alt": [
+            "Xulo"
+          ],
+          "ipa": "ˈmɔlə",
+          "register": "informal"
+        },
+        "it": {
+          "lemma": "Figo",
+          "ipa": "ˈfiɡo",
+          "register": "slang"
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "loan",
+          "note": "'Cool' came into French from English. Same word."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Both are informal. 'Mola' is common in Catalonia and Spain; 'guay' is more typical of central Spain."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "This bar is so cool!",
+            "fr": "Ce bar est trop cool !",
+            "ar": "هذا المقهى رائع!",
+            "es": "¡Este bar es [guay]!",
+            "ca": "Aquest bar [mola]!",
+            "it": "Questo bar è [figo]!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The concert was cool. You should have come.",
+            "fr": "Le concert était cool. Tu aurais dû venir.",
+            "ar": "كان الحفل رائعاً. كان يجب أن تأتي.",
+            "es": "El concierto fue [guay]. Deberías haber venido.",
+            "ca": "El concert va ser [mola]. Hauries d'haver vingut.",
+            "it": "Il concerto era [figo]. Dovevi venire."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.dai",
+      "subtheme": "opinions",
+      "pos": "interj",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "come on!",
+      "packs": [],
+      "note": "Encouragement, impatience or friendly pressure. Italian 'dai' is the everyday form. Spanish 'venga' and Catalan 'vinga' do the same job.",
+      "forms": {
+        "en": {
+          "lemma": "Come on!"
+        },
+        "fr": {
+          "lemma": "Allez !"
+        },
+        "ar": {
+          "lemma": "هيا",
+          "vocalized": "هَيَّا"
+        },
+        "es": {
+          "lemma": "Venga",
+          "ipa": "ˈbeŋɡa",
+          "register": "informal"
+        },
+        "ca": {
+          "lemma": "Vinga",
+          "ipa": "ˈviŋɡə",
+          "register": "informal"
+        },
+        "it": {
+          "lemma": "Dai",
+          "ipa": "dai",
+          "register": "informal"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "venga and vinga both come from the subjunctive of Latin venire. Same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'dai' (give) and Spanish 'venga' (come) are different words for the same push."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come on, just one more song!",
+            "fr": "Allez, encore une chanson !",
+            "ar": "هيا، أغنية واحدة أخرى!",
+            "es": "¡[Venga], una canción más!",
+            "ca": "[Vinga], una cançó més!",
+            "it": "[Dai], un'altra canzone!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come on, don't be sad, we'll see each other next week!",
+            "fr": "Allez, ne sois pas triste, on se voit la semaine prochaine !",
+            "ar": "هيا، لا تحزن، نلتقي الأسبوع القادم!",
+            "es": "¡[Venga], no te pongas triste, nos vemos la semana que viene!",
+            "ca": "[Vinga], no et posis trista, ens veiem la setmana que ve!",
+            "it": "[Dai], non essere triste, ci vediamo la settimana prossima!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.boh",
+      "subtheme": "opinions",
+      "pos": "interj",
+      "cefr": "B1",
+      "freq": 3,
+      "gloss_en": "dunno / no idea",
+      "packs": [],
+      "note": "Italian 'boh' is a shrug. Spanish and Catalan 'ni idea' is the phrase; 'ni idea' is informal.",
+      "forms": {
+        "en": {
+          "lemma": "No idea"
+        },
+        "fr": {
+          "lemma": "Aucune idée"
+        },
+        "ar": {
+          "lemma": "لا أعلم",
+          "vocalized": "لَا أَعْلَمُ"
+        },
+        "es": {
+          "lemma": "Ni idea",
+          "ipa": "ni iˈðea",
+          "register": "informal"
+        },
+        "ca": {
+          "lemma": "Ni idea",
+          "ipa": "ni iˈðeə",
+          "register": "informal"
+        },
+        "it": {
+          "lemma": "Boh",
+          "ipa": "bɔ",
+          "register": "slang"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "idea and idée both come from Latin idea."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'ni idea' is a full phrase; Italian 'boh' is a one-word shrug."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where's the bank? No idea.",
+            "fr": "Où est la banque ? Aucune idée.",
+            "ar": "أين البنك؟ لا أعلم.",
+            "es": "¿Dónde está el banco? —[Ni idea].",
+            "ca": "On és el banc? —[Ni idea].",
+            "it": "Dov'è la banca? —[Boh]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Will it rain tomorrow? Boh, who knows.",
+            "fr": "Il va pleuvoir demain ? Bof, qui sait.",
+            "ar": "هل ستمطر غداً؟ لا أعلم، من يدري.",
+            "es": "¿Lloverá mañana? —[Ni idea], quién sabe.",
+            "ca": "Plourà demà? —[Ni idea], qui ho sap.",
+            "it": "Pioverà domani? —[Boh], chissà."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.i_mean",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "I mean / that is",
+      "packs": [],
+      "note": "Use it to correct or clarify yourself. Spanish 'o sea' is used constantly in Spain.",
+      "forms": {
+        "en": {
+          "lemma": "I mean"
+        },
+        "fr": {
+          "lemma": "C'est-à-dire"
+        },
+        "ar": {
+          "lemma": "أي",
+          "vocalized": "أَيْ"
+        },
+        "es": {
+          "lemma": "O sea",
+          "ipa": "o ˈsea"
+        },
+        "ca": {
+          "lemma": "És a dir",
+          "ipa": "ˈɛz ə ˈdiɾ"
+        },
+        "it": {
+          "lemma": "Cioè",
+          "ipa": "tʃoˈɛ"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'o sea' (or be) and Italian 'cioè' (that is) are different words for the same clarification."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm not coming, I mean, not tonight.",
+            "fr": "Je ne viens pas, c'est-à-dire, pas ce soir.",
+            "ar": "لن أحضر، أي، ليس الليلة.",
+            "es": "No voy, [o sea], no esta noche.",
+            "ca": "No hi vaig, [és a dir], no aquesta nit.",
+            "it": "Non vengo, [cioè], non stasera."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "He's a genius, I mean, he's very clever.",
+            "fr": "C'est un génie, c'est-à-dire qu'il est très intelligent.",
+            "ar": "إنه عبقري، أي إنه ذكي جداً.",
+            "es": "Es un genio, [o sea], es muy listo.",
+            "ca": "És un geni, [és a dir], és molt espavilat.",
+            "it": "È un genio, [cioè], è molto sveglio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.honestly",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "honestly",
+      "packs": [],
+      "note": "Opens a frank opinion. Use it when you are about to say something the other person may not like.",
+      "forms": {
+        "en": {
+          "lemma": "Honestly"
+        },
+        "fr": {
+          "lemma": "Franchement"
+        },
+        "ar": {
+          "lemma": "بصراحة",
+          "vocalized": "بِصَرَاحَةٍ"
+        },
+        "es": {
+          "lemma": "La verdad es que",
+          "ipa": "la βeɾˈðað es ke"
+        },
+        "ca": {
+          "lemma": "La veritat és que",
+          "ipa": "la vəɾiˈtat ˈɛz kə"
+        },
+        "it": {
+          "lemma": "A dire il vero",
+          "ipa": "a ˈdire il ˈvɛro"
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "cognate",
+          "note": "franchement and francamente come from Latin franca (frank, open)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Honestly, I think the film was too long.",
+            "fr": "Franchement, je trouve le film trop long.",
+            "ar": "بصراحة، أعتقد أن الفيلم كان طويلاً جداً.",
+            "es": "[La verdad es que] creo que la película era muy larga.",
+            "ca": "[La veritat és que] crec que la pel·lícula era molt llarga.",
+            "it": "[A dire il vero] penso che il film fosse troppo lungo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Honestly, I don't really like sushi.",
+            "fr": "Franchement, je n'aime pas trop les sushis.",
+            "ar": "بصراحة، لا أحب السوشي كثيراً.",
+            "es": "[La verdad es que] no me gusta el sushi.",
+            "ca": "[La veritat és que] no m'agrada gaire el sushi.",
+            "it": "[A dire il vero] non mi piace molto il sushi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.thats_true",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "that's true",
+      "packs": [],
+      "note": "Spanish 'verdad' comes from veritas (noun); Italian 'vero' comes from verus (adjective). Different roots.",
+      "forms": {
+        "en": {
+          "lemma": "That's true"
+        },
+        "fr": {
+          "lemma": "C'est vrai"
+        },
+        "ar": {
+          "lemma": "هذا صحيح",
+          "vocalized": "هَذَا صَحِيحٌ"
+        },
+        "es": {
+          "lemma": "Es verdad",
+          "ipa": "es βeɾˈðað"
+        },
+        "ca": {
+          "lemma": "És veritat",
+          "ipa": "ˈɛz vəɾiˈtat"
+        },
+        "it": {
+          "lemma": "È vero",
+          "ipa": "ɛ ˈvɛro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'verdad' (from veritas) and Italian 'vero' (from verus) have different roots. Same meaning, different base."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "cognate",
+          "note": "vrai and vero both come from Latin verus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's true, the metro is always full.",
+            "fr": "C'est vrai, le métro est toujours plein.",
+            "ar": "هذا صحيح، المترو دائماً مزدحم.",
+            "es": "[Es verdad], el metro siempre está lleno.",
+            "ca": "[És veritat], el metro sempre està ple.",
+            "it": "[È vero], il metrò è sempre pieno."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You're right, that's true.",
+            "fr": "Tu as raison, c'est vrai.",
+            "ar": "أنت محق، هذا صحيح.",
+            "es": "Tienes razón, [es verdad].",
+            "ca": "Tens raó, [és veritat].",
+            "it": "Hai ragione, [è vero]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.i_m_not_sure",
+      "subtheme": "opinions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "I'm not sure",
+      "packs": [],
+      "note": "Spanish 'seguro' also means insurance and safe. Italian 'sicuro' means sure. Keep the adjective for each language.",
+      "forms": {
+        "en": {
+          "lemma": "I'm not sure"
+        },
+        "fr": {
+          "lemma": "Je ne suis pas sûr"
+        },
+        "ar": {
+          "lemma": "لست متأكداً",
+          "vocalized": "لَسْتُ مُتَأَكِّدًا"
+        },
+        "es": {
+          "lemma": "No estoy seguro",
+          "ipa": "no esˈtoj seˈɣuɾo"
+        },
+        "ca": {
+          "lemma": "No n'estic segur",
+          "ipa": "nu nəsˈtik səˈɣuɾ"
+        },
+        "it": {
+          "lemma": "Non sono sicuro",
+          "ipa": "non ˈsɔno siˈkuɾo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "seguro and sicuro both come from Latin securus. Spanish 'seguro' also means insurance."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm not sure. Ask Marta.",
+            "fr": "Je ne suis pas sûr, demande à Marta.",
+            "ar": "لست متأكداً، اسأل مارتا.",
+            "es": "[No estoy seguro], pregunta a Marta.",
+            "ca": "[No n'estic segur], pregunta-ho a la Marta.",
+            "it": "[Non sono sicuro], chiedi a Marta."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm not sure the restaurant is open today.",
+            "fr": "Je ne suis pas sûr que le restaurant soit ouvert aujourd'hui.",
+            "ar": "لست متأكداً أن المطعم مفتوح اليوم.",
+            "es": "[No estoy seguro] de que el restaurante esté abierto hoy.",
+            "ca": "[No n'estic segur] que el restaurant estigui obert avui.",
+            "it": "[Non sono sicuro] che il ristorante sia aperto oggi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.ojala",
+      "subtheme": "opinions",
+      "pos": "interj",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "I hope / if only",
+      "packs": [],
+      "note": "Expresses hope or a wish. Its root is the Arabic phrase law shāʾa Allāh (if God wills). Italian 'magari' is the equivalent.",
+      "forms": {
+        "en": {
+          "lemma": "I hope"
+        },
+        "fr": {
+          "lemma": "Pourvu que"
+        },
+        "ar": {
+          "lemma": "أتمنى",
+          "vocalized": "أَتَمَنَّى"
+        },
+        "es": {
+          "lemma": "Ojalá",
+          "ipa": "oxaˈla"
+        },
+        "ca": {
+          "lemma": "Ojalà",
+          "ipa": "uʒəˈla"
+        },
+        "it": {
+          "lemma": "Magari",
+          "ipa": "ˈmaɡaɾi"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "ar",
+          "form": "law shāʾa Allāh",
+          "form_native": "لَوْ شَاءَ ٱللَّهُ",
+          "gloss": "if God wills",
+          "note": "Same Arabic phrase as the modern 'in shā' Allāh'. Your Arabic gives you the root.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "Ojalá comes from Arabic law shāʾa Allāh (if God wills). Your Arabic gives you this one for free."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Ojalà is the same Arabic loan in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I hope it doesn't rain tomorrow.",
+            "fr": "J'espère qu'il ne pleuvra pas demain.",
+            "ar": "أتمنى ألا تمطر غداً.",
+            "es": "[Ojalá] no llueva mañana.",
+            "ca": "[Ojalà] no plogui demà.",
+            "it": "[Magari] non piova domani."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I hope we pass the exam!",
+            "fr": "Pourvu qu'on réussisse l'examen !",
+            "ar": "أتمنى أن ننجح في الامتحان!",
+            "es": "¡[Ojalá] aprobemos el examen!",
+            "ca": "[Ojalà] aprovem l'examen!",
+            "it": "[Magari] passiamo l'esame!"
+          }
+        }
+      ]
+    }
+  ]
+}

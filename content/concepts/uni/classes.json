@@ -10,37 +10,91 @@
       "freq": 5,
       "emoji": "🧑‍🏫",
       "gloss_en": "lecture (a class session with a professor)",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "A 'clase' in Spain or a 'lezione' in Italy is the same thing: the session where the professor talks. In French 'cours' means lecture, but 'classe' means a school year group, so don't use it at uni.",
       "forms": {
-        "en": {"lemma": "lecture"},
-        "fr": {"lemma": "cours", "gender": "m", "article": "le", "plural": "cours"},
-        "ar": {"lemma": "محاضرة", "vocalized": "مُحَاضَرَة", "gender": "f"},
-        "es": {"lemma": "clase", "gender": "f", "article": "la", "plural": "clases", "ipa": "ˈklase"},
-        "ca": {"lemma": "classe", "gender": "f", "article": "la", "plural": "classes", "ipa": "ˈklasə"},
-        "it": {"lemma": "lezione", "gender": "f", "article": "la", "plural": "lezioni", "ipa": "letˈtsjone"}
+        "en": {
+          "lemma": "lecture"
+        },
+        "fr": {
+          "lemma": "cours",
+          "gender": "m",
+          "article": "le",
+          "plural": "cours"
+        },
+        "ar": {
+          "lemma": "محاضرة",
+          "vocalized": "مُحَاضَرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "clase",
+          "gender": "f",
+          "article": "la",
+          "plural": "clases",
+          "ipa": "ˈklase"
+        },
+        "ca": {
+          "lemma": "classe",
+          "gender": "f",
+          "article": "la",
+          "plural": "classes",
+          "ipa": "ˈklasə"
+        },
+        "it": {
+          "lemma": "lezione",
+          "gender": "f",
+          "article": "la",
+          "plural": "lezioni",
+          "ipa": "letˈtsjone"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "clase ~ classe."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'clase' vs French 'cours'. In French uni talk you say 'cours'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "clase (from classis) vs lezione (from lectio). Different roots."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "clase ~ classe."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'clase' vs French 'cours'. In French uni talk you say 'cours'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "clase (from classis) vs lezione (from lectio). Different roots."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "The statistics lecture starts at nine.",
-          "fr": "Le cours de statistiques commence à neuf heures.",
-          "ar": "تبدأ محاضرة الإحصاء في التاسعة.",
-          "es": "La [clase] de estadística empieza a las nueve.",
-          "ca": "La [classe] d'estadística comença a les nou.",
-          "it": "La [lezione] di statistica inizia alle nove."}},
-        {"register": "neutral", "text": {
-          "en": "Lectures are in the morning, Monday to Thursday.",
-          "fr": "Les cours ont lieu le matin, du lundi au jeudi.",
-          "ar": "تُعقد المحاضرات صباحًا من الاثنين إلى الخميس.",
-          "es": "Las [clases] son por la mañana, de lunes a jueves.",
-          "ca": "Les [classes] són al matí, de dilluns a dijous.",
-          "it": "Le [lezioni] sono al mattino, dal lunedì al giovedì."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "The statistics lecture starts at nine.",
+            "fr": "Le cours de statistiques commence à neuf heures.",
+            "ar": "تبدأ محاضرة الإحصاء في التاسعة.",
+            "es": "La [clase] de estadística empieza a las nueve.",
+            "ca": "La [classe] d'estadística comença a les nou.",
+            "it": "La [lezione] di statistica inizia alle nove."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Lectures are in the morning, Monday to Thursday.",
+            "fr": "Les cours ont lieu le matin, du lundi au jeudi.",
+            "ar": "تُعقد المحاضرات صباحًا من الاثنين إلى الخميس.",
+            "es": "Las [clases] son por la mañana, de lunes a jueves.",
+            "ca": "Les [classes] són al matí, de dilluns a dijous.",
+            "it": "Le [lezioni] sono al mattino, dal lunedì al giovedì."
+          }
+        }
       ]
     },
     {
@@ -54,33 +108,80 @@
       "packs": [],
       "note": "A seminar is smaller and more discussion-based than a lecture. In Italy 'seminario' is also a one-off talk open to anyone, often free, which is a good way to hear native speakers in an academic setting.",
       "forms": {
-        "en": {"lemma": "seminar"},
-        "fr": {"lemma": "séminaire", "gender": "m", "article": "le", "plural": "séminaires"},
-        "ar": {"lemma": "حلقة دراسية", "vocalized": "حَلْقَة دِرَاسِيَّة", "gender": "f"},
-        "es": {"lemma": "seminario", "gender": "m", "article": "el", "plural": "seminarios", "ipa": "seminaˈɾjo"},
-        "ca": {"lemma": "seminari", "gender": "m", "article": "el", "plural": "seminaris", "ipa": "səmiˈnaɾi"},
-        "it": {"lemma": "seminario", "gender": "m", "article": "il", "plural": "seminari", "ipa": "seminaˈrjo"}
+        "en": {
+          "lemma": "seminar"
+        },
+        "fr": {
+          "lemma": "séminaire",
+          "gender": "m",
+          "article": "le",
+          "plural": "séminaires"
+        },
+        "ar": {
+          "lemma": "حلقة دراسية",
+          "vocalized": "حَلْقَة دِرَاسِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "seminario",
+          "gender": "m",
+          "article": "el",
+          "plural": "seminarios",
+          "ipa": "seminaˈɾjo"
+        },
+        "ca": {
+          "lemma": "seminari",
+          "gender": "m",
+          "article": "el",
+          "plural": "seminaris",
+          "ipa": "səmiˈnaɾi"
+        },
+        "it": {
+          "lemma": "seminario",
+          "gender": "m",
+          "article": "il",
+          "plural": "seminari",
+          "ipa": "seminaˈrjo"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "seminario ~ séminaire."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "seminario is the same word in Spanish and Italian."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "seminario ~ séminaire."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "seminario is the same word in Spanish and Italian."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "There is a seminar on energy on Thursday.",
-          "fr": "Il y a un séminaire sur l'énergie jeudi.",
-          "ar": "هناك حلقة دراسية عن الطاقة يوم الخميس.",
-          "es": "Hay un [seminario] sobre energía el jueves.",
-          "ca": "Hi ha un [seminari] sobre energia el dijous.",
-          "it": "C'è un [seminario] sulla sostenibilità giovedì."}},
-        {"register": "neutral", "text": {
-          "en": "The seminar has ten students and a lot of discussion.",
-          "fr": "Le séminaire compte dix étudiants et beaucoup de discussion.",
-          "ar": "تضم الحلقة عشرة طلاب ونقاشًا كثيرًا.",
-          "es": "El [seminario] tiene diez alumnos y mucha discusión.",
-          "ca": "El [seminari] té deu alumnes i molta discussió.",
-          "it": "Il [seminario] ha dieci studenti e tanta discussione."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "There is a seminar on energy on Thursday.",
+            "fr": "Il y a un séminaire sur l'énergie jeudi.",
+            "ar": "هناك حلقة دراسية عن الطاقة يوم الخميس.",
+            "es": "Hay un [seminario] sobre energía el jueves.",
+            "ca": "Hi ha un [seminari] sobre energia el dijous.",
+            "it": "C'è un [seminario] sulla sostenibilità giovedì."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The seminar has ten students and a lot of discussion.",
+            "fr": "Le séminaire compte dix étudiants et beaucoup de discussion.",
+            "ar": "تضم الحلقة عشرة طلاب ونقاشًا كثيرًا.",
+            "es": "El [seminario] tiene diez alumnos y mucha discusión.",
+            "ca": "El [seminari] té deu alumnes i molta discussió.",
+            "it": "Il [seminario] ha dieci studenti e tanta discussione."
+          }
+        }
       ]
     },
     {
@@ -94,33 +195,86 @@
       "packs": [],
       "note": "Practicals are small sessions where you do exercises or lab work, often with a teaching assistant. In France they're abbreviated 'TD'. Careful in Italian: 'pratica' means paperwork or a file, so use 'esercitazione'.",
       "forms": {
-        "en": {"lemma": "practical class"},
-        "fr": {"lemma": "travaux dirigés", "gender": "m", "article": "les", "plural": "travaux dirigés", "alt": ["TD"]},
-        "ar": {"lemma": "حصة تطبيقية", "vocalized": "حِصَّة تَطْبِيقِيَّة", "gender": "f"},
-        "es": {"lemma": "práctica", "gender": "f", "article": "la", "plural": "prácticas", "ipa": "ˈpɾaktika", "alt": ["clase práctica"]},
-        "ca": {"lemma": "pràctica", "gender": "f", "article": "la", "plural": "pràctiques", "ipa": "ˈpɾaktikə"},
-        "it": {"lemma": "esercitazione", "gender": "f", "article": "l'", "plural": "esercitazioni", "ipa": "ezertʃitatˈtsjone"}
+        "en": {
+          "lemma": "practical class"
+        },
+        "fr": {
+          "lemma": "travaux dirigés",
+          "gender": "m",
+          "article": "les",
+          "plural": "travaux dirigés",
+          "alt": [
+            "TD"
+          ]
+        },
+        "ar": {
+          "lemma": "حصة تطبيقية",
+          "vocalized": "حِصَّة تَطْبِيقِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "práctica",
+          "gender": "f",
+          "article": "la",
+          "plural": "prácticas",
+          "ipa": "ˈpɾaktika",
+          "alt": [
+            "clase práctica"
+          ]
+        },
+        "ca": {
+          "lemma": "pràctica",
+          "gender": "f",
+          "article": "la",
+          "plural": "pràctiques",
+          "ipa": "ˈpɾaktikə"
+        },
+        "it": {
+          "lemma": "esercitazione",
+          "gender": "f",
+          "article": "l'",
+          "plural": "esercitazioni",
+          "ipa": "ezertʃitatˈtsjone"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "es 'práctica' is a practical, but it 'pratica' means paperwork or a file. Say 'esercitazione' in Italian."},
-        {"a": "ca", "b": "es", "type": "cognate", "note": "pràctica ~ práctica, same word."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "es 'práctica' is a practical, but it 'pratica' means paperwork or a file. Say 'esercitazione' in Italian."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "cognate",
+          "note": "pràctica ~ práctica, same word."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "On Tuesdays I have lab practicals.",
-          "fr": "Le mardi, j'ai des TD de laboratoire.",
-          "ar": "أحضر الحصص التطبيقية في المختبر يوم الثلاثاء.",
-          "es": "Los martes tengo [prácticas] de laboratorio.",
-          "ca": "Els dimarts tinc [pràctiques] de laboratori.",
-          "it": "Il martedì ho le [esercitazioni] di laboratorio."}},
-        {"register": "neutral", "text": {
-          "en": "Tutorials are held in small groups with an assistant.",
-          "fr": "Les travaux dirigés se font en petits groupes.",
-          "ar": "تُعقد الحصص التطبيقية في مجموعات صغيرة مع مساعد.",
-          "es": "Las [prácticas] son en grupos pequeños con un ayudante.",
-          "ca": "Les [pràctiques] són en grups petits amb un ajudant.",
-          "it": "Le [esercitazioni] si fanno in gruppi piccoli con un assistente."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "On Tuesdays I have lab practicals.",
+            "fr": "Le mardi, j'ai des TD de laboratoire.",
+            "ar": "أحضر الحصص التطبيقية في المختبر يوم الثلاثاء.",
+            "es": "Los martes tengo [prácticas] de laboratorio.",
+            "ca": "Els dimarts tinc [pràctiques] de laboratori.",
+            "it": "Il martedì ho le [esercitazioni] di laboratorio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Tutorials are held in small groups with an assistant.",
+            "fr": "Les travaux dirigés se font en petits groupes.",
+            "ar": "تُعقد الحصص التطبيقية في مجموعات صغيرة مع مساعد.",
+            "es": "Las [prácticas] son en grupos pequeños con un ayudante.",
+            "ca": "Les [pràctiques] són en grups petits amb un ajudant.",
+            "it": "Le [esercitazioni] si fanno in gruppi piccoli con un assistente."
+          }
+        }
       ]
     },
     {
@@ -131,37 +285,101 @@
       "freq": 5,
       "emoji": "📚",
       "gloss_en": "module (one subject in your degree)",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "In Spain 'asignatura' is the university word for one subject, worth a set number of credits. 'Materia' is the school word and also used at uni. Italian 'insegnamento' is the formal term; in everyday talk students say 'corso' or even 'esame' for the same thing.",
       "forms": {
-        "en": {"lemma": "module"},
-        "fr": {"lemma": "unité d'enseignement", "gender": "f", "article": "l'", "plural": "unités d'enseignement", "alt": ["matière"]},
-        "ar": {"lemma": "مادة دراسية", "vocalized": "مَادَّة دِرَاسِيَّة", "gender": "f"},
-        "es": {"lemma": "asignatura", "gender": "f", "article": "la", "plural": "asignaturas", "ipa": "asiɣnaˈtuɾa", "alt": ["materia"]},
-        "ca": {"lemma": "assignatura", "gender": "f", "article": "l'", "plural": "assignatures", "ipa": "əsiɣnəˈtuɾə"},
-        "it": {"lemma": "insegnamento", "gender": "m", "article": "l'", "plural": "insegnamenti", "ipa": "insenɲaˈmento", "alt": ["corso", "materia"]}
+        "en": {
+          "lemma": "module"
+        },
+        "fr": {
+          "lemma": "unité d'enseignement",
+          "gender": "f",
+          "article": "l'",
+          "plural": "unités d'enseignement",
+          "alt": [
+            "matière"
+          ]
+        },
+        "ar": {
+          "lemma": "مادة دراسية",
+          "vocalized": "مَادَّة دِرَاسِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "asignatura",
+          "gender": "f",
+          "article": "la",
+          "plural": "asignaturas",
+          "ipa": "asiɣnaˈtuɾa",
+          "alt": [
+            "materia"
+          ]
+        },
+        "ca": {
+          "lemma": "assignatura",
+          "gender": "f",
+          "article": "l'",
+          "plural": "assignatures",
+          "ipa": "əsiɣnəˈtuɾə"
+        },
+        "it": {
+          "lemma": "insegnamento",
+          "gender": "m",
+          "article": "l'",
+          "plural": "insegnamenti",
+          "ipa": "insenɲaˈmento",
+          "alt": [
+            "corso",
+            "materia"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "asignatura ~ assignatura. Catalan keeps the double s."},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "materia ~ matière share a root, but French uni talk uses 'unité d'enseignement' or 'matière'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "asignatura vs insegnamento. Different roots, so don't translate by sound."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "asignatura ~ assignatura. Catalan keeps the double s."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "materia ~ matière share a root, but French uni talk uses 'unité d'enseignement' or 'matière'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "asignatura vs insegnamento. Different roots, so don't translate by sound."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Which modules are you taking this semester?",
-          "fr": "Tu as quelles unités d'enseignement ce semestre ?",
-          "ar": "ما المواد الدراسية التي تدرسها هذا الفصل؟",
-          "es": "¿Qué [asignaturas] tienes este semestre?",
-          "ca": "Quines [assignatures] tens aquest semestre?",
-          "it": "Quali [insegnamenti] hai questo semestre?"}},
-        {"register": "neutral", "text": {
-          "en": "This module has a final exam and a project.",
-          "fr": "Cette unité comporte un examen final et un projet.",
-          "ar": "تتضمّن هذه المادة امتحانًا نهائيًا ومشروعًا.",
-          "es": "Esta [asignatura] tiene un examen final y un trabajo.",
-          "ca": "Aquesta [assignatura] té un examen final i un treball.",
-          "it": "Questo [insegnamento] prevede un esame finale e un progetto."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Which modules are you taking this semester?",
+            "fr": "Tu as quelles unités d'enseignement ce semestre ?",
+            "ar": "ما المواد الدراسية التي تدرسها هذا الفصل؟",
+            "es": "¿Qué [asignaturas] tienes este semestre?",
+            "ca": "Quines [assignatures] tens aquest semestre?",
+            "it": "Quali [insegnamenti] hai questo semestre?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This module has a final exam and a project.",
+            "fr": "Cette unité comporte un examen final et un projet.",
+            "ar": "تتضمّن هذه المادة امتحانًا نهائيًا ومشروعًا.",
+            "es": "Esta [asignatura] tiene un examen final y un trabajo.",
+            "ca": "Aquesta [assignatura] té un examen final i un treball.",
+            "it": "Questo [insegnamento] prevede un esame finale e un progetto."
+          }
+        }
       ]
     },
     {
@@ -172,36 +390,81 @@
       "freq": 5,
       "emoji": "🙋",
       "gloss_en": "to attend (go to a class)",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "Spanish 'asistir' means attend, and also help, which is a different meaning. Italians say 'frequentare' for regular attendance, which is not 'frecuentar' (to visit often).",
       "forms": {
-        "en": {"lemma": "to attend"},
-        "fr": {"lemma": "assister à un cours"},
-        "ar": {"lemma": "حضر", "vocalized": "حَضَرَ"},
-        "es": {"lemma": "asistir", "ipa": "asisˈtiɾ", "alt": ["ir a clase"]},
-        "ca": {"lemma": "assistir", "ipa": "əsisˈtiɾ", "alt": ["anar a classe"]},
-        "it": {"lemma": "frequentare", "ipa": "frekwenˈtare", "alt": ["seguire"]}
+        "en": {
+          "lemma": "to attend"
+        },
+        "fr": {
+          "lemma": "assister à un cours"
+        },
+        "ar": {
+          "lemma": "حضر",
+          "vocalized": "حَضَرَ"
+        },
+        "es": {
+          "lemma": "asistir",
+          "ipa": "asisˈtiɾ",
+          "alt": [
+            "ir a clase"
+          ]
+        },
+        "ca": {
+          "lemma": "assistir",
+          "ipa": "əsisˈtiɾ",
+          "alt": [
+            "anar a classe"
+          ]
+        },
+        "it": {
+          "lemma": "frequentare",
+          "ipa": "frekwenˈtare",
+          "alt": [
+            "seguire"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "asistir ~ assister, both mean to be present. But fr 'assistance' means help, not attendance."},
-        {"a": "it", "b": "es", "type": "false_friend", "note": "it 'frequentare' = attend regularly. es 'frecuentar' = visit or hang out somewhere often. Don't say 'frecuentar la clase'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "asistir ~ assister, both mean to be present. But fr 'assistance' means help, not attendance."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "it 'frequentare' = attend regularly. es 'frecuentar' = visit or hang out somewhere often. Don't say 'frecuentar la clase'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I couldn't attend yesterday's lecture.",
-          "fr": "Hier, je n'ai pas pu assister au cours.",
-          "ar": "لم أستطع حضور محاضرة الأمس.",
-          "es": "No pude [asistir] a la clase de ayer.",
-          "ca": "Ahir no vaig poder [assistir] a la classe.",
-          "it": "Ieri non ho potuto [frequentare] la lezione."}},
-        {"register": "neutral", "text": {
-          "en": "You have to attend at least eighty percent of classes.",
-          "fr": "Il faut assister à au moins 80 % des cours.",
-          "ar": "يجب أن تحضر ثمانين بالمئة من المحاضرات على الأقل.",
-          "es": "Hay que [asistir] al menos al ochenta por ciento de las clases.",
-          "ca": "Cal [assistir] almenys al vuitanta per cent de les classes.",
-          "it": "Bisogna [frequentare] almeno l'ottanta per cento delle lezioni."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I couldn't attend yesterday's lecture.",
+            "fr": "Hier, je n'ai pas pu assister au cours.",
+            "ar": "لم أستطع حضور محاضرة الأمس.",
+            "es": "No pude [asistir] a la clase de ayer.",
+            "ca": "Ahir no vaig poder [assistir] a la classe.",
+            "it": "Ieri non ho potuto [frequentare] la lezione."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You have to attend at least eighty percent of classes.",
+            "fr": "Il faut assister à au moins 80 % des cours.",
+            "ar": "يجب أن تحضر ثمانين بالمئة من المحاضرات على الأقل.",
+            "es": "Hay que [asistir] al menos al ochenta por ciento de las clases.",
+            "ca": "Cal [assistir] almenys al vuitanta per cent de les classes.",
+            "it": "Bisogna [frequentare] almeno l'ottanta per cento delle lezioni."
+          }
+        }
       ]
     },
     {
@@ -215,32 +478,61 @@
       "packs": [],
       "note": "Skipping occasionally is normal. Skipping before an exam is a bad plan, since the professor often announces the exam format in class. 'Sécher' is the French slang for skipping.",
       "forms": {
-        "en": {"lemma": "to skip class"},
-        "fr": {"lemma": "sécher un cours"},
-        "ar": {"lemma": "تغيب عن المحاضرة", "vocalized": "تَغَيَّبَ عَنِ اَلْمُحَاضَرَة"},
-        "es": {"lemma": "faltar a clase", "ipa": "falˈtaɾ a ˈklase"},
-        "ca": {"lemma": "faltar a classe", "ipa": "fəlˈta a ˈklasə"},
-        "it": {"lemma": "saltare la lezione", "ipa": "salˈtare la letˈtsjone"}
+        "en": {
+          "lemma": "to skip class"
+        },
+        "fr": {
+          "lemma": "sécher un cours"
+        },
+        "ar": {
+          "lemma": "تغيب عن المحاضرة",
+          "vocalized": "تَغَيَّبَ عَنِ اَلْمُحَاضَرَة"
+        },
+        "es": {
+          "lemma": "faltar a clase",
+          "ipa": "falˈtaɾ a ˈklase"
+        },
+        "ca": {
+          "lemma": "faltar a classe",
+          "ipa": "fəlˈta a ˈklasə"
+        },
+        "it": {
+          "lemma": "saltare la lezione",
+          "ipa": "salˈtare la letˈtsjone"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "faltar (to be missing) vs saltare (to jump over). Different verbs, same idea."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "faltar (to be missing) vs saltare (to jump over). Different verbs, same idea."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I skipped yesterday's class because I was ill.",
-          "fr": "Hier, j'ai séché le cours parce que j'étais malade.",
-          "ar": "تغيّبت أمس عن المحاضرة لأنني كنت مريضًا.",
-          "es": "Ayer [falté] a clase porque estaba enfermo.",
-          "ca": "Ahir vaig [faltar] a classe perquè estava malalt.",
-          "it": "Ieri ho [saltato] la lezione perché stavo male."}},
-        {"register": "neutral", "text": {
-          "en": "It's better not to skip class before the exam.",
-          "fr": "Il vaut mieux ne pas sécher avant l'examen.",
-          "ar": "من الأفضل ألا تتغيّب عن المحاضرة قبل الامتحان.",
-          "es": "No te conviene [faltar] a clase antes del examen.",
-          "ca": "No et convé [faltar] a classe abans de l'examen.",
-          "it": "Non conviene [saltare] la lezione prima dell'esame."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I skipped yesterday's class because I was ill.",
+            "fr": "Hier, j'ai séché le cours parce que j'étais malade.",
+            "ar": "تغيّبت أمس عن المحاضرة لأنني كنت مريضًا.",
+            "es": "Ayer [falté] a clase porque estaba enfermo.",
+            "ca": "Ahir vaig [faltar] a classe perquè estava malalt.",
+            "it": "Ieri ho [saltato] la lezione perché stavo male."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's better not to skip class before the exam.",
+            "fr": "Il vaut mieux ne pas sécher avant l'examen.",
+            "ar": "من الأفضل ألا تتغيّب عن المحاضرة قبل الامتحان.",
+            "es": "No te conviene [faltar] a clase antes del examen.",
+            "ca": "No et convé [faltar] a classe abans de l'examen.",
+            "it": "Non conviene [saltare] la lezione prima dell'esame."
+          }
+        }
       ]
     },
     {
@@ -254,33 +546,86 @@
       "packs": [],
       "note": "Spanish 'trabajo' means both 'work' and 'assignment', so context decides. 'Deberes' is school homework. Italian 'compito' is a school test or homework, so at uni say 'lavoro' or 'elaborato' for a paper.",
       "forms": {
-        "en": {"lemma": "assignment"},
-        "fr": {"lemma": "devoir", "gender": "m", "article": "le", "plural": "devoirs"},
-        "ar": {"lemma": "واجب", "vocalized": "وَاجِب", "gender": "m"},
-        "es": {"lemma": "trabajo", "gender": "m", "article": "el", "plural": "trabajos", "ipa": "tɾaˈβaxo", "alt": ["deberes"]},
-        "ca": {"lemma": "treball", "gender": "m", "article": "el", "plural": "treballs", "ipa": "tɾəˈβaʎ"},
-        "it": {"lemma": "compito", "gender": "m", "article": "il", "plural": "compiti", "ipa": "komˈpito", "alt": ["lavoro"]}
+        "en": {
+          "lemma": "assignment"
+        },
+        "fr": {
+          "lemma": "devoir",
+          "gender": "m",
+          "article": "le",
+          "plural": "devoirs"
+        },
+        "ar": {
+          "lemma": "واجب",
+          "vocalized": "وَاجِب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "trabajo",
+          "gender": "m",
+          "article": "el",
+          "plural": "trabajos",
+          "ipa": "tɾaˈβaxo",
+          "alt": [
+            "deberes"
+          ]
+        },
+        "ca": {
+          "lemma": "treball",
+          "gender": "m",
+          "article": "el",
+          "plural": "treballs",
+          "ipa": "tɾəˈβaʎ"
+        },
+        "it": {
+          "lemma": "compito",
+          "gender": "m",
+          "article": "il",
+          "plural": "compiti",
+          "ipa": "komˈpito",
+          "alt": [
+            "lavoro"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "divergent", "note": "trabajo (also 'work') vs devoir (also 'homework' and 'test'). The French word is not the Spanish 'deber'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "trabajo vs compito. Italian 'compito' sounds like school homework."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "trabajo (also 'work') vs devoir (also 'homework' and 'test'). The French word is not the Spanish 'deber'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "trabajo vs compito. Italian 'compito' sounds like school homework."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I have to hand in my assignment tomorrow.",
-          "fr": "Je dois rendre mon devoir demain.",
-          "ar": "عليّ أن أسلّم الواجب غدًا.",
-          "es": "Tengo que entregar el [trabajo] mañana.",
-          "ca": "Haig de lliurar el [treball] demà.",
-          "it": "Devo consegnare il [compito] domani."}},
-        {"register": "neutral", "text": {
-          "en": "The assignment counts for forty percent of the grade.",
-          "fr": "Le devoir compte pour quarante pour cent de la note.",
-          "ar": "يُحتسب الواجب بنسبة أربعين بالمئة من الدرجة.",
-          "es": "El [trabajo] cuenta un cuarenta por ciento de la nota.",
-          "ca": "El [treball] compta un quaranta per cent de la nota.",
-          "it": "Il [compito] vale il quaranta per cento del voto."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have to hand in my assignment tomorrow.",
+            "fr": "Je dois rendre mon devoir demain.",
+            "ar": "عليّ أن أسلّم الواجب غدًا.",
+            "es": "Tengo que entregar el [trabajo] mañana.",
+            "ca": "Haig de lliurar el [treball] demà.",
+            "it": "Devo consegnare il [compito] domani."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The assignment counts for forty percent of the grade.",
+            "fr": "Le devoir compte pour quarante pour cent de la note.",
+            "ar": "يُحتسب الواجب بنسبة أربعين بالمئة من الدرجة.",
+            "es": "El [trabajo] cuenta un cuarenta por ciento de la nota.",
+            "ca": "El [treball] compta un quaranta per cent de la nota.",
+            "it": "Il [compito] vale il quaranta per cento del voto."
+          }
+        }
       ]
     },
     {
@@ -294,33 +639,80 @@
       "packs": [],
       "note": "Spanish 'exposición' also means an art exhibition, which is why it sounds odd in the wrong place. The French 'exposé' is a short oral talk; English 'exposition' is an exhibition, so avoid it.",
       "forms": {
-        "en": {"lemma": "presentation"},
-        "fr": {"lemma": "exposé", "gender": "m", "article": "l'", "plural": "exposés"},
-        "ar": {"lemma": "عرض تقديمي", "vocalized": "عَرْض تَقْدِيمِيّ", "gender": "m"},
-        "es": {"lemma": "exposición", "gender": "f", "article": "la", "plural": "exposiciones", "ipa": "eksposiˈθjon"},
-        "ca": {"lemma": "exposició", "gender": "f", "article": "l'", "plural": "exposicions", "ipa": "ɛkspuziˈsio"},
-        "it": {"lemma": "presentazione", "gender": "f", "article": "la", "plural": "presentazioni", "ipa": "prezentatˈtsjone"}
+        "en": {
+          "lemma": "presentation"
+        },
+        "fr": {
+          "lemma": "exposé",
+          "gender": "m",
+          "article": "l'",
+          "plural": "exposés"
+        },
+        "ar": {
+          "lemma": "عرض تقديمي",
+          "vocalized": "عَرْض تَقْدِيمِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "exposición",
+          "gender": "f",
+          "article": "la",
+          "plural": "exposiciones",
+          "ipa": "eksposiˈθjon"
+        },
+        "ca": {
+          "lemma": "exposició",
+          "gender": "f",
+          "article": "l'",
+          "plural": "exposicions",
+          "ipa": "ɛkspuziˈsio"
+        },
+        "it": {
+          "lemma": "presentazione",
+          "gender": "f",
+          "article": "la",
+          "plural": "presentazioni",
+          "ipa": "prezentatˈtsjone"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "exposición ~ exposé, from Latin exponere."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "exposición (exponere) vs presentazione (praesentare). Italian is 'presentazione'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "exposición ~ exposé, from Latin exponere."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "exposición (exponere) vs presentazione (praesentare). Italian is 'presentazione'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Tomorrow I have to give a presentation in class.",
-          "fr": "Demain, je dois faire un exposé en cours.",
-          "ar": "غدًا عليّ أن أقدّم عرضًا في المحاضرة.",
-          "es": "Mañana tengo que hacer una [exposición] en clase.",
-          "ca": "Demà he de fer una [exposició] a classe.",
-          "it": "Domani devo fare una [presentazione] in classe."}},
-        {"register": "neutral", "text": {
-          "en": "The oral presentation counts toward the final grade.",
-          "fr": "L'exposé oral compte pour la note finale.",
-          "ar": "يُحتسب العرض الشفهي ضمن الدرجة النهائية.",
-          "es": "La [exposición] oral cuenta para la nota final.",
-          "ca": "L'[exposició] oral compta per a la nota final.",
-          "it": "La [presentazione] orale conta per il voto finale."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Tomorrow I have to give a presentation in class.",
+            "fr": "Demain, je dois faire un exposé en cours.",
+            "ar": "غدًا عليّ أن أقدّم عرضًا في المحاضرة.",
+            "es": "Mañana tengo que hacer una [exposición] en clase.",
+            "ca": "Demà he de fer una [exposició] a classe.",
+            "it": "Domani devo fare una [presentazione] in classe."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The oral presentation counts toward the final grade.",
+            "fr": "L'exposé oral compte pour la note finale.",
+            "ar": "يُحتسب العرض الشفهي ضمن الدرجة النهائية.",
+            "es": "La [exposición] oral cuenta para la nota final.",
+            "ca": "L'[exposició] oral compta per a la nota final.",
+            "it": "La [presentazione] orale conta per il voto finale."
+          }
+        }
       ]
     },
     {
@@ -334,32 +726,61 @@
       "packs": [],
       "note": "Group projects are common. Agree on roles early, because one person doing all the work is a common complaint. The Spanish 'trabajo en grupo' is the usual phrase.",
       "forms": {
-        "en": {"lemma": "group work"},
-        "fr": {"lemma": "travail de groupe"},
-        "ar": {"lemma": "عمل جماعي", "vocalized": "عَمَل جَمَاعِيّ"},
-        "es": {"lemma": "trabajo en grupo", "ipa": "tɾaˈβaxo en ˈɡɾupo"},
-        "ca": {"lemma": "treball en grup", "ipa": "tɾəˈβaʎ en ˈɡɾup"},
-        "it": {"lemma": "lavoro di gruppo", "ipa": "laˈvoɾo di ˈɡruppo"}
+        "en": {
+          "lemma": "group work"
+        },
+        "fr": {
+          "lemma": "travail de groupe"
+        },
+        "ar": {
+          "lemma": "عمل جماعي",
+          "vocalized": "عَمَل جَمَاعِيّ"
+        },
+        "es": {
+          "lemma": "trabajo en grupo",
+          "ipa": "tɾaˈβaxo en ˈɡɾupo"
+        },
+        "ca": {
+          "lemma": "treball en grup",
+          "ipa": "tɾəˈβaʎ en ˈɡɾup"
+        },
+        "it": {
+          "lemma": "lavoro di gruppo",
+          "ipa": "laˈvoɾo di ˈɡruppo"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "grupo ~ groupe."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "grupo ~ groupe."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "We're doing the group project on Thursday in the library.",
-          "fr": "On fait le travail de groupe jeudi à la bibliothèque.",
-          "ar": "سنعمل على المشروع الجماعي يوم الخميس في المكتبة.",
-          "es": "Hacemos el [trabajo en grupo] el jueves en la biblioteca.",
-          "ca": "Fem el [treball en grup] dijous a la biblioteca.",
-          "it": "Facciamo il [lavoro di gruppo] giovedì in biblioteca."}},
-        {"register": "neutral", "text": {
-          "en": "In group work you need to share the roles fairly.",
-          "fr": "Dans un travail de groupe, il faut bien répartir les rôles.",
-          "ar": "في العمل الجماعي يجب توزيع الأدوار بعدل.",
-          "es": "En el [trabajo en grupo] hay que repartir bien los roles.",
-          "ca": "En el [treball en grup] cal repartir bé els papers.",
-          "it": "Nel [lavoro di gruppo] bisogna dividere bene i compiti."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "We're doing the group project on Thursday in the library.",
+            "fr": "On fait le travail de groupe jeudi à la bibliothèque.",
+            "ar": "سنعمل على المشروع الجماعي يوم الخميس في المكتبة.",
+            "es": "Hacemos el [trabajo en grupo] el jueves en la biblioteca.",
+            "ca": "Fem el [treball en grup] dijous a la biblioteca.",
+            "it": "Facciamo il [lavoro di gruppo] giovedì in biblioteca."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "In group work you need to share the roles fairly.",
+            "fr": "Dans un travail de groupe, il faut bien répartir les rôles.",
+            "ar": "في العمل الجماعي يجب توزيع الأدوار بعدل.",
+            "es": "En el [trabajo en grupo] hay que repartir bien los roles.",
+            "ca": "En el [treball en grup] cal repartir bé els papers.",
+            "it": "Nel [lavoro di gruppo] bisogna dividere bene i compiti."
+          }
+        }
       ]
     },
     {
@@ -373,33 +794,86 @@
       "packs": [],
       "note": "Labs have strict rules: no food, and you often need a coat and goggles. Students shorten it to 'el lab' or 'il lab' in casual talk, and the French say 'le labo'.",
       "forms": {
-        "en": {"lemma": "laboratory", "alt": ["lab"]},
-        "fr": {"lemma": "laboratoire", "gender": "m", "article": "le", "plural": "laboratoires", "alt": ["labo"]},
-        "ar": {"lemma": "مختبر", "vocalized": "مُخْتَبَر", "gender": "m"},
-        "es": {"lemma": "laboratorio", "gender": "m", "article": "el", "plural": "laboratorios", "ipa": "laβoɾaˈtorjo"},
-        "ca": {"lemma": "laboratori", "gender": "m", "article": "el", "plural": "laboratoris", "ipa": "ləβuɾəˈtɔɾi"},
-        "it": {"lemma": "laboratorio", "gender": "m", "article": "il", "plural": "laboratori", "ipa": "laboraˈtorjo"}
+        "en": {
+          "lemma": "laboratory",
+          "alt": [
+            "lab"
+          ]
+        },
+        "fr": {
+          "lemma": "laboratoire",
+          "gender": "m",
+          "article": "le",
+          "plural": "laboratoires",
+          "alt": [
+            "labo"
+          ]
+        },
+        "ar": {
+          "lemma": "مختبر",
+          "vocalized": "مُخْتَبَر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "laboratorio",
+          "gender": "m",
+          "article": "el",
+          "plural": "laboratorios",
+          "ipa": "laβoɾaˈtorjo"
+        },
+        "ca": {
+          "lemma": "laboratori",
+          "gender": "m",
+          "article": "el",
+          "plural": "laboratoris",
+          "ipa": "ləβuɾəˈtɔɾi"
+        },
+        "it": {
+          "lemma": "laboratorio",
+          "gender": "m",
+          "article": "il",
+          "plural": "laboratori",
+          "ipa": "laboraˈtorjo"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "laboratorio ~ laboratoire, same word."},
-        {"a": "es", "b": "en", "type": "cognate", "note": "laboratorio ~ laboratory."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "laboratorio ~ laboratoire, same word."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate",
+          "note": "laboratorio ~ laboratory."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "We have lab on Wednesday afternoons.",
-          "fr": "On a labo le mercredi après-midi.",
-          "ar": "لدينا حصة في المختبر مساء الأربعاء.",
-          "es": "Tenemos [laboratorio] los miércoles por la tarde.",
-          "ca": "Tenim [laboratori] els dimecres a la tarda.",
-          "it": "Abbiamo [laboratorio] il mercoledì pomeriggio."}},
-        {"register": "neutral", "text": {
-          "en": "In the lab you have to wear a coat and goggles.",
-          "fr": "Au labo, il faut porter une blouse et des lunettes.",
-          "ar": "في المختبر يجب ارتداء المعطف والنظارات.",
-          "es": "En el [laboratorio] hay que llevar bata y gafas.",
-          "ca": "Al [laboratori] cal portar bata i ulleres.",
-          "it": "In [laboratorio] bisogna indossare il camice e gli occhiali."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "We have lab on Wednesday afternoons.",
+            "fr": "On a labo le mercredi après-midi.",
+            "ar": "لدينا حصة في المختبر مساء الأربعاء.",
+            "es": "Tenemos [laboratorio] los miércoles por la tarde.",
+            "ca": "Tenim [laboratori] els dimecres a la tarda.",
+            "it": "Abbiamo [laboratorio] il mercoledì pomeriggio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "In the lab you have to wear a coat and goggles.",
+            "fr": "Au labo, il faut porter une blouse et des lunettes.",
+            "ar": "في المختبر يجب ارتداء المعطف والنظارات.",
+            "es": "En el [laboratorio] hay que llevar bata y gafas.",
+            "ca": "Al [laboratori] cal portar bata i ulleres.",
+            "it": "In [laboratorio] bisogna indossare il camice e gli occhiali."
+          }
+        }
       ]
     },
     {
@@ -413,33 +887,80 @@
       "packs": [],
       "note": "Some modules require a minimum attendance and mark it. In Italy some courses are 'a frequenza obbligatoria'. Careful: French 'assistance' means help or aid, not attendance; say 'présence'.",
       "forms": {
-        "en": {"lemma": "attendance"},
-        "fr": {"lemma": "présence", "gender": "f", "article": "la", "plural": "présences"},
-        "ar": {"lemma": "حضور", "vocalized": "حُضُور", "gender": "m"},
-        "es": {"lemma": "asistencia", "gender": "f", "article": "la", "plural": "asistencias", "ipa": "asisˈtenθja"},
-        "ca": {"lemma": "assistència", "gender": "f", "article": "l'", "plural": "assistències", "ipa": "əsisˈtɛnsiə"},
-        "it": {"lemma": "frequenza", "gender": "f", "article": "la", "plural": "frequenze", "ipa": "frekˈwɛntsa"}
+        "en": {
+          "lemma": "attendance"
+        },
+        "fr": {
+          "lemma": "présence",
+          "gender": "f",
+          "article": "la",
+          "plural": "présences"
+        },
+        "ar": {
+          "lemma": "حضور",
+          "vocalized": "حُضُور",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "asistencia",
+          "gender": "f",
+          "article": "la",
+          "plural": "asistencias",
+          "ipa": "asisˈtenθja"
+        },
+        "ca": {
+          "lemma": "assistència",
+          "gender": "f",
+          "article": "l'",
+          "plural": "assistències",
+          "ipa": "əsisˈtɛnsiə"
+        },
+        "it": {
+          "lemma": "frequenza",
+          "gender": "f",
+          "article": "la",
+          "plural": "frequenze",
+          "ipa": "frekˈwɛntsa"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "false_friend", "note": "es 'asistencia' = attendance. fr 'assistance' = help or aid. In French say 'présence'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "asistencia vs frequenza. Italian uses its own word for attendance."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es 'asistencia' = attendance. fr 'assistance' = help or aid. In French say 'présence'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "asistencia vs frequenza. Italian uses its own word for attendance."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Attendance at the tutorials is compulsory.",
-          "fr": "En TD, la présence est obligatoire.",
-          "ar": "الحضور في الحصص التطبيقية إلزامي.",
-          "es": "En las prácticas, la [asistencia] es obligatoria.",
-          "ca": "A les pràctiques, l'[assistència] és obligatòria.",
-          "it": "Alle esercitazioni la [frequenza] è obbligatoria."}},
-        {"register": "neutral", "text": {
-          "en": "Your attendance counts towards the assessment.",
-          "fr": "Ta présence compte dans l'évaluation.",
-          "ar": "يُحتسب حضورك ضمن التقييم.",
-          "es": "Tu [asistencia] cuenta para la evaluación.",
-          "ca": "La teva [assistència] compta per a l'avaluació.",
-          "it": "La tua [frequenza] incide sulla valutazione."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Attendance at the tutorials is compulsory.",
+            "fr": "En TD, la présence est obligatoire.",
+            "ar": "الحضور في الحصص التطبيقية إلزامي.",
+            "es": "En las prácticas, la [asistencia] es obligatoria.",
+            "ca": "A les pràctiques, l'[assistència] és obligatòria.",
+            "it": "Alle esercitazioni la [frequenza] è obbligatoria."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Your attendance counts towards the assessment.",
+            "fr": "Ta présence compte dans l'évaluation.",
+            "ar": "يُحتسب حضورك ضمن التقييم.",
+            "es": "Tu [asistencia] cuenta para la evaluación.",
+            "ca": "La teva [assistència] compta per a l'avaluació.",
+            "it": "La tua [frequenza] incide sulla valutazione."
+          }
+        }
       ]
     },
     {
@@ -453,32 +974,61 @@
       "packs": [],
       "note": "Some lectures are streamed or recorded. Check the campus virtual platform for the link. Italians use the English word 'online' for this.",
       "forms": {
-        "en": {"lemma": "online class"},
-        "fr": {"lemma": "cours en ligne"},
-        "ar": {"lemma": "محاضرة عبر الإنترنت", "vocalized": "مُحَاضَرَة عَبْر اَلْإِنْتَرْنِت"},
-        "es": {"lemma": "clase en línea", "ipa": "ˈklase en ˈlinea"},
-        "ca": {"lemma": "classe en línia", "ipa": "ˈklasə en ˈlinia"},
-        "it": {"lemma": "lezione online", "ipa": "letˈtsjone ˈɔnlain"}
+        "en": {
+          "lemma": "online class"
+        },
+        "fr": {
+          "lemma": "cours en ligne"
+        },
+        "ar": {
+          "lemma": "محاضرة عبر الإنترنت",
+          "vocalized": "مُحَاضَرَة عَبْر اَلْإِنْتَرْنِت"
+        },
+        "es": {
+          "lemma": "clase en línea",
+          "ipa": "ˈklase en ˈlinea"
+        },
+        "ca": {
+          "lemma": "classe en línia",
+          "ipa": "ˈklasə en ˈlinia"
+        },
+        "it": {
+          "lemma": "lezione online",
+          "ipa": "letˈtsjone ˈɔnlain"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish says 'en línea', Italian borrows the English 'online'."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish says 'en línea', Italian borrows the English 'online'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "The online class is at five, on the platform.",
-          "fr": "Le cours en ligne a lieu à dix-sept heures, sur la plateforme.",
-          "ar": "المحاضرة عبر الإنترنت الساعة الخامسة، على المنصة.",
-          "es": "La [clase en línea] es a las cinco, por la plataforma.",
-          "ca": "La [classe en línia] és a les cinc, per la plataforma.",
-          "it": "La [lezione online] è alle cinque, sulla piattaforma."}},
-        {"register": "neutral", "text": {
-          "en": "Online classes are recorded, so you can watch them later.",
-          "fr": "Les cours en ligne sont enregistrés, tu peux les revoir.",
-          "ar": "تُسجَّل المحاضرات عبر الإنترنت، فيمكنك مشاهدتها لاحقًا.",
-          "es": "Las [clases en línea] se graban y puedes verlas después.",
-          "ca": "Les [classes en línia] es graven i les pots veure després.",
-          "it": "Le [lezioni online] vengono registrate e puoi rivederle dopo."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "The online class is at five, on the platform.",
+            "fr": "Le cours en ligne a lieu à dix-sept heures, sur la plateforme.",
+            "ar": "المحاضرة عبر الإنترنت الساعة الخامسة، على المنصة.",
+            "es": "La [clase en línea] es a las cinco, por la plataforma.",
+            "ca": "La [classe en línia] és a les cinc, per la plataforma.",
+            "it": "La [lezione online] è alle cinque, sulla piattaforma."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Online classes are recorded, so you can watch them later.",
+            "fr": "Les cours en ligne sont enregistrés, tu peux les revoir.",
+            "ar": "تُسجَّل المحاضرات عبر الإنترنت، فيمكنك مشاهدتها لاحقًا.",
+            "es": "Las [clases en línea] se graban y puedes verlas después.",
+            "ca": "Les [classes en línia] es graven i les pots veure després.",
+            "it": "Le [lezioni online] vengono registrate e puoi rivederle dopo."
+          }
+        }
       ]
     },
     {
@@ -492,32 +1042,74 @@
       "packs": [],
       "note": "The 'guía docente' (Spain) or 'guia docent' (Catalonia) is the official course guide: the grading breakdown, reading list and exam dates. Read it in week one; it's the most useful document you'll get. In Italy it's the 'programma del corso'.",
       "forms": {
-        "en": {"lemma": "syllabus"},
-        "fr": {"lemma": "programme du cours", "gender": "m", "article": "le", "plural": "programmes de cours"},
-        "ar": {"lemma": "منهج المادة", "vocalized": "مَنْهَج اَلْمَادَّة", "gender": "m"},
-        "es": {"lemma": "guía docente", "gender": "f", "article": "la", "plural": "guías docentes", "ipa": "ˈɡia ðoˈθente"},
-        "ca": {"lemma": "guia docent", "gender": "f", "article": "la", "plural": "guies docents", "ipa": "ˈɡiə duˈsen"},
-        "it": {"lemma": "programma del corso", "gender": "m", "article": "il", "plural": "programmi dei corsi", "ipa": "proˈɡramma del ˈkorso"}
+        "en": {
+          "lemma": "syllabus"
+        },
+        "fr": {
+          "lemma": "programme du cours",
+          "gender": "m",
+          "article": "le",
+          "plural": "programmes de cours"
+        },
+        "ar": {
+          "lemma": "منهج المادة",
+          "vocalized": "مَنْهَج اَلْمَادَّة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "guía docente",
+          "gender": "f",
+          "article": "la",
+          "plural": "guías docentes",
+          "ipa": "ˈɡia ðoˈθente"
+        },
+        "ca": {
+          "lemma": "guia docent",
+          "gender": "f",
+          "article": "la",
+          "plural": "guies docents",
+          "ipa": "ˈɡiə duˈsen"
+        },
+        "it": {
+          "lemma": "programma del corso",
+          "gender": "m",
+          "article": "il",
+          "plural": "programmi dei corsi",
+          "ipa": "proˈɡramma del ˈkorso"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "guía docente (a guide) vs programma del corso (a programme). Don't translate 'guía' into Italian."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "guía docente (a guide) vs programma del corso (a programme). Don't translate 'guía' into Italian."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Check the syllabus before you enrol.",
-          "fr": "Regarde le programme du cours avant de t'inscrire.",
-          "ar": "راجع منهج المادة قبل التسجيل.",
-          "es": "Mira la [guía docente] antes de matricularte.",
-          "ca": "Mira la [guia docent] abans de matricular-te.",
-          "it": "Guarda il [programma del corso] prima di iscriverti."}},
-        {"register": "neutral", "text": {
-          "en": "The syllabus lists the exam dates.",
-          "fr": "Le programme du cours indique les dates d'examen.",
-          "ar": "يذكر منهج المادة مواعيد الامتحانات.",
-          "es": "En la [guía docente] aparecen las fechas de examen.",
-          "ca": "A la [guia docent] hi apareixen les dates dels exàmens.",
-          "it": "Nel [programma del corso] ci sono le date degli esami."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Check the syllabus before you enrol.",
+            "fr": "Regarde le programme du cours avant de t'inscrire.",
+            "ar": "راجع منهج المادة قبل التسجيل.",
+            "es": "Mira la [guía docente] antes de matricularte.",
+            "ca": "Mira la [guia docent] abans de matricular-te.",
+            "it": "Guarda il [programma del corso] prima di iscriverti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The syllabus lists the exam dates.",
+            "fr": "Le programme du cours indique les dates d'examen.",
+            "ar": "يذكر منهج المادة مواعيد الامتحانات.",
+            "es": "En la [guía docente] aparecen las fechas de examen.",
+            "ca": "A la [guia docent] hi apareixen les dates dels exàmens.",
+            "it": "Nel [programma del corso] ci sono le date degli esami."
+          }
+        }
       ]
     }
   ]

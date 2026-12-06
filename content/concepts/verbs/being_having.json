@@ -10,9 +10,7 @@
       "freq": 5,
       "emoji": "🪪",
       "gloss_en": "to be (identity, origin, time, profession, lasting traits)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spain splits 'to be' in two. Use ser for who or what something is: name, nationality, job, time ('son las tres'), material. Use estar for how or where things are (see 'estar'). Catalan keeps the same split with ser and estar. Italian has one verb, essere, for both; French être also has one. You learn the split once and reuse it everywhere.",
       "forms": {
         "en": {
@@ -112,9 +110,7 @@
       "freq": 5,
       "emoji": "📍",
       "gloss_en": "to be (location, state, mood, temporary condition)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "The Spanish 'estar' is the one that trips people up: use it for where something is ('estoy en la plaza'), for moods and conditions ('estoy cansado'), and for the -ndo form ('estoy estudiando'). Catalan estar works the same way. Italian stare (to stand, to be in a state) is the cousin: 'come stai?' is the Italian 'how are you'. Also 'Estoy' is never used for origin: 'soy de Lyon'.",
       "forms": {
         "en": {
@@ -215,9 +211,7 @@
       "freq": 5,
       "emoji": "🤲",
       "gloss_en": "to have (possess, own, hold)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish 'tener' is for possession and for age ('tengo 25 años'), and it is the base of 'tener que'. Italian 'avere' is also the auxiliary for past tenses ('ho mangiato') and is used for age and hunger ('ho fame'). Catalan 'tenir' is close to the Spanish word. Do not use tener for 'there is' (that's 'haber', see below).",
       "forms": {
         "en": {
@@ -338,7 +332,6 @@
       "emoji": "🔎",
       "gloss_en": "there is / there are (existence)",
       "packs": [
-        "first_72h",
         "flat_hunt"
       ],
       "note": "Spanish 'hay' is always singular in form, whatever follows: 'hay dos baños'. Catalan 'hi ha' works the same way. Italian uses 'c'è' (singular) or 'ci sono' (plural). Do not use 'estar' for 'there is' ('está un bar' is wrong; 'hay un bar' is right). In Spanish, 'haber' appears on its own only in this form or as a helper for the past ('he comido').",
@@ -439,7 +432,6 @@
       "emoji": "🏡",
       "gloss_en": "to live (reside), to live in a place",
       "packs": [
-        "first_72h",
         "flat_hunt"
       ],
       "note": "'Vivir en' is 'live in' (a city or a flat). Don't use 'estar' for 'I live here'. Spanish 'vivir de' means 'to live off' (vivo de la beca: I live off my grant). In Catalan, 'viure a' is typical with towns, 'viure a Barcelona'. Italian uses 'abitare' for living in a house and 'vivere' for life in general.",
@@ -551,7 +543,6 @@
       "emoji": "🏷️",
       "gloss_en": "to be called (my name is...)",
       "packs": [
-        "first_72h",
         "spain_paperwork",
         "italy_paperwork"
       ],
@@ -730,10 +721,7 @@
       "freq": 2,
       "emoji": "👶",
       "gloss_en": "to be born",
-      "packs": [
-        "spain_paperwork",
-        "italy_paperwork"
-      ],
+      "packs": [],
       "note": "Forms say 'lugar de nacimiento' (place of birth) and 'fecha de nacimiento' (date of birth). In forms you will mostly see the noun, not the verb. Spanish 'nacer' and Catalan 'néixer' are the same root; Italian 'nascere' too.",
       "forms": {
         "en": {
@@ -880,10 +868,7 @@
       "freq": 3,
       "emoji": "❓",
       "gloss_en": "to be missing, to lack (me falta = I'm missing it)",
-      "packs": [
-        "first_72h",
-        "flat_hunt"
-      ],
+      "packs": [],
       "note": "Spanish 'faltar' works like 'gustar': 'me falta un papel' = 'I'm missing a document' (the missing thing is the subject). Catalan 'faltar' and Italian 'mancare' work the same way. 'Falta' alone can mean 'it's missing' or 'it's needed'. Italian 'mi manca' also means 'I miss' someone. Don't say 'yo falta'.",
       "forms": {
         "en": {
@@ -1063,10 +1048,7 @@
       "freq": 4,
       "emoji": "⚙️",
       "gloss_en": "to work, to function (machine, device, system)",
-      "packs": [
-        "flat_hunt",
-        "first_72h"
-      ],
+      "packs": [],
       "note": "For things that work, Spanish and Catalan use 'funcionar' ('no funciona el wifi'). For people, use 'trabajar'. Italian 'funzionare' is the same word, but in Italian 'va' or 'non va' is very common ('il wifi non va'). Note the French 'ça marche' is the spoken equivalent. Learn 'no funciona' for the flat.",
       "forms": {
         "en": {
@@ -1320,10 +1302,7 @@
       "freq": 4,
       "emoji": "🍽️",
       "gloss_en": "to be hungry (have hunger)",
-      "packs": [
-        "first_72h",
-        "bar_cafe"
-      ],
+      "packs": [],
       "note": "Spanish has no 'ser hambre'. Use 'tener hambre' and 'tener sed' (thirst) with the same structure. In Catalan, 'tenir fam' and 'tenir set' are the everyday forms. Italian 'avere fame' is the exact same structure. Don't translate 'I am hungry' as 'estoy hambre' or 'sono fame'.",
       "forms": {
         "en": {
@@ -1492,9 +1471,7 @@
       "freq": 4,
       "emoji": "🧭",
       "gloss_en": "to be from (origin, where someone comes from)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "'Soy de Lyon' is the everyday answer to 'where are you from?'. The verb is ser, not estar, even though you're physically somewhere else. Catalan 'sóc de' works the same. Italians say 'sono di', or 'vengo da' for the place you came from today.",
       "forms": {
         "en": {

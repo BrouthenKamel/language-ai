@@ -1,156 +1,703 @@
-{"schema_version":1,"theme":"home","concepts":[
-{"id":"home.flatmate","subtheme":"flatmates","pos":"noun","cefr":"A1","freq":5,"emoji":"🧑‍🤝‍🧑","gloss_en":"flatmate","packs":["flat_hunt","first_72h"],
-"note":"Spain: 'compañero/a de piso'. Barcelona: 'company de pis'. Italy: 'coinquilino/a'. Feminine forms: compañera, companya, coinquilina.",
-"forms":{
-"en":{"lemma":"flatmate"},
-"fr":{"lemma":"colocataire","gender":"mf","article":"le"},
-"ar":{"lemma":"زميل السكن","vocalized":"زَمِيل السَّكَن","gender":"m"},
-"es":{"lemma":"compañero de piso","gender":"m","article":"el","plural":"compañeros de piso","ipa":"kompaˈɲeɾo ðe ˈpiso","alt":["compañera de piso"]},
-"ca":{"lemma":"company de pis","gender":"m","article":"el","plural":"companys de pis","ipa":"kumˈpaɲ ðə pis"},
-"it":{"lemma":"coinquilino","gender":"m","article":"il","plural":"coinquilini","ipa":"kwinkwiˈliːno"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"compañero ~ company, both from Latin companio"},
-{"a":"es","b":"it","type":"divergent","note":"Italian 'coinquilino' (co-tenant) vs Spanish 'compañero de piso'. Different roots."}],
-"examples":[
-{"register":"informal","text":{"en":"My flatmate cooks every Sunday for everyone.","fr":"Mon colocataire cuisine tous les dimanches pour tout le monde.","ar":"زميلي في السكن يطبخ كل أحد للجميع.","es":"Mi [compañero de piso] cocina todos los domingos para todos.","ca":"El meu [company de pis] cuina cada diumenge per a tothom.","it":"Il mio [coinquilino] cucina ogni domenica per tutti."}},
-{"register":"neutral","text":{"en":"Our flatmates are three students from Italy.","fr":"Nos colocataires sont trois étudiants italiens.","ar":"زملاؤنا في السكن ثلاثة طلاب من إيطاليا.","es":"Nuestros [compañeros de piso] son tres estudiantes italianos.","ca":"Els nostres [companys de pis] són tres estudiants italians.","it":"I nostri [coinquilini] sono tre studenti italiani."}}]},
-
-{"id":"home.house_rules","subtheme":"flatmates","pos":"phrase","cefr":"B1","freq":4,"emoji":"📌","gloss_en":"house rules","packs":["flat_hunt"],
-"note":"Agree on rules early: cleaning rota, guests, quiet hours, bills. Write them down. Vague agreements are where flatmate fights start.",
-"forms":{
-"en":{"lemma":"house rules"},
-"fr":{"lemma":"règles de vie commune","gender":"f","article":"les"},
-"ar":{"lemma":"قواعد السكن","vocalized":"قَوَاعِد السَّكَن"},
-"es":{"lemma":"normas de convivencia","ipa":"ˈnoɾmas ðe kombiˈben θja"},
-"ca":{"lemma":"normes de convivència","ipa":"ˈnɔrmə ðə kumbiˈβensiə"},
-"it":{"lemma":"regole di convivenza","ipa":"ˈreːgole di konviˈventsa"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"normas ~ normes, convivencia ~ convivència"}],
-"examples":[
-{"register":"neutral","text":{"en":"Let's agree on the house rules before we move in.","fr":"Mettons-nous d'accord sur les règles de vie commune avant d'emménager.","ar":"لنتفق على قواعد السكن قبل أن ننتقل.","es":"Pongamos por escrito las [normas de convivencia] antes de mudarnos.","ca":"Posem per escrit les [normes de convivència] abans de mudar-nos.","it":"Mettiamo per iscritto le [regole di convivenza] prima di traslocare."}},
-{"register":"informal","text":{"en":"Have we discussed the house rules yet?","fr":"On a déjà parlé des règles de vie commune ?","ar":"هل ناقشنا قواعد السكن بعد؟","es":"¿Ya hemos hablado de las [normas de convivencia]?","ca":"Ja hem parlat de les [normes de convivència]?","it":"Abbiamo già parlato delle [regole di convivenza]?"}}]},
-
-{"id":"home.split_bills","subtheme":"flatmates","pos":"verb","cefr":"A2","freq":4,"emoji":"➗","gloss_en":"to split (bills, costs)","packs":["flat_hunt"],
-"note":"In Spain and Italy shared bills are often split equally, but check before you move in. Use a shared spreadsheet or app and pay on time.",
-"forms":{
-"en":{"lemma":"to split"},
-"fr":{"lemma":"diviser"},
-"ar":{"lemma":"قسّم","vocalized":"قَسَّمَ"},
-"es":{"lemma":"dividir","ipa":"diβiˈdiɾ"},
-"ca":{"lemma":"dividir","ipa":"ðiβiˈðiɾ"},
-"it":{"lemma":"dividere","ipa":"diˈviːdere"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"dividir in both"}],
-"examples":[
-{"register":"neutral","text":{"en":"We split the electricity bill between the four of us.","fr":"On partage la facture d'électricité entre nous quatre.","ar":"نقسم فاتورة الكهرباء بيننا الأربعة.","es":"[Dividimos] la factura de la luz entre los cuatro.","ca":"[Dividim] la factura de la llum entre els quatre.","it":"[Dividiamo] la bolletta della luce in quattro."}},
-{"register":"informal","text":{"en":"Can we split the wifi bill?","fr":"On peut partager la facture internet ?","ar":"هل يمكننا تقسيم فاتورة الإنترنت؟","es":"¿Podemos [dividir] la factura de internet?","ca":"Podem [dividir] la factura d'internet?","it":"Possiamo [dividere] la bolletta di internet?"}}]},
-
-{"id":"home.common_area","subtheme":"flatmates","pos":"phrase","cefr":"B1","freq":3,"emoji":"🛋️","gloss_en":"common area / shared space","packs":["flat_hunt"],
-"note":"Corridors, the kitchen, the living room and the terrace are shared. Keep them clean and free of your belongings.",
-"forms":{
-"en":{"lemma":"common area"},
-"fr":{"lemma":"espace commun","gender":"m","article":"l'"},
-"ar":{"lemma":"مساحة مشتركة","vocalized":"مِسَاحَة مُشْتَرَكَة","gender":"f"},
-"es":{"lemma":"zona común","gender":"f","article":"la","plural":"zonas comunes","ipa":"ˈθona koˈmun"},
-"ca":{"lemma":"zona comuna","gender":"f","article":"la","plural":"zones comunes","ipa":"ˈzonə kuˈmunə"},
-"it":{"lemma":"spazio comune","gender":"m","article":"lo","plural":"spazi comuni","ipa":"ˈspattsjo koˈmuːne"}},
-"links":[
-{"a":"es","b":"it","type":"divergent","note":"Spanish 'zona común' vs Italian 'spazio comune' (gender flip in the article: la zona / lo spazio)."}],
-"examples":[
-{"register":"neutral","text":{"en":"The common area needs cleaning on Fridays.","fr":"L'espace commun doit être nettoyé le vendredi.","ar":"المساحة المشتركة تحتاج إلى تنظيف يوم الجمعة.","es":"La [zona común] hay que limpiarla los viernes.","ca":"La [zona comuna] s'ha de netejar els divendres.","it":"Lo [spazio comune] va pulito il venerdì."}},
-{"register":"informal","text":{"en":"Please don't leave your bike in the common area.","fr":"Ne laisse pas ton vélo dans l'espace commun, s'il te plaît.","ar":"من فضلك لا تترك دراجتك في المساحة المشتركة.","es":"No dejes la bici en la [zona común], por favor.","ca":"No deixis la bici a la [zona comuna], si us plau.","it":"Non lasciare la bici nello [spazio comune], per favore."}}]},
-
-{"id":"home.quiet","subtheme":"flatmates","pos":"noun","cefr":"A2","freq":4,"emoji":"🤫","gloss_en":"quiet / silence (quiet hours)","packs":["flat_hunt"],
-"note":"Agree on quiet hours. Late evenings and early mornings are when neighbours complain most. 'Silencio' is also said to ask someone to be quiet.",
-"forms":{
-"en":{"lemma":"quiet"},
-"fr":{"lemma":"silence","gender":"m","article":"le"},
-"ar":{"lemma":"صمت","vocalized":"صَمْت","gender":"m"},
-"es":{"lemma":"silencio","gender":"m","article":"el","plural":"silencios","ipa":"silˈenθjo"},
-"ca":{"lemma":"silenci","gender":"m","article":"el","plural":"silencis","ipa":"siˈlɛnsi"},
-"it":{"lemma":"silenzio","gender":"m","article":"il","plural":"silenzi","ipa":"siˈlɛnt͡tsjo"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"silencio ~ silenzio"}],
-"examples":[
-{"register":"neutral","text":{"en":"Our building asks for silence after ten at night.","fr":"Notre immeuble demande le silence après vingt-deux heures.","ar":"المبنى يطلب الهدوء بعد العاشرة مساء.","es":"En el edificio piden [silencio] después de las diez de la noche.","ca":"A l'edifici demanen [silenci] després de les deu de la nit.","it":"Nel palazzo chiedono [silenzio] dopo le dieci di sera."}},
-{"register":"informal","text":{"en":"Shh, the baby is sleeping. Silence, please.","fr":"Chut, le bébé dort. Du silence, s'il vous plaît.","ar":"شش، الطفل نائم. الهدوء من فضلكم.","es":"Shh, el bebé duerme. [Silencio], por favor.","ca":"Shh, el nadó dorm. [Silenci], si us plau.","it":"Shh, il bambino dorme. [Silenzio], per favore."}}]},
-
-{"id":"home.noise","subtheme":"flatmates","pos":"noun","cefr":"A2","freq":4,"emoji":"🔊","gloss_en":"noise","packs":["flat_hunt"],
-"note":"Noise is the top complaint in shared flats. Talk about it early and calmly, and offer a time when it suits you.",
-"forms":{
-"en":{"lemma":"noise"},
-"fr":{"lemma":"bruit","gender":"m","article":"le"},
-"ar":{"lemma":"ضجيج","vocalized":"ضَجِيج","gender":"m"},
-"es":{"lemma":"ruido","gender":"m","article":"el","plural":"ruidos","ipa":"ˈrwiðo"},
-"ca":{"lemma":"soroll","gender":"m","article":"el","plural":"sorolls","ipa":"suˈɾoʎ"},
-"it":{"lemma":"rumore","gender":"m","article":"il","plural":"rumori","ipa":"ruˈmoːre"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"ruido ~ rumore, both from Latin rumor"},
-{"a":"es","b":"ca","type":"divergent","note":"Catalan 'soroll' vs Spanish 'ruido'. Use 'soroll' in Barcelona."}],
-"examples":[
-{"register":"neutral","text":{"en":"The noise from the street keeps me awake.","fr":"Le bruit de la rue m'empêche de dormir.","ar":"الضجيج من الشارع يبقيني مستيقظا.","es":"El [ruido] de la calle no me deja dormir.","ca":"El [soroll] del carrer no em deixa dormir.","it":"Il [rumore] della strada non mi fa dormire."}},
-{"register":"informal","text":{"en":"Can you keep the noise down after midnight?","fr":"Tu peux baisser le bruit après minuit ?","ar":"هل يمكنك خفض الضجيج بعد منتصف الليل؟","es":"¿Puedes bajar el [ruido] después de medianoche?","ca":"Pots baixar el [soroll] després de mitjanit?","it":"Puoi abbassare il [rumore] dopo mezzanotte?"}}]},
-
-{"id":"home.guest","subtheme":"flatmates","pos":"noun","cefr":"A2","freq":3,"emoji":"🙋","gloss_en":"guest","packs":["flat_hunt"],
-"note":"Check the rules for overnight guests. Some landlords forbid long stays by non-tenants. Ask your flatmates before a guest moves in.",
-"forms":{
-"en":{"lemma":"guest"},
-"fr":{"lemma":"invité","gender":"m","article":"l'"},
-"ar":{"lemma":"ضيف","vocalized":"ضَيْف","gender":"m"},
-"es":{"lemma":"invitado","gender":"m","article":"el","plural":"invitados","ipa":"imbiˈtaðo","alt":["convidado"]},
-"ca":{"lemma":"convidat","gender":"m","article":"el","plural":"convidats","ipa":"kumbiˈðat"},
-"it":{"lemma":"ospite","gender":"mf","article":"l'","plural":"ospiti","ipa":"ˈɔspite"}},
-"links":[
-{"a":"es","b":"it","type":"divergent","note":"Spanish 'invitado' (someone you invited) vs Italian 'ospite' (guest, host's guest). Different roots."},
-{"a":"es","b":"ca","type":"cognate","note":"invitado ~ convidat: same meaning, different words"}],
-"examples":[
-{"register":"neutral","text":{"en":"Can a guest stay here for a week?","fr":"Un invité peut-il rester une semaine ici ?","ar":"هل يمكن لضيف أن يبقى هنا لمدة أسبوع؟","es":"¿Puede quedarse un [invitado] aquí una semana?","ca":"Pot quedar-se un [convidat] aquí una setmana?","it":"Un [ospite] può restare qui una settimana?"}},
-{"register":"informal","text":{"en":"My friend is coming for the weekend, is that OK?","fr":"Mon ami vient pour le week-end, ça ne pose pas de problème ?","ar":"صديقي سيأتي لقضاء عطلة نهاية الأسبوع، هل هذا مقبول؟","es":"Viene un [invitado] el fin de semana, ¿os parece bien?","ca":"Ve un [convidat] el cap de setmana, us sembla bé?","it":"Viene un [ospite] nel fine settimana, va bene?"}}]},
-
-{"id":"home.share","subtheme":"flatmates","pos":"verb","cefr":"A2","freq":4,"emoji":"🤲","gloss_en":"to share","packs":["flat_hunt"],
-"note":"Use 'compartir' for things you share: the kitchen, bills, a bathroom. Spanish and Catalan use the same word.",
-"forms":{
-"en":{"lemma":"to share"},
-"fr":{"lemma":"partager"},
-"ar":{"lemma":"شارك","vocalized":"شَارَكَ"},
-"es":{"lemma":"compartir","ipa":"kompaɾˈtiɾ"},
-"ca":{"lemma":"compartir","ipa":"kəmpərˈti"},
-"it":{"lemma":"condividere","ipa":"kondiˈviːdere"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"compartir in both, identical word"},
-{"a":"es","b":"fr","type":"partial_cognate","note":"compartir vs partager: same idea, different Latin roots"}],
-"examples":[
-{"register":"informal","text":{"en":"We share the bathroom and the kitchen.","fr":"On partage la salle de bain et la cuisine.","ar":"نتشارك الحمام والمطبخ.","es":"[Compartimos] el baño y la cocina.","ca":"[Compartim] el bany i la cuina.","it":"[Condividiamo] il bagno e la cucina."}},
-{"register":"neutral","text":{"en":"Do you want to share the cleaning products?","fr":"Tu veux partager les produits ménagers ?","ar":"هل تريد أن نتشارك منتجات التنظيف؟","es":"¿Quieres [compartir] los productos de limpieza?","ca":"Vols [compartir] els productes de neteja?","it":"Vuoi [condividere] i prodotti per le pulizie?"}}]},
-
-{"id":"home.privacy","subtheme":"flatmates","pos":"noun","cefr":"B1","freq":3,"emoji":"🚪","gloss_en":"privacy","packs":["flat_hunt"],
-"note":"Knock before you enter a flatmate's room, even when the door is open. A small courtesy that matters a lot in shared flats.",
-"forms":{
-"en":{"lemma":"privacy"},
-"fr":{"lemma":"intimité","gender":"f","article":"l'"},
-"ar":{"lemma":"خصوصية","vocalized":"خُصُوصِيَّة","gender":"f"},
-"es":{"lemma":"intimidad","gender":"f","article":"la","plural":"intimidades","ipa":"intimiˈðað"},
-"ca":{"lemma":"intimitat","gender":"f","article":"la","plural":"intimitats","ipa":"intimiˈtat"},
-"it":{"lemma":"intimità","gender":"f","article":"l'","plural":"intimità","ipa":"intimiˈta"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"intimidad ~ intimitat"},
-{"a":"it","b":"fr","type":"cognate","note":"intimità ~ intimité"}],
-"examples":[
-{"register":"neutral","text":{"en":"Everyone needs some privacy in a shared flat.","fr":"Chacun a besoin d'intimité dans un appartement partagé.","ar":"الجميع يحتاج إلى قدر من الخصوصية في السكن المشترك.","es":"Todos necesitamos un poco de [intimidad] en un piso compartido.","ca":"Tothom necessita una mica d'[intimitat] en un pis compartit.","it":"Tutti abbiamo bisogno di un po' di [intimità] in un appartamento condiviso."}},
-{"register":"informal","text":{"en":"Please knock before you come into my room.","fr":"Frappe avant d'entrer dans ma chambre, s'il te plaît.","ar":"من فضلك اطرق الباب قبل أن تدخل غرفتي.","es":"Llama antes de entrar en mi habitación, por favor.","ca":"Truca abans d'entrar a la meva habitació, si us plau.","it":"Bussa prima di entrare in camera mia, per favore."}}]},
-
-{"id":"home.get_along","subtheme":"flatmates","pos":"phrase","cefr":"A2","freq":4,"emoji":"😊","gloss_en":"to get along well","packs":["flat_hunt"],
-"note":"Good flatmates say 'no pasa nada' or 'no ha passat res' when a small thing happens. A few words of agreement go a long way.",
-"forms":{
-"en":{"lemma":"to get along"},
-"fr":{"lemma":"bien s'entendre"},
-"ar":{"lemma":"يتوافق مع","vocalized":"يَتَوَافَقُ مَعَ"},
-"es":{"lemma":"llevarse bien","ipa":"ʎeˈβaɾse βjen"},
-"ca":{"lemma":"portar-se bé","ipa":"puɾˈta se ˈbe"},
-"it":{"lemma":"andare d'accordo","ipa":"anˈdaːre dakˈkɔrdo"}},
-"links":[
-{"a":"es","b":"it","type":"divergent","note":"Spanish 'llevarse bien' vs Italian 'andare d'accordo' (literally 'to go in agreement')."}],
-"examples":[
-{"register":"informal","text":{"en":"We get along really well, it's a lucky flat.","fr":"On s'entend vraiment bien, c'est un bel appartement.","ar":"نتوافق جيدا جدا، إنها شقة محظوظة.","es":"Nos [llevamos bien], es un piso con suerte.","ca":"Ens [portem bé], és un pis amb sort.","it":"Andiamo [d'accordo] molto bene, è un appartamento fortunato."}},
-{"register":"neutral","text":{"en":"I hope we'll get along when we live together.","fr":"J'espère qu'on s'entendra bien en vivant ensemble.","ar":"آمل أن نتوافق عندما نعيش معا.","es":"Espero que nos [llevemos bien] cuando vivamos juntos.","ca":"Espero que ens [portem bé] quan vivim junts.","it":"Spero che [andiamo d'accordo] quando vivremo insieme."}}]}
-]}
+{
+  "schema_version": 1,
+  "theme": "home",
+  "concepts": [
+    {
+      "id": "home.flatmate",
+      "subtheme": "flatmates",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧑‍🤝‍🧑",
+      "gloss_en": "flatmate",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spain: 'compañero/a de piso'. Barcelona: 'company de pis'. Italy: 'coinquilino/a'. Feminine forms: compañera, companya, coinquilina.",
+      "forms": {
+        "en": {
+          "lemma": "flatmate"
+        },
+        "fr": {
+          "lemma": "colocataire",
+          "gender": "mf",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "زميل السكن",
+          "vocalized": "زَمِيل السَّكَن",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "compañero de piso",
+          "gender": "m",
+          "article": "el",
+          "plural": "compañeros de piso",
+          "ipa": "kompaˈɲeɾo ðe ˈpiso",
+          "alt": [
+            "compañera de piso"
+          ]
+        },
+        "ca": {
+          "lemma": "company de pis",
+          "gender": "m",
+          "article": "el",
+          "plural": "companys de pis",
+          "ipa": "kumˈpaɲ ðə pis"
+        },
+        "it": {
+          "lemma": "coinquilino",
+          "gender": "m",
+          "article": "il",
+          "plural": "coinquilini",
+          "ipa": "kwinkwiˈliːno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "compañero ~ company, both from Latin companio"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'coinquilino' (co-tenant) vs Spanish 'compañero de piso'. Different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "My flatmate cooks every Sunday for everyone.",
+            "fr": "Mon colocataire cuisine tous les dimanches pour tout le monde.",
+            "ar": "زميلي في السكن يطبخ كل أحد للجميع.",
+            "es": "Mi [compañero de piso] cocina todos los domingos para todos.",
+            "ca": "El meu [company de pis] cuina cada diumenge per a tothom.",
+            "it": "Il mio [coinquilino] cucina ogni domenica per tutti."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Our flatmates are three students from Italy.",
+            "fr": "Nos colocataires sont trois étudiants italiens.",
+            "ar": "زملاؤنا في السكن ثلاثة طلاب من إيطاليا.",
+            "es": "Nuestros [compañeros de piso] son tres estudiantes italianos.",
+            "ca": "Els nostres [companys de pis] són tres estudiants italians.",
+            "it": "I nostri [coinquilini] sono tre studenti italiani."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.house_rules",
+      "subtheme": "flatmates",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "📌",
+      "gloss_en": "house rules",
+      "packs": [],
+      "note": "Agree on rules early: cleaning rota, guests, quiet hours, bills. Write them down. Vague agreements are where flatmate fights start.",
+      "forms": {
+        "en": {
+          "lemma": "house rules"
+        },
+        "fr": {
+          "lemma": "règles de vie commune",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "قواعد السكن",
+          "vocalized": "قَوَاعِد السَّكَن"
+        },
+        "es": {
+          "lemma": "normas de convivencia",
+          "ipa": "ˈnoɾmas ðe kombiˈben θja"
+        },
+        "ca": {
+          "lemma": "normes de convivència",
+          "ipa": "ˈnɔrmə ðə kumbiˈβensiə"
+        },
+        "it": {
+          "lemma": "regole di convivenza",
+          "ipa": "ˈreːgole di konviˈventsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "normas ~ normes, convivencia ~ convivència"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's agree on the house rules before we move in.",
+            "fr": "Mettons-nous d'accord sur les règles de vie commune avant d'emménager.",
+            "ar": "لنتفق على قواعد السكن قبل أن ننتقل.",
+            "es": "Pongamos por escrito las [normas de convivencia] antes de mudarnos.",
+            "ca": "Posem per escrit les [normes de convivència] abans de mudar-nos.",
+            "it": "Mettiamo per iscritto le [regole di convivenza] prima di traslocare."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Have we discussed the house rules yet?",
+            "fr": "On a déjà parlé des règles de vie commune ?",
+            "ar": "هل ناقشنا قواعد السكن بعد؟",
+            "es": "¿Ya hemos hablado de las [normas de convivencia]?",
+            "ca": "Ja hem parlat de les [normes de convivència]?",
+            "it": "Abbiamo già parlato delle [regole di convivenza]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.split_bills",
+      "subtheme": "flatmates",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "➗",
+      "gloss_en": "to split (bills, costs)",
+      "packs": [],
+      "note": "In Spain and Italy shared bills are often split equally, but check before you move in. Use a shared spreadsheet or app and pay on time.",
+      "forms": {
+        "en": {
+          "lemma": "to split"
+        },
+        "fr": {
+          "lemma": "diviser"
+        },
+        "ar": {
+          "lemma": "قسّم",
+          "vocalized": "قَسَّمَ"
+        },
+        "es": {
+          "lemma": "dividir",
+          "ipa": "diβiˈdiɾ"
+        },
+        "ca": {
+          "lemma": "dividir",
+          "ipa": "ðiβiˈðiɾ"
+        },
+        "it": {
+          "lemma": "dividere",
+          "ipa": "diˈviːdere"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "dividir in both"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We split the electricity bill between the four of us.",
+            "fr": "On partage la facture d'électricité entre nous quatre.",
+            "ar": "نقسم فاتورة الكهرباء بيننا الأربعة.",
+            "es": "[Dividimos] la factura de la luz entre los cuatro.",
+            "ca": "[Dividim] la factura de la llum entre els quatre.",
+            "it": "[Dividiamo] la bolletta della luce in quattro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can we split the wifi bill?",
+            "fr": "On peut partager la facture internet ?",
+            "ar": "هل يمكننا تقسيم فاتورة الإنترنت؟",
+            "es": "¿Podemos [dividir] la factura de internet?",
+            "ca": "Podem [dividir] la factura d'internet?",
+            "it": "Possiamo [dividere] la bolletta di internet?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.common_area",
+      "subtheme": "flatmates",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🛋️",
+      "gloss_en": "common area / shared space",
+      "packs": [],
+      "note": "Corridors, the kitchen, the living room and the terrace are shared. Keep them clean and free of your belongings.",
+      "forms": {
+        "en": {
+          "lemma": "common area"
+        },
+        "fr": {
+          "lemma": "espace commun",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مساحة مشتركة",
+          "vocalized": "مِسَاحَة مُشْتَرَكَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "zona común",
+          "gender": "f",
+          "article": "la",
+          "plural": "zonas comunes",
+          "ipa": "ˈθona koˈmun"
+        },
+        "ca": {
+          "lemma": "zona comuna",
+          "gender": "f",
+          "article": "la",
+          "plural": "zones comunes",
+          "ipa": "ˈzonə kuˈmunə"
+        },
+        "it": {
+          "lemma": "spazio comune",
+          "gender": "m",
+          "article": "lo",
+          "plural": "spazi comuni",
+          "ipa": "ˈspattsjo koˈmuːne"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'zona común' vs Italian 'spazio comune' (gender flip in the article: la zona / lo spazio)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The common area needs cleaning on Fridays.",
+            "fr": "L'espace commun doit être nettoyé le vendredi.",
+            "ar": "المساحة المشتركة تحتاج إلى تنظيف يوم الجمعة.",
+            "es": "La [zona común] hay que limpiarla los viernes.",
+            "ca": "La [zona comuna] s'ha de netejar els divendres.",
+            "it": "Lo [spazio comune] va pulito il venerdì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Please don't leave your bike in the common area.",
+            "fr": "Ne laisse pas ton vélo dans l'espace commun, s'il te plaît.",
+            "ar": "من فضلك لا تترك دراجتك في المساحة المشتركة.",
+            "es": "No dejes la bici en la [zona común], por favor.",
+            "ca": "No deixis la bici a la [zona comuna], si us plau.",
+            "it": "Non lasciare la bici nello [spazio comune], per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.quiet",
+      "subtheme": "flatmates",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🤫",
+      "gloss_en": "quiet / silence (quiet hours)",
+      "packs": [],
+      "note": "Agree on quiet hours. Late evenings and early mornings are when neighbours complain most. 'Silencio' is also said to ask someone to be quiet.",
+      "forms": {
+        "en": {
+          "lemma": "quiet"
+        },
+        "fr": {
+          "lemma": "silence",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "صمت",
+          "vocalized": "صَمْت",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "silencio",
+          "gender": "m",
+          "article": "el",
+          "plural": "silencios",
+          "ipa": "silˈenθjo"
+        },
+        "ca": {
+          "lemma": "silenci",
+          "gender": "m",
+          "article": "el",
+          "plural": "silencis",
+          "ipa": "siˈlɛnsi"
+        },
+        "it": {
+          "lemma": "silenzio",
+          "gender": "m",
+          "article": "il",
+          "plural": "silenzi",
+          "ipa": "siˈlɛnt͡tsjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "silencio ~ silenzio"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Our building asks for silence after ten at night.",
+            "fr": "Notre immeuble demande le silence après vingt-deux heures.",
+            "ar": "المبنى يطلب الهدوء بعد العاشرة مساء.",
+            "es": "En el edificio piden [silencio] después de las diez de la noche.",
+            "ca": "A l'edifici demanen [silenci] després de les deu de la nit.",
+            "it": "Nel palazzo chiedono [silenzio] dopo le dieci di sera."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shh, the baby is sleeping. Silence, please.",
+            "fr": "Chut, le bébé dort. Du silence, s'il vous plaît.",
+            "ar": "شش، الطفل نائم. الهدوء من فضلكم.",
+            "es": "Shh, el bebé duerme. [Silencio], por favor.",
+            "ca": "Shh, el nadó dorm. [Silenci], si us plau.",
+            "it": "Shh, il bambino dorme. [Silenzio], per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.guest",
+      "subtheme": "flatmates",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🙋",
+      "gloss_en": "guest",
+      "packs": [],
+      "note": "Check the rules for overnight guests. Some landlords forbid long stays by non-tenants. Ask your flatmates before a guest moves in.",
+      "forms": {
+        "en": {
+          "lemma": "guest"
+        },
+        "fr": {
+          "lemma": "invité",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ضيف",
+          "vocalized": "ضَيْف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "invitado",
+          "gender": "m",
+          "article": "el",
+          "plural": "invitados",
+          "ipa": "imbiˈtaðo",
+          "alt": [
+            "convidado"
+          ]
+        },
+        "ca": {
+          "lemma": "convidat",
+          "gender": "m",
+          "article": "el",
+          "plural": "convidats",
+          "ipa": "kumbiˈðat"
+        },
+        "it": {
+          "lemma": "ospite",
+          "gender": "mf",
+          "article": "l'",
+          "plural": "ospiti",
+          "ipa": "ˈɔspite"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'invitado' (someone you invited) vs Italian 'ospite' (guest, host's guest). Different roots."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "invitado ~ convidat: same meaning, different words"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can a guest stay here for a week?",
+            "fr": "Un invité peut-il rester une semaine ici ?",
+            "ar": "هل يمكن لضيف أن يبقى هنا لمدة أسبوع؟",
+            "es": "¿Puede quedarse un [invitado] aquí una semana?",
+            "ca": "Pot quedar-se un [convidat] aquí una setmana?",
+            "it": "Un [ospite] può restare qui una settimana?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My friend is coming for the weekend, is that OK?",
+            "fr": "Mon ami vient pour le week-end, ça ne pose pas de problème ?",
+            "ar": "صديقي سيأتي لقضاء عطلة نهاية الأسبوع، هل هذا مقبول؟",
+            "es": "Viene un [invitado] el fin de semana, ¿os parece bien?",
+            "ca": "Ve un [convidat] el cap de setmana, us sembla bé?",
+            "it": "Viene un [ospite] nel fine settimana, va bene?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.share",
+      "subtheme": "flatmates",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🤲",
+      "gloss_en": "to share",
+      "packs": [],
+      "note": "Use 'compartir' for things you share: the kitchen, bills, a bathroom. Spanish and Catalan use the same word.",
+      "forms": {
+        "en": {
+          "lemma": "to share"
+        },
+        "fr": {
+          "lemma": "partager"
+        },
+        "ar": {
+          "lemma": "شارك",
+          "vocalized": "شَارَكَ"
+        },
+        "es": {
+          "lemma": "compartir",
+          "ipa": "kompaɾˈtiɾ"
+        },
+        "ca": {
+          "lemma": "compartir",
+          "ipa": "kəmpərˈti"
+        },
+        "it": {
+          "lemma": "condividere",
+          "ipa": "kondiˈviːdere"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "compartir in both, identical word"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "compartir vs partager: same idea, different Latin roots"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "We share the bathroom and the kitchen.",
+            "fr": "On partage la salle de bain et la cuisine.",
+            "ar": "نتشارك الحمام والمطبخ.",
+            "es": "[Compartimos] el baño y la cocina.",
+            "ca": "[Compartim] el bany i la cuina.",
+            "it": "[Condividiamo] il bagno e la cucina."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you want to share the cleaning products?",
+            "fr": "Tu veux partager les produits ménagers ?",
+            "ar": "هل تريد أن نتشارك منتجات التنظيف؟",
+            "es": "¿Quieres [compartir] los productos de limpieza?",
+            "ca": "Vols [compartir] els productes de neteja?",
+            "it": "Vuoi [condividere] i prodotti per le pulizie?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.privacy",
+      "subtheme": "flatmates",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🚪",
+      "gloss_en": "privacy",
+      "packs": [],
+      "note": "Knock before you enter a flatmate's room, even when the door is open. A small courtesy that matters a lot in shared flats.",
+      "forms": {
+        "en": {
+          "lemma": "privacy"
+        },
+        "fr": {
+          "lemma": "intimité",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "خصوصية",
+          "vocalized": "خُصُوصِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "intimidad",
+          "gender": "f",
+          "article": "la",
+          "plural": "intimidades",
+          "ipa": "intimiˈðað"
+        },
+        "ca": {
+          "lemma": "intimitat",
+          "gender": "f",
+          "article": "la",
+          "plural": "intimitats",
+          "ipa": "intimiˈtat"
+        },
+        "it": {
+          "lemma": "intimità",
+          "gender": "f",
+          "article": "l'",
+          "plural": "intimità",
+          "ipa": "intimiˈta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "intimidad ~ intimitat"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "intimità ~ intimité"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Everyone needs some privacy in a shared flat.",
+            "fr": "Chacun a besoin d'intimité dans un appartement partagé.",
+            "ar": "الجميع يحتاج إلى قدر من الخصوصية في السكن المشترك.",
+            "es": "Todos necesitamos un poco de [intimidad] en un piso compartido.",
+            "ca": "Tothom necessita una mica d'[intimitat] en un pis compartit.",
+            "it": "Tutti abbiamo bisogno di un po' di [intimità] in un appartamento condiviso."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Please knock before you come into my room.",
+            "fr": "Frappe avant d'entrer dans ma chambre, s'il te plaît.",
+            "ar": "من فضلك اطرق الباب قبل أن تدخل غرفتي.",
+            "es": "Llama antes de [entrar] en mi habitación, por favor.",
+            "ca": "Truca abans d'[entrar] a la meva habitació, si us plau.",
+            "it": "Bussa prima di [entrare] in camera mia, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.get_along",
+      "subtheme": "flatmates",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "😊",
+      "gloss_en": "to get along well",
+      "packs": [],
+      "note": "Good flatmates say 'no pasa nada' or 'no ha passat res' when a small thing happens. A few words of agreement go a long way.",
+      "forms": {
+        "en": {
+          "lemma": "to get along"
+        },
+        "fr": {
+          "lemma": "bien s'entendre"
+        },
+        "ar": {
+          "lemma": "يتوافق مع",
+          "vocalized": "يَتَوَافَقُ مَعَ"
+        },
+        "es": {
+          "lemma": "llevarse bien",
+          "ipa": "ʎeˈβaɾse βjen"
+        },
+        "ca": {
+          "lemma": "portar-se bé",
+          "ipa": "puɾˈta se ˈbe"
+        },
+        "it": {
+          "lemma": "andare d'accordo",
+          "ipa": "anˈdaːre dakˈkɔrdo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'llevarse bien' vs Italian 'andare d'accordo' (literally 'to go in agreement')."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "We get along really well, it's a lucky flat.",
+            "fr": "On s'entend vraiment bien, c'est un bel appartement.",
+            "ar": "نتوافق جيدا جدا، إنها شقة محظوظة.",
+            "es": "Nos [llevamos bien], es un piso con suerte.",
+            "ca": "Ens [portem bé], és un pis amb sort.",
+            "it": "Andiamo [d'accordo] molto bene, è un appartamento fortunato."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I hope we'll get along when we live together.",
+            "fr": "J'espère qu'on s'entendra bien en vivant ensemble.",
+            "ar": "آمل أن نتوافق عندما نعيش معا.",
+            "es": "Espero que nos [llevemos bien] cuando vivamos juntos.",
+            "ca": "Espero que ens [portem bé] quan vivim junts.",
+            "it": "Spero che [andiamo d'accordo] quando vivremo insieme."
+          }
+        }
+      ]
+    }
+  ]
+}

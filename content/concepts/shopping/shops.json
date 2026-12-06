@@ -10,9 +10,7 @@
       "freq": 5,
       "emoji": "🏪",
       "gloss_en": "shop",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Three words, three roots. In Spain 'tienda' is any shop, and Catalonia says 'botiga' on the sign. Italians say 'negozio'; 'tenda' in Italian is a tent. A 'tienda' in Spain is never a tent in your head, so keep 'negozio' separate.",
       "forms": {
         "en": {
@@ -188,9 +186,7 @@
       "freq": 3,
       "emoji": "🔧",
       "gloss_en": "hardware shop (tools, screws, DIY)",
-      "packs": [
-        "flat_hunt"
-      ],
+      "packs": [],
       "note": "Ideal for shelves, screws, plugs and light bulbs. A 'ferretería' is a hardware shop, not an iron-goods factory. Italian 'ferramenta' is the same kind of shop, and Catalan 'ferreteria' too.",
       "forms": {
         "en": {
@@ -360,9 +356,7 @@
       "freq": 5,
       "emoji": "🕘",
       "gloss_en": "What time do you close?",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Ask it before you walk to a shop: many Spanish and Catalan shops close at lunchtime, and Italian shops often open again at 16:00 or 17:00.",
       "forms": {
         "en": {
@@ -418,10 +412,13 @@
       "subtheme": "shops",
       "pos": "noun",
       "cefr": "A2",
-      "freq": 3,
+      "freq": 5,
       "emoji": "🧍",
       "gloss_en": "queue / line",
-      "packs": [],
+      "packs": [
+        "italy_paperwork",
+        "spain_paperwork"
+      ],
       "note": "In Spain you 'hacer cola'. Trap: 'cola' is also glue in Catalan, so 'cua' is the Catalan word for queue. In Italian a queue is 'la fila' (or 'la coda').",
       "forms": {
         "en": {
@@ -497,93 +494,6 @@
             "es": "¿Estás en la [cola] o es la entrada?",
             "ca": "Estàs a la [cua] o és l'entrada?",
             "it": "Sei in [coda] o è l'entrata?"
-          }
-        }
-      ]
-    },
-    {
-      "id": "shopping.cashier",
-      "subtheme": "shops",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 4,
-      "emoji": "💳",
-      "gloss_en": "checkout / till",
-      "packs": [
-        "first_72h"
-      ],
-      "note": "In Spain 'la caja' is the checkout. The person working it is 'el/la cajero/a'. Italian 'cassa' is the till and 'il cassiere' is the cashier. Catalan 'la caixa' works the same way.",
-      "forms": {
-        "en": {
-          "lemma": "checkout"
-        },
-        "fr": {
-          "lemma": "caisse",
-          "gender": "f",
-          "article": "la"
-        },
-        "ar": {
-          "lemma": "أمين الصندوق",
-          "vocalized": "أَمِين الصُّنْدُوق",
-          "gender": "m"
-        },
-        "es": {
-          "lemma": "caja",
-          "gender": "f",
-          "article": "la",
-          "plural": "cajas",
-          "ipa": "ˈkaxa"
-        },
-        "ca": {
-          "lemma": "caixa",
-          "gender": "f",
-          "article": "la",
-          "plural": "caixes",
-          "ipa": "ˈkaʃə"
-        },
-        "it": {
-          "lemma": "cassa",
-          "gender": "f",
-          "article": "la",
-          "plural": "casse",
-          "ipa": "ˈkassa"
-        }
-      },
-      "links": [
-        {
-          "a": "es",
-          "b": "ca",
-          "type": "cognate",
-          "note": "caja ~ caixa: the same word, different spelling (Catalan x = sh)."
-        },
-        {
-          "a": "it",
-          "b": "fr",
-          "type": "cognate",
-          "note": "cassa ~ caisse: both from Latin capsa (box)."
-        }
-      ],
-      "examples": [
-        {
-          "register": "neutral",
-          "text": {
-            "en": "Please pay at the checkout over there.",
-            "fr": "Veuillez payer à la caisse là-bas.",
-            "ar": "رجاءً ادفع عند الصندوق هناك.",
-            "es": "Pague en la [caja] de allí, por favor.",
-            "ca": "Pagui a la [caixa] d'allà, si us plau.",
-            "it": "Paghi alla [cassa] laggiù, per favore."
-          }
-        },
-        {
-          "register": "neutral",
-          "text": {
-            "en": "I'll pay at the till, then I'll bag my things.",
-            "fr": "Je paie à la caisse, puis je range mes affaires.",
-            "ar": "سأدفع عند الصندوق ثم أرتب أغراضي.",
-            "es": "Pago en la [caja] y luego guardo las cosas.",
-            "ca": "Pago a la [caixa] i després guardo les coses.",
-            "it": "Pago alla [cassa] e poi sistemo la spesa."
           }
         }
       ]
@@ -675,178 +585,6 @@
       ]
     },
     {
-      "id": "shopping.receipt",
-      "subtheme": "shops",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 4,
-      "emoji": "🧾",
-      "gloss_en": "receipt (till receipt)",
-      "packs": [
-        "first_72h"
-      ],
-      "note": "Keep it: you need it for returns and exchanges. In Spain 'ticket' is used for shop receipts; in Italy 'scontrino' is the official fiscal receipt and 'ticket' is rare.",
-      "forms": {
-        "en": {
-          "lemma": "receipt"
-        },
-        "fr": {
-          "lemma": "ticket de caisse",
-          "gender": "m",
-          "article": "le"
-        },
-        "ar": {
-          "lemma": "إيصال",
-          "vocalized": "إِيصَال",
-          "gender": "m"
-        },
-        "es": {
-          "lemma": "ticket",
-          "gender": "m",
-          "article": "el",
-          "plural": "tickets",
-          "ipa": "tiˈket",
-          "alt": [
-            "recibo"
-          ]
-        },
-        "ca": {
-          "lemma": "tiquet",
-          "gender": "m",
-          "article": "el",
-          "plural": "tiquets",
-          "ipa": "tiˈkɛt"
-        },
-        "it": {
-          "lemma": "scontrino",
-          "gender": "m",
-          "article": "lo",
-          "plural": "scontrini",
-          "ipa": "skonˈtrino"
-        }
-      },
-      "links": [
-        {
-          "a": "es",
-          "b": "fr",
-          "type": "cognate",
-          "note": "ticket ~ ticket: same word, but the French one is more likely a shop receipt."
-        },
-        {
-          "a": "es",
-          "b": "it",
-          "type": "divergent",
-          "note": "ticket / scontrino: Italian 'ticket' means a transport or event ticket, not a receipt."
-        }
-      ],
-      "examples": [
-        {
-          "register": "neutral",
-          "text": {
-            "en": "Keep the receipt in case you need to return it.",
-            "fr": "Gardez le ticket de caisse au cas où vous voudriez le rendre.",
-            "ar": "احتفظ بالإيصال في حال أردت إرجاعه.",
-            "es": "Guarde el [ticket] por si quiere devolverlo.",
-            "ca": "Guardi el [tiquet] per si el vol tornar.",
-            "it": "Conservi lo [scontrino] nel caso volesse restituirlo."
-          }
-        },
-        {
-          "register": "informal",
-          "text": {
-            "en": "Can I have the receipt, please?",
-            "fr": "Vous pouvez me donner le ticket, s'il vous plaît ?",
-            "ar": "هل يمكنني الحصول على الإيصال، من فضلك؟",
-            "es": "¿Me da el [ticket], por favor?",
-            "ca": "Em dona el [tiquet], si us plau?",
-            "it": "Mi dà lo [scontrino], per favore?"
-          }
-        }
-      ]
-    },
-    {
-      "id": "shopping.sale",
-      "subtheme": "shops",
-      "pos": "noun",
-      "cefr": "A2",
-      "freq": 3,
-      "emoji": "🏷️",
-      "gloss_en": "sales (seasonal)",
-      "packs": [],
-      "note": "Spain's big sales are 'las rebajas' (January and July). Italy's are 'i saldi'; France's are 'les soldes'. Catalan 'rebaixes' is the same word for the sales.",
-      "forms": {
-        "en": {
-          "lemma": "sales"
-        },
-        "fr": {
-          "lemma": "soldes",
-          "gender": "m",
-          "article": "les"
-        },
-        "ar": {
-          "lemma": "تخفيضات",
-          "vocalized": "تَخْفِيضَات",
-          "gender": "f"
-        },
-        "es": {
-          "lemma": "rebajas",
-          "gender": "f",
-          "article": "las",
-          "ipa": "reˈβaxas"
-        },
-        "ca": {
-          "lemma": "rebaixes",
-          "gender": "f",
-          "article": "les",
-          "ipa": "rəˈβaʃəs"
-        },
-        "it": {
-          "lemma": "saldi",
-          "gender": "m",
-          "article": "i",
-          "ipa": "ˈsaldi"
-        }
-      },
-      "links": [
-        {
-          "a": "it",
-          "b": "fr",
-          "type": "cognate",
-          "note": "saldi ~ soldes: both from the idea of 'sold' or 'settled'."
-        },
-        {
-          "a": "es",
-          "b": "fr",
-          "type": "divergent",
-          "note": "rebajas and soldes are different roots. Don't expect 'soldes' to mean 'soldiers' or 'sold'."
-        }
-      ],
-      "examples": [
-        {
-          "register": "neutral",
-          "text": {
-            "en": "Are the summer sales already on?",
-            "fr": "Les soldes d'été ont-ils déjà commencé ?",
-            "ar": "هل بدأت تخفيضات الصيف؟",
-            "es": "¿Ya han empezado las [rebajas] de verano?",
-            "ca": "Ja han començat les [rebaixes] d'estiu?",
-            "it": "Sono già iniziati i [saldi] estivi?"
-          }
-        },
-        {
-          "register": "neutral",
-          "text": {
-            "en": "The sales start in January in Spain.",
-            "fr": "En Espagne, les soldes commencent en janvier.",
-            "ar": "تبدأ التخفيضات في إسبانيا في يناير.",
-            "es": "En España, las [rebajas] empiezan en enero.",
-            "ca": "A Espanya, les [rebaixes] comencen al gener.",
-            "it": "In Spagna, i [saldi] iniziano a gennaio."
-          }
-        }
-      ]
-    },
-    {
       "id": "shopping.shop_window",
       "subtheme": "shops",
       "pos": "noun",
@@ -928,9 +666,7 @@
       "freq": 5,
       "emoji": "👀",
       "gloss_en": "I'm just looking.",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Your polite shield when a shop assistant approaches. Spanish 'solo' and Catalan 'només' are the words to hold on to.",
       "forms": {
         "en": {
@@ -989,9 +725,7 @@
       "freq": 4,
       "emoji": "🙋",
       "gloss_en": "Can I help you? (shop assistant)",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spaniards say '¿Le ayudo en algo?' and Catalans say 'Li puc ajudar?' in shops. Italians often say 'Desidera?' (Do you wish?). Reply 'Sí, gracias' to accept help.",
       "forms": {
         "en": {

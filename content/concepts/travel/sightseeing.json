@@ -13,33 +13,67 @@
       "packs": [],
       "note": "Museums, cathedrals and major monuments often run guided tours at set times, in Spanish, Catalan and Italian. In busy cities, book in advance.",
       "forms": {
-        "en": {"lemma": "guided tour"},
-        "fr": {"lemma": "visite guidée"},
-        "ar": {"lemma": "جولة إرشادية", "vocalized": "جَوْلَة إِرْشَادِيَّة"},
-        "es": {"lemma": "visita guiada", "ipa": "biˈsita ɣiˈaða"},
-        "ca": {"lemma": "visita guiada", "ipa": "biˈzitə ɣiˈaðə"},
-        "it": {"lemma": "visita guidata", "ipa": "ˈviːzita ɡwiˈdaːta"}
+        "en": {
+          "lemma": "guided tour"
+        },
+        "fr": {
+          "lemma": "visite guidée"
+        },
+        "ar": {
+          "lemma": "جولة إرشادية",
+          "vocalized": "جَوْلَة إِرْشَادِيَّة"
+        },
+        "es": {
+          "lemma": "visita guiada",
+          "ipa": "biˈsita ɣiˈaða"
+        },
+        "ca": {
+          "lemma": "visita guiada",
+          "ipa": "biˈzitə ɣiˈaðə"
+        },
+        "it": {
+          "lemma": "visita guidata",
+          "ipa": "ˈviːzita ɡwiˈdaːta"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "visita ~ visite, guiada ~ guidée: same words with different endings."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "guiada ~ guidata: the Italian ending matches the feminine 'visita'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "visita ~ visite, guiada ~ guidée: same words with different endings."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "guiada ~ guidata: the Italian ending matches the feminine 'visita'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Is there a guided tour in English?",
-          "fr": "Y a-t-il une visite guidée en anglais ?",
-          "ar": "هل توجد جولة إرشادية باللغة الإنجليزية؟",
-          "es": "¿Hay una [visita guiada] en inglés?",
-          "ca": "Hi ha una [visita guiada] en anglès?",
-          "it": "C'è una [visita guidata] in inglese?"}},
-        {"register": "neutral", "text": {
-          "en": "The guided tour takes about an hour.",
-          "fr": "La visite guidée dure environ une heure.",
-          "ar": "تستغرق الجولة الإرشادية ساعة تقريباً.",
-          "es": "La [visita guiada] dura una hora más o menos.",
-          "ca": "La [visita guiada] dura una hora més o menys.",
-          "it": "La [visita guidata] dura circa un'ora."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a guided tour in English?",
+            "fr": "Y a-t-il une visite guidée en anglais ?",
+            "ar": "هل توجد جولة إرشادية باللغة الإنجليزية؟",
+            "es": "¿Hay una [visita guiada] en inglés?",
+            "ca": "Hi ha una [visita guiada] en anglès?",
+            "it": "C'è una [visita guidata] in inglese?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The guided tour takes about an hour.",
+            "fr": "La visite guidée dure environ une heure.",
+            "ar": "تستغرق الجولة الإرشادية ساعة تقريباً.",
+            "es": "La [visita guiada] dura una hora más o menos.",
+            "ca": "La [visita guiada] dura una hora més o menys.",
+            "it": "La [visita guidata] dura circa un'ora."
+          }
+        }
       ]
     },
     {
@@ -53,33 +87,80 @@
       "packs": [],
       "note": "Careful: Italian 'entrata' means the entrance door, not the ticket. In Spain and Catalonia 'entrada' means both the ticket and the entrance. In Italy ask for a 'biglietto'.",
       "forms": {
-        "en": {"lemma": "admission"},
-        "fr": {"lemma": "billet d'entrée", "gender": "m", "article": "le", "plural": "billets d'entrée"},
-        "ar": {"lemma": "تذكرة الدخول", "vocalized": "تَذْكِرَة الدُّخُول", "gender": "f"},
-        "es": {"lemma": "entrada", "gender": "f", "article": "la", "plural": "entradas", "ipa": "enˈtɾaða"},
-        "ca": {"lemma": "entrada", "gender": "f", "article": "l'", "plural": "entrades", "ipa": "ənˈtɾaðə"},
-        "it": {"lemma": "biglietto", "gender": "m", "article": "il", "plural": "biglietti", "ipa": "biʎˈʎetto"}
+        "en": {
+          "lemma": "admission"
+        },
+        "fr": {
+          "lemma": "billet d'entrée",
+          "gender": "m",
+          "article": "le",
+          "plural": "billets d'entrée"
+        },
+        "ar": {
+          "lemma": "تذكرة الدخول",
+          "vocalized": "تَذْكِرَة الدُّخُول",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "entrada",
+          "gender": "f",
+          "article": "la",
+          "plural": "entradas",
+          "ipa": "enˈtɾaða"
+        },
+        "ca": {
+          "lemma": "entrada",
+          "gender": "f",
+          "article": "l'",
+          "plural": "entrades",
+          "ipa": "ənˈtɾaðə"
+        },
+        "it": {
+          "lemma": "biglietto",
+          "gender": "m",
+          "article": "il",
+          "plural": "biglietti",
+          "ipa": "biʎˈʎetto"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "it", "b": "es", "type": "false_friend", "note": "Italian 'entrata' looks like Spanish 'entrada' but means the entrance door. The Italian word for the ticket is 'biglietto'."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish uses one word, 'entrada', for ticket and entrance. French splits it too: billet (ticket) and entrée (entrance)."}
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "Italian 'entrata' looks like Spanish 'entrada' but means the entrance door. The Italian word for the ticket is 'biglietto'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish uses one word, 'entrada', for ticket and entrance. French splits it too: billet (ticket) and entrée (entrance)."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Two full-price tickets, please.",
-          "fr": "Deux billets plein tarif, s'il vous plaît.",
-          "ar": "تذكرتان بالسعر الكامل، من فضلك.",
-          "es": "Dos [entradas] de tarifa normal, por favor.",
-          "ca": "Dues [entrades] de tarifa normal, si us plau.",
-          "it": "Due [biglietti] interi, per favore."}},
-        {"register": "neutral", "text": {
-          "en": "Is the entrance included in the tour?",
-          "fr": "Le billet d'entrée est-il inclus dans la visite ?",
-          "ar": "هل تذكرة الدخول مشمولة في الجولة؟",
-          "es": "¿La [entrada] está incluida en la visita?",
-          "ca": "La [entrada] està inclosa en la visita?",
-          "it": "Il [biglietto] è incluso nella visita?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Two full-price tickets, please.",
+            "fr": "Deux billets plein tarif, s'il vous plaît.",
+            "ar": "تذكرتان بالسعر الكامل، من فضلك.",
+            "es": "Dos [entradas] de tarifa normal, por favor.",
+            "ca": "Dues [entrades] de tarifa normal, si us plau.",
+            "it": "Due [biglietti] interi, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the entrance included in the tour?",
+            "fr": "Le billet d'entrée est-il inclus dans la visite ?",
+            "ar": "هل تذكرة الدخول مشمولة في الجولة؟",
+            "es": "¿La [entrada] está incluida en la visita?",
+            "ca": "La [entrada] està inclosa en la visita?",
+            "it": "Il [biglietto] è incluso nella visita?"
+          }
+        }
       ]
     },
     {
@@ -93,74 +174,61 @@
       "packs": [],
       "note": "Many national museums are free on certain days or evenings, but you may still need to book a time slot. Check the website before you go.",
       "forms": {
-        "en": {"lemma": "free admission"},
-        "fr": {"lemma": "entrée gratuite"},
-        "ar": {"lemma": "دخول مجاني", "vocalized": "دُخُول مَجَّانِيّ"},
-        "es": {"lemma": "entrada gratuita", "ipa": "enˈtɾaða ɣɾaˈtwita"},
-        "ca": {"lemma": "entrada gratuïta", "ipa": "ənˈtɾaðə ɡɾəˈtwitə"},
-        "it": {"lemma": "ingresso gratuito", "ipa": "inˈɡresso ɡraˈtwito"}
+        "en": {
+          "lemma": "free admission"
+        },
+        "fr": {
+          "lemma": "entrée gratuite"
+        },
+        "ar": {
+          "lemma": "دخول مجاني",
+          "vocalized": "دُخُول مَجَّانِيّ"
+        },
+        "es": {
+          "lemma": "entrada gratuita",
+          "ipa": "enˈtɾaða ɣɾaˈtwita"
+        },
+        "ca": {
+          "lemma": "entrada gratuïta",
+          "ipa": "ənˈtɾaðə ɡɾəˈtwitə"
+        },
+        "it": {
+          "lemma": "ingresso gratuito",
+          "ipa": "inˈɡresso ɡraˈtwito"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "gratuita ~ gratuite: same word, same meaning."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "gratuita ~ gratuite: same word, same meaning."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Is there free entry on Sundays?",
-          "fr": "Y a-t-il une entrée gratuite le dimanche ?",
-          "ar": "هل يوجد دخول مجاني أيام الأحد؟",
-          "es": "¿Hay [entrada gratuita] los domingos?",
-          "ca": "Hi ha [entrada gratuïta] els diumenges?",
-          "it": "C'è [ingresso gratuito] la domenica?"}},
-        {"register": "neutral", "text": {
-          "en": "Entry is free for under-18s.",
-          "fr": "L'entrée est gratuite pour les moins de dix-huit ans.",
-          "ar": "الدخول مجاني لمن هم دون الثامنة عشرة.",
-          "es": "La [entrada gratuita] es para menores de dieciocho años.",
-          "ca": "L'[entrada gratuïta] és per a menors de divuit anys.",
-          "it": "L'[ingresso gratuito] è per i minori di diciotto anni."}}
-      ]
-    },
-    {
-      "id": "travel.museum",
-      "subtheme": "sightseeing",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 4,
-      "emoji": "🖼️",
-      "gloss_en": "museum",
-      "packs": [],
-      "note": "Catalan says 'museu', not 'museo'. Many museums close on Mondays, so check the 'horario' before you go.",
-      "forms": {
-        "en": {"lemma": "museum"},
-        "fr": {"lemma": "musée", "gender": "m", "article": "le", "plural": "musées"},
-        "ar": {"lemma": "متحف", "vocalized": "مَتْحَف", "gender": "m"},
-        "es": {"lemma": "museo", "gender": "m", "article": "el", "plural": "museos", "ipa": "muˈseo"},
-        "ca": {"lemma": "museu", "gender": "m", "article": "el", "plural": "museus", "ipa": "muˈzew"},
-        "it": {"lemma": "museo", "gender": "m", "article": "il", "plural": "musei", "ipa": "muˈzɛːo"}
-      },
-      "etymology": [
-        {"langs": ["es", "ca", "it", "fr", "en"], "source_lang": "grc", "form": "mouseion", "gloss": "seat of the Muses", "confidence": "high"}
-      ],
-      "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "museo ~ museu: the same word with the Catalan spelling."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "museo ~ musée: same root, the French spelling differs."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "The museum is closed on Mondays.",
-          "fr": "Le musée ferme le lundi.",
-          "ar": "يغلق المتحف أبوابه أيام الاثنين.",
-          "es": "El [museo] cierra los lunes.",
-          "ca": "El [museu] tanca els dilluns.",
-          "it": "Il [museo] chiude il lunedì."}},
-        {"register": "informal", "text": {
-          "en": "We spent the whole afternoon in the museum.",
-          "fr": "Nous avons passé tout l'après-midi au musée.",
-          "ar": "قضينا بعد الظهر كله في المتحف.",
-          "es": "Pasamos toda la tarde en el [museo].",
-          "ca": "Vam passar tota la tarda al [museu].",
-          "it": "Abbiamo passato tutto il pomeriggio al [museo]."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is there free entry on Sundays?",
+            "fr": "Y a-t-il une entrée gratuite le dimanche ?",
+            "ar": "هل يوجد دخول مجاني أيام الأحد؟",
+            "es": "¿Hay [entrada gratuita] los domingos?",
+            "ca": "Hi ha [entrada gratuïta] els diumenges?",
+            "it": "C'è [ingresso gratuito] la domenica?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Entry is free for under-18s.",
+            "fr": "L'entrée est gratuite pour les moins de dix-huit ans.",
+            "ar": "الدخول مجاني لمن هم دون الثامنة عشرة.",
+            "es": "La [entrada gratuita] es para menores de dieciocho años.",
+            "ca": "L'[entrada gratuïta] és per a menors de divuit anys.",
+            "it": "L'[ingresso gratuito] è per i minori di diciotto anni."
+          }
+        }
       ]
     },
     {
@@ -174,112 +242,61 @@
       "packs": [],
       "note": "Many shops in Spain close in the afternoon, roughly 14:00 to 17:00. The hours are usually posted on the door.",
       "forms": {
-        "en": {"lemma": "opening hours"},
-        "fr": {"lemma": "horaires d'ouverture"},
-        "ar": {"lemma": "ساعات الافتتاح", "vocalized": "سَاعَات الاِفْتِتَاح"},
-        "es": {"lemma": "horario de apertura", "ipa": "oˈɾaɾjo ðe apeɾˈtuɾa"},
-        "ca": {"lemma": "horari d'obertura", "ipa": "uˈɾaɾi dobəɾˈtuɾə"},
-        "it": {"lemma": "orario di apertura", "ipa": "oˈrarjo di aperˈtura"}
+        "en": {
+          "lemma": "opening hours"
+        },
+        "fr": {
+          "lemma": "horaires d'ouverture"
+        },
+        "ar": {
+          "lemma": "ساعات الافتتاح",
+          "vocalized": "سَاعَات الاِفْتِتَاح"
+        },
+        "es": {
+          "lemma": "horario de apertura",
+          "ipa": "oˈɾaɾjo ðe apeɾˈtuɾa"
+        },
+        "ca": {
+          "lemma": "horari d'obertura",
+          "ipa": "uˈɾaɾi dobəɾˈtuɾə"
+        },
+        "it": {
+          "lemma": "orario di apertura",
+          "ipa": "oˈrarjo di aperˈtura"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "horario ~ orario: same Latin root. The Spanish 'h' is silent, and Italian drops it."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "horario ~ orario: same Latin root. The Spanish 'h' is silent, and Italian drops it."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "What are the opening hours on Sunday?",
-          "fr": "Quels sont les horaires d'ouverture le dimanche ?",
-          "ar": "ما ساعات الافتتاح يوم الأحد؟",
-          "es": "¿Cuál es el [horario de apertura] los domingos?",
-          "ca": "Quin és l'[horari d'obertura] els diumenges?",
-          "it": "Qual è l'[orario di apertura] la domenica?"}},
-        {"register": "neutral", "text": {
-          "en": "The opening hours are posted on the door.",
-          "fr": "Les horaires d'ouverture sont affichés sur la porte.",
-          "ar": "ساعات الافتتاح مكتوبة على الباب.",
-          "es": "El [horario de apertura] está en la puerta.",
-          "ca": "L'[horari d'obertura] és a la porta.",
-          "it": "L'[orario di apertura] è scritto sulla porta."}}
-      ]
-    },
-    {
-      "id": "travel.church",
-      "subtheme": "sightseeing",
-      "pos": "noun",
-      "cefr": "A2",
-      "freq": 2,
-      "emoji": "⛪",
-      "gloss_en": "church",
-      "packs": [],
-      "note": "Most churches are free to enter, but some charge for towers, cloisters or the crypt.",
-      "forms": {
-        "en": {"lemma": "church"},
-        "fr": {"lemma": "église", "gender": "f", "article": "l'", "plural": "églises"},
-        "ar": {"lemma": "كنيسة", "vocalized": "كَنِيسَة", "gender": "f"},
-        "es": {"lemma": "iglesia", "gender": "f", "article": "la", "plural": "iglesias", "ipa": "iˈɣlesja"},
-        "ca": {"lemma": "església", "gender": "f", "article": "l'", "plural": "esglésies", "ipa": "əzˈɣlɛzjə"},
-        "it": {"lemma": "chiesa", "gender": "f", "article": "la", "plural": "chiese", "ipa": "ˈkjɛːza"}
-      },
-      "etymology": [
-        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "ecclesia", "gloss": "assembly, church", "note": "From Greek ekklēsia through Latin.", "confidence": "high"}
-      ],
-      "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "iglesia ~ église: same Latin root, the French form lost the initial 'gl' sound."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "The church is open until six.",
-          "fr": "L'église est ouverte jusqu'à six heures.",
-          "ar": "الكنيسة مفتوحة حتى السادسة.",
-          "es": "La [iglesia] está abierta hasta las seis.",
-          "ca": "L'[església] és oberta fins a les sis.",
-          "it": "La [chiesa] è aperta fino alle sei."}},
-        {"register": "neutral", "text": {
-          "en": "We visited the old church in the centre.",
-          "fr": "Nous avons visité la vieille église du centre.",
-          "ar": "زرنا الكنيسة القديمة في وسط المدينة.",
-          "es": "Visitamos la [iglesia] antigua del centro.",
-          "ca": "Vam visitar la [església] vella del centre.",
-          "it": "Abbiamo visitato la [chiesa] antica del centro."}}
-      ]
-    },
-    {
-      "id": "travel.monument",
-      "subtheme": "sightseeing",
-      "pos": "noun",
-      "cefr": "A2",
-      "freq": 2,
-      "emoji": "🗿",
-      "gloss_en": "monument",
-      "packs": [],
-      "note": "In all three target languages the word covers statues and historic buildings alike.",
-      "forms": {
-        "en": {"lemma": "monument"},
-        "fr": {"lemma": "monument", "gender": "m", "article": "le", "plural": "monuments"},
-        "ar": {"lemma": "نصب تذكاري", "vocalized": "نُصُب تِذْكَارِيّ", "gender": "m"},
-        "es": {"lemma": "monumento", "gender": "m", "article": "el", "plural": "monumentos", "ipa": "monuˈmento"},
-        "ca": {"lemma": "monument", "gender": "m", "article": "el", "plural": "monuments", "ipa": "muˈnumənt"},
-        "it": {"lemma": "monumento", "gender": "m", "article": "il", "plural": "monumenti", "ipa": "monuˈmɛnto"}
-      },
-      "etymology": [],
-      "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "monumento ~ monument: both from the Latin monumentum."}
-      ],
-      "examples": [
-        {"register": "informal", "text": {
-          "en": "Which monument is this?",
-          "fr": "Quel monument est-ce ?",
-          "ar": "أي نصب تذكاري هذا؟",
-          "es": "¿Qué [monumento] es este?",
-          "ca": "Quin [monument] és aquest?",
-          "it": "Che [monumento] è questo?"}},
-        {"register": "neutral", "text": {
-          "en": "The monument is lit up at night.",
-          "fr": "Le monument est illuminé la nuit.",
-          "ar": "يُضاء النصب التذكاري ليلاً.",
-          "es": "El [monumento] está iluminado por la noche.",
-          "ca": "El [monument] està il·luminat de nit.",
-          "it": "Il [monumento] è illuminato di notte."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "What are the opening hours on Sunday?",
+            "fr": "Quels sont les horaires d'ouverture le dimanche ?",
+            "ar": "ما ساعات الافتتاح يوم الأحد؟",
+            "es": "¿Cuál es el [horario de apertura] los domingos?",
+            "ca": "Quin és l'[horari d'obertura] els diumenges?",
+            "it": "Qual è l'[orario di apertura] la domenica?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The opening hours are posted on the door.",
+            "fr": "Les horaires d'ouverture sont affichés sur la porte.",
+            "ar": "ساعات الافتتاح مكتوبة على الباب.",
+            "es": "El [horario de apertura] está en la puerta.",
+            "ca": "L'[horari d'obertura] és a la porta.",
+            "it": "L'[orario di apertura] è scritto sulla porta."
+          }
+        }
       ]
     },
     {
@@ -293,32 +310,74 @@
       "packs": [],
       "note": "The same word covers a tour guide and a guidebook in Spanish and Catalan. In Italian 'guida' also means driving or a driver, so context matters.",
       "forms": {
-        "en": {"lemma": "guide"},
-        "fr": {"lemma": "guide", "gender": "mf", "article": "le/la", "plural": "guides"},
-        "ar": {"lemma": "مرشد سياحي", "vocalized": "مُرْشِد سِيَاحِيّ", "gender": "m"},
-        "es": {"lemma": "guía", "gender": "mf", "article": "el/la", "plural": "guías", "ipa": "ˈɣia"},
-        "ca": {"lemma": "guia", "gender": "mf", "article": "el/la", "plural": "guies", "ipa": "ˈɡiə"},
-        "it": {"lemma": "guida", "gender": "f", "article": "la", "plural": "guide", "ipa": "ˈɡwiːda"}
+        "en": {
+          "lemma": "guide"
+        },
+        "fr": {
+          "lemma": "guide",
+          "gender": "mf",
+          "article": "le/la",
+          "plural": "guides"
+        },
+        "ar": {
+          "lemma": "مرشد سياحي",
+          "vocalized": "مُرْشِد سِيَاحِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "guía",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "guías",
+          "ipa": "ˈɣia"
+        },
+        "ca": {
+          "lemma": "guia",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "guies",
+          "ipa": "ˈɡiə"
+        },
+        "it": {
+          "lemma": "guida",
+          "gender": "f",
+          "article": "la",
+          "plural": "guide",
+          "ipa": "ˈɡwiːda"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "guía ~ guida: same root. In Italian the word is often used for a driver's guide or the act of driving."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "guía ~ guida: same root. In Italian the word is often used for a driver's guide or the act of driving."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Our guide speaks French and Spanish.",
-          "fr": "Notre guide parle français et espagnol.",
-          "ar": "مرشدنا يتحدث الفرنسية والإسبانية.",
-          "es": "Nuestra [guía] habla francés y español.",
-          "ca": "La nostra [guia] parla francès i castellà.",
-          "it": "La nostra [guida] parla francese e spagnolo."}},
-        {"register": "formal", "text": {
-          "en": "Do you have a guidebook in English?",
-          "fr": "Avez-vous un guide en anglais ?",
-          "ar": "هل لديكم دليل سياحي بالإنجليزية؟",
-          "es": "¿Tienen una [guía] en inglés?",
-          "ca": "Teniu una [guia] en anglès?",
-          "it": "Avete una [guida] in inglese?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Our guide speaks French and Spanish.",
+            "fr": "Notre guide parle français et espagnol.",
+            "ar": "مرشدنا يتحدث الفرنسية والإسبانية.",
+            "es": "Nuestra [guía] habla francés y español.",
+            "ca": "La nostra [guia] parla francès i castellà.",
+            "it": "La nostra [guida] parla francese e spagnolo."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have a guidebook in English?",
+            "fr": "Avez-vous un guide en anglais ?",
+            "ar": "هل لديكم دليل سياحي بالإنجليزية؟",
+            "es": "¿Tienen una [guía] en inglés?",
+            "ca": "Teniu una [guia] en anglès?",
+            "it": "Avete una [guida] in inglese?"
+          }
+        }
       ]
     },
     {
@@ -332,33 +391,80 @@
       "packs": [],
       "note": "Spanish 'mirador' is a viewpoint. It looks like French 'miroir' (mirror), but means something different. Italians say 'belvedere'.",
       "forms": {
-        "en": {"lemma": "viewpoint"},
-        "fr": {"lemma": "belvédère", "gender": "m", "article": "le", "plural": "belvédères"},
-        "ar": {"lemma": "منظر بانورامي", "vocalized": "مَنْظَر بَانُورَامِيّ", "gender": "m"},
-        "es": {"lemma": "mirador", "gender": "m", "article": "el", "plural": "miradores", "ipa": "miɾaˈðoɾ"},
-        "ca": {"lemma": "mirador", "gender": "m", "article": "el", "plural": "miradors", "ipa": "miɾəˈðo"},
-        "it": {"lemma": "belvedere", "gender": "m", "article": "il", "plural": "belvedere", "ipa": "belveˈdeːre"}
+        "en": {
+          "lemma": "viewpoint"
+        },
+        "fr": {
+          "lemma": "belvédère",
+          "gender": "m",
+          "article": "le",
+          "plural": "belvédères"
+        },
+        "ar": {
+          "lemma": "منظر بانورامي",
+          "vocalized": "مَنْظَر بَانُورَامِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "mirador",
+          "gender": "m",
+          "article": "el",
+          "plural": "miradores",
+          "ipa": "miɾaˈðoɾ"
+        },
+        "ca": {
+          "lemma": "mirador",
+          "gender": "m",
+          "article": "el",
+          "plural": "miradors",
+          "ipa": "miɾəˈðo"
+        },
+        "it": {
+          "lemma": "belvedere",
+          "gender": "m",
+          "article": "il",
+          "plural": "belvedere",
+          "ipa": "belveˈdeːre"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "false_friend", "note": "mirador (viewpoint) looks like French 'miroir' (mirror). The meanings are different."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "mirador vs belvedere: different roots for the same idea."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "mirador (viewpoint) looks like French 'miroir' (mirror). The meanings are different."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "mirador vs belvedere: different roots for the same idea."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Let's go up to the viewpoint at sunset.",
-          "fr": "Montons au belvédère au coucher du soleil.",
-          "ar": "لنصعد إلى المنظر البانورامي عند الغروب.",
-          "es": "Subamos al [mirador] al atardecer.",
-          "ca": "Pugem al [mirador] a la posta del sol.",
-          "it": "Saliamo al [belvedere] al tramonto."}},
-        {"register": "neutral", "text": {
-          "en": "The viewpoint is a ten-minute walk from the hotel.",
-          "fr": "Le belvédère est à dix minutes à pied de l'hôtel.",
-          "ar": "المنظر البانورامي على بعد عشر دقائق مشياً من الفندق.",
-          "es": "El [mirador] está a diez minutos andando del hotel.",
-          "ca": "El [mirador] és a deu minuts a peu de l'hotel.",
-          "it": "Il [belvedere] è a dieci minuti a piedi dall'hotel."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's go up to the viewpoint at sunset.",
+            "fr": "Montons au belvédère au coucher du soleil.",
+            "ar": "لنصعد إلى المنظر البانورامي عند الغروب.",
+            "es": "Subamos al [mirador] al atardecer.",
+            "ca": "Pugem al [mirador] a la posta del sol.",
+            "it": "Saliamo al [belvedere] al tramonto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The viewpoint is a ten-minute walk from the hotel.",
+            "fr": "Le belvédère est à dix minutes à pied de l'hôtel.",
+            "ar": "المنظر البانورامي على بعد عشر دقائق مشياً من الفندق.",
+            "es": "El [mirador] está a diez minutos andando del hotel.",
+            "ca": "El [mirador] és a deu minuts a peu de l'hotel.",
+            "it": "Il [belvedere] è a dieci minuti a piedi dall'hotel."
+          }
+        }
       ]
     },
     {
@@ -372,32 +478,61 @@
       "packs": [],
       "note": "Many churches and museums ban photos or flash. Look for a sign or ask first.",
       "forms": {
-        "en": {"lemma": "take photos"},
-        "fr": {"lemma": "prendre des photos"},
-        "ar": {"lemma": "التقاط الصور", "vocalized": "اِلْتِقَاط الصُّوَر"},
-        "es": {"lemma": "hacer fotos", "ipa": "aˈθeɾ ˈfotos"},
-        "ca": {"lemma": "fer fotos", "ipa": "fe ˈfotəs"},
-        "it": {"lemma": "scattare foto", "ipa": "skatˈtaːre ˈfɔːto"}
+        "en": {
+          "lemma": "take photos"
+        },
+        "fr": {
+          "lemma": "prendre des photos"
+        },
+        "ar": {
+          "lemma": "التقاط الصور",
+          "vocalized": "اِلْتِقَاط الصُّوَر"
+        },
+        "es": {
+          "lemma": "hacer fotos",
+          "ipa": "aˈθeɾ ˈfotos"
+        },
+        "ca": {
+          "lemma": "fer fotos",
+          "ipa": "fe ˈfotəs"
+        },
+        "it": {
+          "lemma": "scattare foto",
+          "ipa": "skatˈtaːre ˈfɔːto"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "foto ~ photo: same Greek root, different spelling."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "foto ~ photo: same Greek root, different spelling."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Can I take photos inside the cathedral?",
-          "fr": "Peut-on prendre des photos à l'intérieur de la cathédrale ?",
-          "ar": "هل يُسمح بالتقاط الصور داخل الكاتدرائية؟",
-          "es": "¿Se pueden [hacer fotos] dentro de la catedral?",
-          "ca": "Es poden [fer fotos] dins de la catedral?",
-          "it": "Si possono [scattare foto] dentro la cattedrale?"}},
-        {"register": "neutral", "text": {
-          "en": "No photos, please.",
-          "fr": "Photos interdites.",
-          "ar": "يُمنع التقاط الصور.",
-          "es": "Prohibido [hacer fotos].",
-          "ca": "Prohibit [fer fotos].",
-          "it": "Vietato [scattare foto]."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I take photos inside the cathedral?",
+            "fr": "Peut-on prendre des photos à l'intérieur de la cathédrale ?",
+            "ar": "هل يُسمح بالتقاط الصور داخل الكاتدرائية؟",
+            "es": "¿Se pueden [hacer fotos] dentro de la catedral?",
+            "ca": "Es poden [fer fotos] dins de la catedral?",
+            "it": "Si possono [scattare foto] dentro la cattedrale?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "No photos, please.",
+            "fr": "Photos interdites.",
+            "ar": "يُمنع التقاط الصور.",
+            "es": "Prohibido [hacer fotos].",
+            "ca": "Prohibit [fer fotos].",
+            "it": "Vietato [scattare foto]."
+          }
+        }
       ]
     },
     {
@@ -411,32 +546,74 @@
       "packs": [],
       "note": "Rented at the museum desk, or sometimes an app on your phone. Ask whether one is available in English.",
       "forms": {
-        "en": {"lemma": "audio guide"},
-        "fr": {"lemma": "audioguide", "gender": "m", "article": "l'", "plural": "audioguides"},
-        "ar": {"lemma": "دليل صوتي", "vocalized": "دَلِيل صَوْتِيّ", "gender": "m"},
-        "es": {"lemma": "audioguía", "gender": "f", "article": "la", "plural": "audioguías", "ipa": "awðjoˈɣia"},
-        "ca": {"lemma": "audioguia", "gender": "f", "article": "l'", "plural": "audioguies", "ipa": "awdiuˈɣiə"},
-        "it": {"lemma": "audioguida", "gender": "f", "article": "l'", "plural": "audioguide", "ipa": "awdjoˈɡwiːda"}
+        "en": {
+          "lemma": "audio guide"
+        },
+        "fr": {
+          "lemma": "audioguide",
+          "gender": "m",
+          "article": "l'",
+          "plural": "audioguides"
+        },
+        "ar": {
+          "lemma": "دليل صوتي",
+          "vocalized": "دَلِيل صَوْتِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "audioguía",
+          "gender": "f",
+          "article": "la",
+          "plural": "audioguías",
+          "ipa": "awðjoˈɣia"
+        },
+        "ca": {
+          "lemma": "audioguia",
+          "gender": "f",
+          "article": "l'",
+          "plural": "audioguies",
+          "ipa": "awdiuˈɣiə"
+        },
+        "it": {
+          "lemma": "audioguida",
+          "gender": "f",
+          "article": "l'",
+          "plural": "audioguide",
+          "ipa": "awdjoˈɡwiːda"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "audioguía ~ audioguide: same word built from 'audio' and 'guide'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "audioguía ~ audioguide: same word built from 'audio' and 'guide'."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Do you have an audio guide in English?",
-          "fr": "Avez-vous un audioguide en anglais ?",
-          "ar": "هل لديكم دليل صوتي بالإنجليزية؟",
-          "es": "¿Tienen [audioguía] en inglés?",
-          "ca": "Teniu [audioguia] en anglès?",
-          "it": "Avete l'[audioguida] in inglese?"}},
-        {"register": "neutral", "text": {
-          "en": "The audio guide costs three euros.",
-          "fr": "L'audioguide coûte trois euros.",
-          "ar": "يكلّف الدليل الصوتي ثلاثة يوروهات.",
-          "es": "La [audioguía] cuesta tres euros.",
-          "ca": "L'[audioguia] costa tres euros.",
-          "it": "L'[audioguida] costa tre euro."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have an audio guide in English?",
+            "fr": "Avez-vous un audioguide en anglais ?",
+            "ar": "هل لديكم دليل صوتي بالإنجليزية؟",
+            "es": "¿Tienen [audioguía] en inglés?",
+            "ca": "Teniu [audioguia] en anglès?",
+            "it": "Avete l'[audioguida] in inglese?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The audio guide costs three euros.",
+            "fr": "L'audioguide coûte trois euros.",
+            "ar": "يكلّف الدليل الصوتي ثلاثة يوروهات.",
+            "es": "La [audioguía] cuesta tres euros.",
+            "ca": "L'[audioguia] costa tres euros.",
+            "it": "L'[audioguida] costa tre euro."
+          }
+        }
       ]
     }
   ]

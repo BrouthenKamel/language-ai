@@ -1,0 +1,978 @@
+{
+  "schema_version": 1,
+  "theme": "social",
+  "concepts": [
+    {
+      "id": "social.go_out",
+      "subtheme": "going_out",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "to go out (partying)",
+      "packs": [],
+      "note": "Spain: 'salir de fiesta' or just 'salir'. Catalan 'sortir de festa'. Italian 'uscire' alone means to leave; say 'uscire la sera' for a night out.",
+      "forms": {
+        "en": {
+          "lemma": "Go out (partying)"
+        },
+        "fr": {
+          "lemma": "Sortir"
+        },
+        "ar": {
+          "lemma": "يخرج للسهر",
+          "vocalized": "يَخْرُجُ لِلسَّهَرِ"
+        },
+        "es": {
+          "lemma": "Salir de fiesta",
+          "alt": [
+            "Salir de marcha"
+          ],
+          "ipa": "saˈliɾ de ˈfjesta"
+        },
+        "ca": {
+          "lemma": "Sortir de festa",
+          "ipa": "suɾˈti də ˈfɛstə"
+        },
+        "it": {
+          "lemma": "Uscire la sera",
+          "ipa": "uʃˈʃiːre la ˈsɛːra"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'salir' (from salire) and Catalan 'sortir' (from sortiri) are different roots. Don't say 'salir' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Are you going out tonight?",
+            "fr": "Tu sors ce soir ?",
+            "ar": "هل ستخرج الليلة؟",
+            "es": "¿Vas a [salir de fiesta] esta noche?",
+            "ca": "Vas a [sortir de festa] aquesta nit?",
+            "it": "[Esci] stasera?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We go out every Friday in Barcelona.",
+            "fr": "Chaque vendredi, on sort à Barcelone.",
+            "ar": "كل جمعة نخرج للسهر في برشلونة.",
+            "es": "Cada viernes [salimos de fiesta] por Barcelona.",
+            "ca": "Cada divendres [sortim de festa] per Barcelona.",
+            "it": "Ogni venerdì [usciamo la sera] a Barcellona."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.lets_grab_a_drink",
+      "subtheme": "going_out",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "shall we go for a drink?",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Spain you 'tomar algo' (take something). In Italy you 'bere qualcosa' (drink something). Catalan 'una canya' is Barcelona slang for a small draught beer.",
+      "forms": {
+        "en": {
+          "lemma": "Shall we go for a drink?"
+        },
+        "fr": {
+          "lemma": "On va boire un verre ?"
+        },
+        "ar": {
+          "lemma": "هل نذهب لنشرب شيئاً؟",
+          "vocalized": "هَلْ نَذْهَبُ لِنَشْرَبَ شَيْئًا؟"
+        },
+        "es": {
+          "lemma": "¿Vamos a tomar algo?",
+          "ipa": "ˈbamos a toˈmaɾ ˈalɣo"
+        },
+        "ca": {
+          "lemma": "Anem a prendre alguna cosa?",
+          "alt": [
+            "Anem a fer una canya?"
+          ],
+          "ipa": "ˈanəm ə prənˈdɾe alˈɣuna ˈkɔzə"
+        },
+        "it": {
+          "lemma": "Andiamo a bere qualcosa?",
+          "ipa": "andiˈamo a ˈbere kwalˈkɔsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'tomar algo' (take something) and Italian 'bere qualcosa' (drink something) are different verbs for the same invitation."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Long day! Shall we go for a drink?",
+            "fr": "Quelle journée ! On va boire un verre ?",
+            "ar": "يا له من يوم! هل نذهب لنشرب شيئاً؟",
+            "es": "¡Vaya día! [¿Vamos a tomar algo]?",
+            "ca": "Quin dia! [Anem a prendre alguna cosa]?",
+            "it": "Che giornata! [Andiamo a bere qualcosa]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "After the exam, let's go for a drink.",
+            "fr": "Après l'examen, on va boire un verre.",
+            "ar": "بعد الامتحان، لنذهب لنشرب شيئاً.",
+            "es": "Después del examen, [vamos a tomar algo].",
+            "ca": "Després de l'examen, [anem a prendre alguna cosa].",
+            "it": "Dopo l'esame, [andiamo a bere qualcosa]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.cheers",
+      "subtheme": "going_out",
+      "pos": "interj",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "cheers!",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Look at each other when you clink. In Catalan 'Salut!' is also a casual 'hi', so context decides.",
+      "forms": {
+        "en": {
+          "lemma": "Cheers!"
+        },
+        "fr": {
+          "lemma": "Santé !"
+        },
+        "ar": {
+          "lemma": "في صحتك",
+          "vocalized": "فِي صِحَّتِكَ"
+        },
+        "es": {
+          "lemma": "¡Salud!",
+          "ipa": "saˈluð"
+        },
+        "ca": {
+          "lemma": "Salut!",
+          "ipa": "səˈlut"
+        },
+        "it": {
+          "lemma": "Salute!",
+          "ipa": "saˈlute"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "salus",
+          "gloss": "health",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "salud, salute, santé and salut all come from Latin salus (health). The toast is a wish of health."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "To Marta! Cheers!",
+            "fr": "À Marta ! Santé !",
+            "ar": "لصحة مارتا! في صحتك!",
+            "es": "¡Por Marta! [¡Salud]!",
+            "ca": "Per la Marta! [Salut]!",
+            "it": "Alla salute di Marta! [Salute]!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come on, everyone, cheers!",
+            "fr": "Allez, santé !",
+            "ar": "هيا، في صحتكم!",
+            "es": "Venga, [¡salud]!",
+            "ca": "Vinga, [salut]!",
+            "it": "Dai, [salute]!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.one_more_round",
+      "subtheme": "going_out",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "another round?",
+      "packs": [],
+      "note": "Spanish 'ronda' is a round of drinks for the group. Italian 'giro' is a turn, not a round.",
+      "forms": {
+        "en": {
+          "lemma": "Another round?"
+        },
+        "fr": {
+          "lemma": "Encore un tour ?"
+        },
+        "ar": {
+          "lemma": "جولة أخرى؟",
+          "vocalized": "جَوْلَةٌ أُخْرَى؟"
+        },
+        "es": {
+          "lemma": "¿Otra ronda?",
+          "ipa": "ˈotɾa ˈronda"
+        },
+        "ca": {
+          "lemma": "Una altra ronda?",
+          "ipa": "ˈuna ˈaltɾə ˈrondə"
+        },
+        "it": {
+          "lemma": "Un altro giro?",
+          "ipa": "un ˈaltro ˈdʒiro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'ronda' (round of drinks) and Italian 'giro' (turn) are different words for the same idea."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Another round? My treat.",
+            "fr": "Encore un tour ? C'est moi qui invite.",
+            "ar": "جولة أخرى؟ أنا أدعوك.",
+            "es": "¿[Otra ronda]? Invito yo.",
+            "ca": "[Una altra ronda]? Convido jo.",
+            "it": "[Un altro giro]? Offro io."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bar is closing soon. One more round before we go?",
+            "fr": "Ils ferment bientôt. Encore un tour avant de partir ?",
+            "ar": "سيغلقون قريباً. جولة أخرى قبل الذهاب؟",
+            "es": "Ya cierran. ¿[Otra ronda] antes de irnos?",
+            "ca": "Ja tanquen. [Una altra ronda] abans d'anar-nos-en?",
+            "it": "Chiudono presto. [Un altro giro] prima di andare?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.party",
+      "subtheme": "going_out",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "party",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Spain 'fiesta' also means a public holiday: 'mañana es fiesta' means no work tomorrow. Catalan 'festa' works the same way.",
+      "forms": {
+        "en": {
+          "lemma": "Party"
+        },
+        "fr": {
+          "lemma": "Fête",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "حفلة",
+          "vocalized": "حَفْلَةٌ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "Fiesta",
+          "gender": "f",
+          "article": "la",
+          "plural": "fiestas",
+          "ipa": "ˈfjesta"
+        },
+        "ca": {
+          "lemma": "Festa",
+          "gender": "f",
+          "article": "la",
+          "plural": "festes",
+          "ipa": "ˈfɛstə"
+        },
+        "it": {
+          "lemma": "Festa",
+          "gender": "f",
+          "article": "la",
+          "plural": "feste",
+          "ipa": "ˈfɛsta"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "festa",
+          "gloss": "feast, festival",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "fiesta and festa come from Latin festa. Same word, same gender."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "cognate",
+          "note": "fête is the French form of the same Latin word. Accent is the only difference."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There's a party at Sam's on Saturday.",
+            "fr": "Il y a une fête chez Sam samedi.",
+            "ar": "هناك حفلة عند سام يوم السبت.",
+            "es": "Hay una [fiesta] en casa de Sam el sábado.",
+            "ca": "Hi ha una [festa] a casa de Sam dissabte.",
+            "it": "C'è una [festa] da Sam sabato."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Tomorrow is a public holiday, no school.",
+            "fr": "Demain c'est férié, pas de cours.",
+            "ar": "غداً عطلة رسمية، لا دروس.",
+            "es": "Mañana es [fiesta] nacional, no hay clase.",
+            "ca": "Demà és [festa] nacional, no hi ha classe.",
+            "it": "Domani è [festa], non c'è scuola."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.nightclub",
+      "subtheme": "going_out",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "nightclub",
+      "packs": [],
+      "note": "'Discoteca' is a nightclub, not a library. Use 'biblioteca' for a library.",
+      "forms": {
+        "en": {
+          "lemma": "Nightclub"
+        },
+        "fr": {
+          "lemma": "Discothèque",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "ملهى ليلي",
+          "vocalized": "مَلْهًى لَيْلِيٌّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "Discoteca",
+          "gender": "f",
+          "article": "la",
+          "plural": "discotecas",
+          "ipa": "diskoˈteka"
+        },
+        "ca": {
+          "lemma": "Discoteca",
+          "gender": "f",
+          "article": "la",
+          "plural": "discoteques",
+          "ipa": "diskuˈtɛkə"
+        },
+        "it": {
+          "lemma": "Discoteca",
+          "gender": "f",
+          "article": "la",
+          "plural": "discoteche",
+          "ipa": "diskoˈtɛka"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "discoteca and discothèque are the same word. French also uses it for a record collection."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "On Saturday we go to a nightclub.",
+            "fr": "Samedi, on va en discothèque.",
+            "ar": "يوم السبت نذهب إلى ملهى ليلي.",
+            "es": "El sábado vamos a una [discoteca].",
+            "ca": "Dissabte anem a una [discoteca].",
+            "it": "Sabato andiamo in [discoteca]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The club is too full. Let's go to another one.",
+            "fr": "La discothèque est pleine, on change.",
+            "ar": "الملهى مزدحم، لنذهب إلى آخر.",
+            "es": "La [discoteca] está llena, vámonos a otra.",
+            "ca": "La [discoteca] està plena, anem a una altra.",
+            "it": "La [discoteca] è piena, andiamo in un'altra."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.designated_driver",
+      "subtheme": "going_out",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "gloss_en": "I'm driving",
+      "packs": [],
+      "note": "Say it before the round starts. Spanish 'conducir' is the usual word for driving in Spain.",
+      "forms": {
+        "en": {
+          "lemma": "I'm driving"
+        },
+        "fr": {
+          "lemma": "Je conduis"
+        },
+        "ar": {
+          "lemma": "سأقود أنا",
+          "vocalized": "سَأَقُودُ أَنَا"
+        },
+        "es": {
+          "lemma": "Yo conduzco",
+          "ipa": "jo konˈduθko"
+        },
+        "ca": {
+          "lemma": "Jo conduiré",
+          "ipa": "ʒo kunduˈiɾe"
+        },
+        "it": {
+          "lemma": "Guido io",
+          "ipa": "ˈɡwido ˈio"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "conducir and conduire both come from Latin conducere."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I won't drink, I'm driving tonight.",
+            "fr": "Je ne bois pas, je conduis ce soir.",
+            "ar": "لن أشرب، سأقود أنا الليلة.",
+            "es": "No bebo, [yo conduzco] esta noche.",
+            "ca": "No begui, [jo conduiré] aquesta nit.",
+            "it": "Non bevo, [guido io] stasera."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Who's driving home? I'll drive.",
+            "fr": "Qui conduit pour rentrer ? Je conduis.",
+            "ar": "من سيقود للعودة؟ سأقود أنا.",
+            "es": "¿Quién vuelve en coche? [Yo conduzco].",
+            "ca": "Qui torna amb cotxe? [Jo conduiré].",
+            "it": "Chi guida per tornare? [Guido io]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.dance_floor",
+      "subtheme": "going_out",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 2,
+      "gloss_en": "dance floor",
+      "packs": [],
+      "note": "Spanish 'pista' also means track or clue. Catalan 'pista de ball' is the same phrase.",
+      "forms": {
+        "en": {
+          "lemma": "Dance floor"
+        },
+        "fr": {
+          "lemma": "Piste de danse"
+        },
+        "ar": {
+          "lemma": "حلبة الرقص",
+          "vocalized": "حَلْبَةُ الرَّقْصِ"
+        },
+        "es": {
+          "lemma": "Pista de baile",
+          "ipa": "ˈpista de ˈbaile"
+        },
+        "ca": {
+          "lemma": "Pista de ball",
+          "ipa": "ˈpistə də ˈbaʎ"
+        },
+        "it": {
+          "lemma": "Pista da ballo",
+          "ipa": "ˈpista da ˈballo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pista and piste share the Italian-origin word pista (track)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The dance floor is packed after midnight.",
+            "fr": "La piste de danse est pleine après minuit.",
+            "ar": "حلبة الرقص مزدحمة بعد منتصف الليل.",
+            "es": "La [pista de baile] se llena después de medianoche.",
+            "ca": "La [pista de ball] s'omple després de mitjanit.",
+            "it": "La [pista da ballo] si riempie dopo mezzanotte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.bouncer",
+      "subtheme": "going_out",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "gloss_en": "bouncer",
+      "packs": [],
+      "note": "Spanish 'portero' also means goalkeeper. Italian 'buttafuori' is the club doorman. French 'videur' is the common word.",
+      "forms": {
+        "en": {
+          "lemma": "Bouncer"
+        },
+        "fr": {
+          "lemma": "Videur",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "حارس الباب",
+          "vocalized": "حَارِسُ الْبَابِ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "Portero",
+          "gender": "m",
+          "article": "el",
+          "plural": "porteros",
+          "ipa": "poɾˈtero"
+        },
+        "ca": {
+          "lemma": "Porter",
+          "gender": "m",
+          "article": "el",
+          "plural": "porters",
+          "ipa": "puɾˈte"
+        },
+        "it": {
+          "lemma": "Buttafuori",
+          "gender": "m",
+          "article": "il",
+          "ipa": "buttafuˈɔri"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'portero' (doorman, goalkeeper) and Italian 'buttafuori' (throws out) are different words for the same job."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bouncer let us in at midnight.",
+            "fr": "Le videur nous a laissés entrer à minuit.",
+            "ar": "سمح لنا حارس الباب بالدخول عند منتصف الليل.",
+            "es": "El [portero] nos dejó entrar a medianoche.",
+            "ca": "El [porter] ens va deixar entrar a mitjanit.",
+            "it": "Il [buttafuori] ci ha fatto entrare a mezzanotte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.coat_check",
+      "subtheme": "going_out",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "gloss_en": "cloakroom / coat check",
+      "packs": [],
+      "note": "Italian 'guardaroba' is also a wardrobe at home.",
+      "forms": {
+        "en": {
+          "lemma": "Cloakroom"
+        },
+        "fr": {
+          "lemma": "Vestiaire",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "غرفة المعاطف",
+          "vocalized": "غُرْفَةُ الْمَعَاطِفِ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "Guardarropa",
+          "gender": "m",
+          "article": "el",
+          "plural": "guardarropas",
+          "ipa": "ɡwarðaˈropa"
+        },
+        "ca": {
+          "lemma": "Guarda-roba",
+          "gender": "m",
+          "article": "el",
+          "plural": "guarda-robes",
+          "ipa": "ɡwaɾðəˈrɔβə"
+        },
+        "it": {
+          "lemma": "Guardaroba",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ɡwardaˈrɔba"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "guardarropa and guardaroba come from the same Romance words: guardar (keep) and ropa (clothes)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Leave your coat at the cloakroom.",
+            "fr": "Laisse ton manteau au vestiaire.",
+            "ar": "اترك معطفك في غرفة المعاطف.",
+            "es": "Deja el abrigo en el [guardarropa].",
+            "ca": "Deixa l'abric al [guarda-roba].",
+            "it": "Lascia il cappotto al [guardaroba]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We left our coats at the cloakroom.",
+            "fr": "Nous avons laissé nos manteaux au vestiaire.",
+            "ar": "تركنا معاطفنا في غرفة المعاطف.",
+            "es": "Dejamos los abrigos en el [guardarropa].",
+            "ca": "Vam deixar els abrics al [guarda-roba].",
+            "it": "Abbiamo lasciato i cappotti al [guardaroba]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.lets_dance",
+      "subtheme": "going_out",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "shall we dance?",
+      "packs": [],
+      "note": "Spanish 'bailar', Catalan 'ballar' and Italian 'ballare' all come from Latin ballare. French 'danser' is a different word.",
+      "forms": {
+        "en": {
+          "lemma": "Shall we dance?"
+        },
+        "fr": {
+          "lemma": "On danse ?"
+        },
+        "ar": {
+          "lemma": "هل نرقص؟",
+          "vocalized": "هَلْ نَرْقُصُ؟"
+        },
+        "es": {
+          "lemma": "¿Bailamos?",
+          "ipa": "baˈilamos"
+        },
+        "ca": {
+          "lemma": "Ballem?",
+          "ipa": "ˈbaʎəm"
+        },
+        "it": {
+          "lemma": "Balliamo?",
+          "ipa": "balˈljamo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "ballare",
+          "gloss": "to dance",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "bailar and ballare come from the same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'danser' has a different root. Don't translate 'danser' into Spanish."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come on, shall we dance?",
+            "fr": "Allez, on danse ?",
+            "ar": "هيا، هل نرقص؟",
+            "es": "Venga, ¿[bailamos]?",
+            "ca": "Vinga, [ballem]?",
+            "it": "Dai, [balliamo]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "What a great song. Shall we dance?",
+            "fr": "Quelle belle chanson. On danse ?",
+            "ar": "ما أجمل هذه الأغنية! هل نرقص؟",
+            "es": "Qué buena canción. ¿[Bailamos]?",
+            "ca": "Quina bona cançó. [Ballem]?",
+            "it": "Che bella canzone. [Balliamo]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.entry_fee",
+      "subtheme": "going_out",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "entry / admission",
+      "packs": [],
+      "note": "Also the word for 'entrance' to a place. Spanish 'entrada' is also the ticket for a concert.",
+      "forms": {
+        "en": {
+          "lemma": "Entry"
+        },
+        "fr": {
+          "lemma": "Entrée",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "الدخول",
+          "vocalized": "الدُّخُولُ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "Entrada",
+          "gender": "f",
+          "article": "la",
+          "plural": "entradas",
+          "ipa": "enˈtɾaða"
+        },
+        "ca": {
+          "lemma": "Entrada",
+          "gender": "f",
+          "article": "l'",
+          "plural": "entrades",
+          "ipa": "ənˈtɾaðə"
+        },
+        "it": {
+          "lemma": "Ingresso",
+          "gender": "m",
+          "article": "l'",
+          "plural": "ingressi",
+          "ipa": "iŋˈɡrɛsso"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "intrare",
+          "gloss": "to enter",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "entrada and entrée come from Latin intrare (to enter)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How much is the entry? Ten euros.",
+            "fr": "Combien coûte l'entrée ? Dix euros.",
+            "ar": "كم سعر الدخول؟ عشرة يورو.",
+            "es": "¿Cuánto cuesta la [entrada]? Diez euros.",
+            "ca": "Quant val l'[entrada]? Deu euros.",
+            "it": "Quanto costa l'[ingresso]? Dieci euro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Entry is free before midnight.",
+            "fr": "L'entrée est gratuite avant minuit.",
+            "ar": "الدخول مجاني قبل منتصف الليل.",
+            "es": "[La entrada] es gratis antes de medianoche.",
+            "ca": "[L'entrada] és gratuïta abans de mitjanit.",
+            "it": "[L'ingresso] è gratis prima di mezzanotte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.get_ready",
+      "subtheme": "going_out",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "I'm getting ready",
+      "packs": [],
+      "note": "Spanish 'arreglarse' means to get dressed up. 'Prepararse' is the general word.",
+      "forms": {
+        "en": {
+          "lemma": "I'm getting ready"
+        },
+        "fr": {
+          "lemma": "Je me prépare"
+        },
+        "ar": {
+          "lemma": "أتجهز",
+          "vocalized": "أَتَجَهَّزُ"
+        },
+        "es": {
+          "lemma": "Me arreglo",
+          "ipa": "me aˈreɣlo"
+        },
+        "ca": {
+          "lemma": "Em preparo",
+          "ipa": "əm prəˈpaɾu"
+        },
+        "it": {
+          "lemma": "Mi preparo",
+          "ipa": "mi preˈparo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "preparar and préparer both come from Latin praeparare."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Give me twenty minutes, I'm getting ready.",
+            "fr": "Donne-moi vingt minutes, je me prépare.",
+            "ar": "أعطني عشرين دقيقة، أتجهز.",
+            "es": "Dame veinte minutos, [me arreglo].",
+            "ca": "Dona'm vint minuts, [em preparo].",
+            "it": "Dammi venti minuti, [mi preparo]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We're late! Hurry up and get ready!",
+            "fr": "On est en retard ! Dépêche-toi, prépare-toi !",
+            "ar": "نحن متأخرون! أسرع، تجهز!",
+            "es": "¡Llegamos tarde! ¡Date prisa, [arréglate]!",
+            "ca": "Arribem tard! Afanya't, [prepara't]!",
+            "it": "Siamo in ritardo! Sbrigati, [preparati]!"
+          }
+        }
+      ]
+    }
+  ]
+}

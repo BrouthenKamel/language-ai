@@ -13,73 +13,82 @@
       "packs": [],
       "note": "Summer music festivals are everywhere in Spain and Italy. Spanish 'festival' is used for music and film; local fiestas are 'fiestas', not festivals.",
       "forms": {
-        "en": {"lemma": "festival"},
-        "fr": {"lemma": "festival", "gender": "m", "article": "le", "plural": "festivals"},
-        "ar": {"lemma": "مهرجان", "vocalized": "مِهْرَجَان", "gender": "m"},
-        "es": {"lemma": "festival", "gender": "m", "article": "el", "plural": "festivales", "ipa": "fesˈtibal"},
-        "ca": {"lemma": "festival", "gender": "m", "article": "el", "plural": "festivals", "ipa": "fəstiˈβal"},
-        "it": {"lemma": "festival", "gender": "m", "article": "il", "plural": "festival", "ipa": "fesˈtival"}
+        "en": {
+          "lemma": "festival"
+        },
+        "fr": {
+          "lemma": "festival",
+          "gender": "m",
+          "article": "le",
+          "plural": "festivals"
+        },
+        "ar": {
+          "lemma": "مهرجان",
+          "vocalized": "مِهْرَجَان",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "festival",
+          "gender": "m",
+          "article": "el",
+          "plural": "festivales",
+          "ipa": "fesˈtibal"
+        },
+        "ca": {
+          "lemma": "festival",
+          "gender": "m",
+          "article": "el",
+          "plural": "festivals",
+          "ipa": "fəstiˈβal"
+        },
+        "it": {
+          "lemma": "festival",
+          "gender": "m",
+          "article": "il",
+          "plural": "festival",
+          "ipa": "fesˈtival"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate"},
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "This summer there is a jazz festival in town.",
-          "fr": "Cet été il y a un festival de jazz en ville.",
-          "ar": "هذا الصيف يوجد مهرجان للجاز في المدينة.",
-          "es": "Este verano hay un [festival] de jazz en la ciudad.",
-          "ca": "Aquest estiu hi ha un [festival] de jazz a la ciutat.",
-          "it": "Quest'estate c'è un [festival] di jazz in città."}},
-        {"register": "informal", "text": {
-          "en": "Shall we go to the festival at the weekend?",
-          "fr": "On va au festival le week-end ?",
-          "ar": "هل نذهب إلى المهرجان في عطلة نهاية الأسبوع؟",
-          "es": "¿Vamos al [festival] el fin de semana?",
-          "ca": "Hi anem el cap de setmana al [festival]?",
-          "it": "Andiamo al [festival] nel fine settimana?"}}
-      ]
-    },
-    {
-      "id": "leisure.fiesta",
-      "subtheme": "festivals",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 4,
-      "emoji": "🎉",
-      "gloss_en": "party, fiesta, public holiday",
-      "packs": [],
-      "note": "In Spain 'fiesta' means a party, a town's festival, and a public holiday: 'mañana es fiesta' means there is no work tomorrow. Italian 'festa' also means both party and holiday. French 'fête' is a party or a saint's day.",
-      "forms": {
-        "en": {"lemma": "party", "alt": ["fiesta"]},
-        "fr": {"lemma": "fête", "gender": "f", "article": "la", "plural": "fêtes"},
-        "ar": {"lemma": "عيد", "vocalized": "عِيد", "gender": "m"},
-        "es": {"lemma": "fiesta", "gender": "f", "article": "la", "plural": "fiestas", "ipa": "ˈfjesta"},
-        "ca": {"lemma": "festa", "gender": "f", "article": "la", "plural": "festes", "ipa": "ˈfɛstə"},
-        "it": {"lemma": "festa", "gender": "f", "article": "la", "plural": "feste", "ipa": "ˈfɛsta"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "Same Latin root (festa). In French 'fête' is a party or a saint's day."}
-      ],
-      "examples": [
-        {"register": "informal", "text": {
-          "en": "Tomorrow is a public holiday, no classes.",
-          "fr": "Demain c'est férié, pas de cours.",
-          "ar": "غداً عطلة رسمية، لا توجد دروس.",
-          "es": "Mañana es [fiesta], no hay clase.",
-          "ca": "Demà és [festa], no hi ha classe.",
-          "it": "Domani è [festa], non c'è lezione."}},
-        {"register": "informal", "text": {
-          "en": "Are you going to the neighbourhood party on Saturday?",
-          "fr": "Vous allez à la fête du quartier samedi ?",
-          "ar": "هل ستذهبون إلى حفلة الحي يوم السبت؟",
-          "es": "¿Vais a la [fiesta] del barrio este sábado?",
-          "ca": "Aneu a la [festa] del barri aquest dissabte?",
-          "it": "Andate alla [festa] del quartiere sabato?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This summer there is a jazz festival in town.",
+            "fr": "Cet été il y a un festival de jazz en ville.",
+            "ar": "هذا الصيف يوجد مهرجان للجاز في المدينة.",
+            "es": "Este verano hay un [festival] de jazz en la ciudad.",
+            "ca": "Aquest estiu hi ha un [festival] de jazz a la ciutat.",
+            "it": "Quest'estate c'è un [festival] di jazz in città."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we go to the festival at the weekend?",
+            "fr": "On va au festival le week-end ?",
+            "ar": "هل نذهب إلى المهرجان في عطلة نهاية الأسبوع؟",
+            "es": "¿Vamos al [festival] el fin de semana?",
+            "ca": "Hi anem el cap de setmana al [festival]?",
+            "it": "Andiamo al [festival] nel fine settimana?"
+          }
+        }
       ]
     },
     {
@@ -93,33 +102,82 @@
       "packs": [],
       "note": "Traditions are a good way into local life. Spaniards and Italians often describe a family custom with this word. Ask a classmate what their family does at Christmas or Easter.",
       "forms": {
-        "en": {"lemma": "tradition"},
-        "fr": {"lemma": "tradition", "gender": "f", "article": "la", "plural": "traditions"},
-        "ar": {"lemma": "تقليد", "vocalized": "تَقْلِيد", "gender": "m"},
-        "es": {"lemma": "tradición", "gender": "f", "article": "la", "plural": "tradiciones", "ipa": "tɾaðiˈθjon"},
-        "ca": {"lemma": "tradició", "gender": "f", "article": "la", "plural": "tradicions", "ipa": "tɾədiˈsio"},
-        "it": {"lemma": "tradizione", "gender": "f", "article": "la", "plural": "tradizioni", "ipa": "tradiˈtsjone"}
+        "en": {
+          "lemma": "tradition"
+        },
+        "fr": {
+          "lemma": "tradition",
+          "gender": "f",
+          "article": "la",
+          "plural": "traditions"
+        },
+        "ar": {
+          "lemma": "تقليد",
+          "vocalized": "تَقْلِيد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "tradición",
+          "gender": "f",
+          "article": "la",
+          "plural": "tradiciones",
+          "ipa": "tɾaðiˈθjon"
+        },
+        "ca": {
+          "lemma": "tradició",
+          "gender": "f",
+          "article": "la",
+          "plural": "tradicions",
+          "ipa": "tɾədiˈsio"
+        },
+        "it": {
+          "lemma": "tradizione",
+          "gender": "f",
+          "article": "la",
+          "plural": "tradizioni",
+          "ipa": "tradiˈtsjone"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "It's a tradition in our family.",
-          "fr": "C'est une tradition de notre famille.",
-          "ar": "إنه تقليد في عائلتنا.",
-          "es": "Es una [tradición] de nuestra familia.",
-          "ca": "És una [tradició] de la nostra família.",
-          "it": "È una [tradizione] della nostra famiglia."}},
-        {"register": "informal", "text": {
-          "en": "What traditions do you have at Christmas?",
-          "fr": "Quelles traditions avez-vous à Noël ?",
-          "ar": "ما التقاليد التي لديكم في عيد الميلاد؟",
-          "es": "¿Qué [tradiciones] tenéis en Navidad?",
-          "ca": "Quines [tradicions] teniu per Nadal?",
-          "it": "Che [tradizioni] avete a Natale?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's a tradition in our family.",
+            "fr": "C'est une tradition de notre famille.",
+            "ar": "إنه تقليد في عائلتنا.",
+            "es": "Es una [tradición] de nuestra familia.",
+            "ca": "És una [tradició] de la nostra família.",
+            "it": "È una [tradizione] della nostra famiglia."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "What traditions do you have at Christmas?",
+            "fr": "Quelles traditions avez-vous à Noël ?",
+            "ar": "ما التقاليد التي لديكم في عيد الميلاد؟",
+            "es": "¿Qué [tradiciones] tenéis en Navidad?",
+            "ca": "Quines [tradicions] teniu per Nadal?",
+            "it": "Che [tradizioni] avete a Natale?"
+          }
+        }
       ]
     },
     {
@@ -133,33 +191,86 @@
       "packs": [],
       "note": "Holidays are set nationally and by region, so a town may have a holiday that the next town does not. Most shops in Spain and Italy close on the big ones; bakeries and pharmacies often keep a rota. Check before you plan a trip.",
       "forms": {
-        "en": {"lemma": "public holiday", "alt": ["bank holiday"]},
-        "fr": {"lemma": "jour férié", "gender": "m", "article": "le", "plural": "jours fériés"},
-        "ar": {"lemma": "عطلة رسمية", "vocalized": "عُطْلَة رَسْمِيَّة", "gender": "f"},
-        "es": {"lemma": "festivo", "gender": "m", "article": "el", "plural": "festivos", "ipa": "fesˈtiβo"},
-        "ca": {"lemma": "festiu", "gender": "m", "article": "el", "plural": "festius", "ipa": "fəsˈtiw"},
-        "it": {"lemma": "giorno festivo", "gender": "m", "article": "il", "plural": "giorni festivi", "ipa": "ˈdʒorno fesˈtivo"}
+        "en": {
+          "lemma": "public holiday",
+          "alt": [
+            "bank holiday"
+          ]
+        },
+        "fr": {
+          "lemma": "jour férié",
+          "gender": "m",
+          "article": "le",
+          "plural": "jours fériés"
+        },
+        "ar": {
+          "lemma": "عطلة رسمية",
+          "vocalized": "عُطْلَة رَسْمِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "festivo",
+          "gender": "m",
+          "article": "el",
+          "plural": "festivos",
+          "ipa": "fesˈtiβo"
+        },
+        "ca": {
+          "lemma": "festiu",
+          "gender": "m",
+          "article": "el",
+          "plural": "festius",
+          "ipa": "fəsˈtiw"
+        },
+        "it": {
+          "lemma": "giorno festivo",
+          "gender": "m",
+          "article": "il",
+          "plural": "giorni festivi",
+          "ipa": "ˈdʒorno fesˈtivo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'férié' and Spanish 'festivo' come from different Latin words. Do not guess one from the other."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'férié' and Spanish 'festivo' come from different Latin words. Do not guess one from the other."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The next public holiday is on Monday.",
-          "fr": "Le prochain jour férié tombe lundi.",
-          "ar": "العطلة الرسمية القادمة يوم الاثنين.",
-          "es": "El próximo [festivo] es el lunes.",
-          "ca": "El proper [festiu] és dilluns.",
-          "it": "Il prossimo [giorno festivo] è lunedì."}},
-        {"register": "informal", "text": {
-          "en": "Does the bakery open on public holidays?",
-          "fr": "La boulangerie ouvre les jours fériés ?",
-          "ar": "هل يفتح المخبز في العطلات الرسمية؟",
-          "es": "¿Abre la panadería en los [festivos]?",
-          "ca": "Obre la fleca als [festius]?",
-          "it": "La panetteria apre nei [giorni festivi]?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The next public holiday is on Monday.",
+            "fr": "Le prochain jour férié tombe lundi.",
+            "ar": "العطلة الرسمية القادمة يوم الاثنين.",
+            "es": "El próximo [festivo] es el lunes.",
+            "ca": "El proper [festiu] és dilluns.",
+            "it": "Il prossimo [giorno festivo] è lunedì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Does the bakery open on public holidays?",
+            "fr": "La boulangerie ouvre les jours fériés ?",
+            "ar": "هل يفتح المخبز في العطلات الرسمية؟",
+            "es": "¿Abre la panadería en los [festivos]?",
+            "ca": "Obre la fleca als [festius]?",
+            "it": "La panetteria apre nei [giorni festivi]?"
+          }
+        }
       ]
     },
     {
@@ -173,31 +284,63 @@
       "packs": [],
       "note": "Sant Jordi, 23 April, is Catalonia's day of books and roses. Men traditionally give a rose and women a book, though now everyone gives both. Streets fill with book stalls and roses, and authors sign books. Use the Catalan name even in Spanish-speaking Barcelona; the saint is 'San Jorge' in Spanish.",
       "forms": {
-        "en": {"lemma": "St George's Day"},
-        "fr": {"lemma": "la Saint-Georges"},
-        "ar": {"lemma": "عيد القديس جورج", "vocalized": "عِيد القِدِّيس جُورْج"},
-        "es": {"lemma": "Día de San Jorge", "ipa": "ˈdia ðe san ˈxorxe", "alt": ["San Jorge"]},
-        "ca": {"lemma": "Sant Jordi", "ipa": "sanˈʒɔɾdi"},
-        "it": {"lemma": "San Giorgio", "ipa": "san ˈdʒɔrdʒo"}
+        "en": {
+          "lemma": "St George's Day"
+        },
+        "fr": {
+          "lemma": "la Saint-Georges"
+        },
+        "ar": {
+          "lemma": "عيد القديس جورج",
+          "vocalized": "عِيد القِدِّيس جُورْج"
+        },
+        "es": {
+          "lemma": "Día de San Jorge",
+          "ipa": "ˈdia ðe san ˈxorxe",
+          "alt": [
+            "San Jorge"
+          ]
+        },
+        "ca": {
+          "lemma": "Sant Jordi",
+          "ipa": "sanˈʒɔɾdi"
+        },
+        "it": {
+          "lemma": "San Giorgio",
+          "ipa": "san ˈdʒɔrdʒo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Same saint, two names: Catalans say 'Sant Jordi' and celebrate with books and roses. In Spanish the saint is 'San Jorge'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Same saint, two names: Catalans say 'Sant Jordi' and celebrate with books and roses. In Spanish the saint is 'San Jorge'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "In Barcelona people give books and roses on St George's Day.",
-          "fr": "À Barcelone, on offre des livres et des roses à la Saint-Georges.",
-          "ar": "في برشلونة يُهدي الناس الكتب والورود في عيد القديس جورج.",
-          "es": "En Barcelona se regalan libros y rosas por el [Día de San Jorge].",
-          "ca": "A Barcelona es regalen llibres i roses per [Sant Jordi].",
-          "it": "A Barcellona si regalano libri e rose per la [festa di Sant Jordi]."}},
-        {"register": "informal", "text": {
-          "en": "Are you buying a rose for St George's Day?",
-          "fr": "Tu vas acheter une rose pour la Saint-Georges ?",
-          "ar": "هل ستشتري وردة في عيد القديس جورج؟",
-          "es": "¿Vas a comprar una rosa por el [Día de San Jorge]?",
-          "ca": "Vas a comprar una rosa per [Sant Jordi]?",
-          "it": "Compri una rosa per la [festa di San Giorgio]?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "In Barcelona people give books and roses on St George's Day.",
+            "fr": "À Barcelone, on offre des livres et des roses à la Saint-Georges.",
+            "ar": "في برشلونة يُهدي الناس الكتب والورود في عيد القديس جورج.",
+            "es": "En Barcelona se regalan libros y rosas por el [Día de San Jorge].",
+            "ca": "A Barcelona es regalen llibres i roses per [Sant Jordi].",
+            "it": "A Barcellona si regalano libri e rose per la [festa di Sant Jordi]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Are you buying a rose for St George's Day?",
+            "fr": "Tu vas acheter une rose pour la Saint-Georges ?",
+            "ar": "هل ستشتري وردة في عيد القديس جورج؟",
+            "es": "¿Vas a comprar una rosa por el [Día de San Jorge]?",
+            "ca": "Vas a comprar una rosa per [Sant Jordi]?",
+            "it": "Compri una rosa per la [festa di San Giorgio]?"
+          }
+        }
       ]
     },
     {
@@ -211,24 +354,49 @@
       "packs": [],
       "note": "The Fallas take place in Valencia, 15 to 19 March. Neighbourhoods build huge satirical figures (ninots) from papier-mâché and wood, then burn them in the night of 19 March (la cremà). It is Valencian, not Barcelona: in Catalonia the big fire festival is the correfoc at a festa major.",
       "forms": {
-        "en": {"lemma": "Fallas"},
-        "fr": {"lemma": "Fallas"},
-        "ar": {"lemma": "فالاس", "vocalized": "فَالَاس"},
-        "es": {"lemma": "Fallas", "ipa": "ˈfaʎas"},
-        "ca": {"lemma": "Falles", "ipa": "ˈfaʎəs"},
-        "it": {"lemma": "Fallas", "ipa": "ˈfaʎas"}
+        "en": {
+          "lemma": "Fallas"
+        },
+        "fr": {
+          "lemma": "Fallas"
+        },
+        "ar": {
+          "lemma": "فالاس",
+          "vocalized": "فَالَاس"
+        },
+        "es": {
+          "lemma": "Fallas",
+          "ipa": "ˈfaʎas"
+        },
+        "ca": {
+          "lemma": "Falles",
+          "ipa": "ˈfaʎəs"
+        },
+        "it": {
+          "lemma": "Fallas",
+          "ipa": "ˈfaʎas"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "Same festival. Valencians write 'Falles' in Valencian."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same festival. Valencians write 'Falles' in Valencian."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "During the Fallas, huge papier-mâché figures are burned.",
-          "fr": "Pendant les Fallas, d'énormes figures en papier mâché brûlent.",
-          "ar": "خلال مهرجان الفاياس تُحرق تماثيل ضخمة من الورق المقوى.",
-          "es": "Durante las [Fallas] se queman enormes figuras de cartón.",
-          "ca": "Durant les [Falles] es cremen figures enormes de cartró.",
-          "it": "Durante le [Fallas] bruciano enormi figure di cartapesta."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "During the Fallas, huge papier-mâché figures are burned.",
+            "fr": "Pendant les Fallas, d'énormes figures en papier mâché brûlent.",
+            "ar": "خلال مهرجان الفاياس تُحرق تماثيل ضخمة من الورق المقوى.",
+            "es": "Durante las [Fallas] se queman enormes figuras de cartón.",
+            "ca": "Durant les [Falles] es cremen figures enormes de cartró.",
+            "it": "Durante le [Fallas] bruciano enormi figure di cartapesta."
+          }
+        }
       ]
     },
     {
@@ -242,33 +410,69 @@
       "packs": [],
       "note": "Semana Santa has processions with floats (pasos) and hooded penitents, most famous in Seville and Málaga. Good Friday and Holy Thursday are public holidays in Spain, and Easter Monday is a holiday in Catalonia and parts of Italy. Many people travel, so book early.",
       "forms": {
-        "en": {"lemma": "Holy Week"},
-        "fr": {"lemma": "Semaine sainte"},
-        "ar": {"lemma": "أسبوع الآلام", "vocalized": "أُسْبُوع الآلَام"},
-        "es": {"lemma": "Semana Santa", "ipa": "seˈmana ˈsanta"},
-        "ca": {"lemma": "Setmana Santa", "ipa": "səˈmanə ˈsantə"},
-        "it": {"lemma": "Settimana Santa", "ipa": "settiˈmana ˈsanta"}
+        "en": {
+          "lemma": "Holy Week"
+        },
+        "fr": {
+          "lemma": "Semaine sainte"
+        },
+        "ar": {
+          "lemma": "أسبوع الآلام",
+          "vocalized": "أُسْبُوع الآلَام"
+        },
+        "es": {
+          "lemma": "Semana Santa",
+          "ipa": "seˈmana ˈsanta"
+        },
+        "ca": {
+          "lemma": "Setmana Santa",
+          "ipa": "səˈmanə ˈsantə"
+        },
+        "it": {
+          "lemma": "Settimana Santa",
+          "ipa": "settiˈmana ˈsanta"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate"},
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "cognate"}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "During Holy Week we're going to Seville for the processions.",
-          "fr": "Pendant la Semaine sainte, on va à Séville voir les processions.",
-          "ar": "خلال أسبوع الآلام نذهب إلى إشبيلية لمشاهدة المواكب.",
-          "es": "Durante la [Semana Santa] vamos a Sevilla a ver las procesiones.",
-          "ca": "Durant la [Setmana Santa] anem a Sevilla a veure les processons.",
-          "it": "Durante la [Settimana Santa] andiamo a Siviglia per le processioni."}},
-        {"register": "informal", "text": {
-          "en": "Do you have time off for Holy Week?",
-          "fr": "Tu as des vacances pendant la Semaine sainte ?",
-          "ar": "هل لديك إجازة خلال أسبوع الآلام؟",
-          "es": "¿Tienes vacaciones en [Semana Santa]?",
-          "ca": "Tens vacances per [Setmana Santa]?",
-          "it": "Hai ferie per la [Settimana Santa]?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "During Holy Week we're going to Seville for the processions.",
+            "fr": "Pendant la Semaine sainte, on va à Séville voir les processions.",
+            "ar": "خلال أسبوع الآلام نذهب إلى إشبيلية لمشاهدة المواكب.",
+            "es": "Durante la [Semana Santa] vamos a Sevilla a ver las procesiones.",
+            "ca": "Durant la [Setmana Santa] anem a Sevilla a veure les processons.",
+            "it": "Durante la [Settimana Santa] andiamo a Siviglia per le processioni."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you have time off for Holy Week?",
+            "fr": "Tu as des vacances pendant la Semaine sainte ?",
+            "ar": "هل لديك إجازة خلال أسبوع الآلام؟",
+            "es": "¿Tienes vacaciones en [Semana Santa]?",
+            "ca": "Tens vacances per [Setmana Santa]?",
+            "it": "Hai ferie per la [Settimana Santa]?"
+          }
+        }
       ]
     },
     {
@@ -282,34 +486,72 @@
       "packs": [],
       "note": "Ferragosto is 15 August. Many Italians leave the cities for the beach or the mountains, and many shops and offices close for two weeks, so plan food and transport ahead. Spain marks the same day as 'Asunción', a public holiday, but without the mass shutdown.",
       "etymology": [
-        {"langs": ["it"], "source_lang": "la", "form": "Feriae Augusti", "gloss": "the holidays of Augustus", "note": "From the Roman August festivals; the Italian word is a shortening of it.", "confidence": "high"}
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "Feriae Augusti",
+          "gloss": "the holidays of Augustus",
+          "note": "From the Roman August festivals; the Italian word is a shortening of it.",
+          "confidence": "high"
+        }
       ],
       "forms": {
-        "en": {"lemma": "Ferragosto"},
-        "fr": {"lemma": "l'Assomption"},
-        "ar": {"lemma": "عيد صعود السيدة العذراء", "vocalized": "عِيد صُعُود السَّيِّدَة العَذْرَاء"},
-        "es": {"lemma": "Asunción", "ipa": "asunˈθjon"},
-        "ca": {"lemma": "Assumpció", "ipa": "asumˈsio"},
-        "it": {"lemma": "Ferragosto", "ipa": "feraˈɡosto"}
+        "en": {
+          "lemma": "Ferragosto"
+        },
+        "fr": {
+          "lemma": "l'Assomption"
+        },
+        "ar": {
+          "lemma": "عيد صعود السيدة العذراء",
+          "vocalized": "عِيد صُعُود السَّيِّدَة العَذْرَاء"
+        },
+        "es": {
+          "lemma": "Asunción",
+          "ipa": "asunˈθjon"
+        },
+        "ca": {
+          "lemma": "Assumpció",
+          "ipa": "asumˈsio"
+        },
+        "it": {
+          "lemma": "Ferragosto",
+          "ipa": "feraˈɡosto"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spain marks 15 August as 'Asunción' and does not have the Italian mid-August shutdown. The names do not match."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spain marks 15 August as 'Asunción' and does not have the Italian mid-August shutdown. The names do not match."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Around Ferragosto most Italian shops are closed.",
-          "fr": "Pour l'Assomption, beaucoup de commerces sont fermés en Italie.",
-          "ar": "حول عيد فيراغوستو تكون معظم المحلات مغلقة في إيطاليا.",
-          "es": "Por la [Asunción] cierran muchos bares.",
-          "ca": "Per l'[Assumpció] molts bars tanquen.",
-          "it": "Durante [Ferragosto] quasi tutti i negozi sono chiusi."}},
-        {"register": "informal", "text": {
-          "en": "Where are you going for Ferragosto?",
-          "fr": "Où partez-vous pour l'Assomption ?",
-          "ar": "إلى أين تسافرون في عيد الصعود؟",
-          "es": "¿Adónde vais por la [Asunción]?",
-          "ca": "On aneu per l'[Assumpció]?",
-          "it": "Dove andate per [Ferragosto]?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Around Ferragosto most Italian shops are closed.",
+            "fr": "Pour l'Assomption, beaucoup de commerces sont fermés en Italie.",
+            "ar": "حول عيد فيراغوستو تكون معظم المحلات مغلقة في إيطاليا.",
+            "es": "Por la [Asunción] cierran muchos bares.",
+            "ca": "Per l'[Assumpció] molts bars tanquen.",
+            "it": "Durante [Ferragosto] quasi tutti i negozi sono chiusi."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where are you going for Ferragosto?",
+            "fr": "Où partez-vous pour l'Assomption ?",
+            "ar": "إلى أين تسافرون في عيد الصعود؟",
+            "es": "¿Adónde vais por la [Asunción]?",
+            "ca": "On aneu per l'[Assumpció]?",
+            "it": "Dove andate per [Ferragosto]?"
+          }
+        }
       ]
     },
     {
@@ -323,34 +565,89 @@
       "packs": [],
       "note": "Castells are human towers, built by teams called colles castelleres. The 'castellers' are the people; the tower is a 'castell'. It is a Catalan tradition recognised by UNESCO as intangible heritage (2010). Do not say 'castillo' for a human tower in Catalonia.",
       "forms": {
-        "en": {"lemma": "human tower", "alt": ["castell"]},
-        "fr": {"lemma": "tour humaine", "gender": "f", "article": "la", "plural": "tours humaines"},
-        "ar": {"lemma": "برج بشري", "vocalized": "بُرْج بَشَرِيّ", "gender": "m"},
-        "es": {"lemma": "torre humana", "gender": "f", "article": "la", "plural": "torres humanas", "ipa": "ˈtore uˈmana"},
-        "ca": {"lemma": "castell", "gender": "m", "article": "el", "plural": "castells", "ipa": "kasˈteʎ"},
-        "it": {"lemma": "torre umana", "gender": "f", "article": "la", "plural": "torri umane", "ipa": "ˈtorre uˈmana"}
+        "en": {
+          "lemma": "human tower",
+          "alt": [
+            "castell"
+          ]
+        },
+        "fr": {
+          "lemma": "tour humaine",
+          "gender": "f",
+          "article": "la",
+          "plural": "tours humaines"
+        },
+        "ar": {
+          "lemma": "برج بشري",
+          "vocalized": "بُرْج بَشَرِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "torre humana",
+          "gender": "f",
+          "article": "la",
+          "plural": "torres humanas",
+          "ipa": "ˈtore uˈmana"
+        },
+        "ca": {
+          "lemma": "castell",
+          "gender": "m",
+          "article": "el",
+          "plural": "castells",
+          "ipa": "kasˈteʎ"
+        },
+        "it": {
+          "lemma": "torre umana",
+          "gender": "f",
+          "article": "la",
+          "plural": "torri umane",
+          "ipa": "ˈtorre uˈmana"
+        }
       },
       "etymology": [
-        {"langs": ["ca", "es"], "source_lang": "la", "form": "castellum", "gloss": "fortress", "note": "Catalan castell and Spanish castillo share the Latin word for fortress.", "confidence": "high"}
+        {
+          "langs": [
+            "ca",
+            "es"
+          ],
+          "source_lang": "la",
+          "form": "castellum",
+          "gloss": "fortress",
+          "note": "Catalan castell and Spanish castillo share the Latin word for fortress.",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'castillo' is a castle; Catalan 'castell' is also a castle and, in a festival, a human tower. Say 'castell' in Catalonia."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'castillo' is a castle; Catalan 'castell' is also a castle and, in a festival, a human tower. Say 'castell' in Catalonia."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "We saw a human tower in the main square.",
-          "fr": "On a vu une tour humaine sur la place.",
-          "ar": "رأينا برجاً بشرياً في الساحة.",
-          "es": "Vimos una [torre humana] en la plaza mayor.",
-          "ca": "Vam veure un [castell] a la plaça de la vila.",
-          "it": "Abbiamo visto una [torre umana] in piazza."}},
-        {"register": "informal", "text": {
-          "en": "Do you want to see a human tower on Sunday?",
-          "fr": "Tu veux aller voir une tour humaine dimanche ?",
-          "ar": "هل تريد أن تذهب لمشاهدة برج بشري يوم الأحد؟",
-          "es": "¿Quieres ir a ver una [torre humana] el domingo?",
-          "ca": "Vols anar a veure un [castell] diumenge?",
-          "it": "Vuoi andare a vedere una [torre umana] domenica?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We saw a human tower in the main square.",
+            "fr": "On a vu une tour humaine sur la place.",
+            "ar": "رأينا برجاً بشرياً في الساحة.",
+            "es": "Vimos una [torre humana] en la plaza mayor.",
+            "ca": "Vam veure un [castell] a la plaça de la vila.",
+            "it": "Abbiamo visto una [torre umana] in piazza."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you want to see a human tower on Sunday?",
+            "fr": "Tu veux aller voir une tour humaine dimanche ?",
+            "ar": "هل تريد أن تذهب لمشاهدة برج بشري يوم الأحد؟",
+            "es": "¿Quieres ir a ver una [torre humana] el domingo?",
+            "ca": "Vols anar a veure un [castell] diumenge?",
+            "it": "Vuoi andare a vedere una [torre umana] domenica?"
+          }
+        }
       ]
     },
     {
@@ -364,32 +661,66 @@
       "packs": [],
       "note": "Every Catalan town has its own festa major, usually in summer around its patron saint's day. Expect castells, sardanes (folk dances in a circle), correfocs (fire runs with dragons and devils), and an evening verbena. Ask 'quan és la festa major?' to find out when your town holds its festival.",
       "forms": {
-        "en": {"lemma": "town festival"},
-        "fr": {"lemma": "fête patronale"},
-        "ar": {"lemma": "مهرجان المدينة السنوي", "vocalized": "مِهْرَجَان المَدِينَة السَّنَوِيّ"},
-        "es": {"lemma": "fiesta mayor", "ipa": "ˈfjesta maˈjoɾ"},
-        "ca": {"lemma": "festa major", "ipa": "ˈfɛstə məˈdʒo"},
-        "it": {"lemma": "festa patronale", "ipa": "ˈfɛsta patroˈnale"}
+        "en": {
+          "lemma": "town festival"
+        },
+        "fr": {
+          "lemma": "fête patronale"
+        },
+        "ar": {
+          "lemma": "مهرجان المدينة السنوي",
+          "vocalized": "مِهْرَجَان المَدِينَة السَّنَوِيّ"
+        },
+        "es": {
+          "lemma": "fiesta mayor",
+          "ipa": "ˈfjesta maˈjoɾ"
+        },
+        "ca": {
+          "lemma": "festa major",
+          "ipa": "ˈfɛstə məˈdʒo"
+        },
+        "it": {
+          "lemma": "festa patronale",
+          "ipa": "ˈfɛsta patroˈnale"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "Same festival name in Spanish and Catalan."},
-        {"a": "ca", "b": "it", "type": "divergent", "note": "Italian 'festa patronale' is the saint's festival. Catalan 'festa major' is the wider summer fiesta with castells and fire runs."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same festival name in Spanish and Catalan."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'festa patronale' is the saint's festival. Catalan 'festa major' is the wider summer fiesta with castells and fire runs."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "In August almost every village in Catalonia has its town festival.",
-          "fr": "En août, presque chaque village a sa fête patronale.",
-          "ar": "في أغسطس يقام مهرجان المدينة السنوي في معظم القرى.",
-          "es": "En agosto hay [fiesta mayor] en casi todos los pueblos catalanes.",
-          "ca": "A l'agost hi ha [festa major] a gairebé tots els pobles.",
-          "it": "In agosto c'è la [festa patronale] in quasi tutti i paesi."}},
-        {"register": "informal", "text": {
-          "en": "When is your town's festival?",
-          "fr": "Quand a lieu la fête patronale de ton village ?",
-          "ar": "متى يقام مهرجان مدينتك السنوي؟",
-          "es": "¿Cuándo es la [fiesta mayor] de tu pueblo?",
-          "ca": "Quan és la [festa major] del teu poble?",
-          "it": "Quando è la [festa patronale] del tuo paese?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "In August almost every village in Catalonia has its town festival.",
+            "fr": "En août, presque chaque village a sa fête patronale.",
+            "ar": "في أغسطس يقام مهرجان المدينة السنوي في معظم القرى.",
+            "es": "En agosto hay [fiesta mayor] en casi todos los pueblos catalanes.",
+            "ca": "A l'agost hi ha [festa major] a gairebé tots els pobles.",
+            "it": "In agosto c'è la [festa patronale] in quasi tutti i paesi."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "When is your town's festival?",
+            "fr": "Quand a lieu la fête patronale de ton village ?",
+            "ar": "متى يقام مهرجان مدينتك السنوي؟",
+            "es": "¿Cuándo es la [fiesta mayor] de tu pueblo?",
+            "ca": "Quan és la [festa major] del teu poble?",
+            "it": "Quando è la [festa patronale] del tuo paese?"
+          }
+        }
       ]
     },
     {
@@ -403,24 +734,62 @@
       "packs": [],
       "note": "A verbena is an open-air night party with a band or DJ, usually in the square during a town's fiesta. It is often free or cheap, and people dance into the early hours. In Catalonia the same idea is the revetlla, especially on Sant Joan (23 June).",
       "forms": {
-        "en": {"lemma": "street dance"},
-        "fr": {"lemma": "bal de rue", "gender": "m", "article": "le", "plural": "bals de rue"},
-        "ar": {"lemma": "حفلة شعبية ليلية", "vocalized": "حَفْلَة شَعْبِيَّة لَيْلِيَّة", "gender": "f"},
-        "es": {"lemma": "verbena", "gender": "f", "article": "la", "plural": "verbenas", "ipa": "belˈβena"},
-        "ca": {"lemma": "revetlla", "gender": "f", "article": "la", "plural": "revetlles", "ipa": "rəˈβɛʎə"},
-        "it": {"lemma": "festa di strada", "gender": "f", "article": "la", "plural": "feste di strada", "ipa": "ˈfɛsta di ˈstrada"}
+        "en": {
+          "lemma": "street dance"
+        },
+        "fr": {
+          "lemma": "bal de rue",
+          "gender": "m",
+          "article": "le",
+          "plural": "bals de rue"
+        },
+        "ar": {
+          "lemma": "حفلة شعبية ليلية",
+          "vocalized": "حَفْلَة شَعْبِيَّة لَيْلِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "verbena",
+          "gender": "f",
+          "article": "la",
+          "plural": "verbenas",
+          "ipa": "belˈβena"
+        },
+        "ca": {
+          "lemma": "revetlla",
+          "gender": "f",
+          "article": "la",
+          "plural": "revetlles",
+          "ipa": "rəˈβɛʎə"
+        },
+        "it": {
+          "lemma": "festa di strada",
+          "gender": "f",
+          "article": "la",
+          "plural": "feste di strada",
+          "ipa": "ˈfɛsta di ˈstrada"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalans say 'revetlla' for the open-air night party. The word 'verbena' is understood but not local."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalans say 'revetlla' for the open-air night party. The word 'verbena' is understood but not local."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "After dinner there's a street dance in the square.",
-          "fr": "Après le dîner, il y a un bal de rue sur la place.",
-          "ar": "بعد العشاء تقام حفلة رقص في الساحة.",
-          "es": "Después de cenar hay [verbena] en la plaza.",
-          "ca": "Després de sopar hi ha [revetlla] a la plaça.",
-          "it": "Dopo cena c'è una [festa di strada] in piazza."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "After dinner there's a street dance in the square.",
+            "fr": "Après le dîner, il y a un bal de rue sur la place.",
+            "ar": "بعد العشاء تقام حفلة رقص في الساحة.",
+            "es": "Después de cenar hay [verbena] en la plaza.",
+            "ca": "Després de sopar hi ha [revetlla] a la plaça.",
+            "it": "Dopo cena c'è una [festa di strada] in piazza."
+          }
+        }
       ]
     },
     {
@@ -434,26 +803,72 @@
       "packs": [],
       "note": "Carnival falls in the weeks before Lent, in February or March. Cádiz and Santa Cruz de Tenerife are famous for street shows. In Catalonia the Catalan word 'carnestoltes' is used, and towns hold parades (rues) with costumes.",
       "forms": {
-        "en": {"lemma": "carnival"},
-        "fr": {"lemma": "carnaval", "gender": "m", "article": "le", "plural": "carnavals"},
-        "ar": {"lemma": "كرنفال", "vocalized": "كَرْنَفَال", "gender": "m"},
-        "es": {"lemma": "carnaval", "gender": "m", "article": "el", "plural": "carnavales", "ipa": "kaɾnaˈβal"},
-        "ca": {"lemma": "carnestoltes", "gender": "m", "article": "el", "plural": "carnestoltes", "ipa": "kəɾnəsˈtɔltəs"},
-        "it": {"lemma": "carnevale", "gender": "m", "article": "il", "plural": "carnevali", "ipa": "karneˈvale"}
+        "en": {
+          "lemma": "carnival"
+        },
+        "fr": {
+          "lemma": "carnaval",
+          "gender": "m",
+          "article": "le",
+          "plural": "carnavals"
+        },
+        "ar": {
+          "lemma": "كرنفال",
+          "vocalized": "كَرْنَفَال",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "carnaval",
+          "gender": "m",
+          "article": "el",
+          "plural": "carnavales",
+          "ipa": "kaɾnaˈβal"
+        },
+        "ca": {
+          "lemma": "carnestoltes",
+          "gender": "m",
+          "article": "el",
+          "plural": "carnestoltes",
+          "ipa": "kəɾnəsˈtɔltəs"
+        },
+        "it": {
+          "lemma": "carnevale",
+          "gender": "m",
+          "article": "il",
+          "plural": "carnevali",
+          "ipa": "karneˈvale"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate"},
-        {"a": "es", "b": "fr", "type": "cognate"},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalans say 'carnestoltes', not 'carnaval'. The Spanish word is understood in Barcelona but sounds foreign."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalans say 'carnestoltes', not 'carnaval'. The Spanish word is understood in Barcelona but sounds foreign."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "During carnival, people dress up in the streets.",
-          "fr": "Pendant le carnaval, les gens se déguisent dans la rue.",
-          "ar": "خلال الكرنفال يتنكر الناس في الشوارع.",
-          "es": "En [Carnaval] la gente se disfraza en la calle.",
-          "ca": "Pel [Carnestoltes] la gent es disfressa pels carrers.",
-          "it": "Durante il [Carnevale] la gente si traveste per strada."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "During carnival, people dress up in the streets.",
+            "fr": "Pendant le carnaval, les gens se déguisent dans la rue.",
+            "ar": "خلال الكرنفال يتنكر الناس في الشوارع.",
+            "es": "En [Carnaval] la gente se disfraza en la calle.",
+            "ca": "Pel [Carnestoltes] la gent es disfressa pels carrers.",
+            "it": "Durante il [Carnevale] la gente si traveste per strada."
+          }
+        }
       ]
     }
   ]

@@ -9,35 +9,78 @@
       "cefr": "A1",
       "freq": 4,
       "gloss_en": "red",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Same colour, three different roots: Spanish 'rojo', Catalan 'vermell', Italian 'rosso'. Don't translate 'rojo' into Catalan. Catalan 'vermell' also names the bright red of traffic lights and the Catalan national flag stripes.",
       "forms": {
-        "en": {"lemma": "red"},
-        "fr": {"lemma": "rouge"},
-        "ar": {"lemma": "أحمر", "vocalized": "أَحْمَر"},
-        "es": {"lemma": "rojo", "ipa": "rˈoxo", "alt": ["roja"]},
-        "ca": {"lemma": "vermell", "ipa": "bərˈmeʎ", "alt": ["vermella"]},
-        "it": {"lemma": "rosso", "ipa": "ˈrosso", "alt": ["rossa"]}
+        "en": {
+          "lemma": "red"
+        },
+        "fr": {
+          "lemma": "rouge"
+        },
+        "ar": {
+          "lemma": "أحمر",
+          "vocalized": "أَحْمَر"
+        },
+        "es": {
+          "lemma": "rojo",
+          "ipa": "rˈoxo",
+          "alt": [
+            "roja"
+          ]
+        },
+        "ca": {
+          "lemma": "vermell",
+          "ipa": "bərˈmeʎ",
+          "alt": [
+            "vermella"
+          ]
+        },
+        "it": {
+          "lemma": "rosso",
+          "ipa": "ˈrosso",
+          "alt": [
+            "rossa"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "rojo vs vermell: the colour is the same, the words are not related. Never say 'rojo' in Catalan."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "rojo vs rosso: different roots. Italian 'rosso' is the everyday word, Spanish 'rojo' is standard."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "rojo vs vermell: the colour is the same, the words are not related. Never say 'rojo' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "rojo vs rosso: different roots. Italian 'rosso' is the everyday word, Spanish 'rojo' is standard."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I want the red one, but in a bigger size.",
-          "fr": "Je veux le rouge, mais dans une taille plus grande.",
-          "ar": "أريد الأحمر، لكن بمقاس أكبر.",
-          "es": "Quiero el [rojo], pero en una talla más grande.",
-          "ca": "Vull el [vermell], però en una talla més gran.",
-          "it": "Voglio quello [rosso], ma in una taglia più grande."}},
-        {"register": "informal", "text": {
-          "en": "Wait for the red light, then cross the street.",
-          "fr": "Attends le feu rouge, puis traverse la rue.",
-          "ar": "انتظر الضوء الأحمر، ثم اعبر الشارع.",
-          "es": "Espera a la luz [roja] y luego cruza la calle.",
-          "ca": "Espera el llum [vermell] i després creua el carrer.",
-          "it": "Aspetta il semaforo [rosso] e poi attraversa la strada."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want the red one, but in a bigger size.",
+            "fr": "Je veux le rouge, mais dans une taille plus grande.",
+            "ar": "أريد الأحمر، لكن بمقاس أكبر.",
+            "es": "Quiero el [rojo], pero en una talla más grande.",
+            "ca": "Vull el [vermell], però en una talla més gran.",
+            "it": "Voglio quello [rosso], ma in una taglia più grande."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Wait for the red light, then cross the street.",
+            "fr": "Attends le feu rouge, puis traverse la rue.",
+            "ar": "انتظر الضوء الأحمر، ثم اعبر الشارع.",
+            "es": "Espera a la luz [roja] y luego cruza la calle.",
+            "ca": "Espera el llum [vermell] i després creua el carrer.",
+            "it": "Aspetta il semaforo [rosso] e poi attraversa la strada."
+          }
+        }
       ]
     },
     {
@@ -47,39 +90,97 @@
       "cefr": "A1",
       "freq": 4,
       "gloss_en": "blue",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'azul' comes from Arabic and Persian; Catalan 'blau' and Italian 'blu' share another root. Italian 'azzurro' is the light sky blue, 'blu' is dark blue. Use 'azul' for all blues in Spain.",
       "forms": {
-        "en": {"lemma": "blue"},
-        "fr": {"lemma": "bleu"},
-        "ar": {"lemma": "أزرق", "vocalized": "أَزْرَق"},
-        "es": {"lemma": "azul", "ipa": "aθˈul", "alt": ["azules"]},
-        "ca": {"lemma": "blau", "ipa": "ˈblau", "alt": ["blava"]},
-        "it": {"lemma": "blu", "ipa": "blˈu", "alt": ["azzurro"]}
+        "en": {
+          "lemma": "blue"
+        },
+        "fr": {
+          "lemma": "bleu"
+        },
+        "ar": {
+          "lemma": "أزرق",
+          "vocalized": "أَزْرَق"
+        },
+        "es": {
+          "lemma": "azul",
+          "ipa": "aθˈul",
+          "alt": [
+            "azules"
+          ]
+        },
+        "ca": {
+          "lemma": "blau",
+          "ipa": "ˈblau",
+          "alt": [
+            "blava"
+          ]
+        },
+        "it": {
+          "lemma": "blu",
+          "ipa": "blˈu",
+          "alt": [
+            "azzurro"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es"], "source_lang": "ar", "form": "al-lāzaward", "form_native": "اللازورد", "gloss": "lapis lazuli, blue", "note": "Arabic from Persian lājavard, the lapis lazuli stone. The article al- fused into the word, like in aceite.", "confidence": "high"}
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "al-lāzaward",
+          "form_native": "اللازورد",
+          "gloss": "lapis lazuli, blue",
+          "note": "Arabic from Persian lājavard, the lapis lazuli stone. The article al- fused into the word, like in aceite.",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "ar", "type": "loan", "note": "azul comes from the Arabic word for lapis lazuli. Your Arabic gives you this one for free."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "azul vs blau: Spanish took the Arabic word, Catalan has a different root."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "azul vs bleu: different words for blue, so don't expect a cognate match."}
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "azul comes from the Arabic word for lapis lazuli. Your Arabic gives you this one for free."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "azul vs blau: Spanish took the Arabic word, Catalan has a different root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "azul vs bleu: different words for blue, so don't expect a cognate match."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I like the blue colour of the sea here.",
-          "fr": "J'aime la couleur bleue de la mer ici.",
-          "ar": "أحب اللون الأزرق للبحر هنا.",
-          "es": "Me gusta el color [azul] del mar aquí.",
-          "ca": "M'agrada el color [blau] del mar aquí.",
-          "it": "Mi piace il colore [blu] del mare qui."}},
-        {"register": "informal", "text": {
-          "en": "Can you pass me the blue bag, please?",
-          "fr": "Tu peux me passer le sac bleu, s'il te plaît ?",
-          "ar": "هل يمكنك أن تناولني الحقيبة الزرقاء، من فضلك؟",
-          "es": "¿Me pasas la bolsa [azul], por favor?",
-          "ca": "M'hi passes la bossa [blava], si us plau?",
-          "it": "Mi passi la borsa [blu], per favore?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I like the blue colour of the sea here.",
+            "fr": "J'aime la couleur bleue de la mer ici.",
+            "ar": "أحب اللون الأزرق للبحر هنا.",
+            "es": "Me gusta el color [azul] del mar aquí.",
+            "ca": "M'agrada el color [blau] del mar aquí.",
+            "it": "Mi piace il colore [blu] del mare qui."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you pass me the blue bag, please?",
+            "fr": "Tu peux me passer le sac bleu, s'il te plaît ?",
+            "ar": "هل يمكنك أن تناولني الحقيبة الزرقاء، من فضلك؟",
+            "es": "¿Me pasas la bolsa [azul], por favor?",
+            "ca": "M'hi passes la bossa [blava], si us plau?",
+            "it": "Mi passi la borsa [blu], per favore?"
+          }
+        }
       ]
     },
     {
@@ -89,35 +190,78 @@
       "cefr": "A1",
       "freq": 4,
       "gloss_en": "green",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "The three words are close: 'verde', 'verd', 'verde'. Spanish 'chistes verdes' means dirty jokes, and Italian 'verde' is also used for environmental topics. In Barcelona, 'verd' is also used for the parks.",
       "forms": {
-        "en": {"lemma": "green"},
-        "fr": {"lemma": "vert"},
-        "ar": {"lemma": "أخضر", "vocalized": "أَخْضَر"},
-        "es": {"lemma": "verde", "ipa": "bˈeɾde", "alt": ["verdes"]},
-        "ca": {"lemma": "verd", "ipa": "bˈeɾt", "alt": ["verda"]},
-        "it": {"lemma": "verde", "ipa": "vˈɛrde", "alt": ["verdi"]}
+        "en": {
+          "lemma": "green"
+        },
+        "fr": {
+          "lemma": "vert"
+        },
+        "ar": {
+          "lemma": "أخضر",
+          "vocalized": "أَخْضَر"
+        },
+        "es": {
+          "lemma": "verde",
+          "ipa": "bˈeɾde",
+          "alt": [
+            "verdes"
+          ]
+        },
+        "ca": {
+          "lemma": "verd",
+          "ipa": "bˈeɾt",
+          "alt": [
+            "verda"
+          ]
+        },
+        "it": {
+          "lemma": "verde",
+          "ipa": "vˈɛrde",
+          "alt": [
+            "verdi"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "verde ~ verde, the same word and meaning."},
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "verd ~ vert, both from Latin viridis."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "verde ~ verde, the same word and meaning."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "verd ~ vert, both from Latin viridis."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I prefer the green shirt, the blue one is not for me.",
-          "fr": "Je préfère la chemise verte, la bleue ne me plaît pas.",
-          "ar": "أفضل القميص الأخضر، الأزرق لا يناسبني.",
-          "es": "Prefiero la camisa [verde], la azul no me gusta.",
-          "ca": "Prefereixo la camisa [verda], la blava no m'agrada.",
-          "it": "Preferisco la camicia [verde], quella blu non mi piace."}},
-        {"register": "neutral", "text": {
-          "en": "The park is green and quiet, especially in the morning.",
-          "fr": "Le parc est vert et calme, surtout le matin.",
-          "ar": "الحديقة خضراء وهادئة، خاصة في الصباح.",
-          "es": "El parque está muy [verde] y tranquilo por la mañana.",
-          "ca": "El parc està molt [verd] i tranquil al matí.",
-          "it": "Il parco è molto [verde] e tranquillo al mattino."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I prefer the green shirt, the blue one is not for me.",
+            "fr": "Je préfère la chemise verte, la bleue ne me plaît pas.",
+            "ar": "أفضل القميص الأخضر، الأزرق لا يناسبني.",
+            "es": "Prefiero la camisa [verde], la azul no me gusta.",
+            "ca": "Prefereixo la camisa [verda], la blava no m'agrada.",
+            "it": "Preferisco la camicia [verde], quella blu non mi piace."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The park is green and quiet, especially in the morning.",
+            "fr": "Le parc est vert et calme, surtout le matin.",
+            "ar": "الحديقة خضراء وهادئة، خاصة في الصباح.",
+            "es": "El parque está muy [verde] y tranquilo por la mañana.",
+            "ca": "El parc està molt [verd] i tranquil al matí.",
+            "it": "Il parco è molto [verde] e tranquillo al mattino."
+          }
+        }
       ]
     },
     {
@@ -127,35 +271,78 @@
       "cefr": "A1",
       "freq": 3,
       "gloss_en": "yellow",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'amarillo' and Catalan 'groc' are different roots. Catalan 'groc' and Italian 'giallo' are close relatives. A yellow traffic line in Spain is 'línea amarilla' (not a Catalan word).",
       "forms": {
-        "en": {"lemma": "yellow"},
-        "fr": {"lemma": "jaune"},
-        "ar": {"lemma": "أصفر", "vocalized": "أَصْفَر"},
-        "es": {"lemma": "amarillo", "ipa": "amaɾˈiʎo", "alt": ["amarilla"]},
-        "ca": {"lemma": "groc", "ipa": "ˈɡɾɔk", "alt": ["groga"]},
-        "it": {"lemma": "giallo", "ipa": "dʒˈallo", "alt": ["gialla"]}
+        "en": {
+          "lemma": "yellow"
+        },
+        "fr": {
+          "lemma": "jaune"
+        },
+        "ar": {
+          "lemma": "أصفر",
+          "vocalized": "أَصْفَر"
+        },
+        "es": {
+          "lemma": "amarillo",
+          "ipa": "amaɾˈiʎo",
+          "alt": [
+            "amarilla"
+          ]
+        },
+        "ca": {
+          "lemma": "groc",
+          "ipa": "ˈɡɾɔk",
+          "alt": [
+            "groga"
+          ]
+        },
+        "it": {
+          "lemma": "giallo",
+          "ipa": "dʒˈallo",
+          "alt": [
+            "gialla"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "amarillo vs groc: Spanish and Catalan use different words for yellow."},
-        {"a": "ca", "b": "it", "type": "divergent", "note": "groc vs giallo: Catalan and Italian don't share a word here, so don't expect a match."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "amarillo vs groc: Spanish and Catalan use different words for yellow."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "divergent",
+          "note": "groc vs giallo: Catalan and Italian don't share a word here, so don't expect a match."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The pears are yellow, shall we buy them?",
-          "fr": "Les poires sont jaunes, on les achète ?",
-          "ar": "الكمثرى صفراء، هل نشتريها؟",
-          "es": "Las peras están [amarillas], ¿las compramos?",
-          "ca": "Les peres estan [grogues], les comprem?",
-          "it": "Le pere sono [gialle], le compriamo?"}},
-        {"register": "informal", "text": {
-          "en": "My car is yellow, you'll see it from far away.",
-          "fr": "Ma voiture est jaune, tu la verras de loin.",
-          "ar": "سيارتي صفراء، سوف تراها من بعيد.",
-          "es": "Mi coche es [amarillo], se ve de lejos.",
-          "ca": "El meu cotxe és [groc], es veu de lluny.",
-          "it": "La mia macchina è [gialla], si vede da lontano."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The pears are yellow, shall we buy them?",
+            "fr": "Les poires sont jaunes, on les achète ?",
+            "ar": "الكمثرى صفراء، هل نشتريها؟",
+            "es": "Las peras están [amarillas], ¿las compramos?",
+            "ca": "Les peres estan [grogues], les comprem?",
+            "it": "Le pere sono [gialle], le compriamo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My car is yellow, you'll see it from far away.",
+            "fr": "Ma voiture est jaune, tu la verras de loin.",
+            "ar": "سيارتي صفراء، سوف تراها من بعيد.",
+            "es": "Mi coche es [amarillo], se ve de lejos.",
+            "ca": "El meu cotxe és [groc], es veu de lluny.",
+            "it": "La mia macchina è [gialla], si vede da lontano."
+          }
+        }
       ]
     },
     {
@@ -165,35 +352,78 @@
       "cefr": "A1",
       "freq": 4,
       "gloss_en": "black",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'café solo' is a black coffee, not 'café negro'. Italian 'caffè nero' is the same idea. In Catalan, 'cafè sol' is the equivalent. Use the colour only for clothes and objects.",
       "forms": {
-        "en": {"lemma": "black"},
-        "fr": {"lemma": "noir"},
-        "ar": {"lemma": "أسود", "vocalized": "أَسْوَد"},
-        "es": {"lemma": "negro", "ipa": "nˈeɣɾo", "alt": ["negra"]},
-        "ca": {"lemma": "negre", "ipa": "ˈnɛɡɾə", "alt": ["negra"]},
-        "it": {"lemma": "nero", "ipa": "nˈɛːro", "alt": ["nera"]}
+        "en": {
+          "lemma": "black"
+        },
+        "fr": {
+          "lemma": "noir"
+        },
+        "ar": {
+          "lemma": "أسود",
+          "vocalized": "أَسْوَد"
+        },
+        "es": {
+          "lemma": "negro",
+          "ipa": "nˈeɣɾo",
+          "alt": [
+            "negra"
+          ]
+        },
+        "ca": {
+          "lemma": "negre",
+          "ipa": "ˈnɛɡɾə",
+          "alt": [
+            "negra"
+          ]
+        },
+        "it": {
+          "lemma": "nero",
+          "ipa": "nˈɛːro",
+          "alt": [
+            "nera"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "negro ~ nero, both from Latin niger."},
-        {"a": "ca", "b": "fr", "type": "divergent", "note": "negre vs noir: Catalan and French use different words for black. Don't expect a match."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "negro ~ nero, both from Latin niger."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "divergent",
+          "note": "negre vs noir: Catalan and French use different words for black. Don't expect a match."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I bought a black jacket for the interview.",
-          "fr": "J'ai acheté une veste noire pour l'entretien.",
-          "ar": "اشتريت سترة سوداء للمقابلة.",
-          "es": "Me he comprado una chaqueta [negra] para la entrevista.",
-          "ca": "M'he comprat una jaqueta [negra] per a l'entrevista.",
-          "it": "Ho comprato una giacca [nera] per il colloquio."}},
-        {"register": "neutral", "text": {
-          "en": "Do you have the black pen, or the blue one?",
-          "fr": "Tu as le stylo noir ou le bleu ?",
-          "ar": "هل معك القلم الأسود أم الأزرق؟",
-          "es": "¿Tienes el bolígrafo [negro] o el azul?",
-          "ca": "Tens el bolígraf [negre] o el blau?",
-          "it": "Hai la penna [nera] o quella blu?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I bought a black jacket for the interview.",
+            "fr": "J'ai acheté une veste noire pour l'entretien.",
+            "ar": "اشتريت سترة سوداء للمقابلة.",
+            "es": "Me he comprado una chaqueta [negra] para la entrevista.",
+            "ca": "M'he comprat una jaqueta [negra] per a l'entrevista.",
+            "it": "Ho comprato una giacca [nera] per il colloquio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have the black pen, or the blue one?",
+            "fr": "Tu as le stylo noir ou le bleu ?",
+            "ar": "هل معك القلم الأسود أم الأزرق؟",
+            "es": "¿Tienes el bolígrafo [negro] o el azul?",
+            "ca": "Tens el bolígraf [negre] o el blau?",
+            "it": "Hai la penna [nera] o quella blu?"
+          }
+        }
       ]
     },
     {
@@ -203,35 +433,80 @@
       "cefr": "A1",
       "freq": 4,
       "gloss_en": "white",
-      "packs": ["flat_hunt"],
+      "packs": [
+        "flat_hunt"
+      ],
       "note": "'Vino blanco' in Spain is white wine, 'vi blanc' in Catalan, 'vino bianco' in Italy. White bread is 'pan blanco' in Spanish, but Italians say 'pane bianco' too.",
       "forms": {
-        "en": {"lemma": "white"},
-        "fr": {"lemma": "blanc"},
-        "ar": {"lemma": "أبيض", "vocalized": "أَبْيَض"},
-        "es": {"lemma": "blanco", "ipa": "blˈaŋko", "alt": ["blanca"]},
-        "ca": {"lemma": "blanc", "ipa": "blaŋk", "alt": ["blanca"]},
-        "it": {"lemma": "bianco", "ipa": "bjˈaŋko", "alt": ["bianca"]}
+        "en": {
+          "lemma": "white"
+        },
+        "fr": {
+          "lemma": "blanc"
+        },
+        "ar": {
+          "lemma": "أبيض",
+          "vocalized": "أَبْيَض"
+        },
+        "es": {
+          "lemma": "blanco",
+          "ipa": "blˈaŋko",
+          "alt": [
+            "blanca"
+          ]
+        },
+        "ca": {
+          "lemma": "blanc",
+          "ipa": "blaŋk",
+          "alt": [
+            "blanca"
+          ]
+        },
+        "it": {
+          "lemma": "bianco",
+          "ipa": "bjˈaŋko",
+          "alt": [
+            "bianca"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "blanco ~ blanc, both from a Germanic word."},
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "blanc is the same word in Catalan and French."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "blanco ~ blanc, both from a Germanic word."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "blanc is the same word in Catalan and French."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I want to paint the bedroom white.",
-          "fr": "Je veux peindre la chambre en blanc.",
-          "ar": "أريد أن أطلي غرفة النوم باللون الأبيض.",
-          "es": "Quiero pintar la habitación de color [blanco], ¿y tú?",
-          "ca": "Vull pintar l'habitació de color [blanc], i tu?",
-          "it": "Voglio dipingere la stanza di colore [bianco], e tu?"}},
-        {"register": "neutral", "text": {
-          "en": "The walls are white, so the flat looks bright.",
-          "fr": "Les murs sont blancs, donc l'appartement paraît lumineux.",
-          "ar": "الجدران بيضاء، لذلك تبدو الشقة مشرقة.",
-          "es": "Las paredes son [blancas], así que el piso parece luminoso.",
-          "ca": "Les parets són [blanques], així que el pis sembla lluminós.",
-          "it": "Le pareti sono [bianche], quindi l'appartamento sembra luminoso."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want to paint the bedroom white.",
+            "fr": "Je veux peindre la chambre en blanc.",
+            "ar": "أريد أن أطلي غرفة النوم باللون الأبيض.",
+            "es": "Quiero pintar la habitación de color [blanco], ¿y tú?",
+            "ca": "Vull pintar l'habitació de color [blanc], i tu?",
+            "it": "Voglio dipingere la stanza di colore [bianco], e tu?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The walls are white, so the flat looks bright.",
+            "fr": "Les murs sont blancs, donc l'appartement paraît lumineux.",
+            "ar": "الجدران بيضاء، لذلك تبدو الشقة مشرقة.",
+            "es": "Las paredes son [blancas], así que el piso parece luminoso.",
+            "ca": "Les parets són [blanques], així que el pis sembla lluminós.",
+            "it": "Le pareti sono [bianche], quindi l'appartamento sembra luminoso."
+          }
+        }
       ]
     },
     {
@@ -241,35 +516,78 @@
       "cefr": "A1",
       "freq": 3,
       "gloss_en": "grey",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish and Catalan share 'gris'. Italian 'grigio' is the same colour in a different word. Grey skies are a constant small-talk topic in Barcelona and in northern Italy.",
       "forms": {
-        "en": {"lemma": "grey"},
-        "fr": {"lemma": "gris"},
-        "ar": {"lemma": "رمادي", "vocalized": "رَمَادِيّ"},
-        "es": {"lemma": "gris", "ipa": "ɡɾˈis", "alt": ["grises"]},
-        "ca": {"lemma": "gris", "ipa": "ɡɾˈis", "alt": ["grisa"]},
-        "it": {"lemma": "grigio", "ipa": "ɡrˈiːdʒo", "alt": ["grigia"]}
+        "en": {
+          "lemma": "grey"
+        },
+        "fr": {
+          "lemma": "gris"
+        },
+        "ar": {
+          "lemma": "رمادي",
+          "vocalized": "رَمَادِيّ"
+        },
+        "es": {
+          "lemma": "gris",
+          "ipa": "ɡɾˈis",
+          "alt": [
+            "grises"
+          ]
+        },
+        "ca": {
+          "lemma": "gris",
+          "ipa": "ɡɾˈis",
+          "alt": [
+            "grisa"
+          ]
+        },
+        "it": {
+          "lemma": "grigio",
+          "ipa": "ɡrˈiːdʒo",
+          "alt": [
+            "grigia"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "gris is the same word in Spanish, Catalan and French."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "gris vs grigio: same colour, different suffixes. Catalan and Spanish stay with 'gris'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "gris is the same word in Spanish, Catalan and French."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "gris vs grigio: same colour, different suffixes. Catalan and Spanish stay with 'gris'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The sky is grey today, it's going to rain.",
-          "fr": "Le ciel est gris aujourd'hui, il va pleuvoir.",
-          "ar": "السماء رمادية اليوم، سوف تمطر.",
-          "es": "Hoy el cielo está [gris], va a llover.",
-          "ca": "Avui el cel està [gris], plourà.",
-          "it": "Oggi il cielo è [grigio], pioverà."}},
-        {"register": "neutral", "text": {
-          "en": "I have a grey jumper for the winter.",
-          "fr": "J'ai un pull gris pour l'hiver.",
-          "ar": "عندي سترة رمادية للشتاء.",
-          "es": "Tengo un jersey [gris] para el invierno.",
-          "ca": "Tinc un jersei [gris] per a l'hivern.",
-          "it": "Ho un maglione [grigio] per l'inverno."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The sky is grey today, it's going to rain.",
+            "fr": "Le ciel est gris aujourd'hui, il va pleuvoir.",
+            "ar": "السماء رمادية اليوم، سوف تمطر.",
+            "es": "Hoy el cielo está [gris], va a llover.",
+            "ca": "Avui el cel està [gris], plourà.",
+            "it": "Oggi il cielo è [grigio], pioverà."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have a grey jumper for the winter.",
+            "fr": "J'ai un pull gris pour l'hiver.",
+            "ar": "عندي سترة رمادية للشتاء.",
+            "es": "Tengo un jersey [gris] para el invierno.",
+            "ca": "Tinc un jersei [gris] per a l'hivern.",
+            "it": "Ho un maglione [grigio] per l'inverno."
+          }
+        }
       ]
     },
     {
@@ -279,35 +597,79 @@
       "cefr": "A1",
       "freq": 3,
       "gloss_en": "brown",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spanish 'marrón' is the everyday word, though 'castaño' or 'café' (coffee-coloured) are also used. Italian 'marrone' is the same word as the chestnut 'marrone'.",
       "forms": {
-        "en": {"lemma": "brown"},
-        "fr": {"lemma": "marron"},
-        "ar": {"lemma": "بني", "vocalized": "بُنِّيّ"},
-        "es": {"lemma": "marrón", "ipa": "maroˈn", "alt": ["marrones", "castaño"]},
-        "ca": {"lemma": "marró", "ipa": "məˈro", "alt": ["marrona"]},
-        "it": {"lemma": "marrone", "ipa": "marˈroːne", "alt": ["marroni"]}
+        "en": {
+          "lemma": "brown"
+        },
+        "fr": {
+          "lemma": "marron"
+        },
+        "ar": {
+          "lemma": "بني",
+          "vocalized": "بُنِّيّ"
+        },
+        "es": {
+          "lemma": "marrón",
+          "ipa": "maroˈn",
+          "alt": [
+            "marrones",
+            "castaño"
+          ]
+        },
+        "ca": {
+          "lemma": "marró",
+          "ipa": "məˈro",
+          "alt": [
+            "marrona"
+          ]
+        },
+        "it": {
+          "lemma": "marrone",
+          "ipa": "marˈroːne",
+          "alt": [
+            "marroni"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "marrón ~ marron. French 'marron' is also the chestnut."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "marró ~ marrone."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "marrón ~ marron. French 'marron' is also the chestnut."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "marró ~ marrone."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I love the brown leather shoes in that shop.",
-          "fr": "J'adore les chaussures en cuir marron de ce magasin.",
-          "ar": "أحب الأحذية الجلدية البنية في ذلك المتجر.",
-          "es": "Me encantan los zapatos [marrones] de cuero de esa tienda.",
-          "ca": "M'encanten les sabates [marrons] de cuir d'aquella botiga.",
-          "it": "Adoro le scarpe [marroni] di pelle di quel negozio."}},
-        {"register": "informal", "text": {
-          "en": "Do you want a brown or a white bread?",
-          "fr": "Tu veux du pain brun ou du pain blanc ?",
-          "ar": "هل تريد خبزًا بنيًّا أم أبيض؟",
-          "es": "¿Quieres el pan [marrón] o el blanco?",
-          "ca": "Vols el pa [marró] o el blanc?",
-          "it": "Vuoi il pane [marrone] o quello bianco?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I love the brown leather shoes in that shop.",
+            "fr": "J'adore les chaussures en cuir marron de ce magasin.",
+            "ar": "أحب الأحذية الجلدية البنية في ذلك المتجر.",
+            "es": "Me encantan los zapatos [marrones] de cuero de esa tienda.",
+            "ca": "M'encanten les sabates [marrons] de cuir d'aquella botiga.",
+            "it": "Adoro le scarpe [marroni] di pelle di quel negozio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you want a brown or a white bread?",
+            "fr": "Tu veux du pain brun ou du pain blanc ?",
+            "ar": "هل تريد خبزًا بنيًّا أم أبيض؟",
+            "es": "¿Quieres el pan [marrón] o el blanco?",
+            "ca": "Vols el pa [marró] o el blanc?",
+            "it": "Vuoi il pane [marrone] o quello bianco?"
+          }
+        }
       ]
     },
     {
@@ -317,38 +679,91 @@
       "cefr": "A1",
       "freq": 3,
       "gloss_en": "orange (colour)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "The colour is named after the fruit. Spanish 'naranja' is both the fruit and the colour. Italian 'arancione' comes from 'arancia' (the fruit). Catalan 'taronja' is the word for both the fruit and the colour.",
       "forms": {
-        "en": {"lemma": "orange"},
-        "fr": {"lemma": "orange"},
-        "ar": {"lemma": "برتقالي", "vocalized": "بُرْتُقَالِيّ"},
-        "es": {"lemma": "naranja", "ipa": "naɾˈanxa", "alt": ["naranjas"]},
-        "ca": {"lemma": "taronja", "ipa": "təɾˈonʒə", "alt": ["taronges"]},
-        "it": {"lemma": "arancione", "ipa": "arantʃˈoːne", "alt": ["arancioni"]}
+        "en": {
+          "lemma": "orange"
+        },
+        "fr": {
+          "lemma": "orange"
+        },
+        "ar": {
+          "lemma": "برتقالي",
+          "vocalized": "بُرْتُقَالِيّ"
+        },
+        "es": {
+          "lemma": "naranja",
+          "ipa": "naɾˈanxa",
+          "alt": [
+            "naranjas"
+          ]
+        },
+        "ca": {
+          "lemma": "taronja",
+          "ipa": "təɾˈonʒə",
+          "alt": [
+            "taronges"
+          ]
+        },
+        "it": {
+          "lemma": "arancione",
+          "ipa": "arantʃˈoːne",
+          "alt": [
+            "arancioni"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es"], "source_lang": "ar", "form": "nāranj", "form_native": "نارنج", "gloss": "bitter orange (the fruit)", "note": "Arabic from Persian nārang. The colour is named after the fruit, like in arancia.", "confidence": "high"}
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "nāranj",
+          "form_native": "نارنج",
+          "gloss": "bitter orange (the fruit)",
+          "note": "Arabic from Persian nārang. The colour is named after the fruit, like in arancia.",
+          "confidence": "high"
+        }
       ],
       "links": [
-        {"a": "es", "b": "ar", "type": "loan", "note": "naranja is an Arabic loan, like aceite and azúcar."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "naranja ~ arancia (the fruit), from the same Arabic root. Arancione is the colour from the fruit."}
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "naranja is an Arabic loan, like aceite and azúcar."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "naranja ~ arancia (the fruit), from the same Arabic root. Arancione is the colour from the fruit."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I want an orange shirt for the football match.",
-          "fr": "Je veux une chemise orange pour le match de foot.",
-          "ar": "أريد قميصًا برتقاليًّا لمباراة كرة القدم.",
-          "es": "Quiero una camiseta [naranja] para el partido.",
-          "ca": "Vull una samarreta [taronja] per al partit.",
-          "it": "Voglio una maglietta [arancione] per la partita."}},
-        {"register": "neutral", "text": {
-          "en": "The sky turns orange when the sun goes down.",
-          "fr": "Le ciel devient orange quand le soleil se couche.",
-          "ar": "تصبح السماء برتقالية عندما تغرب الشمس.",
-          "es": "El cielo se pone [naranja] cuando se pone el sol.",
-          "ca": "El cel es torna [taronja] quan es pon el sol.",
-          "it": "Il cielo diventa [arancione] quando tramonta il sole."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want an orange shirt for the football match.",
+            "fr": "Je veux une chemise orange pour le match de foot.",
+            "ar": "أريد قميصًا برتقاليًّا لمباراة كرة القدم.",
+            "es": "Quiero una camiseta [naranja] para el partido.",
+            "ca": "Vull una samarreta [taronja] per al partit.",
+            "it": "Voglio una maglietta [arancione] per la partita."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The sky turns orange when the sun goes down.",
+            "fr": "Le ciel devient orange quand le soleil se couche.",
+            "ar": "تصبح السماء برتقالية عندما تغرب الشمس.",
+            "es": "El cielo se pone [naranja] cuando se pone el sol.",
+            "ca": "El cel es torna [taronja] quan es pon el sol.",
+            "it": "Il cielo diventa [arancione] quando tramonta il sole."
+          }
+        }
       ]
     },
     {
@@ -358,35 +773,78 @@
       "cefr": "A1",
       "freq": 3,
       "gloss_en": "pink",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "'Rosa' is the same word in Spanish, Catalan and Italian, and the same as the flower 'rosa'. Spain also uses 'rosa' for a pink top or dress.",
       "forms": {
-        "en": {"lemma": "pink"},
-        "fr": {"lemma": "rose"},
-        "ar": {"lemma": "وردي", "vocalized": "وَرْدِيّ"},
-        "es": {"lemma": "rosa", "ipa": "ˈrosa", "alt": ["rosas"]},
-        "ca": {"lemma": "rosa", "ipa": "ˈrɔzə", "alt": ["roses"]},
-        "it": {"lemma": "rosa", "ipa": "ˈrɔːza", "alt": ["rosa"]}
+        "en": {
+          "lemma": "pink"
+        },
+        "fr": {
+          "lemma": "rose"
+        },
+        "ar": {
+          "lemma": "وردي",
+          "vocalized": "وَرْدِيّ"
+        },
+        "es": {
+          "lemma": "rosa",
+          "ipa": "ˈrosa",
+          "alt": [
+            "rosas"
+          ]
+        },
+        "ca": {
+          "lemma": "rosa",
+          "ipa": "ˈrɔzə",
+          "alt": [
+            "roses"
+          ]
+        },
+        "it": {
+          "lemma": "rosa",
+          "ipa": "ˈrɔːza",
+          "alt": [
+            "rosa"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "rosa is the same word in both languages, and in Italian."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "rosa ~ rose, both from Latin rosa."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "rosa is the same word in both languages, and in Italian."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "rosa ~ rose, both from Latin rosa."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "My daughter wants a pink bicycle for her birthday.",
-          "fr": "Ma fille veut un vélo rose pour son anniversaire.",
-          "ar": "تريد ابنتي دراجة وردية في عيد ميلادها.",
-          "es": "Mi hija quiere una bicicleta [rosa] para su cumpleaños.",
-          "ca": "La meva filla vol una bicicleta [rosa] per al seu aniversari.",
-          "it": "Mia figlia vuole una bicicletta [rosa] per il compleanno."}},
-        {"register": "informal", "text": {
-          "en": "Is this jumper too pink for me?",
-          "fr": "Ce pull est trop rose pour moi ?",
-          "ar": "هل هذا الكنزة وردية أكثر من اللازم بالنسبة لي؟",
-          "es": "¿Este jersey es demasiado [rosa] para mí?",
-          "ca": "Aquest jersei és massa [rosa] per a mi?",
-          "it": "Questo maglione è troppo [rosa] per me?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My daughter wants a pink bicycle for her birthday.",
+            "fr": "Ma fille veut un vélo rose pour son anniversaire.",
+            "ar": "تريد ابنتي دراجة وردية في عيد ميلادها.",
+            "es": "Mi hija quiere una bicicleta [rosa] para su cumpleaños.",
+            "ca": "La meva filla vol una bicicleta [rosa] per al seu aniversari.",
+            "it": "Mia figlia vuole una bicicletta [rosa] per il compleanno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is this jumper too pink for me?",
+            "fr": "Ce pull est trop rose pour moi ?",
+            "ar": "هل هذا الكنزة وردية أكثر من اللازم بالنسبة لي؟",
+            "es": "¿Este jersey es demasiado [rosa] para mí?",
+            "ca": "Aquest jersei és massa [rosa] per a mi?",
+            "it": "Questo maglione è troppo [rosa] per me?"
+          }
+        }
       ]
     },
     {
@@ -396,28 +854,67 @@
       "cefr": "A2",
       "freq": 2,
       "gloss_en": "purple",
-      "packs": ["flat_hunt"],
+      "packs": [],
       "note": "Spanish 'un morado' is also a bruise. Italian 'viola' is also the violet flower. Catalan 'morat' is used for bruises too.",
       "forms": {
-        "en": {"lemma": "purple"},
-        "fr": {"lemma": "violet"},
-        "ar": {"lemma": "بنفسجي", "vocalized": "بَنَفْسَجِيّ"},
-        "es": {"lemma": "morado", "ipa": "moɾˈaðo", "alt": ["morada"]},
-        "ca": {"lemma": "morat", "ipa": "muˈɾat", "alt": ["morada"]},
-        "it": {"lemma": "viola", "ipa": "vjˈɔːla", "alt": ["violetto"]}
+        "en": {
+          "lemma": "purple"
+        },
+        "fr": {
+          "lemma": "violet"
+        },
+        "ar": {
+          "lemma": "بنفسجي",
+          "vocalized": "بَنَفْسَجِيّ"
+        },
+        "es": {
+          "lemma": "morado",
+          "ipa": "moɾˈaðo",
+          "alt": [
+            "morada"
+          ]
+        },
+        "ca": {
+          "lemma": "morat",
+          "ipa": "muˈɾat",
+          "alt": [
+            "morada"
+          ]
+        },
+        "it": {
+          "lemma": "viola",
+          "ipa": "vjˈɔːla",
+          "alt": [
+            "violetto"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "morado ~ morat, both from Latin morum (mulberry)."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "morado vs viola: different roots. Italian 'viola' comes from the violet flower."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "morado ~ morat, both from Latin morum (mulberry)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "morado vs viola: different roots. Italian 'viola' comes from the violet flower."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "This blouse is purple and goes well with the black skirt.",
-          "fr": "Ce chemisier violet va bien avec la jupe noire.",
-          "ar": "هذه البلوزة بنفسجية وتتناسب مع التنورة السوداء.",
-          "es": "Esta blusa [morada] combina muy bien con la falda negra.",
-          "ca": "Aquesta brusa [morada] combina molt bé amb la faldilla negra.",
-          "it": "Questa camicetta [viola] sta bene con la gonna nera."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This blouse is purple and goes well with the black skirt.",
+            "fr": "Ce chemisier violet va bien avec la jupe noire.",
+            "ar": "هذه البلوزة بنفسجية وتتناسب مع التنورة السوداء.",
+            "es": "Esta blusa [morada] combina muy bien con la falda negra.",
+            "ca": "Aquesta brusa [morada] combina molt bé amb la faldilla negra.",
+            "it": "Questa camicetta [viola] sta bene con la gonna nera."
+          }
+        }
       ]
     }
   ]

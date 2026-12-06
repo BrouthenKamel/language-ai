@@ -12,33 +12,99 @@
       "gloss_en": "job interview",
       "note": "Italians say 'colloquio' for a job interview. 'Intervista' is a press or TV interview, so don't use it for a job. Spain and Catalonia say 'entrevista' for both.",
       "forms": {
-        "en": {"lemma": "job interview", "alt": ["interview"]},
-        "fr": {"lemma": "entretien d'embauche", "gender": "m", "article": "l'", "alt": ["entretien"]},
-        "ar": {"lemma": "مقابلة عمل", "vocalized": "مُقَابَلَة عَمَل", "gender": "f"},
-        "es": {"lemma": "entrevista", "gender": "f", "article": "la", "plural": "entrevistas", "ipa": "entɾeˈβista", "alt": ["entrevista de trabajo"]},
-        "ca": {"lemma": "entrevista", "gender": "f", "article": "l'", "plural": "entrevistes", "ipa": "əntɾəˈβistə", "alt": ["entrevista de feina"]},
-        "it": {"lemma": "colloquio", "gender": "m", "article": "il", "plural": "colloqui", "ipa": "kolˈlɔkwjo", "alt": ["colloquio di lavoro"]}
+        "en": {
+          "lemma": "job interview",
+          "alt": [
+            "interview"
+          ]
+        },
+        "fr": {
+          "lemma": "entretien d'embauche",
+          "gender": "m",
+          "article": "l'",
+          "alt": [
+            "entretien"
+          ]
+        },
+        "ar": {
+          "lemma": "مقابلة عمل",
+          "vocalized": "مُقَابَلَة عَمَل",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "entrevista",
+          "gender": "f",
+          "article": "la",
+          "plural": "entrevistas",
+          "ipa": "entɾeˈβista",
+          "alt": [
+            "entrevista de trabajo"
+          ]
+        },
+        "ca": {
+          "lemma": "entrevista",
+          "gender": "f",
+          "article": "l'",
+          "plural": "entrevistes",
+          "ipa": "əntɾəˈβistə",
+          "alt": [
+            "entrevista de feina"
+          ]
+        },
+        "it": {
+          "lemma": "colloquio",
+          "gender": "m",
+          "article": "il",
+          "plural": "colloqui",
+          "ipa": "kolˈlɔkwjo",
+          "alt": [
+            "colloquio di lavoro"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'entrevista' and Italian 'colloquio' are different words for the same thing. Don't translate 'intervista' into a job context."},
-        {"a": "it", "b": "en", "type": "false_friend", "note": "'Colloquio' looks like English 'colloquy' or 'colloquium', but it means a job interview (or a meeting with a teacher)."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "fr 'entretien' is the job interview, but it also means maintenance or upkeep in other contexts. Spanish 'entrevista' is a different word for the same meeting."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'entrevista' and Italian 'colloquio' are different words for the same thing. Don't translate 'intervista' into a job context."
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "false_friend",
+          "note": "'Colloquio' looks like English 'colloquy' or 'colloquium', but it means a job interview (or a meeting with a teacher)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "fr 'entretien' is the job interview, but it also means maintenance or upkeep in other contexts. Spanish 'entrevista' is a different word for the same meeting."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I have a job interview on Thursday at ten.",
-          "fr": "J'ai un entretien d'embauche jeudi à dix heures.",
-          "ar": "عندي مقابلة عمل يوم الخميس الساعة العاشرة.",
-          "es": "Tengo una [entrevista] de trabajo el jueves a las diez.",
-          "ca": "Tinc una [entrevista] de feina el dijous a les deu.",
-          "it": "Ho un [colloquio] di lavoro giovedì alle dieci."}},
-        {"register": "informal", "text": {
-          "en": "Wish me luck, the interview is tomorrow!",
-          "fr": "Souhaite-moi bonne chance, demain j'ai l'entretien !",
-          "ar": "ادعُ لي بالتوفيق، غدًا عندي المقابلة!",
-          "es": "¡Deséame suerte, mañana tengo la [entrevista]!",
-          "ca": "Desitja'm sort, demà tinc la [entrevista]!",
-          "it": "Fammi in bocca al lupo, domani ho il [colloquio]!"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have a job interview on Thursday at ten.",
+            "fr": "J'ai un entretien d'embauche jeudi à dix heures.",
+            "ar": "عندي مقابلة عمل يوم الخميس الساعة العاشرة.",
+            "es": "Tengo una [entrevista] de trabajo el jueves a las diez.",
+            "ca": "Tinc una [entrevista] de feina el dijous a les deu.",
+            "it": "Ho un [colloquio] di lavoro giovedì alle dieci."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Wish me luck, the interview is tomorrow!",
+            "fr": "Souhaite-moi bonne chance, demain j'ai l'entretien !",
+            "ar": "ادعُ لي بالتوفيق، غدًا عندي المقابلة!",
+            "es": "¡Deséame suerte, mañana tengo la [entrevista]!",
+            "ca": "Desitja'm sort, demà tinc la [entrevista]!",
+            "it": "Fammi in bocca al lupo, domani ho il [colloquio]!"
+          }
+        }
       ]
     },
     {
@@ -51,32 +117,93 @@
       "gloss_en": "candidate (applicant)",
       "note": "In Spain and Catalonia the word agrees with gender: candidato/candidata, candidat/candidata. Note the Catalan feminine is 'candidata'.",
       "forms": {
-        "en": {"lemma": "candidate", "alt": ["applicant"]},
-        "fr": {"lemma": "candidat", "gender": "m", "article": "le", "alt": ["candidate"]},
-        "ar": {"lemma": "مرشّح", "vocalized": "مُرَشَّح", "gender": "m"},
-        "es": {"lemma": "candidato", "gender": "m", "article": "el", "plural": "candidatos", "ipa": "kandiˈðato", "alt": ["candidata"]},
-        "ca": {"lemma": "candidat", "gender": "m", "article": "el", "plural": "candidats", "ipa": "kəndiˈdat", "alt": ["candidata"]},
-        "it": {"lemma": "candidato", "gender": "m", "article": "il", "plural": "candidati", "ipa": "kandiˈdato", "alt": ["candidata"]}
+        "en": {
+          "lemma": "candidate",
+          "alt": [
+            "applicant"
+          ]
+        },
+        "fr": {
+          "lemma": "candidat",
+          "gender": "m",
+          "article": "le",
+          "alt": [
+            "candidate"
+          ]
+        },
+        "ar": {
+          "lemma": "مرشّح",
+          "vocalized": "مُرَشَّح",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "candidato",
+          "gender": "m",
+          "article": "el",
+          "plural": "candidatos",
+          "ipa": "kandiˈðato",
+          "alt": [
+            "candidata"
+          ]
+        },
+        "ca": {
+          "lemma": "candidat",
+          "gender": "m",
+          "article": "el",
+          "plural": "candidats",
+          "ipa": "kəndiˈdat",
+          "alt": [
+            "candidata"
+          ]
+        },
+        "it": {
+          "lemma": "candidato",
+          "gender": "m",
+          "article": "il",
+          "plural": "candidati",
+          "ipa": "kandiˈdato",
+          "alt": [
+            "candidata"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "en", "type": "cognate", "note": "candidato ~ candidate: same Latin root and meaning."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "candidato ~ candidat: same word."}
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate",
+          "note": "candidato ~ candidate: same Latin root and meaning."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "candidato ~ candidat: same word."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "There were twelve candidates for the post.",
-          "fr": "Il y avait douze candidats pour le poste.",
-          "ar": "كان هناك اثنا عشر مرشحًا للوظيفة.",
-          "es": "Había doce [candidatos] para el puesto.",
-          "ca": "Hi havia dotze [candidats] per la plaça.",
-          "it": "C'erano dodici [candidati] per il posto."}},
-        {"register": "informal", "text": {
-          "en": "I think I'm a good candidate.",
-          "fr": "Je pense être un bon candidat.",
-          "ar": "أعتقد أنني مرشّح جيد.",
-          "es": "Creo que soy un buen [candidato].",
-          "ca": "Crec que sóc un bon [candidat].",
-          "it": "Credo di essere un buon [candidato]."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There were twelve candidates for the post.",
+            "fr": "Il y avait douze candidats pour le poste.",
+            "ar": "كان هناك اثنا عشر مرشحًا للوظيفة.",
+            "es": "Había doce [candidatos] para el puesto.",
+            "ca": "Hi havia dotze [candidats] per la plaça.",
+            "it": "C'erano dodici [candidati] per il posto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I think I'm a good candidate.",
+            "fr": "Je pense être un bon candidat.",
+            "ar": "أعتقد أنني مرشّح جيد.",
+            "es": "Creo que soy un buen [candidato].",
+            "ca": "Crec que sóc un bon [candidat].",
+            "it": "Credo di essere un buon [candidato]."
+          }
+        }
       ]
     },
     {
@@ -89,32 +216,72 @@
       "gloss_en": "When could you start?",
       "note": "The usual interview question after a yes. The formal form is used with interviewers; answer with a concrete date or 'a partir de...' (from ...). Catalan 'a partir de' works the same way.",
       "forms": {
-        "en": {"lemma": "When could you start?", "alt": ["When can you start?"]},
-        "fr": {"lemma": "Quand pourriez-vous commencer ?"},
-        "ar": {"lemma": "متى يمكنك أن تبدأ؟", "vocalized": "مَتَى يُمْكِنُكَ أَنْ تَبْدَأَ؟"},
-        "es": {"lemma": "¿Cuándo podría empezar?", "ipa": "ˈkwando poˈðɾia empeˈθaɾ", "alt": ["¿Cuándo puede empezar?"]},
-        "ca": {"lemma": "Quan podria començar?", "ipa": "ˈkwan puˈðiə kumənˈsa"},
-        "it": {"lemma": "Quando potrebbe iniziare?", "ipa": "ˈkwando potrebˈbe iniˈtsjare"}
+        "en": {
+          "lemma": "When could you start?",
+          "alt": [
+            "When can you start?"
+          ]
+        },
+        "fr": {
+          "lemma": "Quand pourriez-vous commencer ?"
+        },
+        "ar": {
+          "lemma": "متى يمكنك أن تبدأ؟",
+          "vocalized": "مَتَى يُمْكِنُكَ أَنْ تَبْدَأَ؟"
+        },
+        "es": {
+          "lemma": "¿Cuándo podría empezar?",
+          "ipa": "ˈkwando poˈðɾia empeˈθaɾ",
+          "alt": [
+            "¿Cuándo puede empezar?"
+          ]
+        },
+        "ca": {
+          "lemma": "Quan podria començar?",
+          "ipa": "ˈkwan puˈðiə kumənˈsa"
+        },
+        "it": {
+          "lemma": "Quando potrebbe iniziare?",
+          "ipa": "ˈkwando potrebˈbe iniˈtsjare"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "cuándo ~ quando: both from Latin quando."},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "cuándo ~ quand: same Latin root, different shape."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cuándo ~ quando: both from Latin quando."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "cuándo ~ quand: same Latin root, different shape."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Perfect. When could you start?",
-          "fr": "Parfait. Quand pourriez-vous commencer ?",
-          "ar": "ممتاز. متى يمكنك أن تبدأ؟",
-          "es": "Perfecto. [¿Cuándo podría empezar?]",
-          "ca": "Perfecte. [Quan podria començar?]",
-          "it": "Perfetto. [Quando potrebbe iniziare?]"}},
-        {"register": "formal", "text": {
-          "en": "Can you tell me when you could start?",
-          "fr": "Pouvez-vous me dire quand vous pourriez commencer ?",
-          "ar": "هل يمكنك أن تخبرني متى يمكنك أن تبدأ؟",
-          "es": "¿Me puede decir [cuándo podría empezar]?",
-          "ca": "Em pot dir [quan podria començar]?",
-          "it": "Mi può dire [quando potrebbe iniziare]?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Perfect. When could you start?",
+            "fr": "Parfait. Quand pourriez-vous commencer ?",
+            "ar": "ممتاز. متى يمكنك أن تبدأ؟",
+            "es": "Perfecto. [¿Cuándo podría empezar?]",
+            "ca": "Perfecte. [Quan podria començar?]",
+            "it": "Perfetto. [Quando potrebbe iniziare?]"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can you tell me when you could start?",
+            "fr": "Pouvez-vous me dire quand vous pourriez commencer ?",
+            "ar": "هل يمكنك أن تخبرني متى يمكنك أن تبدأ؟",
+            "es": "¿Me puede decir [cuándo podría empezar]?",
+            "ca": "Em pot dir [quan podria començar]?",
+            "it": "Mi può dire [quando potrebbe iniziare]?"
+          }
+        }
       ]
     },
     {
@@ -127,32 +294,69 @@
       "gloss_en": "strengths",
       "note": "Expect this question in almost every interview. Prepare two honest examples. In Catalan use 'punts forts', not a translation of the Spanish 'fuertes'.",
       "forms": {
-        "en": {"lemma": "strengths", "alt": ["strong points"]},
-        "fr": {"lemma": "points forts"},
-        "ar": {"lemma": "نقاط القوة", "vocalized": "نِقَاط القُوَّة"},
-        "es": {"lemma": "puntos fuertes", "ipa": "ˈpuntos ˈfwɛɾtes"},
-        "ca": {"lemma": "punts forts", "ipa": "ˈpunts ˈfɔɾts"},
-        "it": {"lemma": "punti di forza", "ipa": "ˈpunti di ˈfortsa"}
+        "en": {
+          "lemma": "strengths",
+          "alt": [
+            "strong points"
+          ]
+        },
+        "fr": {
+          "lemma": "points forts"
+        },
+        "ar": {
+          "lemma": "نقاط القوة",
+          "vocalized": "نِقَاط القُوَّة"
+        },
+        "es": {
+          "lemma": "puntos fuertes",
+          "ipa": "ˈpuntos ˈfwɛɾtes"
+        },
+        "ca": {
+          "lemma": "punts forts",
+          "ipa": "ˈpunts ˈfɔɾts"
+        },
+        "it": {
+          "lemma": "punti di forza",
+          "ipa": "ˈpunti di ˈfortsa"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "fuertes ~ forts: both from Latin fortis."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses 'forza' (strength, force) where Spanish uses 'fuerte'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "fuertes ~ forts: both from Latin fortis."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'forza' (strength, force) where Spanish uses 'fuerte'."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "What would you say are your main strengths?",
-          "fr": "Quels sont, selon vous, vos points forts ?",
-          "ar": "ما هي نقاط قوتك برأيك؟",
-          "es": "¿Cuáles diría que son sus [puntos fuertes]?",
-          "ca": "Quins diria que són els seus [punts forts]?",
-          "it": "Quali direbbe che sono i Suoi [punti di forza]?"}},
-        {"register": "informal", "text": {
-          "en": "I'm very organised, that's one of my strengths.",
-          "fr": "Je suis très organisé, c'est un de mes points forts.",
-          "ar": "أنا منظم جدًا، وهذه إحدى نقاط قوتي.",
-          "es": "Soy muy organizado, es uno de mis [puntos fuertes].",
-          "ca": "Sóc molt organitzat, és un dels meus [punts forts].",
-          "it": "Sono molto organizzato, è uno dei miei [punti di forza]."}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "What would you say are your main strengths?",
+            "fr": "Quels sont, selon vous, vos points forts ?",
+            "ar": "ما هي نقاط قوتك برأيك؟",
+            "es": "¿Cuáles diría que son sus [puntos fuertes]?",
+            "ca": "Quins diria que són els seus [punts forts]?",
+            "it": "Quali direbbe che sono i Suoi [punti di forza]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm very organised, that's one of my strengths.",
+            "fr": "Je suis très organisé, c'est un de mes points forts.",
+            "ar": "أنا منظم جدًا، وهذه إحدى نقاط قوتي.",
+            "es": "Soy muy organizado, es uno de mis [puntos fuertes].",
+            "ca": "Sóc molt organitzat, és un dels meus [punts forts].",
+            "it": "Sono molto organizzato, è uno dei miei [punti di forza]."
+          }
+        }
       ]
     },
     {
@@ -165,31 +369,63 @@
       "gloss_en": "weaknesses / areas to improve",
       "note": "Interviewers ask this to see self-awareness. Give a real, small weakness and what you do about it. Don't say 'I have no weaknesses'.",
       "forms": {
-        "en": {"lemma": "weaknesses", "alt": ["areas for improvement"]},
-        "fr": {"lemma": "points faibles"},
-        "ar": {"lemma": "نقاط الضعف", "vocalized": "نِقَاط الضَّعْف"},
-        "es": {"lemma": "puntos débiles", "ipa": "ˈpuntos ˈdeβiles"},
-        "ca": {"lemma": "punts febles", "ipa": "ˈpunts ˈfɛβləs"},
-        "it": {"lemma": "punti deboli", "ipa": "ˈpunti ˈdɛboli"}
+        "en": {
+          "lemma": "weaknesses",
+          "alt": [
+            "areas for improvement"
+          ]
+        },
+        "fr": {
+          "lemma": "points faibles"
+        },
+        "ar": {
+          "lemma": "نقاط الضعف",
+          "vocalized": "نِقَاط الضَّعْف"
+        },
+        "es": {
+          "lemma": "puntos débiles",
+          "ipa": "ˈpuntos ˈdeβiles"
+        },
+        "ca": {
+          "lemma": "punts febles",
+          "ipa": "ˈpunts ˈfɛβləs"
+        },
+        "it": {
+          "lemma": "punti deboli",
+          "ipa": "ˈpunti ˈdɛboli"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "débiles ~ deboli: same Latin root debilis."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "débiles ~ deboli: same Latin root debilis."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "What is your biggest weakness?",
-          "fr": "Quel est votre principal point faible ?",
-          "ar": "ما هي أكبر نقاط ضعفك؟",
-          "es": "¿Cuál es tu mayor [punto débil]?",
-          "ca": "Quin és el teu major [punt feble]?",
-          "it": "Qual è il tuo più grande [punto debole]?"}},
-        {"register": "neutral", "text": {
-          "en": "My weakness is that I'm too much of a perfectionist.",
-          "fr": "Mon point faible, c'est que je suis trop perfectionniste.",
-          "ar": "نقطة ضعفي أنني أهتم بالتفاصيل كثيرًا.",
-          "es": "Mi [punto débil] es que soy demasiado perfeccionista.",
-          "ca": "El meu [punt feble] és que sóc massa perfeccionista.",
-          "it": "Il mio [punto debole] è che sono troppo perfezionista."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "What is your biggest weakness?",
+            "fr": "Quel est votre principal point faible ?",
+            "ar": "ما هي أكبر نقاط ضعفك؟",
+            "es": "¿Cuál es tu mayor [punto débil]?",
+            "ca": "Quin és el teu major [punt feble]?",
+            "it": "Qual è il tuo più grande [punto debole]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My weakness is that I'm too much of a perfectionist.",
+            "fr": "Mon point faible, c'est que je suis trop perfectionniste.",
+            "ar": "نقطة ضعفي أنني أهتم بالتفاصيل كثيرًا.",
+            "es": "Mi [punto débil] es que soy demasiado perfeccionista.",
+            "ca": "El meu [punt feble] és que sóc massa perfeccionista.",
+            "it": "Il mio [punto debole] è che sono troppo perfezionista."
+          }
+        }
       ]
     },
     {
@@ -202,32 +438,66 @@
       "gloss_en": "thank you for the interview",
       "note": "Write this in a follow-up email the same day or the next morning. Keep it to two or three lines.",
       "forms": {
-        "en": {"lemma": "thanks for the interview"},
-        "fr": {"lemma": "merci pour l'entretien"},
-        "ar": {"lemma": "شكرًا على المقابلة", "vocalized": "شُكْرًا عَلَى الْمُقَابَلَة"},
-        "es": {"lemma": "gracias por la entrevista", "ipa": "ˈɣɾaθjas poɾ la entɾeˈβista"},
-        "ca": {"lemma": "gràcies per l'entrevista", "ipa": "ˈɣɾasiəs pərləntɾəˈβistə"},
-        "it": {"lemma": "grazie per il colloquio", "ipa": "ˈɡrattsje per il kolˈlɔkwjo"}
+        "en": {
+          "lemma": "thanks for the interview"
+        },
+        "fr": {
+          "lemma": "merci pour l'entretien"
+        },
+        "ar": {
+          "lemma": "شكرًا على المقابلة",
+          "vocalized": "شُكْرًا عَلَى الْمُقَابَلَة"
+        },
+        "es": {
+          "lemma": "gracias por la entrevista",
+          "ipa": "ˈɣɾaθjas poɾ la entɾeˈβista"
+        },
+        "ca": {
+          "lemma": "gràcies per l'entrevista",
+          "ipa": "ˈɣɾasiəs pərləntɾəˈβistə"
+        },
+        "it": {
+          "lemma": "grazie per il colloquio",
+          "ipa": "ˈɡrattsje per il kolˈlɔkwjo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "gracias ~ gràcies: same word, Catalan accent."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "gracias ~ grazie: both from Latin gratias."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "gracias ~ gràcies: same word, Catalan accent."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "gracias ~ grazie: both from Latin gratias."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Thanks for the interview, I really enjoyed meeting the team.",
-          "fr": "Merci pour l'entretien, j'ai beaucoup aimé rencontrer l'équipe.",
-          "ar": "شكرًا على المقابلة، لقد سعدت كثيرًا بلقاء الفريق.",
-          "es": "[Gracias por la entrevista], me encantó conocer al equipo.",
-          "ca": "[Gràcies per l'entrevista], m'ha agradat molt conèixer l'equip.",
-          "it": "[Grazie per il colloquio], è stato un piacere conoscere il team."}},
-        {"register": "neutral", "text": {
-          "en": "I sent a short email the next morning.",
-          "fr": "Le lendemain, j'ai envoyé un mail : merci pour l'entretien.",
-          "ar": "في اليوم التالي أرسلت بريدًا: شكرًا على المقابلة.",
-          "es": "Al día siguiente envié un correo: [gracias por la entrevista].",
-          "ca": "L'endemà vaig enviar un correu: [gràcies per l'entrevista].",
-          "it": "Il giorno dopo ho mandato una mail: [grazie per il colloquio]."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Thanks for the interview, I really enjoyed meeting the team.",
+            "fr": "Merci pour l'entretien, j'ai beaucoup aimé rencontrer l'équipe.",
+            "ar": "شكرًا على المقابلة، لقد سعدت كثيرًا بلقاء الفريق.",
+            "es": "[Gracias por la entrevista], me encantó conocer al equipo.",
+            "ca": "[Gràcies per l'entrevista], m'ha agradat molt conèixer l'equip.",
+            "it": "[Grazie per il colloquio], è stato un piacere conoscere il team."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I sent a short email the next morning.",
+            "fr": "Le lendemain, j'ai envoyé un mail : merci pour l'entretien.",
+            "ar": "في اليوم التالي أرسلت بريدًا: شكرًا على المقابلة.",
+            "es": "Al día siguiente envié un correo: [gracias por la entrevista].",
+            "ca": "L'endemà vaig enviar un correu: [gràcies per l'entrevista].",
+            "it": "Il giorno dopo ho mandato una mail: [grazie per il colloquio]."
+          }
+        }
       ]
     },
     {
@@ -240,32 +510,66 @@
       "gloss_en": "Do you have any questions?",
       "note": "The classic last question of an interview. Ask a real one: about the team, the schedule, or what the first month looks like. Asking shows interest.",
       "forms": {
-        "en": {"lemma": "Do you have any questions?"},
-        "fr": {"lemma": "Vous avez des questions ?"},
-        "ar": {"lemma": "هل لديك أي أسئلة؟", "vocalized": "هَلْ لَدَيْكَ أَيُّ أَسْئِلَة؟"},
-        "es": {"lemma": "¿Tiene alguna pregunta?", "ipa": "ˈtjene alˈɣuna pɾeˈɣunta"},
-        "ca": {"lemma": "Té alguna pregunta?", "ipa": "ˈte alˈɣunə pɾəˈɣuntə"},
-        "it": {"lemma": "Ha delle domande?", "ipa": "a ˈdɛlle doˈmande"}
+        "en": {
+          "lemma": "Do you have any questions?"
+        },
+        "fr": {
+          "lemma": "Vous avez des questions ?"
+        },
+        "ar": {
+          "lemma": "هل لديك أي أسئلة؟",
+          "vocalized": "هَلْ لَدَيْكَ أَيُّ أَسْئِلَة؟"
+        },
+        "es": {
+          "lemma": "¿Tiene alguna pregunta?",
+          "ipa": "ˈtjene alˈɣuna pɾeˈɣunta"
+        },
+        "ca": {
+          "lemma": "Té alguna pregunta?",
+          "ipa": "ˈte alˈɣunə pɾəˈɣuntə"
+        },
+        "it": {
+          "lemma": "Ha delle domande?",
+          "ipa": "a ˈdɛlle doˈmande"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "pregunta: the same word in Spanish and Catalan."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'pregunta' (question) vs French 'question'. Spanish 'cuestión' means an issue or matter, not a question."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "pregunta: the same word in Spanish and Catalan."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'pregunta' (question) vs French 'question'. Spanish 'cuestión' means an issue or matter, not a question."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Thank you for coming. Do you have any questions?",
-          "fr": "Merci d'être venu. Vous avez des questions ?",
-          "ar": "شكرًا لحضورك. هل لديك أي أسئلة؟",
-          "es": "Gracias por venir. ¿[Tiene alguna pregunta]?",
-          "ca": "Gràcies per venir. [Té alguna pregunta]?",
-          "it": "Grazie di essere qui. [Ha delle domande]?"}},
-        {"register": "informal", "text": {
-          "en": "Yes, I have one: is the job remote?",
-          "fr": "Oui, j'ai une question : le poste est en télétravail ?",
-          "ar": "نعم، لدي سؤال: هل الوظيفة عن بُعد؟",
-          "es": "Sí, [tengo una pregunta]: ¿el puesto es remoto?",
-          "ca": "Sí, [tinc una pregunta]: la feina és a distància?",
-          "it": "Sì, [ho una domanda]: il posto è da remoto?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Thank you for coming. Do you have any questions?",
+            "fr": "Merci d'être venu. Vous avez des questions ?",
+            "ar": "شكرًا لحضورك. هل لديك أي أسئلة؟",
+            "es": "Gracias por venir. ¿[Tiene alguna pregunta]?",
+            "ca": "Gràcies per venir. [Té alguna pregunta]?",
+            "it": "Grazie di essere qui. [Ha delle domande]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Yes, I have one: is the job remote?",
+            "fr": "Oui, j'ai une question : le poste est en télétravail ?",
+            "ar": "نعم، لدي سؤال: هل الوظيفة عن بُعد؟",
+            "es": "Sí, [tengo una pregunta]: ¿el puesto es remoto?",
+            "ca": "Sí, [tinc una pregunta]: la feina és a distància?",
+            "it": "Sì, [ho una domanda]: il posto è da remoto?"
+          }
+        }
       ]
     }
   ]

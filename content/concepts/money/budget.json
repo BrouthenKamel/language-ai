@@ -1,0 +1,841 @@
+{
+  "schema_version": 1,
+  "theme": "money",
+  "concepts": [
+    {
+      "id": "money.budget",
+      "subtheme": "budget",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "📊",
+      "gloss_en": "budget",
+      "note": "Watch out: Spanish 'presupuesto' is a budget AND a quote. A plumber's 'presupuesto' is an estimate of what the job will cost.",
+      "forms": {
+        "en": {
+          "lemma": "budget"
+        },
+        "fr": {
+          "lemma": "budget",
+          "gender": "m",
+          "article": "le",
+          "plural": "budgets"
+        },
+        "ar": {
+          "lemma": "ميزانية",
+          "vocalized": "مِيزَانِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "presupuesto",
+          "gender": "m",
+          "article": "el",
+          "plural": "presupuestos",
+          "ipa": "pɾesuˈpwesto"
+        },
+        "ca": {
+          "lemma": "pressupost",
+          "gender": "m",
+          "article": "el",
+          "plural": "pressupostos",
+          "ipa": "pɾəsuˈpɔstu"
+        },
+        "it": {
+          "lemma": "budget",
+          "gender": "m",
+          "article": "il",
+          "plural": "budget",
+          "ipa": "ˈbadʒet"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "presupuesto / pressupost: the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French and Italian use the English-looking 'budget'. Spanish uses 'presupuesto', which is also the quote for a job."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italians say 'budget' for their money plan, but a quote for work is 'preventivo'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to set a budget for my first month here.",
+            "fr": "Je dois fixer un budget pour mon premier mois ici.",
+            "ar": "أحتاج إلى وضع ميزانية لشهري الأول هنا.",
+            "es": "Tengo que hacer un [presupuesto] para mi primer mes aquí.",
+            "ca": "He de fer un [pressupost] per al meu primer mes aquí.",
+            "it": "Devo fare un [budget] per il mio primo mese qui."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "This month my budget doesn't add up, I spend too much.",
+            "fr": "Ce mois-ci mon budget ne tient pas, je dépense trop.",
+            "ar": "هذا الشهر ميزانيتي لا تكفي، أنفق كثيرًا.",
+            "es": "Este mes no me cuadra el [presupuesto], gasto demasiado.",
+            "ca": "Aquest mes no em quadra el [pressupost], gasto massa.",
+            "it": "Questo mese non rispetto il [budget], spendo troppo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.save",
+      "subtheme": "budget",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🐷",
+      "gloss_en": "to save (money)",
+      "note": "The three verbs do not share a root. Italian 'risparmiare' also means 'to spare someone': 'risparmiami i dettagli' = spare me the details.",
+      "forms": {
+        "en": {
+          "lemma": "save",
+          "alt": [
+            "save money"
+          ]
+        },
+        "fr": {
+          "lemma": "économiser",
+          "alt": [
+            "faire des économies"
+          ]
+        },
+        "ar": {
+          "lemma": "ادّخر",
+          "vocalized": "اِدَّخَرَ"
+        },
+        "es": {
+          "lemma": "ahorrar",
+          "ipa": "aoˈɾaɾ"
+        },
+        "ca": {
+          "lemma": "estalviar",
+          "ipa": "əstəlˈβiaɾ"
+        },
+        "it": {
+          "lemma": "risparmiare",
+          "ipa": "risparˈmjaːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "ahorrar and estalviar: different verbs, no shared root you can see. Learn each one."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "ahorrar and risparmiare: different roots. Italians also use the same verb for 'to spare'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want to save for a trip to Rome.",
+            "fr": "Je veux économiser pour un voyage à Rome.",
+            "ar": "أريد أن أدّخر للسفر إلى روما.",
+            "es": "Quiero [ahorrar] para un viaje a Roma.",
+            "ca": "Vull [estalviar] per a un viatge a Roma.",
+            "it": "Voglio [risparmiare] per un viaggio a Roma."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm trying to save money, so I cook at home.",
+            "fr": "J'essaie d'économiser, alors je cuisine à la maison.",
+            "ar": "أحاول أن أدّخر المال، لذلك أطبخ في البيت.",
+            "es": "Intento [ahorrar], así que cocino en casa.",
+            "ca": "Intento [estalviar], així que cuino a casa.",
+            "it": "Cerco di [risparmiare], quindi cucino a casa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.spend",
+      "subtheme": "budget",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛒",
+      "gloss_en": "to spend (money)",
+      "note": "'Gastar' also means 'to use up' or 'to wear out' (gastar la batería). Italian 'spendere' is also 'to spend' for money or time.",
+      "forms": {
+        "en": {
+          "lemma": "spend"
+        },
+        "fr": {
+          "lemma": "dépenser"
+        },
+        "ar": {
+          "lemma": "أنفق",
+          "vocalized": "أَنْفَقَ"
+        },
+        "es": {
+          "lemma": "gastar",
+          "ipa": "ɣasˈtaɾ"
+        },
+        "ca": {
+          "lemma": "gastar",
+          "ipa": "ɣəsˈtaɾ"
+        },
+        "it": {
+          "lemma": "spendere",
+          "ipa": "ˈspɛndere"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "vastare",
+          "gloss": "to devastate, lay waste",
+          "note": "gastar comes from Latin vastare: the sense of using up or wasting.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "gastar is the same verb in Spanish and Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "gastar and spendere have different Latin roots. Do not translate gastar as spendere by sound."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "spendere and dépenser both come from Latin pendere, 'to weigh out'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I spent way too much on food this week.",
+            "fr": "J'ai trop dépensé en nourriture cette semaine.",
+            "ar": "أنفقت كثيرًا جدًا على الطعام هذا الأسبوع.",
+            "es": "Este mes he [gastado] demasiado en comida.",
+            "ca": "Aquest mes he [gastat] massa en menjar.",
+            "it": "Questo mese ho [speso] troppo in cibo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't spend it all in the same shop.",
+            "fr": "Ne dépense pas tout dans le même magasin.",
+            "ar": "لا تنفق كل شيء في متجر واحد.",
+            "es": "No [gastes] todo en la misma tienda.",
+            "ca": "No [gastis] tot a la mateixa botiga.",
+            "it": "Non [spendere] tutto nello stesso negozio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.savings",
+      "subtheme": "budget",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🏦",
+      "gloss_en": "savings",
+      "note": "'Ahorros' is almost always plural in Spain. Italian 'risparmi' too. A savings account is 'cuenta de ahorro' or 'conto di risparmio'.",
+      "forms": {
+        "en": {
+          "lemma": "savings"
+        },
+        "fr": {
+          "lemma": "économies",
+          "gender": "f",
+          "article": "les",
+          "plural": "économies"
+        },
+        "ar": {
+          "lemma": "مدخرات",
+          "vocalized": "مُدَّخَرَات",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "ahorros",
+          "gender": "m",
+          "article": "los",
+          "plural": "ahorros",
+          "ipa": "aoˈɾos"
+        },
+        "ca": {
+          "lemma": "estalvis",
+          "gender": "m",
+          "article": "els",
+          "plural": "estalvis",
+          "ipa": "əstəlˈβis"
+        },
+        "it": {
+          "lemma": "risparmi",
+          "gender": "m",
+          "article": "i",
+          "plural": "risparmi",
+          "ipa": "risˈparmi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "ahorros and risparmi: different words for savings."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'économies' is the everyday word. Spanish 'ahorros' is not the same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've got some savings for emergencies.",
+            "fr": "J'ai quelques économies pour les urgences.",
+            "ar": "عندي بعض المدخرات للطوارئ.",
+            "es": "Tengo unos [ahorros] para emergencias.",
+            "ca": "Tinc uns [estalvis] per a emergències.",
+            "it": "Ho dei [risparmi] per le emergenze."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She is using her savings to pay for the course.",
+            "fr": "Elle utilise ses économies pour payer le cours.",
+            "ar": "تستخدم مدخراتها لدفع تكاليف الدورة.",
+            "es": "Usa sus [ahorros] para pagar el curso.",
+            "ca": "Fa servir els seus [estalvis] per pagar el curs.",
+            "it": "Usa i suoi [risparmi] per pagare il corso."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.debt",
+      "subtheme": "budget",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📉",
+      "gloss_en": "debt",
+      "note": "Italian 'debito' is debt, but it also appears as the bank debit ('addebito' is a charge). Spanish 'débito' means debit, as in 'tarjeta de débito'. Use 'deuda' for debt in Spain.",
+      "forms": {
+        "en": {
+          "lemma": "debt"
+        },
+        "fr": {
+          "lemma": "dette",
+          "gender": "f",
+          "article": "la",
+          "plural": "dettes"
+        },
+        "ar": {
+          "lemma": "دَيْن",
+          "vocalized": "دَيْن",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "deuda",
+          "gender": "f",
+          "article": "la",
+          "plural": "deudas",
+          "ipa": "ˈdeuða"
+        },
+        "ca": {
+          "lemma": "deute",
+          "gender": "m",
+          "article": "el",
+          "plural": "deutes",
+          "ipa": "dəˈutə"
+        },
+        "it": {
+          "lemma": "debito",
+          "gender": "m",
+          "article": "il",
+          "plural": "debiti",
+          "ipa": "ˈdɛbito"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "deuda and dette both come from Latin debita, 'what is owed'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'deuda' vs Italian 'debito'. The Italian word is also the bank debit, which Spanish calls 'débito'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I still have a small debt to my friend.",
+            "fr": "J'ai encore une petite dette envers mon ami.",
+            "ar": "ما زال عليّ دين صغير لصديقي.",
+            "es": "Todavía tengo una pequeña [deuda] con mi amigo.",
+            "ca": "Encara tinc un petit [deute] amb el meu amic.",
+            "it": "Ho ancora un piccolo [debito] con il mio amico."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't worry about the debt, we'll sort it out later.",
+            "fr": "Ne t'inquiète pas pour la dette, on verra plus tard.",
+            "ar": "لا تقلق بشأن الدين، سنحلّه لاحقًا.",
+            "es": "No te preocupes por la [deuda], ya lo arreglamos.",
+            "ca": "No et preocupis pel [deute], ja ho arreglarem.",
+            "it": "Non preoccuparti del [debito], lo sistemiamo dopo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.loan",
+      "subtheme": "budget",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🤝",
+      "gloss_en": "loan",
+      "note": "'Prestar' means to lend, not to borrow. To borrow say 'pedir prestado' (es), 'demanar prestat' (ca), 'chiedere in prestito' (it).",
+      "forms": {
+        "en": {
+          "lemma": "loan"
+        },
+        "fr": {
+          "lemma": "prêt",
+          "gender": "m",
+          "article": "le",
+          "plural": "prêts",
+          "alt": [
+            "emprunt"
+          ]
+        },
+        "ar": {
+          "lemma": "قرض",
+          "vocalized": "قَرْض",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "préstamo",
+          "gender": "m",
+          "article": "el",
+          "plural": "préstamos",
+          "ipa": "pɾesˈtamo"
+        },
+        "ca": {
+          "lemma": "préstec",
+          "gender": "m",
+          "article": "el",
+          "plural": "préstecs",
+          "ipa": "ˈpɾɛstək"
+        },
+        "it": {
+          "lemma": "prestito",
+          "gender": "m",
+          "article": "il",
+          "plural": "prestiti",
+          "ipa": "preˈstito"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "préstamo / prestito: same root, prestare."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French 'prêt' comes from the same root, but 'prêt' is also the verb 'to lend'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you know if the bank gives student loans?",
+            "fr": "Vous savez si la banque accorde des prêts étudiants ?",
+            "ar": "هل تعرف إن كان البنك يمنح قروضًا للطلاب؟",
+            "es": "¿Sabes si el banco da [préstamos] a estudiantes?",
+            "ca": "Saps si el banc dona [préstecs] a estudiants?",
+            "it": "Sai se la banca dà [prestiti] agli studenti?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I had to take a loan to pay for the course.",
+            "fr": "J'ai dû prendre un prêt pour payer le cours.",
+            "ar": "اضطررت إلى أخذ قرض لدفع ثمن الدورة.",
+            "es": "Tuve que pedir un [préstamo] para pagar el curso.",
+            "ca": "Vaig haver de demanar un [préstec] per pagar el curs.",
+            "it": "Ho dovuto chiedere un [prestito] per pagare il corso."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.interest",
+      "subtheme": "budget",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📈",
+      "gloss_en": "interest (on money)",
+      "note": "In Spanish 'interés' also means curiosity. For bank interest say 'intereses' (plural). Italians say 'interessi'; Catalans 'interessos'.",
+      "forms": {
+        "en": {
+          "lemma": "interest",
+          "alt": [
+            "interest rate"
+          ]
+        },
+        "fr": {
+          "lemma": "intérêt",
+          "gender": "m",
+          "article": "l'",
+          "plural": "intérêts"
+        },
+        "ar": {
+          "lemma": "فائدة",
+          "vocalized": "فَائِدَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "interés",
+          "gender": "m",
+          "article": "el",
+          "plural": "intereses",
+          "ipa": "inteˈɾes"
+        },
+        "ca": {
+          "lemma": "interès",
+          "gender": "m",
+          "article": "l'",
+          "plural": "interessos",
+          "ipa": "inteˈɾɛs"
+        },
+        "it": {
+          "lemma": "interesse",
+          "gender": "m",
+          "article": "l'",
+          "plural": "interessi",
+          "ipa": "interˈesse"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "interés and intérêt: same word. Money-interest is the sense in French too."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "interés and interesse: same word, same double meaning (curiosity and money)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Does the savings account pay interest?",
+            "fr": "Est-ce que le compte d'épargne rapporte des intérêts ?",
+            "ar": "هل يدفع حساب التوفير فائدة؟",
+            "es": "¿La cuenta de ahorro da [intereses]?",
+            "ca": "El compte d'estalvi dona [interessos]?",
+            "it": "Il conto di risparmio dà [interessi]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bank's interest rates are very low this year.",
+            "fr": "Les taux d'intérêt de la banque sont très bas cette année.",
+            "ar": "نسب الفائدة لدى البنك منخفضة جدًا هذا العام.",
+            "es": "Los [intereses] del banco son muy bajos este año.",
+            "ca": "Els [interessos] del banc són molt baixos aquest any.",
+            "it": "Gli [interessi] della banca sono molto bassi quest'anno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.expenses",
+      "subtheme": "budget",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🧾",
+      "gloss_en": "expenses, outgoings",
+      "note": "'Gastos' is the Spanish word for expenses. In flats, 'gastos de comunidad' are building fees. Italians say 'spese'.",
+      "forms": {
+        "en": {
+          "lemma": "expenses"
+        },
+        "fr": {
+          "lemma": "dépenses",
+          "gender": "f",
+          "article": "les",
+          "plural": "dépenses"
+        },
+        "ar": {
+          "lemma": "نفقات",
+          "vocalized": "نَفَقَات",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "gastos",
+          "gender": "m",
+          "article": "los",
+          "plural": "gastos",
+          "ipa": "ˈɣastos"
+        },
+        "ca": {
+          "lemma": "despeses",
+          "gender": "f",
+          "article": "les",
+          "plural": "despeses",
+          "ipa": "dəsˈpɛzəs"
+        },
+        "it": {
+          "lemma": "spese",
+          "gender": "f",
+          "article": "le",
+          "plural": "spese",
+          "ipa": "ˈspeːse"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "gastos vs spese: different words for expenses. Italians also use 'spese' for general costs."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'dépenses' (from Latin dispendere) is a different word from 'gastos'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My monthly expenses are mostly rent and food.",
+            "fr": "Mes dépenses mensuelles sont surtout le loyer et la nourriture.",
+            "ar": "نفقاتي الشهرية هي في الغالب الإيجار والطعام.",
+            "es": "Mis [gastos] mensuales son sobre todo el alquiler y la comida.",
+            "ca": "Les meves [despeses] mensuals són sobretot el lloguer i el menjar.",
+            "it": "Le mie [spese] mensili sono soprattutto l'affitto e il cibo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Keep track of your expenses in the app, it helps a lot.",
+            "fr": "Note tes dépenses sur l'appli, ça aide.",
+            "ar": "سجّل نفقاتك في التطبيق، فهذا يساعد كثيرًا.",
+            "es": "Anota tus [gastos] en la app, te ayuda mucho.",
+            "ca": "Apunta les teves [despeses] a l'app, t'ajuda molt.",
+            "it": "Segna le tue [spese] sull'app, ti aiuta molto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.split_bill",
+      "subtheme": "budget",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "➗",
+      "gloss_en": "to split the bill, to share the cost",
+      "note": "Ask 'Pagamos a medias?' (es), 'Paguem a mitges?' (ca), or 'Dividiamo il conto?' (it). Flatmates often split bills the same way.",
+      "forms": {
+        "en": {
+          "lemma": "split the bill"
+        },
+        "fr": {
+          "lemma": "partager l'addition"
+        },
+        "ar": {
+          "lemma": "نقتسم الحساب",
+          "vocalized": "نَقْتَسِمُ الْحِسَابَ"
+        },
+        "es": {
+          "lemma": "pagar a medias",
+          "ipa": "paˈɣaɾ a ˈmeðjas"
+        },
+        "ca": {
+          "lemma": "pagar a mitges",
+          "ipa": "pəˈɣa ə ˈmidʒəs"
+        },
+        "it": {
+          "lemma": "dividere il conto",
+          "ipa": "diˈviːdere il ˈkonto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'a medias' (half each) vs Italian 'dividere' (to divide). Different wording."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'partager' (share) vs Spanish 'pagar' (pay). Different verbs for the same action."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we split the bill, or does someone want to treat us?",
+            "fr": "On partage l'addition, ou quelqu'un veut payer ?",
+            "ar": "هل نقتسم الحساب، أم يريد أحد أن يدفع؟",
+            "es": "¿[Pagamos a medias] o alguien quiere invitar?",
+            "ca": "[Paguem a mitges] o algú vol convidar?",
+            "it": "[Dividiamo il conto] o qualcuno vuole offrire?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "With our flatmates we always split the bills.",
+            "fr": "Avec nos colocataires, on partage toujours les factures.",
+            "ar": "مع زملاء السكن نقتسم الفواتير دائمًا.",
+            "es": "Con los compañeros de piso siempre [pagamos a medias].",
+            "ca": "Amb els companys de pis sempre [paguem a mitges].",
+            "it": "Con i coinquilini [dividiamo sempre il conto]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.pay_later",
+      "subtheme": "budget",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🗓️",
+      "gloss_en": "to pay in instalments",
+      "note": "Shops and phone companies may offer 'pagar a plazos' or 'pagare a rate'. Read the total cost before you sign, because interest is often hidden.",
+      "forms": {
+        "en": {
+          "lemma": "pay in instalments"
+        },
+        "fr": {
+          "lemma": "payer en plusieurs fois"
+        },
+        "ar": {
+          "lemma": "الدفع بالتقسيط",
+          "vocalized": "اَلدَّفْع بِالتَّقْسِيط"
+        },
+        "es": {
+          "lemma": "pagar a plazos",
+          "ipa": "paˈɣaɾ a ˈplaθos"
+        },
+        "ca": {
+          "lemma": "pagar a terminis",
+          "ipa": "pəˈɣa ə təɾˈminis"
+        },
+        "it": {
+          "lemma": "pagare a rate",
+          "ipa": "paˈɡaːre a ˈrate"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'a plazos' (in time periods) vs Italian 'a rate' (in parts)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'en plusieurs fois' (in several times). Spanish has its own phrase."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I pay for the laptop in instalments?",
+            "fr": "Je peux payer l'ordinateur en plusieurs fois ?",
+            "ar": "هل يمكنني دفع ثمن الحاسوب بالتقسيط؟",
+            "es": "¿Puedo [pagar a plazos] el portátil?",
+            "ca": "Puc [pagar a terminis] el portàtil?",
+            "it": "Posso [pagare a rate] il portatile?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is there interest if I pay in monthly instalments?",
+            "fr": "Y a-t-il des intérêts si je paie en mensualités ?",
+            "ar": "هل تُحتسب فائدة إذا دفعت شهريًا بالتقسيط؟",
+            "es": "¿Hay intereses si [pago a plazos] cada mes?",
+            "ca": "Hi ha interessos si [pago a terminis] cada mes?",
+            "it": "Ci sono interessi se [pago a rate] ogni mese?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,205 +1,1058 @@
-{"schema_version":1,"theme":"people","concepts":[
-{"id":"people.happy","subtheme":"emotions","pos":"adj","cefr":"A1","freq":5,"emoji":"😊","gloss_en":"happy, glad","packs":["first_72h"],
- "note":"'Contento' is the everyday word for happy or glad in Spain. English 'content' means satisfied, which is weaker: 'I'm content with the flat' is fine, but 'I'm content' is not 'I'm happy'.",
- "forms":{"en":{"lemma":"happy"},
-  "fr":{"lemma":"content"},
-  "ar":{"lemma":"سعيد","vocalized":"سَعِيد"},
-  "es":{"lemma":"contento","ipa":"konˈtento","alt":["feliz"]},
-  "ca":{"lemma":"content","ipa":"kənˈtɛn"},
-  "it":{"lemma":"contento","ipa":"konˈtɛnto"}},
- "links":[{"a":"es","b":"fr","type":"cognate","note":"contento ~ content, same Latin root."},{"a":"fr","b":"en","type":"false_friend","note":"French 'content' means happy or glad. English 'content' means satisfied. Don't say 'I'm content' in French to mean 'I'm pleased'."}],
- "examples":[
-  {"register":"neutral","text":{"en":"I'm happy you could come to the party.","fr":"Je suis content que tu sois venu à la fête.","ar":"أنا سعيد أنك أتيت إلى الحفلة.","es":"Estoy muy [contento] de que hayas venido.","ca":"Estic molt [content] que hagis vingut.","it":"Sono molto [contento] che tu sia venuto."}},
-  {"register":"neutral","text":{"en":"We are happy with the flat, we will sign tomorrow.","fr":"Nous sommes contents de l'appartement, on signe demain.","ar":"نحن سعداء بالشقة، سنوقّع غدًا.","es":"Estamos [contentos] con el piso, firmamos mañana.","ca":"Estem [contents] amb el pis, signem demà.","it":"Siamo [contenti] dell'appartamento, firmiamo domani."}}
- ]},
-{"id":"people.sad","subtheme":"emotions","pos":"adj","cefr":"A1","freq":3,"emoji":"😢","gloss_en":"sad","packs":[],
- "note":"Use 'estar triste' for a mood, which is temporary. Italian 'triste' is the same word, and the same rule applies.",
- "forms":{"en":{"lemma":"sad"},
-  "fr":{"lemma":"triste"},
-  "ar":{"lemma":"حزين","vocalized":"حَزِين"},
-  "es":{"lemma":"triste","ipa":"ˈtɾiste"},
-  "ca":{"lemma":"trist","ipa":"tɾist"},
-  "it":{"lemma":"triste","ipa":"ˈtriste"}},
- "links":[{"a":"es","b":"fr","type":"cognate","note":"triste ~ triste, the same word in Spanish and French."}],
- "examples":[
-  {"register":"neutral","text":{"en":"She is sad because her friend moved to Berlin.","fr":"Elle est triste parce que son amie est partie à Berlin.","ar":"هي حزينة لأن صديقتها سافرت إلى برلين.","es":"Está [triste] porque su amiga se ha ido a Berlín.","ca":"Està [trista] perquè la seva amiga s'ha anat a Berlín.","it":"È [triste] perché la sua amica è partita per Berlino."}},
-  {"register":"informal","text":{"en":"Don't be sad, we will see each other soon.","fr":"Ne sois pas triste, on se voit bientôt.","ar":"لا تحزن، سنلتقي قريبًا.","es":"No estés [triste], nos vemos pronto.","ca":"No estiguis [trist], ens veurem aviat.","it":"Non essere [triste], ci vediamo presto."}}
- ]},
-{"id":"people.angry","subtheme":"emotions","pos":"adj","cefr":"A1","freq":3,"emoji":"😠","gloss_en":"angry, annoyed","packs":[],
- "note":"'Enfadado' is the everyday Spanish word in Spain; 'enojado' is more common in Latin America. It's usually temporary: 'estar enfadado'. Italian 'arrabbiato' is stronger.",
- "forms":{"en":{"lemma":"angry"},
-  "fr":{"lemma":"fâché"},
-  "ar":{"lemma":"غاضب","vocalized":"غَاضِب"},
-  "es":{"lemma":"enfadado","ipa":"enfaˈðaðo","alt":["enojado"]},
-  "ca":{"lemma":"enfadat","ipa":"ənfəˈðat"},
-  "it":{"lemma":"arrabbiato","ipa":"arrabˈbjato"}},
- "links":[{"a":"es","b":"fr","type":"divergent","note":"Spanish 'enfadado' and French 'fâché' are different words. In French 'fâché' often means annoyed rather than furious."}],
- "examples":[
-  {"register":"informal","text":{"en":"I'm angry with you because you were late.","fr":"Je suis fâché contre toi parce que tu es arrivé en retard.","ar":"أنا غاضب منك لأنك تأخرت.","es":"Estoy [enfadado] contigo porque llegaste tarde.","ca":"Estic [enfadat] amb tu perquè vas arribar tard.","it":"Sono [arrabbiato] con te perché sei arrivato tardi."}},
-  {"register":"neutral","text":{"en":"Why are you so angry? It was just a joke.","fr":"Pourquoi tu es si fâché ? C'était juste une blague.","ar":"لماذا أنت غاضب هكذا؟ كانت مجرد مزحة.","es":"¿Por qué estás tan [enfadado]? Era solo una broma.","ca":"Per què estàs tan [enfadat]? Només era una broma.","it":"Perché sei così [arrabbiato]? Era solo uno scherzo."}}
- ]},
-{"id":"people.nervous","subtheme":"emotions","pos":"adj","cefr":"A1","freq":3,"emoji":"😬","gloss_en":"nervous, anxious","packs":[],
- "note":"'Estar nervioso' is feeling anxious before an exam or interview. Spanish speakers also use it for being impatient in a queue.",
- "forms":{"en":{"lemma":"nervous"},
-  "fr":{"lemma":"nerveux"},
-  "ar":{"lemma":"متوتر","vocalized":"مُتَوَتِّر"},
-  "es":{"lemma":"nervioso","ipa":"neɾˈβjoso"},
-  "ca":{"lemma":"nerviós","ipa":"nəɾˈβjos"},
-  "it":{"lemma":"nervoso","ipa":"nerˈvoːso"}},
- "links":[{"a":"es","b":"fr","type":"cognate","note":"nervioso ~ nerveux, same Latin root."}],
- "examples":[
-  {"register":"informal","text":{"en":"I'm very nervous before my exam tomorrow.","fr":"Je suis très nerveux avant l'examen de demain.","ar":"أنا متوتر جدًا قبل امتحان الغد.","es":"Estoy muy [nervioso] antes del examen de mañana.","ca":"Estic molt [nerviós] abans de l'examen de demà.","it":"Sono molto [nervoso] prima dell'esame di domani."}},
-  {"register":"neutral","text":{"en":"Don't be nervous, the interview is easy.","fr":"Ne sois pas nerveux, l'entretien est facile.","ar":"لا تكن متوترًا، المقابلة سهلة.","es":"No estés [nervioso], la entrevista es fácil.","ca":"No estiguis [nerviós], l'entrevista és fàcil.","it":"Non essere [nervoso], il colloquio è facile."}}
- ]},
-{"id":"people.tired","subtheme":"emotions","pos":"adj","cefr":"A1","freq":4,"emoji":"🥱","gloss_en":"tired","packs":[],
- "note":"'Estar cansado' means tired. 'Ser cansado' means tiring (a long day is 'cansado'). French 'fatigué' only means tired.",
- "forms":{"en":{"lemma":"tired"},
-  "fr":{"lemma":"fatigué"},
-  "ar":{"lemma":"متعب","vocalized":"مُتْعَب"},
-  "es":{"lemma":"cansado","ipa":"kanˈsaðo"},
-  "ca":{"lemma":"cansat","ipa":"kənˈsat"},
-  "it":{"lemma":"stanco","ipa":"ˈstaŋko"}},
- "links":[{"a":"es","b":"fr","type":"divergent","note":"Spanish 'cansado' and French 'fatigué' are different words. Don't translate 'cansado' as 'casé' or any other lookalike."}],
- "examples":[
-  {"register":"informal","text":{"en":"I'm very tired, I'm going to bed early.","fr":"Je suis très fatigué, je vais me coucher tôt.","ar":"أنا متعب جدًا، سأذهب إلى النوم مبكرًا.","es":"Estoy muy [cansado], me voy a la cama temprano.","ca":"Estic molt [cansat], me'n vaig al llit d'hora.","it":"Sono molto [stanco], vado a letto presto."}},
-  {"register":"informal","text":{"en":"Are you tired after the exam?","fr":"Tu es fatigué après l'examen ?","ar":"هل أنت متعب بعد الامتحان؟","es":"¿Estás [cansado] después del examen?","ca":"Estàs [cansat] després de l'examen?","it":"Sei [stanco] dopo l'esame?"}}
- ]},
-{"id":"people.bored","subtheme":"emotions","pos":"adj","cefr":"A2","freq":2,"emoji":"🥱","gloss_en":"bored","packs":[],
- "note":"'Estar aburrido' means bored. 'Ser aburrido' means boring: 'la película es aburrida' is 'the film is boring'. Don't mix the two.",
- "forms":{"en":{"lemma":"bored"},
-  "fr":{"lemma":"ennuyé"},
-  "ar":{"lemma":"مَلُول","vocalized":"مَلُول"},
-  "es":{"lemma":"aburrido","ipa":"aβuˈriðo"},
-  "ca":{"lemma":"avorrit","ipa":"əβuˈrit"},
-  "it":{"lemma":"annoiato","ipa":"annoˈjato"}},
- "links":[{"a":"es","b":"fr","type":"divergent","note":"Spanish 'aburrido' and French 'ennuyé' are different words. French 'ennuyeux' means boring."}],
- "examples":[
-  {"register":"informal","text":{"en":"I'm bored, let's go out.","fr":"Je m'ennuie, sortons.","ar":"أشعر بالملل، لنخرج.","es":"Estoy [aburrido], salgamos.","ca":"Estic [avorrit], sortim.","it":"Sono [annoiato], usciamo."}}
- ]},
-{"id":"people.embarrassed","subtheme":"emotions","pos":"adj","cefr":"A2","freq":3,"emoji":"😳","gloss_en":"embarrassed","packs":[],
- "note":"Spanish 'avergonzado' is embarrassed. Never say 'embarazada' for embarrassed: it means pregnant. French and English speakers have to be careful here.",
- "forms":{"en":{"lemma":"embarrassed"},
-  "fr":{"lemma":"embarrassé"},
-  "ar":{"lemma":"محرج","vocalized":"مُحْرَج"},
-  "es":{"lemma":"avergonzado","ipa":"aβeɾɣonˈθaðo"},
-  "ca":{"lemma":"avergonyit","ipa":"əβəɾɣuˈɲit"},
-  "it":{"lemma":"imbarazzato","ipa":"imbarattˈtsato"}},
- "links":[{"a":"es","b":"fr","type":"false_friend","note":"French 'embarrassé' means embarrassed. Spanish 'embarazada' looks like it but means PREGNANT. Say 'avergonzado' in Spanish."},{"a":"it","b":"fr","type":"cognate","note":"imbarazzato ~ embarrassé: both from the same root for embarrassment."}],
- "examples":[
-  {"register":"neutral","text":{"en":"I felt embarrassed when I forgot his name.","fr":"Je me suis senti embarrassé quand j'ai oublié son nom.","ar":"شعرت بالحرج عندما نسيت اسمه.","es":"Me sentí muy [avergonzado] cuando olvidé su nombre.","ca":"Em vaig sentir molt [avergonyit] quan vaig oblidar el seu nom.","it":"Mi sono sentito molto [imbarazzato] quando ho dimenticato il suo nome."}},
-  {"register":"formal","text":{"en":"Sorry, I didn't mean to embarrass you.","fr":"Pardon, je ne voulais pas que vous soyez embarrassé.","ar":"آسف، لم أقصد أن أحرجك.","es":"Perdone, no quería que se sintiera [avergonzado].","ca":"Perdoni, no volia que se sentís [avergonyit].","it":"Scusi, non volevo farla sentire [imbarazzata]."}}
- ]},
-{"id":"people.surprised","subtheme":"emotions","pos":"adj","cefr":"A1","freq":3,"emoji":"😮","gloss_en":"surprised","packs":[],
- "note":"'Quedarse sorprendido' is the natural way to say 'I was surprised' in Spain. Italian 'sorpreso' works the same way.",
- "forms":{"en":{"lemma":"surprised"},
-  "fr":{"lemma":"surpris"},
-  "ar":{"lemma":"متفاجئ","vocalized":"مُتَفَاجِئ"},
-  "es":{"lemma":"sorprendido","ipa":"soɾpɾenˈdiðo"},
-  "ca":{"lemma":"sorprès","ipa":"suɾˈpɾɛs"},
-  "it":{"lemma":"sorpreso","ipa":"sorˈpreːzo"}},
- "links":[{"a":"es","b":"fr","type":"cognate","note":"sorprendido ~ surpris, both from the same Latin root."}],
- "examples":[
-  {"register":"neutral","text":{"en":"I was surprised by the price of the flat.","fr":"J'ai été très surpris par le prix de l'appartement.","ar":"فوجئت بسعر الشقة.","es":"Me quedé muy [sorprendido] con el precio del piso.","ca":"Em vaig quedar molt [sorprès] amb el preu del pis.","it":"Sono rimasto molto [sorpreso] dal prezzo dell'appartamento."}},
-  {"register":"informal","text":{"en":"Are you surprised to see me here?","fr":"Tu es surpris de me voir ici ?","ar":"هل أنت متفاجئ لرؤيتي هنا؟","es":"¿Estás [sorprendido] de verme aquí?","ca":"Estàs [sorprès] de veure'm aquí?","it":"Sei [sorpreso] di vedermi qui?"}}
- ]},
-{"id":"people.worried","subtheme":"emotions","pos":"adj","cefr":"A1","freq":3,"emoji":"😟","gloss_en":"worried, concerned","packs":[],
- "note":"'Preocupado' is worried, and it's used as much for small everyday worries as big ones. French 'inquiet' is the usual word for worried.",
- "forms":{"en":{"lemma":"worried"},
-  "fr":{"lemma":"inquiet"},
-  "ar":{"lemma":"قلق","vocalized":"قَلِق"},
-  "es":{"lemma":"preocupado","ipa":"pɾeokuˈpaðo"},
-  "ca":{"lemma":"preocupat","ipa":"pɾəukuˈpat"},
-  "it":{"lemma":"preoccupato","ipa":"preokkuˈpato"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"preocupado ~ preoccupato, same Latin root."}],
- "examples":[
-  {"register":"neutral","text":{"en":"I'm a bit worried about the exam.","fr":"Je suis un peu inquiet pour l'examen.","ar":"أنا قلق قليلًا بشأن الامتحان.","es":"Estoy un poco [preocupado] por el examen.","ca":"Estic una mica [preocupat] per l'examen.","it":"Sono un po' [preoccupato] per l'esame."}},
-  {"register":"neutral","text":{"en":"Mum is worried because I haven't called.","fr":"Ma mère est inquiète parce que je n'ai pas appelé.","ar":"أمي قلقة لأنني لم أتصل.","es":"Mi madre está muy [preocupada] porque no he llamado.","ca":"La meva mare està molt [preocupada] perquè no he trucat.","it":"Mia madre è molto [preoccupata] perché non ho chiamato."}}
- ]},
-{"id":"people.scared","subtheme":"emotions","pos":"adj","cefr":"A1","freq":3,"emoji":"😨","gloss_en":"scared, afraid","packs":["emergency"],
- "note":"'Tener miedo' is the usual Spanish way to say 'to be scared' ('tengo miedo'), not 'estoy asustado' for a general fear. Use 'asustado' for a sudden fright.",
- "forms":{"en":{"lemma":"scared"},
-  "fr":{"lemma":"effrayé"},
-  "ar":{"lemma":"خائف","vocalized":"خَائِف"},
-  "es":{"lemma":"asustado","ipa":"asusˈtaðo"},
-  "ca":{"lemma":"espantat","ipa":"əspənˈtat"},
-  "it":{"lemma":"spaventato","ipa":"spaventˈato"}},
- "links":[{"a":"es","b":"fr","type":"divergent","note":"Spanish 'asustado' (from 'susto', fright) and French 'effrayé' are different words."}],
- "examples":[
-  {"register":"neutral","text":{"en":"The dog is scared of thunder.","fr":"Le chien a peur du tonnerre.","ar":"الكلب خائف من الرعد.","es":"El perro está [asustado] con los truenos.","ca":"El gos està [espantat] amb els trons.","it":"Il cane è [spaventato] dai tuoni."}},
-  {"register":"informal","text":{"en":"Don't be scared, the lift is safe.","fr":"N'aie pas peur, l'ascenseur est sûr.","ar":"لا تخف، المصعد آمن.","es":"No te [asustes], el ascensor es seguro.","ca":"No t'[espantis], l'ascensor és segur.","it":"Non [spaventarti], l'ascensore è sicuro."}}
- ]},
-{"id":"people.excited","subtheme":"emotions","pos":"adj","cefr":"A2","freq":3,"emoji":"🤩","gloss_en":"excited, looking forward","packs":[],
- "note":"Say 'emocionado' or 'entusiasmado' for excited. Spanish 'excitado' is the trap: it means sexually aroused or overexcited, and French 'excité' is the lookalike.",
- "forms":{"en":{"lemma":"excited"},
-  "fr":{"lemma":"excité"},
-  "ar":{"lemma":"متحمس","vocalized":"مُتَحَمِّس"},
-  "es":{"lemma":"emocionado","ipa":"emoθjoˈnaðo","alt":["entusiasmado"]},
-  "ca":{"lemma":"emocionat","ipa":"əmusjuˈnat"},
-  "it":{"lemma":"emozionato","ipa":"emottsjoˈnato"}},
- "links":[{"a":"es","b":"fr","type":"false_friend","note":"Spanish 'excitado' means aroused or overexcited, not 'excited' in the English sense. French 'excité' looks like it. Use 'emocionado' or 'entusiasmado' in Spanish."},{"a":"es","b":"it","type":"cognate","note":"emocionado ~ emozionato, same root (emotion)."}],
- "examples":[
-  {"register":"neutral","text":{"en":"We are excited about the trip to Rome.","fr":"On est très excités par le voyage à Rome.","ar":"نحن متحمسون جدًا لرحلة روما.","es":"Estamos muy [emocionados] con el viaje a Roma.","ca":"Estem molt [emocionats] amb el viatge a Roma.","it":"Siamo molto [emozionati] per il viaggio a Roma."}},
-  {"register":"informal","text":{"en":"I was so excited when I got the job.","fr":"J'étais tellement excitée quand on m'a donné le poste.","ar":"كنت متحمسة جدًا عندما أعطوني الوظيفة.","es":"Estaba tan [emocionada] cuando me dieron el trabajo.","ca":"Estava tan [emocionada] quan em van donar la feina.","it":"Ero così [emozionata] quando mi hanno dato il lavoro."}}
- ]},
-{"id":"people.lonely","subtheme":"emotions","pos":"adj","cefr":"A2","freq":2,"emoji":"🥀","gloss_en":"lonely, alone","packs":[],
- "note":"'Estar solo' can mean alone (no one there) or lonely (feeling it). 'Sentirse solo' makes the feeling clearer.",
- "forms":{"en":{"lemma":"lonely"},
-  "fr":{"lemma":"seul"},
-  "ar":{"lemma":"وحيد","vocalized":"وَحِيد"},
-  "es":{"lemma":"solo","ipa":"ˈsolo"},
-  "ca":{"lemma":"sol","ipa":"sol"},
-  "it":{"lemma":"solo","ipa":"ˈsolo"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"solo, the same word in Spanish and Italian, from Latin solus."}],
- "examples":[
-  {"register":"informal","text":{"en":"I feel lonely since I moved to a new city.","fr":"Je me sens seul depuis que j'ai déménagé dans une autre ville.","ar":"أشعر بالوحدة منذ انتقلت إلى مدينة أخرى.","es":"Me siento [solo] desde que me mudé a otra ciudad.","ca":"Em sento [sol] des que em vaig mudar a una altra ciutat.","it":"Mi sento [solo] da quando mi sono trasferito in un'altra città."}}
- ]},
-{"id":"people.proud","subtheme":"emotions","pos":"adj","cefr":"A2","freq":2,"emoji":"🥹","gloss_en":"proud","packs":[],
- "note":"'Orgulloso' is 'proud' in the good sense, but it can also mean arrogant. French 'fier' is the safer positive word.",
- "forms":{"en":{"lemma":"proud"},
-  "fr":{"lemma":"fier"},
-  "ar":{"lemma":"فخور","vocalized":"فَخُور"},
-  "es":{"lemma":"orgulloso","ipa":"oɾɣuˈʎoso"},
-  "ca":{"lemma":"orgullós","ipa":"oɾɣuˈʎos"},
-  "it":{"lemma":"orgoglioso","ipa":"orɡoʎˈʎoso"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"orgulloso ~ orgoglioso, same root."}],
- "examples":[
-  {"register":"neutral","text":{"en":"My parents are very proud of my results.","fr":"Mes parents sont très fiers de mes résultats.","ar":"والداي فخوران جدًا بنتائجي.","es":"Mis padres están muy [orgullosos] de mis notas.","ca":"Els meus pares estan molt [orgullosos] de les meves notes.","it":"I miei genitori sono molto [orgogliosi] dei miei voti."}}
- ]},
-{"id":"people.jealous","subtheme":"emotions","pos":"adj","cefr":"A2","freq":2,"emoji":"😒","gloss_en":"jealous","packs":[],
- "note":"'Tener celos' is to be jealous in a relationship; 'estar celoso' is the same feeling. 'Envidia' is the word for envy of someone else's success.",
- "forms":{"en":{"lemma":"jealous"},
-  "fr":{"lemma":"jaloux"},
-  "ar":{"lemma":"غيور","vocalized":"غَيُور"},
-  "es":{"lemma":"celoso","ipa":"θeˈloso"},
-  "ca":{"lemma":"gelós","ipa":"ʒəˈlos"},
-  "it":{"lemma":"geloso","ipa":"dʒeˈloːso"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"celoso ~ geloso, same root."},{"a":"es","b":"fr","type":"cognate","note":"celoso ~ jaloux is a different root. The meaning matches, but the word doesn't look alike."}],
- "examples":[
-  {"register":"informal","text":{"en":"Don't be jealous, I only love you.","fr":"Ne sois pas jaloux, je n'aime que toi.","ar":"لا تغر، أنا أحبك أنت وحدك.","es":"No estés [celoso], solo te quiero a ti.","ca":"No siguis [gelós], només t'estimo a tu.","it":"Non essere [geloso], amo solo te."}}
- ]},
-{"id":"people.confused","subtheme":"emotions","pos":"adj","cefr":"A2","freq":2,"emoji":"😕","gloss_en":"confused","packs":[],
- "note":"'Confuso' is confused in Spain, and also 'confusing' in some contexts. For a plain 'I don't understand', 'no entiendo' is better.",
- "forms":{"en":{"lemma":"confused"},
-  "fr":{"lemma":"confus"},
-  "ar":{"lemma":"مرتبك","vocalized":"مُرْتَبِك"},
-  "es":{"lemma":"confuso","ipa":"koŋˈfuso"},
-  "ca":{"lemma":"confús","ipa":"kuŋˈfus"},
-  "it":{"lemma":"confuso","ipa":"konˈfuːzo"}},
- "links":[{"a":"es","b":"it","type":"cognate","note":"confuso, the same word in Spanish and Italian."}],
- "examples":[
-  {"register":"informal","text":{"en":"Sorry, I'm confused. Which bus do I take?","fr":"Désolé, je suis confus. Quel bus je prends ?","ar":"آسف، أنا مرتبك. أي حافلة آخذ؟","es":"Perdona, estoy [confuso]. ¿Qué autobús cojo?","ca":"Perdona, estic [confús]. Quin autobús agafo?","it":"Scusa, sono [confuso]. Quale autobus prendo?"}}
- ]},
-{"id":"people.disappointed","subtheme":"emotions","pos":"adj","cefr":"A2","freq":3,"emoji":"😞","gloss_en":"disappointed","packs":[],
- "note":"'Estar decepcionado con' takes 'con' for the thing that disappointed you. Italian 'deluso' is the same idea.",
- "forms":{"en":{"lemma":"disappointed"},
-  "fr":{"lemma":"déçu"},
-  "ar":{"lemma":"مُخَيَّب","vocalized":"مُخَيَّب"},
-  "es":{"lemma":"decepcionado","ipa":"deθepθjoˈnaðo"},
-  "ca":{"lemma":"decebut","ipa":"dəsəˈβut"},
-  "it":{"lemma":"deluso","ipa":"deˈluzo"}},
- "links":[{"a":"es","b":"fr","type":"partial_cognate","note":"decepcionado ~ déçu: same meaning, the roots are related (decipere), but the forms look different."}],
- "examples":[
-  {"register":"neutral","text":{"en":"I'm very disappointed with the service here.","fr":"Je suis très déçu du service ici.","ar":"أنا مُخَيَّب جدًا من الخدمة هنا.","es":"Estoy muy [decepcionado] con el servicio de aquí.","ca":"Estic molt [decebut] amb el servei d'aquí.","it":"Sono molto [deluso] dal servizio qui."}},
-  {"register":"neutral","text":{"en":"She was disappointed that the shop was closed.","fr":"Elle était déçue parce que le magasin était fermé.","ar":"كانت مُخَيَّبة لأن المتجر كان مغلقًا.","es":"Estaba [decepcionada] porque la tienda estaba cerrada.","ca":"Estava [decebuda] perquè la botiga estava tancada.","it":"Era [delusa] perché il negozio era chiuso."}}
- ]}
-]}
+{
+  "schema_version": 1,
+  "theme": "people",
+  "concepts": [
+    {
+      "id": "people.happy",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "😊",
+      "gloss_en": "happy, glad",
+      "packs": [],
+      "note": "'Contento' is the everyday word for happy or glad in Spain. English 'content' means satisfied, which is weaker: 'I'm content with the flat' is fine, but 'I'm content' is not 'I'm happy'.",
+      "forms": {
+        "en": {
+          "lemma": "happy"
+        },
+        "fr": {
+          "lemma": "content"
+        },
+        "ar": {
+          "lemma": "سعيد",
+          "vocalized": "سَعِيد"
+        },
+        "es": {
+          "lemma": "contento",
+          "ipa": "konˈtento",
+          "alt": [
+            "feliz"
+          ]
+        },
+        "ca": {
+          "lemma": "content",
+          "ipa": "kənˈtɛn"
+        },
+        "it": {
+          "lemma": "contento",
+          "ipa": "konˈtɛnto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "contento ~ content, same Latin root."
+        },
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "false_friend",
+          "note": "French 'content' means happy or glad. English 'content' means satisfied. Don't say 'I'm content' in French to mean 'I'm pleased'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm happy you could come to the party.",
+            "fr": "Je suis content que tu sois venu à la fête.",
+            "ar": "أنا سعيد أنك أتيت إلى الحفلة.",
+            "es": "Estoy muy [contento] de que hayas venido.",
+            "ca": "Estic molt [content] que hagis vingut.",
+            "it": "Sono molto [contento] che tu sia venuto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We are happy with the flat, we will sign tomorrow.",
+            "fr": "Nous sommes contents de l'appartement, on signe demain.",
+            "ar": "نحن سعداء بالشقة، سنوقّع غدًا.",
+            "es": "Estamos [contentos] con el piso, firmamos mañana.",
+            "ca": "Estem [contents] amb el pis, signem demà.",
+            "it": "Siamo [contenti] dell'appartamento, firmiamo domani."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.sad",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "😢",
+      "gloss_en": "sad",
+      "packs": [],
+      "note": "Use 'estar triste' for a mood, which is temporary. Italian 'triste' is the same word, and the same rule applies.",
+      "forms": {
+        "en": {
+          "lemma": "sad"
+        },
+        "fr": {
+          "lemma": "triste"
+        },
+        "ar": {
+          "lemma": "حزين",
+          "vocalized": "حَزِين"
+        },
+        "es": {
+          "lemma": "triste",
+          "ipa": "ˈtɾiste"
+        },
+        "ca": {
+          "lemma": "trist",
+          "ipa": "tɾist"
+        },
+        "it": {
+          "lemma": "triste",
+          "ipa": "ˈtriste"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "triste ~ triste, the same word in Spanish and French."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She is sad because her friend moved to Berlin.",
+            "fr": "Elle est triste parce que son amie est partie à Berlin.",
+            "ar": "هي حزينة لأن صديقتها سافرت إلى برلين.",
+            "es": "Está [triste] porque su amiga se ha ido a Berlín.",
+            "ca": "Està [trista] perquè la seva amiga s'ha anat a Berlín.",
+            "it": "È [triste] perché la sua amica è partita per Berlino."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't be sad, we will see each other soon.",
+            "fr": "Ne sois pas triste, on se voit bientôt.",
+            "ar": "لا تحزن، سنلتقي قريبًا.",
+            "es": "No estés [triste], nos vemos pronto.",
+            "ca": "No estiguis [trist], ens veurem aviat.",
+            "it": "Non essere [triste], ci vediamo presto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.angry",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "😠",
+      "gloss_en": "angry, annoyed",
+      "packs": [],
+      "note": "'Enfadado' is the everyday Spanish word in Spain; 'enojado' is more common in Latin America. It's usually temporary: 'estar enfadado'. Italian 'arrabbiato' is stronger.",
+      "forms": {
+        "en": {
+          "lemma": "angry"
+        },
+        "fr": {
+          "lemma": "fâché"
+        },
+        "ar": {
+          "lemma": "غاضب",
+          "vocalized": "غَاضِب"
+        },
+        "es": {
+          "lemma": "enfadado",
+          "ipa": "enfaˈðaðo",
+          "alt": [
+            "enojado"
+          ]
+        },
+        "ca": {
+          "lemma": "enfadat",
+          "ipa": "ənfəˈðat"
+        },
+        "it": {
+          "lemma": "arrabbiato",
+          "ipa": "arrabˈbjato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'enfadado' and French 'fâché' are different words. In French 'fâché' often means annoyed rather than furious."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm angry with you because you were late.",
+            "fr": "Je suis fâché contre toi parce que tu es arrivé en retard.",
+            "ar": "أنا غاضب منك لأنك تأخرت.",
+            "es": "Estoy [enfadado] contigo porque llegaste tarde.",
+            "ca": "Estic [enfadat] amb tu perquè vas arribar tard.",
+            "it": "Sono [arrabbiato] con te perché sei arrivato tardi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Why are you so angry? It was just a joke.",
+            "fr": "Pourquoi tu es si fâché ? C'était juste une blague.",
+            "ar": "لماذا أنت غاضب هكذا؟ كانت مجرد مزحة.",
+            "es": "¿Por qué estás tan [enfadado]? Era solo una broma.",
+            "ca": "Per què estàs tan [enfadat]? Només era una broma.",
+            "it": "Perché sei così [arrabbiato]? Era solo uno scherzo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.nervous",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "😬",
+      "gloss_en": "nervous, anxious",
+      "packs": [],
+      "note": "'Estar nervioso' is feeling anxious before an exam or interview. Spanish speakers also use it for being impatient in a queue.",
+      "forms": {
+        "en": {
+          "lemma": "nervous"
+        },
+        "fr": {
+          "lemma": "nerveux"
+        },
+        "ar": {
+          "lemma": "متوتر",
+          "vocalized": "مُتَوَتِّر"
+        },
+        "es": {
+          "lemma": "nervioso",
+          "ipa": "neɾˈβjoso"
+        },
+        "ca": {
+          "lemma": "nerviós",
+          "ipa": "nəɾˈβjos"
+        },
+        "it": {
+          "lemma": "nervoso",
+          "ipa": "nerˈvoːso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "nervioso ~ nerveux, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm very nervous before my exam tomorrow.",
+            "fr": "Je suis très nerveux avant l'examen de demain.",
+            "ar": "أنا متوتر جدًا قبل امتحان الغد.",
+            "es": "Estoy muy [nervioso] antes del examen de mañana.",
+            "ca": "Estic molt [nerviós] abans de l'examen de demà.",
+            "it": "Sono molto [nervoso] prima dell'esame di domani."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Don't be nervous, the interview is easy.",
+            "fr": "Ne sois pas nerveux, l'entretien est facile.",
+            "ar": "لا تكن متوترًا، المقابلة سهلة.",
+            "es": "No estés [nervioso], la entrevista es fácil.",
+            "ca": "No estiguis [nerviós], l'entrevista és fàcil.",
+            "it": "Non essere [nervoso], il colloquio è facile."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.tired",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥱",
+      "gloss_en": "tired",
+      "packs": [],
+      "note": "'Estar cansado' means tired. 'Ser cansado' means tiring (a long day is 'cansado'). French 'fatigué' only means tired.",
+      "forms": {
+        "en": {
+          "lemma": "tired"
+        },
+        "fr": {
+          "lemma": "fatigué"
+        },
+        "ar": {
+          "lemma": "متعب",
+          "vocalized": "مُتْعَب"
+        },
+        "es": {
+          "lemma": "cansado",
+          "ipa": "kanˈsaðo"
+        },
+        "ca": {
+          "lemma": "cansat",
+          "ipa": "kənˈsat"
+        },
+        "it": {
+          "lemma": "stanco",
+          "ipa": "ˈstaŋko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'cansado' and French 'fatigué' are different words. Don't translate 'cansado' as 'casé' or any other lookalike."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm very tired, I'm going to bed early.",
+            "fr": "Je suis très fatigué, je vais me coucher tôt.",
+            "ar": "أنا متعب جدًا، سأذهب إلى النوم مبكرًا.",
+            "es": "Estoy muy [cansado], me voy a la cama temprano.",
+            "ca": "Estic molt [cansat], me'n vaig al llit d'hora.",
+            "it": "Sono molto [stanco], vado a letto presto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Are you tired after the exam?",
+            "fr": "Tu es fatigué après l'examen ?",
+            "ar": "هل أنت متعب بعد الامتحان؟",
+            "es": "¿Estás [cansado] después del examen?",
+            "ca": "Estàs [cansat] després de l'examen?",
+            "it": "Sei [stanco] dopo l'esame?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.bored",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🥱",
+      "gloss_en": "bored",
+      "packs": [],
+      "note": "'Estar aburrido' means bored. 'Ser aburrido' means boring: 'la película es aburrida' is 'the film is boring'. Don't mix the two.",
+      "forms": {
+        "en": {
+          "lemma": "bored"
+        },
+        "fr": {
+          "lemma": "ennuyé"
+        },
+        "ar": {
+          "lemma": "مَلُول",
+          "vocalized": "مَلُول"
+        },
+        "es": {
+          "lemma": "aburrido",
+          "ipa": "aβuˈriðo"
+        },
+        "ca": {
+          "lemma": "avorrit",
+          "ipa": "əβuˈrit"
+        },
+        "it": {
+          "lemma": "annoiato",
+          "ipa": "annoˈjato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'aburrido' and French 'ennuyé' are different words. French 'ennuyeux' means boring."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm bored, let's go out.",
+            "fr": "Je m'ennuie, sortons.",
+            "ar": "أشعر بالملل، لنخرج.",
+            "es": "Estoy [aburrido], salgamos.",
+            "ca": "Estic [avorrit], sortim.",
+            "it": "Sono [annoiato], usciamo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.embarrassed",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "😳",
+      "gloss_en": "embarrassed",
+      "packs": [],
+      "note": "Spanish 'avergonzado' is embarrassed. Never say 'embarazada' for embarrassed: it means pregnant. French and English speakers have to be careful here.",
+      "forms": {
+        "en": {
+          "lemma": "embarrassed"
+        },
+        "fr": {
+          "lemma": "embarrassé"
+        },
+        "ar": {
+          "lemma": "محرج",
+          "vocalized": "مُحْرَج"
+        },
+        "es": {
+          "lemma": "avergonzado",
+          "ipa": "aβeɾɣonˈθaðo"
+        },
+        "ca": {
+          "lemma": "avergonyit",
+          "ipa": "əβəɾɣuˈɲit"
+        },
+        "it": {
+          "lemma": "imbarazzato",
+          "ipa": "imbarattˈtsato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "French 'embarrassé' means embarrassed. Spanish 'embarazada' looks like it but means PREGNANT. Say 'avergonzado' in Spanish."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "imbarazzato ~ embarrassé: both from the same root for embarrassment."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I felt embarrassed when I forgot his name.",
+            "fr": "Je me suis senti embarrassé quand j'ai oublié son nom.",
+            "ar": "شعرت بالحرج عندما نسيت اسمه.",
+            "es": "Me sentí muy [avergonzado] cuando olvidé su nombre.",
+            "ca": "Em vaig sentir molt [avergonyit] quan vaig oblidar el seu nom.",
+            "it": "Mi sono sentito molto [imbarazzato] quando ho dimenticato il suo nome."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Sorry, I didn't mean to embarrass you.",
+            "fr": "Pardon, je ne voulais pas que vous soyez embarrassé.",
+            "ar": "آسف، لم أقصد أن أحرجك.",
+            "es": "Perdone, no quería que se sintiera [avergonzado].",
+            "ca": "Perdoni, no volia que se sentís [avergonyit].",
+            "it": "Scusi, non volevo farla sentire [imbarazzata]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.surprised",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "😮",
+      "gloss_en": "surprised",
+      "packs": [],
+      "note": "'Quedarse sorprendido' is the natural way to say 'I was surprised' in Spain. Italian 'sorpreso' works the same way.",
+      "forms": {
+        "en": {
+          "lemma": "surprised"
+        },
+        "fr": {
+          "lemma": "surpris"
+        },
+        "ar": {
+          "lemma": "متفاجئ",
+          "vocalized": "مُتَفَاجِئ"
+        },
+        "es": {
+          "lemma": "sorprendido",
+          "ipa": "soɾpɾenˈdiðo"
+        },
+        "ca": {
+          "lemma": "sorprès",
+          "ipa": "suɾˈpɾɛs"
+        },
+        "it": {
+          "lemma": "sorpreso",
+          "ipa": "sorˈpreːzo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "sorprendido ~ surpris, both from the same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I was surprised by the price of the flat.",
+            "fr": "J'ai été très surpris par le prix de l'appartement.",
+            "ar": "فوجئت بسعر الشقة.",
+            "es": "Me quedé muy [sorprendido] con el precio del piso.",
+            "ca": "Em vaig quedar molt [sorprès] amb el preu del pis.",
+            "it": "Sono rimasto molto [sorpreso] dal prezzo dell'appartamento."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Are you surprised to see me here?",
+            "fr": "Tu es surpris de me voir ici ?",
+            "ar": "هل أنت متفاجئ لرؤيتي هنا؟",
+            "es": "¿Estás [sorprendido] de verme aquí?",
+            "ca": "Estàs [sorprès] de veure'm aquí?",
+            "it": "Sei [sorpreso] di vedermi qui?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.worried",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "😟",
+      "gloss_en": "worried, concerned",
+      "packs": [],
+      "note": "'Preocupado' is worried, and it's used as much for small everyday worries as big ones. French 'inquiet' is the usual word for worried.",
+      "forms": {
+        "en": {
+          "lemma": "worried"
+        },
+        "fr": {
+          "lemma": "inquiet"
+        },
+        "ar": {
+          "lemma": "قلق",
+          "vocalized": "قَلِق"
+        },
+        "es": {
+          "lemma": "preocupado",
+          "ipa": "pɾeokuˈpaðo"
+        },
+        "ca": {
+          "lemma": "preocupat",
+          "ipa": "pɾəukuˈpat"
+        },
+        "it": {
+          "lemma": "preoccupato",
+          "ipa": "preokkuˈpato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "preocupado ~ preoccupato, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm a bit worried about the exam.",
+            "fr": "Je suis un peu inquiet pour l'examen.",
+            "ar": "أنا قلق قليلًا بشأن الامتحان.",
+            "es": "Estoy un poco [preocupado] por el examen.",
+            "ca": "Estic una mica [preocupat] per l'examen.",
+            "it": "Sono un po' [preoccupato] per l'esame."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Mum is worried because I haven't called.",
+            "fr": "Ma mère est inquiète parce que je n'ai pas appelé.",
+            "ar": "أمي قلقة لأنني لم أتصل.",
+            "es": "Mi madre está muy [preocupada] porque no he llamado.",
+            "ca": "La meva mare està molt [preocupada] perquè no he trucat.",
+            "it": "Mia madre è molto [preoccupata] perché non ho chiamato."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.scared",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "😨",
+      "gloss_en": "scared, afraid",
+      "packs": [
+        "emergency"
+      ],
+      "note": "'Tener miedo' is the usual Spanish way to say 'to be scared' ('tengo miedo'), not 'estoy asustado' for a general fear. Use 'asustado' for a sudden fright.",
+      "forms": {
+        "en": {
+          "lemma": "scared"
+        },
+        "fr": {
+          "lemma": "effrayé"
+        },
+        "ar": {
+          "lemma": "خائف",
+          "vocalized": "خَائِف"
+        },
+        "es": {
+          "lemma": "asustado",
+          "ipa": "asusˈtaðo"
+        },
+        "ca": {
+          "lemma": "espantat",
+          "ipa": "əspənˈtat"
+        },
+        "it": {
+          "lemma": "spaventato",
+          "ipa": "spaventˈato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'asustado' (from 'susto', fright) and French 'effrayé' are different words."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The dog is scared of thunder.",
+            "fr": "Le chien a peur du tonnerre.",
+            "ar": "الكلب خائف من الرعد.",
+            "es": "El perro está [asustado] con los truenos.",
+            "ca": "El gos està [espantat] amb els trons.",
+            "it": "Il cane è [spaventato] dai tuoni."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't be scared, the lift is safe.",
+            "fr": "N'aie pas peur, l'ascenseur est sûr.",
+            "ar": "لا تخف، المصعد آمن.",
+            "es": "No te [asustes], el ascensor es seguro.",
+            "ca": "No t'[espantis], l'ascensor és segur.",
+            "it": "Non [spaventarti], l'ascensore è sicuro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.excited",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤩",
+      "gloss_en": "excited, looking forward",
+      "packs": [],
+      "note": "Say 'emocionado' or 'entusiasmado' for excited. Spanish 'excitado' is the trap: it means sexually aroused or overexcited, and French 'excité' is the lookalike.",
+      "forms": {
+        "en": {
+          "lemma": "excited"
+        },
+        "fr": {
+          "lemma": "excité"
+        },
+        "ar": {
+          "lemma": "متحمس",
+          "vocalized": "مُتَحَمِّس"
+        },
+        "es": {
+          "lemma": "emocionado",
+          "ipa": "emoθjoˈnaðo",
+          "alt": [
+            "entusiasmado"
+          ]
+        },
+        "ca": {
+          "lemma": "emocionat",
+          "ipa": "əmusjuˈnat"
+        },
+        "it": {
+          "lemma": "emozionato",
+          "ipa": "emottsjoˈnato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Spanish 'excitado' means aroused or overexcited, not 'excited' in the English sense. French 'excité' looks like it. Use 'emocionado' or 'entusiasmado' in Spanish."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "emocionado ~ emozionato, same root (emotion)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We are excited about the trip to Rome.",
+            "fr": "On est très excités par le voyage à Rome.",
+            "ar": "نحن متحمسون جدًا لرحلة روما.",
+            "es": "Estamos muy [emocionados] con el viaje a Roma.",
+            "ca": "Estem molt [emocionats] amb el viatge a Roma.",
+            "it": "Siamo molto [emozionati] per il viaggio a Roma."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I was so excited when I got the job.",
+            "fr": "J'étais tellement excitée quand on m'a donné le poste.",
+            "ar": "كنت متحمسة جدًا عندما أعطوني الوظيفة.",
+            "es": "Estaba tan [emocionada] cuando me dieron el trabajo.",
+            "ca": "Estava tan [emocionada] quan em van donar la feina.",
+            "it": "Ero così [emozionata] quando mi hanno dato il lavoro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.lonely",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🥀",
+      "gloss_en": "lonely, alone",
+      "packs": [],
+      "note": "'Estar solo' can mean alone (no one there) or lonely (feeling it). 'Sentirse solo' makes the feeling clearer.",
+      "forms": {
+        "en": {
+          "lemma": "lonely"
+        },
+        "fr": {
+          "lemma": "seul"
+        },
+        "ar": {
+          "lemma": "وحيد",
+          "vocalized": "وَحِيد"
+        },
+        "es": {
+          "lemma": "solo",
+          "ipa": "ˈsolo"
+        },
+        "ca": {
+          "lemma": "sol",
+          "ipa": "sol"
+        },
+        "it": {
+          "lemma": "solo",
+          "ipa": "ˈsolo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "solo, the same word in Spanish and Italian, from Latin solus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I feel lonely since I moved to a new city.",
+            "fr": "Je me sens seul depuis que j'ai déménagé dans une autre ville.",
+            "ar": "أشعر بالوحدة منذ انتقلت إلى مدينة أخرى.",
+            "es": "Me siento [solo] desde que me mudé a otra ciudad.",
+            "ca": "Em sento [sol] des que em vaig mudar a una altra ciutat.",
+            "it": "Mi sento [solo] da quando mi sono trasferito in un'altra città."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.proud",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🥹",
+      "gloss_en": "proud",
+      "packs": [],
+      "note": "'Orgulloso' is 'proud' in the good sense, but it can also mean arrogant. French 'fier' is the safer positive word.",
+      "forms": {
+        "en": {
+          "lemma": "proud"
+        },
+        "fr": {
+          "lemma": "fier"
+        },
+        "ar": {
+          "lemma": "فخور",
+          "vocalized": "فَخُور"
+        },
+        "es": {
+          "lemma": "orgulloso",
+          "ipa": "oɾɣuˈʎoso"
+        },
+        "ca": {
+          "lemma": "orgullós",
+          "ipa": "oɾɣuˈʎos"
+        },
+        "it": {
+          "lemma": "orgoglioso",
+          "ipa": "orɡoʎˈʎoso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "orgulloso ~ orgoglioso, same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My parents are very proud of my results.",
+            "fr": "Mes parents sont très fiers de mes résultats.",
+            "ar": "والداي فخوران جدًا بنتائجي.",
+            "es": "Mis padres están muy [orgullosos] de mis notas.",
+            "ca": "Els meus pares estan molt [orgullosos] de les meves notes.",
+            "it": "I miei genitori sono molto [orgogliosi] dei miei voti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.jealous",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "😒",
+      "gloss_en": "jealous",
+      "packs": [],
+      "note": "'Tener celos' is to be jealous in a relationship; 'estar celoso' is the same feeling. 'Envidia' is the word for envy of someone else's success.",
+      "forms": {
+        "en": {
+          "lemma": "jealous"
+        },
+        "fr": {
+          "lemma": "jaloux"
+        },
+        "ar": {
+          "lemma": "غيور",
+          "vocalized": "غَيُور"
+        },
+        "es": {
+          "lemma": "celoso",
+          "ipa": "θeˈloso"
+        },
+        "ca": {
+          "lemma": "gelós",
+          "ipa": "ʒəˈlos"
+        },
+        "it": {
+          "lemma": "geloso",
+          "ipa": "dʒeˈloːso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "celoso ~ geloso, same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "celoso ~ jaloux is a different root. The meaning matches, but the word doesn't look alike."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't be jealous, I only love you.",
+            "fr": "Ne sois pas jaloux, je n'aime que toi.",
+            "ar": "لا تغر، أنا أحبك أنت وحدك.",
+            "es": "No estés [celoso], solo te quiero a ti.",
+            "ca": "No siguis [gelós], només t'estimo a tu.",
+            "it": "Non essere [geloso], amo solo te."
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.confused",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "😕",
+      "gloss_en": "confused",
+      "packs": [],
+      "note": "'Confuso' is confused in Spain, and also 'confusing' in some contexts. For a plain 'I don't understand', 'no entiendo' is better.",
+      "forms": {
+        "en": {
+          "lemma": "confused"
+        },
+        "fr": {
+          "lemma": "confus"
+        },
+        "ar": {
+          "lemma": "مرتبك",
+          "vocalized": "مُرْتَبِك"
+        },
+        "es": {
+          "lemma": "confuso",
+          "ipa": "koŋˈfuso"
+        },
+        "ca": {
+          "lemma": "confús",
+          "ipa": "kuŋˈfus"
+        },
+        "it": {
+          "lemma": "confuso",
+          "ipa": "konˈfuːzo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "confuso, the same word in Spanish and Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Sorry, I'm confused. Which bus do I take?",
+            "fr": "Désolé, je suis confus. Quel bus je prends ?",
+            "ar": "آسف، أنا مرتبك. أي حافلة آخذ؟",
+            "es": "Perdona, estoy [confuso]. ¿Qué autobús cojo?",
+            "ca": "Perdona, estic [confús]. Quin autobús agafo?",
+            "it": "Scusa, sono [confuso]. Quale autobus prendo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people.disappointed",
+      "subtheme": "emotions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "😞",
+      "gloss_en": "disappointed",
+      "packs": [],
+      "note": "'Estar decepcionado con' takes 'con' for the thing that disappointed you. Italian 'deluso' is the same idea.",
+      "forms": {
+        "en": {
+          "lemma": "disappointed"
+        },
+        "fr": {
+          "lemma": "déçu"
+        },
+        "ar": {
+          "lemma": "مُخَيَّب",
+          "vocalized": "مُخَيَّب"
+        },
+        "es": {
+          "lemma": "decepcionado",
+          "ipa": "deθepθjoˈnaðo"
+        },
+        "ca": {
+          "lemma": "decebut",
+          "ipa": "dəsəˈβut"
+        },
+        "it": {
+          "lemma": "deluso",
+          "ipa": "deˈluzo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "decepcionado ~ déçu: same meaning, the roots are related (decipere), but the forms look different."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm very disappointed with the service here.",
+            "fr": "Je suis très déçu du service ici.",
+            "ar": "أنا مُخَيَّب جدًا من الخدمة هنا.",
+            "es": "Estoy muy [decepcionado] con el servicio de aquí.",
+            "ca": "Estic molt [decebut] amb el servei d'aquí.",
+            "it": "Sono molto [deluso] dal servizio qui."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She was disappointed that the shop was closed.",
+            "fr": "Elle était déçue parce que le magasin était fermé.",
+            "ar": "كانت مُخَيَّبة لأن المتجر كان مغلقًا.",
+            "es": "Estaba [decepcionada] porque la tienda estaba cerrada.",
+            "ca": "Estava [decebuda] perquè la botiga estava tancada.",
+            "it": "Era [delusa] perché il negozio era chiuso."
+          }
+        }
+      ]
+    }
+  ]
+}

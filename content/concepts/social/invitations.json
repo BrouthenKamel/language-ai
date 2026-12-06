@@ -1,0 +1,1072 @@
+{
+  "schema_version": 1,
+  "theme": "social",
+  "concepts": [
+    {
+      "id": "social.do_you_want_to",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "do you fancy...? / do you want to...?",
+      "packs": [],
+      "note": "Spain: '¿Te apetece...?' is the natural invitation. Latin American Spanish says '¿Quieres...?' instead. Catalan 'Et ve de gust' is informal.",
+      "forms": {
+        "en": {
+          "lemma": "Do you fancy...?"
+        },
+        "fr": {
+          "lemma": "Ça te dit de...?"
+        },
+        "ar": {
+          "lemma": "هل تريد أن...؟",
+          "vocalized": "هَلْ تُرِيدُ أَنْ...؟"
+        },
+        "es": {
+          "lemma": "¿Te apetece...?",
+          "alt": [
+            "¿Quieres...?"
+          ],
+          "ipa": "te apeˈteθe"
+        },
+        "ca": {
+          "lemma": "Et ve de gust...?",
+          "alt": [
+            "Vols...?"
+          ],
+          "ipa": "ət ˈbə ðə ˈɣust"
+        },
+        "it": {
+          "lemma": "Ti va di...?",
+          "ipa": "ti va di"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "ca",
+            "es"
+          ],
+          "source_lang": "la",
+          "form": "gustus",
+          "gloss": "taste, liking",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "gusto and gust both come from Latin gustus. Same word for 'taste' and 'liking'."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "divergent",
+          "note": "Spanish 'apetecer' (to crave) is not the English 'appetite'. Think 'do you crave...?'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Fancy a drink after work?",
+            "fr": "Ça te dit de boire un verre après le travail ?",
+            "ar": "هل تريد أن نشرب شيئاً بعد العمل؟",
+            "es": "¿[Te apetece] tomar algo después del trabajo?",
+            "ca": "[Et ve de gust] prendre alguna cosa després de la feina?",
+            "it": "[Ti va di] bere qualcosa dopo il lavoro?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Fancy a walk on the beach on Sunday?",
+            "fr": "Ça te dit de marcher sur la plage dimanche ?",
+            "ar": "هل تريد أن نتمشى على الشاطئ يوم الأحد؟",
+            "es": "[¿Te apetece] dar un paseo por la playa el domingo?",
+            "ca": "[Et ve de gust] fer un volt per la platja diumenge?",
+            "it": "[Ti va di] fare due passi in spiaggia domenica?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.are_you_coming",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "are you coming?",
+      "packs": [],
+      "note": "The quick version when the group is leaving. Catalan 'Véns?' is the everyday form.",
+      "forms": {
+        "en": {
+          "lemma": "Are you coming?"
+        },
+        "fr": {
+          "lemma": "Tu viens ?"
+        },
+        "ar": {
+          "lemma": "هل تأتي معنا؟",
+          "vocalized": "هَلْ تَأْتِي مَعَنَا؟"
+        },
+        "es": {
+          "lemma": "¿Te vienes?",
+          "ipa": "te ˈβjenes"
+        },
+        "ca": {
+          "lemma": "Véns?",
+          "ipa": "ˈβɛns"
+        },
+        "it": {
+          "lemma": "Vieni?",
+          "ipa": "ˈvjɛːni"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "venire",
+          "gloss": "to come",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "venir and venire come from Latin venire. Same verb, same stem."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "We're going to the bar. Are you coming?",
+            "fr": "On va au bar. Tu viens ?",
+            "ar": "نحن ذاهبون إلى الحانة. هل تأتي معنا؟",
+            "es": "Nos vamos al bar. [¿Te vienes]?",
+            "ca": "Anem al bar. [Véns]?",
+            "it": "Andiamo al bar. [Vieni]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Dinner's at eight at Lola's. Are you coming?",
+            "fr": "Le dîner est à vingt heures chez Lola. Tu viens ?",
+            "ar": "العشاء الساعة الثامنة عند لولا. هل تأتي؟",
+            "es": "La cena es a las ocho en casa de Lola. [¿Te vienes]?",
+            "ca": "El sopar és a les vuit a casa de la Lola. [Véns]?",
+            "it": "La cena è alle otto da Lola. [Vieni]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.lets_meet_up",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "shall we meet up?",
+      "packs": [],
+      "note": "Spanish and Catalan 'quedar' means to arrange to meet. Italians say 'ci vediamo' (we see each other). 'Quedar' also means 'to stay' or 'be left', so context matters.",
+      "forms": {
+        "en": {
+          "lemma": "Shall we meet up?"
+        },
+        "fr": {
+          "lemma": "On se voit ?"
+        },
+        "ar": {
+          "lemma": "نلتقي؟",
+          "vocalized": "نَلْتَقِي؟"
+        },
+        "es": {
+          "lemma": "¿Quedamos?",
+          "ipa": "keˈðamos"
+        },
+        "ca": {
+          "lemma": "Quedem?",
+          "ipa": "kəˈðəm"
+        },
+        "it": {
+          "lemma": "Ci vediamo?",
+          "ipa": "tʃi veˈdjamo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'quedar' (to arrange to meet) and Italian 'vedersi' (to see each other) use different roots. 'Ci vediamo' is also the goodbye."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Shall we meet up at seven?",
+            "fr": "On se voit à dix-neuf heures ?",
+            "ar": "نلتقي في السابعة مساءً؟",
+            "es": "¿[Quedamos] a las siete?",
+            "ca": "[Quedem] a les set?",
+            "it": "[Ci vediamo] alle sette?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, not this week. Shall we meet up next Friday?",
+            "fr": "Pas cette semaine. On se voit vendredi prochain ?",
+            "ar": "لا أستطيع هذا الأسبوع. نلتقي يوم الجمعة القادم؟",
+            "es": "No puedo esta semana. ¿[Quedamos] el viernes que viene?",
+            "ca": "No puc aquesta setmana. [Quedem] el divendres que ve?",
+            "it": "Non posso questa settimana. [Ci vediamo] venerdì prossimo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.sounds_good",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "sounds good",
+      "packs": [],
+      "note": "Spain says 'Vale' for almost everything. Catalan uses 'd'acord'; don't say 'vale' in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "Sounds good"
+        },
+        "fr": {
+          "lemma": "D'accord"
+        },
+        "ar": {
+          "lemma": "حسناً",
+          "vocalized": "حَسَنًا"
+        },
+        "es": {
+          "lemma": "Vale",
+          "alt": [
+            "Perfecto"
+          ],
+          "ipa": "ˈbale"
+        },
+        "ca": {
+          "lemma": "D'acord",
+          "ipa": "dəˈkɔɾ"
+        },
+        "it": {
+          "lemma": "Va bene",
+          "ipa": "va ˈbɛne"
+        }
+      },
+      "links": [
+        {
+          "a": "fr",
+          "b": "ca",
+          "type": "cognate",
+          "note": "d'accord and d'acord are the same phrase."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "divergent",
+          "note": "Catalan 'd'acord' and Spanish 'vale' are different words. Keep them apart."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Pizza at nine? Sounds good!",
+            "fr": "Pizza à neuf heures ? D'accord !",
+            "ar": "بيتزا في التاسعة؟ حسناً!",
+            "es": "¿Pizza a las nueve? ¡[Vale], perfecto!",
+            "ca": "Pizza a les nou? [D'acord]!",
+            "it": "Pizza alle nove? [Va bene]!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We meet at the station, sound good?",
+            "fr": "On se retrouve à la gare, d'accord ?",
+            "ar": "نلتقي في المحطة، حسناً؟",
+            "es": "Quedamos en la estación, ¿[vale]?",
+            "ca": "Quedem a l'estació, [d'acord]?",
+            "it": "Ci vediamo alla stazione, [va bene]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.sorry_cant",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "sorry, I can't",
+      "packs": [],
+      "note": "A polite decline. Always add a reason or a 'next time' when you turn down an invitation.",
+      "forms": {
+        "en": {
+          "lemma": "Sorry, I can't"
+        },
+        "fr": {
+          "lemma": "Désolé, je ne peux pas"
+        },
+        "ar": {
+          "lemma": "آسف، لا أستطيع",
+          "vocalized": "آسِفٌ، لَا أَسْتَطِيعُ"
+        },
+        "es": {
+          "lemma": "Lo siento, no puedo",
+          "ipa": "lo ˈsjento no ˈpweðo"
+        },
+        "ca": {
+          "lemma": "Ho sento, no puc",
+          "ipa": "u ˈsɛnt nu ˈpuk"
+        },
+        "it": {
+          "lemma": "Mi dispiace, non posso",
+          "ipa": "mi disˈpjatʃe non ˈpɔsso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'mi dispiace' (it displeases me) and Spanish 'lo siento' (I feel it) say the same apology from different angles."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, I can't come on Friday.",
+            "fr": "Désolé, je ne peux pas venir vendredi.",
+            "ar": "آسف، لا أستطيع الحضور يوم الجمعة.",
+            "es": "[Lo siento], no puedo venir el viernes.",
+            "ca": "[Ho sento], no puc venir divendres.",
+            "it": "[Mi dispiace], non posso venire venerdì."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Thanks for the invite, but I'm tired. Sorry, I can't.",
+            "fr": "Merci pour l'invitation, mais je suis fatiguée. Désolé, je ne peux pas.",
+            "ar": "شكراً على الدعوة، لكنني متعبة. آسفة، لا أستطيع.",
+            "es": "Gracias por la invitación, pero estoy cansada. [Lo siento], no puedo.",
+            "ca": "Gràcies per la invitació, però estic cansada. [Ho sento], no puc.",
+            "it": "Grazie dell'invito, ma sono stanca. [Mi dispiace], non posso."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.count_me_in",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "count me in",
+      "packs": [],
+      "note": "Use when you accept a plan or offer to help. Spanish 'contar' (to count) and French 'compter' share the same Latin root.",
+      "forms": {
+        "en": {
+          "lemma": "Count me in"
+        },
+        "fr": {
+          "lemma": "Compte sur moi"
+        },
+        "ar": {
+          "lemma": "اعتمد عليّ",
+          "vocalized": "اِعْتَمِدْ عَلَيَّ"
+        },
+        "es": {
+          "lemma": "Cuenta conmigo",
+          "ipa": "ˈkwenta kon ˈmiɣo"
+        },
+        "ca": {
+          "lemma": "Compta amb mi",
+          "ipa": "ˈkɔmpta əm ˈmi"
+        },
+        "it": {
+          "lemma": "Ci sono",
+          "alt": [
+            "Conta su di me"
+          ],
+          "ipa": "tʃi ˈsɔno"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "fr",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "computare",
+          "gloss": "to count, reckon",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "contar and compter both come from Latin computare."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Pizza tonight? Count me in!",
+            "fr": "Pizza ce soir ? Compte sur moi !",
+            "ar": "بيتزا الليلة؟ اعتمد عليّ!",
+            "es": "¿Pizza esta noche? ¡[Cuenta conmigo]!",
+            "ca": "Pizza aquesta nit? [Compta amb mi]!",
+            "it": "Pizza stasera? [Ci sono]!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We need help moving. Count me in.",
+            "fr": "On a besoin d'aide pour le déménagement. Compte sur moi.",
+            "ar": "نحتاج إلى مساعدة في الانتقال. اعتمد عليّ.",
+            "es": "Necesitamos ayuda con la mudanza. [Cuenta conmigo].",
+            "ca": "Necessitem ajuda amb la mudança. [Compta amb mi].",
+            "it": "Ci serve una mano per il trasloco. [Conta su di me]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.its_on_me",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "it's on me / I'm treating you",
+      "packs": [],
+      "note": "Spanish 'invitar' (to treat) and Catalan 'convidar' are different verbs. In Italy 'Offro io' literally means 'I offer'.",
+      "forms": {
+        "en": {
+          "lemma": "It's on me"
+        },
+        "fr": {
+          "lemma": "C'est moi qui invite"
+        },
+        "ar": {
+          "lemma": "أنا أدعوك",
+          "vocalized": "أَنَا أَدْعُوكَ"
+        },
+        "es": {
+          "lemma": "Te invito",
+          "ipa": "te imˈbito"
+        },
+        "ca": {
+          "lemma": "T'convido",
+          "ipa": "təkonˈβiðu"
+        },
+        "it": {
+          "lemma": "Offro io",
+          "ipa": "ˈɔffro ˈio"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "fr",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "invitare",
+          "gloss": "to invite",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'invitar' and Catalan 'convidar' are different roots. Catalan 'convidar' is the everyday word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "invitar and inviter both come from Latin invitare."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Dinner's on me tonight!",
+            "fr": "Ce soir, c'est moi qui invite !",
+            "ar": "الليلة أنا أدعوك للعشاء.",
+            "es": "Esta noche [te invito] yo a cenar.",
+            "ca": "Aquesta nit [t'convido] jo a sopar.",
+            "it": "Stasera [offro io] la cena."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Coffee? No, let me pay. It's on me.",
+            "fr": "Un café ? Non, c'est moi qui invite.",
+            "ar": "قهوة؟ لا، أنا أدعوك.",
+            "es": "¿Café? No, [te invito] yo.",
+            "ca": "Cafè? No, [t'convido] jo.",
+            "it": "Caffè? No, [offro io]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.see_you_there",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "see you there",
+      "packs": [],
+      "note": "Confirms you will attend. Italians also say 'Ci vediamo lì' as a farewell.",
+      "forms": {
+        "en": {
+          "lemma": "See you there"
+        },
+        "fr": {
+          "lemma": "On se voit là-bas"
+        },
+        "ar": {
+          "lemma": "نراك هناك",
+          "vocalized": "نَرَاكَ هُنَاكَ"
+        },
+        "es": {
+          "lemma": "Nos vemos allí",
+          "alt": [
+            "Nos vemos allá"
+          ],
+          "ipa": "nos ˈβemos aˈʎi"
+        },
+        "ca": {
+          "lemma": "Ens veiem allà",
+          "ipa": "əns ˈβɛjəm əˈʎa"
+        },
+        "it": {
+          "lemma": "Ci vediamo lì",
+          "ipa": "tʃi veˈdjamo ˈli"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "it",
+            "ca",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "videre",
+          "gloss": "to see",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ver and vedere both come from Latin videre. Same verb."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Party at Sam's, nine pm. See you there!",
+            "fr": "Fête chez Sam à vingt-et-une heures. On se voit là-bas !",
+            "ar": "حفلة عند سام في التاسعة مساءً. نراك هناك!",
+            "es": "Fiesta en casa de Sam a las nueve. ¡[Nos vemos allí]!",
+            "ca": "Festa a casa d'en Sam a les nou. [Ens veiem allà]!",
+            "it": "Festa da Sam alle nove. [Ci vediamo lì]!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I can't come, but send me photos. See you there next time!",
+            "fr": "Je ne peux pas venir, mais envoie-moi des photos. On se voit la prochaine fois !",
+            "ar": "لا أستطيع الحضور، لكن أرسل لي صوراً. نراك هناك في المرة القادمة!",
+            "es": "No puedo ir, pero mándame fotos. ¡[Nos vemos allí] la próxima!",
+            "ca": "No hi puc anar, però envia'm fotos. [Ens veiem allà] la pròxima!",
+            "it": "Non posso venire, ma mandami foto. [Ci vediamo lì] la prossima volta!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.can_i_bring_a_friend",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "can I bring a friend?",
+      "packs": [],
+      "note": "Spanish 'traer' means bring here and 'llevar' means take there. Italian 'portare' and Catalan 'portar' cover both.",
+      "forms": {
+        "en": {
+          "lemma": "Can I bring a friend?"
+        },
+        "fr": {
+          "lemma": "Je peux amener un ami ?"
+        },
+        "ar": {
+          "lemma": "هل يمكنني أن أحضر صديقاً؟",
+          "vocalized": "هَلْ يُمْكِنُنِي أَنْ أُحْضِرَ صَدِيقًا؟"
+        },
+        "es": {
+          "lemma": "¿Puedo traer a alguien?",
+          "ipa": "ˈpweðo tɾaˈeɾ a alˈɣjen"
+        },
+        "ca": {
+          "lemma": "Puc portar algú?",
+          "ipa": "ˈpuk pɔrˈta əlˈɣu"
+        },
+        "it": {
+          "lemma": "Posso portare un amico?",
+          "ipa": "ˈpɔsso porˈtaːre un aˈmiko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'traer' (bring here) and Italian 'portare' (carry, bring, take) split the meaning differently."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I bring a friend tomorrow?",
+            "fr": "Je peux amener un ami demain ?",
+            "ar": "هل يمكنني أن أحضر صديقاً غداً؟",
+            "es": "¿[Puedo traer] a alguien mañana?",
+            "ca": "[Puc portar] algú demà?",
+            "it": "[Posso portare] un amico domani?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's a party, you can bring a friend.",
+            "fr": "C'est une fête, tu peux amener un ami.",
+            "ar": "إنها حفلة، يمكنك أن تحضر صديقاً.",
+            "es": "Es una fiesta, [puedes traer] a un amigo.",
+            "ca": "És una festa, [pots portar] un amic.",
+            "it": "È una festa, [puoi portare] un amico."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.whats_the_plan",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "what are your plans?",
+      "packs": [],
+      "note": "In Spain 'tener plan' often means you have a date or a romantic plan. Context decides.",
+      "forms": {
+        "en": {
+          "lemma": "What are your plans?"
+        },
+        "fr": {
+          "lemma": "Tu as des projets ?"
+        },
+        "ar": {
+          "lemma": "ما خططك؟",
+          "vocalized": "مَا خُطَطُكَ؟"
+        },
+        "es": {
+          "lemma": "¿Qué planes tienes?",
+          "ipa": "ke ˈplanes ˈtjenes"
+        },
+        "ca": {
+          "lemma": "Quins plans tens?",
+          "ipa": "ˈkins ˈplans ˈtɛns"
+        },
+        "it": {
+          "lemma": "Che programmi hai?",
+          "ipa": "ke pɾoˈɡrammi ˈai"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "plan and plan are the same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Any plans for the weekend?",
+            "fr": "Tu as des projets pour le week-end ?",
+            "ar": "هل لديك خطط لعطلة نهاية الأسبوع؟",
+            "es": "¿[Qué planes tienes] para el fin de semana?",
+            "ca": "[Quins plans tens] per al cap de setmana?",
+            "it": "[Che programmi hai] per il weekend?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have no plans tonight. What are your plans?",
+            "fr": "Je n'ai rien ce soir. Tu as des projets ?",
+            "ar": "لا أملك شيئاً الليلة. ما خططك؟",
+            "es": "Esta noche no tengo nada. ¿[Qué planes tienes]?",
+            "ca": "Aquesta nit no tinc res. [Quins plans tens]?",
+            "it": "Stasera non ho niente. [Che programmi hai]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.im_free",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "I'm free",
+      "packs": [],
+      "note": "Use it to accept a plan. 'Libre' is the same word in Spanish and French.",
+      "forms": {
+        "en": {
+          "lemma": "I'm free"
+        },
+        "fr": {
+          "lemma": "Je suis libre"
+        },
+        "ar": {
+          "lemma": "أنا متفرغ",
+          "vocalized": "أَنَا مُتَفَرِّغٌ"
+        },
+        "es": {
+          "lemma": "Estoy libre",
+          "ipa": "esˈtoj ˈliβɾe"
+        },
+        "ca": {
+          "lemma": "Estic lliure",
+          "ipa": "əsˈtik ˈʎuɾə"
+        },
+        "it": {
+          "lemma": "Sono libero",
+          "alt": [
+            "Sono libera"
+          ],
+          "ipa": "ˈsɔno liˈbɛro"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "fr",
+            "ca",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "liber",
+          "gloss": "free",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "libre is spelled and used the same way in both languages."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Friday? I'm free after six.",
+            "fr": "Vendredi ? Je suis libre après dix-huit heures.",
+            "ar": "الجمعة؟ أنا متفرغ بعد السادسة.",
+            "es": "¿El viernes? [Estoy libre] después de las seis.",
+            "ca": "Divendres? [Estic lliure] després de les sis.",
+            "it": "Venerdì? [Sono libera] dopo le sei."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Are you free this afternoon?",
+            "fr": "Tu es libre cet après-midi ?",
+            "ar": "هل أنت متفرغ هذا المساء؟",
+            "es": "¿[Estás libre] esta tarde?",
+            "ca": "[Estàs lliure] aquesta tarda?",
+            "it": "[Sei libero] questo pomeriggio?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.maybe_next_time",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "maybe next time",
+      "packs": [],
+      "note": "A soft decline that keeps the friendship warm. Spanish 'otra vez será' means 'it will be another time'.",
+      "forms": {
+        "en": {
+          "lemma": "Maybe next time"
+        },
+        "fr": {
+          "lemma": "Une autre fois"
+        },
+        "ar": {
+          "lemma": "في المرة القادمة",
+          "vocalized": "فِي الْمَرَّةِ الْقَادِمَةِ"
+        },
+        "es": {
+          "lemma": "Otra vez será",
+          "ipa": "ˈotɾa ˈβes seˈɾa"
+        },
+        "ca": {
+          "lemma": "Una altra vegada",
+          "ipa": "ˈuna ˈaltɾə βəˈɣaðə"
+        },
+        "it": {
+          "lemma": "La prossima volta",
+          "ipa": "la prosˈsima ˈvɔlta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'otra vez será' (another time will be) and Italian 'la prossima volta' (the next time) say the same with different structures."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Thanks, but I'm too tired. Maybe next time!",
+            "fr": "Merci, mais je suis trop fatiguée. Une autre fois !",
+            "ar": "شكراً، لكنني متعبة جداً. في المرة القادمة!",
+            "es": "Gracias, pero estoy muy cansada. ¡[Otra vez será]!",
+            "ca": "Gràcies, però estic molt cansada. [Una altra vegada]!",
+            "it": "Grazie, ma sono troppo stanca. [La prossima volta]!"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, I finish late. Some other time, then.",
+            "fr": "Désolé, je finis tard. Une autre fois, alors.",
+            "ar": "آسف، أنتهي متأخراً. في وقت آخر إذن.",
+            "es": "Lo siento, salgo tarde. [Otra vez será].",
+            "ca": "Ho sento, surto tard. [Una altra vegada].",
+            "it": "Mi dispiace, finisco tardi. [Un'altra volta]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.make_yourself_at_home",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "gloss_en": "make yourself at home",
+      "packs": [],
+      "note": "Said when someone arrives. Spanish 'cómodo' and Italian 'comodo' come from the same Latin word for comfortable.",
+      "forms": {
+        "en": {
+          "lemma": "Make yourself at home"
+        },
+        "fr": {
+          "lemma": "Fais comme chez toi"
+        },
+        "ar": {
+          "lemma": "اعتبر نفسك في بيتك",
+          "vocalized": "اِعْتَبِرْ نَفْسَكَ فِي بَيْتِكَ"
+        },
+        "es": {
+          "lemma": "Ponte cómodo",
+          "ipa": "ˈponte ˈkomoðo"
+        },
+        "ca": {
+          "lemma": "Posa't còmode",
+          "ipa": "puˈsat ˈkɔmədə"
+        },
+        "it": {
+          "lemma": "Fa' come a casa tua",
+          "ipa": "fa ˈkome a ˈkasa ˈtua"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "it",
+            "ca",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "commodus",
+          "gloss": "convenient, comfortable",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cómodo and comodo both come from Latin commodus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come in, make yourself at home!",
+            "fr": "Entre, fais comme chez toi !",
+            "ar": "تفضل، اعتبر نفسك في بيتك!",
+            "es": "Pasa, [ponte cómodo].",
+            "ca": "Passa, [posa't còmode].",
+            "it": "Entra, [fa' come a casa tua]!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Sit down, make yourself at home, I'll get the drinks.",
+            "fr": "Assieds-toi, fais comme chez toi, je vais chercher à boire.",
+            "ar": "اجلس، اعتبر نفسك في بيتك، سأحضر المشروبات.",
+            "es": "Siéntate, [ponte cómodo], que voy por las bebidas.",
+            "ca": "Seu, [posa't còmode], que vaig a buscar les begudes.",
+            "it": "Siediti, [fa' come a casa tua], che vado a prendere da bere."
+          }
+        }
+      ]
+    },
+    {
+      "id": "social.come_over",
+      "subtheme": "invitations",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "want to come over?",
+      "packs": [],
+      "note": "Casual invitation to someone's home. 'Pasarse por casa' means to drop by.",
+      "forms": {
+        "en": {
+          "lemma": "Want to come over?"
+        },
+        "fr": {
+          "lemma": "Tu passes à la maison ?"
+        },
+        "ar": {
+          "lemma": "هل تمر علينا؟",
+          "vocalized": "هَلْ تَمُرُّ عَلَيْنَا؟"
+        },
+        "es": {
+          "lemma": "¿Te pasas por casa?",
+          "ipa": "te ˈpasas poɾ ˈkasa"
+        },
+        "ca": {
+          "lemma": "Véns a casa?",
+          "ipa": "ˈβɛns a ˈkasa"
+        },
+        "it": {
+          "lemma": "Passa da me?",
+          "ipa": "ˈpassa da ˈme"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "passus",
+          "gloss": "step",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pasar and passare come from Latin passus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Want to come over tonight?",
+            "fr": "Tu passes à la maison ce soir ?",
+            "ar": "هل تمر علينا الليلة؟",
+            "es": "¿[Te pasas por casa] esta noche?",
+            "ca": "[Véns a casa] aquesta nit?",
+            "it": "[Passa da me] stasera?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm making paella. Come over at two.",
+            "fr": "Je fais une paella. Passe à la maison à deux heures.",
+            "ar": "أعدّ البايلا. تعال إلى البيت الساعة الثانية.",
+            "es": "Hago una paella. [Pásate por casa] a las dos.",
+            "ca": "Faig una paella. [Vine a casa] a les dues.",
+            "it": "Faccio una paella. [Vieni da me] alle due."
+          }
+        }
+      ]
+    }
+  ]
+}

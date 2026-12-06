@@ -10,36 +10,88 @@
       "freq": 5,
       "emoji": "📖",
       "gloss_en": "library",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "On campus the library is often a big study hall as much as a place to borrow books. Hours shrink or stretch during exam season. Ask for the 'sala de estudio' or 'sala studio' if you need a quiet spot.",
       "forms": {
-        "en": {"lemma": "library"},
-        "fr": {"lemma": "bibliothèque", "gender": "f", "article": "la", "plural": "bibliothèques"},
-        "ar": {"lemma": "مكتبة", "vocalized": "مَكْتَبَة", "gender": "f"},
-        "es": {"lemma": "biblioteca", "gender": "f", "article": "la", "plural": "bibliotecas", "ipa": "biβlioˈteka", "alt": ["bib"]},
-        "ca": {"lemma": "biblioteca", "gender": "f", "article": "la", "plural": "biblioteques", "ipa": "biblioˈtɛkə"},
-        "it": {"lemma": "biblioteca", "gender": "f", "article": "la", "plural": "biblioteche", "ipa": "biblioˈteka"}
+        "en": {
+          "lemma": "library"
+        },
+        "fr": {
+          "lemma": "bibliothèque",
+          "gender": "f",
+          "article": "la",
+          "plural": "bibliothèques"
+        },
+        "ar": {
+          "lemma": "مكتبة",
+          "vocalized": "مَكْتَبَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "biblioteca",
+          "gender": "f",
+          "article": "la",
+          "plural": "bibliotecas",
+          "ipa": "biβlioˈteka",
+          "alt": [
+            "bib"
+          ]
+        },
+        "ca": {
+          "lemma": "biblioteca",
+          "gender": "f",
+          "article": "la",
+          "plural": "biblioteques",
+          "ipa": "biblioˈtɛkə"
+        },
+        "it": {
+          "lemma": "biblioteca",
+          "gender": "f",
+          "article": "la",
+          "plural": "biblioteche",
+          "ipa": "biblioˈteka"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "biblioteca ~ bibliothèque, same Greek root."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "biblioteca is the same word in Spanish and Italian."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "biblioteca ~ bibliothèque, same Greek root."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "biblioteca is the same word in Spanish and Italian."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "See you at the library at four.",
-          "fr": "On se retrouve à la bibliothèque à seize heures.",
-          "ar": "أراك في المكتبة الساعة الرابعة.",
-          "es": "Nos vemos en la [biblioteca] a las cuatro.",
-          "ca": "Ens veiem a la [biblioteca] a les quatre.",
-          "it": "Ci vediamo in [biblioteca] alle quattro."}},
-        {"register": "neutral", "text": {
-          "en": "The library stays open until ten during exam season.",
-          "fr": "La bibliothèque ouvre jusqu'à vingt-deux heures pendant les examens.",
-          "ar": "تبقى المكتبة مفتوحة حتى العاشرة في موسم الامتحانات.",
-          "es": "La [biblioteca] abre hasta las diez en época de exámenes.",
-          "ca": "La [biblioteca] obre fins a les deu a l'època d'exàmens.",
-          "it": "La [biblioteca] resta aperta fino alle dieci durante gli esami."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "See you at the library at four.",
+            "fr": "On se retrouve à la bibliothèque à seize heures.",
+            "ar": "أراك في المكتبة الساعة الرابعة.",
+            "es": "Nos vemos en la [biblioteca] a las cuatro.",
+            "ca": "Ens veiem a la [biblioteca] a les quatre.",
+            "it": "Ci vediamo in [biblioteca] alle quattro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The library stays open until ten during exam season.",
+            "fr": "La bibliothèque ouvre jusqu'à vingt-deux heures pendant les examens.",
+            "ar": "تبقى المكتبة مفتوحة حتى العاشرة في موسم الامتحانات.",
+            "es": "La [biblioteca] abre hasta las diez en época de exámenes.",
+            "ca": "La [biblioteca] obre fins a les deu a l'època d'exàmens.",
+            "it": "La [biblioteca] resta aperta fino alle dieci durante gli esami."
+          }
+        }
       ]
     },
     {
@@ -53,33 +105,67 @@
       "packs": [],
       "note": "Estudiante and studente both come from the same verb. In French, 'étudier' means to study and 'étudiant' is a university student; at school they say 'élève'.",
       "forms": {
-        "en": {"lemma": "to study"},
-        "fr": {"lemma": "étudier"},
-        "ar": {"lemma": "درس", "vocalized": "دَرَسَ"},
-        "es": {"lemma": "estudiar", "ipa": "estuˈðjaɾ"},
-        "ca": {"lemma": "estudiar", "ipa": "əstuˈðiaɾ"},
-        "it": {"lemma": "studiare", "ipa": "studiˈare"}
+        "en": {
+          "lemma": "to study"
+        },
+        "fr": {
+          "lemma": "étudier"
+        },
+        "ar": {
+          "lemma": "درس",
+          "vocalized": "دَرَسَ"
+        },
+        "es": {
+          "lemma": "estudiar",
+          "ipa": "estuˈðjaɾ"
+        },
+        "ca": {
+          "lemma": "estudiar",
+          "ipa": "əstuˈðiaɾ"
+        },
+        "it": {
+          "lemma": "studiare",
+          "ipa": "studiˈare"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "estudiar ~ étudier, both from Latin studere."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "estudiar ~ studiare."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "estudiar ~ étudier, both from Latin studere."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "estudiar ~ studiare."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I have to study all afternoon.",
-          "fr": "Je dois étudier toute l'après-midi.",
-          "ar": "عليّ أن أدرس طوال فترة ما بعد الظهر.",
-          "es": "Tengo que [estudiar] toda la tarde.",
-          "ca": "He d'[estudiar] tota la tarda.",
-          "it": "Devo [studiare] tutto il pomeriggio."}},
-        {"register": "neutral", "text": {
-          "en": "Where do you usually study, at home or at the library?",
-          "fr": "Où étudies-tu d'habitude, chez toi ou à la bibliothèque ?",
-          "ar": "أين تدرس عادةً، في البيت أم في المكتبة؟",
-          "es": "¿Dónde [estudias] normalmente, en casa o en la biblioteca?",
-          "ca": "On [estudies] normalment, a casa o a la biblioteca?",
-          "it": "Dove [studi] di solito, a casa o in biblioteca?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have to study all afternoon.",
+            "fr": "Je dois étudier toute l'après-midi.",
+            "ar": "عليّ أن أدرس طوال فترة ما بعد الظهر.",
+            "es": "Tengo que [estudiar] toda la tarde.",
+            "ca": "He d'[estudiar] tota la tarda.",
+            "it": "Devo [studiare] tutto il pomeriggio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where do you usually study, at home or at the library?",
+            "fr": "Où étudies-tu d'habitude, chez toi ou à la bibliothèque ?",
+            "ar": "أين تدرس عادةً، في البيت أم في المكتبة؟",
+            "es": "¿Dónde [estudias] normalmente, en casa o en la biblioteca?",
+            "ca": "On [estudies] normalment, a casa o a la biblioteca?",
+            "it": "Dove [studi] di solito, a casa o in biblioteca?"
+          }
+        }
       ]
     },
     {
@@ -93,32 +179,74 @@
       "packs": [],
       "note": "Silent rooms with desks, often bookable online. Keep your voice down and don't leave bags on empty seats for long. Italians often say 'sala studio'.",
       "forms": {
-        "en": {"lemma": "study room"},
-        "fr": {"lemma": "salle de lecture", "gender": "f", "article": "la", "plural": "salles de lecture"},
-        "ar": {"lemma": "قاعة الدراسة", "vocalized": "قَاعَة اَلدِّرَاسَة", "gender": "f"},
-        "es": {"lemma": "sala de estudio", "gender": "f", "article": "la", "plural": "salas de estudio", "ipa": "ˈsala ðe esˈtuðjo"},
-        "ca": {"lemma": "sala d'estudi", "gender": "f", "article": "la", "plural": "sales d'estudi", "ipa": "ˈsalə desˈtudi"},
-        "it": {"lemma": "sala studio", "gender": "f", "article": "la", "plural": "sale studio", "ipa": "ˈsala ˈstudjo"}
+        "en": {
+          "lemma": "study room"
+        },
+        "fr": {
+          "lemma": "salle de lecture",
+          "gender": "f",
+          "article": "la",
+          "plural": "salles de lecture"
+        },
+        "ar": {
+          "lemma": "قاعة الدراسة",
+          "vocalized": "قَاعَة اَلدِّرَاسَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "sala de estudio",
+          "gender": "f",
+          "article": "la",
+          "plural": "salas de estudio",
+          "ipa": "ˈsala ðe esˈtuðjo"
+        },
+        "ca": {
+          "lemma": "sala d'estudi",
+          "gender": "f",
+          "article": "la",
+          "plural": "sales d'estudi",
+          "ipa": "ˈsalə desˈtudi"
+        },
+        "it": {
+          "lemma": "sala studio",
+          "gender": "f",
+          "article": "la",
+          "plural": "sale studio",
+          "ipa": "ˈsala ˈstudjo"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "sala ~ sala, the same word. Study room is different from 'salón'."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "sala ~ sala, the same word. Study room is different from 'salón'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I booked a study room for tomorrow.",
-          "fr": "J'ai réservé une salle de lecture pour demain.",
-          "ar": "حجزت قاعة دراسة ليوم غد.",
-          "es": "He reservado una [sala de estudio] para mañana.",
-          "ca": "He reservat una [sala d'estudi] per demà.",
-          "it": "Ho prenotato una [sala studio] per domani."}},
-        {"register": "neutral", "text": {
-          "en": "In the study room you have to keep quiet.",
-          "fr": "Dans la salle de lecture, il faut rester silencieux.",
-          "ar": "في قاعة الدراسة يجب أن تلتزم الصمت.",
-          "es": "En la [sala de estudio] hay que estar en silencio.",
-          "ca": "A la [sala d'estudi] cal estar en silenci.",
-          "it": "Nella [sala studio] bisogna stare in silenzio."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I booked a study room for tomorrow.",
+            "fr": "J'ai réservé une salle de lecture pour demain.",
+            "ar": "حجزت قاعة دراسة ليوم غد.",
+            "es": "He reservado una [sala de estudio] para mañana.",
+            "ca": "He reservat una [sala d'estudi] per demà.",
+            "it": "Ho prenotato una [sala studio] per domani."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "In the study room you have to keep quiet.",
+            "fr": "Dans la salle de lecture, il faut rester silencieux.",
+            "ar": "في قاعة الدراسة يجب أن تلتزم الصمت.",
+            "es": "En la [sala de estudio] hay que estar en silencio.",
+            "ca": "A la [sala d'estudi] cal estar en silenci.",
+            "it": "Nella [sala studio] bisogna stare in silenzio."
+          }
+        }
       ]
     },
     {
@@ -132,32 +260,74 @@
       "packs": [],
       "note": "The syllabus lists the 'bibliografía básica' (Spain) or 'bibliografia' (Italy). Check the library first, because many books are there or available online before you buy.",
       "forms": {
-        "en": {"lemma": "textbook"},
-        "fr": {"lemma": "manuel", "gender": "m", "article": "le", "plural": "manuels"},
-        "ar": {"lemma": "كتاب جامعي", "vocalized": "كِتَاب جَامِعِيّ", "gender": "m"},
-        "es": {"lemma": "libro de texto", "gender": "m", "article": "el", "plural": "libros de texto", "ipa": "ˈlibɾo ðe ˈteksto"},
-        "ca": {"lemma": "llibre de text", "gender": "m", "article": "el", "plural": "llibres de text", "ipa": "ˈʎiβɾə də ˈtɛkst"},
-        "it": {"lemma": "libro di testo", "gender": "m", "article": "il", "plural": "libri di testo", "ipa": "ˈlibro di ˈtɛsto"}
+        "en": {
+          "lemma": "textbook"
+        },
+        "fr": {
+          "lemma": "manuel",
+          "gender": "m",
+          "article": "le",
+          "plural": "manuels"
+        },
+        "ar": {
+          "lemma": "كتاب جامعي",
+          "vocalized": "كِتَاب جَامِعِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "libro de texto",
+          "gender": "m",
+          "article": "el",
+          "plural": "libros de texto",
+          "ipa": "ˈlibɾo ðe ˈteksto"
+        },
+        "ca": {
+          "lemma": "llibre de text",
+          "gender": "m",
+          "article": "el",
+          "plural": "llibres de text",
+          "ipa": "ˈʎiβɾə də ˈtɛkst"
+        },
+        "it": {
+          "lemma": "libro di testo",
+          "gender": "m",
+          "article": "il",
+          "plural": "libri di testo",
+          "ipa": "ˈlibro di ˈtɛsto"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "es 'manual' is also a handbook, but at uni say 'libro de texto'. French 'manuel' is the textbook."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "es 'manual' is also a handbook, but at uni say 'libro de texto'. French 'manuel' is the textbook."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Do you already have the textbook?",
-          "fr": "Tu as déjà le manuel ?",
-          "ar": "هل معك الكتاب الجامعي بعد؟",
-          "es": "¿Ya tienes el [libro de texto]?",
-          "ca": "Ja tens el [llibre de text]?",
-          "it": "Hai già il [libro di testo]?"}},
-        {"register": "neutral", "text": {
-          "en": "The textbook is in the library, for use on site only.",
-          "fr": "Le manuel est à la bibliothèque, en consultation sur place.",
-          "ar": "الكتاب الجامعي موجود في المكتبة للاطلاع داخلها فقط.",
-          "es": "El [libro de texto] está en la biblioteca, solo para consultar allí.",
-          "ca": "El [llibre de text] és a la biblioteca, només per consultar-lo allà.",
-          "it": "Il [libro di testo] è in biblioteca, solo da consultare in sede."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you already have the textbook?",
+            "fr": "Tu as déjà le manuel ?",
+            "ar": "هل معك الكتاب الجامعي بعد؟",
+            "es": "¿Ya tienes el [libro de texto]?",
+            "ca": "Ja tens el [llibre de text]?",
+            "it": "Hai già il [libro di testo]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The textbook is in the library, for use on site only.",
+            "fr": "Le manuel est à la bibliothèque, en consultation sur place.",
+            "ar": "الكتاب الجامعي موجود في المكتبة للاطلاع داخلها فقط.",
+            "es": "El [libro de texto] está en la biblioteca, solo para consultar allí.",
+            "ca": "El [llibre de text] és a la biblioteca, només per consultar-lo allà.",
+            "it": "Il [libro di testo] è in biblioteca, solo da consultare in sede."
+          }
+        }
       ]
     },
     {
@@ -171,32 +341,64 @@
       "packs": [],
       "note": "You borrow with your student or library card. Ask at the desk how many books you can take and for how long, since loan periods differ by book type.",
       "forms": {
-        "en": {"lemma": "to borrow"},
-        "fr": {"lemma": "emprunter"},
-        "ar": {"lemma": "استعار", "vocalized": "اِسْتَعَارَ"},
-        "es": {"lemma": "sacar en préstamo", "ipa": "saˈkaɾ en ˈpɾestamo", "alt": ["pedir prestado"]},
-        "ca": {"lemma": "demanar en préstec", "ipa": "dəˈmanə en pɾəˈstɛk"},
-        "it": {"lemma": "prendere in prestito", "ipa": "ˈprɛndere in prəˈstito"}
+        "en": {
+          "lemma": "to borrow"
+        },
+        "fr": {
+          "lemma": "emprunter"
+        },
+        "ar": {
+          "lemma": "استعار",
+          "vocalized": "اِسْتَعَارَ"
+        },
+        "es": {
+          "lemma": "sacar en préstamo",
+          "ipa": "saˈkaɾ en ˈpɾestamo",
+          "alt": [
+            "pedir prestado"
+          ]
+        },
+        "ca": {
+          "lemma": "demanar en préstec",
+          "ipa": "dəˈmanə en pɾəˈstɛk"
+        },
+        "it": {
+          "lemma": "prendere in prestito",
+          "ipa": "ˈprɛndere in prəˈstito"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "préstamo ~ prestito, both from Latin praestare (to lend)."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "préstamo ~ prestito, both from Latin praestare (to lend)."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Can I borrow this book?",
-          "fr": "Je peux emprunter ce livre ?",
-          "ar": "هل يمكنني أن أستعير هذا الكتاب؟",
-          "es": "¿Puedo [sacar en préstamo] este libro?",
-          "ca": "Puc [demanar en préstec] aquest llibre?",
-          "it": "Posso [prendere in prestito] questo libro?"}},
-        {"register": "neutral", "text": {
-          "en": "You can borrow up to five books at a time.",
-          "fr": "Tu peux emprunter jusqu'à cinq livres à la fois.",
-          "ar": "يمكنك استعارة خمسة كتب في المرة الواحدة.",
-          "es": "Puedes [sacar en préstamo] hasta cinco libros a la vez.",
-          "ca": "Pots [demanar en préstec] fins a cinc llibres alhora.",
-          "it": "Puoi [prendere in prestito] fino a cinque libri alla volta."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I borrow this book?",
+            "fr": "Je peux emprunter ce livre ?",
+            "ar": "هل يمكنني أن أستعير هذا الكتاب؟",
+            "es": "¿Puedo [sacar en préstamo] este libro?",
+            "ca": "Puc [demanar en préstec] aquest llibre?",
+            "it": "Posso [prendere in prestito] questo libro?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You can borrow up to five books at a time.",
+            "fr": "Tu peux emprunter jusqu'à cinq livres à la fois.",
+            "ar": "يمكنك استعارة خمسة كتب في المرة الواحدة.",
+            "es": "Puedes [sacar en préstamo] hasta cinco libros a la vez.",
+            "ca": "Pots [demanar en préstec] fins a cinc llibres alhora.",
+            "it": "Puoi [prendere in prestito] fino a cinque libri alla volta."
+          }
+        }
       ]
     },
     {
@@ -207,35 +409,79 @@
       "freq": 4,
       "emoji": "🎫",
       "gloss_en": "library card",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "Your student card often works as your library card. If it doesn't, ask at the desk first. Without it you can usually still read on site.",
       "forms": {
-        "en": {"lemma": "library card"},
-        "fr": {"lemma": "carte de bibliothèque", "gender": "f", "article": "la", "plural": "cartes de bibliothèque"},
-        "ar": {"lemma": "بطاقة المكتبة", "vocalized": "بِطَاقَة اَلْمَكْتَبَة", "gender": "f"},
-        "es": {"lemma": "carné de biblioteca", "gender": "m", "article": "el", "plural": "carnés de biblioteca", "ipa": "kaɾˈne ðe biβlioˈteka"},
-        "ca": {"lemma": "carnet de biblioteca", "gender": "m", "article": "el", "plural": "carnets de biblioteca", "ipa": "kəɾˈnɛt də biblioˈtɛkə"},
-        "it": {"lemma": "tessera della biblioteca", "gender": "f", "article": "la", "plural": "tessere delle biblioteche", "ipa": "ˈtessera ˈdɛlla biblioˈteka"}
+        "en": {
+          "lemma": "library card"
+        },
+        "fr": {
+          "lemma": "carte de bibliothèque",
+          "gender": "f",
+          "article": "la",
+          "plural": "cartes de bibliothèque"
+        },
+        "ar": {
+          "lemma": "بطاقة المكتبة",
+          "vocalized": "بِطَاقَة اَلْمَكْتَبَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "carné de biblioteca",
+          "gender": "m",
+          "article": "el",
+          "plural": "carnés de biblioteca",
+          "ipa": "kaɾˈne ðe biβlioˈteka"
+        },
+        "ca": {
+          "lemma": "carnet de biblioteca",
+          "gender": "m",
+          "article": "el",
+          "plural": "carnets de biblioteca",
+          "ipa": "kəɾˈnɛt də biblioˈtɛkə"
+        },
+        "it": {
+          "lemma": "tessera della biblioteca",
+          "gender": "f",
+          "article": "la",
+          "plural": "tessere delle biblioteche",
+          "ipa": "ˈtessera ˈdɛlla biblioˈteka"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "divergent", "note": "es 'carné' vs fr 'carte'. The French word for card is 'carte', so 'carte de bibliothèque'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "es 'carné' vs fr 'carte'. The French word for card is 'carte', so 'carte de bibliothèque'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I left my library card at home.",
-          "fr": "J'ai oublié ma carte de bibliothèque à la maison.",
-          "ar": "نسيت بطاقة المكتبة في البيت.",
-          "es": "Olvidé el [carné] de biblioteca en casa.",
-          "ca": "He oblidat el [carnet] de biblioteca a casa.",
-          "it": "Ho dimenticato la [tessera] della biblioteca a casa."}},
-        {"register": "neutral", "text": {
-          "en": "Without a library card you can't borrow books.",
-          "fr": "Sans carte de bibliothèque, tu ne peux pas emprunter de livres.",
-          "ar": "بدون بطاقة المكتبة لا يمكنك استعارة الكتب.",
-          "es": "Sin el [carné] de biblioteca no puedes sacar libros.",
-          "ca": "Sense el [carnet] de biblioteca no pots demanar llibres.",
-          "it": "Senza la [tessera] della biblioteca non puoi prendere libri."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I left my library card at home.",
+            "fr": "J'ai oublié ma carte de bibliothèque à la maison.",
+            "ar": "نسيت بطاقة المكتبة في البيت.",
+            "es": "Olvidé el [carné] de biblioteca en casa.",
+            "ca": "He oblidat el [carnet] de biblioteca a casa.",
+            "it": "Ho dimenticato la [tessera] della biblioteca a casa."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Without a library card you can't borrow books.",
+            "fr": "Sans carte de bibliothèque, tu ne peux pas emprunter de livres.",
+            "ar": "بدون بطاقة المكتبة لا يمكنك استعارة الكتب.",
+            "es": "Sin el [carné] de biblioteca no puedes sacar libros.",
+            "ca": "Sense el [carnet] de biblioteca no pots demanar llibres.",
+            "it": "Senza la [tessera] della biblioteca non puoi prendere libri."
+          }
+        }
       ]
     },
     {
@@ -249,33 +495,67 @@
       "packs": [],
       "note": "Spanish 'repasar' also means to iron clothes. Don't use French 'repasser' (which means iron) for study. French 'réviser' and English 'revise' are the study sense.",
       "forms": {
-        "en": {"lemma": "to revise"},
-        "fr": {"lemma": "réviser"},
-        "ar": {"lemma": "راجع", "vocalized": "رَاجَعَ"},
-        "es": {"lemma": "repasar", "ipa": "repaˈsaɾ"},
-        "ca": {"lemma": "repassar", "ipa": "ɾəpəˈsa"},
-        "it": {"lemma": "ripassare", "ipa": "ripasˈsare"}
+        "en": {
+          "lemma": "to revise"
+        },
+        "fr": {
+          "lemma": "réviser"
+        },
+        "ar": {
+          "lemma": "راجع",
+          "vocalized": "رَاجَعَ"
+        },
+        "es": {
+          "lemma": "repasar",
+          "ipa": "repaˈsaɾ"
+        },
+        "ca": {
+          "lemma": "repassar",
+          "ipa": "ɾəpəˈsa"
+        },
+        "it": {
+          "lemma": "ripassare",
+          "ipa": "ripasˈsare"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "false_friend", "note": "es 'repasar' looks like fr 'repasser', but fr 'repasser' means to iron. The study sense in French is 'réviser'."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "repasar ~ ripassare, same Latin root (passare, to pass over)."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es 'repasar' looks like fr 'repasser', but fr 'repasser' means to iron. The study sense in French is 'réviser'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "repasar ~ ripassare, same Latin root (passare, to pass over)."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Tonight I have to revise for the exam.",
-          "fr": "Ce soir, je dois réviser pour l'examen.",
-          "ar": "عليّ أن أراجع الليلة للامتحان.",
-          "es": "Esta noche tengo que [repasar] para el examen.",
-          "ca": "Aquesta nit he de [repassar] per a l'examen.",
-          "it": "Stasera devo [ripassare] per l'esame."}},
-        {"register": "neutral", "text": {
-          "en": "It's better to revise every week, not all the night before.",
-          "fr": "Il vaut mieux réviser chaque semaine, pas tout la veille.",
-          "ar": "من الأفضل أن تراجع كل أسبوع، لا كل شيء في الليلة الأخيرة.",
-          "es": "Es mejor [repasar] cada semana, no todo la noche antes.",
-          "ca": "És millor [repassar] cada setmana, no tot la nit abans.",
-          "it": "È meglio [ripassare] ogni settimana, non tutto all'ultimo."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Tonight I have to revise for the exam.",
+            "fr": "Ce soir, je dois réviser pour l'examen.",
+            "ar": "عليّ أن أراجع الليلة للامتحان.",
+            "es": "Esta noche tengo que [repasar] para el examen.",
+            "ca": "Aquesta nit he de [repassar] per a l'examen.",
+            "it": "Stasera devo [ripassare] per l'esame."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's better to revise every week, not all the night before.",
+            "fr": "Il vaut mieux réviser chaque semaine, pas tout la veille.",
+            "ar": "من الأفضل أن تراجع كل أسبوع، لا كل شيء في الليلة الأخيرة.",
+            "es": "Es mejor [repasar] cada semana, no todo la noche antes.",
+            "ca": "És millor [repassar] cada setmana, no tot la nit abans.",
+            "it": "È meglio [ripassare] ogni settimana, non tutto all'ultimo."
+          }
+        }
       ]
     },
     {
@@ -289,32 +569,74 @@
       "packs": [],
       "note": "Spanish 'ensayo' also means a trial or rehearsal. The French 'essai' is a trial or attempt, not a school essay. In French uni talk you write a 'dissertation'.",
       "forms": {
-        "en": {"lemma": "essay"},
-        "fr": {"lemma": "dissertation", "gender": "f", "article": "la", "plural": "dissertations"},
-        "ar": {"lemma": "مقال", "vocalized": "مَقَال", "gender": "m"},
-        "es": {"lemma": "ensayo", "gender": "m", "article": "el", "plural": "ensayos", "ipa": "enˈsajo"},
-        "ca": {"lemma": "assaig", "gender": "m", "article": "l'", "plural": "assaigs", "ipa": "əˈsajt͡ʃ"},
-        "it": {"lemma": "saggio", "gender": "m", "article": "il", "plural": "saggi", "ipa": "ˈsaddʒo"}
+        "en": {
+          "lemma": "essay"
+        },
+        "fr": {
+          "lemma": "dissertation",
+          "gender": "f",
+          "article": "la",
+          "plural": "dissertations"
+        },
+        "ar": {
+          "lemma": "مقال",
+          "vocalized": "مَقَال",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ensayo",
+          "gender": "m",
+          "article": "el",
+          "plural": "ensayos",
+          "ipa": "enˈsajo"
+        },
+        "ca": {
+          "lemma": "assaig",
+          "gender": "m",
+          "article": "l'",
+          "plural": "assaigs",
+          "ipa": "əˈsajt͡ʃ"
+        },
+        "it": {
+          "lemma": "saggio",
+          "gender": "m",
+          "article": "il",
+          "plural": "saggi",
+          "ipa": "ˈsaddʒo"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "false_friend", "note": "es 'ensayo' = school essay. fr 'essai' = a trial or attempt. Use 'dissertation' in French."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es 'ensayo' = school essay. fr 'essai' = a trial or attempt. Use 'dissertation' in French."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I have to write a three-thousand-word essay.",
-          "fr": "Je dois rédiger une dissertation de trois mille mots.",
-          "ar": "عليّ أن أكتب مقالًا من ثلاثة آلاف كلمة.",
-          "es": "Tengo que escribir un [ensayo] de tres mil palabras.",
-          "ca": "Haig d'escriure un [assaig] de tres mil paraules.",
-          "it": "Devo scrivere un [saggio] di tremila parole."}},
-        {"register": "neutral", "text": {
-          "en": "The essay is submitted as a PDF on the platform.",
-          "fr": "La dissertation se rend en PDF sur la plateforme.",
-          "ar": "يُسلَّم المقال بصيغة PDF عبر المنصة.",
-          "es": "El [ensayo] se entrega en PDF por la plataforma.",
-          "ca": "L'[assaig] es lliura en PDF per la plataforma.",
-          "it": "Il [saggio] va consegnato in PDF sulla piattaforma."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have to write a three-thousand-word essay.",
+            "fr": "Je dois rédiger une dissertation de trois mille mots.",
+            "ar": "عليّ أن أكتب مقالًا من ثلاثة آلاف كلمة.",
+            "es": "Tengo que escribir un [ensayo] de tres mil palabras.",
+            "ca": "Haig d'escriure un [assaig] de tres mil paraules.",
+            "it": "Devo scrivere un [saggio] di tremila parole."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The essay is submitted as a PDF on the platform.",
+            "fr": "La dissertation se rend en PDF sur la plateforme.",
+            "ar": "يُسلَّم المقال بصيغة PDF عبر المنصة.",
+            "es": "El [ensayo] se entrega en PDF por la plataforma.",
+            "ca": "L'[assaig] es lliura en PDF per la plataforma.",
+            "it": "Il [saggio] va consegnato in PDF sulla piattaforma."
+          }
+        }
       ]
     },
     {
@@ -328,33 +650,83 @@
       "packs": [],
       "note": "For a bachelor or master's, Spain says TFG or TFM (trabajo de fin de grado or máster). 'Tesis' is a PhD thesis. In Italy the final project is the 'tesi di laurea'. In France a PhD is a 'thèse' and a master's ends with a 'mémoire'.",
       "forms": {
-        "en": {"lemma": "thesis"},
-        "fr": {"lemma": "thèse", "gender": "f", "article": "la", "plural": "thèses"},
-        "ar": {"lemma": "أطروحة", "vocalized": "أُطْرُوحَة", "gender": "f"},
-        "es": {"lemma": "tesis", "gender": "f", "article": "la", "plural": "tesis", "ipa": "ˈtesis"},
-        "ca": {"lemma": "tesi", "gender": "f", "article": "la", "plural": "tesis", "ipa": "ˈtɛzi"},
-        "it": {"lemma": "tesi", "gender": "f", "article": "la", "plural": "tesi", "ipa": "ˈtɛzi", "alt": ["tesi di laurea"]}
+        "en": {
+          "lemma": "thesis"
+        },
+        "fr": {
+          "lemma": "thèse",
+          "gender": "f",
+          "article": "la",
+          "plural": "thèses"
+        },
+        "ar": {
+          "lemma": "أطروحة",
+          "vocalized": "أُطْرُوحَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tesis",
+          "gender": "f",
+          "article": "la",
+          "plural": "tesis",
+          "ipa": "ˈtesis"
+        },
+        "ca": {
+          "lemma": "tesi",
+          "gender": "f",
+          "article": "la",
+          "plural": "tesis",
+          "ipa": "ˈtɛzi"
+        },
+        "it": {
+          "lemma": "tesi",
+          "gender": "f",
+          "article": "la",
+          "plural": "tesi",
+          "ipa": "ˈtɛzi",
+          "alt": [
+            "tesi di laurea"
+          ]
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "tesis ~ thèse, both from Greek thesis."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "tesis ~ tesi, the same word, but the level differs by country."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "tesis ~ thèse, both from Greek thesis."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tesis ~ tesi, the same word, but the level differs by country."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I'm writing my master's thesis.",
-          "fr": "J'écris mon mémoire de master.",
-          "ar": "أكتب أطروحة الماجستير.",
-          "es": "Estoy escribiendo la [tesis] de máster.",
-          "ca": "Estic escrivint la [tesi] del màster.",
-          "it": "Sto scrivendo la [tesi] di laurea magistrale."}},
-        {"register": "neutral", "text": {
-          "en": "The thesis is defended in front of a committee.",
-          "fr": "La thèse se soutient devant un jury.",
-          "ar": "تُناقش الأطروحة أمام لجنة.",
-          "es": "La [tesis] se defiende ante un tribunal.",
-          "ca": "La [tesi] es defensa davant un tribunal.",
-          "it": "La [tesi] si discute davanti a una commissione."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm writing my master's thesis.",
+            "fr": "J'écris mon mémoire de master.",
+            "ar": "أكتب أطروحة الماجستير.",
+            "es": "Estoy escribiendo la [tesis] de máster.",
+            "ca": "Estic escrivint la [tesi] del màster.",
+            "it": "Sto scrivendo la [tesi] di laurea magistrale."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The thesis is defended in front of a committee.",
+            "fr": "La thèse se soutient devant un jury.",
+            "ar": "تُناقش الأطروحة أمام لجنة.",
+            "es": "La [tesis] se defiende ante un tribunal.",
+            "ca": "La [tesi] es defensa davant un tribunal.",
+            "it": "La [tesi] si discute davanti a una commissione."
+          }
+        }
       ]
     },
     {
@@ -368,32 +740,74 @@
       "packs": [],
       "note": "Deadlines are strict, and late work often loses marks or isn't accepted. Ask for an extension early, not on the day. Spanish 'plazo' also means an instalment, as in 'pagos a plazos'.",
       "forms": {
-        "en": {"lemma": "deadline"},
-        "fr": {"lemma": "délai", "gender": "m", "article": "le", "plural": "délais"},
-        "ar": {"lemma": "موعد التسليم", "vocalized": "مَوْعِد اَلتَّسْلِيم", "gender": "m"},
-        "es": {"lemma": "plazo", "gender": "m", "article": "el", "plural": "plazos", "ipa": "ˈplaθo"},
-        "ca": {"lemma": "termini", "gender": "m", "article": "el", "plural": "terminis", "ipa": "təɾˈmini"},
-        "it": {"lemma": "scadenza", "gender": "f", "article": "la", "plural": "scadenze", "ipa": "skaˈdentsa"}
+        "en": {
+          "lemma": "deadline"
+        },
+        "fr": {
+          "lemma": "délai",
+          "gender": "m",
+          "article": "le",
+          "plural": "délais"
+        },
+        "ar": {
+          "lemma": "موعد التسليم",
+          "vocalized": "مَوْعِد اَلتَّسْلِيم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "plazo",
+          "gender": "m",
+          "article": "el",
+          "plural": "plazos",
+          "ipa": "ˈplaθo"
+        },
+        "ca": {
+          "lemma": "termini",
+          "gender": "m",
+          "article": "el",
+          "plural": "terminis",
+          "ipa": "təɾˈmini"
+        },
+        "it": {
+          "lemma": "scadenza",
+          "gender": "f",
+          "article": "la",
+          "plural": "scadenze",
+          "ipa": "skaˈdentsa"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "plazo vs scadenza. Different words, so don't translate one into the other."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "plazo vs scadenza. Different words, so don't translate one into the other."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "When's the deadline for submitting?",
-          "fr": "C'est quand, le délai pour rendre le travail ?",
-          "ar": "متى موعد التسليم؟",
-          "es": "¿Cuál es el [plazo] de entrega?",
-          "ca": "Quin és el [termini] d'entrega?",
-          "it": "Qual è la [scadenza] per la consegna?"}},
-        {"register": "neutral", "text": {
-          "en": "The deadline is Friday at midnight.",
-          "fr": "Le délai expire vendredi à minuit.",
-          "ar": "ينتهي موعد التسليم يوم الجمعة عند منتصف الليل.",
-          "es": "El [plazo] termina el viernes a medianoche.",
-          "ca": "El [termini] acaba divendres a mitjanit.",
-          "it": "La [scadenza] è venerdì a mezzanotte."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "When's the deadline for submitting?",
+            "fr": "C'est quand, le délai pour rendre le travail ?",
+            "ar": "متى موعد التسليم؟",
+            "es": "¿Cuál es el [plazo] de entrega?",
+            "ca": "Quin és el [termini] d'entrega?",
+            "it": "Qual è la [scadenza] per la consegna?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The deadline is Friday at midnight.",
+            "fr": "Le délai expire vendredi à minuit.",
+            "ar": "ينتهي موعد التسليم يوم الجمعة عند منتصف الليل.",
+            "es": "El [plazo] termina el viernes a medianoche.",
+            "ca": "El [termini] acaba divendres a mitjanit.",
+            "it": "La [scadenza] è venerdì a mezzanotte."
+          }
+        }
       ]
     },
     {
@@ -407,33 +821,70 @@
       "packs": [],
       "note": "Spanish 'rendir' means to sit an exam, as in 'rendir un examen', which is not 'entregar'. In French 'rendre' alone means to give back, so say 'rendre un devoir' for hand in.",
       "forms": {
-        "en": {"lemma": "to hand in"},
-        "fr": {"lemma": "rendre", "alt": ["remettre"]},
-        "ar": {"lemma": "سلّم", "vocalized": "سَلَّمَ"},
-        "es": {"lemma": "entregar", "ipa": "entɾeˈɣaɾ"},
-        "ca": {"lemma": "lliurar", "ipa": "ʎiuˈɾa"},
-        "it": {"lemma": "consegnare", "ipa": "konseˈɲare"}
+        "en": {
+          "lemma": "to hand in"
+        },
+        "fr": {
+          "lemma": "rendre",
+          "alt": [
+            "remettre"
+          ]
+        },
+        "ar": {
+          "lemma": "سلّم",
+          "vocalized": "سَلَّمَ"
+        },
+        "es": {
+          "lemma": "entregar",
+          "ipa": "entɾeˈɣaɾ"
+        },
+        "ca": {
+          "lemma": "lliurar",
+          "ipa": "ʎiuˈɾa"
+        },
+        "it": {
+          "lemma": "consegnare",
+          "ipa": "konseˈɲare"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "fr", "type": "divergent", "note": "entregar vs rendre. Different roots, so don't translate 'entregar' as 'entrer'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "entregar vs consegnare. Different verbs for the same action."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "entregar vs rendre. Different roots, so don't translate 'entregar' as 'entrer'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "entregar vs consegnare. Different verbs for the same action."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I'll hand it in tomorrow morning.",
-          "fr": "Je le rends demain matin.",
-          "ar": "سأسلّمه صباح الغد.",
-          "es": "Lo [entrego] mañana por la mañana.",
-          "ca": "El [lliuro] demà al matí.",
-          "it": "Lo [consegno] domani mattina."}},
-        {"register": "neutral", "text": {
-          "en": "You have to hand in the work on the platform.",
-          "fr": "Il faut rendre le devoir sur la plateforme.",
-          "ar": "يجب تسليم العمل عبر المنصة.",
-          "es": "Hay que [entregar] el trabajo por la plataforma.",
-          "ca": "Cal [lliurar] el treball per la plataforma.",
-          "it": "Bisogna [consegnare] il lavoro sulla piattaforma."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll hand it in tomorrow morning.",
+            "fr": "Je le rends demain matin.",
+            "ar": "سأسلّمه صباح الغد.",
+            "es": "Lo [entrego] mañana por la mañana.",
+            "ca": "El [lliuro] demà al matí.",
+            "it": "Lo [consegno] domani mattina."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You have to hand in the work on the platform.",
+            "fr": "Il faut rendre le devoir sur la plateforme.",
+            "ar": "يجب تسليم العمل عبر المنصة.",
+            "es": "Hay que [entregar] el trabajo por la plataforma.",
+            "ca": "Cal [lliurar] el treball per la plataforma.",
+            "it": "Bisogna [consegnare] il lavoro sulla piattaforma."
+          }
+        }
       ]
     },
     {
@@ -444,36 +895,85 @@
       "freq": 5,
       "emoji": "🗒️",
       "gloss_en": "lecture notes (your notes from class)",
-      "packs": ["campus_week1"],
+      "packs": [
+        "campus_week1"
+      ],
       "note": "Your own notes from lectures are what you revise from. Classmates often share theirs, which can be a useful shortcut. Careful: in French 'note' means a grade, so say 'notes de cours' for lecture notes.",
       "forms": {
-        "en": {"lemma": "lecture notes"},
-        "fr": {"lemma": "notes de cours", "gender": "f", "article": "les", "plural": "notes de cours"},
-        "ar": {"lemma": "ملاحظات", "vocalized": "مُلَاحَظَات", "gender": "f"},
-        "es": {"lemma": "apunte", "gender": "m", "article": "el", "plural": "apuntes", "ipa": "aˈpunte"},
-        "ca": {"lemma": "apunt", "gender": "m", "article": "l'", "plural": "apunts", "ipa": "əˈpun"},
-        "it": {"lemma": "appunto", "gender": "m", "article": "l'", "plural": "appunti", "ipa": "apˈpunto"}
+        "en": {
+          "lemma": "lecture notes"
+        },
+        "fr": {
+          "lemma": "notes de cours",
+          "gender": "f",
+          "article": "les",
+          "plural": "notes de cours"
+        },
+        "ar": {
+          "lemma": "ملاحظات",
+          "vocalized": "مُلَاحَظَات",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "apunte",
+          "gender": "m",
+          "article": "el",
+          "plural": "apuntes",
+          "ipa": "aˈpunte"
+        },
+        "ca": {
+          "lemma": "apunt",
+          "gender": "m",
+          "article": "l'",
+          "plural": "apunts",
+          "ipa": "əˈpun"
+        },
+        "it": {
+          "lemma": "appunto",
+          "gender": "m",
+          "article": "l'",
+          "plural": "appunti",
+          "ipa": "apˈpunto"
+        }
       },
       "etymology": [],
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "apunte ~ appunto, from the same Latin root (apponere)."},
-        {"a": "es", "b": "fr", "type": "false_friend", "note": "fr 'notes' are grades or, in plural, your own notes. Es 'notas' are grades, so 'apuntes' is the lecture-note word."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "apunte ~ appunto, from the same Latin root (apponere)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "fr 'notes' are grades or, in plural, your own notes. Es 'notas' are grades, so 'apuntes' is the lecture-note word."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Can you send me your notes from yesterday's lecture?",
-          "fr": "Tu peux me passer tes notes de cours d'hier ?",
-          "ar": "هل يمكنك أن ترسل لي ملاحظاتك من محاضرة الأمس؟",
-          "es": "¿Me pasas tus [apuntes] de la clase de ayer?",
-          "ca": "Em passes els teus [apunts] de la classe d'ahir?",
-          "it": "Puoi mandarmi i tuoi [appunti] di ieri?"}},
-        {"register": "neutral", "text": {
-          "en": "Classmates' notes are useful for revising too.",
-          "fr": "Les notes de cours des camarades servent aussi à réviser.",
-          "ar": "ملاحظات الزملاء مفيدة للمراجعة أيضًا.",
-          "es": "Los [apuntes] de los compañeros también sirven para repasar.",
-          "ca": "Els [apunts] dels companys també serveixen per repassar.",
-          "it": "Gli [appunti] dei compagni servono anche per ripassare."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you send me your notes from yesterday's lecture?",
+            "fr": "Tu peux me passer tes notes de cours d'hier ?",
+            "ar": "هل يمكنك أن ترسل لي ملاحظاتك من محاضرة الأمس؟",
+            "es": "¿Me pasas tus [apuntes] de la clase de ayer?",
+            "ca": "Em passes els teus [apunts] de la classe d'ahir?",
+            "it": "Puoi mandarmi i tuoi [appunti] di ieri?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Classmates' notes are useful for revising too.",
+            "fr": "Les notes de cours des camarades servent aussi à réviser.",
+            "ar": "ملاحظات الزملاء مفيدة للمراجعة أيضًا.",
+            "es": "Los [apuntes] de los compañeros también sirven para repasar.",
+            "ca": "Els [apunts] dels companys també serveixen per repassar.",
+            "it": "Gli [appunti] dei compagni servono anche per ripassare."
+          }
+        }
       ]
     }
   ]

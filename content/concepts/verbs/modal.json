@@ -1,0 +1,1040 @@
+{
+  "schema_version": 1,
+  "theme": "verbs",
+  "concepts": [
+    {
+      "id": "verbs.can",
+      "subtheme": "modal",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "✅",
+      "gloss_en": "can, to be able to, may (asking permission)",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "'¿Puedo...?' asks permission or ability. Irregular: puedo, puedes, puede. Catalan 'poder' (puc, pots). Italian 'potere' (posso, puoi); 'potrebbe' is the polite could.",
+      "forms": {
+        "en": {
+          "lemma": "can"
+        },
+        "fr": {
+          "lemma": "pouvoir"
+        },
+        "ar": {
+          "lemma": "استطاع",
+          "vocalized": "اِسْتَطَاعَ"
+        },
+        "es": {
+          "lemma": "poder",
+          "ipa": "poˈðeɾ",
+          "alt": [
+            "puedo",
+            "puedes"
+          ]
+        },
+        "ca": {
+          "lemma": "poder",
+          "ipa": "puˈðe",
+          "alt": [
+            "puc",
+            "pots"
+          ]
+        },
+        "it": {
+          "lemma": "potere",
+          "ipa": "poˈteːre",
+          "alt": [
+            "posso",
+            "puoi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "poder ~ potere: same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "poder ~ pouvoir: from Latin potere."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I pay by card?",
+            "fr": "Je peux payer par carte ?",
+            "ar": "هل يمكنني أن أدفع بالبطاقة؟",
+            "es": "¿[Puedo] pagar con tarjeta?",
+            "ca": "[Puc] pagar amb targeta?",
+            "it": "[Posso] pagare con la carta?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I can't go tomorrow, can we meet on Thursday?",
+            "fr": "Je ne peux pas aller demain, on peut se voir jeudi ?",
+            "ar": "لا أستطيع الذهاب غدًا، هل يمكننا أن نلتقي يوم الخميس؟",
+            "es": "No [puedo] ir mañana, ¿quedamos el jueves?",
+            "ca": "No [puc] anar demà, quedem el dijous?",
+            "it": "Non [posso] andare domani, ci vediamo giovedì?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.should",
+      "subtheme": "modal",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "💡",
+      "gloss_en": "should, ought to (advice); to owe",
+      "packs": [],
+      "note": "Spanish 'deber' is advice (should) or owe: 'me debes diez euros'. Warning: 'debe de ser' means it must be (probably). Obligation is 'tener que', not 'deber'. Catalan 'deure' is owe/must; 'hauria de' is should. Italian 'dovere' is should, must, or owe.",
+      "forms": {
+        "en": {
+          "lemma": "should"
+        },
+        "fr": {
+          "lemma": "devoir"
+        },
+        "ar": {
+          "lemma": "انبغى",
+          "vocalized": "اِنْبَغَى"
+        },
+        "es": {
+          "lemma": "deber",
+          "ipa": "deˈβeɾ",
+          "alt": [
+            "debo",
+            "debes",
+            "debería"
+          ]
+        },
+        "ca": {
+          "lemma": "deure",
+          "ipa": "ˈdewə",
+          "alt": [
+            "dec",
+            "deus",
+            "hauria de"
+          ]
+        },
+        "it": {
+          "lemma": "dovere",
+          "ipa": "doˈveːre",
+          "alt": [
+            "devo",
+            "dovresti"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "deber ~ dovere: same Latin root debere."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "deber ~ devoir: same root; French devoir also means owe."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "You should book an appointment before you go.",
+            "fr": "Vous devriez prendre rendez-vous avant d'y aller.",
+            "ar": "ينبغي أن تحجز موعدًا قبل الذهاب.",
+            "es": "[Debería] pedir cita previa antes de ir.",
+            "ca": "[Hauria de] demanar cita prèvia abans d'anar-hi.",
+            "it": "[Dovrebbe] chiedere un appuntamento prima di andare."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "You owe me ten euros from the supermarket, remember?",
+            "fr": "Tu me dois dix euros du supermarché, tu te rappelles ?",
+            "ar": "أنت مدين لي بعشرة يوروات من السوبرماركت، أتذكر؟",
+            "es": "[Me debes] diez euros del supermercado, ¿te acuerdas?",
+            "ca": "Em [deus] deu euros del supermercat, t'ho recordes?",
+            "it": "Mi [devi] dieci euro del supermercato, ti ricordi?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.want",
+      "subtheme": "modal",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙋‍♂️",
+      "gloss_en": "to want (and, in Spanish, to love)",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Trap: 'te quiero' means I love you, not I want you. For 'I want' use 'quiero' with a noun or infinitive. Catalan 'voler' (vull) is want; 'estimar' is love. Italian 'volere' (voglio) is want.",
+      "forms": {
+        "en": {
+          "lemma": "to want"
+        },
+        "fr": {
+          "lemma": "vouloir"
+        },
+        "ar": {
+          "lemma": "أراد",
+          "vocalized": "أَرَادَ"
+        },
+        "es": {
+          "lemma": "querer",
+          "ipa": "keˈɾeɾ",
+          "alt": [
+            "quiero",
+            "quieres"
+          ]
+        },
+        "ca": {
+          "lemma": "voler",
+          "ipa": "buˈle",
+          "alt": [
+            "vull",
+            "vols"
+          ]
+        },
+        "it": {
+          "lemma": "volere",
+          "ipa": "voˈleːre",
+          "alt": [
+            "voglio",
+            "vuoi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish querer and French vouloir have different roots. Spanish 'querer' also means love."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish querer vs Italian volere: different roots. 'Voglio' is the Italian for 'I want'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want to pay by card, is that possible?",
+            "fr": "Je veux payer par carte, c'est possible ?",
+            "ar": "أريد أن أدفع بالبطاقة، هل هذا ممكن؟",
+            "es": "[Quiero] pagar con tarjeta, ¿es posible?",
+            "ca": "[Vull] pagar amb targeta, és possible?",
+            "it": "[Voglio] pagare con la carta, è possibile?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you want me to come with you to the office?",
+            "fr": "Tu veux que je t'accompagne au bureau ?",
+            "ar": "هل تريد أن أرافقك إلى المكتب؟",
+            "es": "¿[Quieres] que te acompañe a la oficina?",
+            "ca": "[Vols] que t'acompanyi a l'oficina?",
+            "it": "[Vuoi] che ti accompagni in ufficio?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.need",
+      "subtheme": "modal",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🆘",
+      "gloss_en": "to need",
+      "packs": [
+        "spain_paperwork"
+      ],
+      "note": "Spanish 'necesitar' is a regular verb. Italian has no matching verb in everyday use: say 'avere bisogno di' (have need of). Catalan 'necessitar' is the same as Spanish. Structure matches French 'avoir besoin de'.",
+      "forms": {
+        "en": {
+          "lemma": "to need"
+        },
+        "fr": {
+          "lemma": "avoir besoin de"
+        },
+        "ar": {
+          "lemma": "احتاج",
+          "vocalized": "اِحْتَاجَ"
+        },
+        "es": {
+          "lemma": "necesitar",
+          "ipa": "neθesiˈtaɾ",
+          "alt": [
+            "necesito",
+            "necesitas"
+          ]
+        },
+        "ca": {
+          "lemma": "necessitar",
+          "ipa": "nəsəsiˈta",
+          "alt": [
+            "necessito",
+            "necessites"
+          ]
+        },
+        "it": {
+          "lemma": "avere bisogno di",
+          "ipa": "aˈveːre biˈzoɲɲo di",
+          "alt": [
+            "ho bisogno di",
+            "hai bisogno di"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "necesitar ~ necessitar: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish has a verb 'necesitar'; Italian uses 'avere bisogno di'. Don't build an Italian verb from the Spanish one."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "I need a certificate of registration.",
+            "fr": "J'ai besoin d'un certificat de résidence.",
+            "ar": "أحتاج إلى شهادة تسجيل السكن.",
+            "es": "[Necesito] un certificado de empadronamiento.",
+            "ca": "[Necessito] un certificat d'empadronament.",
+            "it": "[Ho bisogno di] un certificato di residenza."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you need help with the move?",
+            "fr": "Tu as besoin d'aide pour le déménagement ?",
+            "ar": "هل تحتاج إلى مساعدة في الانتقال؟",
+            "es": "¿[Necesitas] ayuda con la mudanza?",
+            "ca": "[Necessites] ajuda amb la mudança?",
+            "it": "[Hai bisogno di] aiuto per il trasloco?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.must",
+      "subtheme": "modal",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "⚠️",
+      "gloss_en": "to have to, must (obligation)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork",
+        "flat_hunt"
+      ],
+      "note": "Spanish 'tener que' + infinitive is the everyday 'have to'. Catalan uses 'haver de' ('he de pagar'), NOT 'tenir que' (Spanish leaking into Catalan). Italian 'dovere' + infinitive, or 'bisogna' for impersonal need.",
+      "forms": {
+        "en": {
+          "lemma": "to have to"
+        },
+        "fr": {
+          "lemma": "devoir"
+        },
+        "ar": {
+          "lemma": "وجب",
+          "vocalized": "وَجَبَ"
+        },
+        "es": {
+          "lemma": "tener que",
+          "ipa": "teˈneɾ ke",
+          "alt": [
+            "tengo que",
+            "tienes que"
+          ]
+        },
+        "ca": {
+          "lemma": "haver de",
+          "ipa": "əˈβe ðə",
+          "alt": [
+            "he de",
+            "has de"
+          ]
+        },
+        "it": {
+          "lemma": "dovere",
+          "ipa": "doˈveːre",
+          "alt": [
+            "devo",
+            "devi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'tener que' vs Catalan 'haver de'. 'Tenir que' is Spanish leaking into Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'dovere' and Spanish 'deber' share a root, but Spanish uses 'tener que' for must; Italian 'dovere' covers both."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to pay the deposit before Friday.",
+            "fr": "Je dois payer la caution avant vendredi.",
+            "ar": "يجب أن أدفع التأمين قبل يوم الجمعة.",
+            "es": "[Tengo que] pagar la fianza antes del viernes.",
+            "ca": "[He de] pagar la fiança abans de divendres.",
+            "it": "[Devo] pagare la cauzione entro venerdì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "You have to sign here and here.",
+            "fr": "Tu dois signer ici et ici.",
+            "ar": "عليك أن توقّع هنا وهنا.",
+            "es": "¿[Tienes que] firmar aquí y aquí?",
+            "ca": "[Has de] signar aquí i aquí?",
+            "it": "[Devi] firmare qui e qui."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.hay_que",
+      "subtheme": "modal",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📌",
+      "gloss_en": "one must, you need to (impersonal)",
+      "packs": [
+        "spain_paperwork",
+        "flat_hunt"
+      ],
+      "note": "'Hay que + infinitive' is impersonal: no subject, anyone may do it. Catalan 'cal + infinitive' ('cal pagar'), not 'hi ha que'. Italian 'bisogna + infinitive'. French 'il faut' has the same structure.",
+      "forms": {
+        "en": {
+          "lemma": "one must / you need to"
+        },
+        "fr": {
+          "lemma": "il faut"
+        },
+        "ar": {
+          "lemma": "لزم",
+          "vocalized": "لَزِمَ"
+        },
+        "es": {
+          "lemma": "hay que",
+          "ipa": "ai ke",
+          "alt": [
+            "hace falta"
+          ]
+        },
+        "ca": {
+          "lemma": "caldre",
+          "ipa": "ˈkaldɾə",
+          "alt": [
+            "cal"
+          ]
+        },
+        "it": {
+          "lemma": "bisogna",
+          "ipa": "biˈzoɲɲa",
+          "alt": [
+            "si deve"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "'Hay que' matches French 'il faut' (impersonal, no subject), not Spanish 'tener que'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'hay que' vs Catalan 'cal'. Don't say 'cal que' with Spanish 'hay'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You need to book an appointment for everything.",
+            "fr": "Il faut prendre rendez-vous pour tout.",
+            "ar": "يلزم حجز موعد لكل شيء.",
+            "es": "[Hay que] pedir cita previa para todo.",
+            "ca": "[Cal] demanar cita prèvia per a tot.",
+            "it": "[Bisogna] prenotare un appuntamento per tutto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "What do you need to bring to the interview?",
+            "fr": "Qu'est-ce qu'il faut apporter pour l'entretien ?",
+            "ar": "ماذا يلزم أن تحضر للمقابلة؟",
+            "es": "¿Qué [hay que] llevar para la entrevista?",
+            "ca": "Què [cal] portar per a l'entrevista?",
+            "it": "Cosa [bisogna] portare per il colloquio?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.would_like",
+      "subtheme": "modal",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙏",
+      "gloss_en": "I would like (polite request)",
+      "packs": [
+        "bar_cafe",
+        "flat_hunt",
+        "spain_paperwork"
+      ],
+      "note": "'Quisiera' and 'me gustaría' are the polite forms in Spain; 'quisiera' is the most polite in shops. Catalan 'voldria' ('voldria un cafè') is the everyday form. Italian 'vorrei' is the same. French 'je voudrais'.",
+      "forms": {
+        "en": {
+          "lemma": "I would like"
+        },
+        "fr": {
+          "lemma": "je voudrais"
+        },
+        "ar": {
+          "lemma": "ود",
+          "vocalized": "أَوَدُّ"
+        },
+        "es": {
+          "lemma": "me gustaría",
+          "ipa": "me ɣusˈtaɾi·a",
+          "alt": [
+            "quisiera",
+            "querría"
+          ]
+        },
+        "ca": {
+          "lemma": "voldria",
+          "ipa": "bolˈdɾiə",
+          "alt": [
+            "m'agradaria"
+          ]
+        },
+        "it": {
+          "lemma": "vorrei",
+          "ipa": "vorˈrɛi",
+          "alt": [
+            "vorrei"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'quisiera' is from querer; Italian 'vorrei' from volere. Both are the polite 'I would like'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'voldria' is the everyday form; Spanish 'quisiera' has no direct Catalan equivalent."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "I'd like to book an appointment to register, please.",
+            "fr": "Je voudrais prendre rendez-vous pour m'inscrire, s'il vous plaît.",
+            "ar": "أودّ أن أحجز موعدًا للتسجيل من فضلك.",
+            "es": "[Me gustaría] pedir cita para empadronarme, por favor.",
+            "ca": "[Voldria] demanar cita per empadronar-me, si us plau.",
+            "it": "[Vorrei] prenotare un appuntamento per la registrazione, per favore."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "I'd like to know how much the rent of this flat is.",
+            "fr": "Je voudrais savoir combien coûte le loyer de cet appartement.",
+            "ar": "أودّ أن أعرف كم يبلغ إيجار هذه الشقة.",
+            "es": "[Quisiera] saber cuánto cuesta el alquiler de este piso.",
+            "ca": "[Voldria] saber quant costa el lloguer d'aquest pis.",
+            "it": "[Vorrei] sapere quanto costa l'affitto di questo appartamento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.going_to",
+      "subtheme": "modal",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "➡️",
+      "gloss_en": "to be going to (do something soon, near future)",
+      "packs": [],
+      "note": "'Ir a + infinitive' is the everyday near future in Spanish: 'voy a llamar'. Catalan 'anar a + infinitive' ('vaig a trucar'). Italian uses the simple future for future; 'andare a + infinitive' means go and do. Don't translate Italian 'vado a' as 'going to' in the future sense.",
+      "forms": {
+        "en": {
+          "lemma": "to be going to"
+        },
+        "fr": {
+          "lemma": "aller + infinitif"
+        },
+        "ar": {
+          "lemma": "سوف",
+          "vocalized": "سَوْفَ"
+        },
+        "es": {
+          "lemma": "ir a + infinitivo",
+          "ipa": "iɾ a",
+          "alt": [
+            "voy a",
+            "vamos a"
+          ]
+        },
+        "ca": {
+          "lemma": "anar a + infinitiu",
+          "ipa": "əˈna a",
+          "alt": [
+            "vaig a",
+            "anem a"
+          ]
+        },
+        "it": {
+          "lemma": "andare a + infinito",
+          "ipa": "anˈdaːre a",
+          "alt": [
+            "vado a",
+            "andiamo a"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ir a / anar a: same future construction in both."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'ir a + inf' is the normal future; Italian uses the simple future ('chiamerò') and 'andare a' means go and do."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm going to call the office tomorrow.",
+            "fr": "Je vais appeler le bureau demain.",
+            "ar": "سوف أتصل بالمكتب غدًا.",
+            "es": "[Voy a] llamar a la oficina mañana.",
+            "ca": "[Vaig a] trucar a l'oficina demà.",
+            "it": "Domani [chiamerò] l'ufficio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we ask for the bill now?",
+            "fr": "On va demander l'addition maintenant ?",
+            "ar": "هل سنطلب الحساب الآن؟",
+            "es": "¿[Vamos a] pedir la cuenta ya?",
+            "ca": "[Anem a] demanar el compte ja?",
+            "it": "[Chiediamo] il conto adesso?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.just_done",
+      "subtheme": "modal",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "⏮️",
+      "gloss_en": "to have just (done something)",
+      "packs": [],
+      "note": "'Acabar de + infinitive' = have just done: 'acabo de llegar'. Catalan 'acabar de' is the same. Italian 'appena' + past participle ('sono appena arrivato'). French 'venir de' ('je viens d'arriver'). Don't confuse with 'acabar' = finish.",
+      "forms": {
+        "en": {
+          "lemma": "to have just"
+        },
+        "fr": {
+          "lemma": "venir de"
+        },
+        "ar": {
+          "lemma": "للتو",
+          "vocalized": "لِلتَّوِّ"
+        },
+        "es": {
+          "lemma": "acabar de",
+          "ipa": "aˈkaβaɾ de",
+          "alt": [
+            "acabo de",
+            "acabamos de"
+          ]
+        },
+        "ca": {
+          "lemma": "acabar de",
+          "ipa": "əkəˈβa ðə",
+          "alt": [
+            "acabo d'",
+            "acabem de"
+          ]
+        },
+        "it": {
+          "lemma": "appena",
+          "ipa": "apˈpeːna",
+          "alt": [
+            "sono appena",
+            "ho appena"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "acabar de: same structure in both."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'venir de' is the 'just' construction; Spanish 'acabar de' is different."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've just arrived, how was the visit?",
+            "fr": "Je viens juste d'arriver, comment s'est passée la visite ?",
+            "ar": "لقد وصلت للتو، كيف كانت الزيارة؟",
+            "es": "[Acabo de] llegar, ¿qué tal la visita?",
+            "ca": "[Acabo d'] arribar, com ha anat la visita?",
+            "it": "[Sono appena] arrivato, come è andata la visita?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We've just received the university email.",
+            "fr": "On vient de recevoir le mail de l'université.",
+            "ar": "لقد تلقينا للتو بريد الجامعة.",
+            "es": "[Acabamos de] recibir el correo de la universidad.",
+            "ca": "[Acabem d'] rebre el correu de la universitat.",
+            "it": "[Abbiamo appena] ricevuto l'email dell'università."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.again",
+      "subtheme": "modal",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔂",
+      "gloss_en": "to do again (volver a + infinitive)",
+      "packs": [],
+      "note": "'Volver a + infinitive' = do again: 'vuelve a llamar'. Catalan 'tornar a + infinitive'. Italian 'tornare a + infinitive'. Trap: 'volver' alone is return, not do again.",
+      "forms": {
+        "en": {
+          "lemma": "to do again"
+        },
+        "fr": {
+          "lemma": "recommencer à"
+        },
+        "ar": {
+          "lemma": "مرة أخرى",
+          "vocalized": "مَرَّةً أُخْرَى"
+        },
+        "es": {
+          "lemma": "volver a + infinitivo",
+          "ipa": "bolˈβeɾ a",
+          "alt": [
+            "vuelvo a",
+            "vuelve a"
+          ]
+        },
+        "ca": {
+          "lemma": "tornar a + infinitiu",
+          "ipa": "tuɾˈna a",
+          "alt": [
+            "torno a",
+            "torna a"
+          ]
+        },
+        "it": {
+          "lemma": "tornare a + infinito",
+          "ipa": "torˈnaːre a",
+          "alt": [
+            "torno a",
+            "torna a"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "volver a / tornar a: same structure, different verb."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French uses 'recommencer à' or 'encore une fois'. Spanish 'volver a' is not 'revenir à'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Call again, the line is busy.",
+            "fr": "Rappelez, la ligne est occupée.",
+            "ar": "اتصل مرة أخرى، الخط مشغول.",
+            "es": "[Vuelve a] llamar, la línea está ocupada.",
+            "ca": "[Torna a] trucar, la línia està ocupada.",
+            "it": "[Torna a] chiamare, la linea è occupata."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've missed the bus again, once more.",
+            "fr": "J'ai encore raté le bus, une fois de plus.",
+            "ar": "فاتتني الحافلة مرة أخرى، مرة أخرى.",
+            "es": "Ya he [vuelto a] perder el autobús, otra vez.",
+            "ca": "Ja he [tornat a] perdre l'autobús, un altre cop.",
+            "it": "Ho [tornato a] perdere l'autobus, un'altra volta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.stop_doing",
+      "subtheme": "modal",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🚫",
+      "gloss_en": "to stop doing (dejar de + infinitive)",
+      "packs": [],
+      "note": "'Dejar de + infinitive' = stop doing: 'dejar de fumar'. Catalan 'deixar de'. Italian 'smettere di'. Trap: 'dejar' alone is leave or let, and 'dejar de' with 'no' means never ('no dejes de escribirme' = don't stop writing).",
+      "forms": {
+        "en": {
+          "lemma": "to stop doing"
+        },
+        "fr": {
+          "lemma": "arrêter de"
+        },
+        "ar": {
+          "lemma": "توقف عن",
+          "vocalized": "تَوَقَّفَ عَنْ"
+        },
+        "es": {
+          "lemma": "dejar de + infinitivo",
+          "ipa": "deˈxaɾ de",
+          "alt": [
+            "dejo de",
+            "dejé de"
+          ]
+        },
+        "ca": {
+          "lemma": "deixar de + infinitiu",
+          "ipa": "dəˈʃa ðə",
+          "alt": [
+            "deixo de",
+            "he deixat de"
+          ]
+        },
+        "it": {
+          "lemma": "smettere di + infinito",
+          "ipa": "ˈzmettere di",
+          "alt": [
+            "smetto di",
+            "ho smesso di"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "dejar de / deixar de: same structure and root."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'smettere di' vs Spanish 'dejar de'. Different verbs, same meaning."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I stopped smoking a year ago, finally!",
+            "fr": "J'ai arrêté de fumer il y a un an, enfin !",
+            "ar": "توقفت عن التدخين منذ عام، أخيرًا!",
+            "es": "[He dejado de] fumar hace un año, ¡por fin!",
+            "ca": "[He deixat de] fumar fa un any, per fi!",
+            "it": "[Ho smesso di] fumare da un anno, finalmente!"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't forget to message me when you arrive!",
+            "fr": "N'arrête pas de m'écrire quand tu arrives !",
+            "ar": "لا تتوقف عن مراسلتي عندما تصل!",
+            "es": "¡No [dejes de] escribirme cuando llegues!",
+            "ca": "No [deixis de] escriure'm quan arribis!",
+            "it": "Non [smettere di] scrivermi quando arrivi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.feel_like",
+      "subtheme": "modal",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤤",
+      "gloss_en": "to feel like (doing something), to fancy",
+      "packs": [],
+      "note": "'Tener ganas de' = feel like: 'tengo ganas de salir'. Catalan 'tenir ganes de'. Italian 'avere voglia di'. Note the Spanish 'ganas' is a noun, so it takes 'de' before a verb or noun.",
+      "forms": {
+        "en": {
+          "lemma": "to feel like"
+        },
+        "fr": {
+          "lemma": "avoir envie de"
+        },
+        "ar": {
+          "lemma": "رغب في",
+          "vocalized": "رَغِبَ فِي"
+        },
+        "es": {
+          "lemma": "tener ganas de",
+          "ipa": "teˈneɾ ˈɡanas de",
+          "alt": [
+            "tengo ganas de",
+            "tienes ganas de"
+          ]
+        },
+        "ca": {
+          "lemma": "tenir ganes de",
+          "ipa": "təˈni ˈɣanəs ðə",
+          "alt": [
+            "tinc ganes de",
+            "tens ganes de"
+          ]
+        },
+        "it": {
+          "lemma": "avere voglia di",
+          "ipa": "aˈveːre ˈvɔʎʎa di",
+          "alt": [
+            "ho voglia di",
+            "hai voglia di"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "tener ganas de / tenir ganes de: same structure and words."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'ganas' vs Italian 'voglia': different words, same structure."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I feel like going out for dinner tonight.",
+            "fr": "J'ai envie de sortir dîner ce soir.",
+            "ar": "أشعر برغبة في الخروج لتناول العشاء الليلة.",
+            "es": "Tengo [ganas] de salir a cenar esta noche.",
+            "ca": "Tinc [ganes] de sortir a sopar aquesta nit.",
+            "it": "Ho [voglia] di uscire a cena stasera."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you feel like going to the cinema on Saturday?",
+            "fr": "Tu as envie d'aller au cinéma samedi ?",
+            "ar": "هل ترغب في الذهاب إلى السينما يوم السبت؟",
+            "es": "¿Tienes [ganas] de ir al cine el sábado?",
+            "ca": "Tens [ganes] d'anar al cinema dissabte?",
+            "it": "Hai [voglia] di andare al cinema sabato?"
+          }
+        }
+      ]
+    }
+  ]
+}

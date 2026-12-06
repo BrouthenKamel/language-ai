@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "theme": "health",
+  "concepts": [
+    {
+      "id": "health.health",
+      "subtheme": "wellbeing",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💚",
+      "gloss_en": "health",
+      "packs": [],
+      "note": "'¡Salud!' is the Spanish toast. In Catalan 'Salut!' is also hello and goodbye. In Italy 'Salute!' is the toast, and also what you say after a sneeze.",
+      "forms": {
+        "en": {
+          "lemma": "health"
+        },
+        "fr": {
+          "lemma": "santé",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "صحة",
+          "vocalized": "صِحَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "salud",
+          "gender": "f",
+          "article": "la",
+          "ipa": "saˈlud"
+        },
+        "ca": {
+          "lemma": "salut",
+          "gender": "f",
+          "article": "la",
+          "ipa": "səˈlut"
+        },
+        "it": {
+          "lemma": "salute",
+          "gender": "f",
+          "article": "la",
+          "ipa": "saˈluːte"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "salud ~ salut, both from Latin salus."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "salud ~ santé: same Latin root salus, different sound. Spanish 'salud' is the toast, French 'santé' is too."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Cheers! Shall we drink to the weekend?",
+            "fr": "Santé ! On trinque au week-end ?",
+            "ar": "في صحتكم! هل نشرب نخب عطلة نهاية الأسبوع؟",
+            "es": "¡[Salud]! ¿Brindamos por el fin de semana?",
+            "ca": "[Salut]! Brindem pel cap de setmana?",
+            "it": "[Salute]! Brindiamo al fine settimana?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Health is the most important thing, my parents always say.",
+            "fr": "La santé est la chose la plus importante, disent toujours mes parents.",
+            "ar": "الصحة أهم شيء، هذا ما يقوله والداي دائما.",
+            "es": "La [salud] es lo primero, dicen siempre mis padres.",
+            "ca": "La [salut] és el primer, diuen sempre els meus pares.",
+            "it": "La [salute] è la cosa più importante, dicono sempre i miei."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.healthy",
+      "subtheme": "wellbeing",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💪",
+      "gloss_en": "healthy",
+      "packs": [],
+      "note": "'Estar sano' is the state right now; 'ser sano' describes a person's nature. Catalan 'sa' also means healthy and fresh, as in 'menjar sa' (eat well).",
+      "forms": {
+        "en": {
+          "lemma": "healthy"
+        },
+        "fr": {
+          "lemma": "sain"
+        },
+        "ar": {
+          "lemma": "سليم",
+          "vocalized": "سَلِيم"
+        },
+        "es": {
+          "lemma": "sano",
+          "alt": [
+            "saludable"
+          ],
+          "ipa": "ˈsano"
+        },
+        "ca": {
+          "lemma": "sa",
+          "alt": [
+            "saludable"
+          ],
+          "ipa": "sa"
+        },
+        "it": {
+          "lemma": "sano",
+          "alt": [
+            "salutare"
+          ],
+          "ipa": "ˈsaːno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "sano ~ sain, both from Latin sanus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I feel healthy since I started going to the gym.",
+            "fr": "Je me sens en bonne santé depuis que je vais à la salle.",
+            "ar": "أشعر بأنني بصحة جيدة منذ أن بدأت الذهاب إلى النادي.",
+            "es": "Me siento [sano] desde que voy al gimnasio.",
+            "ca": "Em sento [sa] des que vaig al gimnàs.",
+            "it": "Mi sento [sano] da quando vado in palestra."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I try to eat healthily and sleep enough.",
+            "fr": "J'essaie de bien manger et de dormir suffisamment.",
+            "ar": "أحاول أن آكل بشكل صحي وأن أنام كفاية.",
+            "es": "Intento comer [sano] y dormir lo suficiente.",
+            "ca": "Intento menjar [sa] i dormir prou.",
+            "it": "Cerco di mangiare [sano] e dormire abbastanza."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.wellbeing",
+      "subtheme": "wellbeing",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🌿",
+      "gloss_en": "well-being",
+      "packs": [],
+      "note": "More of a written and formal word. In speech people say 'estar bien' or 'sentirse bien' instead.",
+      "forms": {
+        "en": {
+          "lemma": "well-being"
+        },
+        "fr": {
+          "lemma": "bien-être",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عافية",
+          "vocalized": "عَافِيَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "bienestar",
+          "gender": "m",
+          "article": "el",
+          "ipa": "bjenesˈtaɾ"
+        },
+        "ca": {
+          "lemma": "benestar",
+          "gender": "m",
+          "article": "el",
+          "ipa": "bənəsˈtaɾ"
+        },
+        "it": {
+          "lemma": "benessere",
+          "gender": "m",
+          "article": "il",
+          "ipa": "beˈnɛssere"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "calque",
+          "note": "bienestar and bien-être are built the same way: 'bien' plus 'estar' / 'être'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "bienestar ~ benestar, same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "The well-being of employees matters to the company.",
+            "fr": "Le bien-être des salariés compte pour l'entreprise.",
+            "ar": "رفاهية الموظفين مهمة للشركة.",
+            "es": "El [bienestar] de los empleados es importante para la empresa.",
+            "ca": "El [benestar] dels treballadors és important per a l'empresa.",
+            "it": "Il [benessere] dei dipendenti è importante per l'azienda."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to look after my well-being this year.",
+            "fr": "Je dois prendre soin de mon bien-être cette année.",
+            "ar": "أحتاج إلى الاعتناء براحتي النفسية هذا العام.",
+            "es": "Tengo que cuidar mi [bienestar] este año.",
+            "ca": "He de cuidar el meu [benestar] aquest any.",
+            "it": "Devo prendermi cura del mio [benessere] quest'anno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.sleep",
+      "subtheme": "wellbeing",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛌",
+      "gloss_en": "sleep / sleepiness",
+      "packs": [],
+      "note": "'Tener sueño' means you are sleepy. 'Sueño' also means dream. Catalan 'son' is the sleepiness and 'somni' the dream.",
+      "forms": {
+        "en": {
+          "lemma": "sleep"
+        },
+        "fr": {
+          "lemma": "sommeil",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "نوم",
+          "vocalized": "نَوْم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "sueño",
+          "gender": "m",
+          "article": "el",
+          "plural": "sueños",
+          "ipa": "ˈsweɲo"
+        },
+        "ca": {
+          "lemma": "son",
+          "gender": "m",
+          "article": "el",
+          "plural": "sons",
+          "ipa": "son"
+        },
+        "it": {
+          "lemma": "sonno",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈsonno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'sueño' and French 'sommeil' use different roots. In Spanish, 'sueño' is also 'dream', which French splits off as 'rêve'."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "son ~ sonno, same Latin somnus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm really sleepy, I'm going to bed.",
+            "fr": "J'ai vraiment sommeil, je vais me coucher.",
+            "ar": "أنا نعسان جدا، سأذهب إلى النوم.",
+            "es": "Tengo mucho [sueño], me voy a la cama.",
+            "ca": "Tinc molt [son], me'n vaig al llit.",
+            "it": "Ho molto [sonno], vado a letto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I slept badly and didn't get proper rest.",
+            "fr": "J'ai mal dormi, mon sommeil n'a pas été réparateur.",
+            "ar": "نمت نوما غير مريح.",
+            "es": "Dormí fatal, no tuve un [sueño] tranquilo.",
+            "ca": "Vaig dormir malament, no vaig tenir un [son] tranquil.",
+            "it": "Ho dormito male, non ho fatto un [sonno] tranquillo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.stress",
+      "subtheme": "wellbeing",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "😰",
+      "gloss_en": "stress",
+      "packs": [],
+      "note": "A loan from English. Spanish says 'estrés', pronounced es-TRES. Italians say 'lo stress', with the article 'lo' before s-.",
+      "forms": {
+        "en": {
+          "lemma": "stress"
+        },
+        "fr": {
+          "lemma": "stress",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "توتر",
+          "vocalized": "تَوَتُّر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "estrés",
+          "gender": "m",
+          "article": "el",
+          "ipa": "esˈtɾes"
+        },
+        "ca": {
+          "lemma": "estrès",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "əsˈtɾɛs"
+        },
+        "it": {
+          "lemma": "stress",
+          "gender": "m",
+          "article": "lo",
+          "ipa": "stres"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "en",
+          "type": "loan",
+          "note": "estrés ← English stress. The Spanish word keeps the English meaning, not the Latin 'stringere'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "estrés ~ stress: the same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm under a lot of stress because of the exams.",
+            "fr": "Je suis très stressé à cause des examens.",
+            "ar": "أنا تحت ضغط كبير بسبب الامتحانات.",
+            "es": "Estoy con mucho [estrés] por los exámenes.",
+            "ca": "Estic amb molt [estrès] pels exàmens.",
+            "it": "Sono sotto [stress] per gli esami."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Work is very stressful this month.",
+            "fr": "Le travail est très stressant ce mois-ci.",
+            "ar": "العمل مرهق جدا هذا الشهر.",
+            "es": "Este mes el trabajo me produce mucho [estrés].",
+            "ca": "Aquest mes la feina em causa molt [estrès].",
+            "it": "Questo mese il lavoro mi causa molto [stress]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.exercise",
+      "subtheme": "wellbeing",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏃",
+      "gloss_en": "exercise",
+      "packs": [],
+      "note": "'Hacer ejercicio' is the Spanish phrase for working out. In Italy people say 'fare sport' or 'fare movimento' for everyday activity.",
+      "forms": {
+        "en": {
+          "lemma": "exercise"
+        },
+        "fr": {
+          "lemma": "exercice",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "تمرين",
+          "vocalized": "تَمْرِين",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ejercicio",
+          "gender": "m",
+          "article": "el",
+          "plural": "ejercicios",
+          "ipa": "exeɾˈθisjo"
+        },
+        "ca": {
+          "lemma": "exercici",
+          "gender": "m",
+          "article": "l'",
+          "plural": "exercicis",
+          "ipa": "əɣzəɾˈsisi"
+        },
+        "it": {
+          "lemma": "esercizio",
+          "gender": "m",
+          "article": "l'",
+          "plural": "esercizi",
+          "ipa": "ezerˈtʃitsjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ejercicio ~ exercice, same Latin exercitium."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ejercicio ~ esercizio, same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I do exercise three times a week.",
+            "fr": "Je fais du sport trois fois par semaine.",
+            "ar": "أمارس الرياضة ثلاث مرات في الأسبوع.",
+            "es": "Hago [ejercicio] tres veces por semana.",
+            "ca": "Faig [exercici] tres cops per setmana.",
+            "it": "Faccio [esercizio] tre volte alla settimana."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I go running in the morning, it's my favourite exercise.",
+            "fr": "Je cours le matin, c'est mon exercice préféré.",
+            "ar": "أجري في الصباح، إنها رياضتي المفضلة.",
+            "es": "Salgo a correr por la mañana, es mi [ejercicio] favorito.",
+            "ca": "Surto a córrer al matí, és el meu [exercici] preferit.",
+            "it": "Esco a correre al mattino, è il mio [esercizio] preferito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.diet",
+      "subtheme": "wellbeing",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🥗",
+      "gloss_en": "diet",
+      "packs": [],
+      "note": "In French 'régime' means diet. In Spanish 'régimen' is the political regime, so don't use it for a diet. Spanish says 'estar a dieta' for being on a diet.",
+      "forms": {
+        "en": {
+          "lemma": "diet"
+        },
+        "fr": {
+          "lemma": "régime",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "حمية",
+          "vocalized": "حِمْيَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "dieta",
+          "gender": "f",
+          "article": "la",
+          "plural": "dietas",
+          "ipa": "ˈdjeta"
+        },
+        "ca": {
+          "lemma": "dieta",
+          "gender": "f",
+          "article": "la",
+          "plural": "dietes",
+          "ipa": "ˈdiɛtə"
+        },
+        "it": {
+          "lemma": "dieta",
+          "gender": "f",
+          "article": "la",
+          "plural": "diete",
+          "ipa": "ˈdjɛːta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'dieta' and French 'régime' are different words for diet. Don't say 'régimen' for a diet."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've been on a diet since January, I've lost five kilos.",
+            "fr": "Je suis au régime depuis janvier, j'ai perdu cinq kilos.",
+            "ar": "أنا على حمية منذ يناير، وقد فقدت خمسة كيلوغرامات.",
+            "es": "Estoy a [dieta] desde enero, he perdido cinco kilos.",
+            "ca": "Faig [dieta] des de gener, he perdut cinc quilos.",
+            "it": "Sono a [dieta] da gennaio, ho perso cinque chili."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.rest",
+      "subtheme": "wellbeing",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🛋️",
+      "gloss_en": "rest",
+      "packs": [],
+      "note": "In Italy 'giorno di riposo' is the closing day of a shop or restaurant, so you'll see it on the door.",
+      "forms": {
+        "en": {
+          "lemma": "rest"
+        },
+        "fr": {
+          "lemma": "repos",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "راحة",
+          "vocalized": "رَاحَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "descanso",
+          "gender": "m",
+          "article": "el",
+          "plural": "descansos",
+          "ipa": "desˈkanso"
+        },
+        "ca": {
+          "lemma": "descans",
+          "gender": "m",
+          "article": "el",
+          "plural": "descansos",
+          "ipa": "dəsˈkans"
+        },
+        "it": {
+          "lemma": "riposo",
+          "gender": "m",
+          "article": "il",
+          "plural": "riposi",
+          "ipa": "riˈpɔːzo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "descanso ~ descans, same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'repos' is a different root from 'descanso'. Use 'descanso' in Spain, 'riposo' in Italy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need a break after so much studying.",
+            "fr": "J'ai besoin d'une pause après tant d'études.",
+            "ar": "أحتاج إلى استراحة بعد كل هذه الدراسة.",
+            "es": "Necesito un [descanso] después de tanto estudio.",
+            "ca": "Necessito un [descans] després de tant d'estudi.",
+            "it": "Ho bisogno di un [riposo] dopo tanto studio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Take a break, you've been sitting for hours.",
+            "fr": "Prends une pause, tu es assis depuis des heures.",
+            "ar": "خذ استراحة، أنت جالس منذ ساعات.",
+            "es": "Tómate un [descanso], llevas horas sentado.",
+            "ca": "Pren-te un [descans], portes hores assegut.",
+            "it": "Prenditi un [riposo], sei seduto da ore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "health.mental_health",
+      "subtheme": "wellbeing",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🧠",
+      "gloss_en": "mental health",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Universities and health centres offer psychological support (psicólogo / psicòleg / psicologo). Ask at the campus health service if you need someone to talk to.",
+      "forms": {
+        "en": {
+          "lemma": "mental health"
+        },
+        "fr": {
+          "lemma": "santé mentale",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "الصحة النفسية",
+          "vocalized": "الصِّحَّة النَّفْسِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "salud mental",
+          "gender": "f",
+          "article": "la",
+          "ipa": "saˈlud menˈtal"
+        },
+        "ca": {
+          "lemma": "salut mental",
+          "gender": "f",
+          "article": "la",
+          "ipa": "səˈlut menˈtal"
+        },
+        "it": {
+          "lemma": "salute mentale",
+          "gender": "f",
+          "article": "la",
+          "ipa": "saˈluːte menˈtaːle"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "salud mental ~ santé mentale: same two words, same order, different vowels."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "If you need to talk, there is support for mental health at the university.",
+            "fr": "Si tu as besoin de parler, il y a un soutien pour la santé mentale à l'université.",
+            "ar": "إذا احتجت إلى الحديث، فهناك دعم للصحة النفسية في الجامعة.",
+            "es": "Si necesitas hablar, hay ayuda para la [salud mental] en la universidad.",
+            "ca": "Si necessites parlar, hi ha ajuda per a la [salut mental] a la universitat.",
+            "it": "Se hai bisogno di parlare, c'è aiuto per la [salute mentale] all'università."
+          }
+        }
+      ]
+    }
+  ]
+}

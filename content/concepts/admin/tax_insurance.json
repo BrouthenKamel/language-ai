@@ -1,0 +1,848 @@
+{
+  "schema_version": 1,
+  "theme": "admin",
+  "concepts": [
+    {
+      "id": "admin.tax_code",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🔢",
+      "gloss_en": "tax code (codice fiscale in Italy, NIF/NIE in Spain)",
+      "packs": [
+        "italy_paperwork",
+        "spain_paperwork"
+      ],
+      "note": "Italy: the codice fiscale is given to almost everyone who works, studies or banks there, and it is printed on the tessera sanitaria. Spain: the NIF is the tax number for citizens; foreigners use their NIE for the same purpose.",
+      "forms": {
+        "en": {
+          "lemma": "tax code"
+        },
+        "fr": {
+          "lemma": "numéro fiscal",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "الرقم الضريبي",
+          "vocalized": "اَلرَّقْم اَلضَّرِيبِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "NIF",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈnif",
+          "note": "Spain: tax ID for citizens. Foreigners use the NIE (see documents)."
+        },
+        "ca": {
+          "lemma": "NIF",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈnif"
+        },
+        "it": {
+          "lemma": "codice fiscale",
+          "gender": "m",
+          "article": "il",
+          "plural": "codici fiscali",
+          "ipa": "ˈkɔditʃe fiˈskale"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "codice fiscale (IT) vs NIF (ES). The Italian code is personal and assigned to everyone; Spain's NIF is a separate number from the NIE."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need my tax code to open the account.",
+            "fr": "Il me faut mon numéro fiscal pour ouvrir le compte.",
+            "ar": "أحتاج رقمي الضريبي لفتح الحساب.",
+            "es": "En el banco me han pedido el [NIE] para abrir la cuenta.",
+            "ca": "Al banc m'han demanat el [NIE] per obrir el compte.",
+            "it": "Mi serve il [codice fiscale] per aprire il conto."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your tax code?",
+            "fr": "Quel est votre numéro fiscal ?",
+            "ar": "ما هو رقمك الضريبي؟",
+            "es": "¿Me da su [NIF], por favor?",
+            "ca": "Em dona el seu [NIF], si us plau?",
+            "it": "Qual è il suo [codice fiscale]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.social_security",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "📮",
+      "gloss_en": "social security",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spain: the Seguridad Social is the state system for contributions, health cover and pensions. Italy: INPS handles pensions and contributions; 'previdenza sociale' is the general term.",
+      "forms": {
+        "en": {
+          "lemma": "social security"
+        },
+        "fr": {
+          "lemma": "Sécurité sociale",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "الضمان الاجتماعي",
+          "vocalized": "اَلضَّمَان اَلِاجْتِمَاعِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "Seguridad Social",
+          "gender": "f",
+          "article": "la",
+          "ipa": "seɣuˈɾiðað soθjaˈl"
+        },
+        "ca": {
+          "lemma": "Seguretat Social",
+          "gender": "f",
+          "article": "la",
+          "ipa": "səɣuɾəˈtat susiəˈl"
+        },
+        "it": {
+          "lemma": "previdenza sociale",
+          "gender": "f",
+          "article": "la",
+          "ipa": "previˈdɛntsa sotʃaˈle"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Seguridad / Sécurité: both from Latin securitas."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Seguridad Social (ES) vs previdenza sociale (IT): the Italian term is about provision, not security."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to register with social security.",
+            "fr": "Je dois m'inscrire à la Sécurité sociale.",
+            "ar": "عليّ أن أسجّل في الضمان الاجتماعي.",
+            "es": "Tengo que darme de alta en la [Seguridad Social].",
+            "ca": "He de donar-me d'alta a la [Seguretat Social].",
+            "it": "Devo iscrivermi alla [previdenza sociale]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have your social security number?",
+            "fr": "Vous avez votre numéro de Sécurité sociale ?",
+            "ar": "هل لديك رقم الضمان الاجتماعي؟",
+            "es": "¿Tiene el número de la [Seguridad Social]?",
+            "ca": "Té el número de la [Seguretat Social]?",
+            "it": "Ha il numero della [previdenza sociale]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.tax_office",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🧮",
+      "gloss_en": "tax office (Hacienda / Agenzia delle Entrate)",
+      "packs": [],
+      "note": "Spain: Hacienda, the tax agency. Italy: Agenzia delle Entrate. Both handle your tax number and annual returns.",
+      "forms": {
+        "en": {
+          "lemma": "tax office"
+        },
+        "fr": {
+          "lemma": "impôts",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "مصلحة الضرائب",
+          "vocalized": "مَصْلَحَة اَلضَّرَائِب",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "Hacienda",
+          "gender": "f",
+          "article": "la",
+          "ipa": "aˈθjenda"
+        },
+        "ca": {
+          "lemma": "Hisenda",
+          "gender": "f",
+          "article": "la",
+          "ipa": "iˈzenda"
+        },
+        "it": {
+          "lemma": "Agenzia delle Entrate",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "adʒenˈtsia delle enˈtrate"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Hacienda / Hisenda: the Catalan form of the same name."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Hacienda (ES) vs Agenzia delle Entrate (IT): Spain's word is a general term for treasury, Italy's is a named agency."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to talk to the tax office.",
+            "fr": "Je dois parler aux impôts.",
+            "ar": "عليّ أن أتحدث مع مصلحة الضرائب.",
+            "es": "Tengo que hablar con [Hacienda].",
+            "ca": "He de parlar amb [Hisenda].",
+            "it": "Devo parlare con l'[Agenzia delle Entrate]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Where is the tax office?",
+            "fr": "Où se trouvent les bureaux des impôts ?",
+            "ar": "أين مكتب مصلحة الضرائب؟",
+            "es": "¿Dónde está la oficina de [Hacienda]?",
+            "ca": "On és l'oficina d'[Hisenda]?",
+            "it": "Dov'è l'[Agenzia delle Entrate]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.tax",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📊",
+      "gloss_en": "tax",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Italian 'imposta' is the tax in general; 'tassa' is for fees and local charges. Spanish 'impuesto' covers both ideas.",
+      "forms": {
+        "en": {
+          "lemma": "tax"
+        },
+        "fr": {
+          "lemma": "impôt",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ضريبة",
+          "vocalized": "ضَرِيبَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "impuesto",
+          "gender": "m",
+          "article": "el",
+          "plural": "impuestos",
+          "ipa": "impweˈsto"
+        },
+        "ca": {
+          "lemma": "impost",
+          "gender": "m",
+          "article": "l'",
+          "plural": "impostos",
+          "ipa": "imˈpɔst"
+        },
+        "it": {
+          "lemma": "imposta",
+          "gender": "f",
+          "article": "l'",
+          "plural": "imposte",
+          "ipa": "imˈpɔsta",
+          "alt": [
+            "tassa"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "impuesto / impôt: same Latin impositum."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "impuesto / imposta: same root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do I have to pay any tax?",
+            "fr": "Dois-je payer un impôt ?",
+            "ar": "هل يجب أن أدفع أي ضريبة؟",
+            "es": "¿Tengo que pagar algún [impuesto]?",
+            "ca": "He de pagar cap [impost]?",
+            "it": "Devo pagare qualche [imposta]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This tax is paid by the employer.",
+            "fr": "Cet impôt est payé par l'employeur.",
+            "ar": "هذه الضريبة يدفعها صاحب العمل.",
+            "es": "Este [impuesto] lo paga el empleador.",
+            "ca": "Aquest [impost] el paga l'empresari.",
+            "it": "Questa [imposta] la paga il datore di lavoro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.health_insurance",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🏥",
+      "gloss_en": "health insurance",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork",
+        "doctor_pharmacy"
+      ],
+      "note": "Public cover usually comes through social security and the health card. Private insurance is a separate product. Ask which one an office means.",
+      "forms": {
+        "en": {
+          "lemma": "health insurance"
+        },
+        "fr": {
+          "lemma": "assurance maladie",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "تأمين صحي",
+          "vocalized": "تَأْمِين صِحِّيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "seguro médico",
+          "gender": "m",
+          "article": "el",
+          "plural": "seguros médicos",
+          "ipa": "seˈɣuɾo ˈmeðiko"
+        },
+        "ca": {
+          "lemma": "assegurança mèdica",
+          "gender": "f",
+          "article": "l'",
+          "plural": "assegurances mèdiques",
+          "ipa": "əsəɣuˈɾansə ˈmɛdikə"
+        },
+        "it": {
+          "lemma": "assicurazione sanitaria",
+          "gender": "f",
+          "article": "l'",
+          "plural": "assicurazioni sanitarie",
+          "ipa": "assikuratˈtsjone saniˈtaria"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "seguro médico vs assicurazione sanitaria: the same idea, but the words differ."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have health insurance?",
+            "fr": "Avez-vous une assurance maladie ?",
+            "ar": "هل لديك تأمين صحي؟",
+            "es": "¿Tiene usted [seguro médico]?",
+            "ca": "Té [assegurança mèdica]?",
+            "it": "Ha un'[assicurazione sanitaria]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need health insurance before the visit.",
+            "fr": "J'ai besoin d'une assurance maladie avant la consultation.",
+            "ar": "أحتاج تأمينًا صحيًا قبل الزيارة.",
+            "es": "Necesito el [seguro médico] antes de la visita.",
+            "ca": "Necessito una [assegurança mèdica] abans de la visita.",
+            "it": "Mi serve un'[assicurazione sanitaria] prima della visita."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.insurance",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🛟",
+      "gloss_en": "insurance (general)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "False friend trap: Spanish 'seguro' also means 'sure' and 'safe' ('estoy seguro' = I'm sure). Insurance is 'seguro' too, so read the context.",
+      "forms": {
+        "en": {
+          "lemma": "insurance"
+        },
+        "fr": {
+          "lemma": "assurance",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "تأمين",
+          "vocalized": "تَأْمِين",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "seguro",
+          "gender": "m",
+          "article": "el",
+          "plural": "seguros",
+          "ipa": "seˈɣuɾo"
+        },
+        "ca": {
+          "lemma": "assegurança",
+          "gender": "f",
+          "article": "l'",
+          "plural": "assegurances",
+          "ipa": "əsəɣuˈɾansə"
+        },
+        "it": {
+          "lemma": "assicurazione",
+          "gender": "f",
+          "article": "l'",
+          "plural": "assicurazioni",
+          "ipa": "assikuratˈtsjone"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "seguro (sure, safe, insurance) vs fr assurance (insurance). French 'sûr' is 'sure'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is insurance included in the price?",
+            "fr": "L'assurance est-elle incluse dans le prix ?",
+            "ar": "هل التأمين مشمول في السعر؟",
+            "es": "¿Tiene el [seguro] incluido en el precio?",
+            "ca": "L'[assegurança] està inclosa en el preu?",
+            "it": "L'[assicurazione] è inclusa nel prezzo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I already have insurance, thanks.",
+            "fr": "J'ai déjà l'assurance, merci.",
+            "ar": "عندي التأمين بالفعل، شكرًا.",
+            "es": "Ya tengo el [seguro], gracias.",
+            "ca": "Ja tinc l'[assegurança], gràcies.",
+            "it": "Ho già l'[assicurazione], grazie."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.vat",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🧮",
+      "gloss_en": "VAT (value added tax, IVA)",
+      "packs": [],
+      "note": "Most posted prices in Spain and Italy include IVA. Check whether a quoted price includes it. Gender differs: 'el IVA' in Spain, 'la IVA' in Italy.",
+      "forms": {
+        "en": {
+          "lemma": "VAT"
+        },
+        "fr": {
+          "lemma": "TVA",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "ضريبة القيمة المضافة",
+          "vocalized": "ضَرِيبَة اَلْقِيمَة اَلْمُضَافَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "IVA",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈiβa"
+        },
+        "ca": {
+          "lemma": "IVA",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "ˈiβa"
+        },
+        "it": {
+          "lemma": "IVA",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "ˈiva"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Same acronym, different gender: el IVA (ES), l'IVA (IT, feminine). Do not copy the Spanish gender into Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Does the price include VAT?",
+            "fr": "Le prix comprend-il la TVA ?",
+            "ar": "هل السعر يشمل ضريبة القيمة المضافة؟",
+            "es": "¿El precio incluye el [IVA]?",
+            "ca": "El preu inclou l'[IVA]?",
+            "it": "Il prezzo include l'[IVA]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The VAT is already included.",
+            "fr": "La TVA est déjà incluse.",
+            "ar": "ضريبة القيمة المضافة مشمولة بالفعل.",
+            "es": "El [IVA] ya está incluido.",
+            "ca": "L'[IVA] ja està inclòs.",
+            "it": "L'[IVA] è già inclusa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.tax_return",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "B2",
+      "freq": 3,
+      "emoji": "📑",
+      "gloss_en": "annual tax return (la renta / dichiarazione dei redditi)",
+      "packs": [],
+      "note": "Spain: 'la renta' is the annual income tax return. Italy: the dichiarazione dei redditi. Dates change each year; check the official tax agency calendar rather than relying on this note.",
+      "forms": {
+        "en": {
+          "lemma": "tax return"
+        },
+        "fr": {
+          "lemma": "déclaration de revenus",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "الإقرار الضريبي",
+          "vocalized": "اَلْإِقْرَار اَلضَّرِيبِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "declaración de la renta",
+          "gender": "f",
+          "article": "la",
+          "plural": "declaraciones de la renta",
+          "ipa": "deklaɾaˈθjon ðe la ˈrenta"
+        },
+        "ca": {
+          "lemma": "declaració de la renda",
+          "gender": "f",
+          "article": "la",
+          "plural": "declaracions de la renda",
+          "ipa": "dəkləɾəˈsiu ðə lə ˈrɛndə"
+        },
+        "it": {
+          "lemma": "dichiarazione dei redditi",
+          "gender": "f",
+          "article": "la",
+          "plural": "dichiarazioni dei redditi",
+          "ipa": "dikjaraˈtsjone dei ˈredditi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spain's 'renta' (income) and Italy's 'redditi' (incomes) are different words for the same return."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Have you done your tax return yet?",
+            "fr": "Vous avez déjà fait votre déclaration de revenus ?",
+            "ar": "هل قدّمت إقرارك الضريبي بعد؟",
+            "es": "¿Ya ha hecho la [declaración de la renta]?",
+            "ca": "Ja ha fet la [declaració de la renda]?",
+            "it": "Ha già fatto la [dichiarazione dei redditi]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My accountant does my tax return.",
+            "fr": "Mon comptable me fait ma déclaration.",
+            "ar": "محاسبي يتولى إقراري الضريبي.",
+            "es": "La gestoría me hace la [declaración de la renta].",
+            "ca": "La gestoria em fa la [declaració de la renda].",
+            "it": "Il commercialista mi fa la [dichiarazione dei redditi]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.social_security_number",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🔐",
+      "gloss_en": "social security number (Spain: número de afiliación)",
+      "packs": [],
+      "note": "Spain: the número de afiliación is your social security number, assigned when you are registered. Italy uses a previdenza number, separate from the codice fiscale.",
+      "forms": {
+        "en": {
+          "lemma": "social security number"
+        },
+        "fr": {
+          "lemma": "numéro de sécurité sociale",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "رقم الضمان الاجتماعي",
+          "vocalized": "رَقْم اَلضَّمَان اَلِاجْتِمَاعِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "número de afiliación",
+          "gender": "m",
+          "article": "el",
+          "plural": "números de afiliación",
+          "ipa": "ˈnumeɾo ðe afiljaˈθjon"
+        },
+        "ca": {
+          "lemma": "número d'afiliació",
+          "gender": "m",
+          "article": "el",
+          "plural": "números d'afiliació",
+          "ipa": "ˈnumərɔ dəfiliəˈsiu"
+        },
+        "it": {
+          "lemma": "numero di previdenza",
+          "gender": "m",
+          "article": "il",
+          "plural": "numeri di previdenza",
+          "ipa": "ˈnumero di previˈdɛntsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "afiliación (ES) vs previdenza (IT): the number is a different identifier in each country."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Can you give me your social security number?",
+            "fr": "Pouvez-vous me donner votre numéro de sécurité sociale ?",
+            "ar": "هل يمكنك أن تعطيني رقم الضمان الاجتماعي؟",
+            "es": "¿Me da su [número de afiliación]?",
+            "ca": "Em dona el seu [número d'afiliació]?",
+            "it": "Mi dà il suo [numero di previdenza]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to find my social security number.",
+            "fr": "Je dois retrouver mon numéro de sécurité sociale.",
+            "ar": "عليّ أن أجد رقم الضمان الاجتماعي.",
+            "es": "Tengo que buscar el [número de afiliación].",
+            "ca": "He de trobar el [número d'afiliació].",
+            "it": "Devo trovare il [numero di previdenza]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.income",
+      "subtheme": "tax_insurance",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📈",
+      "gloss_en": "income",
+      "packs": [],
+      "note": "Money coming in: salary, grants (beca / borsa di studio), family support. Forms and landlords ask for it.",
+      "forms": {
+        "en": {
+          "lemma": "income"
+        },
+        "fr": {
+          "lemma": "revenu",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دخل",
+          "vocalized": "دَخْل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ingresos",
+          "gender": "m",
+          "article": "los",
+          "plural": "ingresos",
+          "ipa": "inˈɣɾesos"
+        },
+        "ca": {
+          "lemma": "ingressos",
+          "gender": "m",
+          "article": "els",
+          "plural": "ingressos",
+          "ipa": "inˈɡɾesus"
+        },
+        "it": {
+          "lemma": "redditi",
+          "gender": "m",
+          "article": "i",
+          "plural": "redditi",
+          "ipa": "ˈredditi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "ingresos (ES) vs redditi (IT): the Italian word is also used for tax-return income."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your monthly income?",
+            "fr": "Quel est votre revenu mensuel ?",
+            "ar": "ما هو دخلك الشهري؟",
+            "es": "¿Cuáles son sus [ingresos] mensuales?",
+            "ca": "Quins són els seus [ingressos] mensuals?",
+            "it": "Quali sono i suoi [redditi] mensili?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My income comes from a scholarship.",
+            "fr": "Mon revenu vient d'une bourse.",
+            "ar": "دخلي يأتي من منحة دراسية.",
+            "es": "Mis [ingresos] vienen de una beca.",
+            "ca": "Els meus [ingressos] vénen d'una beca.",
+            "it": "I miei [redditi] vengono da una borsa di studio."
+          }
+        }
+      ]
+    }
+  ]
+}

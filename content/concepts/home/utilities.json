@@ -1,186 +1,947 @@
-{"schema_version":1,"theme":"home","concepts":[
-{"id":"home.electricity","subtheme":"utilities","pos":"noun","cefr":"A1","freq":5,"emoji":"💡","gloss_en":"electricity (also 'light' in the bill sense)","packs":["first_72h","flat_hunt"],
-"note":"In Spain people say 'la luz' for electricity, as in 'la factura de la luz'. In Barcelona 'la llum'. In Italy 'la luce' (the bill is 'la bolletta della luce').",
-"forms":{
-"en":{"lemma":"electricity"},
-"fr":{"lemma":"électricité","gender":"f","article":"l'"},
-"ar":{"lemma":"كهرباء","vocalized":"كَهْرَبَاء","gender":"f"},
-"es":{"lemma":"luz","gender":"f","article":"la","plural":"luces","ipa":"luθ","alt":["electricidad"]},
-"ca":{"lemma":"llum","gender":"f","article":"la","plural":"llums","ipa":"ʎum"},
-"it":{"lemma":"luce","gender":"f","article":"la","plural":"luci","ipa":"ˈluːtʃe"}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"Spanish 'luz' means both light and electricity. Catalan 'llum' does too, but the words differ: never say 'luz' in Barcelona."},
-{"a":"es","b":"it","type":"cognate","note":"luz ~ luce, both from Latin lux"}],
-"examples":[
-{"register":"neutral","text":{"en":"The electricity bill arrives every two months.","fr":"La facture d'électricité arrive tous les deux mois.","ar":"تصل فاتورة الكهرباء كل شهرين.","es":"La factura de la [luz] llega cada dos meses.","ca":"La factura de la [llum] arriba cada dos mesos.","it":"La bolletta della [luce] arriva ogni due mesi."}},
-{"register":"informal","text":{"en":"Can you turn off the light before you leave?","fr":"Tu peux éteindre la lumière avant de partir ?","ar":"هل يمكنك إطفاء الضوء قبل أن تخرج؟","es":"¿Puedes apagar la [luz] antes de salir?","ca":"Pots apagar la [llum] abans de sortir?","it":"Puoi spegnere la [luce] prima di uscire?"}}]},
-
-{"id":"home.gas","subtheme":"utilities","pos":"noun","cefr":"A2","freq":4,"emoji":"🔥","gloss_en":"gas","packs":["flat_hunt"],
-"note":"Many Spanish and Italian flats use gas for the cooker and water heater. Ask which provider and whose name the contract is in.",
-"forms":{
-"en":{"lemma":"gas"},
-"fr":{"lemma":"gaz","gender":"m","article":"le"},
-"ar":{"lemma":"غاز","vocalized":"غَاز","gender":"m"},
-"es":{"lemma":"gas","gender":"m","article":"el","plural":"gases","ipa":"ɡas"},
-"ca":{"lemma":"gas","gender":"m","article":"el","plural":"gasos","ipa":"ɣas"},
-"it":{"lemma":"gas","gender":"m","article":"il","plural":"gas","ipa":"gas"}},
-"links":[
-{"a":"es","b":"fr","type":"cognate","note":"gas ~ gaz; the French spelling changed"}],
-"examples":[
-{"register":"neutral","text":{"en":"The gas is included in the bills, I think.","fr":"Le gaz est compris dans les charges, je crois.","ar":"أظن أن الغاز مشمول في الفواتير.","es":"Creo que el [gas] está incluido en los gastos.","ca":"Crec que el [gas] està inclòs a les despeses.","it":"Credo che il [gas] sia incluso nelle spese."}},
-{"register":"informal","text":{"en":"Do you smell gas in the kitchen?","fr":"Tu sens du gaz dans la cuisine ?","ar":"هل تشم رائحة الغاز في المطبخ؟","es":"¿Hueles a [gas] en la cocina?","ca":"Fas olor de [gas] a la cuina?","it":"Senti odore di [gas] in cucina?"}}]},
-
-{"id":"home.water","subtheme":"utilities","pos":"noun","cefr":"A1","freq":5,"emoji":"💧","gloss_en":"water","packs":["first_72h","flat_hunt"],
-"note":"Gender trap: 'agua' is feminine but takes 'el' before stressed a-, as in 'el agua fría'. Plural and adjectives stay feminine: 'las aguas', 'agua fría'.",
-"forms":{
-"en":{"lemma":"water"},
-"fr":{"lemma":"eau","gender":"f","article":"l'"},
-"ar":{"lemma":"ماء","vocalized":"مَاء","gender":"m"},
-"es":{"lemma":"agua","gender":"f","article":"el","plural":"aguas","ipa":"ˈaɣwa"},
-"ca":{"lemma":"aigua","gender":"f","article":"l'","plural":"aigües","ipa":"ˈajɣwə"},
-"it":{"lemma":"acqua","gender":"f","article":"l'","plural":"acque","ipa":"ˈakkwa"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"agua ~ acqua, both from Latin aqua"},
-{"a":"ca","b":"fr","type":"divergent","note":"aigua (from Latin aqua) vs eau (French reshaped the word). Don't look for a visible link to French here."}],
-"examples":[
-{"register":"neutral","text":{"en":"The hot water takes ten minutes to arrive.","fr":"L'eau chaude met dix minutes à arriver.","ar":"يستغرق الماء الساخن عشر دقائق ليصل.","es":"El [agua] caliente tarda diez minutos en llegar.","ca":"L'[aigua] calenta triga deu minuts a arribar.","it":"L'[acqua] calda impiega dieci minuti ad arrivare."}},
-{"register":"informal","text":{"en":"There's no water in the shower this morning.","fr":"Il n'y a pas d'eau dans la douche ce matin.","ar":"لا يوجد ماء في الدش هذا الصباح.","es":"Esta mañana no sale [agua] de la ducha.","ca":"Aquest matí no surt [aigua] de la dutxa.","it":"Stamattina non esce [acqua] dalla doccia."}}]},
-
-{"id":"home.hot_water","subtheme":"utilities","pos":"phrase","cefr":"A2","freq":4,"emoji":"♨️","gloss_en":"hot water","packs":["flat_hunt"],
-"note":"Ask how hot water is made (gas heater, electric, central boiler). Old flats in Spain often have a 'calentador' (instant gas heater).",
-"forms":{
-"en":{"lemma":"hot water"},
-"fr":{"lemma":"eau chaude","gender":"f","article":"l'"},
-"ar":{"lemma":"ماء ساخن","vocalized":"مَاء سَاخِن"},
-"es":{"lemma":"agua caliente","ipa":"ˈaɣwa kaˈljente"},
-"ca":{"lemma":"aigua calenta","ipa":"ˈajɣwə kəˈlentə"},
-"it":{"lemma":"acqua calda","ipa":"ˈakkwa ˈkalda"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"agua caliente ~ acqua calda"}],
-"examples":[
-{"register":"neutral","text":{"en":"Is there hot water all day?","fr":"Y a-t-il de l'eau chaude toute la journée ?","ar":"هل يوجد ماء ساخن طوال اليوم؟","es":"¿Hay [agua caliente] todo el día?","ca":"Hi ha [aigua calenta] tot el dia?","it":"C'è [acqua calda] tutto il giorno?"}},
-{"register":"informal","text":{"en":"No hot water again, the boiler is broken.","fr":"Encore pas d'eau chaude, la chaudière est cassée.","ar":"لا ماء ساخن مرة أخرى، السخان معطل.","es":"Otra vez sin [agua caliente], la caldera está rota.","ca":"Un altre cop sense [aigua calenta], la caldera està trencada.","it":"Di nuovo senza [acqua calda], la caldaia è rotta."}}]},
-
-{"id":"home.heating","subtheme":"utilities","pos":"noun","cefr":"A2","freq":4,"emoji":"♨️","gloss_en":"heating","packs":["flat_hunt"],
-"note":"Winters in Barcelona are mild but flats are cold. In Italy the heating season has official dates set by region. Check which system the flat has before you sign.",
-"forms":{
-"en":{"lemma":"heating"},
-"fr":{"lemma":"chauffage","gender":"m","article":"le"},
-"ar":{"lemma":"تدفئة","vocalized":"تَدْفِئَة","gender":"f"},
-"es":{"lemma":"calefacción","gender":"f","article":"la","plural":"calefacciones","ipa":"kalefakˈθjon"},
-"ca":{"lemma":"calefacció","gender":"f","article":"la","plural":"calefaccions","ipa":"kələfəkˈsio"},
-"it":{"lemma":"riscaldamento","gender":"m","article":"il","plural":"riscaldamenti","ipa":"riskaldaˈmento"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"calefacción ~ calefacció"},
-{"a":"es","b":"it","type":"divergent","note":"Spanish 'calefacción' vs Italian 'riscaldamento'. Different roots."}],
-"examples":[
-{"register":"neutral","text":{"en":"Does the flat have central heating?","fr":"L'appartement a-t-il le chauffage central ?","ar":"هل في الشقة تدفئة مركزية؟","es":"¿El piso tiene [calefacción] central?","ca":"El pis té [calefacció] central?","it":"L'appartamento ha il [riscaldamento] centralizzato?"}},
-{"register":"informal","text":{"en":"Turn the heating on, it's freezing.","fr":"Mets le chauffage, il fait un froid de canard.","ar":"شغّل التدفئة، الجو بارد جداً.","es":"Pon la [calefacción], que hace un frío que pela.","ca":"Posa la [calefacció], que fa un fred que pela.","it":"Accendi il [riscaldamento], fa un freddo cane."}}]},
-
-{"id":"home.radiator","subtheme":"utilities","pos":"noun","cefr":"A2","freq":3,"emoji":"🌡️","gloss_en":"radiator","packs":["flat_hunt"],
-"note":"Radiators are often controlled by a valve. Ask the landlord how to bleed or turn them on before the first cold day.",
-"forms":{
-"en":{"lemma":"radiator"},
-"fr":{"lemma":"radiateur","gender":"m","article":"le"},
-"ar":{"lemma":"مدفأة","vocalized":"مِدْفَأَة","gender":"f"},
-"es":{"lemma":"radiador","gender":"m","article":"el","plural":"radiadores","ipa":"raðjaˈðoɾ"},
-"ca":{"lemma":"radiador","gender":"m","article":"el","plural":"radiadors","ipa":"ɾədiəˈðo"},
-"it":{"lemma":"radiatore","gender":"m","article":"il","plural":"radiatori","ipa":"radjaˈtoːre"}},
-"links":[
-{"a":"es","b":"it","type":"cognate","note":"radiador ~ radiatore: near-identical in both languages"}],
-"examples":[
-{"register":"neutral","text":{"en":"The radiator in the bedroom doesn't work.","fr":"Le radiateur de la chambre ne marche pas.","ar":"المدفأة في غرفة النوم لا تعمل.","es":"El [radiador] del dormitorio no funciona.","ca":"El [radiador] del dormitori no funciona.","it":"Il [radiatore] in camera da letto non funziona."}},
-{"register":"informal","text":{"en":"Is the radiator hot yet?","fr":"Le radiateur est déjà chaud ?","ar":"هل المدفأة ساخنة الآن؟","es":"¿Ya está caliente el [radiador]?","ca":"Ja està calent el [radiador]?","it":"Il [radiatore] è già caldo?"}}]},
-
-{"id":"home.air_conditioning","subtheme":"utilities","pos":"phrase","cefr":"A2","freq":3,"emoji":"❄️","gloss_en":"air conditioning","packs":["flat_hunt"],
-"note":"Spain: 'aire acondicionado' or just 'el aire'. Italy: 'aria condizionata' or 'climatizzatore'. Ask if it is included and who pays the power.",
-"forms":{
-"en":{"lemma":"air conditioning"},
-"fr":{"lemma":"climatisation","gender":"f","article":"la"},
-"ar":{"lemma":"تكييف الهواء","vocalized":"تَكْيِيف الهَوَاء"},
-"es":{"lemma":"aire acondicionado","ipa":"ˈaiɾe akondiθjoˈnaðo"},
-"ca":{"lemma":"aire condicionat","ipa":"ˈajɾə kəndisjoˈnat"},
-"it":{"lemma":"aria condizionata","ipa":"ˈarja konditsjoˈnaːta"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"aire acondicionado ~ aire condicionat"}],
-"examples":[
-{"register":"neutral","text":{"en":"The flat has air conditioning in the living room.","fr":"L'appartement a la climatisation dans le salon.","ar":"في الشقة تكييف في غرفة الجلوس.","es":"El piso tiene [aire acondicionado] en el salón.","ca":"El pis té [aire condicionat] a la sala d'estar.","it":"L'appartamento ha l'[aria condizionata] in soggiorno."}},
-{"register":"informal","text":{"en":"Turn on the air conditioning, it's too hot.","fr":"Allume la clim, il fait trop chaud.","ar":"شغّل التكييف، الجو حار جداً.","es":"Enciende el [aire acondicionado], hace demasiado calor.","ca":"Enciende el [aire condicionat], fa massa calor.","it":"Accendi l'[aria condizionata], fa troppo caldo."}}]},
-
-{"id":"home.bill","subtheme":"utilities","pos":"noun","cefr":"A1","freq":5,"emoji":"🧾","gloss_en":"bill (utility bill)","packs":["flat_hunt","first_72h"],
-"note":"Spain: 'factura' is the bill for power, water, gas. Italy: 'bolletta' is the utility bill; 'fattura' is a receipt or invoice. Use the right word or you may confuse the landlord.",
-"forms":{
-"en":{"lemma":"bill"},
-"fr":{"lemma":"facture","gender":"f","article":"la"},
-"ar":{"lemma":"فاتورة","vocalized":"فَاتُورَة","gender":"f"},
-"es":{"lemma":"factura","gender":"f","article":"la","plural":"facturas","ipa":"fakˈtuɾa"},
-"ca":{"lemma":"factura","gender":"f","article":"la","plural":"factures","ipa":"fəkˈtuɾə"},
-"it":{"lemma":"bolletta","gender":"f","article":"la","plural":"bollette","ipa":"bolˈletta"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"factura, same word in both"},
-{"a":"es","b":"it","type":"false_friend","note":"Italian 'fattura' is an invoice (often a receipt or tax document). The utility bill is 'bolletta'."}],
-"examples":[
-{"register":"neutral","text":{"en":"The bill for the electricity is high this month.","fr":"La facture d'électricité est élevée ce mois-ci.","ar":"فاتورة الكهرباء مرتفعة هذا الشهر.","es":"La [factura] de la luz es alta este mes.","ca":"La [factura] de la llum és alta aquest mes.","it":"La [bolletta] della luce è alta questo mese."}},
-{"register":"informal","text":{"en":"Did you pay the bill yet?","fr":"Tu as déjà payé la facture ?","ar":"هل دفعت الفاتورة بعد؟","es":"¿Ya has pagado la [factura]?","ca":"Ja has pagat la [factura]?","it":"Hai già pagato la [bolletta]?"}}]},
-
-{"id":"home.community_fees","subtheme":"utilities","pos":"phrase","cefr":"B1","freq":4,"emoji":"🏘️","gloss_en":"community / building fees","packs":["flat_hunt"],
-"note":"Monthly fees for the building: cleaning of stairs, lift, garden, insurance. In Spain they are paid to the 'comunidad de vecinos'. Ask whether they are included in the rent.",
-"forms":{
-"en":{"lemma":"building fees"},
-"fr":{"lemma":"charges de copropriété","gender":"f","article":"les"},
-"ar":{"lemma":"مصاريف العمارة","vocalized":"مَصَارِيف العِمَارَة"},
-"es":{"lemma":"gastos de comunidad","ipa":"ˈɡastos ðe komuniˈdad"},
-"ca":{"lemma":"despeses de comunitat","ipa":"dəsˈpezəs ðə kumuniˈtat"},
-"it":{"lemma":"spese condominiali","ipa":"ˈspeze kondominiˈaːli"}},
-"links":[
-{"a":"es","b":"it","type":"divergent","note":"Spain 'comunidad' vs Italy 'condominio'. Different systems, different words."}],
-"examples":[
-{"register":"formal","text":{"en":"The community fees are paid every quarter.","fr":"Les charges de copropriété se paient chaque trimestre.","ar":"تُدْفَع مصاريف العمارة كل ثلاثة أشهر.","es":"Los [gastos de comunidad] se pagan cada trimestre.","ca":"Les [despeses de comunitat] es paguen cada trimestre.","it":"Le [spese condominiali] si pagano ogni trimestre."}},
-{"register":"informal","text":{"en":"Why are the building fees so high?","fr":"Pourquoi les charges sont-elles si élevées ?","ar":"لماذا مصاريف العمارة مرتفعة جداً؟","es":"¿Por qué son tan altos los [gastos de comunidad]?","ca":"Per què són tan alts els [despeses de comunitat]?","it":"Perché sono così alte le [spese condominiali]?"}}]},
-
-{"id":"home.meter","subtheme":"utilities","pos":"noun","cefr":"A2","freq":3,"emoji":"🔢","gloss_en":"meter","packs":["flat_hunt"],
-"note":"Take a photo of the electricity, gas and water meters on move-in day. Meter readings are often used to calculate the next bill.",
-"forms":{
-"en":{"lemma":"meter"},
-"fr":{"lemma":"compteur","gender":"m","article":"le"},
-"ar":{"lemma":"عداد","vocalized":"عَدَّاد","gender":"m"},
-"es":{"lemma":"contador","gender":"m","article":"el","plural":"contadores","ipa":"kontaˈðoɾ"},
-"ca":{"lemma":"comptador","gender":"m","article":"el","plural":"comptadors","ipa":"kumptəˈðo"},
-"it":{"lemma":"contatore","gender":"m","article":"il","plural":"contatori","ipa":"kontaˈtoːre"}},
-"links":[
-{"a":"es","b":"ca","type":"cognate","note":"contador ~ comptador"},
-{"a":"es","b":"it","type":"cognate","note":"contador ~ contatore"}],
-"examples":[
-{"register":"neutral","text":{"en":"Where is the electricity meter in this flat?","fr":"Où est le compteur d'électricité dans cet appartement ?","ar":"أين عداد الكهرباء في هذه الشقة؟","es":"¿Dónde está el [contador] de la luz en este piso?","ca":"On és el [comptador] de la llum en aquest pis?","it":"Dov'è il [contatore] della luce in questo appartamento?"}},
-{"register":"informal","text":{"en":"Take a photo of the gas meter for the report.","fr":"Prends une photo du compteur de gaz pour l'état des lieux.","ar":"التقط صورة لعداد الغاز من أجل التقرير.","es":"Haz una foto del [contador] de gas para el inventario.","ca":"Fes una foto del [comptador] de gas per a l'inventari.","it":"Fai una foto del [contatore] del gas per l'inventario."}}]},
-
-{"id":"home.power_cut","subtheme":"utilities","pos":"phrase","cefr":"A2","freq":3,"emoji":"🕯️","gloss_en":"power cut","packs":["flat_hunt","emergency"],
-"note":"Check the fuse box first. If the whole street is dark, call the power company, not the landlord.",
-"forms":{
-"en":{"lemma":"power cut"},
-"fr":{"lemma":"coupure de courant","gender":"f","article":"la"},
-"ar":{"lemma":"انقطاع الكهرباء","vocalized":"انْقِطَاع الكَهْرَبَاء"},
-"es":{"lemma":"corte de luz","ipa":"ˈkoɾte ðe ˈluθ"},
-"ca":{"lemma":"tall de llum","ipa":"ˈtaʎ ðə ˈʎum"},
-"it":{"lemma":"interruzione di corrente","ipa":"interrutˈtsjoːne di korˈrɛnte"}},
-"links":[
-{"a":"es","b":"ca","type":"divergent","note":"Spanish 'corte' vs Catalan 'tall' (cut). Say 'tall de llum' in Barcelona."}],
-"examples":[
-{"register":"neutral","text":{"en":"There was a power cut in the whole street.","fr":"Il y a eu une coupure de courant dans toute la rue.","ar":"حدث انقطاع للكهرباء في الشارع كله.","es":"Hubo un [corte de luz] en toda la calle.","ca":"Hi va haver un [tall de llum] a tot el carrer.","it":"C'è stata un'[interruzione di corrente] in tutta la strada."}},
-{"register":"informal","text":{"en":"Is it just us, or is there a power cut?","fr":"C'est juste chez nous ou il y a une coupure ?","ar":"هل الانقطاع عندنا فقط أم في كل مكان؟","es":"¿Es solo aquí o hay un [corte de luz]?","ca":"És només aquí o hi ha un [tall de llum]?","it":"È solo qui o c'è un'[interruzione di corrente]?"}}]},
-
-{"id":"home.direct_debit","subtheme":"utilities","pos":"phrase","cefr":"B1","freq":3,"emoji":"🏦","gloss_en":"direct debit","packs":["flat_hunt"],
-"note":"Automatic payment from your bank account. Some landlords want rent by direct debit; check that you can cancel it if you move out.",
-"forms":{
-"en":{"lemma":"direct debit"},
-"fr":{"lemma":"prélèvement automatique","gender":"m","article":"le"},
-"ar":{"lemma":"خصم مباشر","vocalized":"خَصْم مُبَاشِر"},
-"es":{"lemma":"domiciliación bancaria","gender":"f","article":"la","ipa":"ðomiθiliaˈθjon βaŋˈkaɾja"},
-"ca":{"lemma":"domiciliació bancària","gender":"f","article":"la","ipa":"ðumisiliəˈsio βəŋˈkaɾiə"},
-"it":{"lemma":"addebito diretto","gender":"m","article":"l'","ipa":"adˈdɛːbito diˈrɛtto"}},
-"links":[
-{"a":"es","b":"fr","type":"divergent","note":"French 'prélèvement' vs Spanish 'domiciliación'. Same idea, different word."}],
-"examples":[
-{"register":"formal","text":{"en":"Please pay by direct debit from your bank.","fr":"Veuillez payer par prélèvement automatique depuis votre banque.","ar":"يرجى الدفع بالخصم المباشر من حسابك المصرفي.","es":"Pague por favor mediante [domiciliación bancaria].","ca":"Pagui si us plau mitjançant [domiciliació bancària].","it":"Paghi per favore tramite [addebito diretto] dal conto."}},
-{"register":"informal","text":{"en":"The bills are paid by direct debit, so check your account.","fr":"Les factures sont prélevées automatiquement, vérifie ton compte.","ar":"تُدفع الفواتير بالخصم المباشر، فتحقق من حسابك.","es":"Las facturas se pagan por [domiciliación bancaria], revisa tu cuenta.","ca":"Les factures es paguen per [domiciliació bancària], mira el compte.","it":"Le bollette si pagano con [addebito diretto], controlla il conto."}}]}
-]}
+{
+  "schema_version": 1,
+  "theme": "home",
+  "concepts": [
+    {
+      "id": "home.electricity",
+      "subtheme": "utilities",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💡",
+      "gloss_en": "electricity (also 'light' in the bill sense)",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Spain people say 'la luz' for electricity, as in 'la factura de la luz'. In Barcelona 'la llum'. In Italy 'la luce' (the bill is 'la bolletta della luce').",
+      "forms": {
+        "en": {
+          "lemma": "electricity"
+        },
+        "fr": {
+          "lemma": "électricité",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "كهرباء",
+          "vocalized": "كَهْرَبَاء",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "luz",
+          "gender": "f",
+          "article": "la",
+          "plural": "luces",
+          "ipa": "luθ",
+          "alt": [
+            "electricidad"
+          ]
+        },
+        "ca": {
+          "lemma": "llum",
+          "gender": "f",
+          "article": "la",
+          "plural": "llums",
+          "ipa": "ʎum"
+        },
+        "it": {
+          "lemma": "luce",
+          "gender": "f",
+          "article": "la",
+          "plural": "luci",
+          "ipa": "ˈluːtʃe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'luz' means both light and electricity. Catalan 'llum' does too, but the words differ: never say 'luz' in Barcelona."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "luz ~ luce, both from Latin lux"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The electricity bill arrives every two months.",
+            "fr": "La facture d'électricité arrive tous les deux mois.",
+            "ar": "تصل فاتورة الكهرباء كل شهرين.",
+            "es": "La factura de la [luz] llega cada dos meses.",
+            "ca": "La factura de la [llum] arriba cada dos mesos.",
+            "it": "La bolletta della [luce] arriva ogni due mesi."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you turn off the light before you leave?",
+            "fr": "Tu peux éteindre la lumière avant de partir ?",
+            "ar": "هل يمكنك إطفاء الضوء قبل أن تخرج؟",
+            "es": "¿Puedes apagar la [luz] antes de salir?",
+            "ca": "Pots apagar la [llum] abans de sortir?",
+            "it": "Puoi spegnere la [luce] prima di uscire?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.gas",
+      "subtheme": "utilities",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔥",
+      "gloss_en": "gas",
+      "packs": [],
+      "note": "Many Spanish and Italian flats use gas for the cooker and water heater. Ask which provider and whose name the contract is in.",
+      "forms": {
+        "en": {
+          "lemma": "gas"
+        },
+        "fr": {
+          "lemma": "gaz",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "غاز",
+          "vocalized": "غَاز",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "gas",
+          "gender": "m",
+          "article": "el",
+          "plural": "gases",
+          "ipa": "ɡas"
+        },
+        "ca": {
+          "lemma": "gas",
+          "gender": "m",
+          "article": "el",
+          "plural": "gasos",
+          "ipa": "ɣas"
+        },
+        "it": {
+          "lemma": "gas",
+          "gender": "m",
+          "article": "il",
+          "plural": "gas",
+          "ipa": "gas"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "gas ~ gaz; the French spelling changed"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The gas is included in the bills, I think.",
+            "fr": "Le gaz est compris dans les charges, je crois.",
+            "ar": "أظن أن الغاز مشمول في الفواتير.",
+            "es": "Creo que el [gas] está incluido en los gastos.",
+            "ca": "Crec que el [gas] està inclòs a les despeses.",
+            "it": "Credo che il [gas] sia incluso nelle spese."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you smell gas in the kitchen?",
+            "fr": "Tu sens du gaz dans la cuisine ?",
+            "ar": "هل تشم رائحة الغاز في المطبخ؟",
+            "es": "¿Hueles a [gas] en la cocina?",
+            "ca": "Fas olor de [gas] a la cuina?",
+            "it": "Senti odore di [gas] in cucina?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.water",
+      "subtheme": "utilities",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💧",
+      "gloss_en": "water",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Gender trap: 'agua' is feminine but takes 'el' before stressed a-, as in 'el agua fría'. Plural and adjectives stay feminine: 'las aguas', 'agua fría'.",
+      "forms": {
+        "en": {
+          "lemma": "water"
+        },
+        "fr": {
+          "lemma": "eau",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ماء",
+          "vocalized": "مَاء",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "agua",
+          "gender": "f",
+          "article": "el",
+          "plural": "aguas",
+          "ipa": "ˈaɣwa"
+        },
+        "ca": {
+          "lemma": "aigua",
+          "gender": "f",
+          "article": "l'",
+          "plural": "aigües",
+          "ipa": "ˈajɣwə"
+        },
+        "it": {
+          "lemma": "acqua",
+          "gender": "f",
+          "article": "l'",
+          "plural": "acque",
+          "ipa": "ˈakkwa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "agua ~ acqua, both from Latin aqua"
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "divergent",
+          "note": "aigua (from Latin aqua) vs eau (French reshaped the word). Don't look for a visible link to French here."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The hot water takes ten minutes to arrive.",
+            "fr": "L'eau chaude met dix minutes à arriver.",
+            "ar": "يستغرق الماء الساخن عشر دقائق ليصل.",
+            "es": "El [agua] caliente tarda diez minutos en llegar.",
+            "ca": "L'[aigua] calenta triga deu minuts a arribar.",
+            "it": "L'[acqua] calda impiega dieci minuti ad arrivare."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "There's no water in the shower this morning.",
+            "fr": "Il n'y a pas d'eau dans la douche ce matin.",
+            "ar": "لا يوجد ماء في الدش هذا الصباح.",
+            "es": "Esta mañana no sale [agua] de la ducha.",
+            "ca": "Aquest matí no surt [aigua] de la dutxa.",
+            "it": "Stamattina non esce [acqua] dalla doccia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.hot_water",
+      "subtheme": "utilities",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "♨️",
+      "gloss_en": "hot water",
+      "packs": [],
+      "note": "Ask how hot water is made (gas heater, electric, central boiler). Old flats in Spain often have a 'calentador' (instant gas heater).",
+      "forms": {
+        "en": {
+          "lemma": "hot water"
+        },
+        "fr": {
+          "lemma": "eau chaude",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ماء ساخن",
+          "vocalized": "مَاء سَاخِن"
+        },
+        "es": {
+          "lemma": "agua caliente",
+          "ipa": "ˈaɣwa kaˈljente"
+        },
+        "ca": {
+          "lemma": "aigua calenta",
+          "ipa": "ˈajɣwə kəˈlentə"
+        },
+        "it": {
+          "lemma": "acqua calda",
+          "ipa": "ˈakkwa ˈkalda"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "agua caliente ~ acqua calda"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there hot water all day?",
+            "fr": "Y a-t-il de l'eau chaude toute la journée ?",
+            "ar": "هل يوجد ماء ساخن طوال اليوم؟",
+            "es": "¿Hay [agua caliente] todo el día?",
+            "ca": "Hi ha [aigua calenta] tot el dia?",
+            "it": "C'è [acqua calda] tutto il giorno?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "No hot water again, the boiler is broken.",
+            "fr": "Encore pas d'eau chaude, la chaudière est cassée.",
+            "ar": "لا ماء ساخن مرة أخرى، السخان معطل.",
+            "es": "Otra vez sin [agua caliente], la caldera está rota.",
+            "ca": "Un altre cop sense [aigua calenta], la caldera està trencada.",
+            "it": "Di nuovo senza [acqua calda], la caldaia è rotta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.heating",
+      "subtheme": "utilities",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "♨️",
+      "gloss_en": "heating",
+      "packs": [],
+      "note": "Winters in Barcelona are mild but flats are cold. In Italy the heating season has official dates set by region. Check which system the flat has before you sign.",
+      "forms": {
+        "en": {
+          "lemma": "heating"
+        },
+        "fr": {
+          "lemma": "chauffage",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تدفئة",
+          "vocalized": "تَدْفِئَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "calefacción",
+          "gender": "f",
+          "article": "la",
+          "plural": "calefacciones",
+          "ipa": "kalefakˈθjon"
+        },
+        "ca": {
+          "lemma": "calefacció",
+          "gender": "f",
+          "article": "la",
+          "plural": "calefaccions",
+          "ipa": "kələfəkˈsio"
+        },
+        "it": {
+          "lemma": "riscaldamento",
+          "gender": "m",
+          "article": "il",
+          "plural": "riscaldamenti",
+          "ipa": "riskaldaˈmento"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "calefacción ~ calefacció"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'calefacción' vs Italian 'riscaldamento'. Different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Does the flat have central heating?",
+            "fr": "L'appartement a-t-il le chauffage central ?",
+            "ar": "هل في الشقة تدفئة مركزية؟",
+            "es": "¿El piso tiene [calefacción] central?",
+            "ca": "El pis té [calefacció] central?",
+            "it": "L'appartamento ha il [riscaldamento] centralizzato?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Turn the heating on, it's freezing.",
+            "fr": "Mets le chauffage, il fait un froid de canard.",
+            "ar": "شغّل التدفئة، الجو بارد جداً.",
+            "es": "Pon la [calefacción], que hace un frío que pela.",
+            "ca": "Posa la [calefacció], que fa un fred que pela.",
+            "it": "Accendi il [riscaldamento], fa un freddo cane."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.radiator",
+      "subtheme": "utilities",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌡️",
+      "gloss_en": "radiator",
+      "packs": [],
+      "note": "Radiators are often controlled by a valve. Ask the landlord how to bleed or turn them on before the first cold day.",
+      "forms": {
+        "en": {
+          "lemma": "radiator"
+        },
+        "fr": {
+          "lemma": "radiateur",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مدفأة",
+          "vocalized": "مِدْفَأَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "radiador",
+          "gender": "m",
+          "article": "el",
+          "plural": "radiadores",
+          "ipa": "raðjaˈðoɾ"
+        },
+        "ca": {
+          "lemma": "radiador",
+          "gender": "m",
+          "article": "el",
+          "plural": "radiadors",
+          "ipa": "ɾədiəˈðo"
+        },
+        "it": {
+          "lemma": "radiatore",
+          "gender": "m",
+          "article": "il",
+          "plural": "radiatori",
+          "ipa": "radjaˈtoːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "radiador ~ radiatore: near-identical in both languages"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The radiator in the bedroom doesn't work.",
+            "fr": "Le radiateur de la chambre ne marche pas.",
+            "ar": "المدفأة في غرفة النوم لا تعمل.",
+            "es": "El [radiador] del dormitorio no funciona.",
+            "ca": "El [radiador] del dormitori no funciona.",
+            "it": "Il [radiatore] in camera da letto non funziona."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is the radiator hot yet?",
+            "fr": "Le radiateur est déjà chaud ?",
+            "ar": "هل المدفأة ساخنة الآن؟",
+            "es": "¿Ya está caliente el [radiador]?",
+            "ca": "Ja està calent el [radiador]?",
+            "it": "Il [radiatore] è già caldo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.air_conditioning",
+      "subtheme": "utilities",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "❄️",
+      "gloss_en": "air conditioning",
+      "packs": [],
+      "note": "Spain: 'aire acondicionado' or just 'el aire'. Italy: 'aria condizionata' or 'climatizzatore'. Ask if it is included and who pays the power.",
+      "forms": {
+        "en": {
+          "lemma": "air conditioning"
+        },
+        "fr": {
+          "lemma": "climatisation",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "تكييف الهواء",
+          "vocalized": "تَكْيِيف الهَوَاء"
+        },
+        "es": {
+          "lemma": "aire acondicionado",
+          "ipa": "ˈaiɾe akondiθjoˈnaðo"
+        },
+        "ca": {
+          "lemma": "aire condicionat",
+          "ipa": "ˈajɾə kəndisjoˈnat"
+        },
+        "it": {
+          "lemma": "aria condizionata",
+          "ipa": "ˈarja konditsjoˈnaːta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "aire acondicionado ~ aire condicionat"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The flat has air conditioning in the living room.",
+            "fr": "L'appartement a la climatisation dans le salon.",
+            "ar": "في الشقة تكييف في غرفة الجلوس.",
+            "es": "El piso tiene [aire acondicionado] en el salón.",
+            "ca": "El pis té [aire condicionat] a la sala d'estar.",
+            "it": "L'appartamento ha l'[aria condizionata] in soggiorno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Turn on the air conditioning, it's too hot.",
+            "fr": "Allume la clim, il fait trop chaud.",
+            "ar": "شغّل التكييف، الجو حار جداً.",
+            "es": "Enciende el [aire acondicionado], hace demasiado calor.",
+            "ca": "Enciende el [aire condicionat], fa massa calor.",
+            "it": "Accendi l'[aria condizionata], fa troppo caldo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.bill",
+      "subtheme": "utilities",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧾",
+      "gloss_en": "bill (utility bill)",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spain: 'factura' is the bill for power, water, gas. Italy: 'bolletta' is the utility bill; 'fattura' is a receipt or invoice. Use the right word or you may confuse the landlord.",
+      "forms": {
+        "en": {
+          "lemma": "bill"
+        },
+        "fr": {
+          "lemma": "facture",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "فاتورة",
+          "vocalized": "فَاتُورَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "factura",
+          "gender": "f",
+          "article": "la",
+          "plural": "facturas",
+          "ipa": "fakˈtuɾa"
+        },
+        "ca": {
+          "lemma": "factura",
+          "gender": "f",
+          "article": "la",
+          "plural": "factures",
+          "ipa": "fəkˈtuɾə"
+        },
+        "it": {
+          "lemma": "bolletta",
+          "gender": "f",
+          "article": "la",
+          "plural": "bollette",
+          "ipa": "bolˈletta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "factura, same word in both"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Italian 'fattura' is an invoice (often a receipt or tax document). The utility bill is 'bolletta'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bill for the electricity is high this month.",
+            "fr": "La facture d'électricité est élevée ce mois-ci.",
+            "ar": "فاتورة الكهرباء مرتفعة هذا الشهر.",
+            "es": "La [factura] de la luz es alta este mes.",
+            "ca": "La [factura] de la llum és alta aquest mes.",
+            "it": "La [bolletta] della luce è alta questo mese."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did you pay the bill yet?",
+            "fr": "Tu as déjà payé la facture ?",
+            "ar": "هل دفعت الفاتورة بعد؟",
+            "es": "¿Ya has pagado la [factura]?",
+            "ca": "Ja has pagat la [factura]?",
+            "it": "Hai già pagato la [bolletta]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.community_fees",
+      "subtheme": "utilities",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "🏘️",
+      "gloss_en": "community / building fees",
+      "packs": [],
+      "note": "Monthly fees for the building: cleaning of stairs, lift, garden, insurance. In Spain they are paid to the 'comunidad de vecinos'. Ask whether they are included in the rent.",
+      "forms": {
+        "en": {
+          "lemma": "building fees"
+        },
+        "fr": {
+          "lemma": "charges de copropriété",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "مصاريف العمارة",
+          "vocalized": "مَصَارِيف العِمَارَة"
+        },
+        "es": {
+          "lemma": "gastos de comunidad",
+          "ipa": "ˈɡastos ðe komuniˈdad"
+        },
+        "ca": {
+          "lemma": "despeses de comunitat",
+          "ipa": "dəsˈpezəs ðə kumuniˈtat"
+        },
+        "it": {
+          "lemma": "spese condominiali",
+          "ipa": "ˈspeze kondominiˈaːli"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spain 'comunidad' vs Italy 'condominio'. Different systems, different words."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "The community fees are paid every quarter.",
+            "fr": "Les charges de copropriété se paient chaque trimestre.",
+            "ar": "تُدْفَع مصاريف العمارة كل ثلاثة أشهر.",
+            "es": "Los [gastos de comunidad] se pagan cada trimestre.",
+            "ca": "Les [despeses de comunitat] es paguen cada trimestre.",
+            "it": "Le [spese condominiali] si pagano ogni trimestre."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Why are the building fees so high?",
+            "fr": "Pourquoi les charges sont-elles si élevées ?",
+            "ar": "لماذا مصاريف العمارة مرتفعة جداً؟",
+            "es": "¿Por qué son tan altos los [gastos de comunidad]?",
+            "ca": "Per què són tan alts els [despeses de comunitat]?",
+            "it": "Perché sono così alte le [spese condominiali]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.meter",
+      "subtheme": "utilities",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔢",
+      "gloss_en": "meter",
+      "packs": [],
+      "note": "Take a photo of the electricity, gas and water meters on move-in day. Meter readings are often used to calculate the next bill.",
+      "forms": {
+        "en": {
+          "lemma": "meter"
+        },
+        "fr": {
+          "lemma": "compteur",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عداد",
+          "vocalized": "عَدَّاد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "contador",
+          "gender": "m",
+          "article": "el",
+          "plural": "contadores",
+          "ipa": "kontaˈðoɾ"
+        },
+        "ca": {
+          "lemma": "comptador",
+          "gender": "m",
+          "article": "el",
+          "plural": "comptadors",
+          "ipa": "kumptəˈðo"
+        },
+        "it": {
+          "lemma": "contatore",
+          "gender": "m",
+          "article": "il",
+          "plural": "contatori",
+          "ipa": "kontaˈtoːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "contador ~ comptador"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "contador ~ contatore"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where is the electricity meter in this flat?",
+            "fr": "Où est le compteur d'électricité dans cet appartement ?",
+            "ar": "أين عداد الكهرباء في هذه الشقة؟",
+            "es": "¿Dónde está el [contador] de la luz en este piso?",
+            "ca": "On és el [comptador] de la llum en aquest pis?",
+            "it": "Dov'è il [contatore] della luce in questo appartamento?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Take a photo of the gas meter for the report.",
+            "fr": "Prends une photo du compteur de gaz pour l'état des lieux.",
+            "ar": "التقط صورة لعداد الغاز من أجل التقرير.",
+            "es": "Haz una foto del [contador] de gas para el inventario.",
+            "ca": "Fes una foto del [comptador] de gas per a l'inventari.",
+            "it": "Fai una foto del [contatore] del gas per l'inventario."
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.power_cut",
+      "subtheme": "utilities",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🕯️",
+      "gloss_en": "power cut",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Check the fuse box first. If the whole street is dark, call the power company, not the landlord.",
+      "forms": {
+        "en": {
+          "lemma": "power cut"
+        },
+        "fr": {
+          "lemma": "coupure de courant",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "انقطاع الكهرباء",
+          "vocalized": "انْقِطَاع الكَهْرَبَاء"
+        },
+        "es": {
+          "lemma": "corte de luz",
+          "ipa": "ˈkoɾte ðe ˈluθ"
+        },
+        "ca": {
+          "lemma": "tall de llum",
+          "ipa": "ˈtaʎ ðə ˈʎum"
+        },
+        "it": {
+          "lemma": "interruzione di corrente",
+          "ipa": "interrutˈtsjoːne di korˈrɛnte"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'corte' vs Catalan 'tall' (cut). Say 'tall de llum' in Barcelona."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There was a power cut in the whole street.",
+            "fr": "Il y a eu une coupure de courant dans toute la rue.",
+            "ar": "حدث انقطاع للكهرباء في الشارع كله.",
+            "es": "Hubo un [corte de luz] en toda la calle.",
+            "ca": "Hi va haver un [tall de llum] a tot el carrer.",
+            "it": "C'è stata un'[interruzione di corrente] in tutta la strada."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is it just us, or is there a power cut?",
+            "fr": "C'est juste chez nous ou il y a une coupure ?",
+            "ar": "هل الانقطاع عندنا فقط أم في كل مكان؟",
+            "es": "¿Es solo aquí o hay un [corte de luz]?",
+            "ca": "És només aquí o hi ha un [tall de llum]?",
+            "it": "È solo qui o c'è un'[interruzione di corrente]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home.direct_debit",
+      "subtheme": "utilities",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🏦",
+      "gloss_en": "direct debit",
+      "packs": [],
+      "note": "Automatic payment from your bank account. Some landlords want rent by direct debit; check that you can cancel it if you move out.",
+      "forms": {
+        "en": {
+          "lemma": "direct debit"
+        },
+        "fr": {
+          "lemma": "prélèvement automatique",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "خصم مباشر",
+          "vocalized": "خَصْم مُبَاشِر"
+        },
+        "es": {
+          "lemma": "domiciliación bancaria",
+          "gender": "f",
+          "ipa": "ðomiθiliaˈθjon βaŋˈkaɾja"
+        },
+        "ca": {
+          "lemma": "domiciliació bancària",
+          "gender": "f",
+          "ipa": "ðumisiliəˈsio βəŋˈkaɾiə"
+        },
+        "it": {
+          "lemma": "addebito diretto",
+          "ipa": "adˈdɛːbito diˈrɛtto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'prélèvement' vs Spanish 'domiciliación'. Same idea, different word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please pay by direct debit from your bank.",
+            "fr": "Veuillez payer par prélèvement automatique depuis votre banque.",
+            "ar": "يرجى الدفع بالخصم المباشر من حسابك المصرفي.",
+            "es": "Pague por favor mediante [domiciliación bancaria].",
+            "ca": "Pagui si us plau mitjançant [domiciliació bancària].",
+            "it": "Paghi per favore tramite [addebito diretto] dal conto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The bills are paid by direct debit, so check your account.",
+            "fr": "Les factures sont prélevées automatiquement, vérifie ton compte.",
+            "ar": "تُدفع الفواتير بالخصم المباشر، فتحقق من حسابك.",
+            "es": "Las facturas se pagan por [domiciliación bancaria], revisa tu cuenta.",
+            "ca": "Les factures es paguen per [domiciliació bancària], mira el compte.",
+            "it": "Le bollette si pagano con [addebito diretto], controlla il conto."
+          }
+        }
+      ]
+    }
+  ]
+}

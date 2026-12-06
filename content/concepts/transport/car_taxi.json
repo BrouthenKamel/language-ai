@@ -10,36 +10,87 @@
       "freq": 5,
       "emoji": "🚗",
       "gloss_en": "car",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Gender flips across the three. 'El coche' (es), 'el cotxe' (ca), 'la macchina' (it). In Italy 'macchina' also means a machine (washing machine), so context matters.",
       "forms": {
-        "en": {"lemma": "car"},
-        "fr": {"lemma": "voiture", "gender": "f", "article": "la"},
-        "ar": {"lemma": "سيارة", "vocalized": "سَيَّارَة", "gender": "f"},
-        "es": {"lemma": "coche", "gender": "m", "article": "el", "plural": "coches", "ipa": "ˈkotʃe"},
-        "ca": {"lemma": "cotxe", "gender": "m", "article": "el", "plural": "cotxes", "ipa": "ˈkɔtʃə"},
-        "it": {"lemma": "macchina", "gender": "f", "article": "la", "plural": "macchine", "ipa": "makˈkina"}
+        "en": {
+          "lemma": "car"
+        },
+        "fr": {
+          "lemma": "voiture",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "سيارة",
+          "vocalized": "سَيَّارَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "coche",
+          "gender": "m",
+          "article": "el",
+          "plural": "coches",
+          "ipa": "ˈkotʃe"
+        },
+        "ca": {
+          "lemma": "cotxe",
+          "gender": "m",
+          "article": "el",
+          "plural": "cotxes",
+          "ipa": "ˈkɔtʃə"
+        },
+        "it": {
+          "lemma": "macchina",
+          "gender": "f",
+          "article": "la",
+          "plural": "macchine",
+          "ipa": "makˈkina"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Different roots and flipped gender: el coche / la macchina. Don't try to match them."},
-        {"a": "ca", "b": "it", "type": "divergent", "note": "Catalan 'cotxe' and Italian 'macchina' share nothing. Use 'cotxe' in Barcelona."},
-        {"a": "it", "b": "en", "type": "false_friend", "note": "'Macchina' looks like 'machine' but means a car. The machine is 'macchinario' or 'apparecchio'."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Different roots and flipped gender: el coche / la macchina. Don't try to match them."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "divergent",
+          "note": "Catalan 'cotxe' and Italian 'macchina' share nothing. Use 'cotxe' in Barcelona."
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "false_friend",
+          "note": "'Macchina' looks like 'machine' but means a car. The machine is 'macchinario' or 'apparecchio'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "We're going by car to the beach.",
-          "fr": "On y va en voiture à la plage.",
-          "ar": "سنذهب إلى الشاطئ بالسيارة.",
-          "es": "Vamos en [coche] hasta la playa.",
-          "ca": "Anem amb [cotxe] fins a la platja.",
-          "it": "Andiamo in [macchina] fino al mare."}},
-        {"register": "neutral", "text": {
-          "en": "Can I park the car here?",
-          "fr": "Je peux garer la voiture ici ?",
-          "ar": "هل يمكنني أن أركن السيارة هنا؟",
-          "es": "¿Puedo aparcar el [coche] aquí?",
-          "ca": "Puc aparcar el [cotxe] aquí?",
-          "it": "Posso parcheggiare la [macchina] qui?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We're going by car to the beach.",
+            "fr": "On y va en voiture à la plage.",
+            "ar": "سنذهب إلى الشاطئ بالسيارة.",
+            "es": "Vamos en [coche] hasta la playa.",
+            "ca": "Anem amb [cotxe] fins a la platja.",
+            "it": "Andiamo in [macchina] fino al mare."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I park the car here?",
+            "fr": "Je peux garer la voiture ici ?",
+            "ar": "هل يمكنني أن أركن السيارة هنا؟",
+            "es": "¿Puedo aparcar el [coche] aquí?",
+            "ca": "Puc aparcar el [cotxe] aquí?",
+            "it": "Posso parcheggiare la [macchina] qui?"
+          }
+        }
       ]
     },
     {
@@ -50,34 +101,78 @@
       "freq": 5,
       "emoji": "🚕",
       "gloss_en": "taxi",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Ride-hailing apps are common in Spain and Italy. Use the app or a rank ('parada de taxis'), and check the price before you get in.",
       "forms": {
-        "en": {"lemma": "taxi", "alt": ["cab"]},
-        "fr": {"lemma": "taxi", "gender": "m", "article": "le"},
-        "ar": {"lemma": "تاكسي", "vocalized": "تَاكْسِي", "gender": "m"},
-        "es": {"lemma": "taxi", "gender": "m", "article": "el", "plural": "taxis", "ipa": "ˈtaksi"},
-        "ca": {"lemma": "taxi", "gender": "m", "article": "el", "plural": "taxis", "ipa": "ˈtaksi"},
-        "it": {"lemma": "taxi", "gender": "m", "article": "il", "plural": "taxi", "ipa": "ˈtaksi"}
+        "en": {
+          "lemma": "taxi",
+          "alt": [
+            "cab"
+          ]
+        },
+        "fr": {
+          "lemma": "taxi",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تاكسي",
+          "vocalized": "تَاكْسِي",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "taxi",
+          "gender": "m",
+          "article": "el",
+          "plural": "taxis",
+          "ipa": "ˈtaksi"
+        },
+        "ca": {
+          "lemma": "taxi",
+          "gender": "m",
+          "article": "el",
+          "plural": "taxis",
+          "ipa": "ˈtaksi"
+        },
+        "it": {
+          "lemma": "taxi",
+          "gender": "m",
+          "article": "il",
+          "plural": "taxi",
+          "ipa": "ˈtaksi"
+        }
       },
       "links": [
-        {"a": "es", "b": "en", "type": "cognate", "note": "taxi is the same word in all six languages."}
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate",
+          "note": "taxi is the same word in all six languages."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Shall we call a taxi or walk?",
-          "fr": "On prend un taxi ou on y va à pied ?",
-          "ar": "هل نطلب تاكسي أم نمشي؟",
-          "es": "¿Pedimos un [taxi] o vamos andando?",
-          "ca": "Demanem un [taxi] o hi anem a peu?",
-          "it": "Chiamiamo un [taxi] o andiamo a piedi?"}},
-        {"register": "neutral", "text": {
-          "en": "The taxi takes ten minutes to arrive.",
-          "fr": "Le taxi met dix minutes à arriver.",
-          "ar": "التاكسي يستغرق عشر دقائق للوصول.",
-          "es": "El [taxi] tarda diez minutos en llegar.",
-          "ca": "El [taxi] triga deu minuts a arribar.",
-          "it": "Il [taxi] impiega dieci minuti ad arrivare."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we call a taxi or walk?",
+            "fr": "On prend un taxi ou on y va à pied ?",
+            "ar": "هل نطلب تاكسي أم نمشي؟",
+            "es": "¿Pedimos un [taxi] o vamos andando?",
+            "ca": "Demanem un [taxi] o hi anem a peu?",
+            "it": "Chiamiamo un [taxi] o andiamo a piedi?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The taxi takes ten minutes to arrive.",
+            "fr": "Le taxi met dix minutes à arriver.",
+            "ar": "التاكسي يستغرق عشر دقائق للوصول.",
+            "es": "El [taxi] tarda diez minutos en llegar.",
+            "ca": "El [taxi] triga deu minuts a arribar.",
+            "it": "Il [taxi] impiega dieci minuti ad arrivare."
+          }
+        }
       ]
     },
     {
@@ -91,31 +186,72 @@
       "packs": [],
       "note": "The Spanish, Catalan and Italian words end in -a or -e for both genders, so the article shows the sex: 'la taxista'. Some drivers take only cash; ask 'acepta tarjeta?' first.",
       "forms": {
-        "en": {"lemma": "taxi driver"},
-        "fr": {"lemma": "chauffeur de taxi", "gender": "m", "article": "le"},
-        "ar": {"lemma": "سائق تاكسي", "vocalized": "سَائِق تَاكْسِي", "gender": "m"},
-        "es": {"lemma": "taxista", "gender": "mf", "article": "el", "plural": "taxistas", "ipa": "takˈsista"},
-        "ca": {"lemma": "taxista", "gender": "mf", "article": "el", "plural": "taxistes", "ipa": "təkˈsistə"},
-        "it": {"lemma": "tassista", "gender": "mf", "article": "il", "plural": "tassisti", "ipa": "tasˈsista"}
+        "en": {
+          "lemma": "taxi driver"
+        },
+        "fr": {
+          "lemma": "chauffeur de taxi",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "سائق تاكسي",
+          "vocalized": "سَائِق تَاكْسِي",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "taxista",
+          "gender": "mf",
+          "article": "el",
+          "plural": "taxistas",
+          "ipa": "takˈsista"
+        },
+        "ca": {
+          "lemma": "taxista",
+          "gender": "mf",
+          "article": "el",
+          "plural": "taxistes",
+          "ipa": "təkˈsistə"
+        },
+        "it": {
+          "lemma": "tassista",
+          "gender": "mf",
+          "article": "il",
+          "plural": "tassisti",
+          "ipa": "tasˈsista"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "taxista / tassista, from 'taxi'."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "taxista / tassista, from 'taxi'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The driver took us along the motorway.",
-          "fr": "Le chauffeur nous a fait passer par l'autoroute.",
-          "ar": "أخذنا السائق عبر الطريق السريع.",
-          "es": "El [taxista] nos llevó por la autopista.",
-          "ca": "El [taxista] ens va portar per l'autopista.",
-          "it": "Il [tassista] ci ha portati in autostrada."}},
-        {"register": "neutral", "text": {
-          "en": "The taxi driver was very friendly.",
-          "fr": "Le chauffeur de taxi était très sympa.",
-          "ar": "كان سائق التاكسي لطيفًا جدًا.",
-          "es": "La [taxista] era muy simpática.",
-          "ca": "La [taxista] era molt simpàtica.",
-          "it": "La [tassista] era molto gentile."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The driver took us along the motorway.",
+            "fr": "Le chauffeur nous a fait passer par l'autoroute.",
+            "ar": "أخذنا السائق عبر الطريق السريع.",
+            "es": "El [taxista] nos llevó por la autopista.",
+            "ca": "El [taxista] ens va portar per l'autopista.",
+            "it": "Il [tassista] ci ha portati in autostrada."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The taxi driver was very friendly.",
+            "fr": "Le chauffeur de taxi était très sympa.",
+            "ar": "كان سائق التاكسي لطيفًا جدًا.",
+            "es": "La [taxista] era muy simpática.",
+            "ca": "La [taxista] era molt simpàtica.",
+            "it": "La [tassista] era molto gentile."
+          }
+        }
       ]
     },
     {
@@ -126,35 +262,69 @@
       "freq": 5,
       "emoji": "🗺️",
       "gloss_en": "Can you take me to…?",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Show the address on your phone if the driver does not understand. Add 'por favor' or 'si us plau' at the end.",
       "forms": {
-        "en": {"lemma": "Can you take me to…?"},
-        "fr": {"lemma": "Vous pouvez m'emmener à… ?"},
-        "ar": {"lemma": "هل يمكنك أن توصلني إلى…؟", "vocalized": "هَلْ يُمْكِنُكَ أَنْ تُوصِلَنِي إِلَى…؟"},
-        "es": {"lemma": "¿Me puede llevar a…?", "ipa": "me ˈpweðe ʎeˈβaɾ a"},
-        "ca": {"lemma": "Em pot portar a…?", "ipa": "əm pot puɾˈtaɾ a"},
-        "it": {"lemma": "Mi può portare a…?", "ipa": "mi pwo porˈtaɾe a"}
+        "en": {
+          "lemma": "Can you take me to…?"
+        },
+        "fr": {
+          "lemma": "Vous pouvez m'emmener à… ?"
+        },
+        "ar": {
+          "lemma": "هل يمكنك أن توصلني إلى…؟",
+          "vocalized": "هَلْ يُمْكِنُكَ أَنْ تُوصِلَنِي إِلَى…؟"
+        },
+        "es": {
+          "lemma": "¿Me puede llevar a…?",
+          "ipa": "me ˈpweðe ʎeˈβaɾ a"
+        },
+        "ca": {
+          "lemma": "Em pot portar a…?",
+          "ipa": "əm pot puɾˈtaɾ a"
+        },
+        "it": {
+          "lemma": "Mi può portare a…?",
+          "ipa": "mi pwo porˈtaɾe a"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "llevar / portar. Spanish 'llevar' is 'to take' and Catalan 'portar' is 'to carry or take'. The same idea."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'm'emmener' has no Spanish cognate. Spanish builds it from 'llevar'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "llevar / portar. Spanish 'llevar' is 'to take' and Catalan 'portar' is 'to carry or take'. The same idea."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'm'emmener' has no Spanish cognate. Spanish builds it from 'llevar'."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Good afternoon, can you take me to Sants station?",
-          "fr": "Bonjour, vous pouvez m'emmener à la gare de Sants ?",
-          "ar": "مساء الخير، هل يمكنك أن توصلني إلى محطة سانتس؟",
-          "es": "Buenas tardes, [¿me puede llevar a Sants?]",
-          "ca": "Bona tarda, [em pot portar a Sants?]",
-          "it": "Buongiorno, [mi può portare alla stazione?]"}},
-        {"register": "formal", "text": {
-          "en": "Excuse me, can you take me to the airport?",
-          "fr": "Excusez-moi, vous pouvez m'emmener à l'aéroport ?",
-          "ar": "عفوًا، هل يمكنك أن توصلني إلى المطار؟",
-          "es": "Perdone, [¿me puede llevar al aeropuerto?]",
-          "ca": "Perdoni, [em pot portar a l'aeroport?]",
-          "it": "Scusi, [mi può portare all'aeroporto?]"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Good afternoon, can you take me to Sants station?",
+            "fr": "Bonjour, vous pouvez m'emmener à la gare de Sants ?",
+            "ar": "مساء الخير، هل يمكنك أن توصلني إلى محطة سانتس؟",
+            "es": "Buenas tardes, [¿me puede llevar a Sants?]",
+            "ca": "Bona tarda, [em pot portar a Sants?]",
+            "it": "Buongiorno, [mi può portare alla stazione?]"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me, can you take me to the airport?",
+            "fr": "Excusez-moi, vous pouvez m'emmener à l'aéroport ?",
+            "ar": "عفوًا، هل يمكنك أن توصلني إلى المطار؟",
+            "es": "Perdone, [¿me puede llevar al aeropuerto?]",
+            "ca": "Perdoni, [em pot portar a l'aeroport?]",
+            "it": "Scusi, [mi può portare all'aeroporto?]"
+          }
+        }
       ]
     },
     {
@@ -165,35 +335,69 @@
       "freq": 5,
       "emoji": "✋",
       "gloss_en": "Stop here, please.",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "The imperative of 'parar' is 'pare' (es), 'pari' (ca), 'si fermi' (it, formal). Say it before the taxi passes the spot you want.",
       "forms": {
-        "en": {"lemma": "Stop here, please."},
-        "fr": {"lemma": "Arrêtez-vous ici, s'il vous plaît."},
-        "ar": {"lemma": "قف هنا، من فضلك", "vocalized": "قِفْ هُنَا، مِنْ فَضْلِكَ."},
-        "es": {"lemma": "Pare aquí, por favor", "ipa": "ˈpaɾe aˈki poɾ faˈboɾ"},
-        "ca": {"lemma": "Pari aquí, si us plau", "ipa": "ˈpaɾi əˈki si us plaw"},
-        "it": {"lemma": "Si fermi qui, per favore", "ipa": "si ˈfɛrmi kwi per faˈvore"}
+        "en": {
+          "lemma": "Stop here, please."
+        },
+        "fr": {
+          "lemma": "Arrêtez-vous ici, s'il vous plaît."
+        },
+        "ar": {
+          "lemma": "قف هنا، من فضلك",
+          "vocalized": "قِفْ هُنَا، مِنْ فَضْلِكَ."
+        },
+        "es": {
+          "lemma": "Pare aquí, por favor",
+          "ipa": "ˈpaɾe aˈki poɾ faˈboɾ"
+        },
+        "ca": {
+          "lemma": "Pari aquí, si us plau",
+          "ipa": "ˈpaɾi əˈki si us plaw"
+        },
+        "it": {
+          "lemma": "Si fermi qui, per favore",
+          "ipa": "si ˈfɛrmi kwi per faˈvore"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "pare / pari, the same verb 'parar'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses 'fermarsi' (to stop); Spanish and Catalan use 'parar'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "pare / pari, the same verb 'parar'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'fermarsi' (to stop); Spanish and Catalan use 'parar'."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Excuse me, stop here, please.",
-          "fr": "Excusez-moi, arrêtez-vous ici, s'il vous plaît.",
-          "ar": "عفوًا، قِفْ هنا من فضلك.",
-          "es": "Perdone, [pare aquí, por favor].",
-          "ca": "Perdoni, [pari aquí, si us plau].",
-          "it": "Scusi, [si fermi qui, per favore]."}},
-        {"register": "informal", "text": {
-          "en": "Okay, stop here, we're there.",
-          "fr": "D'accord, arrête-toi ici, on y est.",
-          "ar": "حسنًا، قِفْ هنا، لقد وصلنا.",
-          "es": "Vale, [pare aquí], que ya llegamos.",
-          "ca": "D'acord, [pari aquí], que ja hi som.",
-          "it": "Va bene, [si fermi qui], siamo arrivati."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Excuse me, stop here, please.",
+            "fr": "Excusez-moi, arrêtez-vous ici, s'il vous plaît.",
+            "ar": "عفوًا، قِفْ هنا من فضلك.",
+            "es": "Perdone, [pare aquí, por favor].",
+            "ca": "Perdoni, [pari aquí, si us plau].",
+            "it": "Scusi, [si fermi qui, per favore]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Okay, stop here, we're there.",
+            "fr": "D'accord, arrête-toi ici, on y est.",
+            "ar": "حسنًا، قِفْ هنا، لقد وصلنا.",
+            "es": "Vale, [pare aquí], que ya llegamos.",
+            "ca": "D'acord, [pari aquí], que ja hi som.",
+            "it": "Va bene, [si fermi qui], siamo arrivati."
+          }
+        }
       ]
     },
     {
@@ -207,32 +411,66 @@
       "packs": [],
       "note": "Ask before you get in, or the taxi meter will set the price. Some destinations (airports) have a fixed fare.",
       "forms": {
-        "en": {"lemma": "How much to get to…?"},
-        "fr": {"lemma": "Combien ça coûte pour aller à… ?"},
-        "ar": {"lemma": "كم تكلفة الذهاب إلى…؟", "vocalized": "كَمْ تُكَلِّفُ الذَّهَابَ إِلَى…؟"},
-        "es": {"lemma": "¿Cuánto cuesta ir a…?", "ipa": "ˈkwanto ˈkwesta ir a"},
-        "ca": {"lemma": "Quant costa anar a…?", "ipa": "ˈkwan ˈkɔstə əˈnaɾ a"},
-        "it": {"lemma": "Quanto costa andare a…?", "ipa": "ˈkwanto ˈkɔsta anˈdaɾe a"}
+        "en": {
+          "lemma": "How much to get to…?"
+        },
+        "fr": {
+          "lemma": "Combien ça coûte pour aller à… ?"
+        },
+        "ar": {
+          "lemma": "كم تكلفة الذهاب إلى…؟",
+          "vocalized": "كَمْ تُكَلِّفُ الذَّهَابَ إِلَى…؟"
+        },
+        "es": {
+          "lemma": "¿Cuánto cuesta ir a…?",
+          "ipa": "ˈkwanto ˈkwesta ir a"
+        },
+        "ca": {
+          "lemma": "Quant costa anar a…?",
+          "ipa": "ˈkwan ˈkɔstə əˈnaɾ a"
+        },
+        "it": {
+          "lemma": "Quanto costa andare a…?",
+          "ipa": "ˈkwanto ˈkɔsta anˈdaɾe a"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "cuesta / costa, the same verb 'costar' with the same structure."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "cuesta / costa, same verb."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cuesta / costa, the same verb 'costar' with the same structure."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cuesta / costa, same verb."
+        }
       ],
       "examples": [
-        {"register": "formal", "text": {
-          "en": "Excuse me, do you know how much it costs to get to the airport?",
-          "fr": "Excusez-moi, vous savez combien ça coûte pour aller à l'aéroport ?",
-          "ar": "عفوًا، هل تعرف كم تكلفة الذهاب إلى المطار؟",
-          "es": "Perdone, ¿sabe [cuánto cuesta ir al aeropuerto]?",
-          "ca": "Perdoni, sap [quant costa anar a l'aeroport]?",
-          "it": "Scusi, sa [quanto costa andare all'aeroporto]?"}},
-        {"register": "neutral", "text": {
-          "en": "How much is it to get to the station?",
-          "fr": "Combien ça coûte pour aller à la gare ?",
-          "ar": "كم تكلفة الوصول إلى المحطة؟",
-          "es": "¿[Cuánto cuesta ir a la estación]?",
-          "ca": "[Quant costa anar a l'estació]?",
-          "it": "[Quanto costa andare alla stazione]?"}}
+        {
+          "register": "formal",
+          "text": {
+            "en": "Excuse me, do you know how much it costs to get to the airport?",
+            "fr": "Excusez-moi, vous savez combien ça coûte pour aller à l'aéroport ?",
+            "ar": "عفوًا، هل تعرف كم تكلفة الذهاب إلى المطار؟",
+            "es": "Perdone, ¿sabe [cuánto cuesta ir al aeropuerto]?",
+            "ca": "Perdoni, sap [quant costa anar a l'aeroport]?",
+            "it": "Scusi, sa [quanto costa andare all'aeroporto]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How much is it to get to the station?",
+            "fr": "Combien ça coûte pour aller à la gare ?",
+            "ar": "كم تكلفة الوصول إلى المحطة؟",
+            "es": "¿[Cuánto cuesta ir a la estación]?",
+            "ca": "[Quant costa anar a l'estació]?",
+            "it": "[Quanto costa andare alla stazione]?"
+          }
+        }
       ]
     },
     {
@@ -246,32 +484,66 @@
       "packs": [],
       "note": "Spanish 'conducir' is to drive. Italian 'condurre' means to lead or conduct, so use 'guidare' to say you drive.",
       "forms": {
-        "en": {"lemma": "drive"},
-        "fr": {"lemma": "conduire"},
-        "ar": {"lemma": "قاد", "vocalized": "يَقُودُ"},
-        "es": {"lemma": "conducir", "ipa": "konduˈθiɾ"},
-        "ca": {"lemma": "conduir", "ipa": "kənˈduiɾ"},
-        "it": {"lemma": "guidare", "ipa": "ɡwiˈdaɾe"}
+        "en": {
+          "lemma": "drive"
+        },
+        "fr": {
+          "lemma": "conduire"
+        },
+        "ar": {
+          "lemma": "قاد",
+          "vocalized": "يَقُودُ"
+        },
+        "es": {
+          "lemma": "conducir",
+          "ipa": "konduˈθiɾ"
+        },
+        "ca": {
+          "lemma": "conduir",
+          "ipa": "kənˈduiɾ"
+        },
+        "it": {
+          "lemma": "guidare",
+          "ipa": "ɡwiˈdaɾe"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "conducir ~ conduire, from the same Latin root 'conducere'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'guidare' for to drive. 'Condurre' is the closest cousin but means something else."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "conducir ~ conduire, from the same Latin root 'conducere'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'guidare' for to drive. 'Condurre' is the closest cousin but means something else."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I don't drive, I prefer public transport.",
-          "fr": "Je ne conduis pas, je préfère les transports en commun.",
-          "ar": "أنا لا أقود السيارة، أفضل وسائل النقل العام.",
-          "es": "No sé [conducir], prefiero el transporte público.",
-          "ca": "No sé [conduir], prefereixo el transport públic.",
-          "it": "Non so [guidare], preferisco i mezzi pubblici."}},
-        {"register": "informal", "text": {
-          "en": "Can you drive through the centre of Barcelona?",
-          "fr": "Tu sais conduire dans le centre de Barcelone ?",
-          "ar": "هل تستطيع القيادة في وسط برشلونة؟",
-          "es": "¿Sabes [conducir] por el centro de Barcelona?",
-          "ca": "Saps [conduir] pel centre de Barcelona?",
-          "it": "Sai [guidare] in centro a Milano?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I don't drive, I prefer public transport.",
+            "fr": "Je ne conduis pas, je préfère les transports en commun.",
+            "ar": "أنا لا أقود السيارة، أفضل وسائل النقل العام.",
+            "es": "No sé [conducir], prefiero el transporte público.",
+            "ca": "No sé [conduir], prefereixo el transport públic.",
+            "it": "Non so [guidare], preferisco i mezzi pubblici."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you drive through the centre of Barcelona?",
+            "fr": "Tu sais conduire dans le centre de Barcelone ?",
+            "ar": "هل تستطيع القيادة في وسط برشلونة؟",
+            "es": "¿Sabes [conducir] por el centro de Barcelona?",
+            "ca": "Saps [conduir] pel centre de Barcelona?",
+            "it": "Sai [guidare] in centro a Milano?"
+          }
+        }
       ]
     },
     {
@@ -285,32 +557,84 @@
       "packs": [],
       "note": "In Spain, 'parking' is a garage. In Italy 'parcheggio' is the car park. A 'parking' in Barcelona may be underground, so check the height limit if you drive a van.",
       "forms": {
-        "en": {"lemma": "car park", "alt": ["parking lot"]},
-        "fr": {"lemma": "parking", "gender": "m", "article": "le"},
-        "ar": {"lemma": "موقف سيارات", "vocalized": "مَوْقِف سَيَّارَات", "gender": "m"},
-        "es": {"lemma": "aparcamiento", "gender": "m", "article": "el", "plural": "aparcamientos", "ipa": "aparkaˈmjento", "alt": ["parking"]},
-        "ca": {"lemma": "aparcament", "gender": "m", "article": "l'", "plural": "aparcaments", "ipa": "əpaɾkəˈment"},
-        "it": {"lemma": "parcheggio", "gender": "m", "article": "il", "plural": "parcheggi", "ipa": "parˈkedʤo"}
+        "en": {
+          "lemma": "car park",
+          "alt": [
+            "parking lot"
+          ]
+        },
+        "fr": {
+          "lemma": "parking",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "موقف سيارات",
+          "vocalized": "مَوْقِف سَيَّارَات",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "aparcamiento",
+          "gender": "m",
+          "article": "el",
+          "plural": "aparcamientos",
+          "ipa": "aparkaˈmjento",
+          "alt": [
+            "parking"
+          ]
+        },
+        "ca": {
+          "lemma": "aparcament",
+          "gender": "m",
+          "article": "l'",
+          "plural": "aparcaments",
+          "ipa": "əpaɾkəˈment"
+        },
+        "it": {
+          "lemma": "parcheggio",
+          "gender": "m",
+          "article": "il",
+          "plural": "parcheggi",
+          "ipa": "parˈkedʤo"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "aparcamiento / parking: the French is the English loan; the Spanish is the verb 'aparcar'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'parcheggio' is from French 'parquer'. Spanish 'aparcamiento' is from 'aparcar'. Different roots."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "aparcamiento / parking: the French is the English loan; the Spanish is the verb 'aparcar'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'parcheggio' is from French 'parquer'. Spanish 'aparcamiento' is from 'aparcar'. Different roots."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "There's an underground car park near the hotel.",
-          "fr": "Il y a un parking souterrain près de l'hôtel.",
-          "ar": "هناك موقف سيارات تحت الأرض قرب الفندق.",
-          "es": "Hay un [aparcamiento] subterráneo cerca del hotel.",
-          "ca": "Hi ha un [aparcament] subterrani prop de l'hotel.",
-          "it": "C'è un [parcheggio] sotterraneo vicino all'hotel."}},
-        {"register": "neutral", "text": {
-          "en": "How much is the car park per hour?",
-          "fr": "Combien coûte le parking à l'heure ?",
-          "ar": "كم يكلّف موقف السيارات في الساعة؟",
-          "es": "¿Cuánto cuesta el [aparcamiento] por hora?",
-          "ca": "Quant costa l'[aparcament] per hora?",
-          "it": "Quanto costa il [parcheggio] all'ora?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There's an underground car park near the hotel.",
+            "fr": "Il y a un parking souterrain près de l'hôtel.",
+            "ar": "هناك موقف سيارات تحت الأرض قرب الفندق.",
+            "es": "Hay un [aparcamiento] subterráneo cerca del hotel.",
+            "ca": "Hi ha un [aparcament] subterrani prop de l'hotel.",
+            "it": "C'è un [parcheggio] sotterraneo vicino all'hotel."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How much is the car park per hour?",
+            "fr": "Combien coûte le parking à l'heure ?",
+            "ar": "كم يكلّف موقف السيارات في الساعة؟",
+            "es": "¿Cuánto cuesta el [aparcamiento] por hora?",
+            "ca": "Quant costa l'[aparcament] per hora?",
+            "it": "Quanto costa il [parcheggio] all'ora?"
+          }
+        }
       ]
     },
     {
@@ -324,33 +648,87 @@
       "packs": [],
       "note": "Diesel is 'gasóleo' in Spain, 'gasoil' in Catalonia, 'gasolio' in Italy. Petrol is 'gasolina' (es, ca) and 'benzina' (it).",
       "forms": {
-        "en": {"lemma": "petrol", "alt": ["gas"]},
-        "fr": {"lemma": "essence", "gender": "f", "article": "l'"},
-        "ar": {"lemma": "بنزين", "vocalized": "بَنْزِين", "gender": "m"},
-        "es": {"lemma": "gasolina", "gender": "f", "article": "la", "plural": "gasolinas", "ipa": "ɡasoˈlina"},
-        "ca": {"lemma": "gasolina", "gender": "f", "article": "la", "plural": "gasolines", "ipa": "ɣəzuˈlinə"},
-        "it": {"lemma": "benzina", "gender": "f", "article": "la", "plural": "benzine", "ipa": "benˈdzina"}
+        "en": {
+          "lemma": "petrol",
+          "alt": [
+            "gas"
+          ]
+        },
+        "fr": {
+          "lemma": "essence",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "بنزين",
+          "vocalized": "بَنْزِين",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "gasolina",
+          "gender": "f",
+          "article": "la",
+          "plural": "gasolinas",
+          "ipa": "ɡasoˈlina"
+        },
+        "ca": {
+          "lemma": "gasolina",
+          "gender": "f",
+          "article": "la",
+          "plural": "gasolines",
+          "ipa": "ɣəzuˈlinə"
+        },
+        "it": {
+          "lemma": "benzina",
+          "gender": "f",
+          "article": "la",
+          "plural": "benzine",
+          "ipa": "benˈdzina"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "gasolina, the same word."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'gasolina' vs Italian 'benzina'. Different words for the same fuel."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'essence' is petrol, unrelated to the Spanish word."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "gasolina, the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'gasolina' vs Italian 'benzina'. Different words for the same fuel."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'essence' is petrol, unrelated to the Spanish word."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I need to stop and get petrol.",
-          "fr": "Il faut que je m'arrête prendre de l'essence.",
-          "ar": "أحتاج أن أتوقف لأملأ البنزين.",
-          "es": "Tengo que parar a echar [gasolina].",
-          "ca": "Haig d'aturar-me a posar [gasolina].",
-          "it": "Devo fermarmi a fare [benzina]."}},
-        {"register": "neutral", "text": {
-          "en": "Petrol is more expensive this month.",
-          "fr": "L'essence est plus chère ce mois-ci.",
-          "ar": "البنزين أغلى هذا الشهر.",
-          "es": "La [gasolina] está más cara este mes.",
-          "ca": "La [gasolina] està més cara aquest mes.",
-          "it": "La [benzina] è più cara questo mese."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to stop and get petrol.",
+            "fr": "Il faut que je m'arrête prendre de l'essence.",
+            "ar": "أحتاج أن أتوقف لأملأ البنزين.",
+            "es": "Tengo que parar a echar [gasolina].",
+            "ca": "Haig d'aturar-me a posar [gasolina].",
+            "it": "Devo fermarmi a fare [benzina]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Petrol is more expensive this month.",
+            "fr": "L'essence est plus chère ce mois-ci.",
+            "ar": "البنزين أغلى هذا الشهر.",
+            "es": "La [gasolina] está más cara este mes.",
+            "ca": "La [gasolina] està més cara aquest mes.",
+            "it": "La [benzina] è più cara questo mese."
+          }
+        }
       ]
     },
     {
@@ -364,32 +742,77 @@
       "packs": [],
       "note": "The AP-7 motorway along the Catalan coast is a toll road. Keep a card ready at the booth.",
       "forms": {
-        "en": {"lemma": "toll"},
-        "fr": {"lemma": "péage", "gender": "m", "article": "le"},
-        "ar": {"lemma": "رسوم الطريق", "vocalized": "رُسُوم الطَّرِيق"},
-        "es": {"lemma": "peaje", "gender": "m", "article": "el", "plural": "peajes", "ipa": "peˈaxe"},
-        "ca": {"lemma": "peatge", "gender": "m", "article": "el", "plural": "peatges", "ipa": "pəˈadʒə"},
-        "it": {"lemma": "pedaggio", "gender": "m", "article": "il", "plural": "pedaggi", "ipa": "peˈdaddʒo"}
+        "en": {
+          "lemma": "toll"
+        },
+        "fr": {
+          "lemma": "péage",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "رسوم الطريق",
+          "vocalized": "رُسُوم الطَّرِيق"
+        },
+        "es": {
+          "lemma": "peaje",
+          "gender": "m",
+          "article": "el",
+          "plural": "peajes",
+          "ipa": "peˈaxe"
+        },
+        "ca": {
+          "lemma": "peatge",
+          "gender": "m",
+          "article": "el",
+          "plural": "peatges",
+          "ipa": "pəˈadʒə"
+        },
+        "it": {
+          "lemma": "pedaggio",
+          "gender": "m",
+          "article": "il",
+          "plural": "pedaggi",
+          "ipa": "peˈdaddʒo"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "peaje / peatge, the same word."},
-        {"a": "es", "b": "it", "type": "partial_cognate", "note": "peaje / pedaggio: same meaning, different root."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "peaje / peatge, the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "peaje / pedaggio: same meaning, different root."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "This motorway has tolls all the way to Tarragona.",
-          "fr": "Cette autoroute est à péage jusqu'à Tarragone.",
-          "ar": "هذا الطريق السريع فيه رسوم حتى تاراغونا.",
-          "es": "Esta autopista tiene [peaje] hasta Tarragona.",
-          "ca": "Aquesta autopista té [peatge] fins a Tarragona.",
-          "it": "Questa autostrada ha il [pedaggio] fino a Firenze."}},
-        {"register": "neutral", "text": {
-          "en": "I paid the toll by card, no problem.",
-          "fr": "J'ai payé le péage par carte, sans problème.",
-          "ar": "دفعت الرسوم بالبطاقة، ولم تكن هناك مشكلة.",
-          "es": "Pagué el [peaje] con tarjeta, sin problema.",
-          "ca": "Vaig pagar el [peatge] amb targeta, sense problema.",
-          "it": "Ho pagato il [pedaggio] con la carta, senza problemi."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This motorway has tolls all the way to Tarragona.",
+            "fr": "Cette autoroute est à péage jusqu'à Tarragone.",
+            "ar": "هذا الطريق السريع فيه رسوم حتى تاراغونا.",
+            "es": "Esta autopista tiene [peaje] hasta Tarragona.",
+            "ca": "Aquesta autopista té [peatge] fins a Tarragona.",
+            "it": "Questa autostrada ha il [pedaggio] fino a Firenze."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I paid the toll by card, no problem.",
+            "fr": "J'ai payé le péage par carte, sans problème.",
+            "ar": "دفعت الرسوم بالبطاقة، ولم تكن هناك مشكلة.",
+            "es": "Pagué el [peaje] con tarjeta, sin problema.",
+            "ca": "Vaig pagar el [peatge] amb targeta, sense problema.",
+            "it": "Ho pagato il [pedaggio] con la carta, senza problemi."
+          }
+        }
       ]
     },
     {
@@ -403,32 +826,84 @@
       "packs": [],
       "note": "Trap: 'matrícula' also means university enrolment in Spain and Catalonia. Italian says 'targa' for the car plate and 'iscrizione' for enrolment.",
       "forms": {
-        "en": {"lemma": "number plate", "alt": ["license plate"]},
-        "fr": {"lemma": "plaque", "gender": "f", "article": "la", "alt": ["plaque d'immatriculation"]},
-        "ar": {"lemma": "لوحة", "vocalized": "لَوْحَة", "gender": "f"},
-        "es": {"lemma": "matrícula", "gender": "f", "article": "la", "plural": "matrículas", "ipa": "maˈtɾikula"},
-        "ca": {"lemma": "matrícula", "gender": "f", "article": "la", "plural": "matrícules", "ipa": "məˈtɾikulə"},
-        "it": {"lemma": "targa", "gender": "f", "article": "la", "plural": "targhe", "ipa": "ˈtarɡa"}
+        "en": {
+          "lemma": "number plate",
+          "alt": [
+            "license plate"
+          ]
+        },
+        "fr": {
+          "lemma": "plaque",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "plaque d'immatriculation"
+          ]
+        },
+        "ar": {
+          "lemma": "لوحة",
+          "vocalized": "لَوْحَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "matrícula",
+          "gender": "f",
+          "article": "la",
+          "plural": "matrículas",
+          "ipa": "maˈtɾikula"
+        },
+        "ca": {
+          "lemma": "matrícula",
+          "gender": "f",
+          "article": "la",
+          "plural": "matrícules",
+          "ipa": "məˈtɾikulə"
+        },
+        "it": {
+          "lemma": "targa",
+          "gender": "f",
+          "article": "la",
+          "plural": "targhe",
+          "ipa": "ˈtarɡa"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "matrícula, the same word."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'targa' is the plate. Spanish 'matrícula' can mean enrolment, which Italian does not use for plates."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "matrícula, the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'targa' is the plate. Spanish 'matrícula' can mean enrolment, which Italian does not use for plates."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Write down the number plate, just in case.",
-          "fr": "Note la plaque, au cas où.",
-          "ar": "اكتب رقم اللوحة، احتياطًا.",
-          "es": "Apunta la [matrícula] del coche, por si acaso.",
-          "ca": "Apunta la [matrícula] del cotxe, per si de cas.",
-          "it": "Segna la [targa] della macchina, per sicurezza."}},
-        {"register": "formal", "text": {
-          "en": "Tell me the number plate, please, for the report.",
-          "fr": "Donnez-moi la plaque, s'il vous plaît.",
-          "ar": "أعطني رقم اللوحة، من فضلك.",
-          "es": "Dígame la [matrícula], por favor, para el parte.",
-          "ca": "Digui'm la [matrícula], si us plau, per al parte.",
-          "it": "Mi dica la [targa], per favore, per il verbale."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Write down the number plate, just in case.",
+            "fr": "Note la plaque, au cas où.",
+            "ar": "اكتب رقم اللوحة، احتياطًا.",
+            "es": "Apunta la [matrícula] del coche, por si acaso.",
+            "ca": "Apunta la [matrícula] del cotxe, per si de cas.",
+            "it": "Segna la [targa] della macchina, per sicurezza."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Tell me the number plate, please, for the report.",
+            "fr": "Donnez-moi la plaque, s'il vous plaît.",
+            "ar": "أعطني رقم اللوحة، من فضلك.",
+            "es": "Dígame la [matrícula], por favor, para el parte.",
+            "ca": "Digui'm la [matrícula], si us plau, per al parte.",
+            "it": "Mi dica la [targa], per favore, per il verbale."
+          }
+        }
       ]
     },
     {
@@ -442,32 +917,84 @@
       "packs": [],
       "note": "In Spain 'glorieta' is a roundabout; 'rotonda' is more common in Latin America and Catalan 'rotonda' is used in Barcelona. In Italy 'rotatoria' is standard.",
       "forms": {
-        "en": {"lemma": "roundabout"},
-        "fr": {"lemma": "rond-point", "gender": "m", "article": "le"},
-        "ar": {"lemma": "دوّار", "vocalized": "دَوَّار", "gender": "m"},
-        "es": {"lemma": "glorieta", "gender": "f", "article": "la", "plural": "glorietas", "ipa": "ɡloˈɾjeta", "alt": ["rotonda"]},
-        "ca": {"lemma": "rotonda", "gender": "f", "article": "la", "plural": "rotondes", "ipa": "ɾoˈtondə"},
-        "it": {"lemma": "rotatoria", "gender": "f", "article": "la", "plural": "rotatorie", "ipa": "rotaˈtɔria", "alt": ["rotonda"]}
+        "en": {
+          "lemma": "roundabout"
+        },
+        "fr": {
+          "lemma": "rond-point",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دوّار",
+          "vocalized": "دَوَّار",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "glorieta",
+          "gender": "f",
+          "article": "la",
+          "plural": "glorietas",
+          "ipa": "ɡloˈɾjeta",
+          "alt": [
+            "rotonda"
+          ]
+        },
+        "ca": {
+          "lemma": "rotonda",
+          "gender": "f",
+          "article": "la",
+          "plural": "rotondes",
+          "ipa": "ɾoˈtondə"
+        },
+        "it": {
+          "lemma": "rotatoria",
+          "gender": "f",
+          "article": "la",
+          "plural": "rotatorie",
+          "ipa": "rotaˈtɔria",
+          "alt": [
+            "rotonda"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'glorieta' vs Catalan 'rotonda': different words for the same junction."},
-        {"a": "ca", "b": "it", "type": "partial_cognate", "note": "rotonda / rotatoria: both from the same 'rotare' idea."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'glorieta' vs Catalan 'rotonda': different words for the same junction."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "rotonda / rotatoria: both from the same 'rotare' idea."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Turn left at the roundabout.",
-          "fr": "Tourne à gauche au rond-point.",
-          "ar": "انعطف يسارًا عند الدوّار.",
-          "es": "Gira a la izquierda en la [glorieta].",
-          "ca": "Gira a l'esquerra a la [rotonda].",
-          "it": "Gira a sinistra alla [rotatoria]."}},
-        {"register": "neutral", "text": {
-          "en": "The roundabout is closed for works.",
-          "fr": "Le rond-point est fermé pour travaux.",
-          "ar": "الدوّار مغلق للأشغال.",
-          "es": "La [glorieta] está cerrada por obras.",
-          "ca": "La [rotonda] està tancada per obres.",
-          "it": "La [rotatoria] è chiusa per lavori."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Turn left at the roundabout.",
+            "fr": "Tourne à gauche au rond-point.",
+            "ar": "انعطف يسارًا عند الدوّار.",
+            "es": "Gira a la izquierda en la [glorieta].",
+            "ca": "Gira a l'esquerra a la [rotonda].",
+            "it": "Gira a sinistra alla [rotatoria]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The roundabout is closed for works.",
+            "fr": "Le rond-point est fermé pour travaux.",
+            "ar": "الدوّار مغلق للأشغال.",
+            "es": "La [glorieta] está cerrada por obras.",
+            "ca": "La [rotonda] està tancada per obres.",
+            "it": "La [rotatoria] è chiusa per lavori."
+          }
+        }
       ]
     }
   ]

@@ -1,0 +1,1030 @@
+{
+  "schema_version": 1,
+  "theme": "admin",
+  "concepts": [
+    {
+      "id": "admin.census_registration",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🏘️",
+      "gloss_en": "municipal registration (empadronamiento / residenza)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spain: empadronamiento is done at the ayuntamiento and proves where you live; many offices ask for it. Italy: the residenza is registered at the comune. Catalan says padró.",
+      "forms": {
+        "en": {
+          "lemma": "municipal registration"
+        },
+        "fr": {
+          "lemma": "inscription au registre municipal",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "التسجيل في السجل السكاني",
+          "vocalized": "اَلتَّسْجِيل فِي اَلسِّجِلّ اَلسُّكَّانِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "empadronamiento",
+          "gender": "m",
+          "article": "el",
+          "plural": "empadronamientos",
+          "ipa": "empaðɾonaˈmjento",
+          "alt": [
+            "padrón"
+          ]
+        },
+        "ca": {
+          "lemma": "padró",
+          "gender": "m",
+          "article": "el",
+          "plural": "padrons",
+          "ipa": "pəˈðɾo",
+          "alt": [
+            "empadronament"
+          ]
+        },
+        "it": {
+          "lemma": "residenza",
+          "gender": "f",
+          "article": "la",
+          "plural": "residenze",
+          "ipa": "reziˈdɛntsa",
+          "alt": [
+            "iscrizione anagrafica"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "padrón and padró are the same register. Spanish empadronamiento is the act of registering."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spain and Italy register residents differently. 'Residenza' in Italy is the registration itself, not just the place you live."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need the registration certificate for the appointment.",
+            "fr": "J'ai besoin de l'attestation d'inscription pour le rendez-vous.",
+            "ar": "أحتاج شهادة التسجيل للموعد.",
+            "es": "Necesito el [certificado de empadronamiento] para la cita.",
+            "ca": "Necessito el [padró] per a la cita.",
+            "it": "Mi serve il [certificato di residenza] per l'appuntamento."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is your registration up to date?",
+            "fr": "Votre inscription est-elle à jour ?",
+            "ar": "هل تسجيلك محدَّث؟",
+            "es": "¿Tiene el [empadronamiento] al día?",
+            "ca": "El seu [padró] està al dia?",
+            "it": "La sua [residenza] è aggiornata?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.residence_permit",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🪪",
+      "gloss_en": "residence permit",
+      "packs": [
+        "italy_paperwork",
+        "spain_paperwork"
+      ],
+      "note": "The general term. Italy's card is the permesso di soggiorno. Spain's card is the TIE (see documents).",
+      "forms": {
+        "en": {
+          "lemma": "residence permit"
+        },
+        "fr": {
+          "lemma": "titre de séjour",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تصريح الإقامة",
+          "vocalized": "تَصْرِيح اَلْإِقَامَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "permiso de residencia",
+          "gender": "m",
+          "article": "el",
+          "plural": "permisos de residencia",
+          "ipa": "peɾˈmiso de reθiˈðenθja"
+        },
+        "ca": {
+          "lemma": "permís de residència",
+          "gender": "m",
+          "article": "el",
+          "plural": "permisos de residència",
+          "ipa": "pəɾˈmis də rəsiˈðɛnsiə"
+        },
+        "it": {
+          "lemma": "permesso di soggiorno",
+          "gender": "m",
+          "article": "il",
+          "plural": "permessi di soggiorno",
+          "ipa": "perˈmesso di sodˈdʒorno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "permiso / permesso: same Latin root (permittere)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you already have your residence permit?",
+            "fr": "Vous avez déjà votre titre de séjour ?",
+            "ar": "هل حصلت على تصريح الإقامة؟",
+            "es": "¿Ya tiene el [permiso de residencia]?",
+            "ca": "Ja té el [permís de residència]?",
+            "it": "Ha già il [permesso di soggiorno]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I don't have my residence permit yet.",
+            "fr": "Je n'ai pas encore mon titre de séjour.",
+            "ar": "لم أحصل على تصريح الإقامة بعد.",
+            "es": "Todavía no tengo el [permiso de residencia].",
+            "ca": "Encara no tinc el [permís de residència].",
+            "it": "Non ho ancora il [permesso di soggiorno]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.residence",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🏠",
+      "gloss_en": "residence (the place where you live)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "False friend. In Spain 'residencia' is a dorm, care home or student hall, not your flat. For your home say 'piso' or 'vivienda'.",
+      "forms": {
+        "en": {
+          "lemma": "residence"
+        },
+        "fr": {
+          "lemma": "résidence",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "إقامة",
+          "vocalized": "إِقَامَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "residencia",
+          "gender": "f",
+          "article": "la",
+          "plural": "residencias",
+          "ipa": "reθiˈðenθja"
+        },
+        "ca": {
+          "lemma": "residència",
+          "gender": "f",
+          "article": "la",
+          "plural": "residències",
+          "ipa": "rəsiˈðɛnsiə"
+        },
+        "it": {
+          "lemma": "dimora",
+          "gender": "f",
+          "article": "la",
+          "plural": "dimore",
+          "ipa": "diˈmɔːra",
+          "note": "Italian residenza is the legal registration; use dimora for a simple place to live."
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "Spanish residencia means a student hall or care home. English 'residence' sounds like home, so it is a trap."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I live in a student residence.",
+            "fr": "J'habite dans une résidence universitaire.",
+            "ar": "أسكن في سكن جامعي.",
+            "es": "Vivo en una [residencia] de estudiantes.",
+            "ca": "Visc en una [residència] d'estudiants.",
+            "it": "Abito in una [dimora] per studenti."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "What is your usual place of residence?",
+            "fr": "Quel est votre lieu de résidence habituel ?",
+            "ar": "ما هو مكان إقامتك المعتاد؟",
+            "es": "¿Cuál es su [residencia] habitual?",
+            "ca": "Quina és la seva [residència] habitual?",
+            "it": "Qual è la sua [dimora] abituale?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.fingerprints",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🖐️",
+      "gloss_en": "fingerprints",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Often taken in person when a residence card is issued. The plural is used: 'las huellas', 'les empremtes'.",
+      "forms": {
+        "en": {
+          "lemma": "fingerprints"
+        },
+        "fr": {
+          "lemma": "empreintes digitales",
+          "gender": "f",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "بصمات الأصابع",
+          "vocalized": "بَصَمَات اَلْأَصَابِع",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "huellas dactilares",
+          "gender": "f",
+          "article": "las",
+          "plural": "huellas dactilares",
+          "ipa": "ˈweʎas dakˈtilaɾes"
+        },
+        "ca": {
+          "lemma": "empremtes digitals",
+          "gender": "f",
+          "article": "les",
+          "plural": "empremtes digitals",
+          "ipa": "əmˈpɾɛmtəs diʒiˈtals"
+        },
+        "it": {
+          "lemma": "impronte digitali",
+          "gender": "f",
+          "article": "le",
+          "plural": "impronte digitali",
+          "ipa": "imˈpronte didʒiˈtali"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "huellas (ES) and empremtes (CA) are different words for the same thing."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "huella (ES) vs impronta (IT): both mean print or trace."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "They have to take my fingerprints.",
+            "fr": "Ils doivent prendre mes empreintes digitales.",
+            "ar": "يجب أن يأخذوا بصماتي.",
+            "es": "Me tienen que tomar las [huellas dactilares].",
+            "ca": "M'han de prendre les [empremtes digitals].",
+            "it": "Devono prendermi le [impronte digitali]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I had to give my fingerprints at the police station.",
+            "fr": "J'ai dû donner mes empreintes au commissariat.",
+            "ar": "اضطررت إلى إعطاء بصماتي في مركز الشرطة.",
+            "es": "Tuve que dar mis [huellas dactilares] en la comisaría.",
+            "ca": "Vaig haver de donar les [empremtes digitals] a la comissaria.",
+            "it": "Ho dovuto dare le [impronte digitali] in questura."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.questura",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🏛️",
+      "gloss_en": "questura (Italian provincial police headquarters)",
+      "packs": [
+        "italy_paperwork"
+      ],
+      "note": "Italy: the questura is the provincial police headquarters. Foreigners' permits are handled there or through post offices. Spain has no questura; the comisaría of the Policía Nacional does the equivalent job.",
+      "forms": {
+        "en": {
+          "lemma": "police headquarters"
+        },
+        "fr": {
+          "lemma": "préfecture de police",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مركز الشرطة الإقليمي",
+          "vocalized": "مَرْكَز اَلشُّرْطَة اَلْإِقْلِيمِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "comisaría",
+          "gender": "f",
+          "article": "la",
+          "plural": "comisarías",
+          "ipa": "komisaˈɾia",
+          "note": "Spain: the police station that handles foreigners' cards is a comisaría of the Policía Nacional."
+        },
+        "ca": {
+          "lemma": "comissaria",
+          "gender": "f",
+          "article": "la",
+          "plural": "comissaries",
+          "ipa": "kumisaˈɾiə"
+        },
+        "it": {
+          "lemma": "questura",
+          "gender": "f",
+          "article": "la",
+          "plural": "questure",
+          "ipa": "kwesˈtura"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "comisaría (ES) and questura (IT) are different police structures. A Spanish comisaría is not an Italian questura."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have to go to the police headquarters for the permit.",
+            "fr": "Je dois aller à la préfecture pour le titre.",
+            "ar": "عليّ الذهاب إلى مركز الشرطة من أجل التصريح.",
+            "es": "Tengo que ir a la [comisaría] para la tarjeta.",
+            "ca": "He d'anar a la [comissaria] per la targeta.",
+            "it": "Devo andare in [questura] per il permesso."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Where is the foreigners' police office?",
+            "fr": "Où se trouve le commissariat pour les étrangers ?",
+            "ar": "أين مركز الشرطة للأجانب؟",
+            "es": "¿Dónde está la [comisaría] de extranjeros?",
+            "ca": "On és la [comissaria] d'estrangers?",
+            "it": "Dov'è la [questura] per gli stranieri?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.foreigners_office",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🗺️",
+      "gloss_en": "immigration office (Oficina de Extranjería / Ufficio Immigrazione)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spain: the Oficina de Extranjería handles residence and work papers for foreigners, often shortened to 'Extranjería'. Italy: the Ufficio Immigrazione sits inside the questura.",
+      "forms": {
+        "en": {
+          "lemma": "immigration office"
+        },
+        "fr": {
+          "lemma": "bureau des étrangers",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مكتب الأجانب",
+          "vocalized": "مَكْتَب اَلْأَجَانِب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "oficina de Extranjería",
+          "gender": "f",
+          "article": "la",
+          "plural": "oficinas de Extranjería",
+          "ipa": "ofiˈθina de ekstɾanxeˈɾia"
+        },
+        "ca": {
+          "lemma": "oficina d'Estrangeria",
+          "gender": "f",
+          "article": "l'",
+          "plural": "oficines d'Estrangeria",
+          "ipa": "ufiˈsinə destrənʒəˈɾiə"
+        },
+        "it": {
+          "lemma": "ufficio immigrazione",
+          "gender": "m",
+          "article": "l'",
+          "plural": "uffici immigrazione",
+          "ipa": "ufˈfitʃo immiɡratˈtsjone"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "oficina (ES) and ufficio (IT) both mean office, but the Italian office sits inside the questura."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Where is the immigration office?",
+            "fr": "Où se trouve le bureau des étrangers ?",
+            "ar": "أين مكتب الأجانب؟",
+            "es": "¿Dónde está la [Oficina de Extranjería]?",
+            "ca": "On és la [oficina d'Estrangeria]?",
+            "it": "Dov'è l'[ufficio immigrazione]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need an appointment at the immigration office.",
+            "fr": "J'ai besoin d'un rendez-vous au bureau des étrangers.",
+            "ar": "أحتاج موعدًا في مكتب الأجانب.",
+            "es": "Necesito cita en la [Oficina de Extranjería].",
+            "ca": "Necessito cita a la [oficina d'Estrangeria].",
+            "it": "Mi serve un appuntamento all'[ufficio immigrazione]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.application",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "📝",
+      "gloss_en": "application (formal request)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spain: 'solicitud' is the usual word for the application form and the request. Italy: 'domanda' is the word for almost any formal request, and also means 'question' in everyday Italian.",
+      "forms": {
+        "en": {
+          "lemma": "application"
+        },
+        "fr": {
+          "lemma": "demande",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "طلب",
+          "vocalized": "طَلَب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "solicitud",
+          "gender": "f",
+          "article": "la",
+          "plural": "solicitudes",
+          "ipa": "solisiˈtuð"
+        },
+        "ca": {
+          "lemma": "sol·licitud",
+          "gender": "f",
+          "article": "la",
+          "plural": "sol·licituds",
+          "ipa": "sul·lisiˈtut"
+        },
+        "it": {
+          "lemma": "domanda",
+          "gender": "f",
+          "article": "la",
+          "plural": "domande",
+          "ipa": "doˈmanda"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "solicitud (ES) vs domanda (IT). Careful: Italian 'domanda' also means 'question'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I submitted the application this morning.",
+            "fr": "J'ai déposé la demande ce matin.",
+            "ar": "قدّمت الطلب هذا الصباح.",
+            "es": "He presentado la [solicitud] esta mañana.",
+            "ca": "He presentat la [sol·licitud] aquest matí.",
+            "it": "Ho presentato la [domanda] stamattina."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Where can I download the application form?",
+            "fr": "Où puis-je télécharger la demande ?",
+            "ar": "أين يمكنني تحميل الطلب؟",
+            "es": "¿Dónde puedo descargar la [solicitud]?",
+            "ca": "On puc descarregar la [sol·licitud]?",
+            "it": "Dove posso scaricare la [domanda]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.foreigner",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🌍",
+      "gloss_en": "foreigner",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "On official papers 'extranjero' means anyone without the local citizenship. It is the legal word, not an insult.",
+      "forms": {
+        "en": {
+          "lemma": "foreigner"
+        },
+        "fr": {
+          "lemma": "étranger",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "أجنبي",
+          "vocalized": "أَجْنَبِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "extranjero",
+          "gender": "m",
+          "article": "el",
+          "plural": "extranjeros",
+          "ipa": "ekstɾanˈxeɾo"
+        },
+        "ca": {
+          "lemma": "estranger",
+          "gender": "m",
+          "article": "l'",
+          "plural": "estrangers",
+          "ipa": "əstɾənˈʒe"
+        },
+        "it": {
+          "lemma": "straniero",
+          "gender": "m",
+          "article": "lo",
+          "plural": "stranieri",
+          "ipa": "straˈnjɛːro"
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "estranger / étranger: the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "extranjero and étranger share the Latin extraneus, but the Spanish form has changed a lot."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "As a foreigner, you have to do this procedure.",
+            "fr": "En tant qu'étranger, vous devez faire cette démarche.",
+            "ar": "بصفتك أجنبيًا، عليك القيام بهذا الإجراء.",
+            "es": "Como [extranjero], tiene que hacer este trámite.",
+            "ca": "Com a [estranger], ha de fer aquest tràmit.",
+            "it": "Come [straniero], deve fare questa pratica."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm a foreigner, what do I have to do?",
+            "fr": "Je suis étranger, qu'est-ce que je dois faire ?",
+            "ar": "أنا أجنبي، ماذا يجب أن أفعل؟",
+            "es": "Soy [extranjero], ¿qué tengo que hacer?",
+            "ca": "Sóc [estranger], què he de fer?",
+            "it": "Sono [straniero], che cosa devo fare?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.anagrafe",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🗄️",
+      "gloss_en": "population register (anagrafe / padrón)",
+      "packs": [
+        "italy_paperwork"
+      ],
+      "note": "Italy: the anagrafe is the register office at the comune. Spain: the padrón is the register itself, the list of residents kept by the ayuntamiento.",
+      "forms": {
+        "en": {
+          "lemma": "population register"
+        },
+        "fr": {
+          "lemma": "registre de la population",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "السجل السكاني",
+          "vocalized": "اَلسِّجِلّ اَلسُّكَّانِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "padrón",
+          "gender": "m",
+          "article": "el",
+          "plural": "padrones",
+          "ipa": "paˈðɾon"
+        },
+        "ca": {
+          "lemma": "registre de població",
+          "gender": "m",
+          "article": "el",
+          "plural": "registres de població",
+          "ipa": "rəˈdʒistɾə ðə puˈsiu"
+        },
+        "it": {
+          "lemma": "anagrafe",
+          "gender": "f",
+          "article": "l'",
+          "plural": "anagrafi",
+          "ipa": "anaˈɡrafe"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "padrón (ES) and anagrafe (IT): the same kind of register, different names."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm going to the registry office at the town hall.",
+            "fr": "Je vais au service de l'état civil de la mairie.",
+            "ar": "سأذهب إلى مكتب السجل المدني في البلدية.",
+            "es": "Voy al [padrón] del ayuntamiento.",
+            "ca": "Vaig al [registre de població] de l'ajuntament.",
+            "it": "Vado all'[anagrafe] del comune."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "I need to request a certificate from the registry.",
+            "fr": "Je dois demander un certificat à l'état civil.",
+            "ar": "عليّ أن أطلب شهادة من السجل المدني.",
+            "es": "Tengo que pedir un [certificado] en el padrón.",
+            "ca": "He de demanar un [certificat] al registre.",
+            "it": "Devo chiedere un [certificato] all'anagrafe."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.in_order",
+      "subtheme": "residence",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "✔️",
+      "gloss_en": "to be in order (legally, your papers are valid)",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Officials and landlords ask this. 'Estoy en regla' means your papers are in order.",
+      "forms": {
+        "en": {
+          "lemma": "be in order"
+        },
+        "fr": {
+          "lemma": "être en règle"
+        },
+        "ar": {
+          "lemma": "في وضع قانوني",
+          "vocalized": "فِي وَضْع قَانُونِيّ"
+        },
+        "es": {
+          "lemma": "estar en regla",
+          "ipa": "esˈtaɾ en ˈɾeɣla"
+        },
+        "ca": {
+          "lemma": "estar en regla",
+          "ipa": "əsˈtaɾ əŋ ˈrɛɣlə"
+        },
+        "it": {
+          "lemma": "essere in regola",
+          "ipa": "ˈɛssere in reˈɡɔːla"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "regla / règle: from the same Latin regula."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Are your papers in order?",
+            "fr": "Êtes-vous en règle ?",
+            "ar": "هل أوراقك في وضع قانوني؟",
+            "es": "¿Está usted [en regla]?",
+            "ca": "Està [en regla]?",
+            "it": "È [in regola]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't worry, my papers are in order.",
+            "fr": "Ne t'inquiète pas, je suis en règle.",
+            "ar": "لا تقلق، أوراقي في وضع قانوني.",
+            "es": "Tranquilo, estoy [en regla].",
+            "ca": "Tranquil, estic [en regla].",
+            "it": "Tranquillo, sono [in regola]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.change_of_address",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📦",
+      "gloss_en": "change of address",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "After a move you normally update your registration at the town hall. Spain: 'cambio de domicilio'. Italy: 'cambio di residenza'.",
+      "forms": {
+        "en": {
+          "lemma": "change of address"
+        },
+        "fr": {
+          "lemma": "changement d'adresse",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تغيير العنوان",
+          "vocalized": "تَغْيِير اَلْعُنْوَان",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cambio de domicilio",
+          "gender": "m",
+          "article": "el",
+          "plural": "cambios de domicilio",
+          "ipa": "ˈkambjo ðe ðomiˈsiljo"
+        },
+        "ca": {
+          "lemma": "canvi de domicili",
+          "gender": "m",
+          "article": "el",
+          "plural": "canvis de domicili",
+          "ipa": "ˈkambi ðə dumiˈsili"
+        },
+        "it": {
+          "lemma": "cambio di residenza",
+          "gender": "m",
+          "article": "il",
+          "plural": "cambi di residenza",
+          "ipa": "ˈkambjo di rezidˈdɛntsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "domicilio (ES) vs residenza (IT): the legal address word differs."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've done the change of address.",
+            "fr": "J'ai fait le changement d'adresse.",
+            "ar": "لقد غيّرت عنواني.",
+            "es": "He hecho el [cambio de domicilio].",
+            "ca": "He fet el [canvi de domicili].",
+            "it": "Ho fatto il [cambio di residenza]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Where do I have to register my change of address?",
+            "fr": "Où dois-je faire le changement d'adresse ?",
+            "ar": "أين يجب أن أغيّر عنواني؟",
+            "es": "¿Dónde tengo que hacer el [cambio de domicilio]?",
+            "ca": "On he de fer el [canvi de domicili]?",
+            "it": "Dove devo fare il [cambio di residenza]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin.renewal",
+      "subtheme": "residence",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔄",
+      "gloss_en": "renewal",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Residence papers need renewing from time to time. Ask the office what to bring; the requirements change.",
+      "forms": {
+        "en": {
+          "lemma": "renewal"
+        },
+        "fr": {
+          "lemma": "renouvellement",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تجديد",
+          "vocalized": "تَجْدِيد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "renovación",
+          "gender": "f",
+          "article": "la",
+          "plural": "renovaciones",
+          "ipa": "renoβaˈθjon"
+        },
+        "ca": {
+          "lemma": "renovació",
+          "gender": "f",
+          "article": "la",
+          "plural": "renovacions",
+          "ipa": "rənuβəˈsiu"
+        },
+        "it": {
+          "lemma": "rinnovo",
+          "gender": "m",
+          "article": "il",
+          "plural": "rinnovi",
+          "ipa": "rinˈnɔvo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "renovación (ES) vs renouvellement (FR): the same idea, different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want to apply for the renewal of my permit.",
+            "fr": "Je voudrais demander le renouvellement de mon titre.",
+            "ar": "أريد أن أطلب تجديد تصريحي.",
+            "es": "Quiero pedir la [renovación] del permiso.",
+            "ca": "Vull demanar la [renovació] del permís.",
+            "it": "Vorrei chiedere il [rinnovo] del permesso."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm bringing the documents for the renewal.",
+            "fr": "J'apporte les documents pour le renouvellement.",
+            "ar": "أحضر الوثائق من أجل التجديد.",
+            "es": "Llevo los documentos para la [renovación].",
+            "ca": "Porto els documents per a la [renovació].",
+            "it": "Porto i documenti per il [rinnovo]."
+          }
+        }
+      ]
+    }
+  ]
+}

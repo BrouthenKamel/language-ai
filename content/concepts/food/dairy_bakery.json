@@ -1,1153 +1,1149 @@
 {
- "schema_version": 1,
- "theme": "food",
- "concepts": [
-  {
-   "id": "food.milk",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🥛",
-   "gloss_en": "milk",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Gender flip: la leche (es), le lait (fr), il latte (it). Catalan 'llet' is feminine like Spanish. Ask for 'sin lactosa' for lactose-free.",
-   "forms": {
-    "en": {
-     "lemma": "milk"
+  "schema_version": 1,
+  "theme": "food",
+  "concepts": [
+    {
+      "id": "food.milk",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🥛",
+      "gloss_en": "milk",
+      "packs": [],
+      "note": "Gender flip: la leche (es), le lait (fr), il latte (it). Catalan 'llet' is feminine like Spanish. Ask for 'sin lactosa' for lactose-free.",
+      "forms": {
+        "en": {
+          "lemma": "milk"
+        },
+        "fr": {
+          "lemma": "lait",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "حليب",
+          "vocalized": "حَلِيب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "leche",
+          "gender": "f",
+          "article": "la",
+          "plural": "leches",
+          "ipa": "ˈletʃe"
+        },
+        "ca": {
+          "lemma": "llet",
+          "gender": "f",
+          "article": "la",
+          "plural": "lleta",
+          "ipa": "ʎɛt"
+        },
+        "it": {
+          "lemma": "latte",
+          "gender": "m",
+          "article": "il",
+          "plural": "latti",
+          "ipa": "ˈlatte"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "lac, lactis",
+          "gloss": "milk",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "la leche / le lait: same Latin root, different gender. Classic flip."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "la leche vs il latte: same root, different gender. Italian 'latte' is also milk in every bar."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "leche ~ llet, both from lacte."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you want milk in your coffee?",
+            "fr": "Tu veux du lait dans ton café ?",
+            "ar": "هل تريد حليبًا في قهوتك؟",
+            "es": "¿Quieres [leche] en el café?",
+            "ca": "Vols [llet] al cafè?",
+            "it": "Vuoi del [latte] nel caffè?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need a litre of milk for breakfast.",
+            "fr": "Il me faut un litre de lait pour le petit-déjeuner.",
+            "ar": "أحتاج إلى لتر من الحليب للفطور.",
+            "es": "Necesito un litro de [leche] para el desayuno.",
+            "ca": "Necessito un litre de [llet] per esmorzar.",
+            "it": "Mi serve un litro di [latte] per colazione."
+          }
+        }
+      ]
     },
-    "fr": {
-     "lemma": "lait",
-     "gender": "m",
-     "article": "le"
+    {
+      "id": "food.egg",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🥚",
+      "gloss_en": "egg",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Eggs are often sold in boxes of 6, 12 or 30 in Spain and Italy. Italian plural 'uova' is feminine, 'le uova'.",
+      "forms": {
+        "en": {
+          "lemma": "egg"
+        },
+        "fr": {
+          "lemma": "œuf",
+          "gender": "m",
+          "article": "l'",
+          "plural": "œufs"
+        },
+        "ar": {
+          "lemma": "بيضة",
+          "vocalized": "بَيْضَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "huevo",
+          "gender": "m",
+          "article": "el",
+          "plural": "huevos",
+          "ipa": "ˈweβo"
+        },
+        "ca": {
+          "lemma": "ou",
+          "gender": "m",
+          "article": "l'",
+          "plural": "ous",
+          "ipa": "ɔw"
+        },
+        "it": {
+          "lemma": "uovo",
+          "gender": "m",
+          "article": "l'",
+          "plural": "uova",
+          "ipa": "ˈwɔːvo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "ovum",
+          "gloss": "egg",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "huevo ~ uovo. Same Latin ovum."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "ou ~ uovo"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "huevo and œuf both come from ovum, but French changed it far more."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you buy a box of six eggs?",
+            "fr": "Tu peux acheter une boîte de six œufs ?",
+            "ar": "هل يمكنك شراء علبة من ستّ بيضات؟",
+            "es": "¿Puedes comprar una caja de seis [huevos]?",
+            "ca": "Pots comprar una capsa de sis [ous]?",
+            "it": "Puoi comprare una confezione di sei [uova]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll make an omelette with two eggs.",
+            "fr": "Je vais faire une omelette avec deux œufs.",
+            "ar": "سأصنع عجة ببيضتين.",
+            "es": "Voy a hacer una tortilla con dos [huevos].",
+            "ca": "Faré una truita amb dos [ous].",
+            "it": "Preparo una frittata con due [uova]."
+          }
+        }
+      ]
     },
-    "ar": {
-     "lemma": "حليب",
-     "vocalized": "حَلِيب",
-     "gender": "m"
+    {
+      "id": "food.bread",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍞",
+      "gloss_en": "bread",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "At a Spanish bakery ask for 'una barra' (baguette-style) or 'pan de pueblo'. Pan de molde is sliced bread. In Barcelona 'pa amb tomàquet' is the classic.",
+      "forms": {
+        "en": {
+          "lemma": "bread"
+        },
+        "fr": {
+          "lemma": "pain",
+          "gender": "m",
+          "article": "le",
+          "plural": "pains"
+        },
+        "ar": {
+          "lemma": "خبز",
+          "vocalized": "خُبْز",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pan",
+          "gender": "m",
+          "article": "el",
+          "plural": "panes",
+          "ipa": "pan"
+        },
+        "ca": {
+          "lemma": "pa",
+          "gender": "m",
+          "article": "el",
+          "plural": "pans",
+          "ipa": "pa"
+        },
+        "it": {
+          "lemma": "pane",
+          "gender": "m",
+          "article": "il",
+          "plural": "pani",
+          "ipa": "ˈpaːne"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "panis",
+          "gloss": "bread",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pan ~ pane"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pan ~ pain. Same Latin panis."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "pan ~ pa"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll buy some bread on the way home.",
+            "fr": "Je vais acheter du pain en rentrant.",
+            "ar": "سأشتري بعض الخبز في طريقي إلى البيت.",
+            "es": "Compro [pan] de camino a casa.",
+            "ca": "Compro [pa] de camí cap a casa.",
+            "it": "Compro del [pane] per strada verso casa."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have fresh bread today?",
+            "fr": "Vous avez du pain frais aujourd'hui ?",
+            "ar": "هل عندكم خبز طازج اليوم؟",
+            "es": "¿Tienen [pan] recién hecho hoy?",
+            "ca": "Teniu [pa] acabat de fer avui?",
+            "it": "Avete del [pane] fresco oggi?"
+          }
+        }
+      ]
     },
-    "es": {
-     "lemma": "leche",
-     "gender": "f",
-     "article": "la",
-     "plural": "leches",
-     "ipa": "ˈletʃe"
+    {
+      "id": "food.cheese",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧀",
+      "gloss_en": "cheese",
+      "packs": [],
+      "note": "In Italy 'formaggio' covers every cheese; in Spain ask for 'queso de Mahón' or 'queso manchego' if you want a specific one.",
+      "forms": {
+        "en": {
+          "lemma": "cheese"
+        },
+        "fr": {
+          "lemma": "fromage",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "جبن",
+          "vocalized": "جُبْن",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "queso",
+          "gender": "m",
+          "article": "el",
+          "plural": "quesos",
+          "ipa": "ˈkeso"
+        },
+        "ca": {
+          "lemma": "formatge",
+          "gender": "m",
+          "article": "el",
+          "plural": "formatges",
+          "ipa": "fɔɾˈmadʒə"
+        },
+        "it": {
+          "lemma": "formaggio",
+          "gender": "m",
+          "article": "il",
+          "plural": "formaggi",
+          "ipa": "forˈmadːʒo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "formaticum",
+          "gloss": "cheese (from the mould)",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "la",
+          "form": "caseus",
+          "gloss": "cheese",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "queso vs formatge: different roots. Don't use 'queso' in Barcelona shops; say formatge."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "queso vs formaggio: different roots."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "formatge ~ formaggio"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "formaggio ~ fromage"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Which cheese do you recommend with this wine?",
+            "fr": "Quel fromage conseillez-vous avec ce vin ?",
+            "ar": "أي جبن تنصح به مع هذا النبيذ؟",
+            "es": "¿Qué [queso] me recomienda con este vino?",
+            "ca": "Quin [formatge] em recomana amb aquest vi?",
+            "it": "Quale [formaggio] consiglia con questo vino?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "A slice of cheese and some bread, please.",
+            "fr": "Une tranche de fromage et du pain, s'il vous plaît.",
+            "ar": "شريحة جبن وبعض الخبز من فضلك.",
+            "es": "Un poco de [queso] y pan, por favor.",
+            "ca": "Un tall de [formatge] i pa, si us plau.",
+            "it": "Un po' di [formaggio] e del pane, per favore."
+          }
+        }
+      ]
     },
-    "ca": {
-     "lemma": "llet",
-     "gender": "f",
-     "article": "la",
-     "plural": "lleta",
-     "ipa": "ʎɛt"
+    {
+      "id": "food.butter",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧈",
+      "gloss_en": "butter",
+      "packs": [],
+      "note": "Spanish 'mantequilla' is used for butter; in Italy 'burro' is the word. Don't use 'burro' in Spain: it's a donkey.",
+      "forms": {
+        "en": {
+          "lemma": "butter"
+        },
+        "fr": {
+          "lemma": "beurre",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "زبدة",
+          "vocalized": "زُبْدَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "mantequilla",
+          "gender": "f",
+          "article": "la",
+          "ipa": "mantekˈiʎa"
+        },
+        "ca": {
+          "lemma": "mantega",
+          "gender": "f",
+          "article": "la",
+          "ipa": "manˈtɛɣə"
+        },
+        "it": {
+          "lemma": "burro",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈburro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "mantequilla ~ mantega"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "mantequilla vs burro: different roots. Italian 'burro' means donkey in Spanish, so the trap works the other way."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "burro ~ beurre"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you want butter or jam on your toast?",
+            "fr": "Vous voulez du beurre ou de la confiture sur votre tartine ?",
+            "ar": "هل تريد زبدة أو مربى على الخبز المحمص؟",
+            "es": "¿Quieres [mantequilla] o mermelada en la tostada?",
+            "ca": "Vols [mantega] o melmelada a la torrada?",
+            "it": "Vuole del [burro] o della marmellata sul pane tostato?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll put a little butter in the pan.",
+            "fr": "Je vais mettre un peu de beurre dans la poêle.",
+            "ar": "سأضع القليل من الزبدة في المقلاة.",
+            "es": "Pongo un poco de [mantequilla] en la sartén.",
+            "ca": "Poso una mica de [mantega] a la paella.",
+            "it": "Metto un po' di [burro] nella padella."
+          }
+        }
+      ]
     },
-    "it": {
-     "lemma": "latte",
-     "gender": "m",
-     "article": "il",
-     "plural": "latti",
-     "ipa": "ˈlatte"
+    {
+      "id": "food.yogurt",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🥄",
+      "gloss_en": "yogurt",
+      "packs": [],
+      "note": "Italian 'lo yogurt' takes lo before the y, unlike il. Spanish 'el yogur' is masculine.",
+      "forms": {
+        "en": {
+          "lemma": "yogurt"
+        },
+        "fr": {
+          "lemma": "yaourt",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "زبادي",
+          "vocalized": "زَبَادِي",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "yogur",
+          "gender": "m",
+          "article": "el",
+          "plural": "yogures",
+          "ipa": "joˈɣuɾ"
+        },
+        "ca": {
+          "lemma": "iogurt",
+          "gender": "m",
+          "article": "el",
+          "plural": "iogurts",
+          "ipa": "jɔˈɣuɾt"
+        },
+        "it": {
+          "lemma": "yogurt",
+          "gender": "m",
+          "article": "lo",
+          "plural": "yogurt",
+          "ipa": "ˈjɔːɡurt"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "other",
+          "form": "yoğurt",
+          "gloss": "yogurt",
+          "note": "Turkish word, spread through Europe in the 20th century.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "yogur vs yaourt: both borrowed from Turkish, but spelled and pronounced differently."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "yogur ~ yogurt"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll have a yogurt with fruit for breakfast.",
+            "fr": "Je prendrai un yaourt aux fruits au petit-déjeuner.",
+            "ar": "سأتناول زبادي بالفاكهة على الفطور.",
+            "es": "Para desayunar, tomo un [yogur] con fruta.",
+            "ca": "Per esmorzar, prenc un [iogurt] amb fruita.",
+            "it": "A colazione mangio uno [yogurt] con la frutta."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is this yogurt sugar-free?",
+            "fr": "Ce yaourt est sans sucre ?",
+            "ar": "هل هذا الزبادي خالٍ من السكر؟",
+            "es": "¿Este [yogur] es sin azúcar?",
+            "ca": "Aquest [iogurt] és sense sucre?",
+            "it": "Questo [yogurt] è senza zucchero?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.cream",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🥛",
+      "gloss_en": "cream (fresh, for cooking or whipping)",
+      "packs": [],
+      "note": "In Spain 'crema' is a custard or cream spread, not fresh cream. For fresh cream say 'nata'. In Italy 'panna' is fresh cream.",
+      "forms": {
+        "en": {
+          "lemma": "cream"
+        },
+        "fr": {
+          "lemma": "crème",
+          "gender": "f",
+          "article": "la",
+          "note": "Also 'crème' is custard in French."
+        },
+        "ar": {
+          "lemma": "كريمة",
+          "vocalized": "كَرِيمَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "nata",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈnata"
+        },
+        "ca": {
+          "lemma": "nata",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈnatə"
+        },
+        "it": {
+          "lemma": "panna",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈpanna"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "nata ~ nata. Same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "nata vs panna: different roots."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "Spanish 'crema' looks like English 'cream' but means custard or cream spread."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This sauce is made with fresh cream.",
+            "fr": "Cette sauce est faite avec de la crème fraîche.",
+            "ar": "هذه الصلصة مصنوعة بالكريمة الطازجة.",
+            "es": "Esta salsa lleva [nata] fresca.",
+            "ca": "Aquesta salsa du [nata] fresca.",
+            "it": "Questa salsa è fatta con la [panna] fresca."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.cake",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🎂",
+      "gloss_en": "cake",
+      "packs": [],
+      "note": "Catalan 'pastís' looks like French 'pastis' (an anise drink). For cake in France say 'gâteau'.",
+      "forms": {
+        "en": {
+          "lemma": "cake"
+        },
+        "fr": {
+          "lemma": "gâteau",
+          "gender": "m",
+          "article": "le",
+          "plural": "gâteaux"
+        },
+        "ar": {
+          "lemma": "كعكة",
+          "vocalized": "كَعْكَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tarta",
+          "gender": "f",
+          "article": "la",
+          "plural": "tartas",
+          "ipa": "ˈtaɾta"
+        },
+        "ca": {
+          "lemma": "pastís",
+          "gender": "m",
+          "article": "el",
+          "plural": "pastissos",
+          "ipa": "pasˈtis"
+        },
+        "it": {
+          "lemma": "torta",
+          "gender": "f",
+          "article": "la",
+          "plural": "torte",
+          "ipa": "ˈtɔrta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "tarta and torta sound alike, but in Italy 'torta' is any cake."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "pastís (cake) looks like pastis (anise liqueur). Say gâteau in French."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We'd like a chocolate cake for Sunday, please.",
+            "fr": "Nous voudrions un gâteau au chocolat pour dimanche, s'il vous plaît.",
+            "ar": "نريد كعكة بالشوكولاتة ليوم الأحد من فضلك.",
+            "es": "Queremos una [tarta] de chocolate para el domingo.",
+            "ca": "Volem un [pastís] de xocolata per diumenge.",
+            "it": "Vorremmo una [torta] al cioccolato per domenica."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's my friend's birthday, so I'm bringing a cake.",
+            "fr": "C'est l'anniversaire de mon amie, donc j'apporte un gâteau.",
+            "ar": "إنه عيد ميلاد صديقتي، لذلك سأحضر كعكة.",
+            "es": "Es el cumpleaños de mi amiga y llevo una [tarta].",
+            "ca": "És l'aniversari de la meva amiga i porto un [pastís].",
+            "it": "È il compleanno della mia amica e porto una [torta]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.biscuits",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍪",
+      "gloss_en": "biscuits / cookies",
+      "packs": [],
+      "note": "In Spain 'bizcocho' is a sponge cake, not a biscuit. Ask for 'galletas' for biscuits.",
+      "forms": {
+        "en": {
+          "lemma": "biscuits"
+        },
+        "fr": {
+          "lemma": "biscuits",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "بسكويت",
+          "vocalized": "بِسْكَوِيت",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "galletas",
+          "gender": "f",
+          "article": "las",
+          "ipa": "ɡaˈʎetas"
+        },
+        "ca": {
+          "lemma": "galetes",
+          "gender": "f",
+          "article": "les",
+          "ipa": "ɡəˈletəs"
+        },
+        "it": {
+          "lemma": "biscotti",
+          "gender": "m",
+          "article": "i",
+          "ipa": "biˈskɔtti"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "galletas ~ galetes"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "biscotti and bizcocho share a Latin root (bis-coctus) but mean different things: dry biscuits vs sponge cake."
+        },
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "cognate",
+          "note": "biscuit ~ biscuit (en: cookie or biscuit)"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you have any biscuits to go with the tea?",
+            "fr": "Tu as des biscuits pour accompagner le thé ?",
+            "ar": "هل عندك بسكويت لنشربه مع الشاي؟",
+            "es": "¿Tienes [galletas] para tomar con el té?",
+            "ca": "Tens [galetes] per anar amb el te?",
+            "it": "Hai dei [biscotti] da mangiare con il tè?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "These biscuits are very crunchy.",
+            "fr": "Ces biscuits sont très croustillants.",
+            "ar": "هذا البسكويت مقرمش جدًا.",
+            "es": "Estas [galletas] están muy crujientes.",
+            "ca": "Aquestes [galetes] estan molt cruixents.",
+            "it": "Questi [biscotti] sono molto croccanti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.bakery",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥖",
+      "gloss_en": "bakery (shop)",
+      "packs": [],
+      "note": "In Barcelona the bakery is 'la fleca' or 'el forn' (forn also means oven). Ask 'on és el forn?' for the nearest bakery.",
+      "forms": {
+        "en": {
+          "lemma": "bakery"
+        },
+        "fr": {
+          "lemma": "boulangerie",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مخبز",
+          "vocalized": "مَخْبَز",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "panadería",
+          "gender": "f",
+          "article": "la",
+          "plural": "panaderías",
+          "ipa": "panaðeˈɾia"
+        },
+        "ca": {
+          "lemma": "fleca",
+          "gender": "f",
+          "article": "la",
+          "plural": "flaques",
+          "ipa": "ˈflɛkə"
+        },
+        "it": {
+          "lemma": "panificio",
+          "gender": "m",
+          "article": "il",
+          "plural": "panifici",
+          "ipa": "paniˈfiːtʃo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "panadería (pan-) vs boulangerie (boulanger). Different root; French is not a match."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "panadería and panificio share the root 'pane/pan'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where is the nearest bakery?",
+            "fr": "Où est la boulangerie la plus proche ?",
+            "ar": "أين أقرب مخبز؟",
+            "es": "¿Dónde está la [panadería] más cercana?",
+            "ca": "On és la [fleca] més propera?",
+            "it": "Dov'è il [panificio] più vicino?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bakery opens at seven in the morning.",
+            "fr": "La boulangerie ouvre à sept heures du matin.",
+            "ar": "يفتح المخبز في السابعة صباحًا.",
+            "es": "La [panadería] abre a las siete de la mañana.",
+            "ca": "La [fleca] obre a les set del matí.",
+            "it": "Il [panificio] apre alle sette del mattino."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.sliced_bread",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍞",
+      "gloss_en": "sliced bread (sandwich bread)",
+      "packs": [],
+      "note": "Ask for 'pan de molde' in Spain and 'pa de motlle' in Barcelona for sliced sandwich bread.",
+      "forms": {
+        "en": {
+          "lemma": "sliced bread"
+        },
+        "fr": {
+          "lemma": "pain de mie",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "خبز مقطع",
+          "vocalized": "خُبْز مُقَطَّع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pan de molde",
+          "gender": "m",
+          "article": "el",
+          "plural": "panes de molde",
+          "ipa": "pan de ˈmolde"
+        },
+        "ca": {
+          "lemma": "pa de motlle",
+          "gender": "m",
+          "article": "el",
+          "plural": "pans de motlle",
+          "ipa": "pa ðə ˈmotʎə"
+        },
+        "it": {
+          "lemma": "pancarrè",
+          "gender": "m",
+          "article": "il",
+          "plural": "pancarrè",
+          "ipa": "pankarˈrɛ"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "pan de molde (baking tin) vs pancarrè (square loaf). Different word formation."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "calque",
+          "note": "pain de mie is the French name. Spanish and Catalan copy the same idea: bread of the mould."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you get sliced bread for the sandwiches?",
+            "fr": "Tu peux prendre du pain de mie pour les sandwichs ?",
+            "ar": "هل يمكنك أن تشتري خبزًا مقطعًا للساندويتشات؟",
+            "es": "¿Puedes comprar [pan de molde] para los bocadillos?",
+            "ca": "Pots comprar [pa de motlle] per als entrepans?",
+            "it": "Puoi comprare il [pancarrè] per i panini?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This sliced bread is good for toast.",
+            "fr": "Ce pain de mie est parfait pour les toasts.",
+            "ar": "هذا الخبز المقطع جيد للخبز المحمص.",
+            "es": "Este [pan de molde] es ideal para tostadas.",
+            "ca": "Aquest [pa de motlle] és ideal per fer torrades.",
+            "it": "Questo [pancarrè] è ideale per fare i toast."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.ice_cream",
+      "subtheme": "dairy_bakery",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍦",
+      "gloss_en": "ice cream",
+      "packs": [
+        "italy_paperwork"
+      ],
+      "note": "Italian 'gelato' is ice cream in a shop; 'un gelato' is one scoop or cone. In Spain 'helado' is ice cream on a stick, or in a shop.",
+      "forms": {
+        "en": {
+          "lemma": "ice cream"
+        },
+        "fr": {
+          "lemma": "glace",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "آيس كريم",
+          "vocalized": "آيْس كْرِيم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "helado",
+          "gender": "m",
+          "article": "el",
+          "plural": "helados",
+          "ipa": "eˈlaðo"
+        },
+        "ca": {
+          "lemma": "gelat",
+          "gender": "m",
+          "article": "el",
+          "plural": "gelats",
+          "ipa": "ʒəˈlat"
+        },
+        "it": {
+          "lemma": "gelato",
+          "gender": "m",
+          "article": "il",
+          "plural": "gelati",
+          "ipa": "dʒeˈlaːto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "helado vs gelat: same Latin root (gelare) but Catalan keeps the g-."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "helado ~ gelato, same root."
+        },
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "false_friend",
+          "note": "French 'glace' means ice cream and ice. Context decides."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we get an ice cream after dinner?",
+            "fr": "On prend une glace après le dîner ?",
+            "ar": "هل نشتري آيس كريم بعد العشاء؟",
+            "es": "¿Nos tomamos un [helado] después de cenar?",
+            "ca": "Ens prenem un [gelat] després de sopar?",
+            "it": "Ci prendiamo un [gelato] dopo cena?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like a vanilla ice cream in a cone.",
+            "fr": "Je voudrais une glace à la vanille dans un cornet.",
+            "ar": "أريد آيس كريم بالفانيليا في قمع.",
+            "es": "Quiero un [helado] de vainilla en cucurucho.",
+            "ca": "Voldria un [gelat] de vainilla en cornet.",
+            "it": "Vorrei un [gelato] alla vaniglia in cono."
+          }
+        }
+      ]
     }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es",
-      "ca",
-      "it",
-      "fr"
-     ],
-     "source_lang": "la",
-     "form": "lac, lactis",
-     "gloss": "milk",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "partial_cognate",
-     "note": "la leche / le lait: same Latin root, different gender. Classic flip."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "la leche vs il latte: same root, different gender. Italian 'latte' is also milk in every bar."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "leche ~ llet, both from lacte."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Do you want milk in your coffee?",
-      "fr": "Tu veux du lait dans ton café ?",
-      "ar": "هل تريد حليبًا في قهوتك؟",
-      "es": "¿Quieres [leche] en el café?",
-      "ca": "Vols [llet] al cafè?",
-      "it": "Vuoi del [latte] nel caffè?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "I need a litre of milk for breakfast.",
-      "fr": "Il me faut un litre de lait pour le petit-déjeuner.",
-      "ar": "أحتاج إلى لتر من الحليب للفطور.",
-      "es": "Necesito un litro de [leche] para el desayuno.",
-      "ca": "Necessito un litre de [llet] per esmorzar.",
-      "it": "Mi serve un litro di [latte] per colazione."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.egg",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🥚",
-   "gloss_en": "egg",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "Eggs are often sold in boxes of 6, 12 or 30 in Spain and Italy. Italian plural 'uova' is feminine, 'le uova'.",
-   "forms": {
-    "en": {
-     "lemma": "egg"
-    },
-    "fr": {
-     "lemma": "œuf",
-     "gender": "m",
-     "article": "l'",
-     "plural": "œufs"
-    },
-    "ar": {
-     "lemma": "بيضة",
-     "vocalized": "بَيْضَة",
-     "gender": "f"
-    },
-    "es": {
-     "lemma": "huevo",
-     "gender": "m",
-     "article": "el",
-     "plural": "huevos",
-     "ipa": "ˈweβo"
-    },
-    "ca": {
-     "lemma": "ou",
-     "gender": "m",
-     "article": "l'",
-     "plural": "ous",
-     "ipa": "ɔw"
-    },
-    "it": {
-     "lemma": "uovo",
-     "gender": "m",
-     "article": "l'",
-     "plural": "uova",
-     "ipa": "ˈwɔːvo"
-    }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es",
-      "ca",
-      "it"
-     ],
-     "source_lang": "la",
-     "form": "ovum",
-     "gloss": "egg",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "huevo ~ uovo. Same Latin ovum."
-    },
-    {
-     "a": "ca",
-     "b": "it",
-     "type": "cognate",
-     "note": "ou ~ uovo"
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "partial_cognate",
-     "note": "huevo and œuf both come from ovum, but French changed it far more."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Can you buy a box of six eggs?",
-      "fr": "Tu peux acheter une boîte de six œufs ?",
-      "ar": "هل يمكنك شراء علبة من ستّ بيضات؟",
-      "es": "¿Puedes comprar una caja de seis [huevos]?",
-      "ca": "Pots comprar una capsa de sis [ous]?",
-      "it": "Puoi comprare una confezione di sei [uova]?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "I'll make an omelette with two eggs.",
-      "fr": "Je vais faire une omelette avec deux œufs.",
-      "ar": "سأصنع عجة ببيضتين.",
-      "es": "Voy a hacer una tortilla con dos [huevos].",
-      "ca": "Faré una truita amb dos [ous].",
-      "it": "Preparo una frittata con due [uova]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.bread",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🍞",
-   "gloss_en": "bread",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "At a Spanish bakery ask for 'una barra' (baguette-style) or 'pan de pueblo'. Pan de molde is sliced bread. In Barcelona 'pa amb tomàquet' is the classic.",
-   "forms": {
-    "en": {
-     "lemma": "bread"
-    },
-    "fr": {
-     "lemma": "pain",
-     "gender": "m",
-     "article": "le",
-     "plural": "pains"
-    },
-    "ar": {
-     "lemma": "خبز",
-     "vocalized": "خُبْز",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "pan",
-     "gender": "m",
-     "article": "el",
-     "plural": "panes",
-     "ipa": "pan"
-    },
-    "ca": {
-     "lemma": "pa",
-     "gender": "m",
-     "article": "el",
-     "plural": "pans",
-     "ipa": "pa"
-    },
-    "it": {
-     "lemma": "pane",
-     "gender": "m",
-     "article": "il",
-     "plural": "pani",
-     "ipa": "ˈpaːne"
-    }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es",
-      "ca",
-      "it",
-      "fr"
-     ],
-     "source_lang": "la",
-     "form": "panis",
-     "gloss": "bread",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "pan ~ pane"
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "cognate",
-     "note": "pan ~ pain. Same Latin panis."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "pan ~ pa"
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "I'll buy some bread on the way home.",
-      "fr": "Je vais acheter du pain en rentrant.",
-      "ar": "سأشتري بعض الخبز في طريقي إلى البيت.",
-      "es": "Compro [pan] de camino a casa.",
-      "ca": "Compro [pa] de camí cap a casa.",
-      "it": "Compro del [pane] per strada verso casa."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Do you have fresh bread today?",
-      "fr": "Vous avez du pain frais aujourd'hui ?",
-      "ar": "هل عندكم خبز طازج اليوم؟",
-      "es": "¿Tienen [pan] recién hecho hoy?",
-      "ca": "Teniu [pa] acabat de fer avui?",
-      "it": "Avete del [pane] fresco oggi?"
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.cheese",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🧀",
-   "gloss_en": "cheese",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Italy 'formaggio' covers every cheese; in Spain ask for 'queso de Mahón' or 'queso manchego' if you want a specific one.",
-   "forms": {
-    "en": {
-     "lemma": "cheese"
-    },
-    "fr": {
-     "lemma": "fromage",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "جبن",
-     "vocalized": "جُبْن",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "queso",
-     "gender": "m",
-     "article": "el",
-     "plural": "quesos",
-     "ipa": "ˈkeso"
-    },
-    "ca": {
-     "lemma": "formatge",
-     "gender": "m",
-     "article": "el",
-     "plural": "formatges",
-     "ipa": "fɔɾˈmadʒə"
-    },
-    "it": {
-     "lemma": "formaggio",
-     "gender": "m",
-     "article": "il",
-     "plural": "formaggi",
-     "ipa": "forˈmadːʒo"
-    }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "ca",
-      "it",
-      "fr"
-     ],
-     "source_lang": "la",
-     "form": "formaticum",
-     "gloss": "cheese (from the mould)",
-     "confidence": "high"
-    },
-    {
-     "langs": [
-      "es"
-     ],
-     "source_lang": "la",
-     "form": "caseus",
-     "gloss": "cheese",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "queso vs formatge: different roots. Don't use 'queso' in Barcelona shops; say formatge."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "queso vs formaggio: different roots."
-    },
-    {
-     "a": "ca",
-     "b": "it",
-     "type": "cognate",
-     "note": "formatge ~ formaggio"
-    },
-    {
-     "a": "it",
-     "b": "fr",
-     "type": "cognate",
-     "note": "formaggio ~ fromage"
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Which cheese do you recommend with this wine?",
-      "fr": "Quel fromage conseillez-vous avec ce vin ?",
-      "ar": "أي جبن تنصح به مع هذا النبيذ؟",
-      "es": "¿Qué [queso] me recomienda con este vino?",
-      "ca": "Quin [formatge] em recomana amb aquest vi?",
-      "it": "Quale [formaggio] consiglia con questo vino?"
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "A slice of cheese and some bread, please.",
-      "fr": "Une tranche de fromage et du pain, s'il vous plaît.",
-      "ar": "شريحة جبن وبعض الخبز من فضلك.",
-      "es": "Un poco de [queso] y pan, por favor.",
-      "ca": "Un tall de [formatge] i pa, si us plau.",
-      "it": "Un po' di [formaggio] e del pane, per favore."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.butter",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🧈",
-   "gloss_en": "butter",
-   "packs": [],
-   "note": "Spanish 'mantequilla' is used for butter; in Italy 'burro' is the word. Don't use 'burro' in Spain: it's a donkey.",
-   "forms": {
-    "en": {
-     "lemma": "butter"
-    },
-    "fr": {
-     "lemma": "beurre",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "زبدة",
-     "vocalized": "زُبْدَة",
-     "gender": "f"
-    },
-    "es": {
-     "lemma": "mantequilla",
-     "gender": "f",
-     "article": "la",
-     "ipa": "mantekˈiʎa"
-    },
-    "ca": {
-     "lemma": "mantega",
-     "gender": "f",
-     "article": "la",
-     "ipa": "manˈtɛɣə"
-    },
-    "it": {
-     "lemma": "burro",
-     "gender": "m",
-     "article": "il",
-     "ipa": "ˈburro"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "mantequilla ~ mantega"
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "mantequilla vs burro: different roots. Italian 'burro' means donkey in Spanish, so the trap works the other way."
-    },
-    {
-     "a": "it",
-     "b": "fr",
-     "type": "cognate",
-     "note": "burro ~ beurre"
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Do you want butter or jam on your toast?",
-      "fr": "Vous voulez du beurre ou de la confiture sur votre tartine ?",
-      "ar": "هل تريد زبدة أو مربى على الخبز المحمص؟",
-      "es": "¿Quieres [mantequilla] o mermelada en la tostada?",
-      "ca": "Vols [mantega] o melmelada a la torrada?",
-      "it": "Vuole del [burro] o della marmellata sul pane tostato?"
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "I'll put a little butter in the pan.",
-      "fr": "Je vais mettre un peu de beurre dans la poêle.",
-      "ar": "سأضع القليل من الزبدة في المقلاة.",
-      "es": "Pongo un poco de [mantequilla] en la sartén.",
-      "ca": "Poso una mica de [mantega] a la paella.",
-      "it": "Metto un po' di [burro] nella padella."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.yogurt",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 3,
-   "emoji": "🥄",
-   "gloss_en": "yogurt",
-   "packs": [],
-   "note": "Italian 'lo yogurt' takes lo before the y, unlike il. Spanish 'el yogur' is masculine.",
-   "forms": {
-    "en": {
-     "lemma": "yogurt"
-    },
-    "fr": {
-     "lemma": "yaourt",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "زبادي",
-     "vocalized": "زَبَادِي",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "yogur",
-     "gender": "m",
-     "article": "el",
-     "plural": "yogures",
-     "ipa": "joˈɣuɾ"
-    },
-    "ca": {
-     "lemma": "iogurt",
-     "gender": "m",
-     "article": "el",
-     "plural": "iogurts",
-     "ipa": "jɔˈɣuɾt"
-    },
-    "it": {
-     "lemma": "yogurt",
-     "gender": "m",
-     "article": "lo",
-     "plural": "yogurt",
-     "ipa": "ˈjɔːɡurt"
-    }
-   },
-   "etymology": [
-    {
-     "langs": [
-      "es",
-      "ca",
-      "it",
-      "fr",
-      "en"
-     ],
-     "source_lang": "other",
-     "form": "yoğurt",
-     "gloss": "yogurt",
-     "note": "Turkish word, spread through Europe in the 20th century.",
-     "confidence": "high"
-    }
-   ],
-   "links": [
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "yogur vs yaourt: both borrowed from Turkish, but spelled and pronounced differently."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "yogur ~ yogurt"
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "I'll have a yogurt with fruit for breakfast.",
-      "fr": "Je prendrai un yaourt aux fruits au petit-déjeuner.",
-      "ar": "سأتناول زبادي بالفاكهة على الفطور.",
-      "es": "Para desayunar, tomo un [yogur] con fruta.",
-      "ca": "Per esmorzar, prenc un [iogurt] amb fruita.",
-      "it": "A colazione mangio uno [yogurt] con la frutta."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Is this yogurt sugar-free?",
-      "fr": "Ce yaourt est sans sucre ?",
-      "ar": "هل هذا الزبادي خالٍ من السكر؟",
-      "es": "¿Este [yogur] es sin azúcar?",
-      "ca": "Aquest [iogurt] és sense sucre?",
-      "it": "Questo [yogurt] è senza zucchero?"
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.cream",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 2,
-   "emoji": "🥛",
-   "gloss_en": "cream (fresh, for cooking or whipping)",
-   "packs": [],
-   "note": "In Spain 'crema' is a custard or cream spread, not fresh cream. For fresh cream say 'nata'. In Italy 'panna' is fresh cream.",
-   "forms": {
-    "en": {
-     "lemma": "cream"
-    },
-    "fr": {
-     "lemma": "crème",
-     "gender": "f",
-     "article": "la",
-     "note": "Also 'crème' is custard in French."
-    },
-    "ar": {
-     "lemma": "كريمة",
-     "vocalized": "كَرِيمَة",
-     "gender": "f"
-    },
-    "es": {
-     "lemma": "nata",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈnata"
-    },
-    "ca": {
-     "lemma": "nata",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈnatə"
-    },
-    "it": {
-     "lemma": "panna",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈpanna"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "nata ~ nata. Same word."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "nata vs panna: different roots."
-    },
-    {
-     "a": "es",
-     "b": "en",
-     "type": "false_friend",
-     "note": "Spanish 'crema' looks like English 'cream' but means custard or cream spread."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "This sauce is made with fresh cream.",
-      "fr": "Cette sauce est faite avec de la crème fraîche.",
-      "ar": "هذه الصلصة مصنوعة بالكريمة الطازجة.",
-      "es": "Esta salsa lleva [nata] fresca.",
-      "ca": "Aquesta salsa du [nata] fresca.",
-      "it": "Questa salsa è fatta con la [panna] fresca."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.cake",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🎂",
-   "gloss_en": "cake",
-   "packs": [],
-   "note": "Catalan 'pastís' looks like French 'pastis' (an anise drink). For cake in France say 'gâteau'.",
-   "forms": {
-    "en": {
-     "lemma": "cake"
-    },
-    "fr": {
-     "lemma": "gâteau",
-     "gender": "m",
-     "article": "le",
-     "plural": "gâteaux"
-    },
-    "ar": {
-     "lemma": "كعكة",
-     "vocalized": "كَعْكَة",
-     "gender": "f"
-    },
-    "es": {
-     "lemma": "tarta",
-     "gender": "f",
-     "article": "la",
-     "plural": "tartas",
-     "ipa": "ˈtaɾta"
-    },
-    "ca": {
-     "lemma": "pastís",
-     "gender": "m",
-     "article": "el",
-     "plural": "pastissos",
-     "ipa": "pasˈtis"
-    },
-    "it": {
-     "lemma": "torta",
-     "gender": "f",
-     "article": "la",
-     "plural": "torte",
-     "ipa": "ˈtɔrta"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "partial_cognate",
-     "note": "tarta and torta sound alike, but in Italy 'torta' is any cake."
-    },
-    {
-     "a": "ca",
-     "b": "fr",
-     "type": "false_friend",
-     "note": "pastís (cake) looks like pastis (anise liqueur). Say gâteau in French."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "We'd like a chocolate cake for Sunday, please.",
-      "fr": "Nous voudrions un gâteau au chocolat pour dimanche, s'il vous plaît.",
-      "ar": "نريد كعكة بالشوكولاتة ليوم الأحد من فضلك.",
-      "es": "Queremos una [tarta] de chocolate para el domingo.",
-      "ca": "Volem un [pastís] de xocolata per diumenge.",
-      "it": "Vorremmo una [torta] al cioccolato per domenica."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "It's my friend's birthday, so I'm bringing a cake.",
-      "fr": "C'est l'anniversaire de mon amie, donc j'apporte un gâteau.",
-      "ar": "إنه عيد ميلاد صديقتي، لذلك سأحضر كعكة.",
-      "es": "Es el cumpleaños de mi amiga y llevo una [tarta].",
-      "ca": "És l'aniversari de la meva amiga i porto un [pastís].",
-      "it": "È il compleanno della mia amica e porto una [torta]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.biscuits",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🍪",
-   "gloss_en": "biscuits / cookies",
-   "packs": [],
-   "note": "In Spain 'bizcocho' is a sponge cake, not a biscuit. Ask for 'galletas' for biscuits.",
-   "forms": {
-    "en": {
-     "lemma": "biscuits"
-    },
-    "fr": {
-     "lemma": "biscuits",
-     "gender": "m",
-     "article": "les"
-    },
-    "ar": {
-     "lemma": "بسكويت",
-     "vocalized": "بِسْكَوِيت",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "galletas",
-     "gender": "f",
-     "article": "las",
-     "ipa": "ɡaˈʎetas"
-    },
-    "ca": {
-     "lemma": "galetes",
-     "gender": "f",
-     "article": "les",
-     "ipa": "ɡəˈletəs"
-    },
-    "it": {
-     "lemma": "biscotti",
-     "gender": "m",
-     "article": "i",
-     "ipa": "biˈskɔtti"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "galletas ~ galetes"
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "partial_cognate",
-     "note": "biscotti and bizcocho share a Latin root (bis-coctus) but mean different things: dry biscuits vs sponge cake."
-    },
-    {
-     "a": "fr",
-     "b": "en",
-     "type": "cognate",
-     "note": "biscuit ~ biscuit (en: cookie or biscuit)"
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Do you have any biscuits to go with the tea?",
-      "fr": "Tu as des biscuits pour accompagner le thé ?",
-      "ar": "هل عندك بسكويت لنشربه مع الشاي؟",
-      "es": "¿Tienes [galletas] para tomar con el té?",
-      "ca": "Tens [galetes] per anar amb el te?",
-      "it": "Hai dei [biscotti] da mangiare con il tè?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "These biscuits are very crunchy.",
-      "fr": "Ces biscuits sont très croustillants.",
-      "ar": "هذا البسكويت مقرمش جدًا.",
-      "es": "Estas [galletas] están muy crujientes.",
-      "ca": "Aquestes [galetes] estan molt cruixents.",
-      "it": "Questi [biscotti] sono molto croccanti."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.bakery",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🥖",
-   "gloss_en": "bakery (shop)",
-   "packs": [
-    "first_72h"
-   ],
-   "note": "In Barcelona the bakery is 'la fleca' or 'el forn' (forn also means oven). Ask 'on és el forn?' for the nearest bakery.",
-   "forms": {
-    "en": {
-     "lemma": "bakery"
-    },
-    "fr": {
-     "lemma": "boulangerie",
-     "gender": "f",
-     "article": "la"
-    },
-    "ar": {
-     "lemma": "مخبز",
-     "vocalized": "مَخْبَز",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "panadería",
-     "gender": "f",
-     "article": "la",
-     "plural": "panaderías",
-     "ipa": "panaðeˈɾia"
-    },
-    "ca": {
-     "lemma": "fleca",
-     "gender": "f",
-     "article": "la",
-     "plural": "flaques",
-     "ipa": "ˈflɛkə"
-    },
-    "it": {
-     "lemma": "panificio",
-     "gender": "m",
-     "article": "il",
-     "plural": "panifici",
-     "ipa": "paniˈfiːtʃo"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "divergent",
-     "note": "panadería (pan-) vs boulangerie (boulanger). Different root; French is not a match."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "partial_cognate",
-     "note": "panadería and panificio share the root 'pane/pan'."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Where is the nearest bakery?",
-      "fr": "Où est la boulangerie la plus proche ?",
-      "ar": "أين أقرب مخبز؟",
-      "es": "¿Dónde está la [panadería] más cercana?",
-      "ca": "On és la [fleca] més propera?",
-      "it": "Dov'è il [panificio] più vicino?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The bakery opens at seven in the morning.",
-      "fr": "La boulangerie ouvre à sept heures du matin.",
-      "ar": "يفتح المخبز في السابعة صباحًا.",
-      "es": "La [panadería] abre a las siete de la mañana.",
-      "ca": "La [fleca] obre a les set del matí.",
-      "it": "Il [panificio] apre alle sette del mattino."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.sliced_bread",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A2",
-   "freq": 3,
-   "emoji": "🍞",
-   "gloss_en": "sliced bread (sandwich bread)",
-   "packs": [],
-   "note": "Ask for 'pan de molde' in Spain and 'pa de motlle' in Barcelona for sliced sandwich bread.",
-   "forms": {
-    "en": {
-     "lemma": "sliced bread"
-    },
-    "fr": {
-     "lemma": "pain de mie",
-     "gender": "m",
-     "article": "le"
-    },
-    "ar": {
-     "lemma": "خبز مقطع",
-     "vocalized": "خُبْز مُقَطَّع",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "pan de molde",
-     "gender": "m",
-     "article": "el",
-     "plural": "panes de molde",
-     "ipa": "pan de ˈmolde"
-    },
-    "ca": {
-     "lemma": "pa de motlle",
-     "gender": "m",
-     "article": "el",
-     "plural": "pans de motlle",
-     "ipa": "pa ðə ˈmotʎə"
-    },
-    "it": {
-     "lemma": "pancarrè",
-     "gender": "m",
-     "article": "il",
-     "plural": "pancarrè",
-     "ipa": "pankarˈrɛ"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "pan de molde (baking tin) vs pancarrè (square loaf). Different word formation."
-    },
-    {
-     "a": "fr",
-     "b": "es",
-     "type": "calque",
-     "note": "pain de mie is the French name. Spanish and Catalan copy the same idea: bread of the mould."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Can you get sliced bread for the sandwiches?",
-      "fr": "Tu peux prendre du pain de mie pour les sandwichs ?",
-      "ar": "هل يمكنك أن تشتري خبزًا مقطعًا للساندويتشات؟",
-      "es": "¿Puedes comprar [pan de molde] para los bocadillos?",
-      "ca": "Pots comprar [pa de motlle] per als entrepans?",
-      "it": "Puoi comprare il [pancarrè] per i panini?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "This sliced bread is good for toast.",
-      "fr": "Ce pain de mie est parfait pour les toasts.",
-      "ar": "هذا الخبز المقطع جيد للخبز المحمص.",
-      "es": "Este [pan de molde] es ideal para tostadas.",
-      "ca": "Aquest [pa de motlle] és ideal per fer torrades.",
-      "it": "Questo [pancarrè] è ideale per fare i toast."
-     }
-    }
-   ]
-  },
-  {
-   "id": "food.ice_cream",
-   "subtheme": "dairy_bakery",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 3,
-   "emoji": "🍦",
-   "gloss_en": "ice cream",
-   "packs": [],
-   "note": "Italian 'gelato' is ice cream in a shop; 'un gelato' is one scoop or cone. In Spain 'helado' is ice cream on a stick, or in a shop.",
-   "forms": {
-    "en": {
-     "lemma": "ice cream"
-    },
-    "fr": {
-     "lemma": "glace",
-     "gender": "f",
-     "article": "la"
-    },
-    "ar": {
-     "lemma": "آيس كريم",
-     "vocalized": "آيْس كْرِيم",
-     "gender": "m"
-    },
-    "es": {
-     "lemma": "helado",
-     "gender": "m",
-     "article": "el",
-     "plural": "helados",
-     "ipa": "eˈlaðo"
-    },
-    "ca": {
-     "lemma": "gelat",
-     "gender": "m",
-     "article": "el",
-     "plural": "gelats",
-     "ipa": "ʒəˈlat"
-    },
-    "it": {
-     "lemma": "gelato",
-     "gender": "m",
-     "article": "il",
-     "plural": "gelati",
-     "ipa": "dʒeˈlaːto"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "helado vs gelat: same Latin root (gelare) but Catalan keeps the g-."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "helado ~ gelato, same root."
-    },
-    {
-     "a": "fr",
-     "b": "en",
-     "type": "false_friend",
-     "note": "French 'glace' means ice cream and ice. Context decides."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "Shall we get an ice cream after dinner?",
-      "fr": "On prend une glace après le dîner ?",
-      "ar": "هل نشتري آيس كريم بعد العشاء؟",
-      "es": "¿Nos tomamos un [helado] después de cenar?",
-      "ca": "Ens prenem un [gelat] després de sopar?",
-      "it": "Ci prendiamo un [gelato] dopo cena?"
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "I'd like a vanilla ice cream in a cone.",
-      "fr": "Je voudrais une glace à la vanille dans un cornet.",
-      "ar": "أريد آيس كريم بالفانيليا في قمع.",
-      "es": "Quiero un [helado] de vainilla en cucurucho.",
-      "ca": "Voldria un [gelat] de vainilla en cornet.",
-      "it": "Vorrei un [gelato] alla vaniglia in cono."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,717 +1,717 @@
 {
- "schema_version": 1,
- "theme": "time",
- "concepts": [
-  {
-   "id": "time.weather",
-   "subtheme": "weather",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🌦️",
-   "gloss_en": "weather",
-   "packs": [],
-   "note": "'Tiempo', 'temps' and 'tempo' also mean time. For the weather, ask '¿Qué tiempo hace?' (es), 'Quin temps fa?' (ca), 'Che tempo fa?' (it).",
-   "forms": {
-    "en": {
-     "lemma": "weather"
+  "schema_version": 1,
+  "theme": "time",
+  "concepts": [
+    {
+      "id": "time.weather",
+      "subtheme": "weather",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🌦️",
+      "gloss_en": "weather",
+      "packs": [],
+      "note": "'Tiempo', 'temps' and 'tempo' also mean time. For the weather, ask '¿Qué tiempo hace?' (es), 'Quin temps fa?' (ca), 'Che tempo fa?' (it).",
+      "forms": {
+        "en": {
+          "lemma": "weather"
+        },
+        "fr": {
+          "lemma": "temps",
+          "gender": "m",
+          "article": "le",
+          "ipa": "tɑ̃"
+        },
+        "ar": {
+          "lemma": "الطقس",
+          "vocalized": "الطَّقْس"
+        },
+        "es": {
+          "lemma": "tiempo",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈtjempo"
+        },
+        "ca": {
+          "lemma": "temps",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈtɛmps"
+        },
+        "it": {
+          "lemma": "tempo",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈtɛmpo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'tiempo' and 'tempo' are the same Latin word (tempus), with both time and weather meanings."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'temps' and 'tiempo' both mean time and weather. Catalan 'quin temps fa?' is the question."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What's the weather like today?",
+            "fr": "Quel temps fait-il aujourd'hui ?",
+            "ar": "كَيْفَ الطَّقْسُ الْيَوْم؟",
+            "es": "¿Qué [tiempo] hace hoy?",
+            "ca": "Quin [temps] fa avui?",
+            "it": "Che [tempo] fa oggi?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The weather is terrible this week.",
+            "fr": "Il fait un temps horrible cette semaine.",
+            "ar": "الطَّقْسُ سَيِّئٌ جِدًّا هَذَا الْأُسْبُوع.",
+            "es": "El [tiempo] está fatal esta semana.",
+            "ca": "El [temps] està fatal aquesta setmana.",
+            "it": "Il [tempo] è pessimo questa settimana."
+          }
+        }
+      ]
     },
-    "fr": {
-     "lemma": "temps",
-     "gender": "m",
-     "article": "le",
-     "ipa": "tɑ̃"
+    {
+      "id": "time.hot_weather",
+      "subtheme": "weather",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🥵",
+      "gloss_en": "it's hot (weather)",
+      "packs": [],
+      "note": "Weather is 'hace/fa/fa calor'. Don't mix it with the body: 'tengo calor' (I'm hot) in Spanish, 'ho caldo' (I'm hot) in Italian, 'tinc calor' in Catalan. Italian 'caldo' is the adjective for hot.",
+      "forms": {
+        "en": {
+          "lemma": "it's hot"
+        },
+        "fr": {
+          "lemma": "il fait chaud"
+        },
+        "ar": {
+          "lemma": "الجو حار",
+          "vocalized": "الْجَوُّ حَارٌّ"
+        },
+        "es": {
+          "lemma": "hace calor",
+          "ipa": "ˈaθe kaˈloɾ"
+        },
+        "ca": {
+          "lemma": "fa calor",
+          "ipa": "fa kəˈlɔ"
+        },
+        "it": {
+          "lemma": "fa caldo",
+          "ipa": "fa ˈkaldo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'calor' is the same noun in both. Catalan uses 'fa' (does) where Spanish uses 'hace' (makes)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'hace calor' is built on 'calor' (heat). Italian uses the adjective 'caldo', so 'fa caldo'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's hot in here, let's open the window.",
+            "fr": "Il fait chaud ici, ouvrons la fenêtre.",
+            "ar": "الجَوُّ حَارٌّ هُنَا، لِنَفْتَحِ النَّافِذَة.",
+            "es": "[Hace calor] aquí, abramos la ventana.",
+            "ca": "[Fa calor] aquí, obrim la finestra.",
+            "it": "[Fa caldo] qui, apriamo la finestra."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's so hot today, I can't study.",
+            "fr": "Il fait tellement chaud aujourd'hui, je ne peux pas étudier.",
+            "ar": "الجَوُّ حَارٌّ جِدًّا الْيَوْم، لَا أَسْتَطِيعُ الدِّرَاسَة.",
+            "es": "[Hace tanto calor] hoy que no puedo estudiar.",
+            "ca": "[Fa tanta calor] avui que no puc estudiar.",
+            "it": "[Fa così caldo] oggi che non riesco a studiare."
+          }
+        }
+      ]
     },
-    "ar": {
-     "lemma": "الطقس",
-     "vocalized": "الطَّقْس"
+    {
+      "id": "time.cold_weather",
+      "subtheme": "weather",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🥶",
+      "gloss_en": "it's cold (weather)",
+      "packs": [],
+      "note": "Spanish 'hace frío' and Catalan 'fa fred' for weather. For the body: 'tengo frío', 'tinc fred', 'ho freddo'. In Catalan, 'fa fred' is the ordinary form.",
+      "forms": {
+        "en": {
+          "lemma": "it's cold"
+        },
+        "fr": {
+          "lemma": "il fait froid"
+        },
+        "ar": {
+          "lemma": "الجو بارد",
+          "vocalized": "الْجَوُّ بَارِدٌ"
+        },
+        "es": {
+          "lemma": "hace frío",
+          "ipa": "ˈaθe ˈfɾio"
+        },
+        "ca": {
+          "lemma": "fa fred",
+          "ipa": "fa ˈfɾɛt"
+        },
+        "it": {
+          "lemma": "fa freddo",
+          "ipa": "fa ˈfreddo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'frío' and 'fred' both come from Latin frigidus. The weather phrase changes: 'hace' vs 'fa'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'freddo' is from the same Latin frigidus. Italian uses 'fa' like Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's cold outside, take a coat.",
+            "fr": "Il fait froid dehors, prends un manteau.",
+            "ar": "الجَوُّ بَارِدٌ فِي الْخَارِج، خُذْ مِعْطَفًا.",
+            "es": "[Hace frío] fuera, lleva abrigo.",
+            "ca": "[Fa fred] fora, porta abric.",
+            "it": "[Fa freddo] fuori, prendi un cappotto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Brr, it's freezing in this flat!",
+            "fr": "Brrr, il fait un froid de canard dans cet appartement !",
+            "ar": "بُرْ، الْجَوُّ بَارِدٌ جِدًّا فِي هَذِهِ الشَّقَّة!",
+            "es": "¡Uf, [hace mucho frío] en este piso!",
+            "ca": "Uf, [fa molt fred] en aquest pis!",
+            "it": "Brr, [fa un freddo] in questo appartamento!"
+          }
+        }
+      ]
     },
-    "es": {
-     "lemma": "tiempo",
-     "gender": "m",
-     "article": "el",
-     "ipa": "ˈtjempo"
+    {
+      "id": "time.rain_noun",
+      "subtheme": "weather",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🌧️",
+      "gloss_en": "rain",
+      "packs": [],
+      "note": "Spanish 'lluvia' and Catalan 'pluja' come from the same Latin pluvia. Catalan keeps the 'pl-' sound, Spanish 'll' is the palatal.",
+      "forms": {
+        "en": {
+          "lemma": "rain"
+        },
+        "fr": {
+          "lemma": "pluie",
+          "gender": "f",
+          "article": "la",
+          "ipa": "plɥi"
+        },
+        "ar": {
+          "lemma": "المطر",
+          "vocalized": "الْمَطَر"
+        },
+        "es": {
+          "lemma": "lluvia",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈʎuβja",
+          "plural": "lluvias"
+        },
+        "ca": {
+          "lemma": "pluja",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈpluʒə",
+          "plural": "pluges"
+        },
+        "it": {
+          "lemma": "pioggia",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈpjɔddʒa",
+          "plural": "piogge"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Both from Latin pluvia; Spanish turned 'pl' into 'll'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'lluvia' and 'pioggia' are from the same Latin root but the Italian changed more."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Take an umbrella, there's rain expected this afternoon.",
+            "fr": "Prends un parapluie, de la pluie est prévue cet après-midi.",
+            "ar": "خُذْ مِظَلَّة، فَالْمَطَرُ مُتَوَقَّعٌ بَعْدَ الظُّهْر.",
+            "es": "Lleva paraguas, hay [lluvia] prevista esta tarde.",
+            "ca": "Porta paraigua, hi ha [pluja] prevista aquesta tarda.",
+            "it": "Porta l'ombrello, è prevista [pioggia] nel pomeriggio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There was a lot of rain in April.",
+            "fr": "Il y a eu beaucoup de pluie en avril.",
+            "ar": "كَانَ هُنَاكَ الْكَثِيرُ مِنَ الْمَطَرِ فِي أَبْرِيل.",
+            "es": "Hubo mucha [lluvia] en abril.",
+            "ca": "Hi va haver molta [pluja] a l'abril.",
+            "it": "C'è stata molta [pioggia] ad aprile."
+          }
+        }
+      ]
     },
-    "ca": {
-     "lemma": "temps",
-     "gender": "m",
-     "article": "el",
-     "ipa": "ˈtɛmps"
+    {
+      "id": "time.rain_verb",
+      "subtheme": "weather",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "☔",
+      "gloss_en": "to rain",
+      "packs": [],
+      "note": "The verb is used only with 'it' (impersonal): 'llueve', 'plou', 'piove'. You can't say 'I rain' or 'a rain'.",
+      "forms": {
+        "en": {
+          "lemma": "rain"
+        },
+        "fr": {
+          "lemma": "pleuvoir"
+        },
+        "ar": {
+          "lemma": "أمطر",
+          "vocalized": "أَمْطَرَ"
+        },
+        "es": {
+          "lemma": "llover",
+          "ipa": "ʎoˈβeɾ"
+        },
+        "ca": {
+          "lemma": "ploure",
+          "ipa": "ˈplɔuɾə"
+        },
+        "it": {
+          "lemma": "piovere",
+          "ipa": "pjoˈvɛːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'llover' and 'ploure' are from the same Latin pluere, with different pronunciation."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'llover' and 'piovere' from the same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Bring an umbrella, it's raining.",
+            "fr": "Prends un parapluie, il pleut.",
+            "ar": "أَحْضِرْ مِظَلَّة، إِنَّهُ يُمْطِر.",
+            "es": "Trae paraguas, [está lloviendo].",
+            "ca": "Porta paraigua, [està plovent].",
+            "it": "Porta l'ombrello, [sta piovendo]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's going to rain tomorrow, I think.",
+            "fr": "Il va pleuvoir demain, je crois.",
+            "ar": "أَظُنُّ أَنَّهُ سَيُمْطِرُ غَدًا.",
+            "es": "Creo que mañana [va a llover].",
+            "ca": "Crec que demà [plourà].",
+            "it": "Credo che domani [piove]."
+          }
+        }
+      ]
     },
-    "it": {
-     "lemma": "tempo",
-     "gender": "m",
-     "article": "il",
-     "ipa": "ˈtɛmpo"
+    {
+      "id": "time.sun",
+      "subtheme": "weather",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "☀️",
+      "gloss_en": "sun",
+      "packs": [],
+      "note": "'Hace sol' (es) and 'fa sol' (ca) mean it is sunny. Italian says 'c'è il sole' (the sun is there) or 'c'è sole'.",
+      "forms": {
+        "en": {
+          "lemma": "sun"
+        },
+        "fr": {
+          "lemma": "soleil",
+          "gender": "m",
+          "article": "le",
+          "ipa": "sɔlɛj"
+        },
+        "ar": {
+          "lemma": "الشمس",
+          "vocalized": "الشَّمْس"
+        },
+        "es": {
+          "lemma": "sol",
+          "gender": "m",
+          "article": "el",
+          "ipa": "sol"
+        },
+        "ca": {
+          "lemma": "sol",
+          "gender": "m",
+          "article": "el",
+          "ipa": "sol"
+        },
+        "it": {
+          "lemma": "sole",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈsɔːle"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same word 'sol' in both; the Catalan vowel is reduced in fast speech."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French 'soleil' is the diminutive of sol; the Spanish is the plain word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There's sun on the terrace in the afternoon.",
+            "fr": "Il y a du soleil sur la terrasse l'après-midi.",
+            "ar": "الشَّمْسُ عَلَى الشُّرْفَةِ بَعْدَ الظُّهْر.",
+            "es": "Hay [sol] en la terraza por la tarde.",
+            "ca": "Hi ha [sol] a la terrassa a la tarda.",
+            "it": "C'è il [sole] sulla terrazza nel pomeriggio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's sunny, let's go to the beach!",
+            "fr": "Il fait soleil, allons à la plage !",
+            "ar": "الشَّمْسُ مُشْرِقَةٌ، لِنَذْهَبْ إِلَى الشَّاطِئ!",
+            "es": "¡Hace [sol], vamos a la playa!",
+            "ca": "Fa [sol], anem a la platja!",
+            "it": "C'è il [sole], andiamo al mare!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.wind",
+      "subtheme": "weather",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "💨",
+      "gloss_en": "wind",
+      "packs": [],
+      "note": "Spanish 'viento' and Italian 'vento' share a root, Catalan 'vent' and French 'vent' too. Cross-check the two pairs.",
+      "forms": {
+        "en": {
+          "lemma": "wind"
+        },
+        "fr": {
+          "lemma": "vent",
+          "gender": "m",
+          "article": "le",
+          "ipa": "vɑ̃"
+        },
+        "ar": {
+          "lemma": "الريح",
+          "vocalized": "الرِّيح"
+        },
+        "es": {
+          "lemma": "viento",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈbjento"
+        },
+        "ca": {
+          "lemma": "vent",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈbɛnt"
+        },
+        "it": {
+          "lemma": "vento",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈvɛnto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'viento' and 'vento' from Latin ventus."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "'vent' and 'vent' are identical in Catalan and French; the Spanish form 'viento' keeps the diphthong."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's very windy on the coast.",
+            "fr": "Il y a beaucoup de vent sur la côte.",
+            "ar": "الرِّيحُ قَوِيَّةٌ جِدًّا عَلَى السَّاحِل.",
+            "es": "Hay mucho [viento] en la costa.",
+            "ca": "Hi ha molt [vent] a la costa.",
+            "it": "C'è molto [vento] sulla costa."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The wind is cold tonight.",
+            "fr": "Le vent est froid ce soir.",
+            "ar": "الرِّيحُ بَارِدَةٌ اللَّيْلَة.",
+            "es": "El [viento] está frío esta noche.",
+            "ca": "El [vent] és fred aquesta nit.",
+            "it": "Il [vento] è freddo stasera."
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.snow",
+      "subtheme": "weather",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "❄️",
+      "gloss_en": "snow",
+      "packs": [],
+      "note": "Catalan 'neu' and Spanish 'nieve' are different roots: 'neu' from Latin nix, 'nieve' from nivem. Don't say 'nieu' or 'nieve' in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "snow"
+        },
+        "fr": {
+          "lemma": "neige",
+          "gender": "f",
+          "article": "la",
+          "ipa": "nɛʒ"
+        },
+        "ar": {
+          "lemma": "الثلج",
+          "vocalized": "الثَّلْج"
+        },
+        "es": {
+          "lemma": "nieve",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈnjeβe"
+        },
+        "ca": {
+          "lemma": "neu",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈnɛw"
+        },
+        "it": {
+          "lemma": "neve",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈnɛːve"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "'nieve' and 'neve' both from Latin nivem."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'neu' is from Latin nix. Different root, same meaning."
+        },
+        {
+          "a": "fr",
+          "b": "it",
+          "type": "cognate",
+          "note": "'neige' and 'neve' from the same Latin word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There's snow in the mountains this weekend.",
+            "fr": "Il y a de la neige dans les montagnes ce week-end.",
+            "ar": "يُوجَدُ ثَلْجٌ فِي الْجِبَالِ هَذِهِ الْعُطْلَة.",
+            "es": "Hay [nieve] en la montaña este fin de semana.",
+            "ca": "Hi ha [neu] a la muntanya aquest cap de setmana.",
+            "it": "C'è [neve] in montagna questo weekend."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did it snow in the city?",
+            "fr": "Il a neigé en ville ?",
+            "ar": "هَلْ تَسَاقَطَ الثَّلْجُ فِي الْمَدِينَة؟",
+            "es": "[¿Ha nevado en la ciudad?]",
+            "ca": "[Ha nevat] a la ciutat?",
+            "it": "[Ha nevicato] in città?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "time.nice_weather",
+      "subtheme": "weather",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🌈",
+      "gloss_en": "the weather is nice",
+      "packs": [],
+      "note": "Spanish 'buen tiempo', Catalan 'bon temps', Italian 'bel tempo' (bel before a consonant). Watch the Spanish trap 'bueno' for weather: say 'buen tiempo'.",
+      "forms": {
+        "en": {
+          "lemma": "the weather is nice"
+        },
+        "fr": {
+          "lemma": "il fait beau"
+        },
+        "ar": {
+          "lemma": "الجو جميل",
+          "vocalized": "الْجَوُّ جَمِيلٌ"
+        },
+        "es": {
+          "lemma": "hace buen tiempo",
+          "ipa": "ˈaθe bwen ˈtjempo"
+        },
+        "ca": {
+          "lemma": "fa bon temps",
+          "ipa": "fa bon ˈtɛmps"
+        },
+        "it": {
+          "lemma": "fa bel tempo",
+          "ipa": "fa bɛl ˈtɛmpo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "'buen tiempo' / 'bon temps': same phrase with the adjective adapted."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "divergent",
+          "note": "French 'il fait beau' is a weather verb phrase; Spanish and Catalan use 'hace'/'fa' with a noun."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "The weather is nice, let's go for a walk.",
+            "fr": "Il fait beau, on va se promener.",
+            "ar": "الجَوُّ جَمِيلٌ، لِنَذْهَبْ لِلتَّنَزُّه.",
+            "es": "[Hace buen tiempo], vamos a dar un paseo.",
+            "ca": "[Fa bon temps], anem a passejar.",
+            "it": "[Fa bel tempo], andiamo a fare due passi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's nice weather in May.",
+            "fr": "Il fait beau en mai.",
+            "ar": "الجَوُّ جَمِيلٌ فِي مَايُو.",
+            "es": "En mayo [hace buen tiempo].",
+            "ca": "Al maig [fa bon temps].",
+            "it": "A maggio [fa bel tempo]."
+          }
+        }
+      ]
     }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'tiempo' and 'tempo' are the same Latin word (tempus), with both time and weather meanings."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "'temps' and 'tiempo' both mean time and weather. Catalan 'quin temps fa?' is the question."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "What's the weather like today?",
-      "fr": "Quel temps fait-il aujourd'hui ?",
-      "ar": "كَيْفَ الطَّقْسُ الْيَوْم؟",
-      "es": "¿Qué [tiempo] hace hoy?",
-      "ca": "Quin [temps] fa avui?",
-      "it": "Che [tempo] fa oggi?"
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "The weather is terrible this week.",
-      "fr": "Il fait un temps horrible cette semaine.",
-      "ar": "الطَّقْسُ سَيِّئٌ جِدًّا هَذَا الْأُسْبُوع.",
-      "es": "El [tiempo] está fatal esta semana.",
-      "ca": "El [temps] està fatal aquesta setmana.",
-      "it": "Il [tempo] è pessimo questa settimana."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.hot_weather",
-   "subtheme": "weather",
-   "pos": "phrase",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🥵",
-   "gloss_en": "it's hot (weather)",
-   "packs": [],
-   "note": "Weather is 'hace/fa/fa calor'. Don't mix it with the body: 'tengo calor' (I'm hot) in Spanish, 'ho caldo' (I'm hot) in Italian, 'tinc calor' in Catalan. Italian 'caldo' is the adjective for hot.",
-   "forms": {
-    "en": {
-     "lemma": "it's hot"
-    },
-    "fr": {
-     "lemma": "il fait chaud"
-    },
-    "ar": {
-     "lemma": "الجو حار",
-     "vocalized": "الْجَوُّ حَارٌّ"
-    },
-    "es": {
-     "lemma": "hace calor",
-     "ipa": "ˈaθe kaˈloɾ"
-    },
-    "ca": {
-     "lemma": "fa calor",
-     "ipa": "fa kəˈlɔ"
-    },
-    "it": {
-     "lemma": "fa caldo",
-     "ipa": "fa ˈkaldo"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "'calor' is the same noun in both. Catalan uses 'fa' (does) where Spanish uses 'hace' (makes)."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "divergent",
-     "note": "Spanish 'hace calor' is built on 'calor' (heat). Italian uses the adjective 'caldo', so 'fa caldo'."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "It's hot in here, let's open the window.",
-      "fr": "Il fait chaud ici, ouvrons la fenêtre.",
-      "ar": "الجَوُّ حَارٌّ هُنَا، لِنَفْتَحِ النَّافِذَة.",
-      "es": "[Hace calor] aquí, abramos la ventana.",
-      "ca": "[Fa calor] aquí, obrim la finestra.",
-      "it": "[Fa caldo] qui, apriamo la finestra."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "It's so hot today, I can't study.",
-      "fr": "Il fait tellement chaud aujourd'hui, je ne peux pas étudier.",
-      "ar": "الجَوُّ حَارٌّ جِدًّا الْيَوْم، لَا أَسْتَطِيعُ الدِّرَاسَة.",
-      "es": "[Hace tanto calor] hoy que no puedo estudiar.",
-      "ca": "[Fa tanta calor] avui que no puc estudiar.",
-      "it": "[Fa così caldo] oggi che non riesco a studiare."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.cold_weather",
-   "subtheme": "weather",
-   "pos": "phrase",
-   "cefr": "A1",
-   "freq": 5,
-   "emoji": "🥶",
-   "gloss_en": "it's cold (weather)",
-   "packs": [],
-   "note": "Spanish 'hace frío' and Catalan 'fa fred' for weather. For the body: 'tengo frío', 'tinc fred', 'ho freddo'. In Catalan, 'fa fred' is the ordinary form.",
-   "forms": {
-    "en": {
-     "lemma": "it's cold"
-    },
-    "fr": {
-     "lemma": "il fait froid"
-    },
-    "ar": {
-     "lemma": "الجو بارد",
-     "vocalized": "الْجَوُّ بَارِدٌ"
-    },
-    "es": {
-     "lemma": "hace frío",
-     "ipa": "ˈaθe ˈfɾio"
-    },
-    "ca": {
-     "lemma": "fa fred",
-     "ipa": "fa ˈfɾɛt"
-    },
-    "it": {
-     "lemma": "fa freddo",
-     "ipa": "fa ˈfreddo"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "'frío' and 'fred' both come from Latin frigidus. The weather phrase changes: 'hace' vs 'fa'."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'freddo' is from the same Latin frigidus. Italian uses 'fa' like Catalan."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "It's cold outside, take a coat.",
-      "fr": "Il fait froid dehors, prends un manteau.",
-      "ar": "الجَوُّ بَارِدٌ فِي الْخَارِج، خُذْ مِعْطَفًا.",
-      "es": "[Hace frío] fuera, lleva abrigo.",
-      "ca": "[Fa fred] fora, porta abric.",
-      "it": "[Fa freddo] fuori, prendi un cappotto."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "Brr, it's freezing in this flat!",
-      "fr": "Brrr, il fait un froid de canard dans cet appartement !",
-      "ar": "بُرْ، الْجَوُّ بَارِدٌ جِدًّا فِي هَذِهِ الشَّقَّة!",
-      "es": "¡Uf, [hace mucho frío] en este piso!",
-      "ca": "Uf, [fa molt fred] en aquest pis!",
-      "it": "Brr, [fa un freddo] in questo appartamento!"
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.rain_noun",
-   "subtheme": "weather",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🌧️",
-   "gloss_en": "rain",
-   "packs": [],
-   "note": "Spanish 'lluvia' and Catalan 'pluja' come from the same Latin pluvia. Catalan keeps the 'pl-' sound, Spanish 'll' is the palatal.",
-   "forms": {
-    "en": {
-     "lemma": "rain"
-    },
-    "fr": {
-     "lemma": "pluie",
-     "gender": "f",
-     "article": "la",
-     "ipa": "plɥi"
-    },
-    "ar": {
-     "lemma": "المطر",
-     "vocalized": "الْمَطَر"
-    },
-    "es": {
-     "lemma": "lluvia",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈʎuβja",
-     "plural": "lluvias"
-    },
-    "ca": {
-     "lemma": "pluja",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈpluʒə",
-     "plural": "pluges"
-    },
-    "it": {
-     "lemma": "pioggia",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈpjɔddʒa",
-     "plural": "piogge"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "Both from Latin pluvia; Spanish turned 'pl' into 'll'."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'lluvia' and 'pioggia' are from the same Latin root but the Italian changed more."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Take an umbrella, there's rain expected this afternoon.",
-      "fr": "Prends un parapluie, de la pluie est prévue cet après-midi.",
-      "ar": "خُذْ مِظَلَّة، فَالْمَطَرُ مُتَوَقَّعٌ بَعْدَ الظُّهْر.",
-      "es": "Lleva paraguas, hay [lluvia] prevista esta tarde.",
-      "ca": "Porta paraigua, hi ha [pluja] prevista aquesta tarda.",
-      "it": "Porta l'ombrello, è prevista [pioggia] nel pomeriggio."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "There was a lot of rain in April.",
-      "fr": "Il y a eu beaucoup de pluie en avril.",
-      "ar": "كَانَ هُنَاكَ الْكَثِيرُ مِنَ الْمَطَرِ فِي أَبْرِيل.",
-      "es": "Hubo mucha [lluvia] en abril.",
-      "ca": "Hi va haver molta [pluja] a l'abril.",
-      "it": "C'è stata molta [pioggia] ad aprile."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.rain_verb",
-   "subtheme": "weather",
-   "pos": "verb",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "☔",
-   "gloss_en": "to rain",
-   "packs": [],
-   "note": "The verb is used only with 'it' (impersonal): 'llueve', 'plou', 'piove'. You can't say 'I rain' or 'a rain'.",
-   "forms": {
-    "en": {
-     "lemma": "rain"
-    },
-    "fr": {
-     "lemma": "pleuvoir"
-    },
-    "ar": {
-     "lemma": "أمطر",
-     "vocalized": "أَمْطَرَ"
-    },
-    "es": {
-     "lemma": "llover",
-     "ipa": "ʎoˈβeɾ"
-    },
-    "ca": {
-     "lemma": "ploure",
-     "ipa": "ˈplɔuɾə"
-    },
-    "it": {
-     "lemma": "piovere",
-     "ipa": "pjoˈvɛːre"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "'llover' and 'ploure' are from the same Latin pluere, with different pronunciation."
-    },
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'llover' and 'piovere' from the same Latin root."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "Bring an umbrella, it's raining.",
-      "fr": "Prends un parapluie, il pleut.",
-      "ar": "أَحْضِرْ مِظَلَّة، إِنَّهُ يُمْطِر.",
-      "es": "Trae paraguas, [está lloviendo].",
-      "ca": "Porta paraigua, [està plovent].",
-      "it": "Porta l'ombrello, [sta piovendo]."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "It's going to rain tomorrow, I think.",
-      "fr": "Il va pleuvoir demain, je crois.",
-      "ar": "أَظُنُّ أَنَّهُ سَيُمْطِرُ غَدًا.",
-      "es": "Creo que mañana [va a llover].",
-      "ca": "Crec que demà [plourà].",
-      "it": "Credo che domani [piove]."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.sun",
-   "subtheme": "weather",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "☀️",
-   "gloss_en": "sun",
-   "packs": [],
-   "note": "'Hace sol' (es) and 'fa sol' (ca) mean it is sunny. Italian says 'c'è il sole' (the sun is there) or 'c'è sole'.",
-   "forms": {
-    "en": {
-     "lemma": "sun"
-    },
-    "fr": {
-     "lemma": "soleil",
-     "gender": "m",
-     "article": "le",
-     "ipa": "sɔlɛj"
-    },
-    "ar": {
-     "lemma": "الشمس",
-     "vocalized": "الشَّمْس"
-    },
-    "es": {
-     "lemma": "sol",
-     "gender": "m",
-     "article": "el",
-     "ipa": "sol"
-    },
-    "ca": {
-     "lemma": "sol",
-     "gender": "m",
-     "article": "el",
-     "ipa": "sol"
-    },
-    "it": {
-     "lemma": "sole",
-     "gender": "m",
-     "article": "il",
-     "ipa": "ˈsɔːle"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "Same word 'sol' in both; the Catalan vowel is reduced in fast speech."
-    },
-    {
-     "a": "es",
-     "b": "fr",
-     "type": "partial_cognate",
-     "note": "French 'soleil' is the diminutive of sol; the Spanish is the plain word."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "There's sun on the terrace in the afternoon.",
-      "fr": "Il y a du soleil sur la terrasse l'après-midi.",
-      "ar": "الشَّمْسُ عَلَى الشُّرْفَةِ بَعْدَ الظُّهْر.",
-      "es": "Hay [sol] en la terraza por la tarde.",
-      "ca": "Hi ha [sol] a la terrassa a la tarda.",
-      "it": "C'è il [sole] sulla terrazza nel pomeriggio."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "It's sunny, let's go to the beach!",
-      "fr": "Il fait soleil, allons à la plage !",
-      "ar": "الشَّمْسُ مُشْرِقَةٌ، لِنَذْهَبْ إِلَى الشَّاطِئ!",
-      "es": "¡Hace [sol], vamos a la playa!",
-      "ca": "Fa [sol], anem a la platja!",
-      "it": "C'è il [sole], andiamo al mare!"
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.wind",
-   "subtheme": "weather",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 3,
-   "emoji": "💨",
-   "gloss_en": "wind",
-   "packs": [],
-   "note": "Spanish 'viento' and Italian 'vento' share a root, Catalan 'vent' and French 'vent' too. Cross-check the two pairs.",
-   "forms": {
-    "en": {
-     "lemma": "wind"
-    },
-    "fr": {
-     "lemma": "vent",
-     "gender": "m",
-     "article": "le",
-     "ipa": "vɑ̃"
-    },
-    "ar": {
-     "lemma": "الريح",
-     "vocalized": "الرِّيح"
-    },
-    "es": {
-     "lemma": "viento",
-     "gender": "m",
-     "article": "el",
-     "ipa": "ˈbjento"
-    },
-    "ca": {
-     "lemma": "vent",
-     "gender": "m",
-     "article": "el",
-     "ipa": "ˈbɛnt"
-    },
-    "it": {
-     "lemma": "vento",
-     "gender": "m",
-     "article": "il",
-     "ipa": "ˈvɛnto"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'viento' and 'vento' from Latin ventus."
-    },
-    {
-     "a": "ca",
-     "b": "fr",
-     "type": "cognate",
-     "note": "'vent' and 'vent' are identical in Catalan and French; the Spanish form 'viento' keeps the diphthong."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "It's very windy on the coast.",
-      "fr": "Il y a beaucoup de vent sur la côte.",
-      "ar": "الرِّيحُ قَوِيَّةٌ جِدًّا عَلَى السَّاحِل.",
-      "es": "Hay mucho [viento] en la costa.",
-      "ca": "Hi ha molt [vent] a la costa.",
-      "it": "C'è molto [vento] sulla costa."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "The wind is cold tonight.",
-      "fr": "Le vent est froid ce soir.",
-      "ar": "الرِّيحُ بَارِدَةٌ اللَّيْلَة.",
-      "es": "El [viento] está frío esta noche.",
-      "ca": "El [vent] és fred aquesta nit.",
-      "it": "Il [vento] è freddo stasera."
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.snow",
-   "subtheme": "weather",
-   "pos": "noun",
-   "cefr": "A1",
-   "freq": 3,
-   "emoji": "❄️",
-   "gloss_en": "snow",
-   "packs": [],
-   "note": "Catalan 'neu' and Spanish 'nieve' are different roots: 'neu' from Latin nix, 'nieve' from nivem. Don't say 'nieu' or 'nieve' in Catalan.",
-   "forms": {
-    "en": {
-     "lemma": "snow"
-    },
-    "fr": {
-     "lemma": "neige",
-     "gender": "f",
-     "article": "la",
-     "ipa": "nɛʒ"
-    },
-    "ar": {
-     "lemma": "الثلج",
-     "vocalized": "الثَّلْج"
-    },
-    "es": {
-     "lemma": "nieve",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈnjeβe"
-    },
-    "ca": {
-     "lemma": "neu",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈnɛw"
-    },
-    "it": {
-     "lemma": "neve",
-     "gender": "f",
-     "article": "la",
-     "ipa": "ˈnɛːve"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "it",
-     "type": "cognate",
-     "note": "'nieve' and 'neve' both from Latin nivem."
-    },
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "divergent",
-     "note": "Catalan 'neu' is from Latin nix. Different root, same meaning."
-    },
-    {
-     "a": "fr",
-     "b": "it",
-     "type": "cognate",
-     "note": "'neige' and 'neve' from the same Latin word."
-    }
-   ],
-   "examples": [
-    {
-     "register": "neutral",
-     "text": {
-      "en": "There's snow in the mountains this weekend.",
-      "fr": "Il y a de la neige dans les montagnes ce week-end.",
-      "ar": "يُوجَدُ ثَلْجٌ فِي الْجِبَالِ هَذِهِ الْعُطْلَة.",
-      "es": "Hay [nieve] en la montaña este fin de semana.",
-      "ca": "Hi ha [neu] a la muntanya aquest cap de setmana.",
-      "it": "C'è [neve] in montagna questo weekend."
-     }
-    },
-    {
-     "register": "informal",
-     "text": {
-      "en": "Did it snow in the city?",
-      "fr": "Il a neigé en ville ?",
-      "ar": "هَلْ تَسَاقَطَ الثَّلْجُ فِي الْمَدِينَة؟",
-      "es": "[¿Ha nevado en la ciudad?]",
-      "ca": "[Ha nevat] a la ciutat?",
-      "it": "[Ha nevicato] in città?"
-     }
-    }
-   ]
-  },
-  {
-   "id": "time.nice_weather",
-   "subtheme": "weather",
-   "pos": "phrase",
-   "cefr": "A1",
-   "freq": 4,
-   "emoji": "🌈",
-   "gloss_en": "the weather is nice",
-   "packs": [],
-   "note": "Spanish 'buen tiempo', Catalan 'bon temps', Italian 'bel tempo' (bel before a consonant). Watch the Spanish trap 'bueno' for weather: say 'buen tiempo'.",
-   "forms": {
-    "en": {
-     "lemma": "the weather is nice"
-    },
-    "fr": {
-     "lemma": "il fait beau"
-    },
-    "ar": {
-     "lemma": "الجو جميل",
-     "vocalized": "الْجَوُّ جَمِيلٌ"
-    },
-    "es": {
-     "lemma": "hace buen tiempo",
-     "ipa": "ˈaθe bwen ˈtjempo"
-    },
-    "ca": {
-     "lemma": "fa bon temps",
-     "ipa": "fa bon ˈtɛmps"
-    },
-    "it": {
-     "lemma": "fa bel tempo",
-     "ipa": "fa bɛl ˈtɛmpo"
-    }
-   },
-   "links": [
-    {
-     "a": "es",
-     "b": "ca",
-     "type": "cognate",
-     "note": "'buen tiempo' / 'bon temps': same phrase with the adjective adapted."
-    },
-    {
-     "a": "fr",
-     "b": "es",
-     "type": "divergent",
-     "note": "French 'il fait beau' is a weather verb phrase; Spanish and Catalan use 'hace'/'fa' with a noun."
-    }
-   ],
-   "examples": [
-    {
-     "register": "informal",
-     "text": {
-      "en": "The weather is nice, let's go for a walk.",
-      "fr": "Il fait beau, on va se promener.",
-      "ar": "الجَوُّ جَمِيلٌ، لِنَذْهَبْ لِلتَّنَزُّه.",
-      "es": "[Hace buen tiempo], vamos a dar un paseo.",
-      "ca": "[Fa bon temps], anem a passejar.",
-      "it": "[Fa bel tempo], andiamo a fare due passi."
-     }
-    },
-    {
-     "register": "neutral",
-     "text": {
-      "en": "It's nice weather in May.",
-      "fr": "Il fait beau en mai.",
-      "ar": "الجَوُّ جَمِيلٌ فِي مَايُو.",
-      "es": "En mayo [hace buen tiempo].",
-      "ca": "Al maig [fa bon temps].",
-      "it": "A maggio [fa bel tempo]."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

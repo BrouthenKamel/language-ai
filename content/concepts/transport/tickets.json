@@ -10,35 +10,81 @@
       "freq": 5,
       "emoji": "🎫",
       "gloss_en": "ticket",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "In Spain 'billete' also means a banknote, so 'billete de 20' is a twenty-euro note. Catalan 'bitllet' works the same way. Ask for a ticket, not a bill: 'la cuenta' is what you pay at a bar.",
       "forms": {
-        "en": {"lemma": "ticket"},
-        "fr": {"lemma": "billet", "gender": "m", "article": "le"},
-        "ar": {"lemma": "تذكرة", "vocalized": "تَذْكِرَة", "gender": "f"},
-        "es": {"lemma": "billete", "gender": "m", "article": "el", "plural": "billetes", "ipa": "biˈʝete"},
-        "ca": {"lemma": "bitllet", "gender": "m", "article": "el", "plural": "bitllets", "ipa": "biˈʎət"},
-        "it": {"lemma": "biglietto", "gender": "m", "article": "il", "plural": "biglietti", "ipa": "biʎˈʎetto"}
+        "en": {
+          "lemma": "ticket"
+        },
+        "fr": {
+          "lemma": "billet",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تذكرة",
+          "vocalized": "تَذْكِرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "billete",
+          "gender": "m",
+          "article": "el",
+          "plural": "billetes",
+          "ipa": "biˈʝete"
+        },
+        "ca": {
+          "lemma": "bitllet",
+          "gender": "m",
+          "article": "el",
+          "plural": "bitllets",
+          "ipa": "biˈʎət"
+        },
+        "it": {
+          "lemma": "biglietto",
+          "gender": "m",
+          "article": "il",
+          "plural": "biglietti",
+          "ipa": "biʎˈʎetto"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "billete ~ billet, both from Old French 'billet' (a short note)."},
-        {"a": "ca", "b": "it", "type": "partial_cognate", "note": "bitllet and biglietto: same origin, but Catalan kept the French-looking form. Italian is the one that changed."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "billete ~ billet, both from Old French 'billet' (a short note)."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "bitllet and biglietto: same origin, but Catalan kept the French-looking form. Italian is the one that changed."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I need a ticket for the nine o'clock train.",
-          "fr": "Il me faut un billet pour le train de neuf heures.",
-          "ar": "أحتاج إلى تذكرة للقطار الساعة التاسعة.",
-          "es": "Necesito un [billete] para el tren de las nueve.",
-          "ca": "Necessito un [bitllet] per al tren de les nou.",
-          "it": "Mi serve un [biglietto] per il treno delle nove."}},
-        {"register": "neutral", "text": {
-          "en": "Where can I buy a bus ticket?",
-          "fr": "Où est-ce que j'achète un billet de bus ?",
-          "ar": "أين أشتري تذكرة الحافلة؟",
-          "es": "¿Dónde compro el [billete] del autobús?",
-          "ca": "On compro el [bitllet] de l'autobús?",
-          "it": "Dove compro il [biglietto] dell'autobus?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need a ticket for the nine o'clock train.",
+            "fr": "Il me faut un billet pour le train de neuf heures.",
+            "ar": "أحتاج إلى تذكرة للقطار الساعة التاسعة.",
+            "es": "Necesito un [billete] para el tren de las nueve.",
+            "ca": "Necessito un [bitllet] per al tren de les nou.",
+            "it": "Mi serve un [biglietto] per il treno delle nove."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where can I buy a bus ticket?",
+            "fr": "Où est-ce que j'achète un billet de bus ?",
+            "ar": "أين أشتري تذكرة الحافلة؟",
+            "es": "¿Dónde compro el [billete] del autobús?",
+            "ca": "On compro el [bitllet] de l'autobús?",
+            "it": "Dove compro il [biglietto] dell'autobus?"
+          }
+        }
       ]
     },
     {
@@ -52,32 +98,81 @@
       "packs": [],
       "note": "A pass is worth it only if you ride daily: compare the price of the 'abono' with single tickets for a week. Ask 'Qué abono me conviene?' at the counter.",
       "forms": {
-        "en": {"lemma": "pass", "alt": ["subscription"]},
-        "fr": {"lemma": "abonnement", "gender": "m", "article": "l'"},
-        "ar": {"lemma": "اشتراك", "vocalized": "اشْتِرَاك", "gender": "m"},
-        "es": {"lemma": "abono", "gender": "m", "article": "el", "plural": "abonos", "ipa": "aˈβono"},
-        "ca": {"lemma": "abonament", "gender": "m", "article": "l'", "plural": "abonaments", "ipa": "əβunəˈment"},
-        "it": {"lemma": "abbonamento", "gender": "m", "article": "l'", "plural": "abbonamenti", "ipa": "abbonaˈmento"}
+        "en": {
+          "lemma": "pass",
+          "alt": [
+            "subscription"
+          ]
+        },
+        "fr": {
+          "lemma": "abonnement",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "اشتراك",
+          "vocalized": "اشْتِرَاك",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "abono",
+          "gender": "m",
+          "article": "el",
+          "plural": "abonos",
+          "ipa": "aˈβono"
+        },
+        "ca": {
+          "lemma": "abonament",
+          "gender": "m",
+          "article": "l'",
+          "plural": "abonaments",
+          "ipa": "əβunəˈment"
+        },
+        "it": {
+          "lemma": "abbonamento",
+          "gender": "m",
+          "article": "l'",
+          "plural": "abbonamenti",
+          "ipa": "abbonaˈmento"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "abono is the short form of 'abonnement'. Same root, shorter Spanish."},
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "abonament ~ abonnement."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "abono is the short form of 'abonnement'. Same root, shorter Spanish."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "abonament ~ abonnement."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I'm buying a monthly pass.",
-          "fr": "Je prends un abonnement mensuel.",
-          "ar": "سأشتري اشتراكًا شهريًا.",
-          "es": "Me compro un [abono] mensual.",
-          "ca": "Em compro un [abonament] mensual.",
-          "it": "Prendo un [abbonamento] mensile."}},
-        {"register": "informal", "text": {
-          "en": "Is a pass worth it if you ride the metro daily?",
-          "fr": "L'abonnement vaut le coup si tu prends le métro chaque jour ?",
-          "ar": "هل يستحق الاشتراك إذا كنت تستخدم المترو يوميًا؟",
-          "es": "¿Te compensa el [abono] si usas el metro a diario?",
-          "ca": "Et compensa l'[abonament] si fas servir el metro cada dia?",
-          "it": "Ti conviene l'[abbonamento] se prendi il metro ogni giorno?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm buying a monthly pass.",
+            "fr": "Je prends un abonnement mensuel.",
+            "ar": "سأشتري اشتراكًا شهريًا.",
+            "es": "Me compro un [abono] mensual.",
+            "ca": "Em compro un [abonament] mensual.",
+            "it": "Prendo un [abbonamento] mensile."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is a pass worth it if you ride the metro daily?",
+            "fr": "L'abonnement vaut le coup si tu prends le métro chaque jour ?",
+            "ar": "هل يستحق الاشتراك إذا كنت تستخدم المترو يوميًا؟",
+            "es": "¿Te compensa el [abono] si usas el metro a diario?",
+            "ca": "Et compensa l'[abonament] si fas servir el metro cada dia?",
+            "it": "Ti conviene l'[abbonamento] se prendi il metro ogni giorno?"
+          }
+        }
       ]
     },
     {
@@ -88,36 +183,82 @@
       "freq": 5,
       "emoji": "✅",
       "gloss_en": "to validate, stamp (a ticket)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Validate the ticket at the machine before you board, or the inspector will fine you. In Italy you 'timbrare' or 'convalidare' the paper ticket; 'obliterare' is the formal word.",
       "forms": {
-        "en": {"lemma": "validate"},
-        "fr": {"lemma": "valider"},
-        "ar": {"lemma": "ختم", "vocalized": "يَخْتِمُ", "alt": ["يختم التذكرة"]},
-        "es": {"lemma": "validar", "ipa": "baliˈðaɾ"},
-        "ca": {"lemma": "validar", "ipa": "bəliˈðaɾ"},
-        "it": {"lemma": "convalidare", "ipa": "konvaliˈdaːre", "alt": ["obliterare", "timbrare"]}
+        "en": {
+          "lemma": "validate"
+        },
+        "fr": {
+          "lemma": "valider"
+        },
+        "ar": {
+          "lemma": "ختم",
+          "vocalized": "يَخْتِمُ",
+          "alt": [
+            "يختم التذكرة"
+          ]
+        },
+        "es": {
+          "lemma": "validar",
+          "ipa": "baliˈðaɾ"
+        },
+        "ca": {
+          "lemma": "validar",
+          "ipa": "bəliˈðaɾ"
+        },
+        "it": {
+          "lemma": "convalidare",
+          "ipa": "konvaliˈdaːre",
+          "alt": [
+            "obliterare",
+            "timbrare"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "validar in both languages, same spelling."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "validar ~ valider."},
-        {"a": "es", "b": "it", "type": "partial_cognate", "note": "convalidare is a cousin, but Italians more often say 'timbrare' (stamp) for a ticket."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "validar in both languages, same spelling."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "validar ~ valider."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "convalidare is a cousin, but Italians more often say 'timbrare' (stamp) for a ticket."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Don't forget to validate your ticket when you get on.",
-          "fr": "N'oublie pas de valider ton billet en montant.",
-          "ar": "لا تنسَ أن تختم تذكرتك عند الصعود.",
-          "es": "No olvides [validar] el billete al subir.",
-          "ca": "No t'oblidis de [validar] el bitllet en pujar.",
-          "it": "Non dimenticare di [convalidare] il biglietto salendo."}},
-        {"register": "informal", "text": {
-          "en": "Do I have to validate it again?",
-          "fr": "Je dois le valider encore une fois ?",
-          "ar": "هل عليّ أن أختمها مرة أخرى؟",
-          "es": "¿Tengo que [validar] otra vez el billete?",
-          "ca": "Haig de [validar] el bitllet un altre cop?",
-          "it": "Devo [convalidare] di nuovo il biglietto?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Don't forget to validate your ticket when you get on.",
+            "fr": "N'oublie pas de valider ton billet en montant.",
+            "ar": "لا تنسَ أن تختم تذكرتك عند الصعود.",
+            "es": "No olvides [validar] el billete al subir.",
+            "ca": "No t'oblidis de [validar] el bitllet en pujar.",
+            "it": "Non dimenticare di [convalidare] il biglietto salendo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do I have to validate it again?",
+            "fr": "Je dois le valider encore une fois ?",
+            "ar": "هل عليّ أن أختمها مرة أخرى؟",
+            "es": "¿Tengo que [validar] otra vez el billete?",
+            "ca": "Haig de [validar] el bitllet un altre cop?",
+            "it": "Devo [convalidare] di nuovo il biglietto?"
+          }
+        }
       ]
     },
     {
@@ -131,33 +272,90 @@
       "packs": [],
       "note": "Inspectors can fine you on the spot if you have no valid ticket. Pay at the counter or online, and keep the receipt. In France it is an 'amende'.",
       "forms": {
-        "en": {"lemma": "fine", "alt": ["penalty"]},
-        "fr": {"lemma": "amende", "gender": "f", "article": "l'", "alt": ["contravention"]},
-        "ar": {"lemma": "غرامة", "vocalized": "غَرَامَة", "gender": "f"},
-        "es": {"lemma": "multa", "gender": "f", "article": "la", "plural": "multas", "ipa": "ˈmulta"},
-        "ca": {"lemma": "multa", "gender": "f", "article": "la", "plural": "multes", "ipa": "ˈmultə"},
-        "it": {"lemma": "multa", "gender": "f", "article": "la", "plural": "multe", "ipa": "ˈmulta"}
+        "en": {
+          "lemma": "fine",
+          "alt": [
+            "penalty"
+          ]
+        },
+        "fr": {
+          "lemma": "amende",
+          "gender": "f",
+          "article": "l'",
+          "alt": [
+            "contravention"
+          ]
+        },
+        "ar": {
+          "lemma": "غرامة",
+          "vocalized": "غَرَامَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "multa",
+          "gender": "f",
+          "article": "la",
+          "plural": "multas",
+          "ipa": "ˈmulta"
+        },
+        "ca": {
+          "lemma": "multa",
+          "gender": "f",
+          "article": "la",
+          "plural": "multes",
+          "ipa": "ˈmultə"
+        },
+        "it": {
+          "lemma": "multa",
+          "gender": "f",
+          "article": "la",
+          "plural": "multe",
+          "ipa": "ˈmulta"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "multa, the same word."},
-        {"a": "ca", "b": "it", "type": "cognate", "note": "multa in Italian too: this one is shared across three languages."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French says 'amende' or 'contravention'. Don't try 'multe' (it is not the word)."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "multa, the same word."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "multa in Italian too: this one is shared across three languages."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French says 'amende' or 'contravention'. Don't try 'multe' (it is not the word)."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "They gave me a fine for not validating.",
-          "fr": "On m'a mis une amende parce que je n'avais pas validé.",
-          "ar": "أعطوني غرامة لأنني لم أختم التذكرة.",
-          "es": "Me han puesto una [multa] por no validar.",
-          "ca": "M'han posat una [multa] per no validar.",
-          "it": "Mi hanno dato una [multa] perché non avevo convalidato."}},
-        {"register": "neutral", "text": {
-          "en": "The fine is very expensive, so always validate.",
-          "fr": "L'amende est très chère, alors valide toujours.",
-          "ar": "الغرامة باهظة الثمن، لذلك اختم التذكرة دائمًا.",
-          "es": "La [multa] es muy cara, así que valida siempre.",
-          "ca": "La [multa] és molt cara, així que valida sempre.",
-          "it": "La [multa] è molto cara, quindi convalida sempre."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "They gave me a fine for not validating.",
+            "fr": "On m'a mis une amende parce que je n'avais pas validé.",
+            "ar": "أعطوني غرامة لأنني لم أختم التذكرة.",
+            "es": "Me han puesto una [multa] por no validar.",
+            "ca": "M'han posat una [multa] per no validar.",
+            "it": "Mi hanno dato una [multa] perché non avevo convalidato."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The fine is very expensive, so always validate.",
+            "fr": "L'amende est très chère, alors valide toujours.",
+            "ar": "الغرامة باهظة الثمن، لذلك اختم التذكرة دائمًا.",
+            "es": "La [multa] es muy cara, así que valida siempre.",
+            "ca": "La [multa] és molt cara, així que valida sempre.",
+            "it": "La [multa] è molto cara, quindi convalida sempre."
+          }
+        }
       ]
     },
     {
@@ -168,34 +366,66 @@
       "freq": 4,
       "emoji": "➡️",
       "gloss_en": "single (one-way) ticket",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "A single ticket covers one journey, often with transfers within a set time. Compare it with 'ida y vuelta' (return) to save money if you go back the same day.",
       "forms": {
-        "en": {"lemma": "single ticket", "alt": ["one-way ticket"]},
-        "fr": {"lemma": "aller simple"},
-        "ar": {"lemma": "تذكرة ذهاب فقط", "vocalized": "تَذْكِرَة ذَهَاب فَقَط"},
-        "es": {"lemma": "billete sencillo", "ipa": "biˈʝete senˈθiʎo"},
-        "ca": {"lemma": "bitllet senzill", "ipa": "biˈʎət sənˈzil"},
-        "it": {"lemma": "corsa singola", "ipa": "ˈkorsa ˈsiŋɡola"}
+        "en": {
+          "lemma": "single ticket",
+          "alt": [
+            "one-way ticket"
+          ]
+        },
+        "fr": {
+          "lemma": "aller simple"
+        },
+        "ar": {
+          "lemma": "تذكرة ذهاب فقط",
+          "vocalized": "تَذْكِرَة ذَهَاب فَقَط"
+        },
+        "es": {
+          "lemma": "billete sencillo",
+          "ipa": "biˈʝete senˈθiʎo"
+        },
+        "ca": {
+          "lemma": "bitllet senzill",
+          "ipa": "biˈʎət sənˈzil"
+        },
+        "it": {
+          "lemma": "corsa singola",
+          "ipa": "ˈkorsa ˈsiŋɡola"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'sencillo' (simple), French 'aller simple' (one way). The same idea, different word."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'sencillo' (simple), French 'aller simple' (one way). The same idea, different word."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "One single ticket to Sants, please.",
-          "fr": "Un aller simple pour Sants, s'il vous plaît.",
-          "ar": "تذكرة ذهاب فقط إلى سانتس، من فضلك.",
-          "es": "Un [billete sencillo] a Sants, por favor.",
-          "ca": "Un [bitllet senzill] a Sants, si us plau.",
-          "it": "Una [corsa singola] per Sants, per favore."}},
-        {"register": "neutral", "text": {
-          "en": "How much is a single ticket?",
-          "fr": "Combien coûte un aller simple ?",
-          "ar": "كم تكلّف تذكرة الذهاب فقط؟",
-          "es": "¿Cuánto cuesta un [billete sencillo]?",
-          "ca": "Quant costa un [bitllet senzill]?",
-          "it": "Quanto costa una [corsa singola]?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "One single ticket to Sants, please.",
+            "fr": "Un aller simple pour Sants, s'il vous plaît.",
+            "ar": "تذكرة ذهاب فقط إلى سانتس، من فضلك.",
+            "es": "Un [billete sencillo] a Sants, por favor.",
+            "ca": "Un [bitllet senzill] a Sants, si us plau.",
+            "it": "Una [corsa singola] per Sants, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How much is a single ticket?",
+            "fr": "Combien coûte un aller simple ?",
+            "ar": "كم تكلّف تذكرة الذهاب فقط؟",
+            "es": "¿Cuánto cuesta un [billete sencillo]?",
+            "ca": "Quant costa un [bitllet senzill]?",
+            "it": "Quanto costa una [corsa singola]?"
+          }
+        }
       ]
     },
     {
@@ -209,31 +439,63 @@
       "packs": [],
       "note": "Often cheaper than two single tickets. Sold as 'ida y vuelta' in Spain and 'andata e ritorno' in Italy.",
       "forms": {
-        "en": {"lemma": "return ticket", "alt": ["round trip"]},
-        "fr": {"lemma": "aller-retour"},
-        "ar": {"lemma": "ذهاب وإياب", "vocalized": "ذَهَاب وَإِيَاب"},
-        "es": {"lemma": "ida y vuelta", "ipa": "ˈiða i ˈβwelta"},
-        "ca": {"lemma": "anada i tornada", "ipa": "əˈnadə i tuɾˈnadə"},
-        "it": {"lemma": "andata e ritorno", "ipa": "anˈdata e riˈtorno"}
+        "en": {
+          "lemma": "return ticket",
+          "alt": [
+            "round trip"
+          ]
+        },
+        "fr": {
+          "lemma": "aller-retour"
+        },
+        "ar": {
+          "lemma": "ذهاب وإياب",
+          "vocalized": "ذَهَاب وَإِيَاب"
+        },
+        "es": {
+          "lemma": "ida y vuelta",
+          "ipa": "ˈiða i ˈβwelta"
+        },
+        "ca": {
+          "lemma": "anada i tornada",
+          "ipa": "əˈnadə i tuɾˈnadə"
+        },
+        "it": {
+          "lemma": "andata e ritorno",
+          "ipa": "anˈdata e riˈtorno"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'ida y vuelta' (going and coming back) vs French 'aller-retour'. No shared word here."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'ida y vuelta' (going and coming back) vs French 'aller-retour'. No shared word here."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I'd like a return ticket.",
-          "fr": "Je voudrais un aller-retour.",
-          "ar": "أريد تذكرة ذهاب وإياب.",
-          "es": "Quiero un [billete de ida y vuelta].",
-          "ca": "Vull un [bitllet d'anada i tornada].",
-          "it": "Vorrei un [biglietto di andata e ritorno]."}},
-        {"register": "neutral", "text": {
-          "en": "A return is cheaper than two singles.",
-          "fr": "L'aller-retour coûte moins cher que deux allers simples.",
-          "ar": "تذكرة الذهاب والإياب أرخص من تذكرتين فرديتين.",
-          "es": "El [billete de ida y vuelta] sale más barato que dos sencillos.",
-          "ca": "L'[anada i tornada] surt més barata que dos senzills.",
-          "it": "La [andata e ritorno] costa meno di due corse singole."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like a return ticket.",
+            "fr": "Je voudrais un aller-retour.",
+            "ar": "أريد تذكرة ذهاب وإياب.",
+            "es": "Quiero un [billete de ida y vuelta].",
+            "ca": "Vull un [bitllet d'anada i tornada].",
+            "it": "Vorrei un [biglietto di andata e ritorno]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A return is cheaper than two singles.",
+            "fr": "L'aller-retour coûte moins cher que deux allers simples.",
+            "ar": "تذكرة الذهاب والإياب أرخص من تذكرتين فرديتين.",
+            "es": "El [billete de ida y vuelta] sale más barato que dos sencillos.",
+            "ca": "L'[anada i tornada] surt més barata que dos senzills.",
+            "it": "La [andata e ritorno] costa meno di due corse singole."
+          }
+        }
       ]
     },
     {
@@ -244,35 +506,81 @@
       "freq": 4,
       "emoji": "💳",
       "gloss_en": "transport card (rechargeable)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Barcelona uses the T-Mobilitat card; many Spanish cities use a rechargeable card. In Italy it is often called 'tessera' or 'carta'. Don't confuse 'tessera' with 'tessera sanitaria' (health card) in the admin theme.",
       "forms": {
-        "en": {"lemma": "card"},
-        "fr": {"lemma": "carte", "gender": "f", "article": "la"},
-        "ar": {"lemma": "بطاقة", "vocalized": "بِطَاقَة", "gender": "f"},
-        "es": {"lemma": "tarjeta", "gender": "f", "article": "la", "plural": "tarjetas", "ipa": "tarˈxeta"},
-        "ca": {"lemma": "targeta", "gender": "f", "article": "la", "plural": "targetes", "ipa": "tərˈʒɛtə"},
-        "it": {"lemma": "tessera", "gender": "f", "article": "la", "plural": "tessere", "ipa": "tesˈsera"}
+        "en": {
+          "lemma": "card"
+        },
+        "fr": {
+          "lemma": "carte",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "بطاقة",
+          "vocalized": "بِطَاقَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tarjeta",
+          "gender": "f",
+          "article": "la",
+          "plural": "tarjetas",
+          "ipa": "tarˈxeta"
+        },
+        "ca": {
+          "lemma": "targeta",
+          "gender": "f",
+          "article": "la",
+          "plural": "targetes",
+          "ipa": "tərˈʒɛtə"
+        },
+        "it": {
+          "lemma": "tessera",
+          "gender": "f",
+          "article": "la",
+          "plural": "tessere",
+          "ipa": "tesˈsera"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "tarjeta / targeta, same root."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'tarjeta' is a card in general; Italians say 'tessera' for a membership or transit card."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "tarjeta / targeta, same root."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'tarjeta' is a card in general; Italians say 'tessera' for a membership or transit card."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Pass your card over the reader at the turnstile.",
-          "fr": "Passe ta carte devant le tourniquet.",
-          "ar": "مرّر بطاقتك على البوابة.",
-          "es": "Pasa la [tarjeta] por el torno.",
-          "ca": "Passa la [targeta] pel torn.",
-          "it": "Passa la [tessera] sul tornello."}},
-        {"register": "neutral", "text": {
-          "en": "Top up your card at the machine in the station.",
-          "fr": "Recharge ta carte à la borne de la station.",
-          "ar": "اشحن بطاقتك من الآلة في المحطة.",
-          "es": "Recarga la [tarjeta] en la máquina de la estación.",
-          "ca": "Recarrega la [targeta] a la màquina de l'estació.",
-          "it": "Ricarica la [tessera] alla macchinetta della stazione."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Pass your card over the reader at the turnstile.",
+            "fr": "Passe ta carte devant le tourniquet.",
+            "ar": "مرّر بطاقتك على البوابة.",
+            "es": "Pasa la [tarjeta] por el torno.",
+            "ca": "Passa la [targeta] pel torn.",
+            "it": "Passa la [tessera] sul tornello."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Top up your card at the machine in the station.",
+            "fr": "Recharge ta carte à la borne de la station.",
+            "ar": "اشحن بطاقتك من الآلة في المحطة.",
+            "es": "Recarga la [tarjeta] en la máquina de la estación.",
+            "ca": "Recarrega la [targeta] a la màquina de l'estació.",
+            "it": "Ricarica la [tessera] alla macchinetta della stazione."
+          }
+        }
       ]
     },
     {
@@ -286,32 +594,81 @@
       "packs": [],
       "note": "'Recarga' (es) is the credit you add. In Italy 'ricarica' is the same. Check the balance at the machine before you travel.",
       "forms": {
-        "en": {"lemma": "top-up", "alt": ["recharge"]},
-        "fr": {"lemma": "recharge", "gender": "f", "article": "la"},
-        "ar": {"lemma": "شحن", "vocalized": "شَحْن", "gender": "m"},
-        "es": {"lemma": "recarga", "gender": "f", "article": "la", "plural": "recargas", "ipa": "reˈkaɾɣa"},
-        "ca": {"lemma": "recàrrega", "gender": "f", "article": "la", "plural": "recàrregues", "ipa": "rəˈkaɾəɣə"},
-        "it": {"lemma": "ricarica", "gender": "f", "article": "la", "plural": "ricariche", "ipa": "riˈkarika"}
+        "en": {
+          "lemma": "top-up",
+          "alt": [
+            "recharge"
+          ]
+        },
+        "fr": {
+          "lemma": "recharge",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "شحن",
+          "vocalized": "شَحْن",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "recarga",
+          "gender": "f",
+          "article": "la",
+          "plural": "recargas",
+          "ipa": "reˈkaɾɣa"
+        },
+        "ca": {
+          "lemma": "recàrrega",
+          "gender": "f",
+          "article": "la",
+          "plural": "recàrregues",
+          "ipa": "rəˈkaɾəɣə"
+        },
+        "it": {
+          "lemma": "ricarica",
+          "gender": "f",
+          "article": "la",
+          "plural": "ricariche",
+          "ipa": "riˈkarika"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "recarga ~ recharge."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "recarga / ricarica: same root, the Italian has the double r-c pattern."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "recarga ~ recharge."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "recarga / ricarica: same root, the Italian has the double r-c pattern."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I need to top up my card.",
-          "fr": "Il faut que je recharge ma carte.",
-          "ar": "أحتاج إلى شحن بطاقتي.",
-          "es": "Necesito hacer una [recarga] en la tarjeta.",
-          "ca": "Cal fer una [recàrrega] a la targeta.",
-          "it": "Devo fare una [ricarica] alla tessera."}},
-        {"register": "informal", "text": {
-          "en": "Where can I top up my pass?",
-          "fr": "Où est-ce que je peux recharger mon abonnement ?",
-          "ar": "أين يمكنني شحن اشتراكي؟",
-          "es": "¿Dónde puedo hacer la [recarga] del abono?",
-          "ca": "On puc fer la [recàrrega] de l'abonament?",
-          "it": "Dove posso fare la [ricarica] dell'abbonamento?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to top up my card.",
+            "fr": "Il faut que je recharge ma carte.",
+            "ar": "أحتاج إلى شحن بطاقتي.",
+            "es": "Necesito hacer una [recarga] en la tarjeta.",
+            "ca": "Cal fer una [recàrrega] a la targeta.",
+            "it": "Devo fare una [ricarica] alla tessera."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where can I top up my pass?",
+            "fr": "Où est-ce que je peux recharger mon abonnement ?",
+            "ar": "أين يمكنني شحن اشتراكي؟",
+            "es": "¿Dónde puedo hacer la [recarga] del abono?",
+            "ca": "On puc fer la [recàrrega] de l'abonament?",
+            "it": "Dove posso fare la [ricarica] dell'abbonamento?"
+          }
+        }
       ]
     },
     {
@@ -322,35 +679,87 @@
       "freq": 4,
       "emoji": "🏧",
       "gloss_en": "ticket machine",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "In Italy 'biglietteria' is the ticket office, not the machine. Ask for the machine as 'il distributore automatico' or the informal 'la macchinetta'.",
       "forms": {
-        "en": {"lemma": "ticket machine"},
-        "fr": {"lemma": "distributeur de billets", "gender": "m", "article": "le"},
-        "ar": {"lemma": "آلة بيع التذاكر", "vocalized": "آلَة بَيْع التَّذَاكِر", "gender": "f"},
-        "es": {"lemma": "máquina de billetes", "gender": "f", "article": "la", "plural": "máquinas de billetes", "ipa": "ˈmakina de biˈʝetes", "alt": ["máquina expendedora"]},
-        "ca": {"lemma": "màquina de bitllets", "gender": "f", "article": "la", "plural": "màquines de bitllets", "ipa": "ˈmakinə de biˈʎəts"},
-        "it": {"lemma": "distributore automatico", "gender": "m", "article": "il", "plural": "distributori automatici", "ipa": "distribuˈtore autoˈmatiko", "alt": ["macchinetta"]}
+        "en": {
+          "lemma": "ticket machine"
+        },
+        "fr": {
+          "lemma": "distributeur de billets",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "آلة بيع التذاكر",
+          "vocalized": "آلَة بَيْع التَّذَاكِر",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "máquina de billetes",
+          "gender": "f",
+          "article": "la",
+          "plural": "máquinas de billetes",
+          "ipa": "ˈmakina de biˈʝetes",
+          "alt": [
+            "máquina expendedora"
+          ]
+        },
+        "ca": {
+          "lemma": "màquina de bitllets",
+          "gender": "f",
+          "article": "la",
+          "plural": "màquines de bitllets",
+          "ipa": "ˈmakinə de biˈʎəts"
+        },
+        "it": {
+          "lemma": "distributore automatico",
+          "gender": "m",
+          "article": "il",
+          "plural": "distributori automatici",
+          "ipa": "distribuˈtore autoˈmatiko",
+          "alt": [
+            "macchinetta"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "máquina / màquina, same word."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'máquina' vs Italian 'distributore'. Italy's 'biglietteria' is the counter, so don't use it for the machine."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "máquina / màquina, same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'máquina' vs Italian 'distributore'. Italy's 'biglietteria' is the counter, so don't use it for the machine."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The ticket machine doesn't take coins.",
-          "fr": "Le distributeur ne prend pas les pièces.",
-          "ar": "آلة التذاكر لا تقبل العملات المعدنية.",
-          "es": "La [máquina de billetes] no acepta monedas.",
-          "ca": "La [màquina de bitllets] no accepta monedes.",
-          "it": "Il [distributore automatico] non accetta monete."}},
-        {"register": "neutral", "text": {
-          "en": "You can pay by card at the ticket machine.",
-          "fr": "Tu peux payer par carte au distributeur.",
-          "ar": "يمكنك الدفع بالبطاقة في آلة التذاكر.",
-          "es": "Puedes pagar con tarjeta en la [máquina de billetes].",
-          "ca": "Pots pagar amb targeta a la [màquina de bitllets].",
-          "it": "Puoi pagare con carta al [distributore automatico]."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The ticket machine doesn't take coins.",
+            "fr": "Le distributeur ne prend pas les pièces.",
+            "ar": "آلة التذاكر لا تقبل العملات المعدنية.",
+            "es": "La [máquina de billetes] no acepta monedas.",
+            "ca": "La [màquina de bitllets] no accepta monedes.",
+            "it": "Il [distributore automatico] non accetta monete."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You can pay by card at the ticket machine.",
+            "fr": "Tu peux payer par carte au distributeur.",
+            "ar": "يمكنك الدفع بالبطاقة في آلة التذاكر.",
+            "es": "Puedes pagar con tarjeta en la [máquina de billetes].",
+            "ca": "Pots pagar amb targeta a la [màquina de bitllets].",
+            "it": "Puoi pagare con carta al [distributore automatico]."
+          }
+        }
       ]
     },
     {
@@ -364,32 +773,78 @@
       "packs": [],
       "note": "Watch out: 'revisor' in Spanish is the ticket inspector, not a proof-reader. The Italian word is 'controllore'.",
       "forms": {
-        "en": {"lemma": "inspector"},
-        "fr": {"lemma": "contrôleur", "gender": "m", "article": "le"},
-        "ar": {"lemma": "مراقب تذاكر", "vocalized": "مُرَاقِب تَذَاكِر", "gender": "m"},
-        "es": {"lemma": "revisor", "gender": "m", "article": "el", "plural": "revisores", "ipa": "reβiˈsoɾ"},
-        "ca": {"lemma": "revisor", "gender": "m", "article": "el", "plural": "revisors", "ipa": "rəβiˈzoɾ"},
-        "it": {"lemma": "controllore", "gender": "m", "article": "il", "plural": "controllori", "ipa": "kontrolˈlore"}
+        "en": {
+          "lemma": "inspector"
+        },
+        "fr": {
+          "lemma": "contrôleur",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مراقب تذاكر",
+          "vocalized": "مُرَاقِب تَذَاكِر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "revisor",
+          "gender": "m",
+          "article": "el",
+          "plural": "revisores",
+          "ipa": "reβiˈsoɾ"
+        },
+        "ca": {
+          "lemma": "revisor",
+          "gender": "m",
+          "article": "el",
+          "plural": "revisors",
+          "ipa": "rəβiˈzoɾ"
+        },
+        "it": {
+          "lemma": "controllore",
+          "gender": "m",
+          "article": "il",
+          "plural": "controllori",
+          "ipa": "kontrolˈlore"
+        }
       },
       "links": [
-        {"a": "es", "b": "en", "type": "false_friend", "note": "'Revisor' looks like 'reviewer' but means a ticket inspector on a bus or train."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'revisor' and Italian 'controllore' are different words for the same job."}
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "'Revisor' looks like 'reviewer' but means a ticket inspector on a bus or train."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'revisor' and Italian 'controllore' are different words for the same job."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "The inspector gets on at the next stop.",
-          "fr": "Le contrôleur monte à l'arrêt suivant.",
-          "ar": "المراقب يصعد في المحطة التالية.",
-          "es": "El [revisor] sube en la siguiente parada.",
-          "ca": "El [revisor] puja a la parada següent.",
-          "it": "Il [controllore] sale alla fermata successiva."}},
-        {"register": "neutral", "text": {
-          "en": "The inspector asked for my ticket, no problem.",
-          "fr": "Le contrôleur m'a demandé mon billet, sans problème.",
-          "ar": "طلب مني المراقب التذكرة، ولم تكن هناك مشكلة.",
-          "es": "Me pidió el billete el [revisor], sin problema.",
-          "ca": "El [revisor] em va demanar el bitllet, sense problema.",
-          "it": "Il [controllore] mi ha chiesto il biglietto, senza problemi."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The inspector gets on at the next stop.",
+            "fr": "Le contrôleur monte à l'arrêt suivant.",
+            "ar": "المراقب يصعد في المحطة التالية.",
+            "es": "El [revisor] sube en la siguiente parada.",
+            "ca": "El [revisor] puja a la parada següent.",
+            "it": "Il [controllore] sale alla fermata successiva."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The inspector asked for my ticket, no problem.",
+            "fr": "Le contrôleur m'a demandé mon billet, sans problème.",
+            "ar": "طلب مني المراقب التذكرة، ولم تكن هناك مشكلة.",
+            "es": "Me pidió el billete el [revisor], sin problema.",
+            "ca": "El [revisor] em va demanar el bitllet, sense problema.",
+            "it": "Il [controllore] mi ha chiesto il biglietto, senza problemi."
+          }
+        }
       ]
     },
     {
@@ -403,75 +858,97 @@
       "packs": [],
       "note": "The price depends on the number of zones you cross. Check the 'tarifa' table at the station. The word comes from Arabic, through Spanish.",
       "forms": {
-        "en": {"lemma": "fare"},
-        "fr": {"lemma": "tarif", "gender": "m", "article": "le"},
-        "ar": {"lemma": "تعريفة", "vocalized": "تَعْرِيفَة", "gender": "f"},
-        "es": {"lemma": "tarifa", "gender": "f", "article": "la", "plural": "tarifas", "ipa": "taˈɾifa"},
-        "ca": {"lemma": "tarifa", "gender": "f", "article": "la", "plural": "tarifes", "ipa": "təˈɾifə"},
-        "it": {"lemma": "tariffa", "gender": "f", "article": "la", "plural": "tariffe", "ipa": "taˈriffa"}
+        "en": {
+          "lemma": "fare"
+        },
+        "fr": {
+          "lemma": "tarif",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تعريفة",
+          "vocalized": "تَعْرِيفَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "tarifa",
+          "gender": "f",
+          "article": "la",
+          "plural": "tarifas",
+          "ipa": "taˈɾifa"
+        },
+        "ca": {
+          "lemma": "tarifa",
+          "gender": "f",
+          "article": "la",
+          "plural": "tarifes",
+          "ipa": "təˈɾifə"
+        },
+        "it": {
+          "lemma": "tariffa",
+          "gender": "f",
+          "article": "la",
+          "plural": "tariffe",
+          "ipa": "taˈriffa"
+        }
       },
       "etymology": [
-        {"langs": ["es"], "source_lang": "ar", "form": "ta'rīf", "form_native": "تعريف", "gloss": "notification, price list", "note": "Spanish 'tarifa' is an Arabic loan that came through the Andalusi period.", "confidence": "medium"}
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "ta'rīf",
+          "form_native": "تعريف",
+          "gloss": "notification, price list",
+          "note": "Spanish 'tarifa' is an Arabic loan that came through the Andalusi period.",
+          "confidence": "medium"
+        }
       ],
       "links": [
-        {"a": "es", "b": "ar", "type": "loan", "note": "tarifa from Arabic ta'rīf (notification, price list), the same family as the Arabic word for 'fare' today."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "tarifa / tariffa, the same word."},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "tarifa ~ tarif, close but the French has a masculine article."}
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "tarifa from Arabic ta'rīf (notification, price list), the same family as the Arabic word for 'fare' today."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tarifa / tariffa, the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "tarifa ~ tarif, close but the French has a masculine article."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "What is the fare for two zones?",
-          "fr": "Quel est le tarif pour deux zones ?",
-          "ar": "ما هي التعريفة لمنطقتين؟",
-          "es": "¿Cuál es la [tarifa] para dos zonas?",
-          "ca": "Quina és la [tarifa] per a dues zones?",
-          "it": "Qual è la [tariffa] per due zone?"}},
-        {"register": "neutral", "text": {
-          "en": "The bus fare goes up every January.",
-          "fr": "Le tarif du bus augmente chaque janvier.",
-          "ar": "تعريفة الحافلة ترتفع كل يناير.",
-          "es": "La [tarifa] del autobús sube cada enero.",
-          "ca": "La [tarifa] de l'autobús puja cada gener.",
-          "it": "La [tariffa] dell'autobus aumenta ogni gennaio."}}
-      ]
-    },
-    {
-      "id": "transport.free",
-      "subtheme": "tickets",
-      "pos": "adj",
-      "cefr": "A1",
-      "freq": 3,
-      "emoji": "🆓",
-      "gloss_en": "free (of charge)",
-      "packs": [],
-      "note": "Students and people under a certain age often ride free or at a discount. Ask 'hay descuento para estudiantes?' to check.",
-      "forms": {
-        "en": {"lemma": "free"},
-        "fr": {"lemma": "gratuit"},
-        "ar": {"lemma": "مجاني", "vocalized": "مَجَّانِيّ"},
-        "es": {"lemma": "gratis", "ipa": "ˈɣɾatis", "alt": ["gratuito"]},
-        "ca": {"lemma": "gratuït", "ipa": "ɣɾəˈtwit", "alt": ["gratis"]},
-        "it": {"lemma": "gratuito", "ipa": "ɡraˈtuito", "alt": ["gratis"]}
-      },
-      "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "gratis / gratuito: same Latin root 'gratuitus'."},
-        {"a": "ca", "b": "fr", "type": "cognate", "note": "gratuït ~ gratuit."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "The transfer is free if you're quick.",
-          "fr": "La correspondance est gratuite si tu es rapide.",
-          "ar": "التحويل مجاني إذا كنت سريعًا.",
-          "es": "El transbordo es [gratis] si validas enseguida.",
-          "ca": "El transbord és [gratuït] si valides de seguida.",
-          "it": "La coincidenza è [gratuita] se convalidi subito."}},
-        {"register": "neutral", "text": {
-          "en": "Children under four ride free on the bus.",
-          "fr": "Les enfants de moins de quatre ans voyagent gratuitement.",
-          "ar": "الأطفال دون الرابعة يسافرون مجانًا.",
-          "es": "Los niños menores de cuatro años van [gratis] en el autobús.",
-          "ca": "Els nens menors de quatre anys hi van [gratuïts] a l'autobús.",
-          "it": "I bambini sotto i quattro anni viaggiano [gratis] in autobus."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What is the fare for two zones?",
+            "fr": "Quel est le tarif pour deux zones ?",
+            "ar": "ما هي التعريفة لمنطقتين؟",
+            "es": "¿Cuál es la [tarifa] para dos zonas?",
+            "ca": "Quina és la [tarifa] per a dues zones?",
+            "it": "Qual è la [tariffa] per due zone?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bus fare goes up every January.",
+            "fr": "Le tarif du bus augmente chaque janvier.",
+            "ar": "تعريفة الحافلة ترتفع كل يناير.",
+            "es": "La [tarifa] del autobús sube cada enero.",
+            "ca": "La [tarifa] de l'autobús puja cada gener.",
+            "it": "La [tariffa] dell'autobus aumenta ogni gennaio."
+          }
+        }
       ]
     },
     {
@@ -479,38 +956,84 @@
       "subtheme": "tickets",
       "pos": "noun",
       "cefr": "A2",
-      "freq": 3,
+      "freq": 4,
       "emoji": "🏷️",
       "gloss_en": "discount",
       "packs": [],
       "note": "Ask for the 'descuento de estudiante' with your student card at the counter. The card is usually required.",
       "forms": {
-        "en": {"lemma": "discount"},
-        "fr": {"lemma": "réduction", "gender": "f", "article": "la"},
-        "ar": {"lemma": "خصم", "vocalized": "خَصْم", "gender": "m"},
-        "es": {"lemma": "descuento", "gender": "m", "article": "el", "plural": "descuentos", "ipa": "deskwento"},
-        "ca": {"lemma": "descompte", "gender": "m", "article": "el", "plural": "descomptes", "ipa": "dəskomtə"},
-        "it": {"lemma": "sconto", "gender": "m", "article": "lo", "plural": "sconti", "ipa": "skonto"}
+        "en": {
+          "lemma": "discount"
+        },
+        "fr": {
+          "lemma": "réduction",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "خصم",
+          "vocalized": "خَصْم",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "descuento",
+          "gender": "m",
+          "article": "el",
+          "plural": "descuentos",
+          "ipa": "deskwento"
+        },
+        "ca": {
+          "lemma": "descompte",
+          "gender": "m",
+          "article": "el",
+          "plural": "descomptes",
+          "ipa": "dəskomtə"
+        },
+        "it": {
+          "lemma": "sconto",
+          "gender": "m",
+          "article": "lo",
+          "plural": "sconti",
+          "ipa": "skonto"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'descuento' and Italian 'sconto' are different words for the same thing."},
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "descuento / descompte: same root, different forms."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'descuento' and Italian 'sconto' are different words for the same thing."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "descuento / descompte: same root, different forms."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Is there a discount for students?",
-          "fr": "Il y a une réduction pour les étudiants ?",
-          "ar": "هل هناك خصم للطلاب؟",
-          "es": "¿Hay [descuento] para estudiantes?",
-          "ca": "Hi ha [descompte] per a estudiants?",
-          "it": "C'è uno [sconto] per gli studenti?"}},
-        {"register": "informal", "text": {
-          "en": "I've got a student discount, here's my card.",
-          "fr": "J'ai une réduction étudiant, voilà ma carte.",
-          "ar": "معي خصم الطالب، وهذه بطاقتي.",
-          "es": "Tengo un [descuento] de estudiante, aquí tienes el carné.",
-          "ca": "Tinc un [descompte] d'estudiant, aquí tens el carnet.",
-          "it": "Ho uno [sconto] da studente, ecco la tessera."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a discount for students?",
+            "fr": "Il y a une réduction pour les étudiants ?",
+            "ar": "هل هناك خصم للطلاب؟",
+            "es": "¿Hay [descuento] para estudiantes?",
+            "ca": "Hi ha [descompte] per a estudiants?",
+            "it": "C'è uno [sconto] per gli studenti?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've got a student discount, here's my card.",
+            "fr": "J'ai une réduction étudiant, voilà ma carte.",
+            "ar": "معي خصم الطالب، وهذه بطاقتي.",
+            "es": "Tengo un [descuento] de estudiante, aquí tienes el carné.",
+            "ca": "Tinc un [descompte] d'estudiant, aquí tens el carnet.",
+            "it": "Ho uno [sconto] da studente, ecco la tessera."
+          }
+        }
       ]
     }
   ]

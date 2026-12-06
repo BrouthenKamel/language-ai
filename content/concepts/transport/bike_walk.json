@@ -10,36 +10,93 @@
       "freq": 5,
       "emoji": "🚲",
       "gloss_en": "bike, bicycle",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "'Bici' is the everyday word in Spain, Catalonia and Italy. The Italian standard is 'bicicletta', and French says 'vélo'.",
       "forms": {
-        "en": {"lemma": "bike"},
-        "fr": {"lemma": "vélo", "gender": "m", "article": "le"},
-        "ar": {"lemma": "دراجة هوائية", "vocalized": "دَرَّاجَة هَوَائِيَّة", "gender": "f"},
-        "es": {"lemma": "bici", "gender": "f", "article": "la", "plural": "bicis", "ipa": "ˈbiθi"},
-        "ca": {"lemma": "bici", "gender": "f", "article": "la", "plural": "bicis", "ipa": "ˈbisi", "alt": ["bicicleta"]},
-        "it": {"lemma": "bicicletta", "gender": "f", "article": "la", "plural": "biciclette", "ipa": "bitʃiˈkletta", "alt": ["bici"]}
+        "en": {
+          "lemma": "bike"
+        },
+        "fr": {
+          "lemma": "vélo",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دراجة هوائية",
+          "vocalized": "دَرَّاجَة هَوَائِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "bici",
+          "gender": "f",
+          "article": "la",
+          "plural": "bicis",
+          "ipa": "ˈbiθi"
+        },
+        "ca": {
+          "lemma": "bici",
+          "gender": "f",
+          "article": "la",
+          "plural": "bicis",
+          "ipa": "ˈbisi",
+          "alt": [
+            "bicicleta"
+          ]
+        },
+        "it": {
+          "lemma": "bicicletta",
+          "gender": "f",
+          "article": "la",
+          "plural": "biciclette",
+          "ipa": "bitʃiˈkletta",
+          "alt": [
+            "bici"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "bici in both, the same word."},
-        {"a": "es", "b": "it", "type": "partial_cognate", "note": "bici is short for bicicleta in Spanish; Italian uses 'bici' informally too."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'vélo' is from a different root. In Paris you will hear 'vélo' for any bike."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "bici in both, the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "bici is short for bicicleta in Spanish; Italian uses 'bici' informally too."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'vélo' is from a different root. In Paris you will hear 'vélo' for any bike."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I go to work by bike every day.",
-          "fr": "Je vais au travail à vélo tous les jours.",
-          "ar": "أذهب إلى العمل بالدراجة كل يوم.",
-          "es": "Voy al trabajo en [bici] todos los días.",
-          "ca": "Vaig a la feina amb [bici] cada dia.",
-          "it": "Vado al lavoro in [bicicletta] ogni giorno."}},
-        {"register": "informal", "text": {
-          "en": "Do you have a bike or do you prefer the metro?",
-          "fr": "Tu as un vélo ou tu préfères le métro ?",
-          "ar": "هل لديك دراجة أم تفضل المترو؟",
-          "es": "¿Tienes [bici] o prefieres el metro?",
-          "ca": "Tens [bici] o prefereixes el metro?",
-          "it": "Hai una [bici] o preferisci il metro?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I go to work by bike every day.",
+            "fr": "Je vais au travail à vélo tous les jours.",
+            "ar": "أذهب إلى العمل بالدراجة كل يوم.",
+            "es": "Voy al trabajo en [bici] todos los días.",
+            "ca": "Vaig a la feina amb [bici] cada dia.",
+            "it": "Vado al lavoro in [bicicletta] ogni giorno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you have a bike or do you prefer the metro?",
+            "fr": "Tu as un vélo ou tu préfères le métro ?",
+            "ar": "هل لديك دراجة أم تفضل المترو؟",
+            "es": "¿Tienes [bici] o prefieres el metro?",
+            "ca": "Tens [bici] o prefereixes el metro?",
+            "it": "Hai una [bici] o preferisci il metro?"
+          }
+        }
       ]
     },
     {
@@ -53,32 +110,81 @@
       "packs": [],
       "note": "Do not park in the bike lane: it is fined, and it can be a dangerous place to stop. Italy's 'pista ciclabile' is the same idea.",
       "forms": {
-        "en": {"lemma": "bike lane", "alt": ["cycle lane"]},
-        "fr": {"lemma": "piste cyclable", "gender": "f", "article": "la"},
-        "ar": {"lemma": "مسار الدراجات", "vocalized": "مَسَار الدَّرَّاجَات", "gender": "m"},
-        "es": {"lemma": "carril bici", "gender": "m", "article": "el", "plural": "carriles bici", "ipa": "kaˈril ˈbiθi"},
-        "ca": {"lemma": "carril bici", "gender": "m", "article": "el", "plural": "carrils bici", "ipa": "kəˈril ˈbisi"},
-        "it": {"lemma": "pista ciclabile", "gender": "f", "article": "la", "plural": "piste ciclabili", "ipa": "ˈpista tʃiˈklabile"}
+        "en": {
+          "lemma": "bike lane",
+          "alt": [
+            "cycle lane"
+          ]
+        },
+        "fr": {
+          "lemma": "piste cyclable",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مسار الدراجات",
+          "vocalized": "مَسَار الدَّرَّاجَات",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "carril bici",
+          "gender": "m",
+          "article": "el",
+          "plural": "carriles bici",
+          "ipa": "kaˈril ˈbiθi"
+        },
+        "ca": {
+          "lemma": "carril bici",
+          "gender": "m",
+          "article": "el",
+          "plural": "carrils bici",
+          "ipa": "kəˈril ˈbisi"
+        },
+        "it": {
+          "lemma": "pista ciclabile",
+          "gender": "f",
+          "article": "la",
+          "plural": "piste ciclabili",
+          "ipa": "ˈpista tʃiˈklabile"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "carril bici in both languages, identical."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'pista ciclabile' (cycle track). Spanish 'carril bici' is a lane, not a track."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "carril bici in both languages, identical."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'pista ciclabile' (cycle track). Spanish 'carril bici' is a lane, not a track."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Don't park your car in the bike lane.",
-          "fr": "Ne gare pas ta voiture sur la piste cyclable.",
-          "ar": "لا تركن سيارتك في مسار الدراجات.",
-          "es": "No aparques el coche en el [carril bici].",
-          "ca": "No aparquis el cotxe al [carril bici].",
-          "it": "Non parcheggiare la macchina sulla [pista ciclabile]."}},
-        {"register": "neutral", "text": {
-          "en": "This street has a safe bike lane.",
-          "fr": "Cette rue a une piste cyclable sûre.",
-          "ar": "هذا الشارع فيه مسار آمن للدراجات.",
-          "es": "El [carril bici] de esta calle es muy seguro.",
-          "ca": "El [carril bici] d'aquest carrer és molt segur.",
-          "it": "La [pista ciclabile] di questa strada è molto sicura."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Don't park your car in the bike lane.",
+            "fr": "Ne gare pas ta voiture sur la piste cyclable.",
+            "ar": "لا تركن سيارتك في مسار الدراجات.",
+            "es": "No aparques el coche en el [carril bici].",
+            "ca": "No aparquis el cotxe al [carril bici].",
+            "it": "Non parcheggiare la macchina sulla [pista ciclabile]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This street has a safe bike lane.",
+            "fr": "Cette rue a une piste cyclable sûre.",
+            "ar": "هذا الشارع فيه مسار آمن للدراجات.",
+            "es": "El [carril bici] de esta calle es muy seguro.",
+            "ca": "El [carril bici] d'aquest carrer és molt segur.",
+            "it": "La [pista ciclabile] di questa strada è molto sicura."
+          }
+        }
       ]
     },
     {
@@ -89,35 +195,72 @@
       "freq": 5,
       "emoji": "🚶",
       "gloss_en": "on foot, walking",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Most of the old centres are walkable. Ask 'está lejos?' or 'és lluny?' before you decide between the metro and walking.",
       "forms": {
-        "en": {"lemma": "on foot", "alt": ["walking"]},
-        "fr": {"lemma": "à pied"},
-        "ar": {"lemma": "مشيًا", "vocalized": "مَشْيًا"},
-        "es": {"lemma": "a pie", "ipa": "a ˈpje"},
-        "ca": {"lemma": "a peu", "ipa": "a ˈpew"},
-        "it": {"lemma": "a piedi", "ipa": "a ˈpjɛdi"}
+        "en": {
+          "lemma": "on foot",
+          "alt": [
+            "walking"
+          ]
+        },
+        "fr": {
+          "lemma": "à pied"
+        },
+        "ar": {
+          "lemma": "مشيًا",
+          "vocalized": "مَشْيًا"
+        },
+        "es": {
+          "lemma": "a pie",
+          "ipa": "a ˈpje"
+        },
+        "ca": {
+          "lemma": "a peu",
+          "ipa": "a ˈpew"
+        },
+        "it": {
+          "lemma": "a piedi",
+          "ipa": "a ˈpjɛdi"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "a pie / à pied: both from Latin 'pedem', so the structure is the same."},
-        {"a": "ca", "b": "it", "type": "partial_cognate", "note": "a peu / a piedi: 'peu' (foot) and 'piedi' (feet) from the same Latin root."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "a pie / à pied: both from Latin 'pedem', so the structure is the same."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "a peu / a piedi: 'peu' (foot) and 'piedi' (feet) from the same Latin root."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "It's ten minutes on foot from here.",
-          "fr": "C'est à dix minutes à pied d'ici.",
-          "ar": "إنه على بعد عشر دقائق مشيًا من هنا.",
-          "es": "Está a diez minutos [a pie] de aquí.",
-          "ca": "Està a deu minuts [a peu] d'aquí.",
-          "it": "È a dieci minuti [a piedi] da qui."}},
-        {"register": "informal", "text": {
-          "en": "I'd rather walk if it doesn't rain.",
-          "fr": "Je préfère y aller à pied s'il ne pleut pas.",
-          "ar": "أفضّل المشي إذا لم تمطر.",
-          "es": "Prefiero ir [a pie] si no llueve.",
-          "ca": "Prefereixo anar [a peu] si no plou.",
-          "it": "Preferisco andare [a piedi] se non piove."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's ten minutes on foot from here.",
+            "fr": "C'est à dix minutes à pied d'ici.",
+            "ar": "إنه على بعد عشر دقائق مشيًا من هنا.",
+            "es": "Está a diez minutos [a pie] de aquí.",
+            "ca": "Està a deu minuts [a peu] d'aquí.",
+            "it": "È a dieci minuti [a piedi] da qui."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'd rather walk if it doesn't rain.",
+            "fr": "Je préfère y aller à pied s'il ne pleut pas.",
+            "ar": "أفضّل المشي إذا لم تمطر.",
+            "es": "Prefiero ir [a pie] si no llueve.",
+            "ca": "Prefereixo anar [a peu] si no plou.",
+            "it": "Preferisco andare [a piedi] se non piove."
+          }
+        }
       ]
     },
     {
@@ -131,33 +274,84 @@
       "packs": [],
       "note": "Trap: in Spain 'casco' also means the old town ('casco antiguo' or 'casco histórico'). Context tells you which one.",
       "forms": {
-        "en": {"lemma": "helmet"},
-        "fr": {"lemma": "casque", "gender": "m", "article": "le"},
-        "ar": {"lemma": "خوذة", "vocalized": "خُوذَة", "gender": "f"},
-        "es": {"lemma": "casco", "gender": "m", "article": "el", "plural": "cascos", "ipa": "ˈkasko"},
-        "ca": {"lemma": "casc", "gender": "m", "article": "el", "plural": "cascos", "ipa": "ˈkask"},
-        "it": {"lemma": "casco", "gender": "m", "article": "il", "plural": "caschi", "ipa": "ˈkasko"}
+        "en": {
+          "lemma": "helmet"
+        },
+        "fr": {
+          "lemma": "casque",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "خوذة",
+          "vocalized": "خُوذَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "casco",
+          "gender": "m",
+          "article": "el",
+          "plural": "cascos",
+          "ipa": "ˈkasko"
+        },
+        "ca": {
+          "lemma": "casc",
+          "gender": "m",
+          "article": "el",
+          "plural": "cascos",
+          "ipa": "ˈkask"
+        },
+        "it": {
+          "lemma": "casco",
+          "gender": "m",
+          "article": "il",
+          "plural": "caschi",
+          "ipa": "ˈkasko"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "casco / casco: same word in Spanish and Italian."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "casco ~ casque."},
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "casco / casc: same root, the Catalan spelling is shorter."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "casco / casco: same word in Spanish and Italian."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "casco ~ casque."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "casco / casc: same root, the Catalan spelling is shorter."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Put your helmet on before you leave.",
-          "fr": "Mets ton casque avant de partir.",
-          "ar": "ضع خوذتك قبل أن تخرج.",
-          "es": "Ponte el [casco] antes de salir.",
-          "ca": "Posa't el [casc] abans de sortir.",
-          "it": "Mettiti il [casco] prima di uscire."}},
-        {"register": "neutral", "text": {
-          "en": "I forgot my helmet at home.",
-          "fr": "J'ai oublié mon casque à la maison.",
-          "ar": "نسيت خوذتي في البيت.",
-          "es": "Me olvidé el [casco] en casa.",
-          "ca": "M'he oblidat el [casc] a casa.",
-          "it": "Ho dimenticato il [casco] a casa."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Put your helmet on before you leave.",
+            "fr": "Mets ton casque avant de partir.",
+            "ar": "ضع خوذتك قبل أن تخرج.",
+            "es": "Ponte el [casco] antes de salir.",
+            "ca": "Posa't el [casc] abans de sortir.",
+            "it": "Mettiti il [casco] prima di uscire."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I forgot my helmet at home.",
+            "fr": "J'ai oublié mon casque à la maison.",
+            "ar": "نسيت خوذتي في البيت.",
+            "es": "Me olvidé el [casco] en casa.",
+            "ca": "M'he oblidat el [casc] a casa.",
+            "it": "Ho dimenticato il [casco] a casa."
+          }
+        }
       ]
     },
     {
@@ -171,32 +365,81 @@
       "packs": [],
       "note": "Lock the frame and the wheel to a fixed object. Bikes are stolen often, so a good lock is worth the price.",
       "forms": {
-        "en": {"lemma": "padlock", "alt": ["lock"]},
-        "fr": {"lemma": "antivol", "gender": "m", "article": "l'"},
-        "ar": {"lemma": "قفل", "vocalized": "قُفْل", "gender": "m"},
-        "es": {"lemma": "candado", "gender": "m", "article": "el", "plural": "candados", "ipa": "kanˈdaðo"},
-        "ca": {"lemma": "cadenat", "gender": "m", "article": "el", "plural": "cadenats", "ipa": "kəðəˈnat"},
-        "it": {"lemma": "lucchetto", "gender": "m", "article": "il", "plural": "lucchetti", "ipa": "lukˈketto"}
+        "en": {
+          "lemma": "padlock",
+          "alt": [
+            "lock"
+          ]
+        },
+        "fr": {
+          "lemma": "antivol",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "قفل",
+          "vocalized": "قُفْل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "candado",
+          "gender": "m",
+          "article": "el",
+          "plural": "candados",
+          "ipa": "kanˈdaðo"
+        },
+        "ca": {
+          "lemma": "cadenat",
+          "gender": "m",
+          "article": "el",
+          "plural": "cadenats",
+          "ipa": "kəðəˈnat"
+        },
+        "it": {
+          "lemma": "lucchetto",
+          "gender": "m",
+          "article": "il",
+          "plural": "lucchetti",
+          "ipa": "lukˈketto"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'candado' and Catalan 'cadenat' are different words. Catalan 'cadenat' is from 'cadena' (chain)."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'lucchetto' is a different word again."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'candado' and Catalan 'cadenat' are different words. Catalan 'cadenat' is from 'cadena' (chain)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'lucchetto' is a different word again."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Lock the bike to a pole with a chain.",
-          "fr": "Attache le vélo à un poteau avec l'antivol.",
-          "ar": "اربط الدراجة بعمود بالسلسلة والقفل.",
-          "es": "Ata la bici a una farola con un [candado].",
-          "ca": "Lliga la bici a un arbre amb un [cadenat].",
-          "it": "Lega la bici al palo con un [lucchetto]."}},
-        {"register": "informal", "text": {
-          "en": "Don't forget the padlock, they could steal it.",
-          "fr": "N'oublie pas l'antivol, ils pourraient te la voler.",
-          "ar": "لا تنسَ القفل، قد يسرقونها.",
-          "es": "No olvides el [candado], te la pueden robar.",
-          "ca": "No t'oblidis el [cadenat], te la poden robar.",
-          "it": "Non dimenticare il [lucchetto], te la possono rubare."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Lock the bike to a pole with a chain.",
+            "fr": "Attache le vélo à un poteau avec l'antivol.",
+            "ar": "اربط الدراجة بعمود بالسلسلة والقفل.",
+            "es": "Ata la bici a una farola con un [candado].",
+            "ca": "Lliga la bici a un arbre amb un [cadenat].",
+            "it": "Lega la bici al palo con un [lucchetto]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't forget the padlock, they could steal it.",
+            "fr": "N'oublie pas l'antivol, ils pourraient te la voler.",
+            "ar": "لا تنسَ القفل، قد يسرقونها.",
+            "es": "No olvides el [candado], te la pueden robar.",
+            "ca": "No t'oblidis el [cadenat], te la poden robar.",
+            "it": "Non dimenticare il [lucchetto], te la possono rubare."
+          }
+        }
       ]
     },
     {
@@ -210,32 +453,81 @@
       "packs": [],
       "note": "A 'pinchazo' in Spain, a 'punxada' in Catalonia, a 'foratura' in Italy. Carry a pump and a patch kit.",
       "forms": {
-        "en": {"lemma": "puncture", "alt": ["flat tyre"]},
-        "fr": {"lemma": "crevaison", "gender": "f", "article": "la"},
-        "ar": {"lemma": "ثقب", "vocalized": "ثَقْب", "gender": "m"},
-        "es": {"lemma": "pinchazo", "gender": "m", "article": "el", "plural": "pinchazos", "ipa": "pinˈtʃaθo"},
-        "ca": {"lemma": "punxada", "gender": "f", "article": "la", "plural": "punxades", "ipa": "punˈʃadə"},
-        "it": {"lemma": "foratura", "gender": "f", "article": "la", "plural": "forature", "ipa": "foraˈtura"}
+        "en": {
+          "lemma": "puncture",
+          "alt": [
+            "flat tyre"
+          ]
+        },
+        "fr": {
+          "lemma": "crevaison",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "ثقب",
+          "vocalized": "ثَقْب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pinchazo",
+          "gender": "m",
+          "article": "el",
+          "plural": "pinchazos",
+          "ipa": "pinˈtʃaθo"
+        },
+        "ca": {
+          "lemma": "punxada",
+          "gender": "f",
+          "article": "la",
+          "plural": "punxades",
+          "ipa": "punˈʃadə"
+        },
+        "it": {
+          "lemma": "foratura",
+          "gender": "f",
+          "article": "la",
+          "plural": "forature",
+          "ipa": "foraˈtura"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "'Pinchazo' (from 'pinchar', to prick) and 'foratura' (from 'forare', to pierce) describe the same hole."},
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "pinchazo / punxada: both mean a prick or puncture, from different roots."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "'Pinchazo' (from 'pinchar', to prick) and 'foratura' (from 'forare', to pierce) describe the same hole."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "pinchazo / punxada: both mean a prick or puncture, from different roots."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I have a puncture in the back wheel.",
-          "fr": "J'ai une crevaison à la roue arrière.",
-          "ar": "عندي ثقب في العجلة الخلفية.",
-          "es": "Tengo un [pinchazo] en la rueda de atrás.",
-          "ca": "Tinc una [punxada] a la roda del darrere.",
-          "it": "Ho una [foratura] alla ruota posteriore."}},
-        {"register": "informal", "text": {
-          "en": "I always carry a kit in case of a puncture.",
-          "fr": "Je porte toujours un kit au cas où j'aurais une crevaison.",
-          "ar": "أحمل دائمًا عدّة إصلاح في حال حدوث ثقب.",
-          "es": "Siempre llevo un kit por si hay un [pinchazo].",
-          "ca": "Sempre porto un kit per si hi ha una [punxada].",
-          "it": "Porto sempre un kit, nel caso ci sia una [foratura]."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have a puncture in the back wheel.",
+            "fr": "J'ai une crevaison à la roue arrière.",
+            "ar": "عندي ثقب في العجلة الخلفية.",
+            "es": "Tengo un [pinchazo] en la rueda de atrás.",
+            "ca": "Tinc una [punxada] a la roda del darrere.",
+            "it": "Ho una [foratura] alla ruota posteriore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I always carry a kit in case of a puncture.",
+            "fr": "Je porte toujours un kit au cas où j'aurais une crevaison.",
+            "ar": "أحمل دائمًا عدّة إصلاح في حال حدوث ثقب.",
+            "es": "Siempre llevo un kit por si hay un [pinchazo].",
+            "ca": "Sempre porto un kit per si hi ha una [punxada].",
+            "it": "Porto sempre un kit, nel caso ci sia una [foratura]."
+          }
+        }
       ]
     },
     {
@@ -249,71 +541,78 @@
       "packs": [],
       "note": "In Catalonia the signs say 'vianants', not 'peatones'. The Spanish word is 'peatón' or 'peatona' for a woman.",
       "forms": {
-        "en": {"lemma": "pedestrian"},
-        "fr": {"lemma": "piéton", "gender": "m", "article": "le"},
-        "ar": {"lemma": "ماشٍ", "vocalized": "مَاشٍ", "gender": "m"},
-        "es": {"lemma": "peatón", "gender": "mf", "article": "el", "plural": "peatones", "ipa": "peaˈton"},
-        "ca": {"lemma": "vianant", "gender": "mf", "article": "el", "plural": "vianants", "ipa": "vjəˈnan"},
-        "it": {"lemma": "pedone", "gender": "mf", "article": "il", "plural": "pedoni", "ipa": "peˈdone"}
+        "en": {
+          "lemma": "pedestrian"
+        },
+        "fr": {
+          "lemma": "piéton",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ماشٍ",
+          "vocalized": "مَاشٍ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "peatón",
+          "gender": "mf",
+          "article": "el",
+          "plural": "peatones",
+          "ipa": "peaˈton"
+        },
+        "ca": {
+          "lemma": "vianant",
+          "gender": "mf",
+          "article": "el",
+          "plural": "vianants",
+          "ipa": "vjəˈnan"
+        },
+        "it": {
+          "lemma": "pedone",
+          "gender": "mf",
+          "article": "il",
+          "plural": "pedoni",
+          "ipa": "peˈdone"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "peatón ~ piéton, both from Latin 'pedo' (foot)."},
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'peatón' vs Catalan 'vianant' (from 'via', road). Different roots. Use 'vianant' in Catalan."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "peatón ~ piéton, both from Latin 'pedo' (foot)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'peatón' vs Catalan 'vianant' (from 'via', road). Different roots. Use 'vianant' in Catalan."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Pedestrians have priority on this crossing.",
-          "fr": "Les piétons ont la priorité sur ce passage.",
-          "ar": "للمشاة الأولوية في هذا المعبر.",
-          "es": "Los [peatones] tienen preferencia en este paso.",
-          "ca": "Els [vianants] tenen prioritat en aquest pas.",
-          "it": "I [pedoni] hanno la precedenza su queste strisce."}},
-        {"register": "informal", "text": {
-          "en": "Careful with the pedestrian, he crosses without looking.",
-          "fr": "Attention au piéton, il traverse sans regarder.",
-          "ar": "احذر من المشاة، فهو يعبر دون أن ينظر.",
-          "es": "Cuidado con el [peatón], que cruza sin mirar.",
-          "ca": "Ves amb compte amb el [vianant], que creua sense mirar.",
-          "it": "Attenzione al [pedone], che attraversa senza guardare."}}
-      ]
-    },
-    {
-      "id": "transport.sidewalk",
-      "subtheme": "bike_walk",
-      "pos": "noun",
-      "cefr": "A1",
-      "freq": 2,
-      "emoji": "🧱",
-      "gloss_en": "pavement, sidewalk",
-      "packs": [],
-      "note": "Spanish 'acera' and Catalan 'vorera' are different words. Italian 'marciapiede' is the pavement; in Italy the bike is not allowed on it.",
-      "forms": {
-        "en": {"lemma": "pavement", "alt": ["sidewalk"]},
-        "fr": {"lemma": "trottoir", "gender": "m", "article": "le"},
-        "ar": {"lemma": "رصيف", "vocalized": "رَصِيف", "gender": "m"},
-        "es": {"lemma": "acera", "gender": "f", "article": "la", "plural": "aceras", "ipa": "aˈseɾa"},
-        "ca": {"lemma": "vorera", "gender": "f", "article": "la", "plural": "voreres", "ipa": "buˈɾeɾə"},
-        "it": {"lemma": "marciapiede", "gender": "m", "article": "il", "plural": "marciapiedi", "ipa": "marʧaˈpjɛde"}
-      },
-      "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "acera / vorera: the Spanish and Catalan words do not match."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'trottoir' has no relation to 'acera'."}
-      ],
-      "examples": [
-        {"register": "neutral", "text": {
-          "en": "Walk on the pavement, not in the street.",
-          "fr": "Marche sur le trottoir, pas dans la rue.",
-          "ar": "امشِ على الرصيف، لا في الشارع.",
-          "es": "Camina por la [acera], no por la calle.",
-          "ca": "Camina per la [vorera], no pel carrer.",
-          "it": "Cammina sul [marciapiede], non per strada."}},
-        {"register": "neutral", "text": {
-          "en": "The pavement is under works, cross to the other side.",
-          "fr": "Le trottoir est en travaux, traverse de l'autre côté.",
-          "ar": "الرصيف في الأشغال، اعبر إلى الجهة الأخرى.",
-          "es": "La [acera] está en obras, cruza al otro lado.",
-          "ca": "La [vorera] està en obres, creua a l'altra banda.",
-          "it": "Il [marciapiede] è in lavori, attraversa dall'altra parte."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Pedestrians have priority on this crossing.",
+            "fr": "Les piétons ont la priorité sur ce passage.",
+            "ar": "للمشاة الأولوية في هذا المعبر.",
+            "es": "Los [peatones] tienen preferencia en este paso.",
+            "ca": "Els [vianants] tenen prioritat en aquest pas.",
+            "it": "I [pedoni] hanno la precedenza su queste strisce."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Careful with the pedestrian, he crosses without looking.",
+            "fr": "Attention au piéton, il traverse sans regarder.",
+            "ar": "احذر من المشاة، فهو يعبر دون أن ينظر.",
+            "es": "Cuidado con el [peatón], que cruza sin mirar.",
+            "ca": "Ves amb compte amb el [vianant], que creua sense mirar.",
+            "it": "Attenzione al [pedone], che attraversa senza guardare."
+          }
+        }
       ]
     },
     {
@@ -324,35 +623,87 @@
       "freq": 4,
       "emoji": "🦓",
       "gloss_en": "pedestrian crossing, zebra crossing",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Italy's 'strisce pedonali' are literally 'pedestrian stripes'. Spain's 'paso de cebra' is the zebra crossing. Catalan 'pas de vianants' is the official word.",
       "forms": {
-        "en": {"lemma": "pedestrian crossing", "alt": ["zebra crossing"]},
-        "fr": {"lemma": "passage piéton", "gender": "m", "article": "le"},
-        "ar": {"lemma": "معبر المشاة", "vocalized": "مَعْبَر الْمُشَاة", "gender": "m"},
-        "es": {"lemma": "paso de cebra", "gender": "m", "article": "el", "plural": "pasos de cebra", "ipa": "ˈpaso ðe ˈθeβɾa", "alt": ["paso de peatones"]},
-        "ca": {"lemma": "pas de vianants", "gender": "m", "article": "el", "plural": "passos de vianants", "ipa": "pas ðə vjəˈnants"},
-        "it": {"lemma": "strisce pedonali", "gender": "f", "article": "le", "plural": "strisce pedonali", "ipa": "ˈstrife pedoˈnali"}
+        "en": {
+          "lemma": "pedestrian crossing",
+          "alt": [
+            "zebra crossing"
+          ]
+        },
+        "fr": {
+          "lemma": "passage piéton",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "معبر المشاة",
+          "vocalized": "مَعْبَر الْمُشَاة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "paso de cebra",
+          "gender": "m",
+          "article": "el",
+          "plural": "pasos de cebra",
+          "ipa": "ˈpaso ðe ˈθeβɾa",
+          "alt": [
+            "paso de peatones"
+          ]
+        },
+        "ca": {
+          "lemma": "pas de vianants",
+          "gender": "m",
+          "article": "el",
+          "plural": "passos de vianants",
+          "ipa": "pas ðə vjəˈnants"
+        },
+        "it": {
+          "lemma": "strisce pedonali",
+          "gender": "f",
+          "article": "le",
+          "plural": "strisce pedonali",
+          "ipa": "ˈstrife pedoˈnali"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'cebra' (zebra) and Italian 'strisce' (stripes) use different images for the same crossing."},
-        {"a": "es", "b": "ca", "type": "partial_cognate", "note": "paso / pas: the same word for 'step' or 'passage'. The rest differs."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'cebra' (zebra) and Italian 'strisce' (stripes) use different images for the same crossing."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "paso / pas: the same word for 'step' or 'passage'. The rest differs."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "Cross at the zebra crossing, it's safer.",
-          "fr": "Traverse au passage piéton, c'est plus sûr.",
-          "ar": "اعبر من المعبر، فهو أكثر أمانًا.",
-          "es": "Cruza por el [paso de cebra], que es más seguro.",
-          "ca": "Creua pel [pas de vianants], que és més segur.",
-          "it": "Attraversa sulle [strisce pedonali], che è più sicuro."}},
-        {"register": "neutral", "text": {
-          "en": "The crossing is right in front of the station.",
-          "fr": "Le passage piéton est juste devant la gare.",
-          "ar": "المعبر أمام المحطة مباشرة.",
-          "es": "El [paso de cebra] está justo delante de la estación.",
-          "ca": "El [pas de vianants] és just davant de l'estació.",
-          "it": "Le [strisce pedonali] sono proprio davanti alla stazione."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Cross at the zebra crossing, it's safer.",
+            "fr": "Traverse au passage piéton, c'est plus sûr.",
+            "ar": "اعبر من المعبر، فهو أكثر أمانًا.",
+            "es": "Cruza por el [paso de cebra], que es más seguro.",
+            "ca": "Creua pel [pas de vianants], que és més segur.",
+            "it": "Attraversa sulle [strisce pedonali], che è più sicuro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The crossing is right in front of the station.",
+            "fr": "Le passage piéton est juste devant la gare.",
+            "ar": "المعبر أمام المحطة مباشرة.",
+            "es": "El [paso de cebra] está justo delante de la estación.",
+            "ca": "El [pas de vianants] és just davant de l'estació.",
+            "it": "Le [strisce pedonali] sono proprio davanti alla stazione."
+          }
+        }
       ]
     },
     {
@@ -366,33 +717,72 @@
       "packs": [],
       "note": "Use 'caminar' for a walk you take for its own sake or a longer route. For getting from A to B nearby, 'ir a pie' is more natural in Spain.",
       "forms": {
-        "en": {"lemma": "walk"},
-        "fr": {"lemma": "marcher"},
-        "ar": {"lemma": "مشى", "vocalized": "يَمْشِي"},
-        "es": {"lemma": "caminar", "ipa": "kamiˈnaɾ"},
-        "ca": {"lemma": "caminar", "ipa": "kəmiˈnaɾ"},
-        "it": {"lemma": "camminare", "ipa": "kammiˈnaɾe"}
+        "en": {
+          "lemma": "walk"
+        },
+        "fr": {
+          "lemma": "marcher"
+        },
+        "ar": {
+          "lemma": "مشى",
+          "vocalized": "يَمْشِي"
+        },
+        "es": {
+          "lemma": "caminar",
+          "ipa": "kamiˈnaɾ"
+        },
+        "ca": {
+          "lemma": "caminar",
+          "ipa": "kəmiˈnaɾ"
+        },
+        "it": {
+          "lemma": "camminare",
+          "ipa": "kammiˈnaɾe"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "caminar, the same word."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "caminar ~ camminare, both from the Latin 'caminus' (road)."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'marcher' (to march, to walk) is unrelated. Don't use 'marcher' for a long walk in Spanish."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "caminar, the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "caminar ~ camminare, both from the Latin 'caminus' (road)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'marcher' (to march, to walk) is unrelated. Don't use 'marcher' for a long walk in Spanish."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "I like walking through the neighbourhood.",
-          "fr": "J'aime marcher dans le quartier.",
-          "ar": "أحب المشي في الحي.",
-          "es": "Me gusta [caminar] por el barrio.",
-          "ca": "M'agrada [caminar] pel barri.",
-          "it": "Mi piace [camminare] per il quartiere."}},
-        {"register": "informal", "text": {
-          "en": "We can walk to the square, can't we?",
-          "fr": "On peut aller à la place à pied, non ?",
-          "ar": "يمكننا أن نمشي إلى الساحة، أليس كذلك؟",
-          "es": "Podemos [caminar] hasta la plaza, ¿no?",
-          "ca": "Podem [caminar] fins a la plaça, oi?",
-          "it": "Possiamo [camminare] fino alla piazza, no?"}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I like walking through the neighbourhood.",
+            "fr": "J'aime marcher dans le quartier.",
+            "ar": "أحب المشي في الحي.",
+            "es": "Me gusta [caminar] por el barrio.",
+            "ca": "M'agrada [caminar] pel barri.",
+            "it": "Mi piace [camminare] per il quartiere."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We can walk to the square, can't we?",
+            "fr": "On peut aller à la place à pied, non ?",
+            "ar": "يمكننا أن نمشي إلى الساحة، أليس كذلك؟",
+            "es": "Podemos [caminar] hasta la plaza, ¿no?",
+            "ca": "Podem [caminar] fins a la plaça, oi?",
+            "it": "Possiamo [camminare] fino alla piazza, no?"
+          }
+        }
       ]
     },
     {
@@ -406,25 +796,68 @@
       "packs": [],
       "note": "Barcelona's public bike share is 'Bicing', a Catalan name used across Spanish too. Elsewhere, companies run their own bikes through an app.",
       "forms": {
-        "en": {"lemma": "bike sharing", "alt": ["bike share"]},
-        "fr": {"lemma": "vélo en libre-service", "gender": "m", "article": "le"},
-        "ar": {"lemma": "خدمة الدراجات المشتركة", "vocalized": "خِدْمَة الدَّرَّاجَات الْمُشْتَرَكَة", "gender": "f"},
-        "es": {"lemma": "bicicleta compartida", "gender": "f", "article": "la", "plural": "bicicletas compartidas", "ipa": "biθiˈkleta kompaɾˈtiða"},
-        "ca": {"lemma": "Bicing", "gender": "m", "article": "el", "ipa": "ˈbisiŋ"},
-        "it": {"lemma": "bike sharing", "gender": "m", "article": "il", "ipa": "ˈbaik ˈʃɛaɾiŋ"}
+        "en": {
+          "lemma": "bike sharing",
+          "alt": [
+            "bike share"
+          ]
+        },
+        "fr": {
+          "lemma": "vélo en libre-service",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "خدمة الدراجات المشتركة",
+          "vocalized": "خِدْمَة الدَّرَّاجَات الْمُشْتَرَكَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "bicicleta compartida",
+          "gender": "f",
+          "article": "la",
+          "plural": "bicicletas compartidas",
+          "ipa": "biθiˈkleta kompaɾˈtiða"
+        },
+        "ca": {
+          "lemma": "Bicing",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈbisiŋ"
+        },
+        "it": {
+          "lemma": "bike sharing",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈbaik ˈʃɛaɾiŋ"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Barcelona's 'Bicing' is a brand name, which Spanish says as 'bicicleta compartida' in general."},
-        {"a": "es", "b": "en", "type": "calque", "note": "'Bicicleta compartida' is a translation of 'shared bike'. The English 'bike sharing' is the source."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Barcelona's 'Bicing' is a brand name, which Spanish says as 'bicicleta compartida' in general."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "calque",
+          "note": "'Bicicleta compartida' is a translation of 'shared bike'. The English 'bike sharing' is the source."
+        }
       ],
       "examples": [
-        {"register": "neutral", "text": {
-          "en": "There's a bike-share station in front of the metro.",
-          "fr": "Il y a une station de vélos en libre-service devant le métro.",
-          "ar": "هناك محطة للدراجات المشتركة أمام المترو.",
-          "es": "Hay una estación de [bicicleta compartida] delante del metro.",
-          "ca": "Hi ha una estació de [Bicing] davant del metro.",
-          "it": "C'è una stazione di [bike sharing] davanti alla metro."}}
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There's a bike-share station in front of the metro.",
+            "fr": "Il y a une station de vélos en libre-service devant le métro.",
+            "ar": "هناك محطة للدراجات المشتركة أمام المترو.",
+            "es": "Hay una estación de [bicicleta compartida] delante del metro.",
+            "ca": "Hi ha una estació de [Bicing] davant del metro.",
+            "it": "C'è una stazione di [bike sharing] davanti alla metro."
+          }
+        }
       ]
     }
   ]

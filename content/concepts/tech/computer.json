@@ -12,36 +12,100 @@
       "gloss_en": "computer",
       "note": "In Spain 'ordenador' (a laptop is 'portátil'). Latin American Spanish says 'computadora'. In Italy people say 'il computer' or 'il pc'.",
       "forms": {
-        "en": {"lemma": "computer"},
-        "fr": {"lemma": "ordinateur", "gender": "m", "article": "l'"},
-        "ar": {"lemma": "حاسوب", "vocalized": "حَاسُوب", "gender": "m"},
-        "es": {"lemma": "ordenador", "gender": "m", "article": "el", "plural": "ordenadores", "ipa": "oɾðenaˈðoɾ"},
-        "ca": {"lemma": "ordinador", "gender": "m", "article": "l'", "plural": "ordinadors", "ipa": "oɾðinəˈðaɾ"},
-        "it": {"lemma": "computer", "gender": "m", "article": "il", "plural": "computer", "ipa": "komˈpjuter", "alt": ["pc"]}
+        "en": {
+          "lemma": "computer"
+        },
+        "fr": {
+          "lemma": "ordinateur",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "حاسوب",
+          "vocalized": "حَاسُوب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ordenador",
+          "gender": "m",
+          "article": "el",
+          "plural": "ordenadores",
+          "ipa": "oɾðenaˈðoɾ"
+        },
+        "ca": {
+          "lemma": "ordinador",
+          "gender": "m",
+          "article": "l'",
+          "plural": "ordinadors",
+          "ipa": "oɾðinəˈðaɾ"
+        },
+        "it": {
+          "lemma": "computer",
+          "gender": "m",
+          "article": "il",
+          "plural": "computer",
+          "ipa": "komˈpjuter",
+          "alt": [
+            "pc"
+          ]
+        }
       },
       "etymology": [
-        {"langs": ["es", "ca"], "source_lang": "fr", "form": "ordinateur", "gloss": "computer", "note": "Spanish and Catalan adapted the French coinage 'ordinateur', which is not a Latin cognate of the English word.", "confidence": "medium"}
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "fr",
+          "form": "ordinateur",
+          "gloss": "computer",
+          "note": "Spanish and Catalan adapted the French coinage 'ordinateur', which is not a Latin cognate of the English word.",
+          "confidence": "medium"
+        }
       ],
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "ordenador ~ ordinador."},
-        {"a": "es", "b": "fr", "type": "loan", "note": "ordenador is adapted from French 'ordinateur'. Your French gives you this one."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish ordenador vs Italian computer, an English word. Don't say 'ordinatore' in Italy, it sounds unusual."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ordenador ~ ordinador."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "loan",
+          "note": "ordenador is adapted from French 'ordinateur'. Your French gives you this one."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish ordenador vs Italian computer, an English word. Don't say 'ordinatore' in Italy, it sounds unusual."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Can I use your computer for ten minutes?",
-          "fr": "Je peux utiliser ton ordinateur dix minutes ?",
-          "ar": "هل يمكنني استخدام حاسوبك عشر دقائق؟",
-          "es": "¿Puedo usar tu [ordenador] diez minutos?",
-          "ca": "Puc fer servir el teu [ordinador] deu minuts?",
-          "it": "Posso usare il tuo [computer] per dieci minuti?"}},
-        {"register": "neutral", "text": {
-          "en": "My computer is very old, it takes ages to start.",
-          "fr": "Mon ordinateur est très vieux, il met une éternité à démarrer.",
-          "ar": "حاسوبي قديم جدًّا، ويستغرق وقتًا طويلًا حتى يبدأ العمل.",
-          "es": "Mi [ordenador] es muy viejo, tarda una eternidad en arrancar.",
-          "ca": "El meu [ordinador] és molt vell, triga una eternitat a arrencar.",
-          "it": "Il mio [computer] è molto vecchio, ci mette un'eternità ad accendersi."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I use your computer for ten minutes?",
+            "fr": "Je peux utiliser ton ordinateur dix minutes ?",
+            "ar": "هل يمكنني استخدام حاسوبك عشر دقائق؟",
+            "es": "¿Puedo usar tu [ordenador] diez minutos?",
+            "ca": "Puc fer servir el teu [ordinador] deu minuts?",
+            "it": "Posso usare il tuo [computer] per dieci minuti?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My computer is very old, it takes ages to start.",
+            "fr": "Mon ordinateur est très vieux, il met une éternité à démarrer.",
+            "ar": "حاسوبي قديم جدًّا، ويستغرق وقتًا طويلًا حتى يبدأ العمل.",
+            "es": "Mi [ordenador] es muy viejo, tarda una eternidad en arrancar.",
+            "ca": "El meu [ordinador] és molt vell, triga una eternitat a arrencar.",
+            "it": "Il mio [computer] è molto vecchio, ci mette un'eternità ad accendersi."
+          }
+        }
       ]
     },
     {
@@ -54,33 +118,85 @@
       "gloss_en": "laptop",
       "note": "Trap for French speakers: in French 'un portable' is a mobile phone. In Spain and Catalonia 'portátil' / 'portàtil' is always a laptop, so never call your phone 'el portátil'.",
       "forms": {
-        "en": {"lemma": "laptop"},
-        "fr": {"lemma": "ordinateur portable", "gender": "m", "article": "l'", "plural": "ordinateurs portables"},
-        "ar": {"lemma": "حاسوب محمول", "vocalized": "حَاسُوب مَحْمُول", "gender": "m"},
-        "es": {"lemma": "portátil", "gender": "m", "article": "el", "plural": "portátiles", "ipa": "poɾˈtatil"},
-        "ca": {"lemma": "portàtil", "gender": "m", "article": "el", "plural": "portàtils", "ipa": "poɾˈtatil"},
-        "it": {"lemma": "portatile", "gender": "m", "article": "il", "plural": "portatili", "ipa": "portaˈtiːle"}
+        "en": {
+          "lemma": "laptop"
+        },
+        "fr": {
+          "lemma": "ordinateur portable",
+          "gender": "m",
+          "article": "l'",
+          "plural": "ordinateurs portables"
+        },
+        "ar": {
+          "lemma": "حاسوب محمول",
+          "vocalized": "حَاسُوب مَحْمُول",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "portátil",
+          "gender": "m",
+          "article": "el",
+          "plural": "portátiles",
+          "ipa": "poɾˈtatil"
+        },
+        "ca": {
+          "lemma": "portàtil",
+          "gender": "m",
+          "article": "el",
+          "plural": "portàtils",
+          "ipa": "poɾˈtatil"
+        },
+        "it": {
+          "lemma": "portatile",
+          "gender": "m",
+          "article": "il",
+          "plural": "portatili",
+          "ipa": "portaˈtiːle"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "false_friend", "note": "Spanish 'portátil' (laptop) looks like French 'portable' (mobile phone). Say 'móvil' for your phone in Spain."},
-        {"a": "it", "b": "fr", "type": "false_friend", "note": "Italian 'portatile' is a laptop, French 'portable' is a phone. Same trap."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "portátil ~ portàtil."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Spanish 'portátil' (laptop) looks like French 'portable' (mobile phone). Say 'móvil' for your phone in Spain."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Italian 'portatile' is a laptop, French 'portable' is a phone. Same trap."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "portátil ~ portàtil."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I left my laptop at home.",
-          "fr": "J'ai laissé mon ordinateur portable à la maison.",
-          "ar": "تركت حاسوبي المحمول في البيت.",
-          "es": "Me he dejado el [portátil] en casa.",
-          "ca": "M'he deixat el [portàtil] a casa.",
-          "it": "Ho lasciato il [portatile] a casa."}},
-        {"register": "neutral", "text": {
-          "en": "Do you need a laptop for the course?",
-          "fr": "Il faut un ordinateur portable pour le cours ?",
-          "ar": "هل تحتاج إلى حاسوب محمول للدورة؟",
-          "es": "¿Hace falta [portátil] para el curso?",
-          "ca": "Cal [portàtil] per al curs?",
-          "it": "Serve il [portatile] per il corso?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I left my laptop at home.",
+            "fr": "J'ai laissé mon ordinateur portable à la maison.",
+            "ar": "تركت حاسوبي المحمول في البيت.",
+            "es": "Me he dejado el [portátil] en casa.",
+            "ca": "M'he deixat el [portàtil] a casa.",
+            "it": "Ho lasciato il [portatile] a casa."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you need a laptop for the course?",
+            "fr": "Il faut un ordinateur portable pour le cours ?",
+            "ar": "هل تحتاج إلى حاسوب محمول للدورة؟",
+            "es": "¿Hace falta [portátil] para el curso?",
+            "ca": "Cal [portàtil] per al curs?",
+            "it": "Serve il [portatile] per il corso?"
+          }
+        }
       ]
     },
     {
@@ -91,36 +207,88 @@
       "freq": 5,
       "emoji": "🔌",
       "gloss_en": "charger",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Italians say 'il caricabatterie', which is also the word for the plug adapter's charger. The EU has moved most phones to USB-C, so check which cable your phone takes before you buy.",
       "forms": {
-        "en": {"lemma": "charger"},
-        "fr": {"lemma": "chargeur", "gender": "m", "article": "le", "plural": "chargeurs"},
-        "ar": {"lemma": "شاحن", "vocalized": "شَاحِن", "gender": "m"},
-        "es": {"lemma": "cargador", "gender": "m", "article": "el", "plural": "cargadores", "ipa": "kaɾɣaˈðoɾ"},
-        "ca": {"lemma": "carregador", "gender": "m", "article": "el", "plural": "carregadors", "ipa": "kəɾəɣəˈðaɾ"},
-        "it": {"lemma": "caricabatterie", "gender": "m", "article": "il", "plural": "caricabatterie", "ipa": "karikabatˈteːrje"}
+        "en": {
+          "lemma": "charger"
+        },
+        "fr": {
+          "lemma": "chargeur",
+          "gender": "m",
+          "article": "le",
+          "plural": "chargeurs"
+        },
+        "ar": {
+          "lemma": "شاحن",
+          "vocalized": "شَاحِن",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cargador",
+          "gender": "m",
+          "article": "el",
+          "plural": "cargadores",
+          "ipa": "kaɾɣaˈðoɾ"
+        },
+        "ca": {
+          "lemma": "carregador",
+          "gender": "m",
+          "article": "el",
+          "plural": "carregadors",
+          "ipa": "kəɾəɣəˈðaɾ"
+        },
+        "it": {
+          "lemma": "caricabatterie",
+          "gender": "m",
+          "article": "il",
+          "plural": "caricabatterie",
+          "ipa": "karikabatˈteːrje"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "cargador ~ carregador."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "cargador ~ chargeur."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "cargador vs caricabatterie. Italians never say 'cargatore'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cargador ~ carregador."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cargador ~ chargeur."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "cargador vs caricabatterie. Italians never say 'cargatore'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Have you got a charger I can borrow?",
-          "fr": "Tu as un chargeur que je peux emprunter ?",
-          "ar": "هل عندك شاحن أستعيره؟",
-          "es": "¿Tienes un [cargador] que me puedas dejar?",
-          "ca": "Tens un [carregador] que em puguis deixar?",
-          "it": "Hai un [caricabatterie] che mi puoi prestare?"}},
-        {"register": "neutral", "text": {
-          "en": "Where can I buy a charger that fits this phone?",
-          "fr": "Où peut-on acheter un chargeur compatible avec ce téléphone ?",
-          "ar": "أين يمكنني شراء شاحن يناسب هذا الهاتف؟",
-          "es": "¿Dónde puedo comprar un [cargador] para este móvil?",
-          "ca": "On puc comprar un [carregador] per a aquest mòbil?",
-          "it": "Dove posso comprare un [caricabatterie] per questo telefono?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Have you got a charger I can borrow?",
+            "fr": "Tu as un chargeur que je peux emprunter ?",
+            "ar": "هل عندك شاحن أستعيره؟",
+            "es": "¿Tienes un [cargador] que me puedas dejar?",
+            "ca": "Tens un [carregador] que em puguis deixar?",
+            "it": "Hai un [caricabatterie] che mi puoi prestare?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where can I buy a charger that fits this phone?",
+            "fr": "Où peut-on acheter un chargeur compatible avec ce téléphone ?",
+            "ar": "أين يمكنني شراء شاحن يناسب هذا الهاتف؟",
+            "es": "¿Dónde puedo comprar un [cargador] para este móvil?",
+            "ca": "On puc comprar un [carregador] per a aquest mòbil?",
+            "it": "Dove posso comprare un [caricabatterie] per questo telefono?"
+          }
+        }
       ]
     },
     {
@@ -131,36 +299,94 @@
       "freq": 5,
       "emoji": "🔌",
       "gloss_en": "socket (electrical outlet)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spain: 'enchufe' (also slang for having useful connections). Catalonia: 'endoll'. Italy: 'presa' is the socket, 'spina' is the plug. In French the socket is 'la prise'.",
       "forms": {
-        "en": {"lemma": "socket"},
-        "fr": {"lemma": "prise", "gender": "f", "article": "la", "plural": "prises"},
-        "ar": {"lemma": "مقبس", "vocalized": "مِقْبَس", "gender": "m"},
-        "es": {"lemma": "enchufe", "gender": "m", "article": "el", "plural": "enchufes", "ipa": "enˈtʃufe", "alt": ["toma de corriente"]},
-        "ca": {"lemma": "endoll", "gender": "m", "article": "l'", "plural": "endolls", "ipa": "ənˈdɔʎ"},
-        "it": {"lemma": "presa", "gender": "f", "article": "la", "plural": "prese", "ipa": "ˈpreːsa", "alt": ["presa di corrente"]}
+        "en": {
+          "lemma": "socket"
+        },
+        "fr": {
+          "lemma": "prise",
+          "gender": "f",
+          "article": "la",
+          "plural": "prises"
+        },
+        "ar": {
+          "lemma": "مقبس",
+          "vocalized": "مِقْبَس",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "enchufe",
+          "gender": "m",
+          "article": "el",
+          "plural": "enchufes",
+          "ipa": "enˈtʃufe",
+          "alt": [
+            "toma de corriente"
+          ]
+        },
+        "ca": {
+          "lemma": "endoll",
+          "gender": "m",
+          "article": "l'",
+          "plural": "endolls",
+          "ipa": "ənˈdɔʎ"
+        },
+        "it": {
+          "lemma": "presa",
+          "gender": "f",
+          "article": "la",
+          "plural": "prese",
+          "ipa": "ˈpreːsa",
+          "alt": [
+            "presa di corrente"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "enchufe vs endoll. Don't say 'enchufe' in Catalan."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "enchufe and prise name the same socket, but the words have different roots."},
-        {"a": "it", "b": "fr", "type": "partial_cognate", "note": "presa ~ prise: both from a Latin word for 'taking hold', but in Italian a 'presa' is the socket and the plug is 'spina'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "enchufe vs endoll. Don't say 'enchufe' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "enchufe and prise name the same socket, but the words have different roots."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "presa ~ prise: both from a Latin word for 'taking hold', but in Italian a 'presa' is the socket and the plug is 'spina'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Is there a socket near the bed?",
-          "fr": "Il y a une prise près du lit ?",
-          "ar": "هل يوجد مقبس قرب السرير؟",
-          "es": "¿Hay algún [enchufe] cerca de la cama?",
-          "ca": "Hi ha algun [endoll] a prop del llit?",
-          "it": "C'è una [presa] vicino al letto?"}},
-        {"register": "neutral", "text": {
-          "en": "Plug the charger into the wall, not into the power strip.",
-          "fr": "Branche le chargeur sur la prise, pas sur la multiprise.",
-          "ar": "وصّل الشاحن بالمقبس مباشرة، لا بالموزّع.",
-          "es": "Conecta el cargador directamente al [enchufe], no a la regleta.",
-          "ca": "Connecta el carregador directament a l'[endoll], no a la regleta.",
-          "it": "Collega il caricabatterie direttamente alla [presa], non alla ciabatta."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is there a socket near the bed?",
+            "fr": "Il y a une prise près du lit ?",
+            "ar": "هل يوجد مقبس قرب السرير؟",
+            "es": "¿Hay algún [enchufe] cerca de la cama?",
+            "ca": "Hi ha algun [endoll] a prop del llit?",
+            "it": "C'è una [presa] vicino al letto?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Plug the charger into the wall, not into the power strip.",
+            "fr": "Branche le chargeur sur la prise, pas sur la multiprise.",
+            "ar": "وصّل الشاحن بالمقبس مباشرة، لا بالموزّع.",
+            "es": "Conecta el cargador directamente al [enchufe], no a la regleta.",
+            "ca": "Connecta el carregador directament a l'[endoll], no a la regleta.",
+            "it": "Collega il caricabatterie direttamente alla [presa], non alla ciabatta."
+          }
+        }
       ]
     },
     {
@@ -171,35 +397,82 @@
       "freq": 4,
       "emoji": "🔌",
       "gloss_en": "travel adapter (plug adapter)",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spain and Italy use round two-pin plugs (types C, F, L). A UK or US plug needs an adapter, so bring one or buy it in a supermarket or electronics shop before you need it.",
       "forms": {
-        "en": {"lemma": "travel adapter"},
-        "fr": {"lemma": "adaptateur", "gender": "m", "article": "l'", "plural": "adaptateurs"},
-        "ar": {"lemma": "محوّل كهربائي", "vocalized": "مُحَوِّل كَهْرَبَائِيّ", "gender": "m"},
-        "es": {"lemma": "adaptador", "gender": "m", "article": "el", "plural": "adaptadores", "ipa": "aðaptaˈðoɾ"},
-        "ca": {"lemma": "adaptador", "gender": "m", "article": "l'", "plural": "adaptadors", "ipa": "ədaptəˈðaɾ"},
-        "it": {"lemma": "adattatore", "gender": "m", "article": "l'", "plural": "adattatori", "ipa": "adattaˈtoːre"}
+        "en": {
+          "lemma": "travel adapter"
+        },
+        "fr": {
+          "lemma": "adaptateur",
+          "gender": "m",
+          "article": "l'",
+          "plural": "adaptateurs"
+        },
+        "ar": {
+          "lemma": "محوّل كهربائي",
+          "vocalized": "مُحَوِّل كَهْرَبَائِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "adaptador",
+          "gender": "m",
+          "article": "el",
+          "plural": "adaptadores",
+          "ipa": "aðaptaˈðoɾ"
+        },
+        "ca": {
+          "lemma": "adaptador",
+          "gender": "m",
+          "article": "l'",
+          "plural": "adaptadors",
+          "ipa": "ədaptəˈðaɾ"
+        },
+        "it": {
+          "lemma": "adattatore",
+          "gender": "m",
+          "article": "l'",
+          "plural": "adattatori",
+          "ipa": "adattaˈtoːre"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "adaptador ~ adaptateur."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "adaptador ~ adattatore."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "adaptador ~ adaptateur."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "adaptador ~ adattatore."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Don't forget the travel adapter, the sockets here are different.",
-          "fr": "N'oublie pas l'adaptateur, les prises ici sont différentes.",
-          "ar": "لا تنسَ المحوّل الكهربائي، فالمقابس هنا مختلفة.",
-          "es": "No olvides el [adaptador], que los enchufes son distintos.",
-          "ca": "No oblidis l'[adaptador], que els endolls són diferents.",
-          "it": "Non dimenticare l'[adattatore], le prese qui sono diverse."}},
-        {"register": "neutral", "text": {
-          "en": "I need an adapter for my UK plug.",
-          "fr": "J'ai besoin d'un adaptateur pour ma fiche anglaise.",
-          "ar": "أحتاج إلى محوّل لقابس بريطاني.",
-          "es": "Necesito un [adaptador] para el enchufe inglés.",
-          "ca": "Necessito un [adaptador] per a l'endoll britànic.",
-          "it": "Mi serve un [adattatore] per la spina inglese."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't forget the travel adapter, the sockets here are different.",
+            "fr": "N'oublie pas l'adaptateur, les prises ici sont différentes.",
+            "ar": "لا تنسَ المحوّل الكهربائي، فالمقابس هنا مختلفة.",
+            "es": "No olvides el [adaptador], que los enchufes son distintos.",
+            "ca": "No oblidis l'[adaptador], que els endolls són diferents.",
+            "it": "Non dimenticare l'[adattatore], le prese qui sono diverse."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need an adapter for my UK plug.",
+            "fr": "J'ai besoin d'un adaptateur pour ma fiche anglaise.",
+            "ar": "أحتاج إلى محوّل لقابس بريطاني.",
+            "es": "Necesito un [adaptador] para el enchufe inglés.",
+            "ca": "Necessito un [adaptador] per a l'endoll britànic.",
+            "it": "Mi serve un [adattatore] per la spina inglese."
+          }
+        }
       ]
     },
     {
@@ -212,32 +485,79 @@
       "gloss_en": "keyboard",
       "note": "Spanish keyboards have a Ñ key. If the letters are wrong, check the keyboard layout in the settings. Italian 'tastiera' also means a piano keyboard.",
       "forms": {
-        "en": {"lemma": "keyboard"},
-        "fr": {"lemma": "clavier", "gender": "m", "article": "le", "plural": "claviers"},
-        "ar": {"lemma": "لوحة المفاتيح", "vocalized": "لَوْحَة المَفَاتِيح", "gender": "f"},
-        "es": {"lemma": "teclado", "gender": "m", "article": "el", "plural": "teclados", "ipa": "teˈklaðo"},
-        "ca": {"lemma": "teclat", "gender": "m", "article": "el", "plural": "teclats", "ipa": "təˈklat"},
-        "it": {"lemma": "tastiera", "gender": "f", "article": "la", "plural": "tastiere", "ipa": "tasˈtjɛːra"}
+        "en": {
+          "lemma": "keyboard"
+        },
+        "fr": {
+          "lemma": "clavier",
+          "gender": "m",
+          "article": "le",
+          "plural": "claviers"
+        },
+        "ar": {
+          "lemma": "لوحة المفاتيح",
+          "vocalized": "لَوْحَة المَفَاتِيح",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "teclado",
+          "gender": "m",
+          "article": "el",
+          "plural": "teclados",
+          "ipa": "teˈklaðo"
+        },
+        "ca": {
+          "lemma": "teclat",
+          "gender": "m",
+          "article": "el",
+          "plural": "teclats",
+          "ipa": "təˈklat"
+        },
+        "it": {
+          "lemma": "tastiera",
+          "gender": "f",
+          "article": "la",
+          "plural": "tastiere",
+          "ipa": "tasˈtjɛːra"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "teclado ~ teclat."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "teclado vs tastiera. Don't translate 'teclado' into Italian."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "teclado ~ teclat."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "teclado vs tastiera. Don't translate 'teclado' into Italian."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "The keyboard is in English, can you change it?",
-          "fr": "Le clavier est en anglais, tu peux le changer ?",
-          "ar": "لوحة المفاتيح بالإنجليزية، هل يمكنك تغييرها؟",
-          "es": "El [teclado] está en inglés, ¿lo puedes cambiar?",
-          "ca": "El [teclat] està en anglès, el pots canviar?",
-          "it": "La [tastiera] è in inglese, la puoi cambiare?"}},
-        {"register": "neutral", "text": {
-          "en": "Do you have a keyboard for the laptop?",
-          "fr": "Tu as un clavier pour l'ordinateur ?",
-          "ar": "هل عندك لوحة مفاتيح للحاسوب؟",
-          "es": "¿Tienes un [teclado] para el portátil?",
-          "ca": "Tens un [teclat] per al portàtil?",
-          "it": "Hai una [tastiera] per il portatile?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "The keyboard is in English, can you change it?",
+            "fr": "Le clavier est en anglais, tu peux le changer ?",
+            "ar": "لوحة المفاتيح بالإنجليزية، هل يمكنك تغييرها؟",
+            "es": "El [teclado] está en inglés, ¿lo puedes cambiar?",
+            "ca": "El [teclat] està en anglès, el pots canviar?",
+            "it": "La [tastiera] è in inglese, la puoi cambiare?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a keyboard for the laptop?",
+            "fr": "Tu as un clavier pour l'ordinateur ?",
+            "ar": "هل عندك لوحة مفاتيح للحاسوب؟",
+            "es": "¿Tienes un [teclado] para el portátil?",
+            "ca": "Tens un [teclat] per al portàtil?",
+            "it": "Hai una [tastiera] per il portatile?"
+          }
+        }
       ]
     },
     {
@@ -250,32 +570,79 @@
       "gloss_en": "computer mouse",
       "note": "In Spanish 'ratón' is also the animal. In French the device is 'la souris', the same word as the animal. Italians just say 'il mouse'.",
       "forms": {
-        "en": {"lemma": "mouse"},
-        "fr": {"lemma": "souris", "gender": "f", "article": "la", "plural": "souris"},
-        "ar": {"lemma": "فأرة", "vocalized": "فَأْرَة", "gender": "f"},
-        "es": {"lemma": "ratón", "gender": "m", "article": "el", "plural": "ratones", "ipa": "raˈton"},
-        "ca": {"lemma": "ratolí", "gender": "m", "article": "el", "plural": "ratolins", "ipa": "ɾətuˈli"},
-        "it": {"lemma": "mouse", "gender": "m", "article": "il", "plural": "mouse", "ipa": "maus"}
+        "en": {
+          "lemma": "mouse"
+        },
+        "fr": {
+          "lemma": "souris",
+          "gender": "f",
+          "article": "la",
+          "plural": "souris"
+        },
+        "ar": {
+          "lemma": "فأرة",
+          "vocalized": "فَأْرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "ratón",
+          "gender": "m",
+          "article": "el",
+          "plural": "ratones",
+          "ipa": "raˈton"
+        },
+        "ca": {
+          "lemma": "ratolí",
+          "gender": "m",
+          "article": "el",
+          "plural": "ratolins",
+          "ipa": "ɾətuˈli"
+        },
+        "it": {
+          "lemma": "mouse",
+          "gender": "m",
+          "article": "il",
+          "plural": "mouse",
+          "ipa": "maus"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "ratón ~ ratolí, the same root for the animal and the device."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "ratón vs souris. Don't say 'souris' for the mouse in Spain."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ratón ~ ratolí, the same root for the animal and the device."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "ratón vs souris. Don't say 'souris' for the mouse in Spain."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Can I borrow your mouse?",
-          "fr": "Je peux emprunter ta souris ?",
-          "ar": "هل يمكنني استعارة فأرتك؟",
-          "es": "¿Me dejas tu [ratón]?",
-          "ca": "Em deixes el teu [ratolí]?",
-          "it": "Mi presti il tuo [mouse]?"}},
-        {"register": "neutral", "text": {
-          "en": "The mouse doesn't work, the battery is dead.",
-          "fr": "La souris ne marche pas, la pile est morte.",
-          "ar": "الفأرة لا تعمل، فالبطارية نفدت.",
-          "es": "El [ratón] no funciona, se le ha acabado la pila.",
-          "ca": "El [ratolí] no funciona, se li ha acabat la pila.",
-          "it": "Il [mouse] non funziona, è finita la batteria."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I borrow your mouse?",
+            "fr": "Je peux emprunter ta souris ?",
+            "ar": "هل يمكنني استعارة فأرتك؟",
+            "es": "¿Me dejas tu [ratón]?",
+            "ca": "Em deixes el teu [ratolí]?",
+            "it": "Mi presti il tuo [mouse]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The mouse doesn't work, the battery is dead.",
+            "fr": "La souris ne marche pas, la pile est morte.",
+            "ar": "الفأرة لا تعمل، فالبطارية نفدت.",
+            "es": "El [ratón] no funciona, se le ha acabado la pila.",
+            "ca": "El [ratolí] no funciona, se li ha acabat la pila.",
+            "it": "Il [mouse] non funziona, è finita la batteria."
+          }
+        }
       ]
     },
     {
@@ -288,33 +655,85 @@
       "gloss_en": "printer",
       "note": "Spain and Catalonia: 'imprimir' (print) and 'escanear' (scan). Italy: 'stampante' is the printer and 'stampare' the verb.",
       "forms": {
-        "en": {"lemma": "printer"},
-        "fr": {"lemma": "imprimante", "gender": "f", "article": "l'", "plural": "imprimantes"},
-        "ar": {"lemma": "طابعة", "vocalized": "طَابِعَة", "gender": "f"},
-        "es": {"lemma": "impresora", "gender": "f", "article": "la", "plural": "impresoras", "ipa": "impɾeˈsoɾa"},
-        "ca": {"lemma": "impressora", "gender": "f", "article": "la", "plural": "impressores", "ipa": "impɾəˈsoɾə"},
-        "it": {"lemma": "stampante", "gender": "f", "article": "la", "plural": "stampanti", "ipa": "stampanˈtante"}
+        "en": {
+          "lemma": "printer"
+        },
+        "fr": {
+          "lemma": "imprimante",
+          "gender": "f",
+          "article": "l'",
+          "plural": "imprimantes"
+        },
+        "ar": {
+          "lemma": "طابعة",
+          "vocalized": "طَابِعَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "impresora",
+          "gender": "f",
+          "article": "la",
+          "plural": "impresoras",
+          "ipa": "impɾeˈsoɾa"
+        },
+        "ca": {
+          "lemma": "impressora",
+          "gender": "f",
+          "article": "la",
+          "plural": "impressores",
+          "ipa": "impɾəˈsoɾə"
+        },
+        "it": {
+          "lemma": "stampante",
+          "gender": "f",
+          "article": "la",
+          "plural": "stampanti",
+          "ipa": "stampanˈtante"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "impresora ~ impressora."},
-        {"a": "es", "b": "fr", "type": "cognate", "note": "impresora ~ imprimante, both from 'imprimer'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "impresora vs stampante. Italians say 'stampare' for print."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "impresora ~ impressora."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "impresora ~ imprimante, both from 'imprimer'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "impresora vs stampante. Italians say 'stampare' for print."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Is there a printer I can use here?",
-          "fr": "Il y a une imprimante où je peux imprimer ?",
-          "ar": "هل توجد طابعة يمكنني استخدامها هنا؟",
-          "es": "¿Hay alguna [impresora] que pueda usar aquí?",
-          "ca": "Hi ha alguna [impressora] que pugui fer servir aquí?",
-          "it": "C'è una [stampante] che posso usare qui?"}},
-        {"register": "neutral", "text": {
-          "en": "The printer in the library is free for students.",
-          "fr": "L'imprimante de la bibliothèque est gratuite pour les étudiants.",
-          "ar": "الطابعة في المكتبة مجانية للطلاب.",
-          "es": "La [impresora] de la biblioteca es gratis para estudiantes.",
-          "ca": "La [impressora] de la biblioteca és gratuïta per als estudiants.",
-          "it": "La [stampante] della biblioteca è gratis per gli studenti."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is there a printer I can use here?",
+            "fr": "Il y a une imprimante où je peux imprimer ?",
+            "ar": "هل توجد طابعة يمكنني استخدامها هنا؟",
+            "es": "¿Hay alguna [impresora] que pueda usar aquí?",
+            "ca": "Hi ha alguna [impressora] que pugui fer servir aquí?",
+            "it": "C'è una [stampante] che posso usare qui?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The printer in the library is free for students.",
+            "fr": "L'imprimante de la bibliothèque est gratuite pour les étudiants.",
+            "ar": "الطابعة في المكتبة مجانية للطلاب.",
+            "es": "La [impresora] de la biblioteca es gratis para estudiantes.",
+            "ca": "La [impressora] de la biblioteca és gratuïta per als estudiants.",
+            "it": "La [stampante] della biblioteca è gratis per gli studenti."
+          }
+        }
       ]
     },
     {
@@ -327,32 +746,66 @@
       "gloss_en": "to save (a file)",
       "note": "Spain: 'guardar'. Catalonia: 'desar', and 'guardar' sounds foreign there. Italy: 'salvare'. French: 'enregistrer'.",
       "forms": {
-        "en": {"lemma": "save"},
-        "fr": {"lemma": "enregistrer"},
-        "ar": {"lemma": "حفظ", "vocalized": "حَفَظَ"},
-        "es": {"lemma": "guardar", "ipa": "ɣwaɾˈðaɾ"},
-        "ca": {"lemma": "desar", "ipa": "dəˈza"},
-        "it": {"lemma": "salvare", "ipa": "salˈvaːre"}
+        "en": {
+          "lemma": "save"
+        },
+        "fr": {
+          "lemma": "enregistrer"
+        },
+        "ar": {
+          "lemma": "حفظ",
+          "vocalized": "حَفَظَ"
+        },
+        "es": {
+          "lemma": "guardar",
+          "ipa": "ɣwaɾˈðaɾ"
+        },
+        "ca": {
+          "lemma": "desar",
+          "ipa": "dəˈza"
+        },
+        "it": {
+          "lemma": "salvare",
+          "ipa": "salˈvaːre"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "guardar vs desar. Catalan 'guardar' means keep or look after. Use 'desar' for saving a file."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "guardar vs salvare. Italian 'salvare' also means to rescue."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "guardar vs desar. Catalan 'guardar' means keep or look after. Use 'desar' for saving a file."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "guardar vs salvare. Italian 'salvare' also means to rescue."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Save the file before you close it.",
-          "fr": "Enregistre le fichier avant de le fermer.",
-          "ar": "احفظ الملف قبل أن تغلقه.",
-          "es": "[Guarda] el archivo antes de cerrarlo.",
-          "ca": "[Desa] l'arxiu abans de tancar-lo.",
-          "it": "[Salva] il file prima di chiuderlo."}},
-        {"register": "neutral", "text": {
-          "en": "Did you save the document? I'll print it now.",
-          "fr": "Tu as enregistré le document ? Je l'imprime maintenant.",
-          "ar": "هل حفظت المستند؟ سأطبعه الآن.",
-          "es": "¿Has [guardado] el documento? Lo imprimo ahora.",
-          "ca": "Has [desat] el document? L'imprimeixo ara.",
-          "it": "Hai [salvato] il documento? Lo stampo adesso."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Save the file before you close it.",
+            "fr": "Enregistre le fichier avant de le fermer.",
+            "ar": "احفظ الملف قبل أن تغلقه.",
+            "es": "[Guarda] el archivo antes de cerrarlo.",
+            "ca": "[Desa] l'arxiu abans de tancar-lo.",
+            "it": "[Salva] il file prima di chiuderlo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Did you save the document? I'll print it now.",
+            "fr": "Tu as enregistré le document ? Je l'imprime maintenant.",
+            "ar": "هل حفظت المستند؟ سأطبعه الآن.",
+            "es": "¿Has [guardado] el documento? Lo imprimo ahora.",
+            "ca": "Has [desat] el document? L'imprimeixo ara.",
+            "it": "Hai [salvato] il documento? Lo stampo adesso."
+          }
+        }
       ]
     },
     {
@@ -365,32 +818,82 @@
       "gloss_en": "screenshot",
       "note": "Spain and Catalonia say 'captura de pantalla'. Italians say 'lo screenshot' or the more formal 'schermata'.",
       "forms": {
-        "en": {"lemma": "screenshot"},
-        "fr": {"lemma": "capture d'écran", "gender": "f", "article": "la", "plural": "captures d'écran"},
-        "ar": {"lemma": "لقطة شاشة", "vocalized": "لَقْطَة شَاشَة", "gender": "f"},
-        "es": {"lemma": "captura de pantalla", "gender": "f", "article": "la", "plural": "capturas de pantalla", "ipa": "kapˈtuɾa ðe panˈtaʎa"},
-        "ca": {"lemma": "captura de pantalla", "gender": "f", "article": "la", "plural": "captures de pantalla", "ipa": "kəpˈturə ðə pənˈtaʎə"},
-        "it": {"lemma": "screenshot", "gender": "m", "article": "lo", "plural": "screenshot", "ipa": "ˈskriːnʃot", "alt": ["schermata"]}
+        "en": {
+          "lemma": "screenshot"
+        },
+        "fr": {
+          "lemma": "capture d'écran",
+          "gender": "f",
+          "article": "la",
+          "plural": "captures d'écran"
+        },
+        "ar": {
+          "lemma": "لقطة شاشة",
+          "vocalized": "لَقْطَة شَاشَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "captura de pantalla",
+          "gender": "f",
+          "article": "la",
+          "plural": "capturas de pantalla",
+          "ipa": "kapˈtuɾa ðe panˈtaʎa"
+        },
+        "ca": {
+          "lemma": "captura de pantalla",
+          "gender": "f",
+          "article": "la",
+          "plural": "captures de pantalla",
+          "ipa": "kəpˈturə ðə pənˈtaʎə"
+        },
+        "it": {
+          "lemma": "screenshot",
+          "gender": "m",
+          "article": "lo",
+          "plural": "screenshot",
+          "ipa": "ˈskriːnʃot",
+          "alt": [
+            "schermata"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "captura ~ capture, from Latin 'captura'."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "captura de pantalla vs screenshot. Don't translate 'captura' into Italian."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "captura ~ capture, from Latin 'captura'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "captura de pantalla vs screenshot. Don't translate 'captura' into Italian."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Take a screenshot of the code, please.",
-          "fr": "Fais une capture d'écran du code, s'il te plaît.",
-          "ar": "التقط لقطة شاشة للرمز من فضلك.",
-          "es": "Haz una [captura de pantalla] del código, por favor.",
-          "ca": "Fes una [captura de pantalla] del codi, si us plau.",
-          "it": "Fai uno [screenshot] del codice, per favore."}},
-        {"register": "neutral", "text": {
-          "en": "Send me a screenshot of the error message.",
-          "fr": "Envoie-moi une capture d'écran du message d'erreur.",
-          "ar": "أرسل لي لقطة شاشة لرسالة الخطأ.",
-          "es": "Mándame una [captura de pantalla] del mensaje de error.",
-          "ca": "Envia'm una [captura de pantalla] del missatge d'error.",
-          "it": "Mandami uno [screenshot] del messaggio di errore."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Take a screenshot of the code, please.",
+            "fr": "Fais une capture d'écran du code, s'il te plaît.",
+            "ar": "التقط لقطة شاشة للرمز من فضلك.",
+            "es": "Haz una [captura de pantalla] del código, por favor.",
+            "ca": "Fes una [captura de pantalla] del codi, si us plau.",
+            "it": "Fai uno [screenshot] del codice, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Send me a screenshot of the error message.",
+            "fr": "Envoie-moi une capture d'écran du message d'erreur.",
+            "ar": "أرسل لي لقطة شاشة لرسالة الخطأ.",
+            "es": "Mándame una [captura de pantalla] del mensaje de error.",
+            "ca": "Envia'm una [captura de pantalla] del missatge d'error.",
+            "it": "Mandami uno [screenshot] del messaggio di errore."
+          }
+        }
       ]
     },
     {
@@ -403,33 +906,72 @@
       "gloss_en": "to update (software)",
       "note": "Italian 'aggiornare' is the update verb; 'aggiornamento' is a software update. Spanish 'actualizar' and Catalan 'actualitzar' are close to English 'actualize'.",
       "forms": {
-        "en": {"lemma": "update"},
-        "fr": {"lemma": "mettre à jour"},
-        "ar": {"lemma": "حدّث", "vocalized": "حَدَّثَ"},
-        "es": {"lemma": "actualizar", "ipa": "aktwaliˈθaɾ"},
-        "ca": {"lemma": "actualitzar", "ipa": "əktwəliˈtza"},
-        "it": {"lemma": "aggiornare", "ipa": "adʒornˈnaːre"}
+        "en": {
+          "lemma": "update"
+        },
+        "fr": {
+          "lemma": "mettre à jour"
+        },
+        "ar": {
+          "lemma": "حدّث",
+          "vocalized": "حَدَّثَ"
+        },
+        "es": {
+          "lemma": "actualizar",
+          "ipa": "aktwaliˈθaɾ"
+        },
+        "ca": {
+          "lemma": "actualitzar",
+          "ipa": "əktwəliˈtza"
+        },
+        "it": {
+          "lemma": "aggiornare",
+          "ipa": "adʒornˈnaːre"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "actualizar ~ actualitzar."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "actualizar vs aggiornare. Don't say 'attualizzare' in Italy: it means something else."},
-        {"a": "es", "b": "fr", "type": "divergent", "note": "actualizar vs mettre à jour. French uses 'mettre à jour' (put at date)."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "actualizar ~ actualitzar."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "actualizar vs aggiornare. Don't say 'attualizzare' in Italy: it means something else."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "actualizar vs mettre à jour. French uses 'mettre à jour' (put at date)."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Please update the app before you use it.",
-          "fr": "Mets à jour l'appli avant de l'utiliser.",
-          "ar": "حدّث التطبيق قبل أن تستخدمه من فضلك.",
-          "es": "[Actualiza] la app antes de usarla, por favor.",
-          "ca": "[Actualitza] l'aplicació abans d'usar-la, si us plau.",
-          "it": "[Aggiorna] l'app prima di usarla, per favore."}},
-        {"register": "neutral", "text": {
-          "en": "My phone needs an update, it's been three months.",
-          "fr": "Mon téléphone a besoin d'une mise à jour, ça fait trois mois.",
-          "ar": "هاتفي يحتاج إلى تحديث، فقد مرت ثلاثة أشهر.",
-          "es": "Mi móvil necesita [actualizarse], lleva tres meses sin hacerlo.",
-          "ca": "El meu mòbil necessita [actualitzar-se], fa tres mesos.",
-          "it": "Il mio telefono deve [aggiornarsi], sono tre mesi."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Please update the app before you use it.",
+            "fr": "Mets à jour l'appli avant de l'utiliser.",
+            "ar": "حدّث التطبيق قبل أن تستخدمه من فضلك.",
+            "es": "[Actualiza] la app antes de usarla, por favor.",
+            "ca": "[Actualitza] l'aplicació abans d'usar-la, si us plau.",
+            "it": "[Aggiorna] l'app prima di usarla, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My phone needs an update, it's been three months.",
+            "fr": "Mon téléphone a besoin d'une mise à jour, ça fait trois mois.",
+            "ar": "هاتفي يحتاج إلى تحديث، فقد مرت ثلاثة أشهر.",
+            "es": "Mi móvil necesita [actualizarse], lleva tres meses sin hacerlo.",
+            "ca": "El meu mòbil necessita [actualitzar-se], fa tres mesos.",
+            "it": "Il mio telefono deve [aggiornarsi], sono tre mesi."
+          }
+        }
       ]
     }
   ]

@@ -10,9 +10,7 @@
       "freq": 3,
       "emoji": "🧺",
       "gloss_en": "towel",
-      "packs": [
-        "first_72h"
-      ],
+      "packs": [],
       "note": "Spanish 'toalla' and Catalan 'tovalla' are cognates. Careful: French 'serviette' is a napkin or a bath towel; for a bath towel say 'serviette de bain'. Italian 'asciugamano' is a towel.",
       "forms": {
         "en": {
@@ -202,9 +200,7 @@
       "freq": 3,
       "emoji": "🧴",
       "gloss_en": "washing detergent",
-      "packs": [
-        "flat_hunt"
-      ],
+      "packs": [],
       "note": "Spanish 'detergente' is the washing powder or liquid. In French the word for it is 'lessive'. Italian uses 'detersivo'. Catalan 'detergent' is used for washing.",
       "forms": {
         "en": {
@@ -426,93 +422,6 @@
             "es": "¿Dónde hay un [cubo] para fregar el suelo?",
             "ca": "On hi ha una [galleda] per fregar el terra?",
             "it": "Dove c'è un [secchio] per lavare il pavimento?"
-          }
-        }
-      ]
-    },
-    {
-      "id": "shopping.light_bulb",
-      "subtheme": "household",
-      "pos": "noun",
-      "cefr": "A2",
-      "freq": 3,
-      "emoji": "💡",
-      "gloss_en": "light bulb",
-      "packs": [
-        "flat_hunt"
-      ],
-      "note": "Spanish 'bombilla' is a light bulb, but also a drinking straw in parts of Latin America. Italian 'lampadina' and French 'ampoule' are the bulb. Catalan 'bombeta' is the same as the Spanish.",
-      "forms": {
-        "en": {
-          "lemma": "light bulb"
-        },
-        "fr": {
-          "lemma": "ampoule",
-          "gender": "f",
-          "article": "l'"
-        },
-        "ar": {
-          "lemma": "مصباح",
-          "vocalized": "مِصْبَاح",
-          "gender": "m"
-        },
-        "es": {
-          "lemma": "bombilla",
-          "gender": "f",
-          "article": "la",
-          "plural": "bombillas",
-          "ipa": "bomˈbiʎa"
-        },
-        "ca": {
-          "lemma": "bombeta",
-          "gender": "f",
-          "article": "la",
-          "plural": "bombetes",
-          "ipa": "bomˈbetə"
-        },
-        "it": {
-          "lemma": "lampadina",
-          "gender": "f",
-          "article": "la",
-          "plural": "lampadine",
-          "ipa": "lampaˈdina"
-        }
-      },
-      "links": [
-        {
-          "a": "es",
-          "b": "fr",
-          "type": "divergent",
-          "note": "bombilla / ampoule: different roots. Use 'bombilla' in Spain."
-        },
-        {
-          "a": "it",
-          "b": "es",
-          "type": "divergent",
-          "note": "lampadina and bombilla: no shared root."
-        }
-      ],
-      "examples": [
-        {
-          "register": "neutral",
-          "text": {
-            "en": "The light in the hall has gone, the bulb must be broken.",
-            "fr": "La lumière du couloir ne marche plus, l'ampoule doit être grillée.",
-            "ar": "انطفأ ضوء الممر، لا بد أن المصباح تالف.",
-            "es": "Se ha fundido la [bombilla] del pasillo.",
-            "ca": "S'ha fos la [bombeta] del passadís.",
-            "it": "Si è fulminata la [lampadina] del corridoio."
-          }
-        },
-        {
-          "register": "neutral",
-          "text": {
-            "en": "Do you have LED bulbs in the E27 size?",
-            "fr": "Vous avez des ampoules LED en culot E27 ?",
-            "ar": "هل لديكم مصابيح LED بقاعدة E27؟",
-            "es": "¿Tiene [bombillas] LED de rosca E27?",
-            "ca": "Té [bombetes] LED de rosca E27?",
-            "it": "Avete [lampadine] LED con attacco E27?"
           }
         }
       ]

@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "theme": "money",
+  "concepts": [
+    {
+      "id": "money.how_much",
+      "subtheme": "prices",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "❓",
+      "gloss_en": "how much is it? how much does it cost?",
+      "note": "Catalans also say 'Quant val?' (how much is it worth). In Spain 'cuesta' is the everyday verb. In Italy the shop assistant may just say 'Quanto viene?'.",
+      "forms": {
+        "en": {
+          "lemma": "how much is it?",
+          "alt": [
+            "how much does it cost?"
+          ]
+        },
+        "fr": {
+          "lemma": "combien ça coûte ?",
+          "alt": [
+            "c'est combien ?"
+          ]
+        },
+        "ar": {
+          "lemma": "كم ثمنه؟",
+          "vocalized": "كَمْ ثَمَنُهُ؟"
+        },
+        "es": {
+          "lemma": "¿Cuánto cuesta?",
+          "ipa": "ˈkwanto ˈkwesta",
+          "alt": [
+            "¿Cuánto vale?"
+          ]
+        },
+        "ca": {
+          "lemma": "Quant costa?",
+          "ipa": "ˈkwant ˈkɔstə",
+          "alt": [
+            "Quant val?"
+          ]
+        },
+        "it": {
+          "lemma": "Quanto costa?",
+          "ipa": "ˈkwanto ˈkɔsta",
+          "alt": [
+            "Quanto viene?"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cuánto / quanto and costar / costare: the same Latin roots."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "cuesta and coûte both come from Latin constare, but the French phrase is built differently: 'combien ça coûte'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Excuse me, how much is this?",
+            "fr": "Excusez-moi, combien ça coûte ?",
+            "ar": "عذرًا، كم ثمن هذا؟",
+            "es": "Perdone, ¿[cuánto cuesta] esto?",
+            "ca": "Perdoni, [quant costa] això?",
+            "it": "Scusi, [quanto costa] questo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "How much did the taxi cost in the end?",
+            "fr": "Ça a coûté combien, le taxi au final ?",
+            "ar": "كم كلّف التاكسي في النهاية؟",
+            "es": "¿[Cuánto ha costado] el taxi al final?",
+            "ca": "[Quant ha costat] el taxi al final?",
+            "it": "[Quanto è costato] il taxi alla fine?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.sale",
+      "subtheme": "prices",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🛍️",
+      "gloss_en": "sales (clearance period)",
+      "note": "Spain's big sales are in January and July. Italy's 'saldi' follow a similar pattern. Do not translate French 'soldes' as Spanish 'saldos': say 'rebajas'.",
+      "forms": {
+        "en": {
+          "lemma": "sales"
+        },
+        "fr": {
+          "lemma": "soldes",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "تخفيضات",
+          "vocalized": "تَخْفِيضَات",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "rebajas",
+          "gender": "f",
+          "article": "las",
+          "ipa": "reˈβaxas"
+        },
+        "ca": {
+          "lemma": "rebaixes",
+          "gender": "f",
+          "article": "les",
+          "ipa": "rəˈβajʃəs"
+        },
+        "it": {
+          "lemma": "saldi",
+          "gender": "m",
+          "article": "i",
+          "ipa": "ˈsaldi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spain 'rebajas', Italy 'saldi'. Different words for the same season."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "French 'soldes' is the everyday word for sales. Spanish 'saldos' is not the sales word; say 'rebajas'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The winter sales start in early January.",
+            "fr": "Les soldes d'hiver commencent début janvier.",
+            "ar": "تبدأ تخفيضات الشتاء في أوائل يناير.",
+            "es": "Las [rebajas] de invierno empiezan a principios de enero.",
+            "ca": "Les [rebaixes] d'hivern comencen a principis de gener.",
+            "it": "I [saldi] invernali iniziano all'inizio di gennaio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's go to the summer sales, I need trousers.",
+            "fr": "On va faire les soldes d'été, j'ai besoin d'un pantalon.",
+            "ar": "هيا نذهب إلى تخفيضات الصيف، أحتاج إلى بنطال.",
+            "es": "Vamos a las [rebajas] de verano, necesito unos pantalones.",
+            "ca": "Anem a les [rebaixes] d'estiu, necessito uns pantalons.",
+            "it": "Andiamo ai [saldi] estivi, mi servono dei pantaloni."
+          }
+        }
+      ],
+      "packs": []
+    },
+    {
+      "id": "money.cost",
+      "subtheme": "prices",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧾",
+      "gloss_en": "cost (overall expense)",
+      "note": "'Precio' is what the shop asks. 'Coste' or 'costo' is what something costs you overall, like the cost of living ('coste de la vida').",
+      "forms": {
+        "en": {
+          "lemma": "cost"
+        },
+        "fr": {
+          "lemma": "coût",
+          "gender": "m",
+          "article": "le",
+          "plural": "coûts"
+        },
+        "ar": {
+          "lemma": "تكلفة",
+          "vocalized": "تَكْلِفَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "coste",
+          "gender": "m",
+          "article": "el",
+          "plural": "costes",
+          "ipa": "ˈkoste"
+        },
+        "ca": {
+          "lemma": "cost",
+          "gender": "m",
+          "article": "el",
+          "plural": "costos",
+          "ipa": "kɔst"
+        },
+        "it": {
+          "lemma": "costo",
+          "gender": "m",
+          "article": "il",
+          "plural": "costi",
+          "ipa": "ˈkɔsto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "coste and costo: the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "coste and coût: same Latin root, different spelling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The cost of living here is high.",
+            "fr": "Le coût de la vie ici est élevé.",
+            "ar": "تكلفة المعيشة هنا مرتفعة.",
+            "es": "El [coste] de la vida aquí es alto.",
+            "ca": "El [cost] de la vida aquí és alt.",
+            "it": "Il [costo] della vita qui è alto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The bus is cheap, the real cost is the rent.",
+            "fr": "Le bus n'est pas cher, le vrai coût c'est le loyer.",
+            "ar": "الحافلة رخيصة، لكن التكلفة الحقيقية هي الإيجار.",
+            "es": "El autobús es barato, el verdadero [coste] es el alquiler.",
+            "ca": "L'autobús és barat, el veritable [cost] és el lloguer.",
+            "it": "L'autobus costa poco, il vero [costo] è l'affitto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.bargain",
+      "subtheme": "prices",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "💥",
+      "gloss_en": "bargain, great deal",
+      "note": "Spanish 'chollo' is informal for a great deal. In Catalan you'd say 'ganga'. In Italy 'che affare!' means 'what a bargain!'.",
+      "forms": {
+        "en": {
+          "lemma": "bargain"
+        },
+        "fr": {
+          "lemma": "bonne affaire",
+          "gender": "f",
+          "article": "la",
+          "plural": "bonnes affaires"
+        },
+        "ar": {
+          "lemma": "صفقة",
+          "vocalized": "صَفْقَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "chollo",
+          "gender": "m",
+          "article": "el",
+          "plural": "chollos",
+          "ipa": "ˈtʃoʎo",
+          "alt": [
+            "ganga"
+          ]
+        },
+        "ca": {
+          "lemma": "ganga",
+          "gender": "f",
+          "article": "la",
+          "plural": "gangues",
+          "ipa": "ˈɡaŋɡə"
+        },
+        "it": {
+          "lemma": "affare",
+          "gender": "m",
+          "article": "l'",
+          "plural": "affari",
+          "ipa": "afˈfaːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'chollo' (informal) vs Catalan 'ganga'. Different words for the same bargain."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'affare' is a deal or business, not a slang word for a bargain. 'Che affare!' is the exclamation."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "This jacket was a bargain, only five euros!",
+            "fr": "Cette veste, c'est une bonne affaire, cinq euros seulement !",
+            "ar": "هذه السترة صفقة رائعة، بخمسة يورو فقط!",
+            "es": "Esta chaqueta es un [chollo], solo cinco euros.",
+            "ca": "Aquesta jaqueta és una [ganga], només cinc euros.",
+            "it": "Questa giacca è un [affare], solo cinque euro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.price_tag",
+      "subtheme": "prices",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 2,
+      "emoji": "🏷️",
+      "gloss_en": "price tag, price label",
+      "note": "In Italy 'cartellino' is the price tag on goods. 'Etichetta' is more the label on packaging. Compare the tag with the till: they can disagree.",
+      "forms": {
+        "en": {
+          "lemma": "price tag",
+          "alt": [
+            "price label"
+          ]
+        },
+        "fr": {
+          "lemma": "étiquette",
+          "gender": "f",
+          "article": "l'",
+          "plural": "étiquettes",
+          "alt": [
+            "étiquette de prix"
+          ]
+        },
+        "ar": {
+          "lemma": "بطاقة السعر",
+          "vocalized": "بِطَاقَة السِّعْر"
+        },
+        "es": {
+          "lemma": "etiqueta",
+          "gender": "f",
+          "article": "la",
+          "plural": "etiquetas",
+          "ipa": "etiˈketa",
+          "alt": [
+            "etiqueta de precio"
+          ]
+        },
+        "ca": {
+          "lemma": "etiqueta",
+          "gender": "f",
+          "article": "l'",
+          "plural": "etiquetes",
+          "ipa": "ətiˈkɛtə",
+          "alt": [
+            "etiqueta de preu"
+          ]
+        },
+        "it": {
+          "lemma": "cartellino",
+          "gender": "m",
+          "article": "il",
+          "plural": "cartellini",
+          "ipa": "kartelˈliːno",
+          "alt": [
+            "etichetta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "etiqueta and étiquette: the same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'cartellino' for the price tag. 'Etichetta' is a different word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The price tag says twelve euros, but the till says ten.",
+            "fr": "L'étiquette indique douze euros, mais la caisse affiche dix.",
+            "ar": "تشير بطاقة السعر إلى اثني عشر يورو، لكن الصندوق يعرض عشرة.",
+            "es": "La [etiqueta] dice doce euros, pero en caja me cobran diez.",
+            "ca": "L'[etiqueta] diu dotze euros, però a la caixa en cobren deu.",
+            "it": "Il [cartellino] dice dodici euro, ma alla cassa ne chiedono dieci."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.exchange_rate",
+      "subtheme": "prices",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "💱",
+      "gloss_en": "exchange rate",
+      "note": "'Tipo de cambio' is the rate in Spain. 'Cambio' alone means the change you get back at the till. In Italy 'il cambio' alone means currency exchange; the rate is 'tasso di cambio'.",
+      "forms": {
+        "en": {
+          "lemma": "exchange rate"
+        },
+        "fr": {
+          "lemma": "taux de change",
+          "gender": "m",
+          "article": "le",
+          "plural": "taux de change"
+        },
+        "ar": {
+          "lemma": "سعر الصرف",
+          "vocalized": "سِعْر الصَّرْف"
+        },
+        "es": {
+          "lemma": "tipo de cambio",
+          "gender": "m",
+          "article": "el",
+          "plural": "tipos de cambio",
+          "ipa": "ˈtipo ðe ˈkambjo"
+        },
+        "ca": {
+          "lemma": "tipus de canvi",
+          "gender": "m",
+          "article": "el",
+          "plural": "tipus de canvi",
+          "ipa": "ˈtipus də ˈkanvi"
+        },
+        "it": {
+          "lemma": "tasso di cambio",
+          "gender": "m",
+          "article": "il",
+          "plural": "tassi di cambio",
+          "ipa": "ˈtasso di ˈkambjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'tipo', Italian 'tasso': different words for rate."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'taux' is the rate. Spanish 'tipo' is the rate."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What's the exchange rate for pounds today?",
+            "fr": "Quel est le taux de change de la livre aujourd'hui ?",
+            "ar": "ما سعر الصرف للجنيه الإسترليني اليوم؟",
+            "es": "¿Cuál es el [tipo de cambio] de la libra hoy?",
+            "ca": "Quin és el [tipus de canvi] de la lliura avui?",
+            "it": "Qual è il [tasso di cambio] della sterlina oggi?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.euro",
+      "subtheme": "prices",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💶",
+      "gloss_en": "euro",
+      "note": "The same word in all four languages. Spanish plural 'euros'; Italian stays 'euro' in the plural.",
+      "forms": {
+        "en": {
+          "lemma": "euro"
+        },
+        "fr": {
+          "lemma": "euro",
+          "gender": "m",
+          "article": "l'",
+          "plural": "euros"
+        },
+        "ar": {
+          "lemma": "يورو",
+          "vocalized": "يُورُو",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "euro",
+          "gender": "m",
+          "article": "el",
+          "plural": "euros",
+          "ipa": "ˈeuɾo"
+        },
+        "ca": {
+          "lemma": "euro",
+          "gender": "m",
+          "article": "l'",
+          "plural": "euros",
+          "ipa": "ˈɛwɾu"
+        },
+        "it": {
+          "lemma": "euro",
+          "gender": "m",
+          "article": "l'",
+          "plural": "euro",
+          "ipa": "ˈɛuro"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "es",
+          "type": "cognate",
+          "note": "Same word in English and Spanish."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same word in Spanish and Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "That'll be fifteen euros, please.",
+            "fr": "Ça fera quinze euros, s'il vous plaît.",
+            "ar": "ذلك يكلف خمسة عشر يورو من فضلك.",
+            "es": "Son quince [euros], por favor.",
+            "ca": "Són quinze [euros], si us plau.",
+            "it": "Sono quindici [euro], per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you lend me two euros for the bus?",
+            "fr": "Tu peux me prêter deux euros pour le bus ?",
+            "ar": "هل يمكنك أن تعيرني يورويْن للحافلة؟",
+            "es": "¿Me dejas dos [euros] para el autobús?",
+            "ca": "Em deixes dos [euros] per l'autobús?",
+            "it": "Mi presti due [euro] per l'autobus?"
+          }
+        }
+      ]
+    }
+  ]
+}

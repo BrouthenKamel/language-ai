@@ -10,34 +10,82 @@
       "freq": 5,
       "emoji": "📶",
       "gloss_en": "Wi-Fi",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spaniards say 'el wifi' (masculine), and the network password on a sticker is 'contraseña wifi'. Italians write 'WiFi' or 'Wi-Fi' on signs.",
       "forms": {
-        "en": {"lemma": "Wi-Fi"},
-        "fr": {"lemma": "wifi", "gender": "m", "article": "le"},
-        "ar": {"lemma": "واي فاي", "vocalized": "وَايْ فَايْ", "gender": "m"},
-        "es": {"lemma": "wifi", "gender": "m", "article": "el", "plural": "wifis", "ipa": "ˈwifi", "alt": ["wi-fi"]},
-        "ca": {"lemma": "wifi", "gender": "m", "article": "el", "ipa": "ˈwifi", "alt": ["wi-fi"]},
-        "it": {"lemma": "wi-fi", "gender": "m", "article": "il", "ipa": "ˈwifi", "alt": ["wifi"]}
+        "en": {
+          "lemma": "Wi-Fi"
+        },
+        "fr": {
+          "lemma": "wifi",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "واي فاي",
+          "vocalized": "وَايْ فَايْ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "wifi",
+          "gender": "m",
+          "article": "el",
+          "plural": "wifis",
+          "ipa": "ˈwifi",
+          "alt": [
+            "wi-fi"
+          ]
+        },
+        "ca": {
+          "lemma": "wifi",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈwifi",
+          "alt": [
+            "wi-fi"
+          ]
+        },
+        "it": {
+          "lemma": "wi-fi",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈwifi",
+          "alt": [
+            "wifi"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "wifi ~ wi-fi: the same English word, with a hyphen in Italian."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "wifi ~ wi-fi: the same English word, with a hyphen in Italian."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "What's the Wi-Fi password?",
-          "fr": "Quel est le mot de passe du wifi ?",
-          "ar": "ما كلمة مرور الواي فاي؟",
-          "es": "¿Cuál es la contraseña del [wifi]?",
-          "ca": "Quina és la contrasenya del [wifi]?",
-          "it": "Qual è la password del [wi-fi]?"}},
-        {"register": "neutral", "text": {
-          "en": "Does this café have free Wi-Fi?",
-          "fr": "Ce café a-t-il du wifi gratuit ?",
-          "ar": "هل في هذا المقهى واي فاي مجاني؟",
-          "es": "¿Este bar tiene [wifi] gratis?",
-          "ca": "Aquest bar té [wifi] gratuït?",
-          "it": "Questo bar ha il [wi-fi] gratis?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "What's the Wi-Fi password?",
+            "fr": "Quel est le mot de passe du wifi ?",
+            "ar": "ما كلمة مرور الواي فاي؟",
+            "es": "¿Cuál es la contraseña del [wifi]?",
+            "ca": "Quina és la contrasenya del [wifi]?",
+            "it": "Qual è la password del [wi-fi]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Does this café have free Wi-Fi?",
+            "fr": "Ce café a-t-il du wifi gratuit ?",
+            "ar": "هل في هذا المقهى واي فاي مجاني؟",
+            "es": "¿Este bar tiene [wifi] gratis?",
+            "ca": "Aquest bar té [wifi] gratuït?",
+            "it": "Questo bar ha il [wi-fi] gratis?"
+          }
+        }
       ]
     },
     {
@@ -48,34 +96,69 @@
       "freq": 4,
       "emoji": "📶",
       "gloss_en": "free Wi-Fi",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Bars, libraries and metro stations often offer free Wi-Fi, but you usually have to accept terms or enter your phone number first.",
       "forms": {
-        "en": {"lemma": "free Wi-Fi"},
-        "fr": {"lemma": "wifi gratuit"},
-        "ar": {"lemma": "واي فاي مجاني", "vocalized": "وَايْ فَايْ مَجَّانِيّ"},
-        "es": {"lemma": "wifi gratis", "ipa": "ˈwifi ˈɣɾatis", "alt": ["wifi gratuito"]},
-        "ca": {"lemma": "wifi gratuït", "ipa": "ˈwifi ɣɾəˈtuit"},
-        "it": {"lemma": "wi-fi gratuito", "ipa": "ˈwifi ɡraˈtuːito", "alt": ["wi-fi gratis"]}
+        "en": {
+          "lemma": "free Wi-Fi"
+        },
+        "fr": {
+          "lemma": "wifi gratuit"
+        },
+        "ar": {
+          "lemma": "واي فاي مجاني",
+          "vocalized": "وَايْ فَايْ مَجَّانِيّ"
+        },
+        "es": {
+          "lemma": "wifi gratis",
+          "ipa": "ˈwifi ˈɣɾatis",
+          "alt": [
+            "wifi gratuito"
+          ]
+        },
+        "ca": {
+          "lemma": "wifi gratuït",
+          "ipa": "ˈwifi ɣɾəˈtuit"
+        },
+        "it": {
+          "lemma": "wi-fi gratuito",
+          "ipa": "ˈwifi ɡraˈtuːito",
+          "alt": [
+            "wi-fi gratis"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "partial_cognate", "note": "Spanish 'gratis' and Italian 'gratuito' share the Latin root gratuitus. Italians also say 'gratis' in speech."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Spanish 'gratis' and Italian 'gratuito' share the Latin root gratuitus. Italians also say 'gratis' in speech."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Is there free Wi-Fi in the library?",
-          "fr": "Il y a du wifi gratuit à la bibliothèque ?",
-          "ar": "هل يوجد واي فاي مجاني في المكتبة؟",
-          "es": "¿Hay [wifi gratis] en la biblioteca?",
-          "ca": "Hi ha [wifi gratuït] a la biblioteca?",
-          "it": "C'è il [wi-fi gratuito] in biblioteca?"}},
-        {"register": "neutral", "text": {
-          "en": "I'll wait until I find free Wi-Fi to download it.",
-          "fr": "J'attendrai de trouver un wifi gratuit pour le télécharger.",
-          "ar": "سأنتظر حتى أجد واي فاي مجانيًا لتحميله.",
-          "es": "Esperaré a encontrar [wifi gratis] para descargarlo.",
-          "ca": "Esperaré a trobar [wifi gratuït] per baixar-lo.",
-          "it": "Aspetterò di trovare un [wi-fi gratuito] per scaricarlo."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is there free Wi-Fi in the library?",
+            "fr": "Il y a du wifi gratuit à la bibliothèque ?",
+            "ar": "هل يوجد واي فاي مجاني في المكتبة؟",
+            "es": "¿Hay [wifi gratis] en la biblioteca?",
+            "ca": "Hi ha [wifi gratuït] a la biblioteca?",
+            "it": "C'è il [wi-fi gratuito] in biblioteca?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll wait until I find free Wi-Fi to download it.",
+            "fr": "J'attendrai de trouver un wifi gratuit pour le télécharger.",
+            "ar": "سأنتظر حتى أجد واي فاي مجانيًا لتحميله.",
+            "es": "Esperaré a encontrar [wifi gratis] para descargarlo.",
+            "ca": "Esperaré a trobar [wifi gratuït] per baixar-lo.",
+            "it": "Aspetterò di trovare un [wi-fi gratuito] per scaricarlo."
+          }
+        }
       ]
     },
     {
@@ -86,35 +169,84 @@
       "freq": 5,
       "emoji": "🔑",
       "gloss_en": "password",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spain: 'contraseña', and 'clave' for bank logins. Catalonia: 'contrasenya', never 'contraseña'. Italy: 'la password', an English loan. Ask for 'la password del wifi'.",
       "forms": {
-        "en": {"lemma": "password"},
-        "fr": {"lemma": "mot de passe", "gender": "m", "article": "le"},
-        "ar": {"lemma": "كلمة السر", "vocalized": "كَلِمَة السِّرّ", "gender": "f"},
-        "es": {"lemma": "contraseña", "gender": "f", "article": "la", "plural": "contraseñas", "ipa": "kontɾaˈseɲa", "alt": ["clave"]},
-        "ca": {"lemma": "contrasenya", "gender": "f", "article": "la", "plural": "contrasenyes", "ipa": "kəntɾəˈsɛɲə"},
-        "it": {"lemma": "password", "gender": "f", "article": "la", "plural": "password", "ipa": "ˈpassword"}
+        "en": {
+          "lemma": "password"
+        },
+        "fr": {
+          "lemma": "mot de passe",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "كلمة السر",
+          "vocalized": "كَلِمَة السِّرّ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "contraseña",
+          "gender": "f",
+          "article": "la",
+          "plural": "contraseñas",
+          "ipa": "kontɾaˈseɲa",
+          "alt": [
+            "clave"
+          ]
+        },
+        "ca": {
+          "lemma": "contrasenya",
+          "gender": "f",
+          "article": "la",
+          "plural": "contrasenyes",
+          "ipa": "kəntɾəˈsɛɲə"
+        },
+        "it": {
+          "lemma": "password",
+          "gender": "f",
+          "article": "la",
+          "plural": "password",
+          "ipa": "ˈpassword"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "cognate", "note": "contraseña ~ contrasenya."},
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish uses a Spanish word; Italians use English 'password'. Catalan keeps 'contrasenya'."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "contraseña ~ contrasenya."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish uses a Spanish word; Italians use English 'password'. Catalan keeps 'contrasenya'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I forgot the password, can you help me?",
-          "fr": "J'ai oublié le mot de passe, tu peux m'aider ?",
-          "ar": "نسيت كلمة السر، هل يمكنك مساعدتي؟",
-          "es": "He olvidado la [contraseña], ¿me ayudas?",
-          "ca": "He oblidat la [contrasenya], m'ajudes?",
-          "it": "Ho dimenticato la [password], mi aiuti?"}},
-        {"register": "neutral", "text": {
-          "en": "Don't share your password with anyone.",
-          "fr": "Ne partage pas ton mot de passe avec personne.",
-          "ar": "لا تشارك كلمة السر مع أحد.",
-          "es": "No compartas tu [contraseña] con nadie.",
-          "ca": "No comparteixis la teva [contrasenya] amb ningú.",
-          "it": "Non condividere la tua [password] con nessuno."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I forgot the password, can you help me?",
+            "fr": "J'ai oublié le mot de passe, tu peux m'aider ?",
+            "ar": "نسيت كلمة السر، هل يمكنك مساعدتي؟",
+            "es": "He olvidado la [contraseña], ¿me ayudas?",
+            "ca": "He oblidat la [contrasenya], m'ajudes?",
+            "it": "Ho dimenticato la [password], mi aiuti?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Don't share your password with anyone.",
+            "fr": "Ne partage pas ton mot de passe avec personne.",
+            "ar": "لا تشارك كلمة السر مع أحد.",
+            "es": "No compartas tu [contraseña] con nadie.",
+            "ca": "No comparteixis la teva [contrasenya] amb ningú.",
+            "it": "Non condividere la tua [password] con nessuno."
+          }
+        }
       ]
     },
     {
@@ -125,34 +257,75 @@
       "freq": 5,
       "emoji": "🌐",
       "gloss_en": "internet",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Spain: 'el internet' (masculine). Italians also say 'la rete' for the network in writing. A home connection is 'internet en casa' or 'la fibra' for fibre.",
       "forms": {
-        "en": {"lemma": "internet"},
-        "fr": {"lemma": "internet", "gender": "m", "article": "l'"},
-        "ar": {"lemma": "الإنترنت", "vocalized": "اَلْإِنْتَرْنِت", "gender": "m"},
-        "es": {"lemma": "internet", "gender": "m", "article": "el", "ipa": "inteɾˈnet"},
-        "ca": {"lemma": "internet", "gender": "m", "article": "l'", "ipa": "intərˈnɛt"},
-        "it": {"lemma": "internet", "gender": "m", "article": "l'", "ipa": "ˈinternet", "alt": ["la rete"]}
+        "en": {
+          "lemma": "internet"
+        },
+        "fr": {
+          "lemma": "internet",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "الإنترنت",
+          "vocalized": "اَلْإِنْتَرْنِت",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "internet",
+          "gender": "m",
+          "article": "el",
+          "ipa": "inteɾˈnet"
+        },
+        "ca": {
+          "lemma": "internet",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "intərˈnɛt"
+        },
+        "it": {
+          "lemma": "internet",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "ˈinternet",
+          "alt": [
+            "la rete"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "internet, the same English word in every language here."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "internet, the same English word in every language here."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Is the internet working? My screen won't load.",
-          "fr": "Internet marche ? Mon écran ne charge rien.",
-          "ar": "هل الإنترنت يعمل؟ الصفحة لا تُحمَّل.",
-          "es": "¿Funciona [internet]? No me carga nada.",
-          "ca": "Funciona [internet]? No em carrega res.",
-          "it": "Funziona [internet]? Non si carica niente."}},
-        {"register": "neutral", "text": {
-          "en": "We don't have internet at home yet.",
-          "fr": "On n'a pas encore internet à la maison.",
-          "ar": "ليس لدينا إنترنت في البيت بعد.",
-          "es": "Todavía no tenemos [internet] en casa.",
-          "ca": "Encara no tenim [internet] a casa.",
-          "it": "Non abbiamo ancora [internet] a casa."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Is the internet working? My screen won't load.",
+            "fr": "Internet marche ? Mon écran ne charge rien.",
+            "ar": "هل الإنترنت يعمل؟ الصفحة لا تُحمَّل.",
+            "es": "¿Funciona [internet]? No me carga nada.",
+            "ca": "Funciona [internet]? No em carrega res.",
+            "it": "Funziona [internet]? Non si carica niente."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We don't have internet at home yet.",
+            "fr": "On n'a pas encore internet à la maison.",
+            "ar": "ليس لدينا إنترنت في البيت بعد.",
+            "es": "Todavía no tenemos [internet] en casa.",
+            "ca": "Encara no tenim [internet] a casa.",
+            "it": "Non abbiamo ancora [internet] a casa."
+          }
+        }
       ]
     },
     {
@@ -163,35 +336,72 @@
       "freq": 4,
       "emoji": "🔗",
       "gloss_en": "to connect to Wi-Fi",
-      "packs": ["first_72h"],
+      "packs": [],
       "note": "Italians prefer 'collegarsi' for going online; 'connettersi' is also common. In Spain, 'conectarse' is the usual verb.",
       "forms": {
-        "en": {"lemma": "connect to Wi-Fi"},
-        "fr": {"lemma": "se connecter au wifi"},
-        "ar": {"lemma": "الاتصال بالواي فاي", "vocalized": "اَلِاتِّصَال بِالْوَايْ فَايْ"},
-        "es": {"lemma": "conectarse al wifi", "ipa": "konektaɾˈse al ˈwifi"},
-        "ca": {"lemma": "connectar-se al wifi", "ipa": "kənɛktaˈɾsə əl ˈwifi"},
-        "it": {"lemma": "collegarsi al wi-fi", "ipa": "kolleˈɡarsi al ˈwifi", "alt": ["connettersi al wi-fi"]}
+        "en": {
+          "lemma": "connect to Wi-Fi"
+        },
+        "fr": {
+          "lemma": "se connecter au wifi"
+        },
+        "ar": {
+          "lemma": "الاتصال بالواي فاي",
+          "vocalized": "اَلِاتِّصَال بِالْوَايْ فَايْ"
+        },
+        "es": {
+          "lemma": "conectarse al wifi",
+          "ipa": "konektaɾˈse al ˈwifi"
+        },
+        "ca": {
+          "lemma": "connectar-se al wifi",
+          "ipa": "kənɛktaˈɾsə əl ˈwifi"
+        },
+        "it": {
+          "lemma": "collegarsi al wi-fi",
+          "ipa": "kolleˈɡarsi al ˈwifi",
+          "alt": [
+            "connettersi al wi-fi"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'conectarse' vs Italian 'collegarsi'. Don't translate 'conectarse' literally into Italian."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "conectarse ~ connectar-se."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'conectarse' vs Italian 'collegarsi'. Don't translate 'conectarse' literally into Italian."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "conectarse ~ connectar-se."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Connect to the Wi-Fi, the mobile data is almost finished.",
-          "fr": "Connecte-toi au wifi, les données mobiles sont presque finies.",
-          "ar": "اتصل بالواي فاي، فالبيانات على وشك النفاد.",
-          "es": "[Conéctate] al wifi, que los datos se me están acabando.",
-          "ca": "[Connecta't] al wifi, que les dades s'estan acabant.",
-          "it": "[Collegati] al wi-fi, i dati stanno per finire."}},
-        {"register": "neutral", "text": {
-          "en": "Can I connect to your Wi-Fi?",
-          "fr": "Je peux me connecter à ton wifi ?",
-          "ar": "هل يمكنني الاتصال بالواي فاي الخاص بك؟",
-          "es": "¿Me puedo [conectar] al wifi?",
-          "ca": "Puc [connectar]-me al wifi?",
-          "it": "Posso [collegarmi] al wi-fi?"}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Connect to the Wi-Fi, the mobile data is almost finished.",
+            "fr": "Connecte-toi au wifi, les données mobiles sont presque finies.",
+            "ar": "اتصل بالواي فاي، فالبيانات على وشك النفاد.",
+            "es": "[Conéctate] al wifi, que los datos se me están acabando.",
+            "ca": "[Connecta't] al wifi, que les dades s'estan acabant.",
+            "it": "[Collegati] al wi-fi, i dati stanno per finire."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I connect to your Wi-Fi?",
+            "fr": "Je peux me connecter à ton wifi ?",
+            "ar": "هل يمكنني الاتصال بالواي فاي الخاص بك؟",
+            "es": "¿Me puedo [conectar] al wifi?",
+            "ca": "Puc [connectar]-me al wifi?",
+            "it": "Posso [collegarmi] al wi-fi?"
+          }
+        }
       ]
     },
     {
@@ -204,32 +414,78 @@
       "gloss_en": "connection (internet or phone signal)",
       "note": "For a slow connection: 'la conexión va lenta' (es), 'la connexió va lenta' (ca), 'la connessione è lenta' (it).",
       "forms": {
-        "en": {"lemma": "connection"},
-        "fr": {"lemma": "connexion", "gender": "f", "article": "la"},
-        "ar": {"lemma": "اتصال", "vocalized": "اِتِّصَال", "gender": "m"},
-        "es": {"lemma": "conexión", "gender": "f", "article": "la", "plural": "conexiones", "ipa": "konekˈsjon"},
-        "ca": {"lemma": "connexió", "gender": "f", "article": "la", "plural": "connexions", "ipa": "kunəkˈsiɔ"},
-        "it": {"lemma": "connessione", "gender": "f", "article": "la", "plural": "connessioni", "ipa": "konnesˈsjoːne"}
+        "en": {
+          "lemma": "connection"
+        },
+        "fr": {
+          "lemma": "connexion",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "اتصال",
+          "vocalized": "اِتِّصَال",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "conexión",
+          "gender": "f",
+          "article": "la",
+          "plural": "conexiones",
+          "ipa": "konekˈsjon"
+        },
+        "ca": {
+          "lemma": "connexió",
+          "gender": "f",
+          "article": "la",
+          "plural": "connexions",
+          "ipa": "kunəkˈsiɔ"
+        },
+        "it": {
+          "lemma": "connessione",
+          "gender": "f",
+          "article": "la",
+          "plural": "connessioni",
+          "ipa": "konnesˈsjoːne"
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "conexión ~ connexion."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "conexión ~ connexió."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "conexión ~ connexion."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "conexión ~ connexió."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "The connection is very slow here.",
-          "fr": "La connexion est très lente ici.",
-          "ar": "الاتصال بطيء جدًّا هنا.",
-          "es": "Aquí la [conexión] va muy lenta.",
-          "ca": "Aquí la [connexió] va molt lenta.",
-          "it": "Qui la [connessione] è molto lenta."}},
-        {"register": "neutral", "text": {
-          "en": "I lost the connection during the video call.",
-          "fr": "J'ai perdu la connexion pendant l'appel vidéo.",
-          "ar": "انقطع الاتصال أثناء المكالمة المرئية.",
-          "es": "Se me ha caído la [conexión] durante la videollamada.",
-          "ca": "Se m'ha caigut la [connexió] durant la videotrucada.",
-          "it": "Ho perso la [connessione] durante la videochiamata."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "The connection is very slow here.",
+            "fr": "La connexion est très lente ici.",
+            "ar": "الاتصال بطيء جدًّا هنا.",
+            "es": "Aquí la [conexión] va muy lenta.",
+            "ca": "Aquí la [connexió] va molt lenta.",
+            "it": "Qui la [connessione] è molto lenta."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I lost the connection during the video call.",
+            "fr": "J'ai perdu la connexion pendant l'appel vidéo.",
+            "ar": "انقطع الاتصال أثناء المكالمة المرئية.",
+            "es": "Se me ha caído la [conexión] durante la videollamada.",
+            "ca": "Se m'ha caigut la [connexió] durant la videotrucada.",
+            "it": "Ho perso la [connessione] durante la videochiamata."
+          }
+        }
       ]
     },
     {
@@ -242,32 +498,77 @@
       "gloss_en": "router",
       "note": "Many providers give you one box that combines modem and router, called 'módem-router' in Spain. If the connection drops, restarting the router is the first thing to try.",
       "forms": {
-        "en": {"lemma": "router"},
-        "fr": {"lemma": "routeur", "gender": "m", "article": "le", "plural": "routeurs"},
-        "ar": {"lemma": "جهاز توجيه", "vocalized": "جِهَاز تَوْجِيه", "gender": "m"},
-        "es": {"lemma": "router", "gender": "m", "article": "el", "plural": "routers", "ipa": "ˈruteɾ"},
-        "ca": {"lemma": "router", "gender": "m", "article": "el", "ipa": "ˈrutər"},
-        "it": {"lemma": "router", "gender": "m", "article": "il", "ipa": "ˈruːter"}
+        "en": {
+          "lemma": "router"
+        },
+        "fr": {
+          "lemma": "routeur",
+          "gender": "m",
+          "article": "le",
+          "plural": "routeurs"
+        },
+        "ar": {
+          "lemma": "جهاز توجيه",
+          "vocalized": "جِهَاز تَوْجِيه",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "router",
+          "gender": "m",
+          "article": "el",
+          "plural": "routers",
+          "ipa": "ˈruteɾ"
+        },
+        "ca": {
+          "lemma": "router",
+          "gender": "m",
+          "article": "el",
+          "ipa": "ˈrutər"
+        },
+        "it": {
+          "lemma": "router",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈruːter"
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "cognate", "note": "router, the same English loan in all three. French adapts it as 'routeur'."},
-        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "router ~ routeur: the French form is spelled differently."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "router, the same English loan in all three. French adapts it as 'routeur'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "router ~ routeur: the French form is spelled differently."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "The router is in the hallway, so the bedroom signal is weak.",
-          "fr": "Le routeur est dans le couloir, le signal est faible dans la chambre.",
-          "ar": "جهاز التوجيه في الممر، والإشارة ضعيفة في غرفة النوم.",
-          "es": "El [router] está en el pasillo, en el dormitorio no llega.",
-          "ca": "El [router] és al passadís, al dormitori no hi arriba.",
-          "it": "Il [router] è in corridoio, in camera non arriva bene."}},
-        {"register": "neutral", "text": {
-          "en": "Can you restart the router? I think it froze.",
-          "fr": "Tu peux redémarrer le routeur ? Je crois qu'il a planté.",
-          "ar": "هل يمكنك إعادة تشغيل جهاز التوجيه؟ أظن أنه توقف.",
-          "es": "¿Puedes reiniciar el [router]? Creo que se ha colgado.",
-          "ca": "Pots reiniciar el [router]? Crec que s'ha penjat.",
-          "it": "Puoi riavviare il [router]? Credo si sia bloccato."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "The router is in the hallway, so the bedroom signal is weak.",
+            "fr": "Le routeur est dans le couloir, le signal est faible dans la chambre.",
+            "ar": "جهاز التوجيه في الممر، والإشارة ضعيفة في غرفة النوم.",
+            "es": "El [router] está en el pasillo, en el dormitorio no llega.",
+            "ca": "El [router] és al passadís, al dormitori no hi arriba.",
+            "it": "Il [router] è in corridoio, in camera non arriva bene."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you restart the router? I think it froze.",
+            "fr": "Tu peux redémarrer le routeur ? Je crois qu'il a planté.",
+            "ar": "هل يمكنك إعادة تشغيل جهاز التوجيه؟ أظن أنه توقف.",
+            "es": "¿Puedes reiniciar el [router]? Creo que se ha colgado.",
+            "ca": "Pots reiniciar el [router]? Crec que s'ha penjat.",
+            "it": "Puoi riavviare il [router]? Credo si sia bloccato."
+          }
+        }
       ]
     },
     {
@@ -280,31 +581,63 @@
       "gloss_en": "online",
       "note": "Spanish and Catalan signs often say 'en línea' / 'en línia'; 'online' is common in speech everywhere, and Italians say 'online' too.",
       "forms": {
-        "en": {"lemma": "online"},
-        "fr": {"lemma": "en ligne"},
-        "ar": {"lemma": "على الإنترنت", "vocalized": "عَلَى الإِنْتَرْنِت"},
-        "es": {"lemma": "en línea", "ipa": "en ˈlinea"},
-        "ca": {"lemma": "en línia", "ipa": "en ˈliniə"},
-        "it": {"lemma": "online", "ipa": "ˈɔnlain", "alt": ["in linea"]}
+        "en": {
+          "lemma": "online"
+        },
+        "fr": {
+          "lemma": "en ligne"
+        },
+        "ar": {
+          "lemma": "على الإنترنت",
+          "vocalized": "عَلَى الإِنْتَرْنِت"
+        },
+        "es": {
+          "lemma": "en línea",
+          "ipa": "en ˈlinea"
+        },
+        "ca": {
+          "lemma": "en línia",
+          "ipa": "en ˈliniə"
+        },
+        "it": {
+          "lemma": "online",
+          "ipa": "ˈɔnlain",
+          "alt": [
+            "in linea"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "fr", "type": "cognate", "note": "en línea ~ en ligne, both meaning 'on the line'."}
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "en línea ~ en ligne, both meaning 'on the line'."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Can you book it online?",
-          "fr": "Tu peux le réserver en ligne ?",
-          "ar": "هل يمكنك حجزه على الإنترنت؟",
-          "es": "¿Se puede reservar [en línea]?",
-          "ca": "Es pot reservar [en línia]?",
-          "it": "Si può prenotare [online]?"}},
-        {"register": "neutral", "text": {
-          "en": "Most shops in Spain also sell online.",
-          "fr": "La plupart des magasins vendent aussi en ligne.",
-          "ar": "معظم المحلات في إسبانيا تبيع على الإنترنت أيضًا.",
-          "es": "La mayoría de tiendas también venden [en línea].",
-          "ca": "La majoria de botigues també venen [en línia].",
-          "it": "La maggior parte dei negozi vende anche [online]."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you book it online?",
+            "fr": "Tu peux le réserver en ligne ?",
+            "ar": "هل يمكنك حجزه على الإنترنت؟",
+            "es": "¿Se puede reservar [en línea]?",
+            "ca": "Es pot reservar [en línia]?",
+            "it": "Si può prenotare [online]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Most shops in Spain also sell online.",
+            "fr": "La plupart des magasins vendent aussi en ligne.",
+            "ar": "معظم المحلات في إسبانيا تبيع على الإنترنت أيضًا.",
+            "es": "La mayoría de tiendas también venden [en línea].",
+            "ca": "La majoria de botigues també venen [en línia].",
+            "it": "La maggior parte dei negozi vende anche [online]."
+          }
+        }
       ]
     },
     {
@@ -317,32 +650,66 @@
       "gloss_en": "to download",
       "note": "Three different verbs: 'descargar' (es), 'baixar' (ca), 'scaricare' (it). Catalan 'baixar' also means to go down, so context matters. Italian 'scaricare' literally means to unload, the opposite of 'caricare' (to load or charge).",
       "forms": {
-        "en": {"lemma": "download"},
-        "fr": {"lemma": "télécharger"},
-        "ar": {"lemma": "حمّل", "vocalized": "حَمَّلَ"},
-        "es": {"lemma": "descargar", "ipa": "deskaɾˈɣaɾ"},
-        "ca": {"lemma": "baixar", "ipa": "bəˈʃa"},
-        "it": {"lemma": "scaricare", "ipa": "skariˈkaːre"}
+        "en": {
+          "lemma": "download"
+        },
+        "fr": {
+          "lemma": "télécharger"
+        },
+        "ar": {
+          "lemma": "حمّل",
+          "vocalized": "حَمَّلَ"
+        },
+        "es": {
+          "lemma": "descargar",
+          "ipa": "deskaɾˈɣaɾ"
+        },
+        "ca": {
+          "lemma": "baixar",
+          "ipa": "bəˈʃa"
+        },
+        "it": {
+          "lemma": "scaricare",
+          "ipa": "skariˈkaːre"
+        }
       },
       "links": [
-        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish descargar vs Catalan baixar. Don't say 'descargar' in Catalan."},
-        {"a": "es", "b": "it", "type": "cognate", "note": "descargar and scaricare share the root 'cargar/caricare', but Italian 'scaricare' means unload."}
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish descargar vs Catalan baixar. Don't say 'descargar' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "descargar and scaricare share the root 'cargar/caricare', but Italian 'scaricare' means unload."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "I'll download the app tonight.",
-          "fr": "Je télécharge l'appli ce soir.",
-          "ar": "سأحمّل التطبيق الليلة.",
-          "es": "Voy a [descargar] la app esta noche.",
-          "ca": "Ho [baixaré] aquesta nit.",
-          "it": "[Scarico] l'app stasera."}},
-        {"register": "neutral", "text": {
-          "en": "The file is too big to download on mobile data.",
-          "fr": "Le fichier est trop gros pour être téléchargé avec les données.",
-          "ar": "الملف كبير جدًّا لتحميله ببيانات الهاتف.",
-          "es": "El archivo es muy grande para [descargarlo] con datos.",
-          "ca": "L'arxiu és massa gran per [baixar-lo] amb dades.",
-          "it": "Il file è troppo grande per [scaricarlo] con i dati."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll download the app tonight.",
+            "fr": "Je télécharge l'appli ce soir.",
+            "ar": "سأحمّل التطبيق الليلة.",
+            "es": "Voy a [descargar] la app esta noche.",
+            "ca": "Ho [baixaré] aquesta nit.",
+            "it": "[Scarico] l'app stasera."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The file is too big to download on mobile data.",
+            "fr": "Le fichier est trop gros pour être téléchargé avec les données.",
+            "ar": "الملف كبير جدًّا لتحميله ببيانات الهاتف.",
+            "es": "El archivo es muy grande para [descargarlo] con datos.",
+            "ca": "L'arxiu és massa gran per [baixar-lo] amb dades.",
+            "it": "Il file è troppo grande per [scaricarlo] con i dati."
+          }
+        }
       ]
     },
     {
@@ -355,32 +722,85 @@
       "gloss_en": "website",
       "note": "Italians say 'il sito' (or 'sito web'). Spaniards say 'la página web' or 'la web'. Don't say 'sitio' for a website in Spanish: 'sitio' means a place.",
       "forms": {
-        "en": {"lemma": "website"},
-        "fr": {"lemma": "site web", "gender": "m", "article": "le", "plural": "sites web"},
-        "ar": {"lemma": "موقع إلكتروني", "vocalized": "مَوْقِع إِلِكْتُرُونِيّ", "gender": "m"},
-        "es": {"lemma": "página web", "gender": "f", "article": "la", "plural": "páginas web", "ipa": "ˈpaxina ˈweβ", "alt": ["web"]},
-        "ca": {"lemma": "pàgina web", "gender": "f", "article": "la", "plural": "pàgines web", "ipa": "ˈpaʒinə ˈwɛb"},
-        "it": {"lemma": "sito web", "gender": "m", "article": "il", "plural": "siti web", "ipa": "ˈsito ˈweb", "alt": ["sito internet"]}
+        "en": {
+          "lemma": "website"
+        },
+        "fr": {
+          "lemma": "site web",
+          "gender": "m",
+          "article": "le",
+          "plural": "sites web"
+        },
+        "ar": {
+          "lemma": "موقع إلكتروني",
+          "vocalized": "مَوْقِع إِلِكْتُرُونِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "página web",
+          "gender": "f",
+          "article": "la",
+          "plural": "páginas web",
+          "ipa": "ˈpaxina ˈweβ",
+          "alt": [
+            "web"
+          ]
+        },
+        "ca": {
+          "lemma": "pàgina web",
+          "gender": "f",
+          "article": "la",
+          "plural": "pàgines web",
+          "ipa": "ˈpaʒinə ˈwɛb"
+        },
+        "it": {
+          "lemma": "sito web",
+          "gender": "m",
+          "article": "il",
+          "plural": "siti web",
+          "ipa": "ˈsito ˈweb",
+          "alt": [
+            "sito internet"
+          ]
+        }
       },
       "links": [
-        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish página vs Italian sito. Italian 'pagina' is a page of a book, not a website."},
-        {"a": "es", "b": "ca", "type": "cognate", "note": "página ~ pàgina."}
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish página vs Italian sito. Italian 'pagina' is a page of a book, not a website."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "página ~ pàgina."
+        }
       ],
       "examples": [
-        {"register": "informal", "text": {
-          "en": "Check the website, the times are on it.",
-          "fr": "Regarde le site web, les horaires y sont.",
-          "ar": "انظر إلى الموقع الإلكتروني، فالمواعيد موجودة فيه.",
-          "es": "Mira la [página web], ahí salen los horarios.",
-          "ca": "Mira la [pàgina web], hi surten els horaris.",
-          "it": "Guarda il [sito web], ci sono gli orari."}},
-        {"register": "neutral", "text": {
-          "en": "Book your appointment on their website.",
-          "fr": "Réserve ton rendez-vous sur leur site web.",
-          "ar": "احجز موعدك على موقعهم الإلكتروني.",
-          "es": "Reserva la cita en su [página web].",
-          "ca": "Reserva la cita a la seva [pàgina web].",
-          "it": "Prenota l'appuntamento sul loro [sito web]."}}
+        {
+          "register": "informal",
+          "text": {
+            "en": "Check the website, the times are on it.",
+            "fr": "Regarde le site web, les horaires y sont.",
+            "ar": "انظر إلى الموقع الإلكتروني، فالمواعيد موجودة فيه.",
+            "es": "Mira la [página web], ahí salen los horarios.",
+            "ca": "Mira la [pàgina web], hi surten els horaris.",
+            "it": "Guarda il [sito web], ci sono gli orari."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Book your appointment on their website.",
+            "fr": "Réserve ton rendez-vous sur leur site web.",
+            "ar": "احجز موعدك على موقعهم الإلكتروني.",
+            "es": "Reserva la cita en su [página web].",
+            "ca": "Reserva la cita a la seva [pàgina web].",
+            "it": "Prenota l'appuntamento sul loro [sito web]."
+          }
+        }
       ]
     }
   ]
