@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "theme": "food",
+  "concepts": [
+    {
+      "id": "food.oil",
+      "subtheme": "staples",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🫒",
+      "gloss_en": "oil (cooking / olive oil)",
+      "packs": ["first_72h"],
+      "note": "In Spain 'aceite' almost always means olive oil (aceite de oliva). Breakfast classic: pan con tomate y aceite.",
+      "forms": {
+        "en": {"lemma": "oil"},
+        "fr": {"lemma": "huile", "gender": "f", "article": "l'"},
+        "ar": {"lemma": "زيت", "vocalized": "زَيْت", "gender": "m"},
+        "es": {"lemma": "aceite", "gender": "m", "article": "el", "plural": "aceites", "ipa": "aˈθejte"},
+        "ca": {"lemma": "oli", "gender": "m", "article": "l'", "plural": "olis", "ipa": "ˈɔli"},
+        "it": {"lemma": "olio", "gender": "m", "article": "l'", "plural": "oli", "ipa": "ˈɔːljo"}
+      },
+      "etymology": [
+        {"langs": ["es"], "source_lang": "ar", "form": "az-zayt", "form_native": "الزيت", "gloss": "the oil", "note": "Andalusi Arabic loan: the article al- fused into the word, like in azúcar, aceituna, almohada.", "confidence": "high"},
+        {"langs": ["ca", "it", "fr", "en"], "source_lang": "la", "form": "oleum", "gloss": "olive oil", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "es", "b": "ar", "type": "loan", "note": "aceite = al-zayt → az-zayt. Your Arabic gives you this one for free."},
+        {"a": "ca", "b": "it", "type": "cognate"},
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "oli ~ huile (both from oleum)"},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish took the Arabic word, Catalan kept the Latin one. Don't say 'aceite' in Catalan."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Can you pass me the oil?",
+          "fr": "Tu peux me passer l'huile ?",
+          "ar": "هل يمكنك أن تناولني الزيت؟",
+          "es": "¿Me pasas el [aceite]?",
+          "ca": "Em passes l'[oli]?",
+          "it": "Mi passi l'[olio]?"}},
+        {"register": "neutral", "text": {
+          "en": "We cook everything with olive oil.",
+          "fr": "On cuisine tout à l'huile d'olive.",
+          "ar": "نطبخ كل شيء بزيت الزيتون.",
+          "es": "Cocinamos todo con [aceite] de oliva.",
+          "ca": "Cuinem tot amb [oli] d'oliva.",
+          "it": "Cuciniamo tutto con l'[olio] d'oliva."}}
+      ]
+    }
+  ]
+}

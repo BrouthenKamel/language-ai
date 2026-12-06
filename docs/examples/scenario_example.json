@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "es_cafe_morning",
+  "title_en": "Your first café con leche",
+  "emoji": "☕",
+  "context": "spain",
+  "langs": ["es"],
+  "theme": "eating_out",
+  "cefr": "A1",
+  "npc_role_en": "Waiter at a busy neighbourhood bar in Madrid",
+  "npc_voice": "male",
+  "setting_en": "8:15 a.m., a crowded bar near campus. People shout orders over the counter; the waiter is fast and friendly.",
+  "goal_en": "Order a coffee and a toast, then pay.",
+  "culture_note_en": "In Spain you order at the counter and pay at the end ('¿Qué te debo?'). 'Una tostada con tomate' is the classic breakfast. Nobody says 'por favor' after every sentence — a friendly tone does the job.",
+  "key_phrases": [
+    {"text": {"es": "¿Me pones un café con leche?"}, "en": "Can I have a white coffee?"},
+    {"text": {"es": "Una tostada con tomate"}, "en": "A toast with tomato"},
+    {"text": {"es": "¿Qué te debo?"}, "en": "What do I owe you?"},
+    {"text": {"es": "Para tomar aquí"}, "en": "To have here"}
+  ],
+  "start": "greet",
+  "nodes": [
+    {"id": "greet", "speaker": "npc", "text": {"es": "¡Buenos días! ¿Qué te pongo?"}, "en": "Good morning! What can I get you?",
+     "choices": [
+       {"text": {"es": "¿Me pones un café con leche, por favor?"}, "en": "Can I have a white coffee, please?", "next": "food", "quality": "best", "feedback_en": "Perfect — '¿Me pones...?' is exactly how locals order."},
+       {"text": {"es": "Quiero un café."}, "en": "I want a coffee.", "next": "which_coffee", "quality": "ok", "feedback_en": "Understood, but 'quiero' sounds blunt; and 'un café' alone means an espresso ('solo')."},
+       {"text": {"es": "Estoy embarazada de café."}, "en": "(You meant: I'm embarrassed...)", "next": "confused", "quality": "wrong", "feedback_en": "'Embarazada' means pregnant! Classic false friend."}
+     ]},
+    {"id": "which_coffee", "speaker": "npc", "text": {"es": "¿Solo, cortado o con leche?"}, "en": "Black, cortado or with milk?",
+     "choices": [
+       {"text": {"es": "Con leche, gracias."}, "en": "With milk, thanks.", "next": "food", "quality": "best", "feedback_en": "Good recovery."}
+     ]},
+    {"id": "confused", "speaker": "npc", "text": {"es": "¿Cómo? Perdona, ¿qué quieres tomar?"}, "en": "Sorry? What would you like?",
+     "choices": [
+       {"text": {"es": "Perdón. Un café con leche, por favor."}, "en": "Sorry. A white coffee, please.", "next": "food", "quality": "best", "feedback_en": "Repair done — 'perdón' resets the conversation."}
+     ]},
+    {"id": "food", "speaker": "npc", "text": {"es": "Marchando. ¿Algo de comer?"}, "en": "Coming up. Anything to eat?",
+     "choices": [
+       {"text": {"es": "Sí, una tostada con tomate."}, "en": "Yes, a toast with tomato.", "next": "pay", "quality": "best", "feedback_en": "The local classic."},
+       {"text": {"es": "No, nada más."}, "en": "No, nothing else.", "next": "pay", "quality": "ok", "feedback_en": "Fine — 'nada más' is very useful."}
+     ]},
+    {"id": "pay", "speaker": "narrator", "text": {"es": "Diez minutos después, quieres pagar."}, "en": "Ten minutes later you want to pay.",
+     "choices": [
+       {"text": {"es": "¿Qué te debo?"}, "en": "What do I owe you?", "next": "end_ok", "quality": "best", "feedback_en": "Natural and friendly."},
+       {"text": {"es": "La cuenta, por favor."}, "en": "The bill, please.", "next": "end_ok", "quality": "ok", "feedback_en": "Correct, a bit more restaurant-like than bar-like."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"es": "Son tres con veinte. ¡Que vaya bien!"}, "en": "That's 3.20. Have a good one!", "outcome": "success"}
+  ]
+}
