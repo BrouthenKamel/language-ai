@@ -8,7 +8,7 @@
  *
  * Outputs (relative to the repo root):
  *   docs/product/walkthrough/*.png                       screenshots
- *   frontend/public/onboarding/tour.{mp4,webm}   tour video (H.264 / VP9, no audio)
+ *   frontend/public/onboarding/tour.{mp4,webm}   tour video (H.264 / VP9, with music)
  *   frontend/public/onboarding/tour-poster.jpg   poster frame
  *
  * Mock-only hooks: localStorage "pont-mock-firstrun"="1" makes the mock look like a brand-new account.
@@ -16,7 +16,7 @@
  */
 import { spawn, spawnSync } from "node:child_process";
 import { createServer } from "node:net";
-import { mkdirSync, mkdtempSync, readdirSync, renameSync, rmSync, statSync, existsSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readdirSync, renameSync, rmSync, statSync, existsSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -26,6 +26,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const FE = join(ROOT, "frontend");
 const SHOTS = join(ROOT, "docs/product/walkthrough");
 const MEDIA = join(FE, "public/onboarding");
+const ASSETS = join(FE, "scripts/assets"); // tour-music.mp3 (ElevenLabs Music, generated once and committed)
 const only = (process.argv.find((a) => a.startsWith("--only=")) ?? "").slice(7);
 const MAX_KB = 250;
 
@@ -316,6 +317,7 @@ async function recordTour(browser, base) {
   await smoothScroll(page, -260, 800);
 
   // 1 · see what you already know
+  mark("s1");
   await caption(page, "1 · See what you already know");
   await tap(page, page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Explore" }), 1500);
   await spa(page, "/concept/food.oil");
@@ -329,6 +331,7 @@ async function recordTour(browser, base) {
   await page.waitForTimeout(500);
 
   // 2 · all six languages side by side
+  mark("s2");
   await caption(page, "2 · Compare all six languages side by side");
   await tap(page, page.getByRole("radio", { name: "Parallel" }), 2200);
   await smoothScroll(page, 300, 1500);
@@ -341,6 +344,7 @@ async function recordTour(browser, base) {
   await smoothScroll(page, -400, 1000);
 
   // 3 · word check
+  mark("s3");
   await caption(page, "3 · Check new words: only surprises become cards");
   await spa(page, "/triage");
   mark("triage");
@@ -353,6 +357,7 @@ async function recordTour(browser, base) {
   await page.waitForTimeout(800);
 
   // 4 · study
+  mark("s4");
   await caption(page, "4 · Review a few minutes a day");
   await spa(page, "/study");
   mark("study");
@@ -363,6 +368,7 @@ async function recordTour(browser, base) {
   await page.waitForTimeout(1500);
 
   // 5 · scenarios
+  mark("s5");
   await caption(page, "5 · Rehearse real situations");
   await spa(page, "/scenarios");
   await page.waitForTimeout(2200);
@@ -378,6 +384,7 @@ async function recordTour(browser, base) {
   await page.waitForTimeout(1200);
 
   // outro
+  mark("outro");
   await caption(page, "Pont · a bridge, not a flashcard app");
   await spa(page, "/");
   await page.waitForTimeout(2600);
@@ -394,21 +401,78 @@ function ff(args) {
   if (r.status !== 0) throw new Error("ffmpeg: " + r.stderr);
 }
 
+const W = 780;
+const H = 1688;
+const XF = 0.6; // transition length (s)
+const TRANSITIONS = ["fade", "slideleft", "circleopen", "wipeleft", "slideup", "fade"];
+const FONT = ["/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"].find((f) => existsSync(f));
+
+/** A branded title card: ink background, paper text, terracotta rule. */
+function card(file, dur, lines) {
+  const dir = mkdtempSync(join(tmpdir(), "pont-card-"));
+  const draws = lines.map((l, i) => {
+    const tf = join(dir, `l${i}.txt`);
+    writeFileSync(tf, l.text);
+    return `drawtext=fontfile=${FONT}:textfile=${tf}:fontcolor=${l.color ?? "0xf6f1e7"}:fontsize=${l.size}:x=(w-text_w)/2:y=${l.y}`;
+  });
+  const rule = "drawbox=x=(iw-120)/2:y=ih*0.47:w=120:h=6:color=0xc2562f:t=fill";
+  ff(["-f", "lavfi", "-i", `color=c=0x1c1a17:s=${W}x${H}:r=24:d=${dur}`, "-vf", [rule, ...draws, `fade=t=in:d=0.5`].join(","), "-pix_fmt", "yuv420p", file]);
+  rmSync(dir, { recursive: true, force: true });
+}
+
 function convertTour({ raw, marks, dir }) {
   mkdirSync(MEDIA, { recursive: true });
-  const ss = String(Math.max(0, marks.start - 0.2));
-  const common = ["-ss", ss, "-i", raw, "-an", "-vf", "fps=24"];
+  const work = mkdtempSync(join(tmpdir(), "pont-cut-"));
+  const names = ["start", "s1", "s2", "s3", "s4", "s5", "outro", "end"];
+  const t = names.map((k) => marks[k]);
+  t[0] = Math.max(0, t[0] - 0.2);
+  // Segments of the screen recording, upscaled, 24 fps.
+  const segs = [];
+  for (let i = 0; i < names.length - 1; i++) {
+    const f = join(work, `seg${i}.mp4`);
+    ff(["-ss", String(t[i]), "-t", String(t[i + 1] - t[i]), "-i", raw, "-an", "-vf", `fps=24,scale=${W}:${H}:flags=lanczos,setsar=1`, "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", f]);
+    segs.push(f);
+  }
+  const intro = join(work, "intro.mp4");
+  const outro = join(work, "outro.mp4");
+  card(intro, 3.2, [
+    { text: "Pont", size: 150, y: "h*0.34" },
+    { text: "Spanish · Catalan · Italian", size: 40, y: "h*0.52" },
+    { text: "from the languages you already speak", size: 30, y: "h*0.57", color: "0xc9c2b4" },
+  ]);
+  card(outro, 4.2, [
+    { text: "Pont", size: 150, y: "h*0.34" },
+    { text: "Start building your bridge", size: 40, y: "h*0.52" },
+    { text: "language-ai-production.up.railway.app", size: 27, y: "h*0.60", color: "0xe08a5f" },
+  ]);
+  const clips = [intro, ...segs, outro];
+  const durs = clips.map((f) => Number(spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], { encoding: "utf8" }).stdout));
+  // Chain xfade transitions.
+  let filter = "";
+  let prev = "[0:v]";
+  let acc = durs[0];
+  for (let i = 1; i < clips.length; i++) {
+    const out = i === clips.length - 1 ? "[v]" : `[x${i}]`;
+    filter += `${prev}[${i}:v]xfade=transition=${TRANSITIONS[(i - 1) % TRANSITIONS.length]}:duration=${XF}:offset=${(acc - XF).toFixed(3)}${out};`;
+    prev = out;
+    acc += durs[i] - XF;
+  }
+  const total = acc;
+  const music = join(ASSETS, "tour-music.mp3");
+  const af = `[${clips.length}:a]atrim=0:${total.toFixed(2)},afade=t=in:d=1.2,afade=t=out:st=${(total - 2.5).toFixed(2)}:d=2.5,volume=0.9[a]`;
+  const inputs = clips.flatMap((f) => ["-i", f]).concat(["-i", music]);
   const mp4 = join(MEDIA, "tour.mp4");
   const webm = join(MEDIA, "tour.webm");
-  ff([...common, "-c:v", "libx264", "-preset", "slow", "-crf", "30", "-pix_fmt", "yuv420p", "-movflags", "+faststart", mp4]);
-  ff([...common, "-c:v", "libvpx-vp9", "-crf", "40", "-b:v", "0", "-row-mt", "1", webm]);
-  // Poster: the concept page, a few seconds in.
-  const at = Math.max(0, marks.concept - marks.start + 1.6);
-  ff(["-ss", String(at), "-i", mp4, "-frames:v", "1", "-q:v", "4", join(MEDIA, "tour-poster.jpg")]);
+  const base = [...inputs, "-filter_complex", filter + af, "-map", "[v]", "-map", "[a]", "-t", total.toFixed(2)];
+  ff([...base, "-c:v", "libx264", "-preset", "slow", "-crf", "27", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", mp4]);
+  ff([...base, "-c:v", "libvpx-vp9", "-crf", "36", "-b:v", "0", "-row-mt", "1", "-c:a", "libopus", "-b:a", "80k", webm]);
+  // Poster: the concept page, mid-section.
+  const at = durs[0] - XF + durs[1] - XF + (marks.concept - marks.s1) + 1.6;
+  ff(["-ss", String(Math.max(0, at)), "-i", mp4, "-frames:v", "1", "-q:v", "4", join(MEDIA, "tour-poster.jpg")]);
   rmSync(dir, { recursive: true, force: true });
-  const dur = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4], { encoding: "utf8" }).stdout.trim();
+  rmSync(work, { recursive: true, force: true });
   for (const f of ["tour.mp4", "tour.webm", "tour-poster.jpg"]) console.log(`  ${f}  ${(statSync(join(MEDIA, f)).size / 1024).toFixed(0)} KB`);
-  console.log(`  duration ${Number(dur).toFixed(1)}s`);
+  console.log(`  duration ${total.toFixed(1)}s`);
 }
 
 // ------------------------------------------------------------------ main

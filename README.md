@@ -2,6 +2,8 @@
 
 [![Pont on mobile: a concept page showing what you already know](docs/product/walkthrough/04-concept.png)](docs/product/WALKTHROUGH.md)
 
+**Live app:** https://language-ai-production.up.railway.app/
+
 **New here?** Read the [illustrated walkthrough](docs/product/WALKTHROUGH.md) or watch the [1-minute tour](frontend/public/onboarding/tour.mp4). Regenerate the screenshots and video with `cd frontend && pnpm walkthrough`.
 
 **Pont** ("bridge" in French and Catalan) is for adults who already speak several languages. It teaches **Castilian Spanish, Catalan and Italian** by building on what you already know: **French, English and Modern Standard Arabic**.
@@ -17,7 +19,7 @@ The three targets are learned **as siblings**: one Romance core, three surface f
 ## Quick start
 
 ```bash
-cp .env.example .env        # add your ELEVENLABS_API_KEY (optional; the app falls back to browser voices)
+cp .env.example .env        # add your ELEVENLABS_API_KEY (needed for audio)
 make up                     # builds db + api + web; runs migrations and seeds all content
 open http://localhost:8080
 ```
