@@ -1703,6 +1703,7 @@
     },
     {
       "id": "food.artichoke",
+      "emoji": "🌱",
       "subtheme": "produce",
       "pos": "noun",
       "cefr": "A2",
@@ -2192,6 +2193,7 @@
     },
     {
       "id": "food.spinach",
+      "emoji": "🥬",
       "subtheme": "produce",
       "pos": "noun",
       "cefr": "A2",
@@ -2300,6 +2302,7 @@
     },
     {
       "id": "food.apricot",
+      "emoji": "🍑",
       "subtheme": "produce",
       "pos": "noun",
       "cefr": "A2",

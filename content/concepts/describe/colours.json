@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "describe.red",
+      "emoji": "🔴",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -85,6 +86,7 @@
     },
     {
       "id": "describe.blue",
+      "emoji": "🔵",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -185,6 +187,7 @@
     },
     {
       "id": "describe.green",
+      "emoji": "🟢",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -266,6 +269,7 @@
     },
     {
       "id": "describe.yellow",
+      "emoji": "🟡",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -347,6 +351,7 @@
     },
     {
       "id": "describe.black",
+      "emoji": "⚫",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -428,6 +433,7 @@
     },
     {
       "id": "describe.white",
+      "emoji": "⚪",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -511,6 +517,7 @@
     },
     {
       "id": "describe.grey",
+      "emoji": "🪨",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -592,6 +599,7 @@
     },
     {
       "id": "describe.brown",
+      "emoji": "🟤",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -674,6 +682,7 @@
     },
     {
       "id": "describe.orange",
+      "emoji": "🟠",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -768,6 +777,7 @@
     },
     {
       "id": "describe.pink",
+      "emoji": "🌸",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A1",
@@ -849,6 +859,7 @@
     },
     {
       "id": "describe.purple",
+      "emoji": "🟣",
       "subtheme": "colours",
       "pos": "adj",
       "cefr": "A2",

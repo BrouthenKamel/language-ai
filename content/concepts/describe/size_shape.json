@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "describe.big",
+      "emoji": "🐘",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A1",
@@ -87,6 +88,7 @@
     },
     {
       "id": "describe.small",
+      "emoji": "🐜",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A1",
@@ -171,6 +173,7 @@
     },
     {
       "id": "describe.tall",
+      "emoji": "🦒",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A1",
@@ -252,6 +255,7 @@
     },
     {
       "id": "describe.low",
+      "emoji": "🐸",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A1",
@@ -333,6 +337,7 @@
     },
     {
       "id": "describe.long",
+      "emoji": "📏",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A1",
@@ -425,6 +430,7 @@
     },
     {
       "id": "describe.short",
+      "emoji": "🩳",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A1",
@@ -506,6 +512,7 @@
     },
     {
       "id": "describe.wide",
+      "emoji": "🌊",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A2",
@@ -587,6 +594,7 @@
     },
     {
       "id": "describe.narrow",
+      "emoji": "🧵",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A2",
@@ -657,6 +665,7 @@
     },
     {
       "id": "describe.thick",
+      "emoji": "🧱",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A2",
@@ -721,6 +730,7 @@
     },
     {
       "id": "describe.heavy",
+      "emoji": "🐋",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A2",
@@ -791,6 +801,7 @@
     },
     {
       "id": "describe.round",
+      "emoji": "🍩",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A2",
@@ -861,6 +872,7 @@
     },
     {
       "id": "describe.square",
+      "emoji": "🟦",
       "subtheme": "size_shape",
       "pos": "adj",
       "cefr": "A2",

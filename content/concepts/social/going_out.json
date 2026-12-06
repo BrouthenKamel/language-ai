@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "social.go_out",
+      "emoji": "🎉",
       "subtheme": "going_out",
       "pos": "phrase",
       "cefr": "A2",
@@ -73,6 +74,7 @@
     },
     {
       "id": "social.lets_grab_a_drink",
+      "emoji": "🍻",
       "subtheme": "going_out",
       "pos": "phrase",
       "cefr": "A1",
@@ -144,6 +146,7 @@
     },
     {
       "id": "social.cheers",
+      "emoji": "🥂",
       "subtheme": "going_out",
       "pos": "interj",
       "cefr": "A1",
@@ -226,6 +229,7 @@
     },
     {
       "id": "social.one_more_round",
+      "emoji": "🍺",
       "subtheme": "going_out",
       "pos": "phrase",
       "cefr": "A2",
@@ -292,6 +296,7 @@
     },
     {
       "id": "social.party",
+      "emoji": "🥳",
       "subtheme": "going_out",
       "pos": "noun",
       "cefr": "A1",
@@ -392,6 +397,7 @@
     },
     {
       "id": "social.nightclub",
+      "emoji": "🪩",
       "subtheme": "going_out",
       "pos": "noun",
       "cefr": "A2",
@@ -470,6 +476,7 @@
     },
     {
       "id": "social.designated_driver",
+      "emoji": "🚗",
       "subtheme": "going_out",
       "pos": "phrase",
       "cefr": "B1",
@@ -536,6 +543,7 @@
     },
     {
       "id": "social.dance_floor",
+      "emoji": "💃",
       "subtheme": "going_out",
       "pos": "phrase",
       "cefr": "B1",
@@ -591,6 +599,7 @@
     },
     {
       "id": "social.bouncer",
+      "emoji": "💪",
       "subtheme": "going_out",
       "pos": "noun",
       "cefr": "B1",
@@ -657,6 +666,7 @@
     },
     {
       "id": "social.coat_check",
+      "emoji": "🧥",
       "subtheme": "going_out",
       "pos": "noun",
       "cefr": "B1",
@@ -734,6 +744,7 @@
     },
     {
       "id": "social.lets_dance",
+      "emoji": "🕺",
       "subtheme": "going_out",
       "pos": "phrase",
       "cefr": "A2",
@@ -819,6 +830,7 @@
     },
     {
       "id": "social.entry_fee",
+      "emoji": "🎫",
       "subtheme": "going_out",
       "pos": "noun",
       "cefr": "A2",
@@ -910,6 +922,7 @@
     },
     {
       "id": "social.get_ready",
+      "emoji": "💄",
       "subtheme": "going_out",
       "pos": "phrase",
       "cefr": "A1",

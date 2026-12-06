@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "describe.very",
+      "emoji": "💯",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -78,6 +79,7 @@
     },
     {
       "id": "describe.too_much",
+      "emoji": "🥵",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -163,6 +165,7 @@
     },
     {
       "id": "describe.enough",
+      "emoji": "✅",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -244,6 +247,7 @@
     },
     {
       "id": "describe.a_bit",
+      "emoji": "🤏",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -325,6 +329,7 @@
     },
     {
       "id": "describe.little",
+      "emoji": "🐁",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -412,6 +417,7 @@
     },
     {
       "id": "describe.more",
+      "emoji": "➕",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -486,6 +492,7 @@
     },
     {
       "id": "describe.less",
+      "emoji": "➖",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -560,6 +567,7 @@
     },
     {
       "id": "describe.almost",
+      "emoji": "🤞",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -632,6 +640,7 @@
     },
     {
       "id": "describe.only",
+      "emoji": "🎯",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A1",
@@ -717,6 +726,7 @@
     },
     {
       "id": "describe.same",
+      "emoji": "🪞",
       "subtheme": "degree",
       "pos": "adj",
       "cefr": "A1",
@@ -798,6 +808,7 @@
     },
     {
       "id": "describe.completely",
+      "emoji": "🏁",
       "subtheme": "degree",
       "pos": "adv",
       "cefr": "A2",

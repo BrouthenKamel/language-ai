@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "describe.already",
+      "emoji": "⌛",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -78,6 +79,7 @@
     },
     {
       "id": "describe.still",
+      "emoji": "🧘",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -161,6 +163,7 @@
     },
     {
       "id": "describe.not_yet",
+      "emoji": "🕓",
       "subtheme": "time_adverbs",
       "pos": "phrase",
       "cefr": "A1",
@@ -218,6 +221,7 @@
     },
     {
       "id": "describe.no_longer",
+      "emoji": "🚫",
       "subtheme": "time_adverbs",
       "pos": "phrase",
       "cefr": "A2",
@@ -279,6 +283,7 @@
     },
     {
       "id": "describe.soon",
+      "emoji": "🔜",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -362,6 +367,7 @@
     },
     {
       "id": "describe.never",
+      "emoji": "❌",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -443,6 +449,7 @@
     },
     {
       "id": "describe.always",
+      "emoji": "🔁",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -517,6 +524,7 @@
     },
     {
       "id": "describe.sometimes",
+      "emoji": "🎲",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -592,6 +600,7 @@
     },
     {
       "id": "describe.now",
+      "emoji": "🕛",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -675,6 +684,7 @@
     },
     {
       "id": "describe.before",
+      "emoji": "⏪",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -747,6 +757,7 @@
     },
     {
       "id": "describe.after",
+      "emoji": "⏩",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -819,6 +830,7 @@
     },
     {
       "id": "describe.late",
+      "emoji": "🐌",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A1",
@@ -902,6 +914,7 @@
     },
     {
       "id": "describe.early",
+      "emoji": "🐦",
       "subtheme": "time_adverbs",
       "pos": "adv",
       "cefr": "A2",
@@ -983,6 +996,7 @@
     },
     {
       "id": "describe.until",
+      "emoji": "🛑",
       "subtheme": "time_adverbs",
       "pos": "prep",
       "cefr": "A1",

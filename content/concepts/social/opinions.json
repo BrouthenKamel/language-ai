@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "social.i_think_that",
+      "emoji": "💭",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A1",
@@ -84,6 +85,7 @@
     },
     {
       "id": "social.in_my_opinion",
+      "emoji": "🧐",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A2",
@@ -162,6 +164,7 @@
     },
     {
       "id": "social.i_agree",
+      "emoji": "🙆",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A1",
@@ -248,6 +251,7 @@
     },
     {
       "id": "social.i_disagree",
+      "emoji": "🙅",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A2",
@@ -314,6 +318,7 @@
     },
     {
       "id": "social.it_depends",
+      "emoji": "🌗",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A1",
@@ -380,6 +385,7 @@
     },
     {
       "id": "social.no_way",
+      "emoji": "😱",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A2",
@@ -446,6 +452,7 @@
     },
     {
       "id": "social.cool",
+      "emoji": "😎",
       "subtheme": "opinions",
       "pos": "adj",
       "cefr": "A2",
@@ -531,6 +538,7 @@
     },
     {
       "id": "social.dai",
+      "emoji": "🙄",
       "subtheme": "opinions",
       "pos": "interj",
       "cefr": "A2",
@@ -606,6 +614,7 @@
     },
     {
       "id": "social.boh",
+      "emoji": "🤷",
       "subtheme": "opinions",
       "pos": "interj",
       "cefr": "B1",
@@ -681,6 +690,7 @@
     },
     {
       "id": "social.i_mean",
+      "emoji": "💬",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A2",
@@ -747,6 +757,7 @@
     },
     {
       "id": "social.honestly",
+      "emoji": "😌",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A2",
@@ -813,6 +824,7 @@
     },
     {
       "id": "social.thats_true",
+      "emoji": "🙌",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A1",
@@ -885,6 +897,7 @@
     },
     {
       "id": "social.i_m_not_sure",
+      "emoji": "😕",
       "subtheme": "opinions",
       "pos": "phrase",
       "cefr": "A1",
@@ -951,6 +964,7 @@
     },
     {
       "id": "social.ojala",
+      "emoji": "🌠",
       "subtheme": "opinions",
       "pos": "interj",
       "cefr": "A2",

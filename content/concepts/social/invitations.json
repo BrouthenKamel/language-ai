@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "social.do_you_want_to",
+      "emoji": "🙋",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A1",
@@ -94,6 +95,7 @@
     },
     {
       "id": "social.are_you_coming",
+      "emoji": "📲",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A1",
@@ -174,6 +176,7 @@
     },
     {
       "id": "social.lets_meet_up",
+      "emoji": "🤝",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A1",
@@ -240,6 +243,7 @@
     },
     {
       "id": "social.sounds_good",
+      "emoji": "👌",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A1",
@@ -315,6 +319,7 @@
     },
     {
       "id": "social.sorry_cant",
+      "emoji": "😞",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A1",
@@ -381,6 +386,7 @@
     },
     {
       "id": "social.count_me_in",
+      "emoji": "✋",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A2",
@@ -463,6 +469,7 @@
     },
     {
       "id": "social.its_on_me",
+      "emoji": "💳",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A2",
@@ -548,6 +555,7 @@
     },
     {
       "id": "social.see_you_there",
+      "emoji": "👋",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A1",
@@ -631,6 +639,7 @@
     },
     {
       "id": "social.can_i_bring_a_friend",
+      "emoji": "👯",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A2",
@@ -697,6 +706,7 @@
     },
     {
       "id": "social.whats_the_plan",
+      "emoji": "📅",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A2",
@@ -763,6 +773,7 @@
     },
     {
       "id": "social.im_free",
+      "emoji": "🆓",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A1",
@@ -846,6 +857,7 @@
     },
     {
       "id": "social.maybe_next_time",
+      "emoji": "📆",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A2",
@@ -912,6 +924,7 @@
     },
     {
       "id": "social.make_yourself_at_home",
+      "emoji": "🏡",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A2",
@@ -992,6 +1005,7 @@
     },
     {
       "id": "social.come_over",
+      "emoji": "🚪",
       "subtheme": "invitations",
       "pos": "phrase",
       "cefr": "A1",
