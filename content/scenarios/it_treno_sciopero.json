@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "it_treno_sciopero",
+  "title_en": "Train cancelled by a strike",
+  "emoji": "🚆",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "transport",
+  "cefr": "B1",
+  "npc_role_en": "Information clerk at the regional train station in Bologna",
+  "npc_voice": "male",
+  "setting_en": "Morning at the Bologna station. A general strike has cancelled the Florence train. The departure board flickers, the information desk is busy, and announcements echo in the hall.",
+  "goal_en": "Find an alternative train, reach the right platform, validate your ticket before boarding, and show it to the conductor.",
+  "culture_note_en": "Italian strikes (scioperi) are announced in advance and often cancel regional and high-speed trains for a few hours. Italian tickets must be validated (convalidare, or 'timbrare' in older slang) in the yellow or green machines on the platform before boarding; a ticket that is not validated can be fined. Platforms are called binari, and the departure board is the tabellone. Spanish 'andén' and 'billete' are not used in Italy.",
+  "key_phrases": [
+    {"text": {"it": "Quale treno posso prendere per Firenze?"}, "en": "Which train can I take to Florence?"},
+    {"text": {"it": "Su quale binario parte?"}, "en": "Which platform does it leave from?"},
+    {"text": {"it": "Dov'è la macchinetta per convalidare?"}, "en": "Where is the validating machine?"},
+    {"text": {"it": "Ho convalidato il biglietto."}, "en": "I've validated my ticket."},
+    {"text": {"it": "Questo treno va a Firenze?"}, "en": "Does this train go to Florence?"},
+    {"text": {"it": "Buon viaggio!"}, "en": "Have a good journey!"}
+  ],
+  "start": "info",
+  "nodes": [
+    {"id": "info", "speaker": "npc", "text": {"it": "Buongiorno. Oggi c'è lo sciopero e il suo treno per Firenze è cancellato. Cosa posso fare per lei?"}, "en": "Good morning. There's a strike today and your train to Florence is cancelled. What can I do for you?",
+     "choices": [
+       {"text": {"it": "Buongiorno. Quale treno posso prendere per Firenze?"}, "en": "Good morning. Which train can I take to Florence?", "next": "alt", "quality": "best", "feedback_en": "The right question. 'Posso prendere' is the modal plus infinitive pattern, and 'prendere' is the everyday verb for taking a train. Avoid Spanish 'coger' here."},
+       {"text": {"it": "Ci sono altri treni?"}, "en": "Are there other trains?", "next": "alt", "quality": "ok", "feedback_en": "Efficient. 'Ci sono' is the Italian 'there are', much like the French 'il y a'."},
+       {"text": {"it": "Quiero un billete para Florencia."}, "en": "I want a ticket to Florence.", "next": "repair_biglietto", "quality": "wrong", "feedback_en": "In Italian a ticket is 'biglietto'. 'Billete' is the Spanish word and has no Italian equivalent. 'Quiero' becomes 'vorrei'."}
+     ]},
+    {"id": "repair_biglietto", "speaker": "npc", "text": {"it": "Scusi, un billete? Qui diciamo biglietto. Per quale treno?"}, "en": "Sorry, a billete? Here we say biglietto. For which train?",
+     "choices": [
+       {"text": {"it": "Scusi. Un biglietto per Firenze, il prossimo treno possibile."}, "en": "Sorry. A ticket to Florence, the next possible train.", "next": "alt", "quality": "best", "feedback_en": "Good repair. Also note 'possibile', which is the same as Spanish 'posible' and works in the same position."},
+       {"text": {"it": "Un biglietto per Firenze, grazie."}, "en": "A ticket to Florence, thanks.", "next": "alt", "quality": "ok", "feedback_en": "Correct and polite. The clerk will ask about the time, which you can answer next."}
+     ]},
+    {"id": "alt", "speaker": "npc", "text": {"it": "C'è un regionale alle undici, dal binario sette. Non è molto comodo, ma arriva a Firenze."}, "en": "There's a regional train at eleven, from platform seven. It's not very comfortable, but it gets to Florence.",
+     "choices": [
+       {"text": {"it": "Perfetto, lo prendo. Su quale binario parte?"}, "en": "Perfect, I'll take it. Which platform does it leave from?", "next": "platform", "quality": "best", "feedback_en": "Clear and decisive. 'Lo prendo' with the object pronoun is the everyday way to say 'I'll take it'."},
+       {"text": {"it": "Va bene, grazie."}, "en": "Alright, thanks.", "next": "platform", "quality": "ok", "feedback_en": "Accepted. Italians often end a transaction with 'va bene' and a nod."},
+       {"text": {"it": "Voy a coger el regional de las once."}, "en": "I'm going to catch the eleven o'clock regional.", "next": "repair_coger", "quality": "wrong", "feedback_en": "Spanish 'coger' does not mean 'take' in Italian. 'Cogliere' means to pick flowers or fruit, which is a funny mistake. Use 'prendere', and 'alle undici' for the time."}
+     ]},
+    {"id": "repair_coger", "speaker": "npc", "text": {"it": "Scusi, coger? Qui si dice prendere. Vuole prendere il regionale delle undici?"}, "en": "Sorry, coger? Here we say prendere. Do you want to take the eleven o'clock regional?",
+     "choices": [
+       {"text": {"it": "Sì, prendo il regionale delle undici. Grazie."}, "en": "Yes, I'll take the eleven o'clock regional. Thanks.", "next": "platform", "quality": "best", "feedback_en": "Excellent. 'Delle undici' is the 'di + le' contraction, the same as 'alle undici' but for a noun, and it'll help you with time phrases."},
+       {"text": {"it": "Sì, lo prendo, grazie."}, "en": "Yes, I'll take it, thanks.", "next": "platform", "quality": "ok", "feedback_en": "Good and natural. 'Lo prendo' works whenever you're confirming something the clerk just said."}
+     ]},
+    {"id": "platform", "speaker": "narrator", "text": {"it": "Sul binario sette il regionale è appena arrivato. Prima di salire bisogna convalidare il biglietto."}, "en": "On platform seven the regional has just arrived. Before boarding you have to validate your ticket.",
+     "choices": [
+       {"text": {"it": "Dov'è la macchinetta per convalidare?"}, "en": "Where is the validating machine?", "next": "validate", "quality": "best", "feedback_en": "Exactly what a local would ask. 'Dov'è' is the short form of 'dove è', and the apostrophe is mandatory."},
+       {"text": {"it": "Dov'è la máquina?"}, "en": "Where is the machine?", "next": "repair_macchina", "quality": "wrong", "feedback_en": "'Máquina' is Spanish. Italian uses 'macchinetta' for a small machine, or 'macchina' for a car or other large machine. The accent is a Spanish habit too."}
+     ]},
+    {"id": "repair_macchina", "speaker": "npc", "text": {"it": "La macchinetta? È lì, accanto alle scale. Il biglietto va convalidato prima di salire."}, "en": "The little machine? It's there, next to the stairs. The ticket must be validated before boarding.",
+     "choices": [
+       {"text": {"it": "Grazie, vado a convalidarlo."}, "en": "Thanks, I'm going to validate it.", "next": "validate", "quality": "best", "feedback_en": "Good. 'Vado a convalidarlo' uses the same pattern as 'vado a prendere', and 'lo' is the object pronoun for 'biglietto'."},
+       {"text": {"it": "Ah, grazie. Dov'è, esattamente?"}, "en": "Ah, thanks. Where exactly is it?", "next": "validate", "quality": "ok", "feedback_en": "A helpful follow-up question. 'Esattamente' is the Italian for 'exactly', close to the Spanish 'exactamente'."}
+     ]},
+    {"id": "validate", "speaker": "narrator", "text": {"it": "Si inserisce il biglietto nella macchinetta. Si sente un bip e compaiono la data e l'ora."}, "en": "You put the ticket in the machine. There's a beep and the date and time appear.",
+     "choices": [
+       {"text": {"it": "Ecco, ho convalidato il biglietto. Questo treno va a Firenze?"}, "en": "Here, I've validated my ticket. Does this train go to Florence?", "next": "check", "quality": "best", "feedback_en": "Perfect sequence. 'Ho convalidato' is the past of 'convalidare', and it's a good word to learn; it's close to 'validar' in Spanish."},
+       {"text": {"it": "Fatto, grazie."}, "en": "Done, thanks.", "next": "check", "quality": "ok", "feedback_en": "Accurate, and it's enough for a quick exchange with the staff."}
+     ]},
+    {"id": "check", "speaker": "npc", "text": {"it": "Sì, va a Firenze. Mi mostri il biglietto, per favore."}, "en": "Yes, it goes to Florence. Show me your ticket, please.",
+     "choices": [
+       {"text": {"it": "Ecco il biglietto. Grazie, buon viaggio!"}, "en": "Here's the ticket. Thanks, have a good trip!", "next": "end_ok", "quality": "best", "feedback_en": "Very natural. 'Buon viaggio' is what Italians say when they part at a station or airport."},
+       {"text": {"it": "Ecco, prego."}, "en": "Here you are.", "next": "end_ok", "quality": "ok", "feedback_en": "Polite and accurate. 'Prego' works as 'here you are' and 'you're welcome' both."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Buon viaggio, e buona giornata!"}, "en": "Have a good trip, and have a good day!", "outcome": "success"}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "it_posta_raccomandata",
+  "title_en": "Collecting a registered letter at the post office",
+  "emoji": "✉️",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "admin",
+  "cefr": "A2",
+  "npc_role_en": "Counter clerk at the post office (ufficio postale), Naples",
+  "npc_voice": "male",
+  "setting_en": "Post office on a weekday afternoon. A ticket dispenser by the door, a long wooden counter with brass grilles, and a clerk who checks everything carefully before handing anything over.",
+  "goal_en": "Collect a registered letter (raccomandata) using the notice left in your postbox, show an ID document, and sign for it.",
+  "culture_note_en": "When a raccomandata arrives and you are out, the postman leaves an avviso di giacenza (a notice of attempted delivery) in your letterbox. You bring that notice and a valid ID to the post office to collect it. Clerks will ask for your carta d'identità or passport and you sign on a screen or paper. Italian post offices often have separate queues for parcels and registered mail, so check the signs. 'Ritirare' (to collect) is the verb you need; Spanish 'recoger' is not used this way.",
+  "key_phrases": [
+    {"text": {"it": "Devo ritirare una raccomandata."}, "en": "I need to collect a registered letter."},
+    {"text": {"it": "Ecco l'avviso di giacenza."}, "en": "Here is the notice."},
+    {"text": {"it": "Ecco la carta d'identità."}, "en": "Here is my ID card."},
+    {"text": {"it": "Dove firmo?"}, "en": "Where do I sign?"},
+    {"text": {"it": "Firmi qui, per favore."}, "en": "Please sign here."},
+    {"text": {"it": "Grazie, buona giornata!"}, "en": "Thanks, have a good day!"}
+  ],
+  "start": "counter",
+  "nodes": [
+    {"id": "counter", "speaker": "npc", "text": {"it": "Buongiorno. Dica, cosa le serve?"}, "en": "Good morning. Tell me, what do you need?",
+     "choices": [
+       {"text": {"it": "Buongiorno. Devo ritirare una raccomandata, ho l'avviso."}, "en": "Good morning. I need to collect a registered letter, I have the notice.", "next": "id", "quality": "best", "feedback_en": "Perfect. 'Devo ritirare' is the exact phrase, and 'ho l'avviso' is the document the clerk needs. 'Devo' works like French 'je dois'."},
+       {"text": {"it": "Buongiorno, c'è una raccomandata per me."}, "en": "Good morning, there's a registered letter for me.", "next": "id", "quality": "ok", "feedback_en": "Clear enough. The clerk will ask for the notice, but this is a fine opening."},
+       {"text": {"it": "Vengo a recoger un paquete certificado."}, "en": "I've come to pick up a certified package.", "next": "repair_ritirare", "quality": "wrong", "feedback_en": "'Recoger' is Spanish and 'paquete' is 'pacco'. A registered letter is a 'raccomandata', and 'certificado' is not the Italian term."}
+     ]},
+    {"id": "repair_ritirare", "speaker": "npc", "text": {"it": "Una raccomandata? Ha l'avviso di giacenza?"}, "en": "A registered letter? Do you have the notice?",
+     "choices": [
+       {"text": {"it": "Sì, ecco l'avviso. Scusi, la raccomandata."}, "en": "Yes, here's the notice. Sorry, the registered letter.", "next": "id", "quality": "best", "feedback_en": "Good. Giving the notice first is exactly the right order, and it saves time at the counter."},
+       {"text": {"it": "Sì, ce l'ho."}, "en": "Yes, I have it.", "next": "id", "quality": "ok", "feedback_en": "Correct and natural. 'Ce l'ho' is a very handy phrase."}
+     ]},
+    {"id": "id", "speaker": "npc", "text": {"it": "Mi dà un documento di identità, per favore?"}, "en": "Could you give me an ID document, please?",
+     "choices": [
+       {"text": {"it": "Certo, ecco la carta d'identità."}, "en": "Of course, here's my ID card.", "next": "sign", "quality": "best", "feedback_en": "Correct. 'Carta d'identità' is the Italian ID card, and the elision 'd'identità' is required."},
+       {"text": {"it": "Ecco il passaporto."}, "en": "Here's my passport.", "next": "sign", "quality": "ok", "feedback_en": "Works just as well. A passport is accepted everywhere."},
+       {"text": {"it": "Aquí tiene mi carnet de identidad."}, "en": "Here you are, my identity card.", "next": "repair_documento", "quality": "wrong", "feedback_en": "'Carnet de identidad' is Spanish. In Italy it's 'carta d'identità'. Also, 'aquí tiene' is 'ecco'."}
+     ]},
+    {"id": "repair_documento", "speaker": "npc", "text": {"it": "Scusi, il carnet? Qui serve la carta d'identità o il passaporto. Ha il passaporto?"}, "en": "Sorry, the carnet? Here we need the ID card or the passport. Do you have your passport?",
+     "choices": [
+       {"text": {"it": "Sì, mi scusi. Ecco il passaporto."}, "en": "Yes, sorry. Here's my passport.", "next": "sign", "quality": "best", "feedback_en": "Good. The apology plus the right document is exactly the repair the clerk wants."},
+       {"text": {"it": "Sì, questo è il passaporto."}, "en": "Yes, this is the passport.", "next": "sign", "quality": "ok", "feedback_en": "Accurate and clear. 'Questo è' is a useful way to point out a document."}
+     ]},
+    {"id": "sign", "speaker": "npc", "text": {"it": "Grazie. Firmi qui, per favore, e scriva la data."}, "en": "Thanks. Please sign here, and write the date.",
+     "choices": [
+       {"text": {"it": "Certo, firmo qui. Scusi, scrivo anche la data?"}, "en": "Of course, I'll sign here. Sorry, do I write the date too?", "next": "envelope", "quality": "best", "feedback_en": "Excellent. Confirming the detail shows care. 'Scrivo' is the first person of 'scrivere', close to Spanish 'escribir'."},
+       {"text": {"it": "Firma aquí?"}, "en": "Sign here?", "next": "repair_tu", "quality": "wrong", "feedback_en": "'Firma' is the Spanish informal command. To the clerk, Italian uses 'Lei': 'firmi'."},
+       {"text": {"it": "Ecco, firmato. Grazie."}, "en": "Here, signed. Thanks.", "next": "envelope", "quality": "ok", "feedback_en": "Efficient and polite. 'Firmato' is the past participle you'll see on forms."}
+     ]},
+    {"id": "repair_tu", "speaker": "npc", "text": {"it": "Mi dia del Lei, prego. Sì, firmi pure qui."}, "en": "Please use Lei with me. Yes, sign here, by all means.",
+     "choices": [
+       {"text": {"it": "Mi scusi. Firmo qui, grazie."}, "en": "Sorry. I'll sign here, thanks.", "next": "envelope", "quality": "best", "feedback_en": "Good repair. Accepting the Lei form without fuss is what officials appreciate."},
+       {"text": {"it": "Sì, va bene."}, "en": "Yes, that's fine.", "next": "envelope", "quality": "ok", "feedback_en": "Accepted. Once you're corrected, keep the formal form for the rest of the transaction."}
+     ]},
+    {"id": "envelope", "speaker": "narrator", "text": {"it": "L'impiegato le consegna una busta chiusa con il suo nome sopra."}, "en": "The clerk hands you a sealed envelope with your name on it.",
+     "choices": [
+       {"text": {"it": "Grazie mille. Buona giornata!"}, "en": "Thanks very much. Have a good day!", "next": "end_ok", "quality": "best", "feedback_en": "Natural closing. 'Buona giornata' is the usual goodbye in offices and shops."},
+       {"text": {"it": "Grazie, arrivederci."}, "en": "Thanks, goodbye.", "next": "end_ok", "quality": "ok", "feedback_en": "Polite and correct, with the formal goodbye."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Prego. Arrivederci!"}, "en": "You're welcome. Goodbye!", "outcome": "success"}
+  ]
+}

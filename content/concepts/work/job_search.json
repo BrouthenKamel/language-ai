@@ -1,0 +1,773 @@
+{
+  "schema_version": 1,
+  "theme": "work",
+  "concepts": [
+    {
+      "id": "work.job",
+      "subtheme": "job_search",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💼",
+      "gloss_en": "job / work (paid employment)",
+      "note": "Three roots for one idea. Spain says 'trabajo' for both the job and the work you do. In Barcelona 'feina' is the everyday word; 'treball' is the formal or written one. Italian 'lavoro' covers both too.",
+      "forms": {
+        "en": {
+          "lemma": "job",
+          "alt": [
+            "work"
+          ]
+        },
+        "fr": {
+          "lemma": "travail",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عمل",
+          "vocalized": "عَمَل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "trabajo",
+          "gender": "m",
+          "article": "el",
+          "plural": "trabajos",
+          "ipa": "tɾaˈβaxo"
+        },
+        "ca": {
+          "lemma": "feina",
+          "gender": "f",
+          "article": "la",
+          "plural": "feines",
+          "ipa": "ˈfɛjnə"
+        },
+        "it": {
+          "lemma": "lavoro",
+          "gender": "m",
+          "article": "il",
+          "plural": "lavori",
+          "ipa": "laˈvɔːro"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "tripaliare",
+          "gloss": "to torment with a tripalium (a torture frame)",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "labor",
+          "gloss": "toil, effort",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "facienda",
+          "gloss": "things to be done",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Same Latin root. But fr 'travail' also means labour in the childbirth sense ('en travail')."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Don't say 'trabajo' in everyday Catalan; 'feina' is the word you'll hear."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'lavoro' comes from Latin labor, Spanish 'trabajo' from a torture frame. Different roots, same meaning."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm looking for a job in Barcelona.",
+            "fr": "Je cherche un travail à Barcelone.",
+            "ar": "أنا أبحث عن عمل في برشلونة.",
+            "es": "Estoy buscando [trabajo] en Barcelona.",
+            "ca": "Estic buscant [feina] a Barcelona.",
+            "it": "Sto cercando [lavoro] a Barcelona."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I start a new job on Monday.",
+            "fr": "Je commence un nouveau travail lundi.",
+            "ar": "أبدأ عملاً جديداً يوم الاثنين.",
+            "es": "Empiezo en un [trabajo] nuevo el lunes.",
+            "ca": "Començo una [feina] nova dilluns.",
+            "it": "Comincio un nuovo [lavoro] lunedì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.job_offer",
+      "subtheme": "job_search",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "📄",
+      "gloss_en": "job advert / job vacancy",
+      "note": "Spanish 'oferta' alone also means a discount or sale. Say 'oferta de empleo' or 'oferta de trabajo' for a job advert. In Italy 'offerta di lavoro' is the same.",
+      "forms": {
+        "en": {
+          "lemma": "job advert",
+          "alt": [
+            "job ad",
+            "job offer"
+          ]
+        },
+        "fr": {
+          "lemma": "offre d'emploi",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "إعلان وظيفة",
+          "vocalized": "إِعْلَان وَظِيفَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "oferta de empleo",
+          "gender": "f",
+          "article": "la",
+          "plural": "ofertas de empleo",
+          "ipa": "ofeɾta ðe emˈpleo",
+          "alt": [
+            "oferta de trabajo"
+          ]
+        },
+        "ca": {
+          "lemma": "oferta de feina",
+          "gender": "f",
+          "article": "l'",
+          "plural": "ofertes de feina",
+          "ipa": "uˈfɛɾtə ðə ˈfɛjnə"
+        },
+        "it": {
+          "lemma": "offerta di lavoro",
+          "gender": "f",
+          "article": "l'",
+          "plural": "offerte di lavoro",
+          "ipa": "ofˈfɛrta di laˈvɔːro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "oferta ~ offre: same Latin root. Remember Spanish 'oferta' means discount too."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "Looks like English 'offer', but in Spain a job advert is 'oferta de empleo'. A bare 'oferta' means a sale or discount."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I saw a job advert for a receptionist.",
+            "fr": "J'ai vu une offre d'emploi pour réceptionniste.",
+            "ar": "رأيت إعلان وظيفة لموظف استقبال.",
+            "es": "Vi una [oferta de empleo] para recepcionista.",
+            "ca": "Vaig veure una [oferta de feina] de recepcionista.",
+            "it": "Ho visto un'[offerta di lavoro] per receptionist."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Have you seen any new job ads?",
+            "fr": "Tu as vu une nouvelle offre d'emploi ?",
+            "ar": "هل رأيت إعلانات وظائف جديدة؟",
+            "es": "¿Has visto alguna [oferta de empleo] nueva?",
+            "ca": "Has vist alguna [oferta de feina] nova?",
+            "it": "Hai visto qualche [offerta di lavoro] nuova?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.cv",
+      "subtheme": "job_search",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📝",
+      "gloss_en": "CV / résumé",
+      "note": "Keep it to one or two pages. Spanish and Italian use 'currículum' / 'curriculum'; French says 'CV' for the same document.",
+      "forms": {
+        "en": {
+          "lemma": "CV",
+          "alt": [
+            "résumé"
+          ]
+        },
+        "fr": {
+          "lemma": "CV",
+          "gender": "m",
+          "article": "le",
+          "alt": [
+            "curriculum vitae"
+          ]
+        },
+        "ar": {
+          "lemma": "سيرة ذاتية",
+          "vocalized": "سِيرَة ذَاتِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "currículum",
+          "gender": "m",
+          "article": "el",
+          "plural": "currículums",
+          "ipa": "kuˈɾikulum",
+          "alt": [
+            "CV"
+          ]
+        },
+        "ca": {
+          "lemma": "currículum",
+          "gender": "m",
+          "article": "el",
+          "plural": "currículums",
+          "ipa": "kuˈɾikulum",
+          "alt": [
+            "CV"
+          ]
+        },
+        "it": {
+          "lemma": "curriculum",
+          "gender": "m",
+          "article": "il",
+          "plural": "curricula",
+          "ipa": "kurˈrikulum",
+          "alt": [
+            "CV"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same word, same Latin origin."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish and Italian keep the full Latin 'curriculum'. French writes the abbreviation 'CV' and says 'curriculum vitae' only in full."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate",
+          "note": "'CV' is the same abbreviation in English and French; 'résumé' is the US word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you send me your CV by email?",
+            "fr": "Tu peux m'envoyer ton CV par mail ?",
+            "ar": "هل يمكنك أن ترسل لي سيرتك الذاتية بالبريد الإلكتروني؟",
+            "es": "¿Me mandas tu [currículum] por correo?",
+            "ca": "M'envies el teu [currículum] per correu?",
+            "it": "Mi mandi il tuo [curriculum] per email?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll update my CV this weekend.",
+            "fr": "Ce week-end, je mets à jour mon CV.",
+            "ar": "سأحدّث سيرتي الذاتية هذا الأسبوع.",
+            "es": "Este fin de semana actualizo mi [currículum].",
+            "ca": "Aquest cap de setmana actualitzo el meu [currículum].",
+            "it": "Questo weekend aggiorno il mio [curriculum]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.internship",
+      "subtheme": "job_search",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🎓",
+      "gloss_en": "internship / placement",
+      "note": "'Hacer prácticas' is the Spanish phrase for doing an internship, often part of a degree. Italians say 'stage' (borrowed from French) in daily speech; 'tirocinio' is the formal word.",
+      "forms": {
+        "en": {
+          "lemma": "internship",
+          "alt": [
+            "placement"
+          ]
+        },
+        "fr": {
+          "lemma": "stage",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "تَدْرِيب",
+          "vocalized": "تَدْرِيب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "prácticas",
+          "gender": "f",
+          "article": "las",
+          "ipa": "pɾakˈtikas"
+        },
+        "ca": {
+          "lemma": "pràctiques",
+          "gender": "f",
+          "article": "les",
+          "ipa": "pɾəkˈtikəs"
+        },
+        "it": {
+          "lemma": "tirocinio",
+          "gender": "m",
+          "article": "il",
+          "plural": "tirocini",
+          "ipa": "tiɾoˈtʃiːnjo",
+          "alt": [
+            "stage"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "fr 'pratique' means practice or practical, not an internship. Your French points the wrong way here; Spanish 'prácticas' is the word."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "prácticas / pràctiques: same word, Catalan with accent and grave."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'prácticas' is a practice period; Italian uses 'stage' or 'tirocinio'. Don't say 'pratica' for an internship in Italy."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "loan",
+          "note": "Italian 'stage' is borrowed from French 'stage'. The same word works in both."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm doing an internship at a bank this summer.",
+            "fr": "Cet été, je fais un stage dans une banque.",
+            "ar": "هذا الصيف أقوم بتدريب في بنك.",
+            "es": "Este verano hago [prácticas] en un banco.",
+            "ca": "Aquest estiu faig [pràctiques] en un banc.",
+            "it": "Quest'estate faccio un [tirocinio] in banca."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The internship is unpaid for the first month.",
+            "fr": "Le stage n'est pas rémunéré le premier mois.",
+            "ar": "التدريب غير مدفوع الأجر في الشهر الأول.",
+            "es": "Las [prácticas] no son remuneradas el primer mes.",
+            "ca": "Les [pràctiques] no són remunerades el primer mes.",
+            "it": "Il [tirocinio] non è retribuito il primo mese."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.unemployed",
+      "subtheme": "job_search",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔍",
+      "gloss_en": "unemployed",
+      "note": "Spanish 'parado' is the everyday word, though it also means 'stopped'. In Catalan the word is 'aturat'; never 'parado' in Catalan. Official forms say 'en paro'.",
+      "forms": {
+        "en": {
+          "lemma": "unemployed"
+        },
+        "fr": {
+          "lemma": "au chômage"
+        },
+        "ar": {
+          "lemma": "عاطل عن العمل",
+          "vocalized": "عَاطِل عَنِ الْعَمَل"
+        },
+        "es": {
+          "lemma": "parado",
+          "ipa": "paˈɾaðo",
+          "alt": [
+            "en paro",
+            "desempleado"
+          ]
+        },
+        "ca": {
+          "lemma": "aturat",
+          "ipa": "ətuˈɾat",
+          "alt": [
+            "sense feina"
+          ]
+        },
+        "it": {
+          "lemma": "disoccupato",
+          "ipa": "dizokkuˈpaːto",
+          "alt": [
+            "senza lavoro"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'parado' vs Catalan 'aturat'. Use 'aturat' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I've been unemployed for three months.",
+            "fr": "Je suis au chômage depuis trois mois.",
+            "ar": "أنا عاطل عن العمل منذ ثلاثة أشهر.",
+            "es": "Llevo tres meses [parado].",
+            "ca": "Fa tres mesos que estic [aturat].",
+            "it": "Sono [disoccupato] da tre mesi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My sister has been out of work for a year.",
+            "fr": "Ma sœur est au chômage depuis un an.",
+            "ar": "أختي عاطلة عن العمل منذ سنة.",
+            "es": "Mi hermana lleva un año [parada].",
+            "ca": "La meva germana fa un any que està [aturada].",
+            "it": "Mia sorella è [disoccupata] da un anno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.apply",
+      "subtheme": "job_search",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "📨",
+      "gloss_en": "to apply (for a job)",
+      "note": "In Spain you 'postularse' for a job. 'Aplicar' is a false friend: it means to apply a cream or a rule, not to apply for a job.",
+      "forms": {
+        "en": {
+          "lemma": "apply"
+        },
+        "fr": {
+          "lemma": "postuler"
+        },
+        "ar": {
+          "lemma": "تقدّم لوظيفة",
+          "vocalized": "تَقَدَّمَ لِوَظِيفَة"
+        },
+        "es": {
+          "lemma": "postularse",
+          "ipa": "postuˈlaɾse",
+          "alt": [
+            "presentarse a un puesto",
+            "solicitar un puesto"
+          ]
+        },
+        "ca": {
+          "lemma": "presentar-se",
+          "ipa": "pɾəzənˈtaɾsə",
+          "alt": [
+            "presentar candidatura"
+          ]
+        },
+        "it": {
+          "lemma": "candidarsi",
+          "ipa": "kandiˈdarsi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "postularse ~ postuler: same root and meaning. A real bridge."
+        },
+        {
+          "a": "en",
+          "b": "es",
+          "type": "false_friend",
+          "note": "English 'apply' looks like Spanish 'aplicar', which means to apply a rule or cream. For a job, use 'postularse'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'presentar-se' vs Spanish 'postularse'. Different verbs for the same act."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'candidarsi' comes from 'candidato' (candidate), Spanish 'postularse' from Latin postulare."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm going to apply for the job tomorrow.",
+            "fr": "Demain, je postule pour le poste.",
+            "ar": "غدًا سأتقدّم لهذه الوظيفة.",
+            "es": "Mañana me voy a [postular] para el puesto.",
+            "ca": "Demà vull [presentar-me] a la feina.",
+            "it": "Domani mi [candido] per il posto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Did you apply to any other companies?",
+            "fr": "Tu as postulé à d'autres entreprises ?",
+            "ar": "هل تقدّمت لشركات أخرى؟",
+            "es": "¿Te has [postulado] a otras empresas?",
+            "ca": "T'has [presentat] a altres empreses?",
+            "it": "Ti sei [candidato] ad altre aziende?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.experience",
+      "subtheme": "job_search",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "⭐",
+      "gloss_en": "experience",
+      "note": "Job ads ask for 'experiencia previa' (prior experience) or 'experiencia demostrable' (proven experience). 'Experiencia' is also used for a life event, 'una experiencia'.",
+      "forms": {
+        "en": {
+          "lemma": "experience"
+        },
+        "fr": {
+          "lemma": "expérience",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "خبرة",
+          "vocalized": "خِبْرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "experiencia",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ekspeɾjenˈθja"
+        },
+        "ca": {
+          "lemma": "experiència",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "əkspəɾiˈɛnsiə"
+        },
+        "it": {
+          "lemma": "esperienza",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "esperiˈɛntsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "experiencia ~ expérience. Same word, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "experiencia ~ esperienza: the same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have two years of experience in customer service.",
+            "fr": "J'ai deux ans d'expérience dans le service client.",
+            "ar": "لدي سنتان من الخبرة في خدمة العملاء.",
+            "es": "Tengo dos años de [experiencia] en atención al cliente.",
+            "ca": "Tinc dos anys d'[experiència] en atenció al client.",
+            "it": "Ho due anni di [esperienza] nel servizio clienti."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have any previous experience?",
+            "fr": "Tu as de l'expérience ?",
+            "ar": "هل لديك خبرة سابقة؟",
+            "es": "¿Tiene alguna [experiencia] previa?",
+            "ca": "Té alguna [experiència] prèvia?",
+            "it": "Ha già qualche [esperienza] precedente?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.qualification",
+      "subtheme": "job_search",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🎖️",
+      "gloss_en": "degree / qualification (diploma)",
+      "note": "In Spain 'título' means the degree or diploma you hold ('título universitario'). Don't read it as 'title', which is 'título' only in book titles or 'título de propiedad'.",
+      "forms": {
+        "en": {
+          "lemma": "qualification",
+          "alt": [
+            "degree",
+            "diploma"
+          ]
+        },
+        "fr": {
+          "lemma": "diplôme",
+          "gender": "m",
+          "article": "le",
+          "alt": [
+            "qualification"
+          ]
+        },
+        "ar": {
+          "lemma": "شهادة",
+          "vocalized": "شَهَادَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "título",
+          "gender": "m",
+          "article": "el",
+          "plural": "títulos",
+          "ipa": "ˈtitulo",
+          "alt": [
+            "diploma"
+          ]
+        },
+        "ca": {
+          "lemma": "títol",
+          "gender": "m",
+          "article": "el",
+          "plural": "títols",
+          "ipa": "ˈtitəl",
+          "alt": [
+            "diploma"
+          ]
+        },
+        "it": {
+          "lemma": "titolo",
+          "gender": "m",
+          "article": "il",
+          "plural": "titoli",
+          "ipa": "ˈtitolo",
+          "alt": [
+            "titolo di studio"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "fr 'titre' means title (of a book, of a person). Spanish 'título' is your degree. Don't say 'titre' for a diploma."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same word, but Italian 'titolo' alone means title. For a degree say 'titolo di studio'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have a university degree?",
+            "fr": "Vous avez un diplôme universitaire ?",
+            "ar": "هل لديك شهادة جامعية؟",
+            "es": "¿Tiene un [título] universitario?",
+            "ca": "Té un [títol] universitari?",
+            "it": "Ha un [titolo] di studio universitario?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "They asked for a copy of my degree.",
+            "fr": "Ils m'ont demandé une copie de mon diplôme.",
+            "ar": "طلبوا نسخة من شهادتي.",
+            "es": "Me han pedido una copia del [título].",
+            "ca": "M'han demanat una còpia del [títol].",
+            "it": "Mi hanno chiesto una copia del [titolo]."
+          }
+        }
+      ]
+    }
+  ]
+}

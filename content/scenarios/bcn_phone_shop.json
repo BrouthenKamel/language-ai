@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "id": "bcn_phone_shop",
+  "title_en": "Setting up a mobile contract",
+  "emoji": "📱",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "shopping",
+  "cefr": "B1",
+  "npc_role_en": "Sales assistant at a mobile phone shop on Carrer de Pelai",
+  "npc_voice": "male",
+  "setting_en": "Saturday afternoon, a bright phone shop. The assistant is young, quick and chatty. He starts in Catalan, but when the conversation gets technical he drifts into Spanish.",
+  "goal_en": "Choose a mobile plan with enough data, get a SIM, and agree on the monthly price, in Catalan.",
+  "culture_note_en": "Phone shops in Barcelona often hand you a 'targeta SIM' and a 'contracte' to sign, and the word for data is 'dades mòbils' (Spanish 'datos móviles'). Sales staff in the centre use both languages; in technical conversations they often drift into Spanish, even when addressing you in Catalan. Catalan uses 'mòbil' for phone, and 'targeta' (not 'tarjeta') for card. Prices are usually shown per month with VAT included.",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "Vull un contracte amb dades.",
+        "es": "Quiero un contrato con datos."
+      },
+      "en": "I want a contract with data."
+    },
+    {
+      "text": {
+        "ca": "Quants gigas inclou?",
+        "es": "¿Cuántos gigas incluye?"
+      },
+      "en": "How many gigabytes does it include?"
+    },
+    {
+      "text": {
+        "ca": "Quant costa al mes?",
+        "es": "¿Cuánto cuesta al mes?"
+      },
+      "en": "How much does it cost per month?"
+    },
+    {
+      "text": {
+        "ca": "Hi ha alguna permanència?",
+        "es": "¿Hay alguna permanencia?"
+      },
+      "en": "Is there a minimum contract period?"
+    },
+    {
+      "text": {
+        "ca": "Em pots donar la targeta SIM?",
+        "es": "¿Me puedes dar la tarjeta SIM?"
+      },
+      "en": "Can you give me the SIM card?"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Hola! En què et puc ajudar? Un mòbil nou?",
+        "es": "¡Hola! ¿En qué te puedo ayudar? ¿Un móvil nuevo?"
+      },
+      "en": "Hi! How can I help? A new phone?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Hola! No, vull un contracte amb dades, només.",
+            "es": "¡Hola! No, quiero un contrato con datos, solo."
+          },
+          "en": "Hi! No, I just want a contract with data.",
+          "next": "data",
+          "quality": "best",
+          "feedback_en": "Clear and direct. 'Només' is the Catalan 'seulement', and 'dades' is 'données'."
+        },
+        {
+          "text": {
+            "ca": "Sí, vull una targeta per al mòbil.",
+            "es": "Sí, quiero una tarjeta para el móvil."
+          },
+          "en": "Yes, I want a card for the phone.",
+          "next": "card_repair",
+          "quality": "wrong",
+          "feedback_en": "'Tarjeta' is Spanish: in Catalan it's 'targeta'. Easy to miss, but a visible slip."
+        },
+        {
+          "text": {
+            "ca": "Hola, busco un contracte.",
+            "es": "Hola, busco un contrato."
+          },
+          "en": "Hi, I'm looking for a contract.",
+          "next": "data",
+          "quality": "ok",
+          "feedback_en": "Fine and simple. Adding 'amb dades' makes it specific."
+        }
+      ]
+    },
+    {
+      "id": "card_repair",
+      "speaker": "npc",
+      "text": {
+        "ca": "Ah, la targeta SIM? Sí, en tenim. Vols un contracte amb dades, no?",
+        "es": "¿Ah, la tarjeta SIM? Sí, tenemos. ¿Quieres un contrato con datos, no?"
+      },
+      "en": "Ah, the SIM card? Yes, we have them. You want a contract with data, right?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Exacte. Un contracte amb dades, si us plau.",
+            "es": "Exacto. Un contrato con datos, por favor."
+          },
+          "en": "Exactly. A contract with data, please.",
+          "next": "data",
+          "quality": "best",
+          "feedback_en": "Good repair. Notice that 'exacte' is the Catalan 'exact', and 'si us plau' keeps you polite."
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "speaker": "npc",
+      "text": {
+        "ca": "Perfecte. Quants gigas vols? Tenim tarifes de vint, de quaranta i d'il·limitades.",
+        "es": "Perfecto. ¿Cuántos gigas quieres? Tenemos tarifas de veinte, de cuarenta y ilimitadas."
+      },
+      "en": "Perfect. How many gigabytes do you want? We have plans of twenty, forty and unlimited.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Quants gigas inclou la de quaranta?",
+            "es": "¿Cuántos gigas incluye la de cuarenta?"
+          },
+          "en": "How many gigabytes does the forty one include?",
+          "next": "price",
+          "quality": "best",
+          "feedback_en": "Good. 'Inclou' is 'comprend', and the 'l·l' spelling in 'il·limitades' is the Catalan doubled-l."
+        },
+        {
+          "text": {
+            "ca": "Les il·limitades, si us plau.",
+            "es": "Las ilimitadas, por favor."
+          },
+          "en": "The unlimited ones, please.",
+          "next": "price",
+          "quality": "ok",
+          "feedback_en": "Clear. Unlimited plans cost more, so ask about the price next."
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "speaker": "npc",
+      "text": {
+        "ca": "La de quaranta gigas són vint-i-dos euros al mes, amb IVA inclòs. Hi ha permanència de dotze mesos.",
+        "es": "La de cuarenta gigas son veintidós euros al mes, con IVA incluido. Hay permanencia de doce meses."
+      },
+      "en": "The forty gigabyte plan is twenty-two euros a month, VAT included. There's a twelve-month minimum contract.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Hi ha alguna permanència més curta?",
+            "es": "¿Hay alguna permanencia más corta?"
+          },
+          "en": "Is there a shorter minimum contract?",
+          "next": "contract",
+          "quality": "best",
+          "feedback_en": "Excellent question. 'Més curta' is 'plus courte'. Always ask about minimum periods before signing."
+        },
+        {
+          "text": {
+            "ca": "Vale, la de quaranta, doncs.",
+            "es": "Vale, la de cuarenta, pues."
+          },
+          "en": "Okay, the forty one, then.",
+          "next": "contract",
+          "quality": "wrong",
+          "feedback_en": "Mixed: 'vale' and 'pues' are Castilian. In Catalan, 'd'acord, la de quaranta, doncs'."
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "speaker": "npc",
+      "text": {
+        "ca": "Perfecte. Et faig el contracte. Em dones el DNI o el NIE, si us plau?",
+        "es": "Perfecto. Te hago el contrato. ¿Me das el DNI o el NIE, por favor?"
+      },
+      "en": "Perfect. I'll draw up the contract. Can you give me your ID card or residence number?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Aquí el tens. Em pots donar una còpia?",
+            "es": "Aquí lo tienes. ¿Me puedes dar una copia?"
+          },
+          "en": "Here it is. Can you give me a copy?",
+          "next": "photo",
+          "quality": "best",
+          "feedback_en": "Smart: always keep a copy. 'Còpia' is the Catalan 'copie', with the same root as the French 'copie'."
+        },
+        {
+          "text": {
+            "ca": "Aquí, pots fer-ho ràpid?",
+            "es": "Aquí, ¿puedes hacerlo rápido?"
+          },
+          "en": "Here, can you do it quickly?",
+          "next": "photo",
+          "quality": "ok",
+          "feedback_en": "Fine and friendly. 'Ràpid' is the Catalan for fast, like the French 'rapide'."
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "speaker": "npc",
+      "text": {
+        "ca": "Ho he de guardar al sistema. Un moment, si us plau.",
+        "es": "Lo tengo que guardar en el sistema. Un momento, por favor."
+      },
+      "en": "I have to save it in the system. One moment, please.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Perfecte, sense pressa.",
+            "es": "Perfecto, sin prisa."
+          },
+          "en": "Perfect, no hurry.",
+          "next": "sim",
+          "quality": "best",
+          "feedback_en": "'Sense pressa' is 'sans presse', a nice line when staff are busy."
+        }
+      ]
+    },
+    {
+      "id": "sim",
+      "speaker": "npc",
+      "text": {
+        "ca": "Ja està. Aquí tens la targeta SIM i la còpia. Activa-la en uns minuts.",
+        "es": "Ya está. Aquí tienes la tarjeta SIM y la copia. Actívala en unos minutos."
+      },
+      "en": "Done. Here's the SIM card and the copy. Activate it in a few minutes.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Gràcies. Em pots donar també les dades mòbils, o ja ho tinc?",
+            "es": "Gracias. ¿Me puedes dar también los datos móviles, o ya lo tengo?"
+          },
+          "en": "Thanks. Can you also set up the mobile data, or do I already have it?",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Dades mòbils' is the Catalan for mobile data; 'datos móviles' is the Spanish."
+        },
+        {
+          "text": {
+            "ca": "Vale, gràcies, adéu.",
+            "es": "Vale, gracias, adiós."
+          },
+          "en": "Okay, thanks, bye.",
+          "next": "end_ok",
+          "quality": "wrong",
+          "feedback_en": "'Adéu' is fine but 'vale' is Castilian. In Catalan 'd'acord, gràcies, adéu'."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Perfecte, ja està tot. Que tinguis un bon dia!",
+        "es": "¡Perfecto, ya está todo. Que tengas un buen día!"
+      },
+      "en": "Perfect, everything's done. Have a good day!",
+      "outcome": "success"
+    }
+  ]
+}

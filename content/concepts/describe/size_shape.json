@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "theme": "describe",
+  "concepts": [
+    {
+      "id": "describe.big",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "big, large",
+      "packs": ["flat_hunt"],
+      "note": "Spanish 'grande' shortens to 'gran' before a singular noun (una gran ciudad). Catalan 'gran' is invariable. Italian 'grande' is the same word, and 'grand' appears before some nouns (un grand'uomo).",
+      "forms": {
+        "en": {"lemma": "big"},
+        "fr": {"lemma": "grand"},
+        "ar": {"lemma": "كبير", "vocalized": "كَبِير"},
+        "es": {"lemma": "grande", "ipa": "ɡɾˈande", "alt": ["gran"]},
+        "ca": {"lemma": "gran", "ipa": "ɡɾˈan", "alt": ["grans"]},
+        "it": {"lemma": "grande", "ipa": "ɡrˈande", "alt": ["grand"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "grande ~ grande, the same word and meaning."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "grande ~ grand, both from Latin grandis."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We are looking for a big flat with two bedrooms.",
+          "fr": "Nous cherchons un grand appartement avec deux chambres.",
+          "ar": "نبحث عن شقة كبيرة بغرفتي نوم.",
+          "es": "Buscamos un piso [grande] con dos habitaciones.",
+          "ca": "Busquem un pis [gran] amb dues habitacions.",
+          "it": "Cerchiamo un appartamento [grande] con due camere."}},
+        {"register": "neutral", "text": {
+          "en": "This city is much bigger than Valencia.",
+          "fr": "Cette ville est beaucoup plus grande que Valence.",
+          "ar": "هذه المدينة أكبر بكثير من فالنسيا.",
+          "es": "Esta ciudad es mucho más [grande] que Valencia.",
+          "ca": "Aquesta ciutat és molt més [gran] que València.",
+          "it": "Questa città è molto più [grande] di Valencia."}}
+      ]
+    },
+    {
+      "id": "describe.small",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "small",
+      "packs": ["flat_hunt"],
+      "note": "In Spain 'pequeño' is standard, 'chico' is informal (and in Latin America is the everyday word). Catalan 'petit' is close to French 'petit'. Italian 'piccolo' is the standard word.",
+      "forms": {
+        "en": {"lemma": "small"},
+        "fr": {"lemma": "petit"},
+        "ar": {"lemma": "صغير", "vocalized": "صَغِير"},
+        "es": {"lemma": "pequeño", "ipa": "pekˈeɲo", "alt": ["pequeña", "chico"]},
+        "ca": {"lemma": "petit", "ipa": "pəˈtit", "alt": ["petita"]},
+        "it": {"lemma": "piccolo", "ipa": "pˈikkolo", "alt": ["piccola"]}
+      },
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "petit is the same word in Catalan and French."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "pequeño vs petit: Catalan kept a different root from Spanish."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The flat is very small, but it has lots of light.",
+          "fr": "L'appartement est très petit, mais il a beaucoup de lumière.",
+          "ar": "الشقة صغيرة جدًّا، لكنها مليئة بالضوء.",
+          "es": "El piso es muy [pequeño], pero tiene mucha luz.",
+          "ca": "El pis és molt [petit], però té molta llum.",
+          "it": "L'appartamento è molto [piccolo], ma ha molta luce."}},
+        {"register": "informal", "text": {
+          "en": "I need something a bit smaller for my suitcase.",
+          "fr": "Il me faut quelque chose d'un peu plus petit pour ma valise.",
+          "ar": "أحتاج إلى شيء أصغر قليلًا لحقيبتي.",
+          "es": "Quiero algo un poco más [pequeño] para la maleta.",
+          "ca": "Vull alguna cosa una mica més [petita] per a la maleta.",
+          "it": "Voglio qualcosa di un po' più [piccolo] per la valigia."}}
+      ]
+    },
+    {
+      "id": "describe.tall",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "tall, high",
+      "packs": ["flat_hunt"],
+      "note": "'Alto' is tall for people and high for things. 'Un piso alto' is a flat on a high floor. Italian 'alto' works the same way. In Catalan, 'alt' is also 'high' for things.",
+      "forms": {
+        "en": {"lemma": "tall"},
+        "fr": {"lemma": "grand"},
+        "ar": {"lemma": "عالٍ", "vocalized": "عَالٍ"},
+        "es": {"lemma": "alto", "ipa": "ˈalto", "alt": ["alta"]},
+        "ca": {"lemma": "alt", "ipa": "ˈalt", "alt": ["alta"]},
+        "it": {"lemma": "alto", "ipa": "ˈalto", "alt": ["alta"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "alto ~ alto, the same word and meaning."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "alto ~ alt, both from Latin altus."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "My brother is very tall, he's almost two metres.",
+          "fr": "Mon frère est très grand, il mesure presque deux mètres.",
+          "ar": "أخي طويل جدًّا، يكاد يبلغ مترين.",
+          "es": "Mi hermano es muy [alto], mide casi dos metros.",
+          "ca": "El meu germà és molt [alt], mesura gairebé dos metres.",
+          "it": "Mio fratello è molto [alto], misura quasi due metri."}},
+        {"register": "neutral", "text": {
+          "en": "The shelves are too high for me to reach.",
+          "fr": "Les étagères sont trop hautes pour que je les atteigne.",
+          "ar": "الرفوف عالية جدًّا بالنسبة لي.",
+          "es": "Las estanterías son demasiado [altas] para mí.",
+          "ca": "Les prestatgeries són massa [altes] per a mi.",
+          "it": "Gli scaffali sono troppo [alti] per me."}}
+      ]
+    },
+    {
+      "id": "describe.low",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "low",
+      "packs": ["flat_hunt"],
+      "note": "'Bajo' is low, and for a person it means short. Italian 'basso' does the same. Don't use 'bajo' for 'under' (that's 'debajo de').",
+      "forms": {
+        "en": {"lemma": "low"},
+        "fr": {"lemma": "bas"},
+        "ar": {"lemma": "منخفض", "vocalized": "مُنْخَفِض"},
+        "es": {"lemma": "bajo", "ipa": "bˈaxo", "alt": ["baja"]},
+        "ca": {"lemma": "baix", "ipa": "ˈbaʃ", "alt": ["baixa"]},
+        "it": {"lemma": "basso", "ipa": "bˈasso", "alt": ["bassa"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "bajo ~ basso, both from Latin bassus."},
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "baix ~ bas, the same Latin root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Is there a low table next to the window?",
+          "fr": "Y a-t-il une table basse près de la fenêtre ?",
+          "ar": "هل توجد طاولة منخفضة بجانب النافذة؟",
+          "es": "¿Hay una mesa [baja] junto a la ventana?",
+          "ca": "Hi ha una taula [baixa] al costat de la finestra?",
+          "it": "C'è un tavolo [basso] vicino alla finestra?"}},
+        {"register": "neutral", "text": {
+          "en": "The temperature is very low tonight.",
+          "fr": "La température est très basse ce soir.",
+          "ar": "درجة الحرارة منخفضة جدًّا الليلة.",
+          "es": "La temperatura está muy [baja] esta noche.",
+          "ca": "La temperatura està molt [baixa] aquesta nit.",
+          "it": "La temperatura è molto [bassa] stanotte."}}
+      ]
+    },
+    {
+      "id": "describe.long",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "long",
+      "packs": ["campus_week1"],
+      "note": "TRAP: Italian 'largo' means WIDE, not long. Italian 'long' is 'lungo'. Spanish 'largo' is long; Spanish 'ancho' is wide. Catalan 'llarg' is long, 'ample' is wide.",
+      "forms": {
+        "en": {"lemma": "long"},
+        "fr": {"lemma": "long", "alt": ["longue"]},
+        "ar": {"lemma": "طويل", "vocalized": "طَوِيل"},
+        "es": {"lemma": "largo", "ipa": "lˈaɾɣo", "alt": ["larga"]},
+        "ca": {"lemma": "llarg", "ipa": "ˈʎaɾ", "alt": ["llarga"]},
+        "it": {"lemma": "lungo", "ipa": "lˈungo", "alt": ["lunga"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "false_friend", "note": "es 'largo' = long, but it 'largo' = wide. In Italian, long is 'lungo'. Don't say 'largo' for a long queue in Italy."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "largo ~ llarg: same word and meaning in Spanish and Catalan."},
+        {"a": "it", "b": "fr", "type": "cognate", "note": "lungo ~ long, both from Latin longus."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The queue at the office was very long, two hours.",
+          "fr": "La file d'attente au bureau était très longue, deux heures.",
+          "ar": "كان الطابور في المكتب طويلًا جدًّا، ساعتين.",
+          "es": "La cola de la oficina era muy [larga], dos horas.",
+          "ca": "La cua de l'oficina era molt [llarga], dues hores.",
+          "it": "La fila all'ufficio era molto [lunga], due ore."}},
+        {"register": "neutral", "text": {
+          "en": "I want a long dress for the wedding.",
+          "fr": "Je veux une longue robe pour le mariage.",
+          "ar": "أريد فستانًا طويلًا للزفاف.",
+          "es": "Quiero un vestido [largo] para la boda.",
+          "ca": "Vull un vestit [llarg] per a la boda.",
+          "it": "Voglio un vestito [lungo] per il matrimonio."}}
+      ]
+    },
+    {
+      "id": "describe.short",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "short",
+      "packs": ["first_72h"],
+      "note": "'Corto' also means 'short of money' ('estoy corto de dinero') and shy in Spain. Italian 'corto' is short too.",
+      "forms": {
+        "en": {"lemma": "short"},
+        "fr": {"lemma": "court"},
+        "ar": {"lemma": "قصير", "vocalized": "قَصِير"},
+        "es": {"lemma": "corto", "ipa": "kˈoɾto", "alt": ["corta"]},
+        "ca": {"lemma": "curt", "ipa": "ˈkuɾt", "alt": ["curta"]},
+        "it": {"lemma": "corto", "ipa": "kˈorto", "alt": ["corta"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "corto ~ corto, the same word and meaning."},
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "curt ~ court, both from Latin curtus."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I like my hair shorter, it suits me better.",
+          "fr": "J'aime mes cheveux plus courts, ça me va mieux.",
+          "ar": "أحب شعري أقصر، فهذا يناسبني أكثر.",
+          "es": "El pelo más [corto] me queda muy bien.",
+          "ca": "El cabell més [curt] em queda molt bé.",
+          "it": "I capelli più [corti] mi stanno molto bene."}},
+        {"register": "neutral", "text": {
+          "en": "The meeting was very short, only ten minutes.",
+          "fr": "La réunion était très courte, seulement dix minutes.",
+          "ar": "كان الاجتماع قصيرًا جدًّا، عشر دقائق فقط.",
+          "es": "La reunión fue muy [corta], solo diez minutos.",
+          "ca": "La reunió va ser molt [curta], només deu minuts.",
+          "it": "La riunione è stata molto [corta], solo dieci minuti."}}
+      ]
+    },
+    {
+      "id": "describe.wide",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "wide, broad",
+      "packs": ["flat_hunt"],
+      "note": "Catalan 'ample' means wide. Don't use 'ample' in English for wide: English 'ample' means enough. Italian 'largo' is wide (see 'long').",
+      "forms": {
+        "en": {"lemma": "wide"},
+        "fr": {"lemma": "large"},
+        "ar": {"lemma": "عريض", "vocalized": "عَرِيض"},
+        "es": {"lemma": "ancho", "ipa": "ˈantʃo", "alt": ["ancha"]},
+        "ca": {"lemma": "ample", "ipa": "ˈampə", "alt": ["ampla"]},
+        "it": {"lemma": "largo", "ipa": "lˈargo", "alt": ["larga"]}
+      },
+      "links": [
+        {"a": "ca", "b": "en", "type": "false_friend", "note": "Catalan 'ample' = wide. English 'ample' = enough or plenty. Don't mix them up."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "es 'ancho' vs it 'largo' for wide. Italian 'largo' is the wide word, so it's the opposite of the Spanish 'largo'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The street is very wide, two cars can pass.",
+          "fr": "La rue est très large, deux voitures peuvent passer.",
+          "ar": "الشارع عريض جدًّا، تستطيع سيارتان المرور.",
+          "es": "La calle es muy [ancha], caben dos coches.",
+          "ca": "El carrer és molt [ample], hi caben dos cotxes.",
+          "it": "La strada è molto [larga], ci stanno due macchine."}},
+        {"register": "neutral", "text": {
+          "en": "I need a wide table to study on.",
+          "fr": "Il me faut une grande table large pour travailler.",
+          "ar": "أحتاج إلى طاولة عريضة للدراسة.",
+          "es": "Necesito una mesa [ancha] para estudiar.",
+          "ca": "Necessito una taula [ampla] per estudiar.",
+          "it": "Mi serve un tavolo [largo] per studiare."}}
+      ]
+    },
+    {
+      "id": "describe.narrow",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "gloss_en": "narrow, tight",
+      "packs": ["flat_hunt"],
+      "note": "Old city centres in Spain, Catalonia and Italy often have 'calles estrechas' or 'strade strette'. Catalan 'estret' comes from the same Latin word as Spanish 'estrecho'.",
+      "forms": {
+        "en": {"lemma": "narrow"},
+        "fr": {"lemma": "étroit"},
+        "ar": {"lemma": "ضيّق", "vocalized": "ضَيِّق"},
+        "es": {"lemma": "estrecho", "ipa": "estɾˈetʃo", "alt": ["estrecha"]},
+        "ca": {"lemma": "estret", "ipa": "ɛsˈtɾɛt", "alt": ["estreta"]},
+        "it": {"lemma": "stretto", "ipa": "strˈetto", "alt": ["stretta"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "estrecho ~ stretto, both from Latin strictus."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "estrecho ~ estret, the same Latin root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The streets in the old centre are very narrow.",
+          "fr": "Les rues du centre ancien sont très étroites.",
+          "ar": "الشوارع في المركز القديم ضيقة جدًّا.",
+          "es": "Las calles del centro antiguo son muy [estrechas].",
+          "ca": "Els carrers del centre antic són molt [estrets].",
+          "it": "Le strade del centro storico sono molto [strette]."}}
+      ]
+    },
+    {
+      "id": "describe.thick",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "gloss_en": "thick",
+      "packs": ["flat_hunt"],
+      "note": "Italian 'grosso' means big or fat (a large person or a big problem). For thick things, use 'spesso'. Spanish 'grueso' is thick or fat.",
+      "forms": {
+        "en": {"lemma": "thick"},
+        "fr": {"lemma": "épais"},
+        "ar": {"lemma": "سميك", "vocalized": "سَمِيك"},
+        "es": {"lemma": "grueso", "ipa": "ɡɾwˈeso", "alt": ["gruesa"]},
+        "ca": {"lemma": "gruixut", "ipa": "ɡɾuʃˈut", "alt": ["gruixuda"]},
+        "it": {"lemma": "spesso", "ipa": "spˈesso", "alt": ["spessa"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "grueso vs spesso: Italian 'grosso' is big or fat, so don't say 'grosso' for thick walls."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I want a thicker curtain for the bedroom.",
+          "fr": "Je veux un rideau plus épais pour la chambre.",
+          "ar": "أريد ستارة أكثر سماكة لغرفة النوم.",
+          "es": "Quiero una cortina más [gruesa] para el dormitorio.",
+          "ca": "Vull una cortina més [gruixuda] per al dormitori.",
+          "it": "Voglio una tenda più [spessa] per la camera da letto."}}
+      ]
+    },
+    {
+      "id": "describe.heavy",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "gloss_en": "heavy",
+      "packs": ["flat_hunt"],
+      "note": "TRAP in Spain: 'pesado' also means annoying or boring, as in 'es un pesado' (he's a bore). Catalan 'pesat' has the same double meaning. Use 'pesado' for weight, and 'molesto' if you mean annoying.",
+      "forms": {
+        "en": {"lemma": "heavy"},
+        "fr": {"lemma": "lourd"},
+        "ar": {"lemma": "ثقيل", "vocalized": "ثَقِيل"},
+        "es": {"lemma": "pesado", "ipa": "pesˈaðo", "alt": ["pesada"]},
+        "ca": {"lemma": "pesat", "ipa": "pəˈzat", "alt": ["pesada"]},
+        "it": {"lemma": "pesante", "ipa": "pesˈante", "alt": ["pesanti"]}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "pesado ~ pesat, both from Latin pensare (to weigh)."},
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "pesado (heavy, boring) vs lourd (heavy only). French 'lourd' also means annoying."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "This suitcase is really heavy, can you help me?",
+          "fr": "Cette valise est vraiment lourde, tu peux m'aider ?",
+          "ar": "هذه الحقيبة ثقيلة جدًّا، هل يمكنك مساعدتي؟",
+          "es": "Esta maleta es muy [pesada], ¿me ayudas?",
+          "ca": "Aquesta maleta és molt [pesada], m'ajudes?",
+          "it": "Questa valigia è molto [pesante], mi aiuti?"}}
+      ]
+    },
+    {
+      "id": "describe.round",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 2,
+      "gloss_en": "round",
+      "packs": ["first_72h"],
+      "note": "In Spain, 'rotonda' is a roundabout (same root as the adjective). Italian 'rotonda' also means a round building or a roundabout.",
+      "forms": {
+        "en": {"lemma": "round"},
+        "fr": {"lemma": "rond"},
+        "ar": {"lemma": "مستدير", "vocalized": "مُسْتَدِير"},
+        "es": {"lemma": "redondo", "ipa": "reðˈondo", "alt": ["redonda"]},
+        "ca": {"lemma": "rodó", "ipa": "ɾuðˈo", "alt": ["rodona"]},
+        "it": {"lemma": "rotondo", "ipa": "rotˈondo", "alt": ["rotonda"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "redondo ~ rotondo, both from Latin rotundus."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "redondo ~ rodó, same Latin root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I want a round table for four people.",
+          "fr": "Je veux une table ronde pour quatre personnes.",
+          "ar": "أريد طاولة مستديرة لأربعة أشخاص.",
+          "es": "Quiero una mesa [redonda] para cuatro personas.",
+          "ca": "Vull una taula [rodona] per a quatre persones.",
+          "it": "Vorrei un tavolo [rotondo] per quattro persone."}}
+      ]
+    },
+    {
+      "id": "describe.square",
+      "subtheme": "size_shape",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 3,
+      "gloss_en": "square",
+      "packs": ["flat_hunt"],
+      "note": "Flat sizes are given in square metres: 'metros cuadrados' in Spain, 'metres quadrats' in Catalan, 'metri quadri' in Italy. 'Cuadrado' is also used for the shape.",
+      "forms": {
+        "en": {"lemma": "square"},
+        "fr": {"lemma": "carré"},
+        "ar": {"lemma": "مربع", "vocalized": "مُرَبَّع"},
+        "es": {"lemma": "cuadrado", "ipa": "kwaðɾˈaðo", "alt": ["cuadrada", "metro cuadrado"]},
+        "ca": {"lemma": "quadrat", "ipa": "kwaðɾˈat", "alt": ["quadrada"]},
+        "it": {"lemma": "quadrato", "ipa": "kwadrˈato", "alt": ["quadrata", "quadro"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "cuadrado ~ quadrato, both from Latin quadratus."},
+        {"a": "ca", "b": "fr", "type": "partial_cognate", "note": "quadrat vs carré: French uses a different root for square."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The flat has eighty square metres and three bedrooms.",
+          "fr": "L'appartement fait quatre-vingts mètres carrés et a trois chambres.",
+          "ar": "الشقة مساحتها ثمانون مترًا مربعًا وفيها ثلاث غرف نوم.",
+          "es": "El piso tiene ochenta metros [cuadrados] y tres dormitorios.",
+          "ca": "El pis té vuitanta metres [quadrats] i tres dormitoris.",
+          "it": "L'appartamento ha ottanta metri [quadri] e tre camere."}},
+        {"register": "neutral", "text": {
+          "en": "I have a square table, not a round one.",
+          "fr": "J'ai une table carrée, pas une ronde.",
+          "ar": "عندي طاولة مربعة، وليست مستديرة.",
+          "es": "Tengo una mesa [cuadrada], no redonda.",
+          "ca": "Tinc una taula [quadrada], no pas rodona.",
+          "it": "Ho un tavolo [quadrato], non rotondo."}}
+      ]
+    }
+  ]
+}

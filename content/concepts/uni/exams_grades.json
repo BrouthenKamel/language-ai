@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "theme": "uni",
+  "concepts": [
+    {
+      "id": "uni.exam",
+      "subtheme": "exams_grades",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📝",
+      "gloss_en": "exam",
+      "packs": ["campus_week1"],
+      "note": "In Italy 'esame' is the exam, and it's also how students name the subject: 'l'esame di analisi' is the analysis course and its exam. 'Dare un esame' means to sit it. In Spain 'examen' is the test; 'parcial' and 'final' are the two main kinds.",
+      "forms": {
+        "en": {"lemma": "exam"},
+        "fr": {"lemma": "examen", "gender": "m", "article": "l'", "plural": "examens"},
+        "ar": {"lemma": "امتحان", "vocalized": "اِمْتِحَان", "gender": "m"},
+        "es": {"lemma": "examen", "gender": "m", "article": "el", "plural": "exámenes", "ipa": "eˈksamen"},
+        "ca": {"lemma": "examen", "gender": "m", "article": "l'", "plural": "exàmens", "ipa": "əɣˈzamən"},
+        "it": {"lemma": "esame", "gender": "m", "article": "l'", "plural": "esami", "ipa": "eˈzame"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "examen is the same word in Spanish, Catalan and French."},
+        {"a": "es", "b": "it", "type": "partial_cognate", "note": "examen ~ esame, same Latin root. Italian 'esame' can also name the module itself."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "The exam is on Friday at ten.",
+          "fr": "L'examen est vendredi à dix heures.",
+          "ar": "الامتحان يوم الجمعة في العاشرة.",
+          "es": "El [examen] es el viernes a las diez.",
+          "ca": "L'[examen] és divendres a les deu.",
+          "it": "L'[esame] è venerdì alle dieci."}},
+        {"register": "neutral", "text": {
+          "en": "That exam is multiple choice, with twenty questions.",
+          "fr": "Cet examen est un QCM de vingt questions.",
+          "ar": "هذا الامتحان اختيار من متعدد، فيه عشرون سؤالًا.",
+          "es": "Ese [examen] es tipo test, con veinte preguntas.",
+          "ca": "Aquest [examen] és tipus test, amb vint preguntes.",
+          "it": "Quell'[esame] è a crocette, con venti domande."}}
+      ]
+    },
+    {
+      "id": "uni.take_exam",
+      "subtheme": "exams_grades",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "✏️",
+      "gloss_en": "to take an exam (sit it)",
+      "packs": [],
+      "note": "Beware the Italian trap: 'passare un esame' means to pass it, while 'dare un esame' means to sit it. French 'passer un examen' means to take it, not pass it.",
+      "forms": {
+        "en": {"lemma": "to take an exam"},
+        "fr": {"lemma": "passer un examen"},
+        "ar": {"lemma": "أدى امتحانًا", "vocalized": "أَدَّى اِمْتِحَانًا"},
+        "es": {"lemma": "hacer un examen", "ipa": "aˈθeɾ un eˈksamen"},
+        "ca": {"lemma": "fer un examen", "ipa": "fe un əɣˈzamən"},
+        "it": {"lemma": "dare un esame", "ipa": "ˈdare un eˈzame"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "it", "b": "fr", "type": "false_friend", "note": "it 'passare un esame' = pass it. fr 'passer un examen' = take it. Italian 'passare' and French 'passer' look alike but flip the meaning."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Tomorrow I'm taking an analysis exam.",
+          "fr": "Demain je passe un examen d'analyse.",
+          "ar": "غدًا أؤدي امتحان التحليل.",
+          "es": "Mañana [hago un examen] de cálculo.",
+          "ca": "Demà [faig un examen] de càlcul.",
+          "it": "Domani [do un esame] di analisi."}},
+        {"register": "neutral", "text": {
+          "en": "You have to take an English test to get in.",
+          "fr": "Il faut passer un examen d'anglais pour entrer.",
+          "ar": "يجب أن تؤدي امتحان الإنجليزية للالتحاق.",
+          "es": "Hay que [hacer un examen] de inglés para entrar.",
+          "ca": "Cal [fer un examen] d'anglès per entrar-hi.",
+          "it": "Bisogna [dare un esame] di inglese per entrare."}}
+      ]
+    },
+    {
+      "id": "uni.pass_exam",
+      "subtheme": "exams_grades",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "✅",
+      "gloss_en": "to pass (an exam or module)",
+      "packs": [],
+      "note": "Spanish 'aprobar' means to pass an exam, and also to approve. Italian 'passare' is to pass. The French 'réussir' is to succeed in an exam; 'approuver' is approve.",
+      "forms": {
+        "en": {"lemma": "to pass"},
+        "fr": {"lemma": "réussir", "alt": ["avoir son examen"]},
+        "ar": {"lemma": "نجح", "vocalized": "نَجَحَ"},
+        "es": {"lemma": "aprobar", "ipa": "apɾoˈβaɾ"},
+        "ca": {"lemma": "aprovar", "ipa": "əpɾuˈβa"},
+        "it": {"lemma": "passare", "ipa": "pasˈsare", "alt": ["superare"]}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "false_friend", "note": "es 'aprobar' = pass an exam. fr 'approuver' = approve. Don't say 'j'ai approuvé l'examen'."},
+        {"a": "it", "b": "fr", "type": "false_friend", "note": "it 'passare' = pass. fr 'passer' = take. Pick 'réussir' in French."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Did you pass the analysis exam?",
+          "fr": "Tu as réussi l'examen d'analyse ?",
+          "ar": "هل نجحت في امتحان التحليل؟",
+          "es": "¿Has [aprobado] el examen de cálculo?",
+          "ca": "Has [aprovat] l'examen de càlcul?",
+          "it": "Hai [passato] l'esame di analisi?"}},
+        {"register": "neutral", "text": {
+          "en": "I only passed three of the six modules.",
+          "fr": "Je n'ai réussi que trois examens sur six.",
+          "ar": "لم أنجح إلا في ثلاث مواد من ست.",
+          "es": "Solo he [aprobado] tres de las seis asignaturas.",
+          "ca": "Només he [aprovat] tres de les sis assignatures.",
+          "it": "Ne ho [passati] solo tre su sei."}}
+      ]
+    },
+    {
+      "id": "uni.fail_exam",
+      "subtheme": "exams_grades",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "❌",
+      "gloss_en": "to fail (an exam or module)",
+      "packs": [],
+      "note": "Spanish 'suspender' means to fail a test. The English word 'suspend' is a different meaning, and so is French 'suspendre'. Italian 'bocciato' is a school word, but 'respinto' is also used at uni.",
+      "forms": {
+        "en": {"lemma": "to fail"},
+        "fr": {"lemma": "échouer", "alt": ["rater"]},
+        "ar": {"lemma": "رسب", "vocalized": "رَسَبَ"},
+        "es": {"lemma": "suspender", "ipa": "suspenˈdeɾ"},
+        "ca": {"lemma": "suspendre", "ipa": "suˈspendɾə"},
+        "it": {"lemma": "essere bocciato", "ipa": "ˈessere bokˈtʃato", "alt": ["essere respinto"]}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "false_friend", "note": "es 'suspender' = fail an exam. fr 'suspendre' = suspend. A Spanish student who 'suspende' has failed, not been suspended."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I failed statistics.",
+          "fr": "J'ai échoué en statistiques.",
+          "ar": "رسبتُ في الإحصاء.",
+          "es": "Me han [suspendido] la estadística.",
+          "ca": "M'han [suspès] l'estadística.",
+          "it": "Mi hanno [bocciato] in statistica."}},
+        {"register": "neutral", "text": {
+          "en": "If you fail it twice, you lose your scholarship.",
+          "fr": "Si tu échoues deux fois, tu perds ta bourse.",
+          "ar": "إذا رسبت فيها مرتين فستخسر المنحة.",
+          "es": "Si la [suspendes] dos veces, pierdes la beca.",
+          "ca": "Si [suspens] dues vegades l'assignatura, perds la beca.",
+          "it": "Se la [bocci] due volte, perdi la borsa."}}
+      ]
+    },
+    {
+      "id": "uni.grade",
+      "subtheme": "exams_grades",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔢",
+      "gloss_en": "grade (mark you get for an exam)",
+      "packs": ["campus_week1"],
+      "note": "Spain marks out of 10 (aprobado from 5, notable from 7, sobresaliente from 9). Italy marks out of 30, and a pass is 18. Watch the trap: Italian 'voto' is a grade, while Spanish 'voto' is a vote in an election.",
+      "forms": {
+        "en": {"lemma": "grade", "alt": ["mark"]},
+        "fr": {"lemma": "note", "gender": "f", "article": "la", "plural": "notes"},
+        "ar": {"lemma": "درجة", "vocalized": "دَرَجَة", "gender": "f"},
+        "es": {"lemma": "nota", "gender": "f", "article": "la", "plural": "notas", "ipa": "ˈnota"},
+        "ca": {"lemma": "nota", "gender": "f", "article": "la", "plural": "notes", "ipa": "ˈnɔtə"},
+        "it": {"lemma": "voto", "gender": "m", "article": "il", "plural": "voti", "ipa": "ˈvɔto"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "nota ~ note, both from Latin nota (a mark or sign)."},
+        {"a": "it", "b": "es", "type": "false_friend", "note": "it 'voto' = grade. es 'voto' = a vote. Don't say 'ho preso un voto' meaning a vote."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "What grade did you get in analysis?",
+          "fr": "Quelle note tu as eue en analyse ?",
+          "ar": "ما الدرجة التي حصلت عليها في التحليل؟",
+          "es": "¿Qué [nota] has sacado en cálculo?",
+          "ca": "Quina [nota] has tret en càlcul?",
+          "it": "Che [voto] hai preso in analisi?"}},
+        {"register": "neutral", "text": {
+          "en": "The final grade is the average of the exams.",
+          "fr": "La note finale est la moyenne des examens.",
+          "ar": "الدرجة النهائية هي متوسط الامتحانات.",
+          "es": "La [nota] final es la media de los exámenes.",
+          "ca": "La [nota] final és la mitjana dels exàmens.",
+          "it": "Il [voto] finale è la media degli esami."}}
+      ]
+    },
+    {
+      "id": "uni.top_grade",
+      "subtheme": "exams_grades",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🌟",
+      "gloss_en": "top grade (10 with honours in Spain, 30 e lode in Italy)",
+      "packs": [],
+      "note": "In Spain a 10 is 'matrícula de honor' and only a small share of each class gets it. In Italy 30 is already excellent, and '30 e lode' (30 cum laude) is the top. The Spanish word 'sobresaliente' is a 9 to 10.",
+      "forms": {
+        "en": {"lemma": "top grade"},
+        "fr": {"lemma": "mention très bien"},
+        "ar": {"lemma": "امتياز مع مرتبة الشرف", "vocalized": "اِمْتِيَاز مَعَ مَرْتَبَة اَلشَّرَف"},
+        "es": {"lemma": "matrícula de honor", "ipa": "maˈtɾikula ðe oˈnoɾ", "alt": ["sobresaliente"]},
+        "ca": {"lemma": "matrícula d'honor", "ipa": "məˈtɾikulə dəˈnɔɾ"},
+        "it": {"lemma": "30 e lode", "ipa": "trenta e ˈlɔde"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "matrícula de honor vs 30 e lode. Different scales: a Spanish 10 is not an Italian 30."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "She got top marks on her dissertation.",
+          "fr": "Elle a eu mention très bien à son mémoire.",
+          "ar": "حصلت على امتياز مع مرتبة الشرف في الأطروحة.",
+          "es": "Ha sacado [matrícula de honor] en el TFG.",
+          "ca": "Ha tret [matrícula d'honor] al TFG.",
+          "it": "Ha preso [30 e lode] nella tesi."}},
+        {"register": "neutral", "text": {
+          "en": "Top grades are rare, so people celebrate them.",
+          "fr": "La mention très bien est rare.",
+          "ar": "الامتياز نادر، لذلك يحتفل به الطلاب.",
+          "es": "Solo se conceden [matrículas de honor] a un cinco por ciento.",
+          "ca": "Només es concedeixen [matrícules d'honor] a un cinc per cent.",
+          "it": "Il [30 e lode] si dà solo a pochi studenti."}}
+      ]
+    },
+    {
+      "id": "uni.exam_session",
+      "subtheme": "exams_grades",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "📆",
+      "gloss_en": "exam sitting (an exam date within an exam period)",
+      "packs": ["campus_week1"],
+      "note": "Each module has two or three sittings a year, and the first one is usually in January or June. Italian 'appello' is an exam date, not an appeal. Spanish 'convocatoria' is the official call for an exam period, not a convocation.",
+      "forms": {
+        "en": {"lemma": "exam sitting"},
+        "fr": {"lemma": "session", "gender": "f", "article": "la", "plural": "sessions"},
+        "ar": {"lemma": "دورة الامتحان", "vocalized": "دَوْرَة اَلِامْتِحَان", "gender": "f"},
+        "es": {"lemma": "convocatoria", "gender": "f", "article": "la", "plural": "convocatorias", "ipa": "kombokaˈtoɾja"},
+        "ca": {"lemma": "convocatòria", "gender": "f", "article": "la", "plural": "convocatòries", "ipa": "kombukəˈtɔɾiə"},
+        "it": {"lemma": "appello", "gender": "m", "article": "l'", "plural": "appelli", "ipa": "apˈpello"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "it", "b": "en", "type": "false_friend", "note": "it 'appello' = exam date, not 'appeal'. For a grade appeal, use 'richiesta di revisione'."},
+        {"a": "es", "b": "en", "type": "false_friend", "note": "es 'convocatoria' = exam sitting. en 'convocation' = a formal summons or ceremony."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "When's the second sitting of the analysis exam?",
+          "fr": "C'est quand, la deuxième session d'analyse ?",
+          "ar": "متى موعد الدورة الثانية لامتحان التحليل؟",
+          "es": "¿Cuándo es la segunda [convocatoria] de cálculo?",
+          "ca": "Quan és la segona [convocatòria] de càlcul?",
+          "it": "Quando è il secondo [appello] di analisi?"}},
+        {"register": "neutral", "text": {
+          "en": "You get three sittings a year for each module.",
+          "fr": "Il y a trois sessions par an pour chaque cours.",
+          "ar": "لديك ثلاث دورات في السنة لكل مادة.",
+          "es": "Tienes tres [convocatorias] al año para cada asignatura.",
+          "ca": "Tens tres [convocatòries] a l'any per cada assignatura.",
+          "it": "Hai tre [appelli] all'anno per ogni insegnamento."}}
+      ]
+    },
+    {
+      "id": "uni.resit",
+      "subtheme": "exams_grades",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🔁",
+      "gloss_en": "resit (second chance at a failed exam)",
+      "packs": [],
+      "note": "A resit lets you sit a failed exam again, often in summer. Terms vary: in Spain 'recuperación' is the resit, in Italy 'recupero' or a 'appello straordinario'. In France the resit is a 'rattrapage'.",
+      "forms": {
+        "en": {"lemma": "resit"},
+        "fr": {"lemma": "rattrapage", "gender": "m", "article": "le", "plural": "rattrapages"},
+        "ar": {"lemma": "إعادة الامتحان", "vocalized": "إِعَادَة اَلِامْتِحَان", "gender": "f"},
+        "es": {"lemma": "recuperación", "gender": "f", "article": "la", "plural": "recuperaciones", "ipa": "ɾekuperaˈθjon"},
+        "ca": {"lemma": "recuperació", "gender": "f", "article": "la", "plural": "recuperacions", "ipa": "ɾəkuːpəɾəˈsio"},
+        "it": {"lemma": "recupero", "gender": "m", "article": "il", "plural": "recuperi", "ipa": "reˈkupero"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "divergent", "note": "recuperación vs rattrapage. Different words for the same second chance."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I'll have to resit the exam in July.",
+          "fr": "Je devrai repasser le rattrapage en juillet.",
+          "ar": "سأضطر إلى إعادة الامتحان في يوليو.",
+          "es": "Tendré que presentarme a la [recuperación] en julio.",
+          "ca": "Hauré de presentar-me a la [recuperació] al juliol.",
+          "it": "Dovrò rifare il [recupero] a luglio."}},
+        {"register": "neutral", "text": {
+          "en": "The resit is usually a single exam.",
+          "fr": "Le rattrapage est souvent un examen unique.",
+          "ar": "عادةً ما تكون إعادة الامتحان امتحانًا واحدًا.",
+          "es": "La [recuperación] suele ser un examen único.",
+          "ca": "La [recuperació] sol ser un examen únic.",
+          "it": "Il [recupero] di solito è un unico esame."}}
+      ]
+    },
+    {
+      "id": "uni.grade_appeal",
+      "subtheme": "exams_grades",
+      "pos": "noun",
+      "cefr": "B2",
+      "freq": 3,
+      "emoji": "🙋",
+      "gloss_en": "grade appeal (asking for a grade to be reviewed)",
+      "packs": [],
+      "note": "If you think a grade is wrong, ask for a review within the deadline, usually a few days after results come out. Put it in writing. In Italy the formal word is 'ricorso', but students usually ask to see the exam ('vedere il compito').",
+      "forms": {
+        "en": {"lemma": "grade appeal"},
+        "fr": {"lemma": "demande de révision", "gender": "f", "article": "la", "plural": "demandes de révision"},
+        "ar": {"lemma": "طعن في الدرجة", "vocalized": "طَعْن فِي اَلدَّرَجَة", "gender": "m"},
+        "es": {"lemma": "reclamación", "gender": "f", "article": "la", "plural": "reclamaciones", "ipa": "ɾeklamaˈθjon", "alt": ["revisión de la nota"]},
+        "ca": {"lemma": "reclamació", "gender": "f", "article": "la", "plural": "reclamacions", "ipa": "ɾəkləməˈsio"},
+        "it": {"lemma": "richiesta di revisione", "gender": "f", "article": "la", "plural": "richieste di revisione", "ipa": "riˈkjesta di reviˈzjone"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "reclamación ~ réclamation. In both it means a formal complaint or claim."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I want to ask for a review of my grade.",
+          "fr": "Je veux faire une demande de révision pour la note.",
+          "ar": "أريد أن أطلب مراجعة الدرجة.",
+          "es": "Quiero hacer una [reclamación] por la nota.",
+          "ca": "Vull fer una [reclamació] per la nota.",
+          "it": "Voglio fare una [richiesta di revisione] per il voto."}},
+        {"register": "formal", "text": {
+          "en": "A grade appeal must be made in writing within five days.",
+          "fr": "La demande de révision se fait par écrit dans les cinq jours.",
+          "ar": "يجب تقديم طلب المراجعة كتابيًا خلال خمسة أيام.",
+          "es": "La [reclamación] se presenta por escrito en cinco días.",
+          "ca": "La [reclamació] es presenta per escrit en cinc dies.",
+          "it": "La [richiesta di revisione] va fatta per iscritto entro cinque giorni."}}
+      ]
+    },
+    {
+      "id": "uni.transcript",
+      "subtheme": "exams_grades",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📜",
+      "gloss_en": "transcript (official record of your grades)",
+      "packs": [],
+      "note": "In Spain the 'expediente académico' is your full record with your average. In Italy the 'libretto' is the paper booklet where professors sign your grades. Careful: Spanish 'expediente' is not French 'expédient' (a makeshift fix).",
+      "forms": {
+        "en": {"lemma": "transcript"},
+        "fr": {"lemma": "relevé de notes", "gender": "m", "article": "le", "plural": "relevés de notes"},
+        "ar": {"lemma": "كشف الدرجات", "vocalized": "كَشْف اَلدَّرَجَات", "gender": "m"},
+        "es": {"lemma": "expediente académico", "gender": "m", "article": "el", "plural": "expedientes académicos", "ipa": "ekspeˈðjente akaˈðemiko"},
+        "ca": {"lemma": "expedient acadèmic", "gender": "m", "article": "l'", "plural": "expedients acadèmics", "ipa": "əkspəˈðjent əkəˈðɛmik"},
+        "it": {"lemma": "libretto universitario", "gender": "m", "article": "il", "plural": "libretti universitari", "ipa": "liˈbretto univeɾsiˈtarjo"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "false_friend", "note": "es 'expediente' = academic record. fr 'expédient' = a makeshift solution. Ask for a 'relevé de notes' in French."},
+        {"a": "it", "b": "es", "type": "divergent", "note": "libretto (the booklet) vs expediente (the file). Italy keeps the paper booklet."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I need my transcript for the scholarship.",
+          "fr": "J'ai besoin de mon relevé de notes pour la bourse.",
+          "ar": "أحتاج إلى كشف درجاتي من أجل المنحة.",
+          "es": "Necesito el [expediente académico] para la beca.",
+          "ca": "Necessito l'[expedient acadèmic] per a la beca.",
+          "it": "Mi serve il [libretto universitario] per la borsa."}},
+        {"register": "neutral", "text": {
+          "en": "The transcript shows all your grades and your average.",
+          "fr": "Le relevé de notes indique toutes tes notes.",
+          "ar": "يُظهر كشف الدرجات جميع درجاتك ومعدلك.",
+          "es": "En el [expediente] aparecen todas tus notas y tu media.",
+          "ca": "A l'[expedient] hi surten totes les notes i la mitjana.",
+          "it": "Nel [libretto] ci sono tutti i voti e la media."}}
+      ]
+    },
+    {
+      "id": "uni.midterm",
+      "subtheme": "exams_grades",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "🗓️",
+      "gloss_en": "midterm (mid-course test)",
+      "packs": [],
+      "note": "A 'parcial' is a test halfway through the course. In Spain it can count toward the final grade, so you may take two parciales. In Italy an 'esonero' lets you skip part of the final exam if you pass the midterm. In France 'partiels' are the exams at the end of the semester.",
+      "forms": {
+        "en": {"lemma": "midterm"},
+        "fr": {"lemma": "partiel", "gender": "m", "article": "le", "plural": "partiels"},
+        "ar": {"lemma": "امتحان منتصف الفصل", "vocalized": "اِمْتِحَان مُنْتَصَف اَلْفَصْل", "gender": "m"},
+        "es": {"lemma": "parcial", "gender": "m", "article": "el", "plural": "parciales", "ipa": "paɾˈθjal"},
+        "ca": {"lemma": "parcial", "gender": "m", "article": "el", "plural": "parcials", "ipa": "pəɾsiˈal"},
+        "it": {"lemma": "prova intermedia", "gender": "f", "article": "la", "plural": "prove intermedie", "ipa": "ˈprɔva interˈmɛdja", "alt": ["esonero"]}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "parcial ~ partiel, both from Latin partialis."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "parcial vs prova intermedia. Italian doesn't use the cognate."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "The statistics midterm is next week.",
+          "fr": "Le partiel de stats est la semaine prochaine.",
+          "ar": "امتحان منتصف الفصل في الإحصاء الأسبوع القادم.",
+          "es": "El [parcial] de estadística es la semana que viene.",
+          "ca": "El [parcial] d'estadística és la setmana que ve.",
+          "it": "La [prova intermedia] di statistica è la settimana prossima."}},
+        {"register": "neutral", "text": {
+          "en": "The midterm counts for thirty percent of the grade.",
+          "fr": "Le partiel compte pour trente pour cent de la note.",
+          "ar": "يُحتسب امتحان منتصف الفصل بنسبة ثلاثين بالمئة من الدرجة.",
+          "es": "El [parcial] cuenta un treinta por ciento de la nota.",
+          "ca": "El [parcial] compta un trenta per cent de la nota.",
+          "it": "La [prova intermedia] vale il trenta per cento del voto."}}
+      ]
+    },
+    {
+      "id": "uni.oral_exam",
+      "subtheme": "exams_grades",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🗣️",
+      "gloss_en": "oral exam (spoken test)",
+      "packs": [],
+      "note": "Languages, humanities and some law modules end with a spoken exam, sometimes one-to-one with the professor. Practise speaking out loud before, and don't read from notes unless you're allowed to.",
+      "forms": {
+        "en": {"lemma": "oral exam"},
+        "fr": {"lemma": "oral", "gender": "m", "article": "l'", "plural": "oraux"},
+        "ar": {"lemma": "امتحان شفهي", "vocalized": "اِمْتِحَان شَفَهِيّ"},
+        "es": {"lemma": "examen oral", "ipa": "eˈksamen oˈɾal"},
+        "ca": {"lemma": "examen oral", "ipa": "əɣˈzamən uˈɾal"},
+        "it": {"lemma": "esame orale", "ipa": "eˈzame oˈrale"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "examen ~ esame, plus oral ~ orale."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "My oral exam is on Tuesday.",
+          "fr": "Mon oral est mardi.",
+          "ar": "امتحاني الشفهي يوم الثلاثاء.",
+          "es": "Mi [examen oral] es el martes.",
+          "ca": "El meu [examen oral] és dimarts.",
+          "it": "Il mio [esame orale] è martedì."}},
+        {"register": "neutral", "text": {
+          "en": "In the oral exam you have to speak without notes.",
+          "fr": "À l'oral, tu dois parler sans notes.",
+          "ar": "في الامتحان الشفهي عليك أن تتكلم دون ملاحظات.",
+          "es": "En el [examen oral] tienes que hablar sin apuntes.",
+          "ca": "A l'[examen oral] has de parlar sense apunts.",
+          "it": "All'[esame orale] devi parlare senza appunti."}}
+      ]
+    }
+  ]
+}

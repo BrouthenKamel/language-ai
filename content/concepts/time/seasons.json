@@ -1,0 +1,935 @@
+{
+ "schema_version": 1,
+ "theme": "time",
+ "concepts": [
+  {
+   "id": "time.season",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🍂",
+   "gloss_en": "season",
+   "packs": [],
+   "note": "'Estación' in Spanish is also a station (train or bus). Context decides; in Catalan 'estació' is the same double meaning.",
+   "forms": {
+    "en": {
+     "lemma": "season"
+    },
+    "fr": {
+     "lemma": "saison",
+     "gender": "f",
+     "article": "la",
+     "ipa": "sɛzɔ̃"
+    },
+    "ar": {
+     "lemma": "فصل",
+     "vocalized": "فَصْل"
+    },
+    "es": {
+     "lemma": "estación",
+     "gender": "f",
+     "article": "la",
+     "ipa": "estaˈθjon",
+     "plural": "estaciones"
+    },
+    "ca": {
+     "lemma": "estació",
+     "gender": "f",
+     "article": "l'",
+     "ipa": "əstəˈsjɔ",
+     "plural": "estacions"
+    },
+    "it": {
+     "lemma": "stagione",
+     "gender": "f",
+     "article": "la",
+     "ipa": "staˈdʒoːne",
+     "plural": "stagioni"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'estación' and 'estació' are the same word, including the station meaning."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Italian 'stagione' is the season; Spanish 'estación' is also a station. Different roots for the word 'season'."
+    },
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "partial_cognate",
+     "note": "'saison' and 'stagione' both mean season; the French word is from a different Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Which is your favourite season?",
+      "fr": "Quelle est ta saison préférée ?",
+      "ar": "مَا فَصْلُكَ الْمُفَضَّلُ؟",
+      "es": "¿Cuál es tu [estación] favorita?",
+      "ca": "Quina és la teva [estació] preferida?",
+      "it": "Qual è la tua [stagione] preferita?"
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "This season the university has more classes.",
+      "fr": "Cette saison, l'université propose plus de cours.",
+      "ar": "فِي هَذَا الْفَصْلِ تُقَدِّمُ الْجَامِعَةُ مَزِيدًا مِنَ الدُّرُوسِ.",
+      "es": "Esta [estación] la universidad tiene más clases.",
+      "ca": "Aquesta [estació] la universitat té més classes.",
+      "it": "In questa [stagione] l'università ha più corsi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.spring",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🌷",
+   "gloss_en": "spring",
+   "packs": [],
+   "note": "'Primavera' is the same word in Spanish, Catalan and Italian. It's the easiest season to learn; the French word 'printemps' doesn't match.",
+   "forms": {
+    "en": {
+     "lemma": "spring"
+    },
+    "fr": {
+     "lemma": "printemps",
+     "gender": "m",
+     "article": "le",
+     "ipa": "pʁɛ̃tɑ̃"
+    },
+    "ar": {
+     "lemma": "الربيع",
+     "vocalized": "الرَّبِيع"
+    },
+    "es": {
+     "lemma": "primavera",
+     "gender": "f",
+     "article": "la",
+     "ipa": "primaˈβeɾa",
+     "plural": "primaveras"
+    },
+    "ca": {
+     "lemma": "primavera",
+     "gender": "f",
+     "article": "la",
+     "ipa": "primaˈβeɾə",
+     "plural": "primaveres"
+    },
+    "it": {
+     "lemma": "primavera",
+     "gender": "f",
+     "article": "la",
+     "ipa": "primaˈvɛːra",
+     "plural": "primavere"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same word."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "Same word."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "divergent",
+     "note": "French 'printemps' has nothing in common with 'primavera'."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "In spring the city is full of flowers.",
+      "fr": "Au printemps, la ville est pleine de fleurs.",
+      "ar": "فِي الرَّبِيعِ تَمْتَلِئُ الْمَدِينَةُ بِالزُّهُور.",
+      "es": "En [primavera] la ciudad se llena de flores.",
+      "ca": "A la [primavera] la ciutat s'omple de flors.",
+      "it": "In [primavera] la città si riempie di fiori."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I love the spring in Barcelona.",
+      "fr": "J'adore le printemps à Barcelone.",
+      "ar": "أُحِبُّ الرَّبِيعَ فِي بَرْشِلُونَة.",
+      "es": "Me encanta la [primavera] en Barcelona.",
+      "ca": "M'encanta la [primavera] a Barcelona.",
+      "it": "Adoro la [primavera] a Barcellona."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.summer",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "☀️",
+   "gloss_en": "summer",
+   "packs": [],
+   "note": "Spanish 'verano' and Catalan 'estiu' are different words. In Barcelona, say 'estiu'; 'estate' is the Italian word and is feminine.",
+   "forms": {
+    "en": {
+     "lemma": "summer"
+    },
+    "fr": {
+     "lemma": "été",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "ete"
+    },
+    "ar": {
+     "lemma": "الصيف",
+     "vocalized": "الصَّيْف"
+    },
+    "es": {
+     "lemma": "verano",
+     "gender": "m",
+     "article": "el",
+     "ipa": "beˈɾano",
+     "plural": "veranos"
+    },
+    "ca": {
+     "lemma": "estiu",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "əsˈtiw",
+     "plural": "estius"
+    },
+    "it": {
+     "lemma": "estate",
+     "gender": "f",
+     "article": "l'",
+     "ipa": "eˈstaːte",
+     "plural": "estati"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Spanish 'verano' (from Latin veranum) vs Catalan 'estiu' (from Latin aestivus). Don't say 'verano' in Catalan."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Italian 'estate' is the Latin aestas; Spanish has 'verano'. The Italian word is feminine, so 'l'estate'."
+    },
+    {
+     "a": "ca",
+     "b": "it",
+     "type": "cognate",
+     "note": "'estiu' and 'estate' both come from Latin aestas / aestivus."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We go to the coast every summer.",
+      "fr": "Nous allons à la côte chaque été.",
+      "ar": "نَذْهَبُ إِلَى السَّاحِلِ كُلَّ صَيْف.",
+      "es": "Vamos a la costa cada [verano].",
+      "ca": "Anem a la costa cada [estiu].",
+      "it": "Andiamo al mare ogni [estate]."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "What are you doing this summer?",
+      "fr": "Qu'est-ce que tu fais cet été ?",
+      "ar": "مَاذَا تَفْعَلُ هَذَا الصَّيْف؟",
+      "es": "¿Qué haces este [verano]?",
+      "ca": "Què fas aquest [estiu]?",
+      "it": "Cosa fai quest'[estate]?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.autumn",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🍁",
+   "gloss_en": "autumn",
+   "packs": [],
+   "note": "Catalan 'tardor' is a different word, not a version of Spanish 'otoño'. Spanish 'otoño' and Italian 'autunno' come from Latin autumnus.",
+   "forms": {
+    "en": {
+     "lemma": "autumn"
+    },
+    "fr": {
+     "lemma": "automne",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "otɔn"
+    },
+    "ar": {
+     "lemma": "الخريف",
+     "vocalized": "الخَرِيف"
+    },
+    "es": {
+     "lemma": "otoño",
+     "gender": "m",
+     "article": "el",
+     "ipa": "oˈtoɲo",
+     "plural": "otoños"
+    },
+    "ca": {
+     "lemma": "tardor",
+     "gender": "f",
+     "article": "la",
+     "ipa": "tarˈðo",
+     "plural": "tardors"
+    },
+    "it": {
+     "lemma": "autunno",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "awˈtunno",
+     "plural": "autunni"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "'otoño' and 'autunno' from Latin autumnus."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Catalan 'tardor' is a different word. The Spanish word is not used in Barcelona."
+    },
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "cognate",
+     "note": "'automne' and 'autunno' from autumnus."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "In autumn the days get shorter.",
+      "fr": "En automne les jours raccourcissent.",
+      "ar": "فِي الْخَرِيفِ تَقْصُرُ الْأَيَّام.",
+      "es": "En [otoño] los días se acortan.",
+      "ca": "A la [tardor] els dies s'acurcen.",
+      "it": "In [autunno] le giornate si accorciano."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The leaves change colour in the autumn.",
+      "fr": "Les feuilles changent de couleur en automne.",
+      "ar": "تَتَغَيَّرُ أَلْوَانُ الْأَوْرَاقِ فِي الْخَرِيف.",
+      "es": "Las hojas cambian de color en el [otoño].",
+      "ca": "Les fulles canvien de color a la [tardor].",
+      "it": "Le foglie cambiano colore in [autunno]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.winter",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "⛄",
+   "gloss_en": "winter",
+   "packs": [],
+   "note": "Catalan 'hivern' and French 'hiver' are from the same Latin hibernum. Spanish and Italian 'invierno' and 'inverno' from the same root with 'in-' prefix.",
+   "forms": {
+    "en": {
+     "lemma": "winter"
+    },
+    "fr": {
+     "lemma": "hiver",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "ivɛʁ"
+    },
+    "ar": {
+     "lemma": "الشتاء",
+     "vocalized": "الشِّتَاء"
+    },
+    "es": {
+     "lemma": "invierno",
+     "gender": "m",
+     "article": "el",
+     "ipa": "imˈbjeɾno",
+     "plural": "inviernos"
+    },
+    "ca": {
+     "lemma": "hivern",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "iˈβeɾn",
+     "plural": "hiverns"
+    },
+    "it": {
+     "lemma": "inverno",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "inˈvɛːrno",
+     "plural": "inverni"
+    }
+   },
+   "links": [
+    {
+     "a": "ca",
+     "b": "fr",
+     "type": "cognate",
+     "note": "'hivern' and 'hiver' from Latin hibernum."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "'invierno' and 'inverno' from Latin hibernum with an 'in-' prefix."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "In winter it gets dark at five.",
+      "fr": "En hiver, il fait nuit à cinq heures.",
+      "ar": "فِي الشِّتَاءِ يُصْبِحُ الظَّلَامُ مُبَكِّرًا.",
+      "es": "En [invierno] anochece a las cinco.",
+      "ca": "A l'[hivern] es fa fosc a les cinc.",
+      "it": "In [inverno] fa buio alle cinque."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Winters in Madrid are cold but dry.",
+      "fr": "Les hivers à Madrid sont froids mais secs.",
+      "ar": "الشِّتَاءُ فِي مَدْرِيد بَارِدٌ وَلَكِنَّهُ جَافّ.",
+      "es": "Los [inviernos] en Madrid son fríos pero secos.",
+      "ca": "Els [hiverns] a Madrid són freds però secs.",
+      "it": "Gli [inverni] a Madrid sono freddi ma secchi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.holidays",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🏖️",
+   "gloss_en": "holidays, vacation",
+   "packs": [],
+   "note": "Spanish and Italian use only plural: 'las vacaciones', 'le vacanze'. Catalan 'vacances' is the same plural. For a public holiday see 'festivo'.",
+   "forms": {
+    "en": {
+     "lemma": "holidays"
+    },
+    "fr": {
+     "lemma": "vacances",
+     "gender": "f",
+     "article": "les",
+     "ipa": "vakɑ̃s"
+    },
+    "ar": {
+     "lemma": "عطلة",
+     "vocalized": "عُطْلَة"
+    },
+    "es": {
+     "lemma": "vacaciones",
+     "gender": "f",
+     "article": "las",
+     "ipa": "bakaˈθjones"
+    },
+    "ca": {
+     "lemma": "vacances",
+     "gender": "f",
+     "article": "les",
+     "ipa": "bəˈkansəs"
+    },
+    "it": {
+     "lemma": "vacanze",
+     "gender": "f",
+     "article": "le",
+     "ipa": "vaˈkantse"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "'vacaciones' and 'vacanze' from Latin vacare (to be free)."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'vacaciones' and 'vacances' from the same Latin root."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "cognate",
+     "note": "'vacances' and 'vacaciones' from the same Latin word; French and Catalan spell them the same."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Where are you going for the holidays?",
+      "fr": "Où pars-tu en vacances ?",
+      "ar": "إِلَى أَيْنَ تُسَافِرُ فِي الْعُطْلَة؟",
+      "es": "¿A dónde vas de [vacaciones]?",
+      "ca": "On vas de [vacances]?",
+      "it": "Dove vai in [vacanza]?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I'm on holiday this week, so I'm free.",
+      "fr": "Je suis en vacances cette semaine, donc je suis libre.",
+      "ar": "أَنَا فِي عُطْلَةٍ هَذَا الْأُسْبُوعِ، لِذَلِكَ أَنَا فَارِغ.",
+      "es": "Estoy de [vacaciones] esta semana, así que estoy libre.",
+      "ca": "Estic de [vacances] aquesta setmana, així que estic lliure.",
+      "it": "Sono in [vacanza] questa settimana, quindi sono libero."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.public_holiday",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🎆",
+   "gloss_en": "public holiday",
+   "packs": [],
+   "note": "In Spain 'festivo' also means a day with no work. In Italy, 'festa' is both the party and the holiday; 'giorno festivo' is the public holiday.",
+   "forms": {
+    "en": {
+     "lemma": "public holiday"
+    },
+    "fr": {
+     "lemma": "jour férié",
+     "gender": "m",
+     "article": "le",
+     "ipa": "ʒuʁ ferje"
+    },
+    "ar": {
+     "lemma": "عطلة رسمية",
+     "vocalized": "عُطْلَة رَسْمِيَّة"
+    },
+    "es": {
+     "lemma": "festivo",
+     "gender": "m",
+     "article": "el",
+     "ipa": "fesˈtiβo",
+     "plural": "festivos"
+    },
+    "ca": {
+     "lemma": "festiu",
+     "gender": "m",
+     "article": "el",
+     "ipa": "fəsˈtiw",
+     "plural": "festius"
+    },
+    "it": {
+     "lemma": "festa",
+     "gender": "f",
+     "article": "la",
+     "ipa": "ˈfɛsta",
+     "plural": "feste"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'festivo' and 'festiu' both from Latin festivus."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Italian 'festa' is a party or a holiday; Spanish 'festivo' is the adjective for holiday."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Tomorrow is a public holiday, so the shops are closed.",
+      "fr": "Demain c'est un jour férié, donc les magasins sont fermés.",
+      "ar": "غَدًا عُطْلَةٌ رَسْمِيَّة، لِذَلِكَ الْمَحَلَّاتُ مُغْلَقَة.",
+      "es": "Mañana es [festivo], así que las tiendas están cerradas.",
+      "ca": "Demà és [festiu], així que les botigues estan tancades.",
+      "it": "Domani è una [festa] nazionale, quindi i negozi sono chiusi."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Is this a public holiday in Italy?",
+      "fr": "C'est un jour férié en Italie ?",
+      "ar": "هَلْ هَذَا يَوْمٌ عُطْلَةٍ رَسْمِيَّةٌ فِي إِيطَالْيَا؟",
+      "es": "¿Es [festivo] en Italia?",
+      "ca": "És [festiu] a Itàlia?",
+      "it": "È una [festa] in Italia?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.christmas",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🎄",
+   "gloss_en": "Christmas",
+   "packs": [],
+   "note": "Spanish 'Navidad' and Catalan 'Nadal' are different words for the same feast; Catalans say 'Bon Nadal' and Spaniards 'Feliz Navidad'. Italians say 'Buon Natale'.",
+   "forms": {
+    "en": {
+     "lemma": "Christmas"
+    },
+    "fr": {
+     "lemma": "Noël",
+     "gender": "m",
+     "article": "le",
+     "ipa": "nɔɛl"
+    },
+    "ar": {
+     "lemma": "عيد الميلاد",
+     "vocalized": "عِيد الْمِيلَاد"
+    },
+    "es": {
+     "lemma": "Navidad",
+     "gender": "f",
+     "article": "la",
+     "ipa": "naβiˈðað",
+     "plural": "Navidades"
+    },
+    "ca": {
+     "lemma": "Nadal",
+     "gender": "m",
+     "article": "el",
+     "ipa": "nəˈdal"
+    },
+    "it": {
+     "lemma": "Natale",
+     "gender": "m",
+     "article": "il",
+     "ipa": "naˈtaːle"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Spanish 'Navidad' comes from Latin nativitas, a different word from Catalan 'Nadal' (from natalis). Use 'Bon Nadal' in Barcelona."
+    },
+    {
+     "a": "ca",
+     "b": "it",
+     "type": "cognate",
+     "note": "'Nadal' and 'Natale' both come from Latin natalis."
+    },
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "cognate",
+     "note": "'Noël' and 'Natale' from natalis."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Are you going home for Christmas?",
+      "fr": "Tu rentres chez toi pour Noël ?",
+      "ar": "هَلْ سَتَعُودُ إِلَى الْبَيْتِ فِي عِيدِ الْمِيلَاد؟",
+      "es": "¿Vuelves a casa por la [Navidad]?",
+      "ca": "Tornes a casa pel [Nadal]?",
+      "it": "Torni a casa per il [Natale]?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Merry Christmas to you and your family!",
+      "fr": "Joyeux Noël à toi et à ta famille !",
+      "ar": "عِيدُ مِيلَادٍ سَعِيد لَكَ وَلِعَائِلَتِكَ!",
+      "es": "¡Feliz [Navidad] a ti y a tu familia!",
+      "ca": "Bon [Nadal] a tu i a la teva família!",
+      "it": "Buon [Natale] a te e alla tua famiglia!"
+     }
+    }
+   ],
+   "etymology": [
+    {
+     "langs": [
+      "ca",
+      "it",
+      "fr"
+     ],
+     "source_lang": "la",
+     "form": "natalis",
+     "gloss": "birth (of the Lord)",
+     "note": "Catalan 'Nadal', Italian 'Natale' and French 'Noël' all come from Latin natalis. Spanish 'Navidad' has a different Latin source.",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "time.easter",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🐣",
+   "gloss_en": "Easter",
+   "packs": [],
+   "note": "In Spain 'Semana Santa' is the whole holy week, with long holidays. In Italy 'Pasqua' is Easter itself. Use 'Pasqua' for Easter; 'Pasquetta' is the Monday after.",
+   "forms": {
+    "en": {
+     "lemma": "Easter"
+    },
+    "fr": {
+     "lemma": "Pâques",
+     "gender": "f",
+     "article": "les",
+     "ipa": "pɑːkʁ"
+    },
+    "ar": {
+     "lemma": "عيد الفصح",
+     "vocalized": "عِيد الْفِصْح"
+    },
+    "es": {
+     "lemma": "Semana Santa",
+     "gender": "f",
+     "article": "la",
+     "ipa": "seˈmana ˈsanta",
+     "plural": "Semanas Santas"
+    },
+    "ca": {
+     "lemma": "Setmana Santa",
+     "gender": "f",
+     "article": "la",
+     "ipa": "səˈmanə ˈsantə",
+     "plural": "Setmanes Santes"
+    },
+    "it": {
+     "lemma": "Pasqua",
+     "gender": "f",
+     "article": "la",
+     "ipa": "ˈpaskwa",
+     "plural": "Pasque"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'Semana Santa' and 'Setmana Santa' are the same phrase, with the Catalan vowel reduction."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Spanish 'Semana Santa' (holy week) vs Italian 'Pasqua' (Easter). 'Pascua' is the Spanish word for the feast itself."
+    },
+    {
+     "a": "it",
+     "b": "fr",
+     "type": "cognate",
+     "note": "'Pasqua' and 'Pâques' both from the Hebrew Pesach via Latin pascha."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Are the shops open during Easter week?",
+      "fr": "Les magasins sont ouverts pendant Pâques ?",
+      "ar": "هَلِ الْمَحَلَّاتُ مَفْتُوحَةٌ فِي عِيدِ الْفِصْح؟",
+      "es": "¿Están abiertas las tiendas en [Semana Santa]?",
+      "ca": "Estan obertes les botigues durant la [Setmana Santa]?",
+      "it": "I negozi sono aperti a [Pasqua]?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "We're going to the mountains for Easter.",
+      "fr": "On part à la montagne pour Pâques.",
+      "ar": "سَنَذْهَبُ إِلَى الْجِبَالِ فِي عِيدِ الْفِصْح.",
+      "es": "Nos vamos a la montaña en [Semana Santa].",
+      "ca": "Anem a la muntanya per la [Setmana Santa].",
+      "it": "Andiamo in montagna per [Pasqua]."
+     }
+    }
+   ],
+   "etymology": [
+    {
+     "langs": [
+      "it",
+      "fr"
+     ],
+     "source_lang": "other",
+     "form": "Pesach",
+     "gloss": "Passover, via Latin pascha",
+     "note": "Italian 'Pasqua' and French 'Pâques' come from the Hebrew Pesach through Latin pascha.",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "time.birthday",
+   "subtheme": "seasons",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "🎂",
+   "gloss_en": "birthday",
+   "packs": [],
+   "note": "Spanish 'aniversario' is an anniversary (wedding, company), not a birthday. Say 'cumpleaños'. In Catalan, 'aniversari' is the everyday birthday word.",
+   "forms": {
+    "en": {
+     "lemma": "birthday"
+    },
+    "fr": {
+     "lemma": "anniversaire",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "anivɛʁsɛʁ"
+    },
+    "ar": {
+     "lemma": "عيد ميلاد",
+     "vocalized": "عِيد مِيلَاد"
+    },
+    "es": {
+     "lemma": "cumpleaños",
+     "gender": "m",
+     "article": "el",
+     "ipa": "kumpleˈaɲos"
+    },
+    "ca": {
+     "lemma": "aniversari",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "aniβərˈsaɾi"
+    },
+    "it": {
+     "lemma": "compleanno",
+     "gender": "m",
+     "article": "il",
+     "ipa": "komplɛˈanno"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "'cumpleaños' and 'compleanno' both mean the birthday and come from 'complete the years'."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "false_friend",
+     "note": "French 'anniversaire' is the birthday, but Spanish 'aniversario' is an anniversary. Use 'cumpleaños'."
+    },
+    {
+     "a": "ca",
+     "b": "es",
+     "type": "false_friend",
+     "note": "Catalan 'aniversari' is a birthday, but Spanish 'aniversario' is not. Use 'cumpleaños' in Spanish."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Happy birthday! Let's celebrate on Saturday.",
+      "fr": "Joyeux anniversaire ! On fête ça samedi.",
+      "ar": "عِيدُ مِيلَادٍ سَعِيد! لِنَحْتَفِلْ يَوْمَ السَّبْت.",
+      "es": "¡Feliz [cumpleaños]! Celebramos el sábado.",
+      "ca": "Feliç [aniversari]! Ho celebrem dissabte.",
+      "it": "Buon [compleanno]! Festeggiamo sabato."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "When is your birthday?",
+      "fr": "C'est quand ton anniversaire ?",
+      "ar": "مَتَى عِيدُ مِيلَادِكَ؟",
+      "es": "¿Cuándo es tu [cumpleaños]?",
+      "ca": "Quan és el teu [aniversari]?",
+      "it": "Quando è il tuo [compleanno]?"
+     }
+    }
+   ],
+   "etymology": [
+    {
+     "langs": [
+      "es"
+     ],
+     "source_lang": "es",
+     "form": "cumplir años",
+     "gloss": "to complete years",
+     "note": "'Cumpleaños' is a compound of cumplir (to complete) and años (years).",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

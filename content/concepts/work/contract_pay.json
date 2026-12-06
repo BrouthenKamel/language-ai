@@ -1,0 +1,1271 @@
+{
+  "schema_version": 1,
+  "theme": "work",
+  "concepts": [
+    {
+      "id": "work.contract",
+      "subtheme": "contract_pay",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "📑",
+      "gloss_en": "contract",
+      "note": "Read it before you sign, especially the 'periodo de prueba' (probation period) and the hours. In Catalan the word is 'contracte', not the Spanish 'contrato'.",
+      "forms": {
+        "en": {
+          "lemma": "contract"
+        },
+        "fr": {
+          "lemma": "contrat",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عقد",
+          "vocalized": "عَقْد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "contrato",
+          "gender": "m",
+          "article": "el",
+          "plural": "contratos",
+          "ipa": "konˈtɾato"
+        },
+        "ca": {
+          "lemma": "contracte",
+          "gender": "m",
+          "article": "el",
+          "plural": "contractes",
+          "ipa": "kənˈtɾaktə"
+        },
+        "it": {
+          "lemma": "contratto",
+          "gender": "m",
+          "article": "il",
+          "plural": "contratti",
+          "ipa": "konˈtratto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "contrato ~ contrat: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "contrato ~ contratto: same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "Same word, different spelling. Don't write Spanish 'contrato' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Please read the contract before you sign.",
+            "fr": "Lis le contrat avant de signer.",
+            "ar": "اقرأ العقد قبل أن توقّع.",
+            "es": "Lee el [contrato] antes de firmar.",
+            "ca": "Llegeix el [contracte] abans de signar.",
+            "it": "Leggi il [contratto] prima di firmare."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "They gave me a three-month contract.",
+            "fr": "On m'a fait un contrat de trois mois.",
+            "ar": "أعطوني عقدًا لمدة ثلاثة أشهر.",
+            "es": "Me han dado un [contrato] de tres meses.",
+            "ca": "M'han donat un [contracte] de tres mesos.",
+            "it": "Mi hanno dato un [contratto] di tre mesi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.permanent",
+      "subtheme": "contract_pay",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "♾️",
+      "gloss_en": "permanent contract",
+      "note": "Spain: 'indefinido' (open-ended), also called 'fijo'. Italy: 'a tempo indeterminato'. The opposite is a fixed-term contract.",
+      "forms": {
+        "en": {
+          "lemma": "permanent contract"
+        },
+        "fr": {
+          "lemma": "contrat à durée indéterminée",
+          "alt": [
+            "CDI"
+          ]
+        },
+        "ar": {
+          "lemma": "عقد دائم",
+          "vocalized": "عَقْد دَائِم"
+        },
+        "es": {
+          "lemma": "contrato indefinido",
+          "ipa": "konˈtɾato indefiˈnido",
+          "alt": [
+            "contrato fijo"
+          ]
+        },
+        "ca": {
+          "lemma": "contracte indefinit",
+          "ipa": "kənˈtɾaktə indəfiˈnit"
+        },
+        "it": {
+          "lemma": "contratto a tempo indeterminato",
+          "ipa": "konˈtratto a ˈtɛmpo indetermiˈnato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "indefinido ~ indeterminato: same Latin roots, but the Italian is longer."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you offer a permanent contract?",
+            "fr": "Vous proposez un CDI ?",
+            "ar": "هل تقدمون عقدًا دائمًا؟",
+            "es": "¿Ofrecen un [contrato indefinido]?",
+            "ca": "Ofereixen un [contracte indefinit]?",
+            "it": "Offre un [contratto a tempo indeterminato]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd prefer a permanent contract, not a temporary one.",
+            "fr": "Je préfère un CDI, pas un CDD.",
+            "ar": "أفضّل عقدًا دائمًا وليس مؤقتًا.",
+            "es": "Prefiero un [contrato indefinido] y no uno temporal.",
+            "ca": "Prefereixo un [contracte indefinit] i no un temporal.",
+            "it": "Preferisco un [contratto a tempo indeterminato], non a termine."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.fixed_term",
+      "subtheme": "contract_pay",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "⌛",
+      "gloss_en": "fixed-term contract",
+      "note": "Spain: 'temporal'. Italy: 'a termine' or 'a tempo determinato'. Very common for young people starting out; ask when it ends and whether it can be renewed.",
+      "forms": {
+        "en": {
+          "lemma": "fixed-term contract",
+          "alt": [
+            "temporary contract"
+          ]
+        },
+        "fr": {
+          "lemma": "contrat à durée déterminée",
+          "alt": [
+            "CDD"
+          ]
+        },
+        "ar": {
+          "lemma": "عقد مؤقت",
+          "vocalized": "عَقْد مُؤَقَّت"
+        },
+        "es": {
+          "lemma": "contrato temporal",
+          "ipa": "konˈtɾato temˈpoɾal"
+        },
+        "ca": {
+          "lemma": "contracte temporal",
+          "ipa": "kənˈtɾaktə təmpuˈɾal"
+        },
+        "it": {
+          "lemma": "contratto a termine",
+          "ipa": "konˈtratto a ˈtɛrmine"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'temporal' (temporary) and Italian 'a termine' (with a deadline) are different ways to say fixed-term."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's a six-month fixed-term contract.",
+            "fr": "C'est un CDD de six mois.",
+            "ar": "إنه عقد مؤقت لمدة ستة أشهر.",
+            "es": "Es un [contrato temporal] de seis meses.",
+            "ca": "És un [contracte temporal] de sis mesos.",
+            "it": "È un [contratto a termine] di sei mesi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Fixed-term contracts are common for young people.",
+            "fr": "Les CDD sont très courants chez les jeunes.",
+            "ar": "العقود المؤقتة شائعة بين الشباب.",
+            "es": "Los [contratos temporales] son muy comunes entre los jóvenes.",
+            "ca": "Els [contractes temporals] són molt comuns entre els joves.",
+            "it": "I [contratti a termine] sono molto comuni tra i giovani."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.salary",
+      "subtheme": "contract_pay",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "💶",
+      "gloss_en": "salary / monthly pay",
+      "note": "'Sueldo' is the everyday word in Spain, paid monthly. Catalan 'sou' is the everyday word too. Italian 'stipendio' is the monthly pay of employees.",
+      "forms": {
+        "en": {
+          "lemma": "salary",
+          "alt": [
+            "pay",
+            "wage"
+          ]
+        },
+        "fr": {
+          "lemma": "salaire",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "راتب",
+          "vocalized": "رَاتِب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "sueldo",
+          "gender": "m",
+          "article": "el",
+          "plural": "sueldos",
+          "ipa": "ˈsweldo",
+          "alt": [
+            "salario"
+          ]
+        },
+        "ca": {
+          "lemma": "sou",
+          "gender": "m",
+          "article": "el",
+          "plural": "sous",
+          "ipa": "sɔu",
+          "alt": [
+            "salari"
+          ]
+        },
+        "it": {
+          "lemma": "stipendio",
+          "gender": "m",
+          "article": "lo",
+          "plural": "stipendi",
+          "ipa": "stiˈpɛndjo",
+          "alt": [
+            "salario"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "solidus",
+          "gloss": "an old gold coin",
+          "note": "Both Spanish sueldo and Catalan sou come from the same Latin coin name.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "sueldo ~ sou: both from Latin solidus. Same word, shorter in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'stipendio' is from Latin stipendium. Different root, same idea."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'salaire' is from Latin salarium. Spanish 'sueldo' is a different word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What's the monthly salary for this job?",
+            "fr": "Quel est le salaire mensuel de ce poste ?",
+            "ar": "ما هو الراتب الشهري لهذه الوظيفة؟",
+            "es": "¿Cuál es el [sueldo] mensual de este puesto?",
+            "ca": "Quin és el [sou] mensual d'aquesta feina?",
+            "it": "Qual è lo [stipendio] mensile per questo lavoro?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The salary is fine, but the hours are long.",
+            "fr": "Le salaire est correct, mais les horaires sont longs.",
+            "ar": "الراتب جيد، لكن ساعات العمل طويلة.",
+            "es": "El [sueldo] está bien, pero el horario es largo.",
+            "ca": "El [sou] està bé, però l'horari és llarg.",
+            "it": "Lo [stipendio] va bene, ma l'orario è lungo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.bonus",
+      "subtheme": "contract_pay",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🎁",
+      "gloss_en": "bonus / extra payment",
+      "note": "Spain pays two extra months' pay ('pagas extra') in summer and December. Italy has the 'tredicesima' (13th month) in December. Ask which applies to your contract.",
+      "forms": {
+        "en": {
+          "lemma": "bonus",
+          "alt": [
+            "extra pay"
+          ]
+        },
+        "fr": {
+          "lemma": "prime",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مكافأة",
+          "vocalized": "مُكَافَأَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "paga extra",
+          "gender": "f",
+          "article": "la",
+          "plural": "pagas extra",
+          "ipa": "ˈpaɣa ˈekstɾa",
+          "alt": [
+            "prima"
+          ]
+        },
+        "ca": {
+          "lemma": "paga extra",
+          "gender": "f",
+          "article": "la",
+          "plural": "pagues extra",
+          "ipa": "ˈpaɣə ˈɛkstɾə"
+        },
+        "it": {
+          "lemma": "premio",
+          "gender": "m",
+          "article": "il",
+          "plural": "premi",
+          "ipa": "ˈprɛːmjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Spanish 'prima' is a female cousin. The bonus is 'paga extra'. French 'prime' looks like it but means bonus."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italy's 13th-month pay is 'tredicesima'. Spain uses 'pagas extra'. Different systems."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The company pays a bonus at Christmas.",
+            "fr": "L'entreprise verse une prime à Noël.",
+            "ar": "تدفع الشركة مكافأة في عيد الميلاد.",
+            "es": "La empresa paga una [paga extra] en Navidad.",
+            "ca": "L'empresa paga una [paga extra] per Nadal.",
+            "it": "L'azienda paga un [premio] a Natale."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I got a bonus this month, it's great!",
+            "fr": "J'ai eu une prime ce mois-ci, super !",
+            "ar": "حصلت على مكافأة هذا الشهر، رائع!",
+            "es": "¡Este mes me han pagado una [paga extra]!",
+            "ca": "Aquest mes m'han pagat una [paga extra]!",
+            "it": "Questo mese ho ricevuto un [premio]!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.payslip",
+      "subtheme": "contract_pay",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🧾",
+      "gloss_en": "payslip",
+      "note": "In Spain you get a 'nómina' every month. In Italy the 'busta paga' is the monthly payslip, often sent as a PDF.",
+      "forms": {
+        "en": {
+          "lemma": "payslip",
+          "alt": [
+            "pay stub"
+          ]
+        },
+        "fr": {
+          "lemma": "fiche de paie",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "كشف الراتب",
+          "vocalized": "كَشْف الرَّاتِب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "nómina",
+          "gender": "f",
+          "article": "la",
+          "plural": "nóminas",
+          "ipa": "ˈnɔmina"
+        },
+        "ca": {
+          "lemma": "nòmina",
+          "gender": "f",
+          "article": "la",
+          "plural": "nòmines",
+          "ipa": "ˈnɔmina"
+        },
+        "it": {
+          "lemma": "busta paga",
+          "gender": "f",
+          "article": "la",
+          "plural": "buste paga",
+          "ipa": "ˈbusta ˈpaːɡa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "nómina ~ nòmina: same word, Catalan accent."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian says 'busta paga' (pay envelope). Don't translate Spanish 'nómina' directly."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you check the payslip for this month?",
+            "fr": "Tu peux vérifier la fiche de paie de ce mois ?",
+            "ar": "هل يمكنك مراجعة كشف الراتب لهذا الشهر؟",
+            "es": "¿Puedes revisar la [nómina] de este mes?",
+            "ca": "Pots revisar la [nòmina] d'aquest mes?",
+            "it": "Puoi controllare la [busta paga] di questo mese?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Your payslip arrives at the end of each month.",
+            "fr": "La fiche de paie arrive à la fin du mois.",
+            "ar": "يصل كشف الراتب في نهاية كل شهر.",
+            "es": "La [nómina] llega a final de mes.",
+            "ca": "La [nòmina] arriba a final de mes.",
+            "it": "La [busta paga] arriva alla fine del mese."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.part_time",
+      "subtheme": "contract_pay",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🌗",
+      "gloss_en": "part-time",
+      "note": "Spanish 'media jornada' is literally half a working day; Catalan 'mitja jornada' is the same. Italians use the English 'part-time' or 'tempo parziale'.",
+      "forms": {
+        "en": {
+          "lemma": "part-time",
+          "alt": [
+            "part time"
+          ]
+        },
+        "fr": {
+          "lemma": "temps partiel",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دوام جزئي",
+          "vocalized": "دَوَام جُزْئِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "media jornada",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈmeðja xoɾˈnaða"
+        },
+        "ca": {
+          "lemma": "mitja jornada",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈmidʒə ʒuɾˈnaðə"
+        },
+        "it": {
+          "lemma": "part-time",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈpart ˈtajm",
+          "alt": [
+            "tempo parziale"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "en",
+          "type": "loan",
+          "note": "Italian 'part-time' is simply English."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'media jornada' (half day) vs French 'temps partiel' (partial time). Different images."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm looking for a part-time job, mornings only.",
+            "fr": "Je cherche un temps partiel, seulement le matin.",
+            "ar": "أبحث عن دوام جزئي، صباحًا فقط.",
+            "es": "Busco trabajo en [media jornada], solo por las mañanas.",
+            "ca": "Busco feina a [mitja jornada], només als matins.",
+            "it": "Cerco un lavoro [part-time], solo la mattina."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Would you accept a half-day contract?",
+            "fr": "Tu accepterais un temps partiel ?",
+            "ar": "هل تقبل دوامًا جزئيًا؟",
+            "es": "¿Aceptaría una [media jornada]?",
+            "ca": "Acceptaria una [mitja jornada]?",
+            "it": "Accetterebbe un [part-time]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.full_time",
+      "subtheme": "contract_pay",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🕗",
+      "gloss_en": "full-time",
+      "note": "In Spain a 'jornada completa' is usually 40 hours a week. Italy's 'tempo pieno' is the same idea.",
+      "forms": {
+        "en": {
+          "lemma": "full-time",
+          "alt": [
+            "full time"
+          ]
+        },
+        "fr": {
+          "lemma": "temps plein",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "دوام كامل",
+          "vocalized": "دَوَام كَامِل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "jornada completa",
+          "gender": "f",
+          "article": "la",
+          "ipa": "xoɾˈnaða komˈpleta"
+        },
+        "ca": {
+          "lemma": "jornada completa",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ʒuɾˈnaðə kumˈplɛtə"
+        },
+        "it": {
+          "lemma": "tempo pieno",
+          "gender": "m",
+          "article": "il",
+          "ipa": "ˈtɛmpo ˈpjɛno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "jornada completa: the same two words in both."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pieno ~ plein: both from Latin plenus."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'temps plein' vs Spanish 'jornada completa'. Different words for the same thing."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The job is full-time, from nine to six.",
+            "fr": "Le poste est à temps plein, de neuf à dix-huit heures.",
+            "ar": "الوظيفة بدوام كامل، من التاسعة إلى السادسة.",
+            "es": "El trabajo es de [jornada completa], de nueve a seis.",
+            "ca": "La feina és a [jornada completa], de nou a sis.",
+            "it": "Il lavoro è a [tempo pieno], dalle nove alle diciotto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'd prefer full-time, but part-time is a start.",
+            "fr": "Je préfère un temps plein, mais un temps partiel suffit.",
+            "ar": "أفضّل دوامًا كاملًا، لكن الجزئي مقبول.",
+            "es": "Prefiero [jornada completa], pero media jornada también sirve.",
+            "ca": "Prefereixo [jornada completa], però també serveix mitja.",
+            "it": "Preferisco il [tempo pieno], ma anche il part-time va bene."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.gross",
+      "subtheme": "contract_pay",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧮",
+      "gloss_en": "gross (before tax)",
+      "note": "'Bruto' is before tax and social security; 'neto' is what lands in your account. Italians say 'lordo' and 'netto'.",
+      "forms": {
+        "en": {
+          "lemma": "gross",
+          "alt": [
+            "before tax"
+          ]
+        },
+        "fr": {
+          "lemma": "brut"
+        },
+        "ar": {
+          "lemma": "إجمالي",
+          "vocalized": "إِجْمَالِيّ"
+        },
+        "es": {
+          "lemma": "bruto",
+          "ipa": "ˈbɾuto",
+          "alt": [
+            "bruta"
+          ]
+        },
+        "ca": {
+          "lemma": "brut",
+          "ipa": "bɾut"
+        },
+        "it": {
+          "lemma": "lordo",
+          "ipa": "ˈlordo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "bruto ~ brut: same word, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "bruto ~ brut: identical in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'lordo' is the word for gross; Spanish 'bruto' is from Latin brutus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is that gross or net salary?",
+            "fr": "Ce salaire est brut ou net ?",
+            "ar": "هل هذا الراتب إجمالي أم صافٍ؟",
+            "es": "¿Ese sueldo es [bruto] o neto?",
+            "ca": "Aquest sou és [brut] o net?",
+            "it": "Questo stipendio è [lordo] o netto?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My gross salary is two thousand euros a month.",
+            "fr": "Mon salaire brut est de deux mille euros par mois.",
+            "ar": "راتبي الإجمالي ألفان يورو شهريًا.",
+            "es": "Mi sueldo [bruto] es de dos mil euros al mes.",
+            "ca": "El meu sou [brut] és de dos mil euros al mes.",
+            "it": "Il mio stipendio [lordo] è di duemila euro al mese."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.sign",
+      "subtheme": "contract_pay",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "✍️",
+      "gloss_en": "to sign",
+      "note": "Spanish 'firmar' and Italian 'firmare' are the same word. French 'signer' and Catalan 'signar' are different.",
+      "forms": {
+        "en": {
+          "lemma": "sign"
+        },
+        "fr": {
+          "lemma": "signer"
+        },
+        "ar": {
+          "lemma": "وقّع",
+          "vocalized": "وَقَّعَ"
+        },
+        "es": {
+          "lemma": "firmar",
+          "ipa": "fiɾˈmaɾ"
+        },
+        "ca": {
+          "lemma": "signar",
+          "ipa": "siɣˈna"
+        },
+        "it": {
+          "lemma": "firmare",
+          "ipa": "firˈmaːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "firmar ~ firmare: the same word."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'firmar' (from firmare) and Catalan 'signar' (from signare). Use 'signar' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'signer' is different from Spanish 'firmar'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did you sign the form?",
+            "fr": "Tu as signé le formulaire ?",
+            "ar": "هل وقّعت الاستمارة؟",
+            "es": "¿Has [firmado] el formulario?",
+            "ca": "Has [signat] el formulari?",
+            "it": "Hai [firmato] il modulo?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Sign here, please, and keep a copy.",
+            "fr": "Signez ici, s'il vous plaît, et gardez une copie.",
+            "ar": "وقّع هنا، من فضلك، واحتفظ بنسخة.",
+            "es": "[Firme] aquí, por favor, y guarde una copia.",
+            "ca": "[Signi] aquí, si us plau, i guardi'n una còpia.",
+            "it": "[Firmi] qui, per favore, e tenga una copia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.hire",
+      "subtheme": "contract_pay",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🤝",
+      "gloss_en": "to hire",
+      "note": "Italian 'contrattare' looks like Spanish 'contratar' but means to negotiate or haggle. For hiring in Italy say 'assumere'.",
+      "forms": {
+        "en": {
+          "lemma": "hire",
+          "alt": [
+            "employ",
+            "recruit"
+          ]
+        },
+        "fr": {
+          "lemma": "embaucher"
+        },
+        "ar": {
+          "lemma": "وظّف",
+          "vocalized": "وَظَّفَ"
+        },
+        "es": {
+          "lemma": "contratar",
+          "ipa": "kontɾaˈtaɾ"
+        },
+        "ca": {
+          "lemma": "contractar",
+          "ipa": "kəntɾəkˈta"
+        },
+        "it": {
+          "lemma": "assumere",
+          "ipa": "assuˈmere"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "contratar looks like Italian 'contrattare', which means to negotiate or haggle. For hiring in Italy say 'assumere'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "contratar ~ contractar: same verb."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'embaucher' is the everyday word; Spanish 'contratar' is from contract."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "They hired two new people last week.",
+            "fr": "Ils ont embauché deux nouvelles personnes la semaine dernière.",
+            "ar": "وظّفوا شخصين جديدين الأسبوع الماضي.",
+            "es": "[Han contratado] a dos personas nuevas la semana pasada.",
+            "ca": "[Han contractat] dues persones noves la setmana passada.",
+            "it": "Hanno [assunto] due persone nuove la settimana scorsa."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "They might hire me if I pass the test.",
+            "fr": "Ils pourraient m'embaucher si je réussis le test.",
+            "ar": "قد يوظفونني إذا نجحت في الاختبار.",
+            "es": "Me podrían [contratar] si paso la prueba.",
+            "ca": "Potser em [contractaran] si passo la prova.",
+            "it": "Potrebbero [assumermi] se supero la prova."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.vacation",
+      "subtheme": "contract_pay",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🏖️",
+      "gloss_en": "holiday / paid leave",
+      "note": "Don't mix up 'vacaciones' (holidays) with 'vacante' (a job opening). Italy uses 'ferie' for paid leave from work; 'vacanza' is a trip.",
+      "forms": {
+        "en": {
+          "lemma": "holiday",
+          "alt": [
+            "vacation",
+            "annual leave"
+          ]
+        },
+        "fr": {
+          "lemma": "congé",
+          "gender": "m",
+          "article": "le",
+          "plural": "congés",
+          "alt": [
+            "congés payés"
+          ]
+        },
+        "ar": {
+          "lemma": "إجازة",
+          "vocalized": "إِجَازَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "vacaciones",
+          "gender": "f",
+          "article": "las",
+          "ipa": "bakaˈθjones"
+        },
+        "ca": {
+          "lemma": "vacances",
+          "gender": "f",
+          "article": "les",
+          "ipa": "bəˈkansəs"
+        },
+        "it": {
+          "lemma": "ferie",
+          "gender": "f",
+          "article": "le",
+          "ipa": "ˈfɛːrje"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "vacaciones ~ vacances: same word and meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'ferie' is paid leave from work; Spanish 'vacaciones' is more like holidays in general."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How many days of holiday do we get?",
+            "fr": "Combien de jours de congés on a ?",
+            "ar": "كم يومًا من الإجازة نحصل عليها؟",
+            "es": "¿Cuántos días de [vacaciones] tenemos?",
+            "ca": "Quants dies de [vacances] tenim?",
+            "it": "Quanti giorni di [ferie] abbiamo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm taking two weeks off in August.",
+            "fr": "Je prends deux semaines de congés en août.",
+            "ar": "سآخذ أسبوعين إجازة في أغسطس.",
+            "es": "Me voy de [vacaciones] dos semanas en agosto.",
+            "ca": "Me'n vaig de [vacances] dues setmanes a l'agost.",
+            "it": "Prendo due settimane di [ferie] ad agosto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.sick_leave",
+      "subtheme": "contract_pay",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤒",
+      "gloss_en": "sick leave",
+      "note": "In Spain you need a 'parte de baja' from the doctor. In Italy the doctor sends the 'certificato di malattia' online to your employer.",
+      "forms": {
+        "en": {
+          "lemma": "sick leave",
+          "alt": [
+            "sick day"
+          ]
+        },
+        "fr": {
+          "lemma": "arrêt maladie"
+        },
+        "ar": {
+          "lemma": "إجازة مرضية",
+          "vocalized": "إِجَازَة مَرَضِيَّة"
+        },
+        "es": {
+          "lemma": "baja por enfermedad",
+          "ipa": "ˈbaxa poɾ enfeɾmeˈðað"
+        },
+        "ca": {
+          "lemma": "baixa per malaltia",
+          "ipa": "ˈbaʃə pər məlˈtiə"
+        },
+        "it": {
+          "lemma": "malattia",
+          "ipa": "malatˈtiːa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "baja ~ baixa: same word, Catalan spelling with x."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'malattia' means illness itself, and is the word for sick leave. Spanish uses 'baja' for the leave."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm on sick leave until Friday.",
+            "fr": "Je suis en arrêt maladie jusqu'à vendredi.",
+            "ar": "أنا في إجازة مرضية حتى يوم الجمعة.",
+            "es": "Estoy de [baja] hasta el viernes.",
+            "ca": "Estic de [baixa] fins divendres.",
+            "it": "Sono in [malattia] fino a venerdì."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Did you send the medical certificate?",
+            "fr": "Tu as envoyé le certificat d'arrêt maladie ?",
+            "ar": "هل أرسلت الشهادة الطبية؟",
+            "es": "¿Has traído el parte de [baja]?",
+            "ca": "Has portat el part de [baixa]?",
+            "it": "Hai mandato il certificato di [malattia]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.resign",
+      "subtheme": "contract_pay",
+      "pos": "verb",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🚪",
+      "gloss_en": "to resign",
+      "note": "'Dimitir' is the formal word in Spain (the noun is 'dimisión'). Colloquially people say 'dejar el trabajo'. Don't confuse it with being fired.",
+      "forms": {
+        "en": {
+          "lemma": "resign",
+          "alt": [
+            "quit"
+          ]
+        },
+        "fr": {
+          "lemma": "démissionner"
+        },
+        "ar": {
+          "lemma": "استقال",
+          "vocalized": "اِسْتَقَالَ"
+        },
+        "es": {
+          "lemma": "dimitir",
+          "ipa": "dimiˈtiɾ"
+        },
+        "ca": {
+          "lemma": "dimitir",
+          "ipa": "dimiˈti"
+        },
+        "it": {
+          "lemma": "dimettersi",
+          "ipa": "diˈmɛttersi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "dimitir ~ dimettersi: both from Latin dimittere."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'démissionner' is a different verb from Spanish 'dimitir'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She resigned after three years.",
+            "fr": "Elle a démissionné après trois ans.",
+            "ar": "استقالت بعد ثلاث سنوات.",
+            "es": "Ella [dimitió] después de tres años.",
+            "ca": "Ella [va dimitir] després de tres anys.",
+            "it": "Lei si è [dimessa] dopo tre anni."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm thinking of quitting my job.",
+            "fr": "Je pense à démissionner.",
+            "ar": "أفكر في الاستقالة من عملي.",
+            "es": "Estoy pensando en [dimitir] de mi puesto.",
+            "ca": "Estic pensant a [dimitir] de la feina.",
+            "it": "Sto pensando di [dimettermi] dal lavoro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.get_paid",
+      "subtheme": "contract_pay",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "💰",
+      "gloss_en": "to get paid",
+      "note": "Spanish 'cobrar' means to get paid, but also to charge or cash a cheque. Italy has no single verb; say 'ricevere lo stipendio'. French 'toucher' means to receive pay, not to touch.",
+      "forms": {
+        "en": {
+          "lemma": "get paid",
+          "alt": [
+            "be paid"
+          ]
+        },
+        "fr": {
+          "lemma": "toucher son salaire",
+          "alt": [
+            "toucher"
+          ]
+        },
+        "ar": {
+          "lemma": "تقاضى الراتب",
+          "vocalized": "تَقَاضَى الرَّاتِب"
+        },
+        "es": {
+          "lemma": "cobrar",
+          "ipa": "koˈβɾaɾ"
+        },
+        "ca": {
+          "lemma": "cobrar",
+          "ipa": "kuˈβɾa"
+        },
+        "it": {
+          "lemma": "ricevere lo stipendio",
+          "ipa": "ritʃˈɛvere lo stiˈpɛndjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cobrar: the same verb in both."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian has no single verb for getting paid. It says 'ricevere lo stipendio' (receive the salary)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "When do you get paid?",
+            "fr": "Quand est-ce que tu touches ton salaire ?",
+            "ar": "متى تتقاضى راتبك؟",
+            "es": "¿Cuándo [cobras]?",
+            "ca": "Quan [cobres]?",
+            "it": "Quando [ricevi] lo stipendio?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I finally got paid today!",
+            "fr": "Enfin, j'ai touché mon salaire aujourd'hui !",
+            "ar": "أخيرًا تقاضيت راتبي اليوم!",
+            "es": "¡Por fin he [cobrado] hoy!",
+            "ca": "Per fi he [cobrat] avui!",
+            "it": "Finalmente oggi ho [ricevuto] lo stipendio!"
+          }
+        }
+      ]
+    }
+  ]
+}

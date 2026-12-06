@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "id": "es_empadronamiento",
+  "title_en": "Registering at the town hall",
+  "emoji": "🏛️",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "admin",
+  "cefr": "A2",
+  "npc_role_en": "Clerk at the town hall registration desk (padrón)",
+  "npc_voice": "female",
+  "setting_en": "Thursday, 9:40 a.m., the town hall (ayuntamiento) of a Madrid suburb. A queue, a numbered ticket, and a clerk who has seen hundreds of students this month.",
+  "goal_en": "Register your address (empadronarte), using the lease and your passport, and get the certificate you need for other paperwork.",
+  "culture_note_en": "Registering at the padrón is free and is needed for healthcare, the health card and many student procedures. It is different from the residence card (TIE). Clerks often ask for the lease (contrato de alquiler), your passport or ID, and the landlord's details. A non-owner can usually register with the lease or a written authorisation from the owner. Ask for the 'certificado de empadronamiento' if you need proof of address.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "Quiero empadronarme."
+      },
+      "en": "I'd like to register my address."
+    },
+    {
+      "text": {
+        "es": "Vengo a empadronarme."
+      },
+      "en": "I've come to register my address."
+    },
+    {
+      "text": {
+        "es": "¿Me puede dar un certificado?"
+      },
+      "en": "Could you give me a certificate?"
+    },
+    {
+      "text": {
+        "es": "Aquí tiene el contrato."
+      },
+      "en": "Here's the lease."
+    },
+    {
+      "text": {
+        "es": "¿Necesito algo más?"
+      },
+      "en": "Do I need anything else?"
+    },
+    {
+      "text": {
+        "es": "Perdone, ¿es aquí la ventanilla del padrón?"
+      },
+      "en": "Excuse me, is this the padrón counter?"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Buenos días. ¿En qué le puedo ayudar?"
+      },
+      "en": "Good morning. How can I help you?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenos días. Quiero empadronarme en este piso, ¿qué necesito?"
+          },
+          "en": "Good morning. I'd like to register at this flat. What do I need?",
+          "next": "docs",
+          "quality": "best",
+          "feedback_en": "Clear and polite. 'Empadronarse' is a reflexive verb, like French 's'inscrire', so keep the 'se/me'."
+        },
+        {
+          "text": {
+            "es": "Vengo a registrarme en la ciudad."
+          },
+          "en": "I've come to register myself in the city.",
+          "next": "wrong_word",
+          "quality": "wrong",
+          "feedback_en": "A false friend: 'registrarse' means signing up or checking in (like English 'register' for a hotel), not joining the padrón. Ask for 'empadronarse'. Officials will understand but may correct you."
+        },
+        {
+          "text": {
+            "es": "Hola, ¿esto es el padrón?"
+          },
+          "en": "Hi, is this the padrón?",
+          "next": "docs",
+          "quality": "ok",
+          "feedback_en": "Good and to the point. Adding 'buenos días' first makes the start smoother."
+        }
+      ]
+    },
+    {
+      "id": "wrong_word",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Registrarse? Vale, pero aquí se dice empadronarse. Lo que quiere es empadronarse en el piso. Vamos."
+      },
+      "en": "Register? OK, but here we say empadronarse. What you want is to register at the flat. Let's go.",
+      "choices": [
+        {
+          "text": {
+            "es": "Ah, perdone. Quiero empadronarme en este piso. ¿Qué necesito?"
+          },
+          "en": "Ah, sorry. I'd like to register at this flat. What do I need?",
+          "next": "docs",
+          "quality": "best",
+          "feedback_en": "Good repair. Learning local vocabulary from the clerk is normal, and a quick 'ah, perdone' shows you got it."
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. Necesito el pasaporte o el documento de identidad, y el contrato de alquiler a su nombre."
+      },
+      "en": "OK. I need your passport or ID, and the lease in your name.",
+      "choices": [
+        {
+          "text": {
+            "es": "Aquí tiene el pasaporte y el contrato. ¿Algo más?"
+          },
+          "en": "Here's my passport and the lease. Anything else?",
+          "next": "owner",
+          "quality": "best",
+          "feedback_en": "Concise and useful. 'Algo más?' is the natural way to check if there's more. Spanish does not need 'is there anything else' as a long phrase."
+        },
+        {
+          "text": {
+            "es": "No tengo el contrato a mi nombre, solo el de mi compañera."
+          },
+          "en": "I don't have the lease in my name, only my flatmate's.",
+          "next": "owner",
+          "quality": "ok",
+          "feedback_en": "Honest, and it's a common situation. Tell the clerk early: they can often accept a written authorisation from the lease holder."
+        }
+      ]
+    },
+    {
+      "id": "owner",
+      "speaker": "npc",
+      "text": {
+        "es": "Bien. ¿Quién es la titular del contrato? Y necesito que firme la hoja."
+      },
+      "en": "Good. Who is the leaseholder? And I need you to sign the form.",
+      "choices": [
+        {
+          "text": {
+            "es": "Es mi compañera, Lucía. Aquí tiene su autorización firmada."
+          },
+          "en": "It's my flatmate, Lucía. Here is her signed authorisation.",
+          "next": "certificate",
+          "quality": "best",
+          "feedback_en": "Spot on. 'Titular' (leaseholder) is a useful word. In Spanish, 'autorización' is the document that lets you act for someone else, like French 'procuration'."
+        },
+        {
+          "text": {
+            "es": "¿Tengo que firmar algo? Qué lío, ¿no?"
+          },
+          "en": "Do I have to sign something? What a mess, right?",
+          "next": "certificate",
+          "quality": "ok",
+          "feedback_en": "The 'qué lío' is friendly, and the clerk will likely smile. Keep it brief in a formal office."
+        }
+      ]
+    },
+    {
+      "id": "certificate",
+      "speaker": "npc",
+      "text": {
+        "es": "Listo. Aquí tiene. ¿Quiere también el certificado de empadronamiento?"
+      },
+      "en": "Done. Here you are. Would you also like the registration certificate?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, por favor. ¿Me puede dar un certificado?"
+          },
+          "en": "Yes, please. Could you give me a certificate?",
+          "next": "em_ask",
+          "quality": "best",
+          "feedback_en": "Exactly right. 'Puede dar' (can you give) is a polite request. Many procedures ask for this certificate, so keep it safe."
+        },
+        {
+          "text": {
+            "es": "No, gracias, con esto vale."
+          },
+          "en": "No, thanks, this is fine.",
+          "next": "em_ask",
+          "quality": "ok",
+          "feedback_en": "Fine if you don't need proof of address. Ask for the certificate anyway if your university or bank might want it."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Perfecto, ya está. Bienvenido a Madrid. ¡Que le vaya bien!"
+      },
+      "en": "Perfect, it's done. Welcome to Madrid. Good luck!",
+      "outcome": "success"
+    },
+    {
+      "id": "em_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Quiere que le ponga el sello en el justificante?"
+      },
+      "en": "Would you like me to stamp the certificate?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, por favor. ¿Me lo puede poner también en la copia?"
+          },
+          "en": "Yes, please. Could you also stamp the copy?",
+          "next": "em_close",
+          "quality": "best",
+          "feedback_en": "Good. 'Sello' is the stamp, and 'poner el sello' is the usual phrase."
+        },
+        {
+          "text": {
+            "es": "¿Y el sello es gratis, no?"
+          },
+          "en": "And the stamp is free, right?",
+          "next": "em_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "em_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Pues entonces, ¿qué hay que pagar?"
+          },
+          "en": "So then, what do I have to pay?",
+          "next": "em_close",
+          "quality": "best",
+          "feedback_en": "'Qué hay que pagar' is the neutral question. Asking about cost directly is normal, and 'hay que' is the impersonal form you'll use all the time."
+        }
+      ]
+    },
+    {
+      "id": "em_close",
+      "speaker": "npc",
+      "text": {
+        "es": "No hay que pagar nada por el padrón. Aquí tiene todo. Buen día."
+      },
+      "en": "You don't pay anything for the padrón. Here is everything. Have a good day.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. You got a clear answer by asking the right question."
+        }
+      ]
+    }
+  ]
+}

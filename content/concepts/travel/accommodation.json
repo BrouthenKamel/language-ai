@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "theme": "travel",
+  "concepts": [
+    {
+      "id": "travel.hotel",
+      "subtheme": "accommodation",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🏨",
+      "gloss_en": "hotel",
+      "packs": [],
+      "note": "In Spain cheaper rooms are often a 'hostal' or 'pensión'. In Italy 'albergo' is the usual word for a hotel; 'hotel' is also understood.",
+      "forms": {
+        "en": {"lemma": "hotel"},
+        "fr": {"lemma": "hôtel", "gender": "m", "article": "l'", "plural": "hôtels"},
+        "ar": {"lemma": "فندق", "vocalized": "فُنْدُق", "gender": "m"},
+        "es": {"lemma": "hotel", "gender": "m", "article": "el", "plural": "hoteles", "ipa": "oˈtel"},
+        "ca": {"lemma": "hotel", "gender": "m", "article": "l'", "plural": "hotels", "ipa": "uˈtɛl"},
+        "it": {"lemma": "hotel", "gender": "m", "article": "l'", "plural": "hotel", "ipa": "oˈtɛl"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "hotel ~ hôtel: the same word, with a silent h in Spanish and French."},
+        {"a": "it", "b": "es", "type": "divergent", "note": "Italian 'albergo' means hotel, while 'albergue' in Spanish is a hostel. Don't mix them up."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Is there a hotel near the station?",
+          "fr": "Il y a un hôtel près de la gare ?",
+          "ar": "هل يوجد فندق قريب من المحطة؟",
+          "es": "¿Hay un [hotel] cerca de la estación?",
+          "ca": "Hi ha un [hotel] a prop de l'estació?",
+          "it": "C'è un [hotel] vicino alla stazione?"}},
+        {"register": "neutral", "text": {
+          "en": "The hotel has a great view of the sea.",
+          "fr": "L'hôtel a une vue magnifique sur la mer.",
+          "ar": "يطل الفندق على البحر إطلالة رائعة.",
+          "es": "El [hotel] tiene unas vistas magníficas al mar.",
+          "ca": "El [hotel] té unes vistes magnífiques al mar.",
+          "it": "L'[hotel] ha una vista splendida sul mare."}}
+      ]
+    },
+    {
+      "id": "travel.hostel",
+      "subtheme": "accommodation",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🛏️",
+      "gloss_en": "hostel (cheap, shared accommodation)",
+      "packs": [],
+      "note": "In Spain 'albergue' is a hostel, often 'albergue juvenil' or a pilgrim hostel on the Camino. In Italy 'albergo' means hotel, so use 'ostello' for a hostel.",
+      "forms": {
+        "en": {"lemma": "hostel"},
+        "fr": {"lemma": "auberge de jeunesse", "gender": "f", "article": "l'"},
+        "ar": {"lemma": "نزل شبابي", "vocalized": "نُزُل شَبَابِيّ", "gender": "m"},
+        "es": {"lemma": "albergue", "gender": "m", "article": "el", "plural": "albergues", "ipa": "albeɾˈɣe"},
+        "ca": {"lemma": "alberg", "gender": "m", "article": "l'", "plural": "albergs", "ipa": "əlˈβɛɾk"},
+        "it": {"lemma": "ostello", "gender": "m", "article": "l'", "plural": "ostelli", "ipa": "osˈtɛllo"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "germ", "form": "heriberga", "gloss": "lodging", "note": "Same Germanic root gives Spanish albergue, Catalan alberg, Italian albergo (hotel) and French auberge.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "it", "b": "es", "type": "false_friend", "note": "Italian albergo looks like Spanish albergue but means hotel. For a hostel in Italy say ostello."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "albergue ~ auberge: same Germanic root, and the French word is also a youth hostel."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We stayed in a hostel near the old town.",
+          "fr": "Nous avons logé dans une auberge de jeunesse près du vieux centre.",
+          "ar": "أقمنا في نزل شبابي قرب المدينة القديمة.",
+          "es": "Nos quedamos en un [albergue] cerca del casco antiguo.",
+          "ca": "Ens vam quedar en un [alberg] a prop del centre vell.",
+          "it": "Abbiamo dormito in un [ostello] vicino al centro storico."}},
+        {"register": "neutral", "text": {
+          "en": "The hostel has a shared kitchen.",
+          "fr": "L'auberge de jeunesse a une cuisine commune.",
+          "ar": "يحتوي النزل الشبابي على مطبخ مشترك.",
+          "es": "El [albergue] tiene una cocina compartida.",
+          "ca": "L'[alberg] té una cuina compartida.",
+          "it": "L'[ostello] ha una cucina in comune."}}
+      ]
+    },
+    {
+      "id": "travel.reservation",
+      "subtheme": "accommodation",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📅",
+      "gloss_en": "reservation, booking",
+      "packs": ["first_72h"],
+      "note": "Italian 'riserva' is a reserve, such as wine or stock, not a booking. For a room or table in Italy say 'prenotazione'.",
+      "forms": {
+        "en": {"lemma": "reservation"},
+        "fr": {"lemma": "réservation", "gender": "f", "article": "la", "plural": "réservations"},
+        "ar": {"lemma": "حجز", "vocalized": "حَجْز", "gender": "m"},
+        "es": {"lemma": "reserva", "gender": "f", "article": "la", "plural": "reservas", "ipa": "reˈseɾβa"},
+        "ca": {"lemma": "reserva", "gender": "f", "article": "la", "plural": "reserves", "ipa": "rəˈzɛɾβə"},
+        "it": {"lemma": "prenotazione", "gender": "f", "article": "la", "plural": "prenotazioni", "ipa": "prenotatˈtsjone"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "reserva ~ réservation: same idea. French 'réserve' means a reserve or stock, so use réservation for a booking."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "reserva vs prenotazione: different roots. Italian 'riserva' is a false friend for a booking."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Do you have a reservation for tonight?",
+          "fr": "Avez-vous une réservation pour ce soir ?",
+          "ar": "هل لديك حجز لهذه الليلة؟",
+          "es": "¿Tiene usted una [reserva] para esta noche?",
+          "ca": "Té una [reserva] per a aquesta nit?",
+          "it": "Ha una [prenotazione] per stasera?"}},
+        {"register": "neutral", "text": {
+          "en": "I'd like to make a reservation for two nights.",
+          "fr": "Je voudrais faire une réservation pour deux nuits.",
+          "ar": "أريد أن أحجز لمدة ليلتين.",
+          "es": "Quisiera hacer una [reserva] para dos noches.",
+          "ca": "Voldria fer una [reserva] per a dues nits.",
+          "it": "Vorrei fare una [prenotazione] per due notti."}}
+      ]
+    },
+    {
+      "id": "travel.check_in",
+      "subtheme": "accommodation",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🛎️",
+      "gloss_en": "check-in (registering at a hotel or airport)",
+      "packs": ["first_72h"],
+      "note": "Hotel check-in is usually from around 14:00 or 15:00. If you arrive earlier, ask whether your bag can be left at reception. Check the time on your booking.",
+      "forms": {
+        "en": {"lemma": "check-in"},
+        "fr": {"lemma": "enregistrement", "gender": "m", "article": "l'", "plural": "enregistrements"},
+        "ar": {"lemma": "تسجيل الوصول", "vocalized": "تَسْجِيل الوُصُول", "gender": "m"},
+        "es": {"lemma": "check-in", "gender": "m", "article": "el", "plural": "check-ins", "ipa": "ˈtʃekin"},
+        "ca": {"lemma": "check-in", "gender": "m", "article": "el", "plural": "check-ins", "ipa": "ˈtʃɛkin"},
+        "it": {"lemma": "check-in", "gender": "m", "article": "il", "plural": "check-in", "ipa": "ˈtʃekin"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "en", "b": "es", "type": "cognate", "note": "check-in is the same English word, used in all three target languages."},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "French says 'enregistrement' (registration), not 'check-in'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "What time is check-in?",
+          "fr": "À quelle heure commence l'enregistrement ?",
+          "ar": "في أي ساعة يبدأ تسجيل الوصول؟",
+          "es": "¿A qué hora es el [check-in]?",
+          "ca": "A quina hora és el [check-in]?",
+          "it": "A che ora è il [check-in]?"}},
+        {"register": "neutral", "text": {
+          "en": "We arrived early, so we can't do the check-in yet.",
+          "fr": "Nous sommes arrivés tôt, donc l'enregistrement n'est pas encore possible.",
+          "ar": "وصلنا مبكرين، فلا يمكننا تسجيل الوصول بعد.",
+          "es": "Llegamos temprano y todavía no podemos hacer el [check-in].",
+          "ca": "Hem arribat d'hora i encara no podem fer el [check-in].",
+          "it": "Siamo arrivati presto e non possiamo ancora fare il [check-in]."}}
+      ]
+    },
+    {
+      "id": "travel.check_out",
+      "subtheme": "accommodation",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧾",
+      "gloss_en": "check-out (leaving a hotel and settling up)",
+      "packs": [],
+      "note": "Check-out is usually before 11:00 or 12:00. If your train or flight is late, ask about a late check-out or leaving your bags at reception.",
+      "forms": {
+        "en": {"lemma": "check-out"},
+        "fr": {"lemma": "départ", "gender": "m", "article": "le", "plural": "départs"},
+        "ar": {"lemma": "تسجيل المغادرة", "vocalized": "تَسْجِيل المُغَادَرَة", "gender": "m"},
+        "es": {"lemma": "check-out", "gender": "m", "article": "el", "plural": "check-outs", "ipa": "ˈtʃekaut"},
+        "ca": {"lemma": "check-out", "gender": "m", "article": "el", "plural": "check-outs", "ipa": "ˈtʃɛkawt"},
+        "it": {"lemma": "check-out", "gender": "m", "article": "il", "plural": "check-out", "ipa": "ˈtʃekaut"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "en", "b": "es", "type": "cognate", "note": "check-out is the same English word, used in Spanish, Catalan and Italian."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Check-out is at eleven o'clock.",
+          "fr": "Le départ de l'hôtel est à onze heures.",
+          "ar": "تسجيل المغادرة في الساعة الحادية عشرة.",
+          "es": "El [check-out] es a las once.",
+          "ca": "El [check-out] és a les onze.",
+          "it": "Il [check-out] è alle undici."}},
+        {"register": "informal", "text": {
+          "en": "Can I leave my bags after check-out?",
+          "fr": "Puis-je laisser mes bagages après le départ ?",
+          "ar": "هل يمكنني ترك حقائبي بعد تسجيل المغادرة؟",
+          "es": "¿Puedo dejar las maletas después del [check-out]?",
+          "ca": "Puc deixar les maletes després del [check-out]?",
+          "it": "Posso lasciare le valigie dopo il [check-out]?"}}
+      ]
+    },
+    {
+      "id": "travel.double_room",
+      "subtheme": "accommodation",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛏️",
+      "gloss_en": "double room",
+      "packs": [],
+      "note": "In Spain 'habitación doble' can mean two separate beds. For one big bed ask for 'cama de matrimonio'. In Italy 'matrimoniale' is the big-bed term.",
+      "forms": {
+        "en": {"lemma": "double room"},
+        "fr": {"lemma": "chambre double"},
+        "ar": {"lemma": "غرفة مزدوجة", "vocalized": "غُرْفَة مُزْدَوِجَة"},
+        "es": {"lemma": "habitación doble", "ipa": "aβitaˈθjon ˈðoβle"},
+        "ca": {"lemma": "habitació doble", "ipa": "əβitəˈsiɔ ˈdɔβlə"},
+        "it": {"lemma": "camera doppia", "ipa": "ˈkaːmera ˈdɔppja"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "habitación ~ chambre: both mean room, but from different roots."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "habitación vs camera: different words for room. Italians say 'camera' for any hotel room."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Do you have a double room for two nights?",
+          "fr": "Avez-vous une chambre double pour deux nuits ?",
+          "ar": "هل لديكم غرفة مزدوجة لمدة ليلتين؟",
+          "es": "¿Tienen una [habitación doble] para dos noches?",
+          "ca": "Tenen una [habitació doble] per a dues nits?",
+          "it": "Avete una [camera doppia] per due notti?"}},
+        {"register": "neutral", "text": {
+          "en": "The double room has a balcony.",
+          "fr": "La chambre double a un balcon.",
+          "ar": "تحتوي الغرفة المزدوجة على شرفة.",
+          "es": "La [habitación doble] tiene balcón.",
+          "ca": "La [habitació doble] té balcó.",
+          "it": "La [camera doppia] ha un balcone."}}
+      ]
+    },
+    {
+      "id": "travel.single_room",
+      "subtheme": "accommodation",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🛏️",
+      "gloss_en": "single room (one bed)",
+      "packs": [],
+      "note": "Single rooms are often small and are not always much cheaper than doubles in big cities. Italian 'singola' is the matching word.",
+      "forms": {
+        "en": {"lemma": "single room"},
+        "fr": {"lemma": "chambre individuelle"},
+        "ar": {"lemma": "غرفة فردية", "vocalized": "غُرْفَة فَرْدِيَّة"},
+        "es": {"lemma": "habitación individual", "ipa": "aβitaˈθjon indiβiˈðwal"},
+        "ca": {"lemma": "habitació individual", "ipa": "əβitəˈsiɔ indiviˈðwal"},
+        "it": {"lemma": "camera singola", "ipa": "ˈkaːmera ˈsiŋɡola"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "individual ~ individuelle: same root, but the French form uses -elle."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses 'singola' (single) where Spanish uses 'individual'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I need a single room for one night.",
+          "fr": "Il me faut une chambre individuelle pour une nuit.",
+          "ar": "أحتاج إلى غرفة فردية لليلة واحدة.",
+          "es": "Necesito una [habitación individual] para una noche.",
+          "ca": "Necessito una [habitació individual] per a una nit.",
+          "it": "Mi serve una [camera singola] per una notte."}},
+        {"register": "formal", "text": {
+          "en": "Is the single room on the first floor?",
+          "fr": "La chambre individuelle est-elle au premier étage ?",
+          "ar": "هل الغرفة الفردية في الطابق الأول؟",
+          "es": "¿La [habitación individual] está en la primera planta?",
+          "ca": "La [habitació individual] és a la primera planta?",
+          "it": "La [camera singola] è al primo piano?"}}
+      ]
+    },
+    {
+      "id": "travel.reception",
+      "subtheme": "accommodation",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🔔",
+      "gloss_en": "hotel reception desk",
+      "packs": [],
+      "note": "The desk at the entrance of a hotel. Italians often say 'la reception' with the English word, and Spanish 'recepción' is the same idea.",
+      "forms": {
+        "en": {"lemma": "reception"},
+        "fr": {"lemma": "réception", "gender": "f", "article": "la", "plural": "réceptions"},
+        "ar": {"lemma": "الاستقبال", "vocalized": "الاِسْتِقْبَال", "gender": "m"},
+        "es": {"lemma": "recepción", "gender": "f", "article": "la", "plural": "recepciones", "ipa": "reθepˈθjon"},
+        "ca": {"lemma": "recepció", "gender": "f", "article": "la", "plural": "recepcions", "ipa": "rəsəpˈsiɔ"},
+        "it": {"lemma": "reception", "gender": "f", "article": "la", "plural": "reception", "ipa": "resepˈʃon"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "recepción ~ réception: same Latin root, same meaning."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Please leave your key at reception.",
+          "fr": "Laissez la clé à la réception, s'il vous plaît.",
+          "ar": "من فضلك، اترك المفتاح عند الاستقبال.",
+          "es": "Deje la llave en [recepción], por favor.",
+          "ca": "Deixi la clau a la [recepció], si us plau.",
+          "it": "Lasci la chiave alla [reception], per favore."}},
+        {"register": "neutral", "text": {
+          "en": "Reception is open twenty-four hours.",
+          "fr": "La réception est ouverte vingt-quatre heures sur vingt-quatre.",
+          "ar": "الاستقبال مفتوح أربعاً وعشرين ساعة.",
+          "es": "La [recepción] está abierta las veinticuatro horas.",
+          "ca": "La [recepció] està oberta les vint-i-quatre hores.",
+          "it": "La [reception] è aperta ventiquattro ore su ventiquattro."}}
+      ]
+    },
+    {
+      "id": "travel.key",
+      "subtheme": "accommodation",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔑",
+      "gloss_en": "room key",
+      "packs": ["first_72h"],
+      "note": "In Spain 'clave' means a code or password, so ask for the 'llave' (key). In Catalan the word is 'clau'.",
+      "forms": {
+        "en": {"lemma": "key"},
+        "fr": {"lemma": "clé", "gender": "f", "article": "la", "plural": "clés"},
+        "ar": {"lemma": "مفتاح", "vocalized": "مِفْتَاح", "gender": "m"},
+        "es": {"lemma": "llave", "gender": "f", "article": "la", "plural": "llaves", "ipa": "ˈʎaβe"},
+        "ca": {"lemma": "clau", "gender": "f", "article": "la", "plural": "claus", "ipa": "ˈklau"},
+        "it": {"lemma": "chiave", "gender": "f", "article": "la", "plural": "chiavi", "ipa": "ˈkjaːve"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "clavis", "gloss": "key", "note": "Latin root shared by all four forms.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "clau ~ clé: close in sound and spelling."},
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "llave is the door key. Spanish 'clave' (code or password) looks like French clé but means something else."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Here is your key, room twelve.",
+          "fr": "Voici votre clé, chambre douze.",
+          "ar": "تفضل مفتاحك، غرفة اثنا عشر.",
+          "es": "Aquí tiene su [llave], habitación doce.",
+          "ca": "Aquí té la seva [clau], habitació dotze.",
+          "it": "Ecco la sua [chiave], camera dodici."}},
+        {"register": "informal", "text": {
+          "en": "I lost my key. What should I do?",
+          "fr": "J'ai perdu ma clé. Que dois-je faire ?",
+          "ar": "لقد أضعت مفتاحي. ماذا أفعل؟",
+          "es": "He perdido la [llave]. ¿Qué tengo que hacer?",
+          "ca": "He perdut la [clau]. Què he de fer?",
+          "it": "Ho perso la [chiave]. Cosa devo fare?"}}
+      ]
+    },
+    {
+      "id": "travel.breakfast_included",
+      "subtheme": "accommodation",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🥐",
+      "gloss_en": "breakfast included (in the room price)",
+      "packs": [],
+      "note": "In Barcelona 'esmorzar' is breakfast, where Spanish says 'desayuno'. Catalans use 'berenar' for an afternoon snack. Italian hotels usually serve a sweet 'colazione'.",
+      "forms": {
+        "en": {"lemma": "breakfast included"},
+        "fr": {"lemma": "petit-déjeuner inclus"},
+        "ar": {"lemma": "الإفطار مشمول", "vocalized": "الإِفْطَار مَشْمُول"},
+        "es": {"lemma": "desayuno incluido", "ipa": "desaˈjuno inˈkluiðo"},
+        "ca": {"lemma": "esmorzar inclòs", "ipa": "əzmuɾˈza iŋˈklɔs"},
+        "it": {"lemma": "colazione inclusa", "ipa": "kolatˈtsjone inˈkluza"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "ca", "type": "divergent", "note": "desayuno (Spanish) vs esmorzar (Catalan): different words for breakfast. Don't say 'desayuno' in Catalan."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Is breakfast included in the price?",
+          "fr": "Le petit-déjeuner est-il inclus dans le prix ?",
+          "ar": "هل الإفطار مشمول في السعر؟",
+          "es": "¿El [desayuno] está incluido en el precio?",
+          "ca": "L'[esmorzar] està inclòs en el preu?",
+          "it": "La [colazione] è inclusa nel prezzo?"}},
+        {"register": "neutral", "text": {
+          "en": "Breakfast is served from seven to ten.",
+          "fr": "Le petit-déjeuner est servi de sept à dix heures.",
+          "ar": "يُقدَّم الإفطار من السابعة حتى العاشرة.",
+          "es": "El [desayuno] se sirve de siete a diez.",
+          "ca": "L'[esmorzar] es serveix de les set a les deu.",
+          "it": "La [colazione] si serve dalle sette alle dieci."}}
+      ]
+    },
+    {
+      "id": "travel.reservation_under_name",
+      "subtheme": "accommodation",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🗣️",
+      "gloss_en": "I have a booking under the name...",
+      "packs": ["first_72h"],
+      "note": "Give the name exactly as it appears on the booking. If the receptionist asks, spell it letter by letter.",
+      "forms": {
+        "en": {"lemma": "I have a reservation under the name"},
+        "fr": {"lemma": "J'ai une réservation au nom de"},
+        "ar": {"lemma": "عندي حجز باسم", "vocalized": "عِنْدِي حَجْز بِاسْم"},
+        "es": {"lemma": "Tengo una reserva a nombre de", "ipa": "ˈtengo una reˈseɾβa a ˈnombɾe ðe"},
+        "ca": {"lemma": "Tinc una reserva a nom de", "ipa": "ˈtiŋ una rəˈzɛɾβə a ˈnom də"},
+        "it": {"lemma": "Ho una prenotazione a nome di", "ipa": "o una prenotatˈtsjone a ˈnome di"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "reserva a nombre de ~ réservation au nom de: same structure, 'a nombre de' and 'au nom de' both mean 'in the name of'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I have a reservation under the name Martin.",
+          "fr": "J'ai une réservation au nom de Martin.",
+          "ar": "عندي حجز باسم مارتن.",
+          "es": "Tengo una [reserva a nombre de] Martin.",
+          "ca": "Tinc una [reserva a nom de] Martin.",
+          "it": "Ho una [prenotazione a nome di] Martin."}},
+        {"register": "neutral", "text": {
+          "en": "The booking is under my colleague's name, Ana.",
+          "fr": "La réservation est au nom de ma collègue Ana.",
+          "ar": "الحجز باسم زميلتي آنا.",
+          "es": "La reserva está a [nombre de] mi compañera Ana.",
+          "ca": "La reserva és a [nom de] la meva companya Ana.",
+          "it": "La prenotazione è a [nome di] Ana, la mia collega."}}
+      ]
+    }
+  ]
+}

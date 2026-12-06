@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "it_aperitivo_amici",
+  "title_en": "Aperitivo with new friends",
+  "emoji": "🍹",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "social",
+  "cefr": "A2",
+  "npc_role_en": "Sara, a friend from your language exchange, hosting an aperitivo in Milan",
+  "npc_voice": "female",
+  "setting_en": "Early evening on a shared rooftop terrace in Milan. Spritz glasses, a long table of snacks, music in the background. Sara's friend Luca is at the bar. Everyone speaks to each other with tu.",
+  "goal_en": "Greet Sara and Luca, choose a drink, and join the conversation about where you're from and what you think of the city.",
+  "culture_note_en": "Aperitivo is the early-evening ritual: you order a drink, and the snack buffet usually comes with it. Friends say 'ciao' and use 'tu'; you'd switch to 'Lei' only with people you don't know, or older people, at a formal occasion. 'Spritz' is the default drink; Italians say 'un bianco' for a white wine and 'una birra' for beer. Compare Spanish 'tomar algo' and French 'prendre un verre'.",
+  "key_phrases": [
+    {"text": {"it": "Ciao! Scusa il ritardo."}, "en": "Hi! Sorry I'm late."},
+    {"text": {"it": "Piacere, sono Chiara."}, "en": "Nice to meet you, I'm Chiara."},
+    {"text": {"it": "Uno spritz, grazie."}, "en": "A spritz, thanks."},
+    {"text": {"it": "Guarda, è bellissimo!"}, "en": "Look, it's gorgeous!"},
+    {"text": {"it": "Sono d'accordo con te."}, "en": "I agree with you."},
+    {"text": {"it": "Ci vediamo domenica!"}, "en": "See you on Sunday!"}
+  ],
+  "start": "arrival",
+  "nodes": [
+    {"id": "arrival", "speaker": "npc", "text": {"it": "Ciao! Finalmente! Vieni, ti presento Luca."}, "en": "Hi! Finally! Come on, let me introduce you to Luca.",
+     "choices": [
+       {"text": {"it": "Ciao Sara! Scusa il ritardo, il treno era pieno."}, "en": "Hi Sara! Sorry I'm late, the train was full.", "next": "intro", "quality": "best", "feedback_en": "Natural and friendly. 'Scusa' with tu is the right tone among friends, like Spanish 'perdona'. The 'era' is the imperfect, which fits a past state like 'estaba lleno'."},
+       {"text": {"it": "Ciao! Eccomi."}, "en": "Hi! Here I am.", "next": "intro", "quality": "ok", "feedback_en": "Short and cheerful. 'Eccomi' is 'here I am', a handy word when you arrive."},
+       {"text": {"it": "Hola! Perdona, llegué tarde."}, "en": "Hi! Sorry, I arrived late.", "next": "repair_ciao", "quality": "wrong", "feedback_en": "'Hola' is Spanish. Italians say 'ciao' with friends and 'buongiorno' or 'buonasera' with strangers. 'Llegué tarde' is 'sono arrivata in ritardo'."}
+     ]},
+    {"id": "repair_ciao", "speaker": "npc", "text": {"it": "Ciao, figurati, non c'è problema! Tutto bene?"}, "en": "Hi, don't worry, no problem! All good?",
+     "choices": [
+       {"text": {"it": "Sì, tutto bene, grazie! Ciao Luca."}, "en": "Yes, all good, thanks! Hi Luca.", "next": "intro", "quality": "best", "feedback_en": "Smooth. 'Figurati' means 'don't worry about it', and it's a great word to know; Spanish 'no te preocupes' is the nearest."},
+       {"text": {"it": "Sì, grazie. Ciao!"}, "en": "Yes, thanks. Hi!", "next": "intro", "quality": "ok", "feedback_en": "Fine. Keep it light and move on to the introductions."}
+     ]},
+    {"id": "intro", "speaker": "npc", "text": {"it": "Piacere, sono Luca. Cosa bevi? Abbiamo spritz, vino bianco e birra."}, "en": "Nice to meet you, I'm Luca. What are you drinking? We have spritz, white wine and beer.",
+     "choices": [
+       {"text": {"it": "Piacere, Luca! Uno spritz, grazie."}, "en": "Nice to meet you, Luca! A spritz, thanks.", "next": "food", "quality": "best", "feedback_en": "The default Milan order. 'Uno spritz' needs no article, and 'piacere' is the same handshake word as Spanish 'encantada'."},
+       {"text": {"it": "Piacere. Un bicchiere di vino bianco, per favore."}, "en": "Nice to meet you. A glass of white wine, please.", "next": "food", "quality": "ok", "feedback_en": "Clear. 'Un bianco' is the shortcut in bars, and 'un bicchiere di vino bianco' is the full version."},
+       {"text": {"it": "Quiero una cerveza, por favor."}, "en": "I want a beer, please.", "next": "repair_birra", "quality": "wrong", "feedback_en": "'Cerveza' is Spanish. In Italian it's 'birra', and 'quiero' is 'vorrei' or simply 'prendo' with friends."}
+     ]},
+    {"id": "repair_birra", "speaker": "npc", "text": {"it": "Una birra? Va bene! Vuoi anche qualcosa da mangiare? C'è l'aperitivo."}, "en": "A beer? Sure! Do you want something to eat as well? There's the aperitivo.",
+     "choices": [
+       {"text": {"it": "Sì, una birra. Cosa c'è da mangiare?"}, "en": "Yes, a beer. What's there to eat?", "next": "food", "quality": "best", "feedback_en": "Good. 'Cosa c'è da mangiare?' is the friendly way to ask what's on offer. 'C'è da' works like Spanish 'hay que'."},
+       {"text": {"it": "Una birra, sì, va bene."}, "en": "A beer, yes, that's fine.", "next": "food", "quality": "ok", "feedback_en": "Fine. 'Va bene' is the natural accept-everything phrase."}
+     ]},
+    {"id": "food", "speaker": "narrator", "text": {"it": "Sul tavolo ci sono tartine, olive e patatine. Sara ti passa il piatto."}, "en": "On the table there are canapés, olives and crisps. Sara passes you the plate.",
+     "choices": [
+       {"text": {"it": "Grazie, le olive sono buonissime! Ne posso prendere un po'?"}, "en": "Thanks, the olives are really good! Can I take a few?", "next": "chat", "quality": "best", "feedback_en": "Warm compliment and a natural question. 'Ne' means 'some of them', a useful word like French 'en'."},
+       {"text": {"it": "Grazie mille!"}, "en": "Thanks very much!", "next": "chat", "quality": "ok", "feedback_en": "Gracious and simple, which is exactly what you need here."},
+       {"text": {"it": "Mira, qué bonito el buffet!"}, "en": "Look, what a nice buffet!", "next": "repair_guarda", "quality": "wrong", "feedback_en": "'Mira' is Spanish. Italians say 'guarda' for 'look' or 'guarda!' as an exclamation. 'Bonito' is 'bello' or 'carino' in Italian."}
+     ]},
+    {"id": "repair_guarda", "speaker": "npc", "text": {"it": "Guarda, sì, è bellissimo, vero? Lo ha fatto mia madre."}, "en": "Look, yes, it's gorgeous, isn't it? My mum made it.",
+     "choices": [
+       {"text": {"it": "Davvero? Complimenti a tua madre!"}, "en": "Really? Congratulations to your mum!", "next": "chat", "quality": "best", "feedback_en": "Lovely. 'Complimenti' is the word for praise in Italy, and 'tua madre' uses 'tua' since you're speaking to Sara."},
+       {"text": {"it": "Sì, bellissimo!"}, "en": "Yes, gorgeous!", "next": "chat", "quality": "ok", "feedback_en": "Warm and correct. Matching her enthusiasm is what friends do."}
+     ]},
+    {"id": "chat", "speaker": "npc", "text": {"it": "Allora, di dove sei? Ti piace Milano?"}, "en": "So, where are you from? Do you like Milan?",
+     "choices": [
+       {"text": {"it": "Sono di Madrid, ma vivo qui da due mesi. Mi piace molto!"}, "en": "I'm from Madrid, but I've lived here for two months. I like it a lot!", "next": "end_ok", "quality": "best", "feedback_en": "Excellent. 'Vivo qui da due mesi' is the present with 'da' for duration, the same logic as Spanish 'vivo aquí desde hace dos meses'."},
+       {"text": {"it": "Sono di Madrid. Sì, mi piace."}, "en": "I'm from Madrid. Yes, I like it.", "next": "end_ok", "quality": "ok", "feedback_en": "Clear and fine. Add a detail next time, like how long you've been here."},
+       {"text": {"it": "Estoy de acuerdo, Milano es muy bonita."}, "en": "I agree, Milan is very pretty.", "next": "repair_accordo", "quality": "wrong", "feedback_en": "'Estoy de acuerdo' is 'sono d'accordo' in Italian, and 'Milano es' is 'Milano è'. 'Bonita' is 'bella', and 'muy' is 'molto'."}
+     ]},
+    {"id": "repair_accordo", "speaker": "npc", "text": {"it": "Sì, d'accordo! Milano è bellissima, vero?"}, "en": "Yes, agreed! Milan is gorgeous, isn't it?",
+     "choices": [
+       {"text": {"it": "Sì, sono d'accordo. E il cibo è ottimo!"}, "en": "Yes, I agree. And the food is excellent!", "next": "end_ok", "quality": "best", "feedback_en": "Smooth. 'D'accordo' is the agreement word; Spanish 'de acuerdo' with the elision."},
+       {"text": {"it": "Sì, è vero!"}, "en": "Yes, it's true!", "next": "end_ok", "quality": "ok", "feedback_en": "Short and natural. 'È vero' is how Italians agree with a statement."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Dai, facciamo un altro giro! Ci vediamo domenica!"}, "en": "Come on, let's have another round! See you on Sunday!", "outcome": "success"}
+  ]
+}

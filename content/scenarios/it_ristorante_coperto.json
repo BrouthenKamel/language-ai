@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "it_ristorante_coperto",
+  "title_en": "Dinner in a trattoria and the coperto",
+  "emoji": "🍝",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "eating_out",
+  "cefr": "A2",
+  "npc_role_en": "Waiter at a family trattoria in Florence, friendly and a little brisk",
+  "npc_voice": "male",
+  "setting_en": "Saturday evening in a small trattoria. Checked tablecloths, a chalkboard of daily specials, and a waiter who speaks with voi when addressing two people and Lei when addressing one.",
+  "goal_en": "Get a table, order a pasta and a drink, ask what the coperto is, and pay by card.",
+  "culture_note_en": "Italian restaurants charge a coperto, a per-person cover charge for bread and table service, shown on the bill. Tipping is not expected; rounding up or leaving a small extra is fine. Ask for 'il conto' (the bill), not 'la cuenta'. Still and sparkling water: 'acqua naturale' or 'acqua frizzante'. Restaurants may not take card for very small amounts, so check, but most will take it.",
+  "key_phrases": [
+    {"text": {"it": "Un tavolo per due, per favore."}, "en": "A table for two, please."},
+    {"text": {"it": "Per me una carbonara."}, "en": "For me, a carbonara."},
+    {"text": {"it": "Acqua naturale o frizzante?"}, "en": "Still or sparkling water?"},
+    {"text": {"it": "Cos'è il coperto?"}, "en": "What is the coperto?"},
+    {"text": {"it": "Il conto, per favore."}, "en": "The bill, please."},
+    {"text": {"it": "Posso pagare con la carta?"}, "en": "Can I pay by card?"}
+  ],
+  "start": "table",
+  "nodes": [
+    {"id": "table", "speaker": "npc", "text": {"it": "Buonasera! In quanti siete?"}, "en": "Good evening! How many of you are there?",
+     "choices": [
+       {"text": {"it": "Buonasera, siamo in due. Un tavolo per due, per favore."}, "en": "Good evening, there are two of us. A table for two, please.", "next": "menu", "quality": "best", "feedback_en": "Perfect. 'Siamo in due' is the natural answer to 'in quanti siete?', and it's the same logic as Spanish 'somos dos'."},
+       {"text": {"it": "Buonasera, in due."}, "en": "Good evening, two.", "next": "menu", "quality": "ok", "feedback_en": "Brief and understood. Adding 'un tavolo' makes it clearer, but it's fine."},
+       {"text": {"it": "Hola, somos dos. Tienen mesa?"}, "en": "Hi, we're two. Do you have a table?", "next": "repair_mesa", "quality": "wrong", "feedback_en": "'Hola' and 'somos' are Spanish. Italians say 'buonasera' at dinner. 'Tienen mesa' is 'avete un tavolo libero?'. Also, 'mesa' is 'tavolo'."}
+     ]},
+    {"id": "repair_mesa", "speaker": "npc", "text": {"it": "Scusate? Ah, un tavolo per due. Da questa parte, prego."}, "en": "Sorry? Ah, a table for two. This way, please.",
+     "choices": [
+       {"text": {"it": "Grazie, buonasera."}, "en": "Thanks, good evening.", "next": "menu", "quality": "best", "feedback_en": "Good repair. Notice how he restated your request in Italian; you just follow his lead."},
+       {"text": {"it": "Sì, grazie."}, "en": "Yes, thanks.", "next": "menu", "quality": "ok", "feedback_en": "Fine. A polite 'grazie' is always welcome when a waiter guides you."}
+     ]},
+    {"id": "menu", "speaker": "npc", "text": {"it": "Ecco il menù. Stasera vi consiglio la carbonara, è fatta in casa. Da bere?"}, "en": "Here's the menu. Tonight I recommend the carbonara, it's homemade. What would you like to drink?",
+     "choices": [
+       {"text": {"it": "Grazie. Per me una carbonara e acqua naturale, per favore."}, "en": "Thanks. For me, a carbonara and still water, please.", "next": "courses", "quality": "best", "feedback_en": "Clear and polite. 'Per me' is the handy way to say what you want when others are at the table, as in French 'pour moi'."},
+       {"text": {"it": "Vorrei la carbonara, e un bicchiere di vino rosso."}, "en": "I'd like the carbonara, and a glass of red wine.", "next": "courses", "quality": "ok", "feedback_en": "Good and natural. 'Un bicchiere di' is the key structure for ordering by the glass."},
+       {"text": {"it": "Quiero la carbonara, y agua con gas."}, "en": "I want the carbonara, and sparkling water.", "next": "repair_gas", "quality": "wrong", "feedback_en": "'Con gas' is Spanish. The Italian is 'frizzante'. And 'quiero' should be 'vorrei' or 'per me'."}
+     ]},
+    {"id": "repair_gas", "speaker": "npc", "text": {"it": "Acqua frizzante? Naturale o frizzante, scusi, quale preferisce?"}, "en": "Sparkling water? Still or sparkling, sorry, which do you prefer?",
+     "choices": [
+       {"text": {"it": "Ah, acqua frizzante, sì. E una carbonara, grazie."}, "en": "Ah, sparkling water, yes. And a carbonara, thanks.", "next": "courses", "quality": "best", "feedback_en": "Good. 'Frizzante' is the word for fizzy water, and it's the same word you'd hear in Rome or Milan."},
+       {"text": {"it": "Naturale, grazie."}, "en": "Still, thanks.", "next": "courses", "quality": "ok", "feedback_en": "Also fine. 'Naturale' is the other half of the water question."}
+     ]},
+    {"id": "courses", "speaker": "narrator", "text": {"it": "Dopo qualche minuto arriva la carbonara. Il cameriere chiede se va tutto bene."}, "en": "After a few minutes the carbonara arrives. The waiter asks if everything is alright.",
+     "choices": [
+       {"text": {"it": "Buonissima, grazie! Il conto più tardi, per favore."}, "en": "Delicious, thanks! The bill later, please.", "next": "bill", "quality": "best", "feedback_en": "Warm praise, and a clear signal that you're not ready to pay. 'Più tardi' is 'later'."},
+       {"text": {"it": "Sì, va bene, grazie."}, "en": "Yes, it's fine, thanks.", "next": "bill", "quality": "ok", "feedback_en": "Accurate and polite. Italians often say 'va bene' for good."},
+       {"text": {"it": "Me trae la cuenta, por favor."}, "en": "Bring me the bill, please.", "next": "repair_conto", "quality": "wrong", "feedback_en": "The waiter hasn't finished the meal. 'La cuenta' is Spanish for the bill; Italians say 'il conto', and the waiter will only bring it when you ask."}
+     ]},
+    {"id": "repair_conto", "speaker": "npc", "text": {"it": "Il conto? Subito. Vuole prima un caffè o un dolce?"}, "en": "The bill? Right away. Would you like a coffee or a dessert first?",
+     "choices": [
+       {"text": {"it": "No, grazie. Il conto, per favore."}, "en": "No, thanks. The bill, please.", "next": "bill", "quality": "best", "feedback_en": "Clear and polite. 'Il conto' is your key word here, and it's the same meaning as Spanish 'la cuenta', only with a different article."},
+       {"text": {"it": "Sì, un caffè, grazie."}, "en": "Yes, a coffee, thanks.", "next": "bill", "quality": "ok", "feedback_en": "Good. Ordering a coffee is the classic way to finish a meal in Italy."}
+     ]},
+    {"id": "bill", "speaker": "npc", "text": {"it": "Ecco il conto. Ci sono due coperti, come sempre."}, "en": "Here's the bill. There are two covers, as usual.",
+     "choices": [
+       {"text": {"it": "Grazie. Cos'è il coperto?"}, "en": "Thanks. What's the coperto?", "next": "coperto", "quality": "best", "feedback_en": "A smart question, and it's what most learners wonder about. Asking shows you're curious, not confused."},
+       {"text": {"it": "Grazie. Posso pagare con la carta?"}, "en": "Thanks. Can I pay by card?", "next": "end_ok", "quality": "ok", "feedback_en": "Practical and clear. Italians pay by card often, so this works fine."},
+       {"text": {"it": "Puedo pagar con tarjeta?"}, "en": "Can I pay with card?", "next": "repair_carta", "quality": "wrong", "feedback_en": "'Puedo' and 'tarjeta' are Spanish. Use 'posso pagare con la carta'. 'Carta' covers both debit and credit cards in everyday speech."}
+     ]},
+    {"id": "repair_carta", "speaker": "npc", "text": {"it": "Con la carta? Certo, il POS è qui. Bancomat o carta di credito?"}, "en": "By card? Of course, the card machine is here. Debit or credit card?",
+     "choices": [
+       {"text": {"it": "Carta, grazie. Ecco."}, "en": "Card, thanks. Here you go.", "next": "end_ok", "quality": "best", "feedback_en": "Good. 'Carta' is the general word, and it will be understood immediately."},
+       {"text": {"it": "Bancomat, va bene."}, "en": "Debit card, that's fine.", "next": "end_ok", "quality": "ok", "feedback_en": "Correct. 'Bancomat' is the Italian word for a debit card, and you'll see it on every machine."}
+     ]},
+    {"id": "coperto", "speaker": "npc", "text": {"it": "Il coperto è per il pane e il servizio al tavolo. È normale in Italia."}, "en": "The coperto covers the bread and table service. It's normal in Italy.",
+     "choices": [
+       {"text": {"it": "Capito, grazie. Allora pago con la carta."}, "en": "Got it, thanks. Then I'll pay by card.", "next": "end_ok", "quality": "best", "feedback_en": "Good. 'Allora' is the connector you hear constantly in Italian; it means 'so' or 'then'."},
+       {"text": {"it": "Grazie. Arrivederci."}, "en": "Thanks. Goodbye.", "next": "end_ok", "quality": "ok", "feedback_en": "Polite, though you still have to pay. Asking about payment sooner keeps things smooth."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Grazie a voi, buona serata!"}, "en": "Thank you, have a good evening!", "outcome": "success"}
+  ]
+}

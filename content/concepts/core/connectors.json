@@ -1,0 +1,214 @@
+{"schema_version":1,"theme":"core","concepts":[
+{"id":"core.and","subtheme":"connectors","pos":"conj","cefr":"A1","freq":5,"emoji":"➕","gloss_en":"and","packs":["first_72h"],
+"note":"Spanish 'y' becomes 'e' before a word starting with i- or hi-: 'madre e hija'. Italian 'e' does the same, and Catalan keeps 'i' before a vowel-like i sound only where it's easy.",
+"forms":{
+"en":{"lemma":"and"},
+"fr":{"lemma":"et"},
+"ar":{"lemma":"و","vocalized":"وَ"},
+"es":{"lemma":"y","ipa":"i","alt":["e"]},
+"ca":{"lemma":"i","ipa":"i"},
+"it":{"lemma":"e","ipa":"e","alt":["ed"]}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Y and i, both from Latin et."},
+{"a":"fr","b":"es","type":"cognate","note":"Et and y, same Latin source."}],
+"examples":[
+{"register":"neutral","text":{"en":"Bread and cheese, please.","fr":"Du pain et du fromage, s'il vous plaît.","ar":"خبز وجبن من فضلك.","es":"Pan [y] queso, por favor.","ca":"Pa [i] formatge, si us plau.","it":"Pane [e] formaggio, per favore."}},
+{"register":"informal","text":{"en":"My flatmate and I are students.","fr":"Ma colocataire et moi, nous sommes étudiantes.","ar":"أنا وزميلة السكن طالبتان.","es":"Mi compañera de piso [y] yo somos estudiantes.","ca":"Jo [i] la meva companya de pis som estudiants.","it":"Io [e] la mia coinquilina siamo studenti."}}]},
+{"id":"core.but","subtheme":"connectors","pos":"conj","cefr":"A1","freq":5,"emoji":"↔️","gloss_en":"but","packs":[],
+"note":"Trap: Spanish 'más' means 'more', not French 'mais' (but). In Catalan write 'però', never 'pero'; 'però' is the everyday word for but.",
+"forms":{
+"en":{"lemma":"but"},
+"fr":{"lemma":"mais"},
+"ar":{"lemma":"لكن","vocalized":"لَكِنَّ"},
+"es":{"lemma":"pero","ipa":"ˈpeɾo"},
+"ca":{"lemma":"però","ipa":"pəˈɾɔ"},
+"it":{"lemma":"ma","ipa":"ma"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Pero and però. Same word, but Catalan writes the accent and never uses 'pero'."},
+{"a":"es","b":"it","type":"divergent","note":"Italian 'ma' is a different word from 'pero'. Don't try to match them."}],
+"examples":[
+{"register":"neutral","text":{"en":"It's cheap, but the flat is small.","fr":"C'est pas cher, mais l'appartement est petit.","ar":"إنه رخيص، لكن الشقة صغيرة.","es":"Es barato, [pero] el piso es pequeño.","ca":"És barat, [però] el pis és petit.","it":"È economico, [ma] l'appartamento è piccolo."}},
+{"register":"informal","text":{"en":"I'd like to come, but I have class.","fr":"J'aimerais venir, mais j'ai cours.","ar":"أود أن آتي، لكن عندي محاضرة.","es":"Me encantaría ir, [pero] tengo clase.","ca":"M'agradaria venir, [però] tinc classe.","it":"Mi piacerebbe venire, [ma] ho lezione."}}]},
+{"id":"core.or","subtheme":"connectors","pos":"conj","cefr":"A1","freq":4,"emoji":"🔀","gloss_en":"or","packs":[],
+"note":"Spanish 'o' becomes 'u' before a word starting with o- or ho-: 'siete u ocho'. Italian 'o' changes to 'od' before a vowel.",
+"forms":{
+"en":{"lemma":"or"},
+"fr":{"lemma":"ou"},
+"ar":{"lemma":"أو","vocalized":"أَوْ"},
+"es":{"lemma":"o","ipa":"o","alt":["u"]},
+"ca":{"lemma":"o","ipa":"o","alt":["u"]},
+"it":{"lemma":"o","ipa":"o","alt":["oppure"]}},
+"links":[
+{"a":"es","b":"it","type":"cognate"},
+{"a":"fr","b":"es","type":"cognate","note":"Ou and o, both from Latin aut."}],
+"examples":[
+{"register":"informal","text":{"en":"Tea or coffee?","fr":"Thé ou café ?","ar":"شاي أم قهوة؟","es":"¿Té [o] café?","ca":"Té [o] cafè?","it":"Tè [o] caffè?"}},
+{"register":"neutral","text":{"en":"Do you want to come today or tomorrow?","fr":"Tu veux venir aujourd'hui ou demain ?","ar":"هل تريد أن تأتي اليوم أم غدا؟","es":"¿Quieres venir hoy [o] mañana?","ca":"Vols venir avui [o] demà?","it":"Vuoi venire oggi [o] domani?"}}]},
+{"id":"core.because","subtheme":"connectors","pos":"conj","cefr":"A1","freq":5,"emoji":"🔗","gloss_en":"because","packs":[],
+"note":"Trap: 'porque' (one word) is 'because'; 'por qué' (two words, accent) is 'why'. Catalan 'perquè' is one word, 'per què' is why. Italian 'perché' serves both.",
+"forms":{
+"en":{"lemma":"because"},
+"fr":{"lemma":"parce que"},
+"ar":{"lemma":"لأن","vocalized":"لِأَنَّ"},
+"es":{"lemma":"porque","ipa":"ˈpoɾke"},
+"ca":{"lemma":"perquè","ipa":"pəɾˈkɛ"},
+"it":{"lemma":"perché","ipa":"perˈke"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Porque and perquè."},
+{"a":"es","b":"it","type":"cognate","note":"Porque and perché, same Latin construction."},
+{"a":"es","b":"fr","type":"divergent","note":"French 'parce que' is built from 'parce' (for this reason). The Spanish form looks like 'por qué' (why)."}],
+"examples":[
+{"register":"neutral","text":{"en":"I'm late because the bus was full.","fr":"Je suis en retard parce que le bus était plein.","ar":"أنا متأخر لأن الحافلة كانت ممتلئة.","es":"Llego tarde [porque] el autobús iba lleno.","ca":"Arribo tard [perquè] l'autobús anava ple.","it":"Sono in ritardo [perché] l'autobus era pieno."}},
+{"register":"informal","text":{"en":"I'm studying here because the course is good.","fr":"J'étudie ici parce que la formation est bonne.","ar":"أدرس هنا لأن البرنامج جيد.","es":"Estudio aquí [porque] el máster es muy bueno.","ca":"Estudio aquí [perquè] el màster és molt bo.","it":"Studio qui [perché] il master è molto buono."}}]},
+{"id":"core.so","subtheme":"connectors","pos":"conj","cefr":"A1","freq":5,"emoji":"👉","gloss_en":"so, therefore","packs":[],
+"note":"In Spanish 'así que' is the everyday 'so'. 'Entonces' (then, so) is also common in speech. Italians use 'quindi' in most cases.",
+"forms":{
+"en":{"lemma":"so"},
+"fr":{"lemma":"donc"},
+"ar":{"lemma":"لذلك","vocalized":"لِذَلِكَ"},
+"es":{"lemma":"así que","ipa":"ˈasi ke"},
+"ca":{"lemma":"així que","ipa":"əˈʒi kə"},
+"it":{"lemma":"quindi","ipa":"ˈkwindi"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Así que and així que, same structure."},
+{"a":"es","b":"it","type":"divergent","note":"Italian 'quindi' is its own word. Spanish 'así que' is built from 'así' (thus)."}],
+"examples":[
+{"register":"neutral","text":{"en":"It's raining, so we'll take the bus.","fr":"Il pleut, donc on prend le bus.","ar":"تمطر، لذلك سنأخذ الحافلة.","es":"Llueve, [así que] cogemos el autobús.","ca":"Plou, [així que] agafem l'autobús.","it":"Piove, [quindi] prendiamo l'autobus."}},
+{"register":"informal","text":{"en":"I'm tired, so I'm going to bed early.","fr":"Je suis fatigué, donc je me couche tôt.","ar":"أنا متعب، لذلك سأنام مبكرا.","es":"Estoy cansado, [así que] me acuesto pronto.","ca":"Estic cansat, [així que] me'n vaig al llit d'hora.","it":"Sono stanco, [quindi] vado a letto presto."}}]},
+{"id":"core.also","subtheme":"connectors","pos":"adv","cefr":"A1","freq":5,"emoji":"➕","gloss_en":"also, too","packs":[],
+"note":"'También' is the positive 'also'. For negatives use 'tampoco' (neither, not either), a trap for English speakers. In Catalan 'també' is the same.",
+"forms":{
+"en":{"lemma":"also","alt":["too"]},
+"fr":{"lemma":"aussi"},
+"ar":{"lemma":"أيضا","vocalized":"أَيْضًا"},
+"es":{"lemma":"también","ipa":"tamˈbjen"},
+"ca":{"lemma":"també","ipa":"təmˈbe"},
+"it":{"lemma":"anche","ipa":"ˈaŋke","alt":["pure"]}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"También and també."},
+{"a":"es","b":"it","type":"divergent","note":"Italian 'anche' has no link to 'también'. Use the form you know."}],
+"examples":[
+{"register":"neutral","text":{"en":"I also need a receipt.","fr":"J'ai aussi besoin d'un reçu.","ar":"أنا أحتاج إيصالا أيضا.","es":"Yo [también] necesito un recibo.","ca":"Jo [també] necessito un rebut.","it":"Io [anche] ho bisogno di una ricevuta."}},
+{"register":"informal","text":{"en":"Do you also live in this building?","fr":"Tu habites aussi dans cet immeuble ?","ar":"هل تسكن أنت أيضا في هذا المبنى؟","es":"¿Tú [también] vives en este edificio?","ca":"Tu [també] vius en aquest edifici?","it":"Abiti [anche] tu in questo palazzo?"}}]},
+{"id":"core.then","subtheme":"connectors","pos":"adv","cefr":"A1","freq":5,"emoji":"⏭️","gloss_en":"then, next","packs":[],
+"note":"Trap: Spanish 'luego' means 'then' and also 'later'. Catalan 'llavors' means 'then' and 'so'. Italian 'poi' is then, after.",
+"forms":{
+"en":{"lemma":"then"},
+"fr":{"lemma":"puis","alt":["alors"]},
+"ar":{"lemma":"ثم","vocalized":"ثُمَّ"},
+"es":{"lemma":"luego","ipa":"ˈlwego"},
+"ca":{"lemma":"llavors","ipa":"ʎəˈβɔɾs"},
+"it":{"lemma":"poi","ipa":"pɔi","alt":["dopo"]}},
+"links":[
+{"a":"fr","b":"it","type":"cognate","note":"Puis and poi, both from Latin post."},
+{"a":"es","b":"ca","type":"divergent","note":"Spanish 'luego' is not Catalan 'llavors'. Don't say 'luego' for then in Catalan."}],
+"examples":[
+{"register":"neutral","text":{"en":"First the form, then the photo.","fr":"D'abord le formulaire, puis la photo.","ar":"أولا الاستمارة، ثم الصورة.","es":"Primero el formulario, [luego] la foto.","ca":"Primer el formulari, [llavors] la foto.","it":"Prima il modulo, [poi] la foto."}},
+{"register":"informal","text":{"en":"Then we can go for a drink.","fr":"Alors on peut aller boire un verre.","ar":"ثم يمكننا أن نذهب لشرب شيء.","es":"[Luego] podemos ir a tomar algo.","ca":"[Llavors] podem anar a prendre alguna cosa.","it":"[Poi] possiamo andare a bere qualcosa."}}]},
+{"id":"core.however","subtheme":"connectors","pos":"adv","cefr":"A2","freq":3,"emoji":"⚖️","gloss_en":"however, nevertheless","packs":["flat_hunt"],
+"note":"Spanish 'sin embargo' is the formal contrast; in speech people use 'pero' or 'aunque'. Catalan 'tanmateix' is more literary; 'però' does most of the work in Barcelona.",
+"forms":{
+"en":{"lemma":"however"},
+"fr":{"lemma":"cependant","alt":["pourtant"]},
+"ar":{"lemma":"مع ذلك","vocalized":"مَعَ ذَلِكَ"},
+"es":{"lemma":"sin embargo","ipa":"sim emˈbaɾɣo"},
+"ca":{"lemma":"tanmateix","ipa":"tənməˈtɛʃ"},
+"it":{"lemma":"tuttavia","ipa":"tutˈtavja","alt":["però"]}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"Sin embargo and tanmateix: same meaning, different roots. Tanmateix sounds formal in Barcelona."},
+{"a":"es","b":"it","type":"divergent"}],
+"examples":[
+{"register":"formal","text":{"en":"It's expensive. However, it's worth it.","fr":"C'est cher. Cependant, ça en vaut la peine.","ar":"إنه غال. ومع ذلك يستحق ذلك.","es":"Es caro; [sin embargo], merece la pena.","ca":"És car; [tanmateix], val la pena.","it":"È caro; [tuttavia], ne vale la pena."}},
+{"register":"formal","text":{"en":"The offer is good. However, the deposit is high.","fr":"L'offre est bonne. Cependant, la caution est élevée.","ar":"العرض جيد. مع ذلك، التأمين مرتفع.","es":"La oferta es buena. [Sin embargo], la fianza es alta.","ca":"L'oferta és bona. [Tanmateix], la fiança és alta.","it":"L'offerta è buona. [Tuttavia], la cauzione è alta."}}]},
+{"id":"core.besides","subtheme":"connectors","pos":"adv","cefr":"A2","freq":3,"emoji":"🧩","gloss_en":"besides, in addition","packs":[],
+"note":"Catalan 'a més' means both 'besides' and 'more' ('a més, a més a més' is emphatic). Careful: Spanish 'además' is 'besides', not 'more'.",
+"forms":{
+"en":{"lemma":"besides","alt":["in addition"]},
+"fr":{"lemma":"en plus","alt":["d'ailleurs"]},
+"ar":{"lemma":"علاوة على ذلك","vocalized":"عَلَاوَةً عَلَى ذَلِكَ"},
+"es":{"lemma":"además","ipa":"aˈdemas"},
+"ca":{"lemma":"a més","ipa":"a ˈmɛs"},
+"it":{"lemma":"inoltre","ipa":"iˈnoltre"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Además and a més, from Latin ad magis."},
+{"a":"es","b":"it","type":"divergent","note":"Italian 'inoltre' comes from 'oltre'; Spanish 'además' is built on 'ad magis'."}],
+"examples":[
+{"register":"neutral","text":{"en":"Besides, the flat is near the metro.","fr":"En plus, l'appartement est près du métro.","ar":"علاوة على ذلك، الشقة قريبة من المترو.","es":"[Además], el piso está cerca del metro.","ca":"[A més], el pis és a prop del metro.","it":"[Inoltre], l'appartamento è vicino alla metropolitana."}},
+{"register":"neutral","text":{"en":"Besides English, I speak some Spanish.","fr":"À part l'anglais, je parle un peu espagnol.","ar":"إلى جانب الإنجليزية، أتكلم بعض الإسبانية.","es":"[Además] del inglés, hablo un poco de español.","ca":"[A més] de l'anglès, parlo una mica de castellà.","it":"[Oltre] all'inglese, parlo un po' di spagnolo."}}]},
+{"id":"core.finally","subtheme":"connectors","pos":"adv","cefr":"A1","freq":4,"emoji":"🏁","gloss_en":"finally, at last","packs":[],
+"note":"Spanish 'por fin' is 'at last', with relief. 'Finalmente' is the neutral 'in the end' and sounds formal. Italian 'finalmente' carries the same relief.",
+"forms":{
+"en":{"lemma":"finally"},
+"fr":{"lemma":"enfin"},
+"ar":{"lemma":"أخيرا","vocalized":"أَخِيرًا"},
+"es":{"lemma":"por fin","ipa":"poɾ ˈfin"},
+"ca":{"lemma":"finalment","ipa":"finalˈmen"},
+"it":{"lemma":"finalmente","ipa":"finalˈmente"}},
+"links":[
+{"a":"ca","b":"it","type":"cognate","note":"Finalment and finalmente, same Latin root finalis."},
+{"a":"es","b":"ca","type":"divergent","note":"Spanish 'por fin' has no Catalan match word for word; Catalan uses 'finalment' or 'per fi'."}],
+"examples":[
+{"register":"informal","text":{"en":"Finally, the flat is ours!","fr":"Enfin, l'appartement est à nous !","ar":"أخيرا، الشقة لنا!","es":"¡[Por fin] el piso es nuestro!","ca":"[Finalment], el pis és nostre!","it":"[Finalmente] l'appartamento è nostro!"}},
+{"register":"neutral","text":{"en":"We finally found a bank that accepts us.","fr":"On a enfin trouvé une banque qui accepte.","ar":"وجدنا أخيرا بنكا يقبلنا.","es":"[Por fin] encontramos un banco que nos acepta.","ca":"[Finalment] hem trobat un banc que ens accepta.","it":"[Finalmente] abbiamo trovato una banca che ci accetta."}}]},
+{"id":"core.that_is","subtheme":"connectors","pos":"phrase","cefr":"A2","freq":3,"emoji":"📌","gloss_en":"that is, i.e.","packs":[],
+"note":"Use it to clarify or give the exact figure. 'Es decir' is the Spanish form, 'és a dir' the Catalan one, 'cioè' the Italian one.",
+"forms":{
+"en":{"lemma":"that is","alt":["i.e."]},
+"fr":{"lemma":"c'est-à-dire"},
+"ar":{"lemma":"أي","vocalized":"أَيْ"},
+"es":{"lemma":"es decir","ipa":"es deˈθiɾ"},
+"ca":{"lemma":"és a dir","ipa":"ˈez ə ˈdiɾ"},
+"it":{"lemma":"cioè","ipa":"tʃoˈɛ"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Es decir and és a dir, same meaning and verb (dir / decir)."},
+{"a":"fr","b":"es","type":"calque","note":"'C'est-à-dire' and 'es decir' are built on the same pattern."}],
+"examples":[
+{"register":"neutral","text":{"en":"The deposit is one month's rent, that is, eight hundred euros.","fr":"La caution fait un mois de loyer, c'est-à-dire huit cents euros.","ar":"التأمين شهر إيجار، أي ثمانمائة يورو.","es":"La fianza es un mes de alquiler, [es decir], ochocientos euros.","ca":"La fiança és un mes de lloguer, [és a dir], vuit-cents euros.","it":"La cauzione è un mese d'affitto, [cioè] ottocento euro."}},
+{"register":"neutral","text":{"en":"I'm a student, that is, I don't have a job.","fr":"Je suis étudiant, c'est-à-dire je n'ai pas de travail.","ar":"أنا طالب، أي لا أملك عملا.","es":"Soy estudiante, [es decir], no tengo trabajo.","ca":"Sóc estudiant, [és a dir], no tinc feina.","it":"Sono studente, [cioè] non ho un lavoro."}}]},
+{"id":"core.anyway","subtheme":"connectors","pos":"adv","cefr":"A2","freq":3,"emoji":"🤷","gloss_en":"anyway, regardless","packs":[],
+"note":"Use it to go ahead despite a problem. 'De todas formas' and 'de totes maneres' are the Spanish and Catalan forms; in speech people say 'bueno' or 'vale' to change topic.",
+"forms":{
+"en":{"lemma":"anyway","alt":["regardless"]},
+"fr":{"lemma":"de toute façon","alt":["quand même"]},
+"ar":{"lemma":"على أي حال","vocalized":"عَلَى أَيِّ حَالٍ"},
+"es":{"lemma":"de todas formas","ipa":"ðe ˈtoðas ˈfoɾmas","alt":["de todas maneras"]},
+"ca":{"lemma":"de totes maneres","ipa":"ðə ˈtɔtəs məˈnɛɾəs"},
+"it":{"lemma":"comunque","ipa":"koˈmuŋkwe"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Same structure: 'of all forms/ways' in Spanish and Catalan."},
+{"a":"es","b":"fr","type":"calque","note":"'De todas formas' and 'de toute façon' follow the same structure."},
+{"a":"es","b":"it","type":"divergent"}],
+"examples":[
+{"register":"neutral","text":{"en":"It's far, but I'll go anyway.","fr":"C'est loin, mais j'irai de toute façon.","ar":"إنه بعيد، لكنني سأذهب على أي حال.","es":"Está lejos, pero iré [de todas formas].","ca":"Està lluny, però aniré [de totes maneres].","it":"È lontano, ma ci andrò [comunque]."}},
+{"register":"informal","text":{"en":"It's a bit late, but let's go anyway.","fr":"Il est un peu tard, mais on y va quand même.","ar":"الوقت متأخر قليلا، لكن لنذهب على أي حال.","es":"Es un poco tarde, pero vamos [de todas formas].","ca":"És una mica tard, però anem [de totes maneres].","it":"È un po' tardi, ma andiamo [comunque]."}}]},
+{"id":"core.instead","subtheme":"connectors","pos":"adv","cefr":"A2","freq":3,"emoji":"🔁","gloss_en":"instead, in place of","packs":[],
+"note":"Trap: Spanish 'en cambio' means 'on the other hand' or 'instead' in a contrast; for 'instead of' use 'en vez de'. Catalan 'en lloc de' is the 'instead of' form.",
+"forms":{
+"en":{"lemma":"instead"},
+"fr":{"lemma":"au lieu de"},
+"ar":{"lemma":"بدلا من","vocalized":"بَدَلًا مِنْ"},
+"es":{"lemma":"en cambio","ipa":"en ˈkambjo","alt":["en vez de"]},
+"ca":{"lemma":"en canvi","ipa":"ən kəmˈbi","alt":["en lloc de"]},
+"it":{"lemma":"invece","ipa":"inˈvetʃe","alt":["invece di"]}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"En cambio and en canvi, from Latin cambium (exchange)."},
+{"a":"es","b":"it","type":"divergent","note":"Italian 'invece' is a single word; Spanish uses 'en cambio' or 'en vez de'."}],
+"examples":[
+{"register":"informal","text":{"en":"I'll have tea instead, thanks.","fr":"Je prendrai plutôt du thé, merci.","ar":"سأشرب شايا بدلا من ذلك، شكرا.","es":"Tomaré té [en cambio], gracias.","ca":"Jo prendré te [en canvi], gràcies.","it":"Prendo tè [invece], grazie."}},
+{"register":"neutral","text":{"en":"Instead of the metro, we walk.","fr":"Au lieu du métro, on marche.","ar":"بدلا من المترو، نمشي.","es":"[En vez de] el metro, vamos andando.","ca":"[En lloc del] metro, anem caminant.","it":"[Invece della] metro, camminiamo."}}]},
+{"id":"core.even","subtheme":"connectors","pos":"adv","cefr":"A2","freq":3,"emoji":"🫨","gloss_en":"even","packs":[],
+"note":"Use it to show surprise: 'even the cheapest flat is expensive'. Spanish 'ni siquiera' is the strong form for 'not even'.",
+"forms":{
+"en":{"lemma":"even"},
+"fr":{"lemma":"même"},
+"ar":{"lemma":"حتى","vocalized":"حَتَّى"},
+"es":{"lemma":"incluso","ipa":"iŋˈkluso","alt":["hasta"]},
+"ca":{"lemma":"fins i tot","ipa":"fins i ˈtɔt"},
+"it":{"lemma":"perfino","ipa":"perˈfiːno","alt":["anche"]}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"Incluso and fins i tot. Catalan uses 'fins' (until) plus 'i tot' (and all)."},
+{"a":"es","b":"it","type":"divergent"}],
+"examples":[
+{"register":"neutral","text":{"en":"Even the cheapest flat is expensive here.","fr":"Même le studio le moins cher est cher ici.","ar":"حتى أرخص شقة غالية هنا.","es":"[Incluso] el piso más barato es caro aquí.","ca":"[Fins i tot] el pis més barat és car aquí.","it":"[Perfino] l'appartamento più economico è caro qui."}},
+{"register":"informal","text":{"en":"I didn't even know that.","fr":"Je ne le savais même pas.","ar":"لم أكن أعرف ذلك حتى.","es":"Ni [siquiera] lo sabía.","ca":"Ni [tan sols] ho sabia.","it":"Non lo sapevo [nemmeno]."}}]}
+]}

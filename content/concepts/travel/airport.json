@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "theme": "travel",
+  "concepts": [
+    {
+      "id": "travel.airport",
+      "subtheme": "airport",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🛬",
+      "gloss_en": "airport",
+      "packs": ["first_72h"],
+      "note": "Spanish 'aeropuerto' and Italian 'aeroporto' share the -port- root; Catalan 'aeroport' is closest to French. Signs in Spain say 'aeropuerto', in Italy 'aeroporto'.",
+      "forms": {
+        "en": {"lemma": "airport"},
+        "fr": {"lemma": "aéroport", "gender": "m", "article": "l'"},
+        "ar": {"lemma": "مطار", "vocalized": "مَطَار", "gender": "m"},
+        "es": {"lemma": "aeropuerto", "gender": "m", "article": "el", "plural": "aeropuertos", "ipa": "aeɾopwˈeɾto"},
+        "ca": {"lemma": "aeroport", "gender": "m", "article": "l'", "plural": "aeroports", "ipa": "əɛɾuˈpɔɾt"},
+        "it": {"lemma": "aeroporto", "gender": "m", "article": "l'", "plural": "aeroporti", "ipa": "aeroˈpɔrto"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "aeropuerto ~ aéroport: same word built from the same parts, with the Spanish -puerto being the 'port'."},
+        {"a": "ca", "b": "it", "type": "cognate", "note": "aeroport ~ aeroporto: same word in Catalan and Italian."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The airport is forty minutes from the centre by bus.",
+          "fr": "L'aéroport est à quarante minutes du centre en bus.",
+          "ar": "المطار يبعد أربعين دقيقة عن وسط المدينة بالحافلة.",
+          "es": "El [aeropuerto] está a cuarenta minutos del centro en autobús.",
+          "ca": "L'[aeroport] és a quaranta minuts del centre en autobús.",
+          "it": "L'[aeroporto] è a quaranta minuti dal centro in autobus."}},
+        {"register": "informal", "text": {
+          "en": "Is there a train from the airport to the city?",
+          "fr": "Y a-t-il un train de l'aéroport au centre-ville ?",
+          "ar": "هل يوجد قطار من المطار إلى وسط المدينة؟",
+          "es": "¿Hay tren desde el [aeropuerto] al centro?",
+          "ca": "Hi ha tren des de l'[aeroport] al centre?",
+          "it": "C'è un treno dall'[aeroporto] al centro?"}}
+      ]
+    },
+    {
+      "id": "travel.flight",
+      "subtheme": "airport",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "✈️",
+      "gloss_en": "flight",
+      "packs": [],
+      "note": "In French 'vol' means both flight and theft, so context decides. In Catalan 'vol' is pronounced with a b sound in Barcelona.",
+      "forms": {
+        "en": {"lemma": "flight"},
+        "fr": {"lemma": "vol", "gender": "m", "article": "le", "plural": "vols"},
+        "ar": {"lemma": "رحلة جوية", "vocalized": "رِحْلَة جَوِّيَّة", "gender": "f"},
+        "es": {"lemma": "vuelo", "gender": "m", "article": "el", "plural": "vuelos", "ipa": "ˈbwelo"},
+        "ca": {"lemma": "vol", "gender": "m", "article": "el", "plural": "vols", "ipa": "bɔl"},
+        "it": {"lemma": "volo", "gender": "m", "article": "il", "plural": "voli", "ipa": "ˈvɔːlo"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "vuelo ~ vol: both from the Latin verb for flying. The French word is one syllable."},
+        {"a": "ca", "b": "it", "type": "cognate", "note": "vol ~ volo: same root in Catalan and Italian."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Is the flight on time?",
+          "fr": "Le vol est-il à l'heure ?",
+          "ar": "هل الرحلة في موعدها؟",
+          "es": "¿El [vuelo] sale a su hora?",
+          "ca": "El [vol] surt a l'hora?",
+          "it": "Il [volo] è in orario?"}},
+        {"register": "neutral", "text": {
+          "en": "Our flight to Madrid was delayed by two hours.",
+          "fr": "Notre vol pour Madrid a eu deux heures de retard.",
+          "ar": "تأخرت رحلتنا إلى مدريد ساعتين.",
+          "es": "Nuestro [vuelo] a Madrid se ha retrasado dos horas.",
+          "ca": "El nostre [vol] cap a Madrid s'ha retardat dues hores.",
+          "it": "Il nostro [volo] per Madrid è stato ritardato di due ore."}}
+      ]
+    },
+    {
+      "id": "travel.boarding",
+      "subtheme": "airport",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🛫",
+      "gloss_en": "boarding (getting onto the plane)",
+      "packs": [],
+      "note": "Boarding usually starts about thirty minutes before departure, and the gate board tells you when. Italian 'imbarco' is the same word used for loading a ship.",
+      "forms": {
+        "en": {"lemma": "boarding"},
+        "fr": {"lemma": "embarquement", "gender": "m", "article": "l'"},
+        "ar": {"lemma": "صعود", "vocalized": "صُعُود", "gender": "m"},
+        "es": {"lemma": "embarque", "gender": "m", "article": "el", "plural": "embarques", "ipa": "emˈbarke"},
+        "ca": {"lemma": "embarcament", "gender": "m", "article": "l'", "plural": "embarcaments", "ipa": "əmbərkəˈmen"},
+        "it": {"lemma": "imbarco", "gender": "m", "article": "l'", "plural": "imbarchi", "ipa": "imˈbarko"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "embarque ~ embarquement: same root (embarcar / embarquer), but French adds a longer ending."},
+        {"a": "ca", "b": "it", "type": "cognate", "note": "embarcament ~ imbarco: both from the same 'barca' (boat) root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Boarding starts at ten past nine.",
+          "fr": "L'embarquement commence à neuf heures dix.",
+          "ar": "يبدأ الصعود في التاسعة وعشر دقائق.",
+          "es": "El [embarque] empieza a las nueve y diez.",
+          "ca": "L'[embarcament] comença a les nou i deu.",
+          "it": "L'[imbarco] inizia alle nove e dieci."}},
+        {"register": "formal", "text": {
+          "en": "Please wait behind the yellow line until boarding.",
+          "fr": "Attendez derrière la ligne jaune jusqu'à l'embarquement.",
+          "ar": "انتظر خلف الخط الأصفر حتى الصعود.",
+          "es": "Espere detrás de la línea amarilla hasta el [embarque].",
+          "ca": "Espereu darrere la línia groga fins a l'[embarcament].",
+          "it": "Aspetti dietro la linea gialla fino all'[imbarco]."}}
+      ]
+    },
+    {
+      "id": "travel.gate",
+      "subtheme": "airport",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🚪",
+      "gloss_en": "boarding gate (where you leave from)",
+      "packs": [],
+      "note": "Italian airports show 'uscita' (exit) for the gate, though 'gate' is also heard. In Spain and Catalonia 'puerta' and 'porta' are the usual words.",
+      "forms": {
+        "en": {"lemma": "gate"},
+        "fr": {"lemma": "porte d'embarquement"},
+        "ar": {"lemma": "بوابة الصعود", "vocalized": "بَوَّابَة الصُّعُود"},
+        "es": {"lemma": "puerta de embarque", "ipa": "ˈpwerta ðe emˈbarke"},
+        "ca": {"lemma": "porta d'embarcament", "ipa": "ˈpɔrtə dəmbərkəˈmen"},
+        "it": {"lemma": "uscita d'imbarco", "ipa": "uʃˈʃita dimˈbarko"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "puerta ~ porta: same Latin word. Spanish changed the vowel into a diphthong."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italians say 'uscita' (exit) for the gate, not 'porta'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The gate is at the end of the corridor.",
+          "fr": "La porte d'embarquement est au bout du couloir.",
+          "ar": "البوابة في نهاية الممر.",
+          "es": "La [puerta de embarque] está al final del pasillo.",
+          "ca": "La [porta d'embarcament] és al final del passadís.",
+          "it": "L'[uscita d'imbarco] è in fondo al corridoio."}},
+        {"register": "informal", "text": {
+          "en": "Which gate does my flight leave from?",
+          "fr": "De quelle porte d'embarquement part mon vol ?",
+          "ar": "من أي بوابة تقلع رحلتي؟",
+          "es": "¿Desde qué [puerta de embarque] sale mi vuelo?",
+          "ca": "De quina [porta d'embarcament] surt el meu vol?",
+          "it": "Da quale [uscita d'imbarco] parte il mio volo?"}}
+      ]
+    },
+    {
+      "id": "travel.check_in_bag",
+      "subtheme": "airport",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🧳",
+      "gloss_en": "check in a bag (hand over luggage at the airport)",
+      "packs": [],
+      "note": "In Spain 'facturar' means to check luggage in as well as to invoice. Italians say 'registrare il bagaglio' or 'fare il check-in'.",
+      "forms": {
+        "en": {"lemma": "check in a bag"},
+        "fr": {"lemma": "enregistrer ses bagages"},
+        "ar": {"lemma": "تسجيل الحقيبة", "vocalized": "تَسْجِيل الحَقِيبَة"},
+        "es": {"lemma": "facturar la maleta", "ipa": "faktuˈɾaɾ la maˈleta"},
+        "ca": {"lemma": "facturar la maleta", "ipa": "fəkturˈa la məˈlɛtə"},
+        "it": {"lemma": "registrare il bagaglio", "ipa": "redʒistˈraːre il baɡˈʎaʎʎo"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "false_friend", "note": "facturar (Spanish, check in luggage) looks like French facturer, which means to invoice. In French say 'enregistrer ses bagages'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Do I have to check in this bag?",
+          "fr": "Je dois enregistrer ma valise ?",
+          "ar": "هل يجب أن أسجل الحقيبة؟",
+          "es": "¿Tengo que [facturar la maleta]?",
+          "ca": "Haig de [facturar la maleta]?",
+          "it": "Devo [registrare il bagaglio]?"}},
+        {"register": "formal", "text": {
+          "en": "Can I check in the bag at the counter?",
+          "fr": "Puis-je enregistrer mon bagage au comptoir ?",
+          "ar": "هل يمكنني تسجيل الحقيبة عند المكتب؟",
+          "es": "¿Puedo [facturar la maleta] en el mostrador?",
+          "ca": "Puc [facturar la maleta] al taulell?",
+          "it": "Posso [registrare il bagaglio] al banco?"}}
+      ]
+    },
+    {
+      "id": "travel.layover",
+      "subtheme": "airport",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "⏳",
+      "gloss_en": "layover (a stop before your final destination)",
+      "packs": [],
+      "note": "Gender flips: Spanish 'la escala' but Italian 'lo scalo'. 'Escala' is also a ladder or scale, so do not say 'scale' for a stopover.",
+      "forms": {
+        "en": {"lemma": "layover"},
+        "fr": {"lemma": "escale", "gender": "f", "article": "l'"},
+        "ar": {"lemma": "توقف", "vocalized": "تَوَقُّف", "gender": "m"},
+        "es": {"lemma": "escala", "gender": "f", "article": "la", "plural": "escalas", "ipa": "esˈkala"},
+        "ca": {"lemma": "escala", "gender": "f", "article": "l'", "plural": "escales", "ipa": "əsˈkalə"},
+        "it": {"lemma": "scalo", "gender": "m", "article": "lo", "plural": "scali", "ipa": "ˈskaːlo"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "escala ~ scalo: same root, but the gender flips (la escala / lo scalo)."},
+        {"a": "es", "b": "en", "type": "false_friend", "note": "escala is a stopover or a ladder. It is not 'scale' in the sense of weighing things."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We have a two-hour layover in Paris.",
+          "fr": "Nous avons une escale de deux heures à Paris.",
+          "ar": "عندنا توقف لمدة ساعتين في باريس.",
+          "es": "Tenemos una [escala] de dos horas en París.",
+          "ca": "Tenim una [escala] de dues hores a París.",
+          "it": "Abbiamo uno [scalo] di due ore a Parigi."}},
+        {"register": "informal", "text": {
+          "en": "Do I have to change terminals during the layover?",
+          "fr": "Dois-je changer de terminal pendant l'escale ?",
+          "ar": "هل يجب أن أغيّر المحطة أثناء التوقف؟",
+          "es": "¿Tengo que cambiar de terminal en la [escala]?",
+          "ca": "He de canviar de terminal durant l'[escala]?",
+          "it": "Devo cambiare terminal nello [scalo]?"}}
+      ]
+    },
+    {
+      "id": "travel.boarding_pass",
+      "subtheme": "airport",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🎫",
+      "gloss_en": "boarding pass",
+      "packs": [],
+      "note": "Often on your phone. Have it ready for the security check and again at the gate. Spanish says 'tarjeta' where Italian says 'carta'.",
+      "forms": {
+        "en": {"lemma": "boarding pass"},
+        "fr": {"lemma": "carte d'embarquement"},
+        "ar": {"lemma": "بطاقة الصعود", "vocalized": "بِطَاقَة الصُّعُود"},
+        "es": {"lemma": "tarjeta de embarque", "ipa": "tarˈxeta ðe emˈbarke"},
+        "ca": {"lemma": "targeta d'embarcament", "ipa": "tərˈɣɛtə dəmbərkəˈmen"},
+        "it": {"lemma": "carta d'imbarco", "ipa": "ˈkarta dimˈbarko"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "tarjeta ~ targeta: the same word in Spanish and Catalan."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'tarjeta' (card) vs Italian 'carta' (card or paper). Don't say 'tarjeta' in Italian."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Can you show me your boarding pass, please?",
+          "fr": "Pouvez-vous me montrer votre carte d'embarquement ?",
+          "ar": "هل يمكنك أن تريني بطاقة الصعود من فضلك؟",
+          "es": "¿Me enseña su [tarjeta de embarque], por favor?",
+          "ca": "Em pot ensenyar la [targeta d'embarcament], si us plau?",
+          "it": "Mi mostra la sua [carta d'imbarco], per favore?"}},
+        {"register": "neutral", "text": {
+          "en": "My boarding pass is on my phone.",
+          "fr": "Ma carte d'embarquement est sur mon téléphone.",
+          "ar": "بطاقة الصعود موجودة على هاتفي.",
+          "es": "Tengo la [tarjeta de embarque] en el móvil.",
+          "ca": "Tinc la [targeta d'embarcament] al mòbil.",
+          "it": "La mia [carta d'imbarco] è sul telefono."}}
+      ]
+    },
+    {
+      "id": "travel.security_check",
+      "subtheme": "airport",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔎",
+      "gloss_en": "security check (screening at the airport)",
+      "packs": [],
+      "note": "Liquids must be in containers of 100 ml or less, in a clear bag. Laptops usually come out of the bag. Belts and shoes may need to come off.",
+      "forms": {
+        "en": {"lemma": "security check"},
+        "fr": {"lemma": "contrôle de sécurité"},
+        "ar": {"lemma": "التفتيش الأمني", "vocalized": "التَّفْتِيش الأَمْنِيّ"},
+        "es": {"lemma": "control de seguridad", "ipa": "konˈtɾol ðe seɣuˈɾiðað"},
+        "ca": {"lemma": "control de seguretat", "ipa": "kənˈtɾɔl ðə səɣuɾəˈtat"},
+        "it": {"lemma": "controllo di sicurezza", "ipa": "konˈtrɔllo di sikuˈrettsa"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "control ~ contrôle: same root, different spelling."},
+        {"a": "es", "b": "it", "type": "cognate", "note": "control ~ controllo: same root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The security check takes about twenty minutes.",
+          "fr": "Le contrôle de sécurité prend environ vingt minutes.",
+          "ar": "يستغرق التفتيش الأمني نحو عشرين دقيقة.",
+          "es": "El [control de seguridad] tarda unos veinte minutos.",
+          "ca": "El [control de seguretat] triga uns vint minuts.",
+          "it": "Il [controllo di sicurezza] richiede circa venti minuti."}},
+        {"register": "formal", "text": {
+          "en": "Take your laptop out at the security check.",
+          "fr": "Sortez votre ordinateur au contrôle de sécurité.",
+          "ar": "أخرج جهاز الحاسوب المحمول عند التفتيش الأمني.",
+          "es": "Saque el portátil en el [control de seguridad].",
+          "ca": "Traieu l'ordinador al [control de seguretat].",
+          "it": "Tiri fuori il computer al [controllo di sicurezza]."}}
+      ]
+    },
+    {
+      "id": "travel.departures",
+      "subtheme": "airport",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛫",
+      "gloss_en": "departures (the board or area for flights that leave)",
+      "packs": [],
+      "note": "Look for 'llegadas' (arrivals) on the same screen. Italy uses 'partenze' for departures where Spain uses 'salidas'.",
+      "forms": {
+        "en": {"lemma": "departures"},
+        "fr": {"lemma": "départ", "gender": "m", "article": "le", "plural": "départs"},
+        "ar": {"lemma": "مغادرة", "vocalized": "مُغَادَرَة"},
+        "es": {"lemma": "salida", "gender": "f", "article": "la", "plural": "salidas", "ipa": "saˈliða"},
+        "ca": {"lemma": "sortida", "gender": "f", "article": "la", "plural": "sortides", "ipa": "sorˈtidə"},
+        "it": {"lemma": "partenza", "gender": "f", "article": "la", "plural": "partenze", "ipa": "parˈtɛntsa"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "salida vs partenza: different roots for the same idea. Don't say 'salida' in Italian for a departure board."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Where can I see the departures?",
+          "fr": "Où voit-on les départs ?",
+          "ar": "أين أجد لوحة المغادرات؟",
+          "es": "¿Dónde veo las [salidas]?",
+          "ca": "On puc veure les [sortides]?",
+          "it": "Dove vedo le [partenze]?"}},
+        {"register": "neutral", "text": {
+          "en": "The flight to Rome is on the departures board.",
+          "fr": "Le vol pour Rome est affiché au tableau des départs.",
+          "ar": "رحلة روما ظاهرة على لوحة المغادرات.",
+          "es": "El vuelo a Roma aparece en el panel de [salidas].",
+          "ca": "El vol a Roma apareix al panell de [sortides].",
+          "it": "Il volo per Roma compare sul tabellone delle [partenze]."}}
+      ]
+    },
+    {
+      "id": "travel.arrivals",
+      "subtheme": "airport",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛬",
+      "gloss_en": "arrivals (the area or board for incoming flights)",
+      "packs": [],
+      "note": "Meet people in the arrivals hall. Spain says 'llegadas', Italy says 'arrivi'. The two words come from different roots, so do not translate one into the other.",
+      "forms": {
+        "en": {"lemma": "arrivals"},
+        "fr": {"lemma": "arrivée", "gender": "f", "article": "l'", "plural": "arrivées"},
+        "ar": {"lemma": "وصول", "vocalized": "وُصُول", "gender": "m"},
+        "es": {"lemma": "llegada", "gender": "f", "article": "la", "plural": "llegadas", "ipa": "ʎeˈɣaða"},
+        "ca": {"lemma": "arribada", "gender": "f", "article": "l'", "plural": "arribades", "ipa": "əɾiˈβaðə"},
+        "it": {"lemma": "arrivo", "gender": "m", "article": "l'", "plural": "arrivi", "ipa": "arˈriːvo"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "llegada vs arrivo: same meaning, different roots. Italian 'arrivi' is the airport word."},
+        {"a": "fr", "b": "ca", "type": "cognate", "note": "arrivée ~ arribada: both mean arrival, though the forms differ."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Meet me in arrivals, next to the exit.",
+          "fr": "On se retrouve aux arrivées, à côté de la sortie.",
+          "ar": "نلتقي في صالة الوصول بجانب المخرج.",
+          "es": "Nos vemos en [llegadas], junto a la salida.",
+          "ca": "Ens veiem a les [arribades], al costat de la sortida.",
+          "it": "Ci vediamo negli [arrivi], vicino all'uscita."}},
+        {"register": "neutral", "text": {
+          "en": "The arrivals hall is full of people waiting.",
+          "fr": "La salle des arrivées est pleine de gens qui attendent.",
+          "ar": "صالة الوصول مليئة بالناس الذين ينتظرون.",
+          "es": "La sala de [llegadas] está llena de gente esperando.",
+          "ca": "La sala d'[arribades] està plena de gent esperant.",
+          "it": "La sala degli [arrivi] è piena di gente che aspetta."}}
+      ]
+    }
+  ]
+}

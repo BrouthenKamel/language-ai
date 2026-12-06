@@ -1,0 +1,1258 @@
+{
+  "schema_version": 1,
+  "theme": "money",
+  "concepts": [
+    {
+      "id": "money.bank",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🏦",
+      "gloss_en": "bank (the institution)",
+      "note": "In Spain 'ir al banco' covers any account business. Italians say 'la banca' for the institution. Italian 'il banco' is a counter or a bench, a classic trap.",
+      "forms": {
+        "en": {
+          "lemma": "bank"
+        },
+        "fr": {
+          "lemma": "banque",
+          "gender": "f",
+          "article": "la",
+          "plural": "banques"
+        },
+        "ar": {
+          "lemma": "بنك",
+          "vocalized": "بَنْك",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "banco",
+          "gender": "m",
+          "article": "el",
+          "plural": "bancos",
+          "ipa": "ˈbaŋko"
+        },
+        "ca": {
+          "lemma": "banc",
+          "gender": "m",
+          "article": "el",
+          "plural": "bancs",
+          "ipa": "ˈbaŋk"
+        },
+        "it": {
+          "lemma": "banca",
+          "gender": "f",
+          "article": "la",
+          "plural": "banche",
+          "ipa": "ˈbaŋka"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "banco / banc: same word, different ending. Catalan drops the final vowel."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'banca' is the bank. Italian 'banco' means counter or bench, so do not say 'banco' for a bank in Italy."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "banco and banque both come from Italian banca."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have to go to the bank this morning.",
+            "fr": "Je dois aller à la banque ce matin.",
+            "ar": "يجب أن أذهب إلى البنك هذا الصباح.",
+            "es": "Tengo que ir al [banco] esta mañana.",
+            "ca": "He d'anar al [banc] aquest matí.",
+            "it": "Devo andare in [banca] stamattina."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "The bank is closed on Sunday afternoons.",
+            "fr": "La banque est fermée le dimanche après-midi.",
+            "ar": "البنك مغلق أيام الأحد بعد الظهر.",
+            "es": "El [banco] está cerrado los domingos por la tarde.",
+            "ca": "El [banc] està tancat els diumenges a la tarda.",
+            "it": "La [banca] è chiusa la domenica pomeriggio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.bank_account",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📒",
+      "gloss_en": "bank account",
+      "note": "In Spain 'cuenta' alone also means the restaurant bill ('la cuenta, por favor'). Context decides. Italians say 'conto corrente' for an everyday current account.",
+      "forms": {
+        "en": {
+          "lemma": "bank account"
+        },
+        "fr": {
+          "lemma": "compte",
+          "gender": "m",
+          "article": "le",
+          "plural": "comptes",
+          "alt": [
+            "compte bancaire"
+          ]
+        },
+        "ar": {
+          "lemma": "حساب",
+          "vocalized": "حِسَاب",
+          "alt": [
+            "حساب مصرفي"
+          ]
+        },
+        "es": {
+          "lemma": "cuenta",
+          "gender": "f",
+          "article": "la",
+          "plural": "cuentas",
+          "ipa": "ˈkwenta",
+          "alt": [
+            "cuenta bancaria"
+          ]
+        },
+        "ca": {
+          "lemma": "compte",
+          "gender": "m",
+          "article": "el",
+          "plural": "comptes",
+          "ipa": "ˈkɔmpə",
+          "alt": [
+            "compte bancari"
+          ]
+        },
+        "it": {
+          "lemma": "conto",
+          "gender": "m",
+          "article": "il",
+          "plural": "conti",
+          "ipa": "ˈkonto",
+          "alt": [
+            "conto corrente"
+          ]
+        }
+      },
+      "etymology": [],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cuenta and compte both come from Latin computare, 'to count'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "Same Latin root, but Catalan uses 'compte', which looks like French."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "conto is the same word as cuenta, just with a different vowel."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like to open a bank account.",
+            "fr": "Je voudrais ouvrir un compte bancaire.",
+            "ar": "أريد أن أفتح حسابًا مصرفيًا.",
+            "es": "Quiero abrir una [cuenta] en un banco.",
+            "ca": "Vull obrir un [compte] en un banc.",
+            "it": "Vorrei aprire un [conto] in una banca."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do I need my NIE to open an account?",
+            "fr": "Faut-il mon NIE pour ouvrir un compte ?",
+            "ar": "هل أحتاج إلى رقم الهوية الأجنبية لفتح حساب؟",
+            "es": "¿Necesito el NIE para abrir una [cuenta]?",
+            "ca": "Necessito el NIE per obrir un [compte]?",
+            "it": "Mi serve il codice fiscale per aprire un [conto]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.open_account",
+      "subtheme": "bank",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📝",
+      "gloss_en": "to open a bank account",
+      "note": "Ask what they need before you go: passport or NIE, proof of address (empadronamiento in Spain), and often a student or work certificate. Ask 'Hi ha comissions?' (ca) or 'Ci sono commissioni?' (it) about fees.",
+      "forms": {
+        "en": {
+          "lemma": "open an account"
+        },
+        "fr": {
+          "lemma": "ouvrir un compte"
+        },
+        "ar": {
+          "lemma": "فتح حساب",
+          "vocalized": "فَتْح حِسَاب"
+        },
+        "es": {
+          "lemma": "abrir una cuenta",
+          "ipa": "aˈβɾiɾ una ˈkwenta"
+        },
+        "ca": {
+          "lemma": "obrir un compte",
+          "ipa": "uˈβɾi un ˈkɔmpə"
+        },
+        "it": {
+          "lemma": "aprire un conto",
+          "ipa": "aˈpriːre un ˈkonto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "abrir and ouvrir both come from Latin aperire, 'to open'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "Catalan 'obrir' is the same Latin root with a different first vowel sound."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm going to open an account at the bank on Monday.",
+            "fr": "Je vais ouvrir un compte à la banque lundi.",
+            "ar": "سأفتح حسابًا في البنك يوم الاثنين.",
+            "es": "Voy a [abrir una cuenta] en el banco el lunes.",
+            "ca": "Vaig a [obrir un compte] al banc dilluns.",
+            "it": "Vado a [aprire un conto] in banca lunedì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did you manage to open the account yesterday?",
+            "fr": "Tu as réussi à ouvrir le compte hier ?",
+            "ar": "هل نجحت في فتح الحساب أمس؟",
+            "es": "¿Conseguiste [abrir la cuenta] ayer?",
+            "ca": "Vas aconseguir [obrir el compte] ahir?",
+            "it": "Sei riuscito ad [aprire il conto] ieri?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.iban",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔢",
+      "gloss_en": "IBAN (international bank account number)",
+      "note": "Spanish, Catalan, Italian and French banks use the same IBAN. Spanish IBANs start with ES, Italian ones with IT. Give it in blocks of four when you say it out loud.",
+      "forms": {
+        "en": {
+          "lemma": "IBAN"
+        },
+        "fr": {
+          "lemma": "IBAN",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "آيبان",
+          "vocalized": "آيْبَان"
+        },
+        "es": {
+          "lemma": "IBAN",
+          "gender": "m",
+          "article": "el",
+          "ipa": "iˈβan"
+        },
+        "ca": {
+          "lemma": "IBAN",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "iˈβan"
+        },
+        "it": {
+          "lemma": "IBAN",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "iˈban"
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "es",
+          "type": "cognate",
+          "note": "Same acronym everywhere. Spanish speakers say it letter by letter, 'i-ba-en'."
+        },
+        {
+          "a": "en",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same acronym in Italy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you send me your IBAN for the rent?",
+            "fr": "Peux-tu m'envoyer ton IBAN pour le loyer ?",
+            "ar": "هل يمكنك أن ترسل لي رقم الآيبان الخاص بك من أجل الإيجار؟",
+            "es": "¿Me pasas tu [IBAN] para el alquiler?",
+            "ca": "Em passes el teu [IBAN] pel lloguer?",
+            "it": "Mi mandi il tuo [IBAN] per l'affitto?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please write your IBAN in capital letters, without spaces.",
+            "fr": "Écrivez votre IBAN en majuscules, sans espaces.",
+            "ar": "يرجى كتابة رقم الآيبان بالأحرف الكبيرة دون مسافات.",
+            "es": "Escriba su [IBAN] en mayúsculas y sin espacios.",
+            "ca": "Escriviu el vostre [IBAN] en majúscules i sense espais.",
+            "it": "Scriva il suo [IBAN] in maiuscolo e senza spazi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.pin",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔑",
+      "gloss_en": "PIN (card code)",
+      "note": "Your PIN is the secret code for your card. Keep it private: no bank employee will ever ask you for it.",
+      "forms": {
+        "en": {
+          "lemma": "PIN",
+          "alt": [
+            "PIN code"
+          ]
+        },
+        "fr": {
+          "lemma": "code PIN",
+          "gender": "m",
+          "article": "le",
+          "alt": [
+            "PIN"
+          ]
+        },
+        "ar": {
+          "lemma": "رقم سري",
+          "vocalized": "رَقْم سِرِّيّ"
+        },
+        "es": {
+          "lemma": "PIN",
+          "gender": "m",
+          "article": "el",
+          "ipa": "pin",
+          "alt": [
+            "código PIN"
+          ]
+        },
+        "ca": {
+          "lemma": "PIN",
+          "gender": "m",
+          "article": "el",
+          "ipa": "pin",
+          "alt": [
+            "codi PIN"
+          ]
+        },
+        "it": {
+          "lemma": "PIN",
+          "gender": "m",
+          "article": "il",
+          "ipa": "pin",
+          "alt": [
+            "codice PIN"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "es",
+          "type": "cognate",
+          "note": "Same acronym, personal identification number."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I forgot my PIN, so I couldn't pay.",
+            "fr": "J'ai oublié mon code PIN, donc je n'ai pas pu payer.",
+            "ar": "نسيت رقمي السري، لذلك لم أستطع الدفع.",
+            "es": "He olvidado el [PIN] y no he podido pagar.",
+            "ca": "He oblidat el [PIN] i no he pogut pagar.",
+            "it": "Ho dimenticato il [PIN] e non ho potuto pagare."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please enter your PIN on the keypad.",
+            "fr": "Veuillez composer votre code PIN sur le clavier.",
+            "ar": "يرجى إدخال رقمك السري على لوحة المفاتيح.",
+            "es": "Introduzca el [PIN] en el teclado, por favor.",
+            "ca": "Introduïu el [PIN] al teclat, si us plau.",
+            "it": "Inserisca il [PIN] sulla tastiera, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.transfer",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔁",
+      "gloss_en": "bank transfer",
+      "note": "Italian banks say 'bonifico' for a money transfer, not 'transferenza'. Ask for 'fare un bonifico'. Spain and Catalonia use 'transferencia' / 'transferència'.",
+      "forms": {
+        "en": {
+          "lemma": "transfer",
+          "alt": [
+            "bank transfer"
+          ]
+        },
+        "fr": {
+          "lemma": "virement",
+          "gender": "m",
+          "article": "le",
+          "plural": "virements",
+          "alt": [
+            "transfert"
+          ]
+        },
+        "ar": {
+          "lemma": "تحويل",
+          "vocalized": "تَحْوِيل",
+          "alt": [
+            "تحويل مصرفي"
+          ]
+        },
+        "es": {
+          "lemma": "transferencia",
+          "gender": "f",
+          "article": "la",
+          "plural": "transferencias",
+          "ipa": "tɾansfeɾˈenθja",
+          "alt": [
+            "transferencia bancaria"
+          ]
+        },
+        "ca": {
+          "lemma": "transferència",
+          "gender": "f",
+          "article": "la",
+          "plural": "transferències",
+          "ipa": "transfəˈɾɛnsiə"
+        },
+        "it": {
+          "lemma": "bonifico",
+          "gender": "m",
+          "article": "il",
+          "plural": "bonifici",
+          "ipa": "boˈniːfiko",
+          "alt": [
+            "bonifico bancario"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "transferencia / transferència: same word in both."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italy uses 'bonifico'. Do not say 'transferenza' for a bank transfer. Expect a different word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French says 'virement' for a bank transfer, a different root again."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll send you the money by bank transfer.",
+            "fr": "Je t'envoie l'argent par virement.",
+            "ar": "سأرسل لك المال عن طريق التحويل المصرفي.",
+            "es": "Te envío el dinero por [transferencia].",
+            "ca": "T'envio els diners per [transferència].",
+            "it": "Ti mando i soldi con un [bonifico]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Please pay by bank transfer, not in cash.",
+            "fr": "Merci de payer par virement, pas en espèces.",
+            "ar": "يرجى الدفع عن طريق التحويل المصرفي وليس نقدًا.",
+            "es": "Por favor, pague con [transferencia], no en efectivo.",
+            "ca": "Si us plau, pagueu amb [transferència], no en efectiu.",
+            "it": "Per favore, paghi con un [bonifico], non in contanti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.bank_branch",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏢",
+      "gloss_en": "bank branch",
+      "note": "Spain: 'oficina' or 'sucursal'. Italy: 'filiale' or 'agenzia'. In Italian, 'ufficio' means office, not a bank branch.",
+      "forms": {
+        "en": {
+          "lemma": "bank branch"
+        },
+        "fr": {
+          "lemma": "agence",
+          "gender": "f",
+          "article": "l'",
+          "plural": "agences",
+          "alt": [
+            "agence bancaire"
+          ]
+        },
+        "ar": {
+          "lemma": "فرع",
+          "vocalized": "فَرْع"
+        },
+        "es": {
+          "lemma": "sucursal",
+          "gender": "f",
+          "article": "la",
+          "plural": "sucursales",
+          "ipa": "sukuɾˈsal",
+          "alt": [
+            "oficina"
+          ]
+        },
+        "ca": {
+          "lemma": "sucursal",
+          "gender": "f",
+          "article": "la",
+          "plural": "sucursals",
+          "ipa": "sukuɾˈsal",
+          "alt": [
+            "oficina"
+          ]
+        },
+        "it": {
+          "lemma": "filiale",
+          "gender": "f",
+          "article": "la",
+          "plural": "filiali",
+          "ipa": "filiˈale",
+          "alt": [
+            "agenzia"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "oficina / filiale: no shared root. Italian 'agenzia' also works for a bank branch."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "false_friend",
+          "note": "French 'agence' is a bank branch. Spanish 'agencia' is an agency (travel, real estate), not a bank branch."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The branch on the corner closes at two on Saturdays.",
+            "fr": "L'agence du coin ferme à quatorze heures le samedi.",
+            "ar": "الفرع عند الزاوية يغلق في الثانية ظهرًا أيام السبت.",
+            "es": "La [sucursal] de la esquina cierra a las dos los sábados.",
+            "ca": "La [sucursal] de la cantonada tanca a les dues els dissabtes.",
+            "it": "La [filiale] all'angolo chiude alle due il sabato."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you know which branch is nearest the university?",
+            "fr": "Tu sais quelle agence est la plus proche de l'université ?",
+            "ar": "هل تعرف أي فرع هو الأقرب إلى الجامعة؟",
+            "es": "¿Sabes qué [sucursal] está más cerca de la universidad?",
+            "ca": "Saps quina [sucursal] queda més a prop de la universitat?",
+            "it": "Sai quale [filiale] è più vicina all'università?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.atm",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🏧",
+      "gloss_en": "ATM, cash machine",
+      "note": "Italians say 'bancomat' for the machine. It started as a brand name and became the everyday word. In Spain you want the 'cajero automático'.",
+      "forms": {
+        "en": {
+          "lemma": "ATM",
+          "alt": [
+            "cash machine",
+            "cashpoint"
+          ]
+        },
+        "fr": {
+          "lemma": "distributeur de billets",
+          "gender": "m",
+          "article": "le",
+          "plural": "distributeurs de billets",
+          "alt": [
+            "DAB"
+          ]
+        },
+        "ar": {
+          "lemma": "صراف آلي",
+          "vocalized": "صَرَّاف آلِيّ"
+        },
+        "es": {
+          "lemma": "cajero",
+          "gender": "m",
+          "article": "el",
+          "plural": "cajeros",
+          "ipa": "kaˈxeɾo",
+          "alt": [
+            "cajero automático"
+          ]
+        },
+        "ca": {
+          "lemma": "caixer",
+          "gender": "m",
+          "article": "el",
+          "plural": "caixers",
+          "ipa": "kəˈʃeɾ",
+          "alt": [
+            "caixer automàtic"
+          ]
+        },
+        "it": {
+          "lemma": "bancomat",
+          "gender": "m",
+          "article": "il",
+          "plural": "bancomat",
+          "ipa": "baŋkoˈmat",
+          "alt": [
+            "sportello automatico"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cajero and caixer both come from caja / caixa, 'cash box'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "cajero in Spain, bancomat in Italy. Italian 'cassiere' is a cashier in a shop, not a machine."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a cash machine near here?",
+            "fr": "Il y a un distributeur de billets près d'ici ?",
+            "ar": "هل يوجد صراف آلي قريب من هنا؟",
+            "es": "¿Hay un [cajero] cerca de aquí?",
+            "ca": "Hi ha un [caixer] per aquí a prop?",
+            "it": "C'è un [bancomat] qui vicino?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The machine ate my card, can you believe it?",
+            "fr": "La machine a avalé ma carte, tu y crois ?",
+            "ar": "ابتلع الصراف بطاقتي، هل تصدق ذلك؟",
+            "es": "El [cajero] se ha tragado mi tarjeta, ¿te lo puedes creer?",
+            "ca": "El [caixer] s'ha empassat la meva targeta, t'ho creus?",
+            "it": "Il [bancomat] si è mangiato la mia carta, ci credi?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.withdraw_cash",
+      "subtheme": "bank",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "💵",
+      "gloss_en": "to withdraw cash",
+      "note": "'Sacar dinero' is the everyday Spanish phrase. In Catalan, 'treure diners'. In Italy you 'prelevare' at the bancomat. 'Ritirare' also works.",
+      "forms": {
+        "en": {
+          "lemma": "withdraw cash"
+        },
+        "fr": {
+          "lemma": "retirer de l'argent"
+        },
+        "ar": {
+          "lemma": "سحب نقود",
+          "vocalized": "سَحْب نُقُود"
+        },
+        "es": {
+          "lemma": "sacar dinero",
+          "ipa": "saˈkaɾ diˈneɾo"
+        },
+        "ca": {
+          "lemma": "treure diners",
+          "ipa": "ˈtɾɛwɾə diˈnɛɾs"
+        },
+        "it": {
+          "lemma": "prelevare contanti",
+          "ipa": "preleˈvaːre konˈtanti"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'treure' (take out) is the everyday verb, not 'sacar'. Different verb, same idea."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "'Sacar' and 'prelevare' are different verbs. Italians also say 'ritirare'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to withdraw some cash before the market.",
+            "fr": "Je dois retirer de l'argent avant le marché.",
+            "ar": "أحتاج إلى سحب بعض النقود قبل السوق.",
+            "es": "Tengo que [sacar dinero] antes del mercado.",
+            "ca": "He de [treure diners] abans del mercat.",
+            "it": "Devo [prelevare contanti] prima del mercato."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can you withdraw some cash for me? I'll pay you back.",
+            "fr": "Tu peux retirer de l'argent pour moi ? Je te rembourse.",
+            "ar": "هل يمكنك أن تسحب لي بعض النقود؟ سأعيدها إليك.",
+            "es": "¿Me puedes [sacar dinero]? Te lo devuelvo luego.",
+            "ca": "Em pots [treure diners]? Te'ls torno després.",
+            "it": "Mi puoi [prelevare dei soldi]? Te li ridò dopo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.account_balance",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🧮",
+      "gloss_en": "account balance",
+      "note": "'Saldo' is the amount in your account in Spain, Catalonia and Italy. Careful: French 'soldes' means sales, not balance. Use 'solde' for the bank.",
+      "forms": {
+        "en": {
+          "lemma": "account balance",
+          "alt": [
+            "balance"
+          ]
+        },
+        "fr": {
+          "lemma": "solde",
+          "gender": "m",
+          "article": "le",
+          "plural": "soldes",
+          "alt": [
+            "solde du compte"
+          ]
+        },
+        "ar": {
+          "lemma": "رصيد",
+          "vocalized": "رَصِيد"
+        },
+        "es": {
+          "lemma": "saldo",
+          "gender": "m",
+          "article": "el",
+          "plural": "saldos",
+          "ipa": "ˈsalðo",
+          "alt": [
+            "saldo disponible"
+          ]
+        },
+        "ca": {
+          "lemma": "saldo",
+          "gender": "m",
+          "article": "el",
+          "plural": "saldos",
+          "ipa": "ˈsaɫdu"
+        },
+        "it": {
+          "lemma": "saldo",
+          "gender": "m",
+          "article": "il",
+          "plural": "saldi",
+          "ipa": "ˈsaldo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "A French speaker may think of 'soldes' (sales) when they see 'saldos'. Spanish 'saldo' is the balance only. Spanish sales are 'rebajas'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "saldo is the same word in Spanish and Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Check your balance before doing the shopping.",
+            "fr": "Vérifie ton solde avant de faire les courses.",
+            "ar": "تحقّق من رصيدك قبل أن تتسوّق.",
+            "es": "Mira tu [saldo] antes de hacer la compra.",
+            "ca": "Mira el teu [saldo] abans de fer la compra.",
+            "it": "Controlla il tuo [saldo] prima di fare la spesa."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Your balance is shown at the top of the banking app.",
+            "fr": "Votre solde s'affiche en haut de l'application.",
+            "ar": "يظهر رصيد حسابك في أعلى التطبيق.",
+            "es": "El [saldo] aparece en la parte superior de la aplicación.",
+            "ca": "El [saldo] apareix a la part de dalt de l'aplicació.",
+            "it": "Il [saldo] appare in alto nell'applicazione."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.bank_fee",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "💸",
+      "gloss_en": "bank fee, charge",
+      "note": "Spanish banks say 'comisión' for a fee. Italians use 'commissione' too. 'Spese' is the general word for costs. Ask 'Ci sono commissioni?' before you open the account.",
+      "forms": {
+        "en": {
+          "lemma": "bank charge",
+          "alt": [
+            "fee"
+          ]
+        },
+        "fr": {
+          "lemma": "frais bancaires",
+          "gender": "m",
+          "article": "les",
+          "alt": [
+            "frais"
+          ]
+        },
+        "ar": {
+          "lemma": "عمولة",
+          "vocalized": "عُمُولَة"
+        },
+        "es": {
+          "lemma": "comisión",
+          "gender": "f",
+          "article": "la",
+          "plural": "comisiones",
+          "ipa": "komiˈsjon"
+        },
+        "ca": {
+          "lemma": "comissió",
+          "gender": "f",
+          "article": "la",
+          "plural": "comissions",
+          "ipa": "kəmiˈsiu"
+        },
+        "it": {
+          "lemma": "commissione",
+          "gender": "f",
+          "article": "la",
+          "plural": "commissioni",
+          "ipa": "kommisˈsjoːne"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "comisión and commissione come from the same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French says 'frais' for bank charges. 'Commission' in French is the agent's cut, not your bank fee."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a monthly fee for this account?",
+            "fr": "Y a-t-il des frais mensuels pour ce compte ?",
+            "ar": "هل هناك عمولة شهرية على هذا الحساب؟",
+            "es": "¿Hay [comisión] mensual por esta cuenta?",
+            "ca": "Hi ha [comissió] mensual en aquest compte?",
+            "it": "C'è una [commissione] mensile per questo conto?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Why did they charge me a fee for the transfer?",
+            "fr": "Pourquoi on m'a facturé des frais pour le virement ?",
+            "ar": "لماذا فرضوا عليّ عمولة على التحويل؟",
+            "es": "¿Por qué me han cobrado [comisión] por la transferencia?",
+            "ca": "Per què m'han cobrat [comissió] per la transferència?",
+            "it": "Perché mi hanno addebitato una [commissione] per il bonifico?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.overdraft",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🔴",
+      "gloss_en": "overdraft, overdrawn account",
+      "note": "'Estar en descubierto' is to be overdrawn in Spain. Italian 'essere in scoperto' is the same idea. Overdraft fees are high, so check your balance first.",
+      "forms": {
+        "en": {
+          "lemma": "overdraft"
+        },
+        "fr": {
+          "lemma": "découvert",
+          "gender": "m",
+          "article": "le",
+          "plural": "découverts"
+        },
+        "ar": {
+          "lemma": "سحب على المكشوف",
+          "vocalized": "سَحْب عَلَى الْمَكْشُوف"
+        },
+        "es": {
+          "lemma": "descubierto",
+          "gender": "m",
+          "article": "el",
+          "plural": "descubiertos",
+          "ipa": "deskuˈβjeɾto"
+        },
+        "ca": {
+          "lemma": "descobert",
+          "gender": "m",
+          "article": "el",
+          "plural": "descoberts",
+          "ipa": "deskuˈβɛɾ"
+        },
+        "it": {
+          "lemma": "scoperto",
+          "gender": "m",
+          "article": "lo",
+          "plural": "scoperti",
+          "ipa": "skoˈpɛrto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "descubierto and découvert both mean 'uncovered', from Latin discooperire."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "scoperto is the same idea with a different prefix: 'uncovered' again."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My account went into overdraft after I paid the rent.",
+            "fr": "Mon compte est passé à découvert après le loyer.",
+            "ar": "دخل حسابي في السحب على المكشوف بعد دفع الإيجار.",
+            "es": "Mi cuenta se quedó en [descubierto] después del alquiler.",
+            "ca": "El meu compte va quedar en [descobert] després del lloguer.",
+            "it": "Il mio conto è finito in [scoperto] dopo l'affitto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.bank_statement",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📄",
+      "gloss_en": "bank statement",
+      "note": "'Extracto' is the monthly bank statement in Spain. Italians say 'estratto conto'. Universities and landlords often ask for a recent one as proof of income.",
+      "forms": {
+        "en": {
+          "lemma": "bank statement"
+        },
+        "fr": {
+          "lemma": "relevé",
+          "gender": "m",
+          "article": "le",
+          "plural": "relevés",
+          "alt": [
+            "relevé de compte"
+          ]
+        },
+        "ar": {
+          "lemma": "كشف حساب",
+          "vocalized": "كَشْف حِسَاب"
+        },
+        "es": {
+          "lemma": "extracto",
+          "gender": "m",
+          "article": "el",
+          "plural": "extractos",
+          "ipa": "eksˈtɾakto",
+          "alt": [
+            "extracto bancario"
+          ]
+        },
+        "ca": {
+          "lemma": "extracte",
+          "gender": "m",
+          "article": "l'",
+          "plural": "extractes",
+          "ipa": "əkˈstɾaktə"
+        },
+        "it": {
+          "lemma": "estratto conto",
+          "gender": "m",
+          "article": "l'",
+          "plural": "estratti conto",
+          "ipa": "eˈstratto ˈkonto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "extracto and estratto both come from Latin extractus."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French says 'relevé', a different word from 'extracto'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you send me my bank statement for last month?",
+            "fr": "Pourriez-vous m'envoyer mon relevé du mois dernier ?",
+            "ar": "هل يمكنك أن ترسل لي كشف حسابي للشهر الماضي؟",
+            "es": "¿Me puede enviar el [extracto] del mes pasado?",
+            "ca": "Me'n pot enviar l'[extracte] del mes passat?",
+            "it": "Mi può inviare l'[estratto conto] del mese scorso?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bank asked for a recent statement as proof of income.",
+            "fr": "La banque a demandé un relevé récent comme justificatif de revenus.",
+            "ar": "طلب البنك كشف حساب حديثًا كإثبات للدخل.",
+            "es": "El banco me pidió un [extracto] reciente como justificante de ingresos.",
+            "ca": "El banc em va demanar un [extracte] recent com a justificant d'ingressos.",
+            "it": "La banca mi ha chiesto un [estratto conto] recente come prova di reddito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "money.bank_app",
+      "subtheme": "bank",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📱",
+      "gloss_en": "banking app",
+      "note": "Most banks have an app with the same login as online banking. In Spain a text code (código SMS) usually confirms transfers.",
+      "forms": {
+        "en": {
+          "lemma": "banking app"
+        },
+        "fr": {
+          "lemma": "appli bancaire",
+          "gender": "f",
+          "article": "l'",
+          "plural": "applis bancaires",
+          "alt": [
+            "application bancaire"
+          ]
+        },
+        "ar": {
+          "lemma": "تطبيق البنك",
+          "vocalized": "تَطْبِيق الْبَنْك"
+        },
+        "es": {
+          "lemma": "app del banco",
+          "gender": "f",
+          "article": "la",
+          "plural": "apps del banco",
+          "ipa": "ap del ˈbaŋko",
+          "alt": [
+            "aplicación del banco"
+          ]
+        },
+        "ca": {
+          "lemma": "app del banc",
+          "gender": "f",
+          "article": "l'",
+          "plural": "apps del banc",
+          "ipa": "ap del ˈbaŋk",
+          "alt": [
+            "aplicació del banc"
+          ]
+        },
+        "it": {
+          "lemma": "app della banca",
+          "gender": "f",
+          "article": "l'",
+          "plural": "app della banca",
+          "ipa": "ap della ˈbaŋka",
+          "alt": [
+            "app bancaria"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "en",
+          "b": "es",
+          "type": "cognate",
+          "note": "'App' is the same word in English and Spanish."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French clips it to 'appli'. Spanish keeps 'app' or 'aplicación'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Did you check the banking app? The transfer arrived.",
+            "fr": "Tu as regardé l'appli bancaire ? Le virement est arrivé.",
+            "ar": "هل تفقدت تطبيق البنك؟ وصل التحويل.",
+            "es": "¿Has mirado la [app] del banco? Ya llegó la transferencia.",
+            "ca": "Has mirat l'[app] del banc? Ja ha arribat la transferència.",
+            "it": "Hai controllato l'[app] della banca? È arrivato il bonifico."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You can pay the rent directly in the banking app.",
+            "fr": "Vous pouvez payer le loyer directement depuis l'appli bancaire.",
+            "ar": "يمكنك دفع الإيجار مباشرة من تطبيق البنك.",
+            "es": "Puedes pagar el alquiler directamente desde la [app] del banco.",
+            "ca": "Pots pagar el lloguer directament des de l'[app] del banc.",
+            "it": "Puoi pagare l'affitto direttamente dall'[app] della banca."
+          }
+        }
+      ]
+    }
+  ]
+}

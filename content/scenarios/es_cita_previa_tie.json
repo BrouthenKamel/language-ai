@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "id": "es_cita_previa_tie",
+  "title_en": "Your appointment for the residence card",
+  "emoji": "🪪",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "admin",
+  "cefr": "B1",
+  "npc_role_en": "Civil servant at the foreigners' office (Oficina de Extranjería), checking your papers",
+  "npc_voice": "female",
+  "setting_en": "Tuesday, 10:20 a.m., a busy office with a ticket machine and rows of plastic chairs. Your name was called. A civil servant behind a glass window is checking your documents for the TIE (tarjeta de identidad de extranjero) appointment.",
+  "goal_en": "Confirm your appointment, hand over the right documents, and find out what happens next (fingerprints, then pick-up later).",
+  "culture_note_en": "Almost all official offices use usted, even between strangers of the same age. The TIE process is in two stages: an appointment to give your fingerprints (huellas) and a photo, then a separate date to collect the card. Bring the original documents and copies, and ask for the exact list before you go, because requirements change. 'Actualmente' means 'at present' (not 'actually'), a classic false friend for English speakers.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "Tengo cita para la TIE."
+      },
+      "en": "I have an appointment for the TIE."
+    },
+    {
+      "text": {
+        "es": "¿Me puede repetir la lista, por favor?"
+      },
+      "en": "Could you repeat the list for me, please?"
+    },
+    {
+      "text": {
+        "es": "¿Qué me falta?"
+      },
+      "en": "What am I missing?"
+    },
+    {
+      "text": {
+        "es": "¿Cuándo me dan las huellas?"
+      },
+      "en": "When do I give my fingerprints?"
+    },
+    {
+      "text": {
+        "es": "Perdone, tiene razón."
+      },
+      "en": "Sorry, you're right."
+    },
+    {
+      "text": {
+        "es": "Actualmente estoy empadronado en Madrid."
+      },
+      "en": "I'm currently registered in Madrid."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Buenos días. ¿Qué necesita?"
+      },
+      "en": "Good morning. What do you need?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenos días. Tengo cita a las diez y veinte para la TIE."
+          },
+          "en": "Good morning. I have an appointment at 10:20 for the TIE.",
+          "next": "docs",
+          "quality": "best",
+          "feedback_en": "Exactly what an officer expects. 'Cita' is an appointment with an office. It's not a date with a person, which is what the English 'citation' or 'cite' might suggest."
+        },
+        {
+          "text": {
+            "es": "Hola, vengo por lo de la tarjeta."
+          },
+          "en": "Hi, I'm here about the card thing.",
+          "next": "docs",
+          "quality": "ok",
+          "feedback_en": "Understood, but 'lo de' is casual. In an office, name the document: 'la TIE' or 'la tarjeta de residencia'."
+        },
+        {
+          "text": {
+            "es": "Oye, ¿tú sabes si me toca ya?"
+          },
+          "en": "Hey, do you know if it's my turn yet?",
+          "next": "tu_slip",
+          "quality": "wrong",
+          "feedback_en": "Tú with an official you don't know is too informal. Use usted: '¿Sabe si me toca ya?'. The verb form changes, so practise 'sabe' and 'tiene'."
+        }
+      ]
+    },
+    {
+      "id": "tu_slip",
+      "speaker": "npc",
+      "text": {
+        "es": "Aquí tratamos de usted, por favor. Bueno, ¿qué necesita?"
+      },
+      "en": "Here we use usted, please. Well, what do you need?",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone. Tengo cita a las diez y veinte para la TIE."
+          },
+          "en": "Sorry. I have an appointment at 10:20 for the TIE.",
+          "next": "docs",
+          "quality": "best",
+          "feedback_en": "Good repair. In official settings, 'perdone' followed by usted resets the tone at once."
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. ¿Trae el pasaporte, el resguardo de la cita y los documentos de la lista?"
+      },
+      "en": "OK. Have you brought your passport, the appointment slip and the documents on the list?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, aquí tiene el pasaporte, el resguardo y las copias."
+          },
+          "en": "Yes, here's the passport, the slip and the copies.",
+          "next": "huellas",
+          "quality": "best",
+          "feedback_en": "Clear and complete. 'Aquí tiene' is how you hand something over to an usted-speaker. Spanish has no word for 'voilà', so 'aquí tiene' does the job."
+        },
+        {
+          "text": {
+            "es": "¿Me puede repetir la lista, por favor? Creo que me falta una cosa."
+          },
+          "en": "Could you repeat the list for me, please? I think I'm missing something.",
+          "next": "missing",
+          "quality": "ok",
+          "feedback_en": "Honest and polite. 'Me falta' (I'm missing it) is the right verb: the object is the subject, like French 'il me manque'."
+        },
+        {
+          "text": {
+            "es": "¡Otra vez papeles! ¿Y para qué tanto papel?"
+          },
+          "en": "Papers again! And why all this paper?",
+          "next": "blunt",
+          "quality": "wrong",
+          "feedback_en": "Exasperation is understandable, but this tone reads as hostile. Officers see frustrated people all day. Acknowledge, then ask what you need."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues sin el justificante de empadronamiento no puedo seguir. Puede volver otro día con él."
+      },
+      "en": "Well, I can't go on without the registration certificate. You can come back another day with it.",
+      "choices": [
+        {
+          "text": {
+            "es": "Vale, entendido. Vuelvo con el justificante. Muchas gracias."
+          },
+          "en": "OK, understood. I'll come back with the certificate. Many thanks.",
+          "next": "end_partial",
+          "quality": "best",
+          "feedback_en": "Good. 'Entendido' is short and professional. Note 'volver' (to return) and 'vuelvo' as the first person singular."
+        }
+      ]
+    },
+    {
+      "id": "blunt",
+      "speaker": "npc",
+      "text": {
+        "es": "Entiendo que es pesado, pero es el procedimiento. ¿Quiere que le explique qué le falta?"
+      },
+      "en": "I understand it's tiring, but it's the procedure. Would you like me to explain what's missing?",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, tiene razón. Sí, por favor, explíqueme qué me falta."
+          },
+          "en": "Sorry, you're right. Yes, please, explain what I'm missing.",
+          "next": "huellas",
+          "quality": "best",
+          "feedback_en": "A calm recovery: admit the frustration was understandable, then ask. 'Explicar' (to explain) and 'explíqueme' are the same verb in its command form."
+        }
+      ]
+    },
+    {
+      "id": "huellas",
+      "speaker": "npc",
+      "text": {
+        "es": "Perfecto. Ahora le toman las huellas y la foto. Le daremos fecha para recoger la tarjeta."
+      },
+      "en": "Perfect. Now they'll take your fingerprints and photo. We'll give you a date to collect the card.",
+      "choices": [
+        {
+          "text": {
+            "es": "¿Cuándo me dan las huellas? ¿Y cuándo recojo la tarjeta?"
+          },
+          "en": "When do I give my fingerprints? And when do I collect the card?",
+          "next": "ct_ask",
+          "quality": "best",
+          "feedback_en": "Good questions. 'Recoger' (to collect) is different from 'cobrar' (to be paid). This is a common false friend with English 'recover'."
+        },
+        {
+          "text": {
+            "es": "¿Y eso es todo? ¿No hay nada más?"
+          },
+          "en": "And that's it? There's nothing else?",
+          "next": "ct_ask",
+          "quality": "ok",
+          "feedback_en": "Fine, but 'eso es todo' (that's all) works well. Ask 'what happens next' explicitly if you need to know the steps."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues ya está. Siéntese, que le llamamos. Tenga buen día."
+      },
+      "en": "That's it. Take a seat, we'll call you. Have a good day.",
+      "outcome": "success"
+    },
+    {
+      "id": "end_partial",
+      "speaker": "npc",
+      "text": {
+        "es": "Hasta luego. Siguiente, por favor."
+      },
+      "en": "See you. Next, please.",
+      "outcome": "partial"
+    },
+    {
+      "id": "ct_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Tiene alguna pregunta antes de salir?"
+      },
+      "en": "Do you have any questions before you leave?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, ¿cuándo me llaman para recoger la tarjeta?"
+          },
+          "en": "Yes, when will you call me to collect the card?",
+          "next": "ct_close",
+          "quality": "best",
+          "feedback_en": "Good closing question. 'Recoger' (collect) and 'llamar' (call) are the natural pair for this step."
+        },
+        {
+          "text": {
+            "es": "¿Pues qué me dice? ¿Ya está?"
+          },
+          "en": "So what are you telling me? Is that it?",
+          "next": "ct_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "ct_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, ¿me puede explicar otra vez el siguiente paso?"
+          },
+          "en": "Sorry, could you explain the next step once more?",
+          "next": "ct_close",
+          "quality": "best",
+          "feedback_en": "Asking politely for an explanation again is normal. Officers expect it, and it's better than guessing."
+        }
+      ]
+    },
+    {
+      "id": "ct_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues en unas semanas le llega un aviso. Hasta luego."
+      },
+      "en": "Well, in a few weeks a notice will reach you. See you.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Aviso' is a notice, and 'le llega' means it reaches you."
+        }
+      ]
+    }
+  ]
+}

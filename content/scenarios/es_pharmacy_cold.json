@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "id": "es_pharmacy_cold",
+  "title_en": "A cold at the pharmacy",
+  "emoji": "💊",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "health",
+  "cefr": "A1",
+  "npc_role_en": "Pharmacist at a neighbourhood farmacia in Madrid",
+  "npc_voice": "female",
+  "setting_en": "Tuesday, 6 p.m., a small pharmacy with a green cross sign. Behind the counter, boxes line the shelves. The pharmacist is calm and kind, and you are sneezing.",
+  "goal_en": "Explain your symptoms, ask for something for a cold, and check how to take it.",
+  "culture_note_en": "Pharmacists in Spain can advise on common ailments, and many medicines for colds are sold without a prescription (sin receta). Ask for 'algo para el resfriado' or 'para la tos'. In Spain you say 'estoy resfriado' (or informally 'estoy constipado') for a cold. 'Constipado' does not mean constipated here, so never use it for the bowels. 'Catarro' is also understood and is common for a runny nose and chest congestion.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "Tengo catarro desde ayer."
+      },
+      "en": "I've had a cold since yesterday."
+    },
+    {
+      "text": {
+        "es": "¿Me puede recomendar algo?"
+      },
+      "en": "Could you recommend something?"
+    },
+    {
+      "text": {
+        "es": "¿Lo tomo antes de comer?"
+      },
+      "en": "Do I take it before eating?"
+    },
+    {
+      "text": {
+        "es": "Me duele la garganta."
+      },
+      "en": "My throat hurts."
+    },
+    {
+      "text": {
+        "es": "Estoy resfriado, no constipado."
+      },
+      "en": "I have a cold, not constipation."
+    },
+    {
+      "text": {
+        "es": "¿Hay que pagar aparte?"
+      },
+      "en": "Do I pay extra for that?"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Buenas tardes. ¿En qué le puedo ayudar?"
+      },
+      "en": "Good afternoon. How can I help you?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenas tardes. Estoy resfriado desde ayer y tengo mucha tos. ¿Me puede recomendar algo?"
+          },
+          "en": "Good afternoon. I've had a cold since yesterday and a lot of cough. Could you recommend something?",
+          "next": "symptoms",
+          "quality": "best",
+          "feedback_en": "Excellent. 'Resfriado' is the everyday word for a cold in Spain. Note the 'desde ayer' pattern: the same as French 'depuis hier'."
+        },
+        {
+          "text": {
+            "es": "Tengo un constipado terrible, ¿qué tiene?"
+          },
+          "en": "I have a terrible cold, what do you have?",
+          "next": "constipado",
+          "quality": "wrong",
+          "feedback_en": "The false friend trap: in Spain 'constipado' means 'having a cold'. It's not French 'constipé' (constipated) and not English constipation. The pharmacist will understand, but you'll get some chuckles."
+        },
+        {
+          "text": {
+            "es": "Me encuentro mal, tengo tos."
+          },
+          "en": "I feel unwell, I have a cough.",
+          "next": "symptoms",
+          "quality": "ok",
+          "feedback_en": "Good. 'Me encuentro mal' is a neat, natural phrase for feeling unwell, very common in Spain."
+        }
+      ]
+    },
+    {
+      "id": "constipado",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Constipado? Ah, resfriado, ¿no? Vale, no pasa nada. Cuénteme, ¿qué síntomas tiene?"
+      },
+      "en": "A cold? Ah, a cold, right? OK, no problem. Tell me, what symptoms do you have?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, perdone, estoy resfriado. Me duele la garganta y tengo fiebre."
+          },
+          "en": "Yes, sorry, I have a cold. My throat hurts and I have a fever.",
+          "next": "advice",
+          "quality": "best",
+          "feedback_en": "Good repair. Using the right word and then listing symptoms shows you know what you're saying. 'Me duele' works like French 'j'ai mal', with the body part as the subject."
+        }
+      ]
+    },
+    {
+      "id": "symptoms",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. ¿Tiene fiebre o solo tos y mocos?"
+      },
+      "en": "OK. Do you have a fever, or just a cough and a runny nose?",
+      "choices": [
+        {
+          "text": {
+            "es": "Tengo un poco de fiebre y me duele la garganta."
+          },
+          "en": "I have a bit of a fever and my throat hurts.",
+          "next": "advice",
+          "quality": "best",
+          "feedback_en": "Clear. 'Un poco de' (a bit of) is a neat quantity phrase, and 'me duele la garganta' is the classic way to say a sore throat."
+        },
+        {
+          "text": {
+            "es": "Solo tos y mocos. Nada más."
+          },
+          "en": "Just a cough and a runny nose. Nothing else.",
+          "next": "advice",
+          "quality": "ok",
+          "feedback_en": "Good and efficient. 'Nada más' finishes the list, a chunk you'll use everywhere."
+        }
+      ]
+    },
+    {
+      "id": "advice",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues le recomiendo un jarabe para la tos y un sobre para el resfriado. Se toma antes de la cena, ¿vale?"
+      },
+      "en": "Well, I recommend a cough syrup and a sachet for the cold. You take it before dinner, OK?",
+      "choices": [
+        {
+          "text": {
+            "es": "¿Lo tomo antes de cenar? ¿Y hay que pagar aparte?"
+          },
+          "en": "Do I take it before dinner? And do I pay extra for it?",
+          "next": "pc_ask",
+          "quality": "best",
+          "feedback_en": "Smart questions. 'Sobre' is a sachet, and 'aparte' (separately) is a useful word for extra costs. Notice 'pagar aparte' versus 'pagar por'."
+        },
+        {
+          "text": {
+            "es": "Vale, perfecto."
+          },
+          "en": "OK, perfect.",
+          "next": "pc_ask",
+          "quality": "ok",
+          "feedback_en": "Fine, but checking the dose matters for medicine. Ask 'cuándo lo tomo' next time."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues ya está. Descanse, beba mucho líquido y que se mejore."
+      },
+      "en": "That's it. Rest, drink lots of fluids and get well soon.",
+      "outcome": "success"
+    },
+    {
+      "id": "pc_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Tiene alguna alergia o toma otra medicina?"
+      },
+      "en": "Do you have any allergies or take other medicine?",
+      "choices": [
+        {
+          "text": {
+            "es": "No, ninguna alergia. Solo tomo vitaminas."
+          },
+          "en": "No allergies. I only take vitamins.",
+          "next": "pc_close",
+          "quality": "best",
+          "feedback_en": "Clear. 'Ninguna' is the negative for a feminine noun, and 'solo' means 'only'."
+        },
+        {
+          "text": {
+            "es": "¿Y eso qué me importa a mí?"
+          },
+          "en": "And why does that matter to me?",
+          "next": "pc_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "pc_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Es para saber si puedo tomarlo sin problema."
+          },
+          "en": "It's to know whether I can take it without problems.",
+          "next": "pc_close",
+          "quality": "best",
+          "feedback_en": "Pharmacists ask for safety, not out of curiosity. Explaining why keeps the conversation friendly."
+        }
+      ]
+    },
+    {
+      "id": "pc_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Muy bien. Tómelo con agua y descanse. Que se mejore."
+      },
+      "en": "Very good. Take it with water and rest. Get well soon.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Que se mejore' is the phrase to wish someone a quick recovery."
+        }
+      ]
+    }
+  ]
+}

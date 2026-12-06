@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "id": "es_sim_card",
+  "title_en": "A SIM card at the phone shop",
+  "emoji": "📱",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "tech",
+  "cefr": "A1",
+  "npc_role_en": "Shop assistant at a mobile phone shop in Granada",
+  "npc_voice": "male",
+  "setting_en": "Friday afternoon, a bright phone shop on a busy street. Posters show smartphones and tariffs. The assistant is young, relaxed and talks fast.",
+  "goal_en": "Buy a prepaid SIM card (tarjeta SIM) with data, and check that it works before you leave.",
+  "culture_note_en": "In Spain, a prepaid SIM (tarjeta prepago) is the simplest choice for a student: no contract, you top up when you need to. Shops ask for your passport or NIE to register the line. 'Datos' means mobile data, and a 'bono' is a package. Phone numbers are nine digits. Many people say 'el móvil' (not 'el celular'), and 'cobertura' means signal.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "Quiero una tarjeta SIM con datos."
+      },
+      "en": "I'd like a SIM card with data."
+    },
+    {
+      "text": {
+        "es": "¿Tiene cobertura aquí?"
+      },
+      "en": "Is there signal here?"
+    },
+    {
+      "text": {
+        "es": "¿Cómo recargo el saldo?"
+      },
+      "en": "How do I top up the balance?"
+    },
+    {
+      "text": {
+        "es": "¿Me lo puede poner?"
+      },
+      "en": "Could you set it up for me?"
+    },
+    {
+      "text": {
+        "es": "Mi número es el seis, seis, seis..."
+      },
+      "en": "My number is 6, 6, 6..."
+    },
+    {
+      "text": {
+        "es": "Vale, me lo quedo."
+      },
+      "en": "OK, I'll take it."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "¡Hola! ¿Qué te pongo? ¿Un móvil nuevo o solo la tarjeta?"
+      },
+      "en": "Hi! What can I do for you? A new phone or just the card?",
+      "choices": [
+        {
+          "text": {
+            "es": "Hola, solo quiero una tarjeta SIM con datos, por favor."
+          },
+          "en": "Hi, I only want a SIM card with data, please.",
+          "next": "plan",
+          "quality": "best",
+          "feedback_en": "Clear and polite. Shops in Spain often use tú with customers their own age, so you can match that. 'Datos' (data) is the same word for 'data' as in French 'données' but means mobile internet here."
+        },
+        {
+          "text": {
+            "es": "Quiero el móvil con internet y con mucha llamada."
+          },
+          "en": "I want the phone with internet and lots of calls.",
+          "next": "plan",
+          "quality": "ok",
+          "feedback_en": "Understood. 'Móvil' is the phone, and 'llamada' is a call. A more natural phrasing would be 'con muchas llamadas', plural, but the meaning gets across."
+        },
+        {
+          "text": {
+            "es": "Quiero una tarjeta de móvil, la que tenga cobertura de Internet."
+          },
+          "en": "I want a phone card, the one with Internet coverage.",
+          "next": "plan",
+          "quality": "wrong",
+          "feedback_en": "A false-friend trap: 'cobertura' is the phone signal, not 'coverage' in the insurance sense. Ask 'Tiene buena cobertura?' for signal, and 'con datos' for internet."
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, tenemos prepago con veinte gigas, o con datos ilimitados si recargas más. ¿Cuál te interesa?"
+      },
+      "en": "OK, we have prepaid with twenty gigs, or unlimited data if you top up more. Which one interests you?",
+      "choices": [
+        {
+          "text": {
+            "es": "El prepago con veinte gigas. ¿Cómo recargo el saldo?"
+          },
+          "en": "The prepaid with twenty gigs. How do I top up the balance?",
+          "next": "topup",
+          "quality": "best",
+          "feedback_en": "Smart: you ask about the way you'll pay later. 'Recargar' (top up) is the everyday verb for prepaid. In French you'd say 'recharger', which works the same way."
+        },
+        {
+          "text": {
+            "es": "Lo que sea más barato, la verdad."
+          },
+          "en": "Whatever's cheapest, honestly.",
+          "next": "topup",
+          "quality": "ok",
+          "feedback_en": "Fine. Ask the assistant to explain the 'bono' so you don't end up with a monthly fee you didn't expect."
+        }
+      ]
+    },
+    {
+      "id": "topup",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues en la app o en cualquier estanco, o con el móvil. Te lo registro con el pasaporte, ¿vale?"
+      },
+      "en": "Well, in the app, at any tobacconist's, or on the phone. I'll register it with your passport, OK?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, vale. Aquí tienes el pasaporte."
+          },
+          "en": "Yes, OK. Here's my passport.",
+          "next": "signal",
+          "quality": "best",
+          "feedback_en": "Natural. 'Vale' is a fine reply in Spain. The tú here is correct because he used tú first."
+        },
+        {
+          "text": {
+            "es": "¿Y no me pides el DNI? Es que lo tengo en casa."
+          },
+          "en": "Don't you need my ID card? I have it at home.",
+          "next": "signal",
+          "quality": "ok",
+          "feedback_en": "Good question. Foreigners usually register with the passport or NIE. 'Es que' gives the reason naturally, like French 'c'est que'."
+        }
+      ]
+    },
+    {
+      "id": "signal",
+      "speaker": "npc",
+      "text": {
+        "es": "Listo. Pruébalo, a ver si tienes cobertura. ¿Te funciona?"
+      },
+      "en": "Done. Try it, let's see if you have signal. Does it work?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, tengo cobertura. ¡Perfecto! Me lo quedo."
+          },
+          "en": "Yes, I have signal. Perfect! I'll take it.",
+          "next": "sc_ask",
+          "quality": "best",
+          "feedback_en": "Great. 'A ver' (let's see) is a very useful filler, and 'me lo quedo' is the natural way to say you'll take it."
+        },
+        {
+          "text": {
+            "es": "No, no va. ¿Me lo puedes poner otra vez?"
+          },
+          "en": "No, it's not working. Could you set it up again for me?",
+          "next": "sc_ask",
+          "quality": "ok",
+          "feedback_en": "Fine. 'Poner' is used here for setting up the line, which is a common shop phrase."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "¡Genial! Ya estás conectado. Que disfrutes de los datos."
+      },
+      "en": "Great! You're connected now. Enjoy the data.",
+      "outcome": "success"
+    },
+    {
+      "id": "sc_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Quieres que te ponga también la funda y el protector de pantalla?"
+      },
+      "en": "Do you want me to add a case and a screen protector too?",
+      "choices": [
+        {
+          "text": {
+            "es": "No, gracias, solo la tarjeta. ¿Puedo cambiarla después?"
+          },
+          "en": "No thanks, just the card. Can I change it later?",
+          "next": "sc_close",
+          "quality": "best",
+          "feedback_en": "Good. 'Cambiar' works for plans, and 'después' is a clear time word."
+        },
+        {
+          "text": {
+            "es": "¡Pues claro! Me llevo lo que sea, ¿no?"
+          },
+          "en": "Of course! I'll take whatever, right?",
+          "next": "sc_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "sc_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Pues a ver cuánto cuesta. Me llevo la tarjeta."
+          },
+          "en": "Well, let's see how much it costs. I'll take the card.",
+          "next": "sc_close",
+          "quality": "best",
+          "feedback_en": "Asking the price first is the smart move. 'A ver' (let's see) is a good filler here."
+        }
+      ]
+    },
+    {
+      "id": "sc_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Perfecto, ya tienes todo. Disfruta de la conexión."
+      },
+      "en": "Perfect, you have everything. Enjoy the connection.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Disfruta' is the friendly way to close a sale."
+        }
+      ]
+    }
+  ]
+}

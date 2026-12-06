@@ -1,0 +1,1635 @@
+{
+  "schema_version": 1,
+  "theme": "verbs",
+  "concepts": [
+    {
+      "id": "verbs.go",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🚶",
+      "gloss_en": "to go (to a place)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Irregular in all three: Spanish voy, vas, va, vamos, vais, van. Catalan vaig, vas, va, anem, aneu, van (the 'vaig' form is the one to memorise). Italian vado, vai, va, andiamo, andate, vanno. Spanish 'ir' is never 'andar' (that's to walk). Use 'ir a' + place: 'voy a casa'. In Barcelona 'anar a' is also the future: 'vaig a estudiar' (I'm going to study).",
+      "forms": {
+        "en": {
+          "lemma": "to go"
+        },
+        "fr": {
+          "lemma": "aller"
+        },
+        "ar": {
+          "lemma": "ذهب",
+          "vocalized": "ذَهَبَ"
+        },
+        "es": {
+          "lemma": "ir",
+          "ipa": "iɾ",
+          "alt": [
+            "voy",
+            "vas",
+            "va",
+            "vamos"
+          ]
+        },
+        "ca": {
+          "lemma": "anar",
+          "ipa": "əˈna",
+          "alt": [
+            "vaig",
+            "vas",
+            "va",
+            "anem"
+          ]
+        },
+        "it": {
+          "lemma": "andare",
+          "ipa": "anˈdaːre",
+          "alt": [
+            "vado",
+            "vai",
+            "va",
+            "andiamo"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French aller (go) is irregular in the same way as ir: je vais, tu vas. Don't expect a cognate match with Spanish 'ir'. Only the vowels of 'voy' / 'vais' are shared."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'anar' is what you say in Barcelona. 'Ir' sounds foreign to a local speaker. The Catalan 'vaig' is the same as the Italian 'vado' in form, not Spanish."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian andare (go) and Spanish andar (walk) look alike but mean different things. See 'walk' below."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's go to the market before it closes.",
+            "fr": "Allons au marché avant qu'il ferme.",
+            "ar": "هيا نذهب إلى السوق قبل أن يغلق.",
+            "es": "[Vamos] al mercado antes de que cierre.",
+            "ca": "[Anem] al mercat abans que tanqui.",
+            "it": "[Andiamo] al mercato prima che chiuda."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where are you going? To the bank, I'll be back soon.",
+            "fr": "Tu vas où ? À la banque, je reviens tout de suite.",
+            "ar": "إلى أين تذهب؟ إلى البنك، سأعود حالًا.",
+            "es": "¿Adónde [vas]? Al banco, vuelvo enseguida.",
+            "ca": "On [vas]? Al banc, torno de seguida.",
+            "it": "Dove [vai]? In banca, torno subito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.come",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🙋",
+      "gloss_en": "to come (towards the speaker)",
+      "packs": [
+        "first_72h",
+        "campus_week1"
+      ],
+      "note": "Spanish venir is irregular (vengo, vienes, viene). Catalan 'venir' is conjugated 'vinc, véns, ve'. Italian venire (vengo, vieni). Use venir for coming to where you are, ir for going away from it. 'Vengo de' is 'I've come from' or 'I'm from' in a sentence about origin. 'Ven' is the informal command.",
+      "forms": {
+        "en": {
+          "lemma": "to come"
+        },
+        "fr": {
+          "lemma": "venir"
+        },
+        "ar": {
+          "lemma": "جاء",
+          "vocalized": "جَاءَ"
+        },
+        "es": {
+          "lemma": "venir",
+          "ipa": "beˈniɾ",
+          "alt": [
+            "vengo",
+            "vienes"
+          ]
+        },
+        "ca": {
+          "lemma": "venir",
+          "ipa": "bəˈni",
+          "alt": [
+            "vinc",
+            "véns"
+          ]
+        },
+        "it": {
+          "lemma": "venire",
+          "ipa": "veˈniːre",
+          "alt": [
+            "vengo",
+            "vieni"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "venir / venire: same Latin root and near-identical form. 'Vengo' is the same in both."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "venir / venir: same word in French. 'Viens' (tu) is the French command, as in Spanish 'ven'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you come to the registration office with me tomorrow?",
+            "fr": "Tu peux venir avec moi au bureau demain ?",
+            "ar": "هل يمكنك أن تأتي معي إلى المكتب غدًا؟",
+            "es": "¿Puedes [venir] conmigo a la oficina mañana?",
+            "ca": "Pots [venir] amb mi a l'oficina demà?",
+            "it": "Puoi [venire] con me all'ufficio domani?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come in, the door is open.",
+            "fr": "Viens, la porte est ouverte.",
+            "ar": "تعال، الباب مفتوح.",
+            "es": "[Ven], la puerta está abierta.",
+            "ca": "[Vine], la porta és oberta.",
+            "it": "[Vieni], la porta è aperta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.arrive",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛬",
+      "gloss_en": "to arrive (reach a place)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish llegar takes 'a' before a place: 'llegar a Madrid', 'llegar al piso'. Catalan 'arribar' is the everyday word, and 'llegar' is not used in Barcelona. Italian 'arrivare' is the same with 'a' or 'in' (arrivare a Roma). Note the French 'arriver' is the Italian/Catalan cousin.",
+      "forms": {
+        "en": {
+          "lemma": "to arrive"
+        },
+        "fr": {
+          "lemma": "arriver"
+        },
+        "ar": {
+          "lemma": "وصل",
+          "vocalized": "وَصَلَ"
+        },
+        "es": {
+          "lemma": "llegar",
+          "ipa": "ʎeˈɣaɾ",
+          "alt": [
+            "llego",
+            "llegué"
+          ]
+        },
+        "ca": {
+          "lemma": "arribar",
+          "ipa": "əɾiˈβa",
+          "alt": [
+            "arribo",
+            "arribes"
+          ]
+        },
+        "it": {
+          "lemma": "arrivare",
+          "ipa": "arriˈvaːre",
+          "alt": [
+            "arrivo",
+            "arrivi"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "ad ripam",
+          "gloss": "to the shore or bank",
+          "note": "Arrive / arribar / arrivare come from a Latin phrase meaning 'to the river bank', a sailor's word for reaching land.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish llegar vs Catalan arribar. Don't say 'llegar' in Barcelona, they'll understand but 'arribar' is correct."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "arribar ~ arriver. Same word family as Italian 'arrivare'. A useful bridge through French."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What time did you arrive at the flat?",
+            "fr": "À quelle heure es-tu arrivé à l'appartement ?",
+            "ar": "في أي ساعة وصلت إلى الشقة؟",
+            "es": "¿A qué hora [llegaste] al piso?",
+            "ca": "A quina hora [vas arribar] al pis?",
+            "it": "A che ora [sei arrivato] all'appartamento?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The bus arrives in five minutes.",
+            "fr": "Le bus arrive dans cinq minutes.",
+            "ar": "تصل الحافلة بعد خمس دقائق.",
+            "es": "El autobús [llega] en cinco minutos.",
+            "ca": "L'autobús [arriba] d'aquí a cinc minuts.",
+            "it": "L'autobus [arriva] tra cinque minuti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.go_out",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🚪",
+      "gloss_en": "to go out, to leave (a place), to set out",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "Spanish 'salir' means to go out, to leave a place, and for a train or bus to depart. 'Salir de casa' = leave home. 'Salir con alguien' = to date someone. Catalan 'sortir' is the same idea ('sortir amb algú'). Italian 'uscire' is the normal Italian 'go out'. Be careful: the Italian 'salire' is NOT 'go out' (it's 'go up'). Keep these two Italian verbs separate.",
+      "forms": {
+        "en": {
+          "lemma": "to go out"
+        },
+        "fr": {
+          "lemma": "sortir"
+        },
+        "ar": {
+          "lemma": "خرج",
+          "vocalized": "خَرَجَ"
+        },
+        "es": {
+          "lemma": "salir",
+          "ipa": "saˈliɾ",
+          "alt": [
+            "salgo",
+            "sales"
+          ]
+        },
+        "ca": {
+          "lemma": "sortir",
+          "ipa": "suɾˈti",
+          "alt": [
+            "surto",
+            "surts"
+          ]
+        },
+        "it": {
+          "lemma": "uscire",
+          "ipa": "uʃˈʃiːre",
+          "alt": [
+            "esco",
+            "esci"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish 'salir' (go out) vs Italian 'salire' (go UP, or get on a bus). 'Salgo' in Italian means 'I go up'. For 'go out' in Italian, say 'esco' (uscire)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'sortir' and French 'sortir' are the same word. Spanish 'salir' is a different root. Don't say 'sortir' in Spanish."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "sortir ~ sortir: identical in Catalan and French, from Latin 'surgere' via 'sortir'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's go out for a drink on Friday.",
+            "fr": "On sort prendre un verre vendredi ?",
+            "ar": "هيا نخرج لشرب شيء ما يوم الجمعة.",
+            "es": "Vamos a [salir] a tomar algo el viernes.",
+            "ca": "Anem a [sortir] a fer una copa divendres.",
+            "it": "Andiamo a [uscire] per un aperitivo venerdì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm going out, back before dinner.",
+            "fr": "Je sors, je reviens avant le dîner.",
+            "ar": "سأخرج، وسأعود قبل العشاء.",
+            "es": "Me [salgo], vuelvo antes de cenar.",
+            "ca": "[Surto], torno abans de sopar.",
+            "it": "[Esco], torno prima di cena."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.enter",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🚶‍♀️",
+      "gloss_en": "to enter, to come in, to go in",
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
+      "note": "'Entrar' is the same in Spanish and Catalan and Italian (entrare). In a building, 'entrar en' is used: 'entrar en el edificio'. Catalan usually says 'entrar a' or 'entrar dins'. Use it for buildings, rooms, shops. 'Pase' (come in) is the polite Spanish invitation in offices.",
+      "forms": {
+        "en": {
+          "lemma": "to enter"
+        },
+        "fr": {
+          "lemma": "entrer"
+        },
+        "ar": {
+          "lemma": "دخل",
+          "vocalized": "دَخَلَ"
+        },
+        "es": {
+          "lemma": "entrar",
+          "ipa": "enˈtɾaɾ",
+          "alt": [
+            "entro",
+            "entra"
+          ]
+        },
+        "ca": {
+          "lemma": "entrar",
+          "ipa": "ənˈtɾa",
+          "alt": [
+            "entro",
+            "entra"
+          ]
+        },
+        "it": {
+          "lemma": "entrare",
+          "ipa": "enˈtraːre",
+          "alt": [
+            "entro",
+            "entra"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "entrar: same word in Spanish and Catalan, and in French 'entrer' and Italian 'entrare'. Four-way cognate, so the cheapest verb in this list."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Enter the building through the side door.",
+            "fr": "Entre par la porte latérale de l'immeuble.",
+            "ar": "ادخل من الباب الجانبي للعمارة.",
+            "es": "[Entra] por la puerta lateral del edificio.",
+            "ca": "[Entra] per la porta lateral de l'edifici.",
+            "it": "[Entra] dalla porta laterale dell'edificio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I come in? I'm just dropping off the keys.",
+            "fr": "Je peux entrer ? Je viens juste apporter les clés.",
+            "ar": "هل يمكنني الدخول؟ فقط أحضر المفاتيح.",
+            "es": "¿Puedo [entrar]? Solo traigo las llaves.",
+            "ca": "Puc [entrar]? Només porto les claus.",
+            "it": "Posso [entrare]? Porto solo le chiavi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.go_up",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "⬆️",
+      "gloss_en": "to go up, to climb, to get on (bus, train)",
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
+      "note": "Spanish 'subir' means both 'go up' and 'get on' (subir al autobús). Catalan 'pujar' and Italian 'salire' are the same idea. Italian 'salire sul bus' is 'get on the bus', so Italian 'salire' is the sibling trap with Spanish 'salir'. Don't confuse 'subir' (up) with 'bajar' (down, get off).",
+      "forms": {
+        "en": {
+          "lemma": "to go up"
+        },
+        "fr": {
+          "lemma": "monter"
+        },
+        "ar": {
+          "lemma": "صعد",
+          "vocalized": "صَعِدَ"
+        },
+        "es": {
+          "lemma": "subir",
+          "ipa": "suˈβiɾ",
+          "alt": [
+            "subo",
+            "sube"
+          ]
+        },
+        "ca": {
+          "lemma": "pujar",
+          "ipa": "puˈdʒa",
+          "alt": [
+            "puja",
+            "pugem"
+          ]
+        },
+        "it": {
+          "lemma": "salire",
+          "ipa": "saˈliːre",
+          "alt": [
+            "salgo",
+            "sali"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'subir' and Italian 'salire' both mean 'go up' and 'get on', but they're different roots. Watch the reverse trap: Spanish 'salir' = go out, Italian 'salire' = go up."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'pujar' is the word you'll hear in Barcelona: 'puja al bus' (get on the bus). Don't say 'suba' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'monter' (go up, get on) is the cousin of Italian 'montare'. Don't copy the French word for Spanish."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We need to go up to the third floor.",
+            "fr": "Il faut monter au troisième étage.",
+            "ar": "علينا أن نصعد إلى الطابق الثالث.",
+            "es": "Tenemos que [subir] al tercer piso.",
+            "ca": "Hem de [pujar] al tercer pis.",
+            "it": "Dobbiamo [salire] al terzo piano."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Get on the bus at the front, not the back.",
+            "fr": "Monte par la porte avant, pas par l'arrière.",
+            "ar": "اصعد من الباب الأمامي، لا من الخلفي.",
+            "es": "[Sube] por la puerta de delante, no por la de atrás.",
+            "ca": "[Puja] per la porta davant, no per la de darrere.",
+            "it": "[Sali] dalla porta davanti, non da quella dietro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.go_down",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "⬇️",
+      "gloss_en": "to go down, to get off (bus, train)",
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
+      "note": "'Bajar' means to go down and to get off: 'bajo en la próxima' (I'm getting off at the next stop). Catalan 'baixar' is the same word with a different vowel. Italian 'scendere' (from Latin descendere) is the right verb for getting off a bus: 'scendo alla prossima'. 'Bajo' in Spanish is also 'short' or 'low', a different adjective.",
+      "forms": {
+        "en": {
+          "lemma": "to go down"
+        },
+        "fr": {
+          "lemma": "descendre"
+        },
+        "ar": {
+          "lemma": "نزل",
+          "vocalized": "نَزَلَ"
+        },
+        "es": {
+          "lemma": "bajar",
+          "ipa": "baˈxaɾ",
+          "alt": [
+            "bajo",
+            "baja"
+          ]
+        },
+        "ca": {
+          "lemma": "baixar",
+          "ipa": "bəˈʃa",
+          "alt": [
+            "baixo",
+            "baixa"
+          ]
+        },
+        "it": {
+          "lemma": "scendere",
+          "ipa": "ʃˈʃɛndere",
+          "alt": [
+            "scendo",
+            "scendi"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "bassus",
+          "gloss": "low, short",
+          "note": "Spanish bajar and Catalan baixar come from the adjective 'low' (bajo / baix), so 'going down' is 'becoming low'.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "bajar ~ baixar: same root, same meaning. Catalan spells it with 'x' and it's the same sound."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'scendere' for 'go down' and 'get off'. Spanish uses 'bajar' for both. Don't say 'bajare' in Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm getting off at the next stop.",
+            "fr": "Je descends au prochain arrêt.",
+            "ar": "سأنزل في المحطة القادمة.",
+            "es": "Me [bajo] en la próxima parada.",
+            "ca": "Me'n [baixo] a la pròxima parada.",
+            "it": "[Scendo] alla prossima fermata."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Go down the stairs and turn left.",
+            "fr": "Descends les escaliers et tourne à gauche.",
+            "ar": "انزل الدرج واستدر إلى اليسار.",
+            "es": "[Baja] las escaleras y gira a la izquierda.",
+            "ca": "[Baixa] les escales i gira a l'esquerra.",
+            "it": "[Scendi] le scale e gira a sinistra."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.return",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "↩️",
+      "gloss_en": "to return, to come back, to go back",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'volver' (vuelvo, vuelves) means come back or go back, and is also used in 'volver a + infinitive' = to do again. Catalan 'tornar' works the same way, and 'tornar a + infinitive' is common too. Italian 'tornare' is the same. Don't use volver to mean 'give back' (that's devolver).",
+      "forms": {
+        "en": {
+          "lemma": "to return"
+        },
+        "fr": {
+          "lemma": "revenir",
+          "alt": [
+            "retourner"
+          ]
+        },
+        "ar": {
+          "lemma": "عاد",
+          "vocalized": "عَادَ"
+        },
+        "es": {
+          "lemma": "volver",
+          "ipa": "bolˈβeɾ",
+          "alt": [
+            "vuelvo",
+            "vuelves"
+          ]
+        },
+        "ca": {
+          "lemma": "tornar",
+          "ipa": "tuɾˈna",
+          "alt": [
+            "torno",
+            "tornes"
+          ]
+        },
+        "it": {
+          "lemma": "tornare",
+          "ipa": "torˈnaːre",
+          "alt": [
+            "torno",
+            "torni"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'volver' and Catalan 'tornar' mean the same thing but are different words. In Catalan, 'tornar' is also used for 'do again' ('torno a llegar tard')."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "'Tornare' is the Italian cousin of Catalan 'tornar'. Spanish 'volver' is not a match for Italian 'volere' (want)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll come back on Monday to pick up the keys.",
+            "fr": "Je reviendrai lundi chercher les clés.",
+            "ar": "سأعود يوم الاثنين لأخذ المفاتيح.",
+            "es": "[Volveré] el lunes a por las llaves.",
+            "ca": "[Tornaré] dilluns a buscar les claus.",
+            "it": "[Tornerò] lunedì a prendere le chiavi."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll be back in an hour, don't leave.",
+            "fr": "Je reviens dans une heure, ne pars pas.",
+            "ar": "سأعود بعد ساعة، لا ترحل.",
+            "es": "[Vuelvo] en una hora, no te vayas.",
+            "ca": "[Torno] en una hora, no te'n vagis.",
+            "it": "[Torno] tra un'ora, non andartene."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.leave",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👋",
+      "gloss_en": "to leave, to go away (me voy = I'm off)",
+      "packs": [
+        "first_72h",
+        "bar_cafe"
+      ],
+      "note": "'Irse' is the everyday 'leave': 'me voy' (I'm off), 'nos vamos' (we're going). It's always reflexive. Catalan 'anar-se'n' (me'n vaig, te'n vas) is the same. Italian 'andarsene' (me ne vado) also. Don't use 'irse' for leaving a thing behind: that's 'dejar' (see daily actions).",
+      "forms": {
+        "en": {
+          "lemma": "to leave"
+        },
+        "fr": {
+          "lemma": "partir",
+          "alt": [
+            "s'en aller"
+          ]
+        },
+        "ar": {
+          "lemma": "انصرف",
+          "vocalized": "اِنْصَرَفَ"
+        },
+        "es": {
+          "lemma": "irse",
+          "ipa": "iɾse",
+          "alt": [
+            "me voy",
+            "marcharse"
+          ]
+        },
+        "ca": {
+          "lemma": "anar-se'n",
+          "ipa": "əˈnasən",
+          "alt": [
+            "me'n vaig",
+            "marxar"
+          ]
+        },
+        "it": {
+          "lemma": "andarsene",
+          "ipa": "anˈdarsene",
+          "alt": [
+            "me ne vado",
+            "partire"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'anar-se'n' (me'n vaig) is the Barcelona way to say 'I'm off'. Spanish 'irse' has the same structure with a different root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French 's'en aller' is the same structure as 'irse': 'je m'en vais' = 'me voy'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What time do you leave for work?",
+            "fr": "À quelle heure pars-tu au travail ?",
+            "ar": "في أي ساعة تنصرف إلى العمل؟",
+            "es": "¿A qué hora [te vas] al trabajo?",
+            "ca": "A quina hora [te'n vas] a la feina?",
+            "it": "A che ora [te ne vai] al lavoro?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm off, see you tomorrow!",
+            "fr": "Je m'en vais, à demain !",
+            "ar": "سأنصرف الآن، أراك غدًا!",
+            "es": "¡Me [voy], nos vemos mañana!",
+            "ca": "Me'n [vaig], ens veiem demà!",
+            "it": "Me ne [vado], ci vediamo domani!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.walk",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥾",
+      "gloss_en": "to walk (on foot)",
+      "packs": [
+        "first_72h",
+        "emergency"
+      ],
+      "note": "The big Spanish trap: 'andar' means to WALK, while Italian 'andare' means to GO. So 'andamos' is 'we walk', but 'andiamo' is 'let's go'. Catalan 'caminar' and Italian 'camminare' are the strict 'walk' words. 'A pie' (on foot) and 'andando' (walking) are common. In Spain 'ir andando' = walk there.",
+      "forms": {
+        "en": {
+          "lemma": "to walk"
+        },
+        "fr": {
+          "lemma": "marcher"
+        },
+        "ar": {
+          "lemma": "مشى",
+          "vocalized": "مَشَى"
+        },
+        "es": {
+          "lemma": "andar",
+          "ipa": "anˈdaɾ",
+          "alt": [
+            "ando",
+            "caminar"
+          ]
+        },
+        "ca": {
+          "lemma": "caminar",
+          "ipa": "kəmiˈna",
+          "alt": [
+            "camino",
+            "anar a peu"
+          ]
+        },
+        "it": {
+          "lemma": "camminare",
+          "ipa": "kammiˈnaːre",
+          "alt": [
+            "cammino",
+            "andare a piedi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish 'andar' = to walk; Italian 'andare' = to go. 'Andiamo' means let's go, not let's walk. For 'walk' in Italian, say 'camminare'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'anar' (go) is not 'andar' (walk). In Barcelona 'caminar' is the verb for walking, and 'anar a peu' is also common."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "French 'marcher' is 'to walk' and it's also 'to work' (in the sense of something that works). Spanish 'andar' is the walk verb, not 'marchar'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's twenty minutes on foot, so we'll walk.",
+            "fr": "C'est à vingt minutes à pied, on va marcher.",
+            "ar": "إنها عشرون دقيقة على الأقدام، لذا سنمشي.",
+            "es": "Son veinte minutos a pie, así que [andamos].",
+            "ca": "Són vint minuts a peu, així que [caminem].",
+            "it": "Sono venti minuti a piedi, quindi [camminiamo]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I walk to university every morning; it's good for me.",
+            "fr": "Je marche jusqu'à l'université chaque matin, ça me fait du bien.",
+            "ar": "أمشي إلى الجامعة كل صباح، وهذا مفيد لي.",
+            "es": "[Ando] a la universidad cada mañana, me sienta bien.",
+            "ca": "[Camino] a la universitat cada matí, em fa bé.",
+            "it": "[Cammino] fino all'università ogni mattina, mi fa bene."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.run",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🏃",
+      "gloss_en": "to run",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Useful when you miss a train: 'corre' (run!) is the command you'll hear at the station. 'Correr' also means 'to run a race' and 'to run' (a bath). Italian 'correre' is the same word, and 'correre' also means 'to hurry'.",
+      "forms": {
+        "en": {
+          "lemma": "to run"
+        },
+        "fr": {
+          "lemma": "courir"
+        },
+        "ar": {
+          "lemma": "جرى",
+          "vocalized": "جَرَى"
+        },
+        "es": {
+          "lemma": "correr",
+          "ipa": "koˈreɾ",
+          "alt": [
+            "corro",
+            "corre"
+          ]
+        },
+        "ca": {
+          "lemma": "córrer",
+          "ipa": "ˈkoɾə",
+          "alt": [
+            "corro",
+            "corre"
+          ]
+        },
+        "it": {
+          "lemma": "correre",
+          "ipa": "ˈkorːere",
+          "alt": [
+            "corro",
+            "corri"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "correr ~ correre, from Latin currere. 'Corri' (Italian command) and 'corre' (Spanish command) are the same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "courir ~ correr: the same Latin root, but French has a stem change (cour-, courir)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Hurry, the train is leaving! Run!",
+            "fr": "Vite, le train part ! Cours !",
+            "ar": "أسرع، القطار على وشك الانطلاق! اجرِ!",
+            "es": "¡[Corre], que el tren ya sale!",
+            "ca": "[Corre], que el tren ja surt!",
+            "it": "[Corri], il treno sta partendo!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.cross",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🚸",
+      "gloss_en": "to cross (a road, a river)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Use 'cruzar' for crossing a street or a river: 'cruza por el paso de cebra'. Catalan 'travessar' and French 'traverser' are close cousins, but 'traverser' also means 'to go through'. Italian 'attraversare' is the same as Catalan. 'Cruzar' is not used for 'going across the bridge' in a Catalan city.",
+      "forms": {
+        "en": {
+          "lemma": "to cross"
+        },
+        "fr": {
+          "lemma": "traverser"
+        },
+        "ar": {
+          "lemma": "عبر",
+          "vocalized": "عَبَرَ"
+        },
+        "es": {
+          "lemma": "cruzar",
+          "ipa": "kɾuˈθaɾ",
+          "alt": [
+            "cruza",
+            "atravesar"
+          ]
+        },
+        "ca": {
+          "lemma": "travessar",
+          "ipa": "təɾəˈsa",
+          "alt": [
+            "travessa",
+            "creuar"
+          ]
+        },
+        "it": {
+          "lemma": "attraversare",
+          "ipa": "attraversˈaːre",
+          "alt": [
+            "attraversa"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "travessar ~ traverser: same root, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "cruzar ~ croiser: 'croiser' is to meet on the way, not to cross a road. Use 'traverser' for the French."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Cross at the zebra crossing, not in the middle of the road.",
+            "fr": "Traverse sur le passage piéton, pas au milieu de la route.",
+            "ar": "اعبر من ممر المشاة، لا من وسط الطريق.",
+            "es": "[Cruza] por el paso de cebra, no por medio de la calzada.",
+            "ca": "[Travessa] pel pas de vianants, no pel mig de la calçada.",
+            "it": "[Attraversa] sulle strisce pedonali, non in mezzo alla strada."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We have to cross the river to get to the flat.",
+            "fr": "Il faut traverser la rivière pour arriver à l'appartement.",
+            "ar": "علينا أن نعبر النهر لنصل إلى الشقة.",
+            "es": "Tenemos que [cruzar] el río para llegar al piso.",
+            "ca": "Hem de [travessar] el riu per arribar al pis.",
+            "it": "Dobbiamo [attraversare] il fiume per arrivare all'appartamento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.continue",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "➡️",
+      "gloss_en": "to continue, to keep going, to go straight (sigue recto)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Directions use 'seguir' in Spanish and Catalan: 'sigue recto' (keep going straight), 'segueix recte'. Italian 'seguire' means 'to follow', so for directions use 'proseguire' or 'andare dritto'. Spanish 'seguir + gerund' is 'keep doing': 'sigo estudiando'. Be careful: 'seguir' can also mean 'to follow' someone.",
+      "forms": {
+        "en": {
+          "lemma": "to continue"
+        },
+        "fr": {
+          "lemma": "continuer",
+          "alt": [
+            "suivre"
+          ]
+        },
+        "ar": {
+          "lemma": "واصل",
+          "vocalized": "وَاصَلَ"
+        },
+        "es": {
+          "lemma": "seguir",
+          "ipa": "seˈɣiɾ",
+          "alt": [
+            "sigo",
+            "sigue"
+          ]
+        },
+        "ca": {
+          "lemma": "seguir",
+          "ipa": "səˈɣi",
+          "alt": [
+            "segueix",
+            "continuar"
+          ]
+        },
+        "it": {
+          "lemma": "proseguire",
+          "ipa": "prosegˈwiːre",
+          "alt": [
+            "continuare",
+            "andare dritto"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish 'seguir' (continue, keep going) vs Italian 'seguire' (to follow someone). 'Segua dritto' in Italian is not 'follow straight'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "'Suivre' (follow) is French's word for following. 'Continuer' is the one you need for 'go on'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Keep going straight for two hundred metres.",
+            "fr": "Continuez tout droit sur deux cents mètres.",
+            "ar": "واصل السير مستقيمًا لمسافة مئتي متر.",
+            "es": "[Siga] recto unos doscientos metros.",
+            "ca": "[Segueixi] recte uns dos-cents metres.",
+            "it": "[Prosegua] dritto per duecento metri."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Keep going, you're doing well with the paperwork.",
+            "fr": "Continue, tu t'en sors bien avec les papiers.",
+            "ar": "واصل، أنت تحسن التعامل مع الأوراق.",
+            "es": "[Sigue], lo estás haciendo muy bien con los papeles.",
+            "ca": "[Segueix], ho estàs fent molt bé amb els papers.",
+            "it": "[Continua], stai andando bene con le pratiche."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.turn",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "↪️",
+      "gloss_en": "to turn (left, right, at the corner)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish has two verbs: 'girar' (turn, rotate) and 'doblar' (turn a corner). 'Dobla a la derecha' is the natural direction for a corner; 'gira a la derecha' also works. Catalan uses 'girar' for turning. Italian uses 'svoltare' for turning a corner and 'girare' for turning around. Note 'doblar' also means to dub a film, so context matters.",
+      "forms": {
+        "en": {
+          "lemma": "to turn"
+        },
+        "fr": {
+          "lemma": "tourner"
+        },
+        "ar": {
+          "lemma": "انعطف",
+          "vocalized": "اِنْعَطَفَ",
+          "note": "Spoken Arabic says 'لف' (turn around), but in MSA 'انعطف' is the standard word for turning a corner."
+        },
+        "es": {
+          "lemma": "girar",
+          "ipa": "xiˈɾaɾ",
+          "alt": [
+            "gira",
+            "doblar"
+          ]
+        },
+        "ca": {
+          "lemma": "girar",
+          "ipa": "ʒiˈɾa",
+          "alt": [
+            "gira'l"
+          ]
+        },
+        "it": {
+          "lemma": "svoltare",
+          "ipa": "svolˈtaːre",
+          "alt": [
+            "girare",
+            "svolta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'doblar' (turn corner) and Italian 'svoltare' (turn corner) are different roots. Italian 'girare' is 'turn around, rotate'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "girar ~ girar: the same word in Spanish and Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Turn right at the corner, the pharmacy is on the left.",
+            "fr": "Tournez à droite au coin, la pharmacie est à gauche.",
+            "ar": "استدر يمينًا عند الزاوية، والصيدلية على اليسار.",
+            "es": "[Gira] a la derecha en la esquina; la farmacia está a la izquierda.",
+            "ca": "[Gira] a la dreta a la cantonada; la farmàcia és a l'esquerra.",
+            "it": "[Gira] a destra all'angolo; la farmacia è a sinistra."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Turn left after the bakery, the entrance is round the corner.",
+            "fr": "Tournez à gauche après la boulangerie.",
+            "ar": "انعطف يسارًا بعد المخبز.",
+            "es": "[Dobla] a la izquierda después de la panadería.",
+            "ca": "[Gira] a l'esquerra després de la fleca.",
+            "it": "[Svolta] a sinistra dopo il panificio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.stop",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛑",
+      "gloss_en": "to stop (a vehicle, a person), to halt",
+      "packs": [
+        "first_72h",
+        "emergency"
+      ],
+      "note": "Spanish 'parar' (stop) is used for buses, cars and for 'stop it'. Catalan 'aturar-se' is the everyday Barcelona word for a bus or a person stopping, and 'parar' is understood but less natural. Italian 'fermarsi' is the reflexive 'stop oneself', and 'fermare' is the transitive 'stop something'. Don't use the French 'fermer' (close) for either.",
+      "forms": {
+        "en": {
+          "lemma": "to stop"
+        },
+        "fr": {
+          "lemma": "s'arrêter",
+          "alt": [
+            "arrêter"
+          ]
+        },
+        "ar": {
+          "lemma": "توقّف",
+          "vocalized": "تَوَقَّفَ"
+        },
+        "es": {
+          "lemma": "parar",
+          "ipa": "paˈɾaɾ",
+          "alt": [
+            "para",
+            "detenerse"
+          ]
+        },
+        "ca": {
+          "lemma": "aturar-se",
+          "ipa": "əturˈaʃə",
+          "alt": [
+            "atura't",
+            "parar"
+          ]
+        },
+        "it": {
+          "lemma": "fermarsi",
+          "ipa": "ferˈmarsi",
+          "alt": [
+            "fermati",
+            "fermare"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Italian 'fermare' means 'stop'. French 'fermer' means 'close'. Don't say 'fermare la porta' to mean 'close the door'. 'Chiudere' is the Italian for close."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'aturar-se' is the everyday word, not 'parar'. 'Parar' in Catalan is also used, but 'aturar-se' is the one you'll hear in shops and buses."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Does this bus stop near the university?",
+            "fr": "Ce bus s'arrête près de l'université ?",
+            "ar": "هل تتوقف هذه الحافلة قرب الجامعة؟",
+            "es": "¿Este autobús [para] cerca de la universidad?",
+            "ca": "Aquest autobús [s'atura] prop de la universitat?",
+            "it": "Questo autobus [si ferma] vicino all'università?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Stop! You've forgotten your keys.",
+            "fr": "Arrête ! Tu as oublié tes clés.",
+            "ar": "توقّف! لقد نسيت مفاتيحك.",
+            "es": "¡[Para]! Te has olvidado las llaves.",
+            "ca": "[Atura't]! T'has deixat les claus.",
+            "it": "[Fermati]! Hai dimenticato le chiavi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.stay",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🛋️",
+      "gloss_en": "to stay, to remain (in a place)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Quedarse' (stay) is the everyday Spanish verb: 'me quedo aquí'. It's a trap: 'quedar' alone means 'to meet' (see meet up). Catalan 'quedar-se' is the same word. Italian 'restare' or 'rimanere' (both stay). Also 'quedarse con' = keep something: 'me quedo con el piso'.",
+      "forms": {
+        "en": {
+          "lemma": "to stay"
+        },
+        "fr": {
+          "lemma": "rester"
+        },
+        "ar": {
+          "lemma": "بقي",
+          "vocalized": "بَقِيَ"
+        },
+        "es": {
+          "lemma": "quedarse",
+          "ipa": "keˈdaɾse",
+          "alt": [
+            "me quedo",
+            "quédate",
+            "permanecer"
+          ]
+        },
+        "ca": {
+          "lemma": "quedar-se",
+          "ipa": "kəˈðarsə",
+          "alt": [
+            "em quedo",
+            "queda't"
+          ]
+        },
+        "it": {
+          "lemma": "restare",
+          "ipa": "resˈtaːre",
+          "alt": [
+            "rimanere",
+            "resto"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish 'quedarse' (stay) is not 'quedar' (meet, remain). French 'rester' is the cognate of Italian 'restare'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Spanish 'quedar' (meet) is NOT Italian 'restare' (stay). In Italian 'restare' is the stay verb. Don't say 'restiamo' for 'let's meet'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I stay one more night at the hostel?",
+            "fr": "Je peux rester une nuit de plus à l'auberge ?",
+            "ar": "هل يمكنني أن أبقى ليلة أخرى في النزل؟",
+            "es": "¿Puedo [quedarme] una noche más en el hostal?",
+            "ca": "Puc [quedar-me] una nit més a l'alberg?",
+            "it": "Posso [restare] un'altra notte all'ostello?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Stay here, I'll be right back.",
+            "fr": "Reste ici, je reviens tout de suite.",
+            "ar": "ابقَ هنا، سأعود حالًا.",
+            "es": "[Quédate] aquí, vuelvo enseguida.",
+            "ca": "[Queda't] aquí, torno de seguida.",
+            "it": "[Resta] qui, torno subito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.change",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔁",
+      "gloss_en": "to change (trains, lines, money, clothes)",
+      "packs": [
+        "first_72h",
+        "bar_cafe"
+      ],
+      "note": "The transport use is 'cambiar de tren / de línea' (change trains / lines). Spanish 'cambiar' is a plain verb, but in Catalan the verb is 'canviar' with the same 'de' pattern: 'canviar de tren'. Italian 'cambiare' takes no 'di' for trains: 'cambiare treno'. Watch the preposition: Spanish and Catalan need 'de', Italian doesn't.",
+      "forms": {
+        "en": {
+          "lemma": "to change"
+        },
+        "fr": {
+          "lemma": "changer"
+        },
+        "ar": {
+          "lemma": "غيّر",
+          "vocalized": "غَيَّرَ"
+        },
+        "es": {
+          "lemma": "cambiar",
+          "ipa": "kamˈbjaɾ",
+          "alt": [
+            "cambio",
+            "cambiar de"
+          ]
+        },
+        "ca": {
+          "lemma": "canviar",
+          "ipa": "kəmˈbja",
+          "alt": [
+            "canvio",
+            "canviar de"
+          ]
+        },
+        "it": {
+          "lemma": "cambiare",
+          "ipa": "kamˈbjaːre",
+          "alt": [
+            "cambio",
+            "cambi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cambiar ~ canviar: same root and meaning. Catalan 'canviar' is the everyday Barcelona word; the sound shifts from 'cambi' to 'canvi'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cambiar ~ cambiare, same root and same sense. But Italian takes no 'de': 'cambiare treno', not 'cambiare de treno'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You have to change at the central station.",
+            "fr": "Il faut changer à la gare centrale.",
+            "ar": "عليك أن تغيّر القطار في المحطة المركزية.",
+            "es": "Tienes que [cambiar] en la estación central.",
+            "ca": "Has de [canviar] a l'estació central.",
+            "it": "Devi [cambiare] alla stazione centrale."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do I need to change trains here?",
+            "fr": "Je dois changer de train ici ?",
+            "ar": "هل أحتاج إلى تغيير القطار هنا؟",
+            "es": "¿Tengo que [cambiar] de tren aquí?",
+            "ca": "He de [canviar] de tren aquí?",
+            "it": "Devo [cambiare] treno qui?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.pass",
+      "subtheme": "motion",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🙏",
+      "gloss_en": "to pass, to come in, to go past, to spend (time)",
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
+      "note": "'Pasar' has many uses: 'pase' (come in), 'pasar por' (drop by), 'pasar tiempo' (spend time). In a Spanish office, 'pase' is the polite 'come in'. Catalan 'passar' is the same. Italian 'passare' (pass by) is the cousin. 'Pass the exam' is 'aprobar' in Spanish, not 'pasar'.",
+      "forms": {
+        "en": {
+          "lemma": "to pass"
+        },
+        "fr": {
+          "lemma": "passer"
+        },
+        "ar": {
+          "lemma": "مرّ",
+          "vocalized": "مَرَّ"
+        },
+        "es": {
+          "lemma": "pasar",
+          "ipa": "paˈsaɾ",
+          "alt": [
+            "pase",
+            "pasa",
+            "pasar por"
+          ]
+        },
+        "ca": {
+          "lemma": "passar",
+          "ipa": "pəˈsa",
+          "alt": [
+            "passa",
+            "passar per"
+          ]
+        },
+        "it": {
+          "lemma": "passare",
+          "ipa": "pasˈsaːre",
+          "alt": [
+            "passa",
+            "passare da"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "pasar ~ passar: same word in both, with the same uses."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pasar ~ passer: same root. 'Passer' also means 'to spend time' in French ('passer du temps'), which matches Spanish 'pasar tiempo'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I come in? Excuse me, may I pass?",
+            "fr": "Je peux passer ? Excusez-moi, vous me laissez passer ?",
+            "ar": "هل يمكنني الدخول؟ عذرًا، هل تسمح لي بالمرور؟",
+            "es": "¿Puedo [pasar]? Perdone, ¿me deja pasar?",
+            "ca": "Puc [passar]? Perdona, em deixes passar?",
+            "it": "Posso [passare]? Scusi, mi fa passare?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We'll drop by the bakery on the way home.",
+            "fr": "On passe par la boulangerie en rentrant.",
+            "ar": "سنمرّ بالمخبز في طريقنا إلى البيت.",
+            "es": "Vamos a [pasar] por la panadería de camino a casa.",
+            "ca": "Anem a [passar] per la fleca de camí a casa.",
+            "it": "[Passiamo] dal panificio sulla strada di casa."
+          }
+        }
+      ]
+    }
+  ]
+}

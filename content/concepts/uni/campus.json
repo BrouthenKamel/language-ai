@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "theme": "uni",
+  "concepts": [
+    {
+      "id": "uni.university",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🎓",
+      "gloss_en": "university",
+      "packs": ["campus_week1"],
+      "note": "Students rarely say the full word: es 'la uni', ca 'la uni', it 'l'uni' (or just the city's name: 'studio a Bologna'). Big Barcelona universities go by initials: UB, UAB, UPF, UPC. In Italy public universities are the norm and many are very old (Bologna, 1088). Arabic جامعة comes from the root ج-م-ع 'to gather', the same idea as Latin universitas, 'the whole community'.",
+      "forms": {
+        "en": {"lemma": "university"},
+        "fr": {"lemma": "université", "gender": "f", "article": "l'", "alt": ["fac"]},
+        "ar": {"lemma": "جامعة", "vocalized": "جَامِعَة", "gender": "f"},
+        "es": {"lemma": "universidad", "gender": "f", "article": "la", "plural": "universidades", "ipa": "uniβeɾsiˈðað", "alt": ["uni"]},
+        "ca": {"lemma": "universitat", "gender": "f", "article": "la", "plural": "universitats", "ipa": "uniβəɾsiˈtat", "alt": ["uni"]},
+        "it": {"lemma": "università", "gender": "f", "article": "l'", "plural": "università", "ipa": "universiˈta", "alt": ["uni"]}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr", "en"], "source_lang": "la", "form": "universitas", "gloss": "the whole, a community (of masters and students)", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "Latin -itas gives es -idad, ca -itat, it -ità, fr -ité, en -ity: universidad / universitat / università / université."},
+        {"a": "ca", "b": "it", "type": "cognate"},
+        {"a": "es", "b": "en", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Which university are you studying at?",
+          "fr": "Tu étudies dans quelle université ?",
+          "ar": "في أي جامعة تدرس؟",
+          "es": "¿En qué [universidad] estudias?",
+          "ca": "A quina [universitat] estudies?",
+          "it": "In quale [università] studi?"}},
+        {"register": "neutral", "text": {
+          "en": "The university is a twenty-minute walk from my flat.",
+          "fr": "L'université est à vingt minutes à pied de mon appart.",
+          "ar": "تبعد الجامعة عشرين دقيقة سيرًا عن شقتي.",
+          "es": "La [universidad] está a veinte minutos andando de mi piso.",
+          "ca": "La [universitat] és a vint minuts a peu del meu pis.",
+          "it": "L'[università] è a venti minuti a piedi da casa mia."}}
+      ]
+    },
+    {
+      "id": "uni.faculty",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🏛️",
+      "gloss_en": "faculty (school / college within a university; also its building)",
+      "packs": ["campus_week1"],
+      "note": "In all three countries 'la facultad / la facultat' is also the building: 'quedamos en la facultad'. In Italy the 2010 reform replaced most 'facoltà' with 'dipartimenti', but people still say 'facoltà di Lettere'. English 'faculty' (= teaching staff, in US usage) is a trap: staff is 'el profesorado / el professorat / il corpo docente'.",
+      "forms": {
+        "en": {"lemma": "faculty", "alt": ["school"]},
+        "fr": {"lemma": "faculté", "gender": "f", "article": "la", "alt": ["fac"]},
+        "ar": {"lemma": "كلية", "vocalized": "كُلِّيَّة", "gender": "f"},
+        "es": {"lemma": "facultad", "gender": "f", "article": "la", "plural": "facultades", "ipa": "fakulˈtað", "alt": ["facu"]},
+        "ca": {"lemma": "facultat", "gender": "f", "article": "la", "plural": "facultats", "ipa": "fəkulˈtat"},
+        "it": {"lemma": "facoltà", "gender": "f", "article": "la", "plural": "facoltà", "ipa": "fakolˈta"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "facultad ~ faculté; and the French 'la fac' = Spanish 'la facu'."},
+        {"a": "it", "b": "fr", "type": "cognate", "note": "Latin -l- before a consonant became -o- in Italian: facultas → facoltà (cf. 'ascoltare')."},
+        {"a": "es", "b": "en", "type": "partial_cognate", "note": "In US English 'faculty' also means the teaching staff; Spanish 'facultad' never does."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Shall we meet at the entrance to the faculty?",
+          "fr": "On se retrouve à l'entrée de la fac ?",
+          "ar": "هل نلتقي عند مدخل الكلية؟",
+          "es": "¿Quedamos en la entrada de la [facultad]?",
+          "ca": "Quedem a l'entrada de la [facultat]?",
+          "it": "Ci vediamo all'ingresso della [facoltà]?"}},
+        {"register": "neutral", "text": {
+          "en": "The Faculty of Economics is in the new building.",
+          "fr": "La faculté d'économie est dans le nouveau bâtiment.",
+          "ar": "كلية الاقتصاد في المبنى الجديد.",
+          "es": "La [Facultad] de Economía está en el edificio nuevo.",
+          "ca": "La [Facultat] d'Economia és a l'edifici nou.",
+          "it": "La [Facoltà] di Economia è nell'edificio nuovo."}}
+      ]
+    },
+    {
+      "id": "uni.campus",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🌳",
+      "gloss_en": "campus",
+      "note": "Spanish and Catalan universities often have big out-of-town campuses (the UAB in Bellaterra, reached by FGC train). Many Italian universities have no campus at all: departments are scattered in historic buildings across the city centre ('in centro').",
+      "forms": {
+        "en": {"lemma": "campus"},
+        "fr": {"lemma": "campus", "gender": "m", "article": "le"},
+        "ar": {"lemma": "حرم جامعي", "vocalized": "حَرَم جَامِعِيّ", "gender": "m"},
+        "es": {"lemma": "campus", "gender": "m", "article": "el", "plural": "campus", "ipa": "ˈkampus"},
+        "ca": {"lemma": "campus", "gender": "m", "article": "el", "plural": "campus", "ipa": "ˈkampus"},
+        "it": {"lemma": "campus", "gender": "m", "article": "il", "plural": "campus", "ipa": "ˈkampus"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr", "en"], "source_lang": "en", "form": "campus", "gloss": "university grounds (from Latin campus 'field')", "note": "The university sense was coined at Princeton in the 18th century and came back into Romance via English; the inherited words are es campo, ca camp, it campo.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "es", "b": "en", "type": "loan"},
+        {"a": "it", "b": "en", "type": "loan"},
+        {"a": "ca", "b": "en", "type": "loan"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There is a free bus that goes around the campus.",
+          "fr": "Il y a une navette gratuite qui fait le tour du campus.",
+          "ar": "هناك حافلة مجانية تتجول داخل الحرم الجامعي.",
+          "es": "Hay un autobús gratuito que recorre el [campus].",
+          "ca": "Hi ha un autobús gratuït que recorre el [campus].",
+          "it": "C'è una navetta gratuita che gira per il [campus]."}},
+        {"register": "informal", "text": {
+          "en": "Do you live on campus or in the city?",
+          "fr": "Tu habites sur le campus ou en ville ?",
+          "ar": "هل تسكن في الحرم الجامعي أم في المدينة؟",
+          "es": "¿Vives en el [campus] o en la ciudad?",
+          "ca": "Vius al [campus] o a la ciutat?",
+          "it": "Abiti nel [campus] o in città?"}}
+      ]
+    },
+    {
+      "id": "uni.classroom",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🚪",
+      "gloss_en": "classroom, lecture room",
+      "packs": ["campus_week1"],
+      "note": "Spanish 'aula' is feminine but takes 'el' in the singular because it starts with stressed a-: 'el aula', 'las aulas', 'el aula nueva'. Rooms are given by number and building: 'el aula 12 del edificio B'. Italian 'aula studio' is a study room, and 'aula magna' is the main hall.",
+      "forms": {
+        "en": {"lemma": "classroom", "alt": ["lecture room", "room"]},
+        "fr": {"lemma": "salle de cours", "gender": "f", "article": "la", "alt": ["salle de classe", "amphi"]},
+        "ar": {"lemma": "قاعة دراسية", "vocalized": "قَاعَة دِرَاسِيَّة", "gender": "f"},
+        "es": {"lemma": "aula", "gender": "f", "article": "el", "plural": "aulas", "ipa": "ˈawla", "note": "Feminine noun with 'el' (stressed a-), like 'el agua'."},
+        "ca": {"lemma": "aula", "gender": "f", "article": "l'", "plural": "aules", "ipa": "ˈawlə"},
+        "it": {"lemma": "aula", "gender": "f", "article": "l'", "plural": "aule", "ipa": "ˈaula"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "Same Latin word (aula 'hall') in all three targets, but French and English use other words: no bridge from fr/en here."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "Spanish 'el aula' but Catalan 'l'aula': same gender, different article rule."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Excuse me, where is room 12?",
+          "fr": "Excusez-moi, où est la salle 12 ?",
+          "ar": "عفوًا، أين القاعة رقم ١٢؟",
+          "es": "Perdone, ¿dónde está el [aula] 12?",
+          "ca": "Perdoni, on és l'[aula] 12?",
+          "it": "Scusi, dov'è l'[aula] 12?"}},
+        {"register": "neutral", "text": {
+          "en": "Today the class has moved to a different room.",
+          "fr": "Aujourd'hui, le cours a changé de salle.",
+          "ar": "اليوم انتقلت المحاضرة إلى قاعة أخرى.",
+          "es": "Hoy la clase ha cambiado de [aula].",
+          "ca": "Avui la classe ha canviat d'[aula].",
+          "it": "Oggi la lezione si è spostata in un'altra [aula]."}}
+      ]
+    },
+    {
+      "id": "uni.canteen",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🍽️",
+      "gloss_en": "university cafeteria / canteen",
+      "packs": ["campus_week1"],
+      "note": "In Spain the faculty 'cafetería' (in Barcelona often just 'el bar de la facultat') does a cheap 'menú' at lunch. In Italy 'la mensa' is a subsidised canteen run by the regional student agency (DSU, EDISU…); the price depends on your ISEE income band, so ask about it at enrolment.",
+      "forms": {
+        "en": {"lemma": "cafeteria", "alt": ["canteen"]},
+        "fr": {"lemma": "restaurant universitaire", "gender": "m", "article": "le", "alt": ["resto U", "cafétéria"]},
+        "ar": {"lemma": "مقصف", "vocalized": "مَقْصِف", "gender": "m"},
+        "es": {"lemma": "cafetería", "gender": "f", "article": "la", "plural": "cafeterías", "ipa": "kafeteˈɾia", "alt": ["comedor", "comedor universitario"]},
+        "ca": {"lemma": "cafeteria", "gender": "f", "article": "la", "plural": "cafeteries", "ipa": "kəfətəˈɾiə", "alt": ["bar", "menjador"]},
+        "it": {"lemma": "mensa", "gender": "f", "article": "la", "plural": "mense", "ipa": "ˈmɛnsa"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spain eats at the 'cafetería'; Italian students go 'in mensa'. Italian 'caffetteria' is a café, not a canteen."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Shall we have lunch at the canteen after class?",
+          "fr": "On mange au resto U après le cours ?",
+          "ar": "هل نتغدى في المقصف بعد المحاضرة؟",
+          "es": "¿Comemos en la [cafetería] después de clase?",
+          "ca": "Dinem a la [cafeteria] després de classe?",
+          "it": "Pranziamo in [mensa] dopo lezione?"}},
+        {"register": "neutral", "text": {
+          "en": "The set lunch at the canteen costs five euros.",
+          "fr": "Le menu du resto U coûte cinq euros.",
+          "ar": "وجبة الغداء في المقصف تكلف خمسة يوروهات.",
+          "es": "El menú de la [cafetería] cuesta cinco euros.",
+          "ca": "El menú de la [cafeteria] costa cinc euros.",
+          "it": "Il pasto in [mensa] costa cinque euro."}}
+      ]
+    },
+    {
+      "id": "uni.student_card",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🪪",
+      "gloss_en": "student card / university ID",
+      "packs": ["campus_week1"],
+      "note": "You need it for the library, exams and student discounts (museums, cinemas, transport). Spain: 'carné' and 'carnet' are both correct; say it 'kar-NÉ'. In Italy some universities just call it 'il badge'; you will often show it with an ID at oral exams.",
+      "forms": {
+        "en": {"lemma": "student card", "alt": ["student ID"]},
+        "fr": {"lemma": "carte d'étudiant", "gender": "f", "article": "la"},
+        "ar": {"lemma": "بطاقة الطالب", "vocalized": "بِطَاقَة الطَّالِب", "gender": "f"},
+        "es": {"lemma": "carné de estudiante", "gender": "m", "article": "el", "plural": "carnés de estudiante", "ipa": "kaɾˈne ðe estuˈðjante", "alt": ["carnet de estudiante", "carné universitario", "carné"]},
+        "ca": {"lemma": "carnet d'estudiant", "gender": "m", "article": "el", "plural": "carnets d'estudiant", "ipa": "kəɾˈnɛt dəstuˈðjan", "alt": ["carnet universitari", "carnet"]},
+        "it": {"lemma": "tesserino universitario", "gender": "m", "article": "il", "plural": "tesserini universitari", "ipa": "tesseˈriːno universiˈtaːrjo", "alt": ["tesserino", "badge", "tessera universitaria"]}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "loan", "note": "carné / carnet come from French 'carnet' (notebook). French itself says 'carte', so don't expect 'carnet d'étudiant' in France."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses 'tesserino' (little card), from 'tessera'."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Can I pay the student price? Here's my card.",
+          "fr": "Je peux payer le tarif étudiant ? Voici ma carte.",
+          "ar": "هل يمكنني دفع سعر الطلاب؟ هذه بطاقتي.",
+          "es": "¿Puedo pagar la tarifa de estudiante? Aquí tiene mi [carné].",
+          "ca": "Puc pagar la tarifa d'estudiant? Aquí té el meu [carnet].",
+          "it": "Posso pagare la tariffa studenti? Ecco il mio [tesserino]."}},
+        {"register": "neutral", "text": {
+          "en": "You need your student card to borrow books.",
+          "fr": "Il faut ta carte d'étudiant pour emprunter des livres.",
+          "ar": "تحتاج إلى بطاقة الطالب لاستعارة الكتب.",
+          "es": "Necesitas el [carné de estudiante] para sacar libros.",
+          "ca": "Necessites el [carnet d'estudiant] per treure llibres.",
+          "it": "Ti serve il [tesserino universitario] per prendere libri in prestito."}}
+      ]
+    },
+    {
+      "id": "uni.international_office",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "🌍",
+      "gloss_en": "international relations office (Erasmus office)",
+      "packs": ["campus_week1"],
+      "note": "Everyone calls it 'la oficina Erasmus / l'ufficio Erasmus'. This is where you get your learning agreement signed, the certificate of arrival, and help with paperwork. Many Italian universities also run a 'welcome office' or 'International Desk' for non-EU students' permesso di soggiorno.",
+      "forms": {
+        "en": {"lemma": "international office", "alt": ["Erasmus office"]},
+        "fr": {"lemma": "service des relations internationales", "gender": "m", "article": "le", "alt": ["bureau Erasmus"]},
+        "ar": {"lemma": "مكتب العلاقات الدولية", "vocalized": "مَكْتَب العَلَاقَات الدَّوْلِيَّة", "gender": "m"},
+        "es": {"lemma": "oficina de relaciones internacionales", "gender": "f", "article": "la", "ipa": "ofiˈθina ðe relaˈθjones inteɾnaθjoˈnales", "alt": ["oficina Erasmus", "oficina de movilidad"]},
+        "ca": {"lemma": "oficina de relacions internacionals", "gender": "f", "article": "l'", "ipa": "ufiˈsinə ðə rələsiˈons intəɾnəsjuˈnals", "alt": ["oficina Erasmus", "oficina de mobilitat"]},
+        "it": {"lemma": "ufficio relazioni internazionali", "gender": "m", "article": "l'", "ipa": "ufˈfiːtʃo relatˈtsjoːni internattsjoˈnaːli", "alt": ["ufficio Erasmus", "ufficio mobilità", "international desk"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "partial_cognate", "note": "Gender flip: es/ca 'la oficina / l'oficina' (f) but it 'l'ufficio' (m) and fr 'le bureau'."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "relaciones internacionales ~ relations internationales: the -ción / -ció / -zione / -tion rule."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "The international office has to sign my learning agreement.",
+          "fr": "Le service des relations internationales doit signer mon contrat d'études.",
+          "ar": "يجب أن يوقّع مكتب العلاقات الدولية على اتفاقية الدراسة الخاصة بي.",
+          "es": "La [oficina de relaciones internacionales] tiene que firmarme el learning agreement.",
+          "ca": "L'[oficina de relacions internacionals] m'ha de signar el learning agreement.",
+          "it": "L'[ufficio relazioni internazionali] mi deve firmare il learning agreement."}},
+        {"register": "informal", "text": {
+          "en": "Ask at the Erasmus office, they're really helpful.",
+          "fr": "Demande au bureau Erasmus, ils sont super sympas.",
+          "ar": "اسأل في مكتب إيراسموس، إنهم متعاونون جدًا.",
+          "es": "Pregunta en la [oficina Erasmus], son muy majos.",
+          "ca": "Pregunta a l'[oficina Erasmus], són molt amables.",
+          "it": "Chiedi all'[ufficio Erasmus], sono gentilissimi."}}
+      ]
+    },
+    {
+      "id": "uni.department",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🏢",
+      "gloss_en": "(academic) department",
+      "note": "Professors' offices ('despachos / despatxos / studi') are in the department, so that's where you go for office hours. In Italy since 2010 the 'dipartimento' is the main unit that runs your degree, so emails and forms often come from it.",
+      "forms": {
+        "en": {"lemma": "department"},
+        "fr": {"lemma": "département", "gender": "m", "article": "le"},
+        "ar": {"lemma": "قسم", "vocalized": "قِسْم", "gender": "m"},
+        "es": {"lemma": "departamento", "gender": "m", "article": "el", "plural": "departamentos", "ipa": "depaɾtaˈmento"},
+        "ca": {"lemma": "departament", "gender": "m", "article": "el", "plural": "departaments", "ipa": "dəpəɾtəˈmen"},
+        "it": {"lemma": "dipartimento", "gender": "m", "article": "il", "plural": "dipartimenti", "ipa": "dipartiˈmento"}
+      },
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "Catalan drops the final vowel like French: departament ~ département. The final -t is silent in Central Catalan."},
+        {"a": "es", "b": "it", "type": "cognate", "note": "Watch the Italian prefix: di-partimento, not de-."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The professor's office is on the third floor of the department.",
+          "fr": "Le bureau du professeur est au troisième étage du département.",
+          "ar": "مكتب الأستاذ في الطابق الثالث من القسم.",
+          "es": "El despacho del profesor está en la tercera planta del [departamento].",
+          "ca": "El despatx del professor és a la tercera planta del [departament].",
+          "it": "Lo studio del professore è al terzo piano del [dipartimento]."}},
+        {"register": "formal", "text": {
+          "en": "I'm writing to you from the Department of Law.",
+          "fr": "Je vous écris de la part du département de droit.",
+          "ar": "أكتب إليكم من قسم القانون.",
+          "es": "Le escribo desde el [Departamento] de Derecho.",
+          "ca": "Li escric des del [Departament] de Dret.",
+          "it": "Le scrivo dal [Dipartimento] di Giurisprudenza."}}
+      ]
+    },
+    {
+      "id": "uni.student_residence",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🛏️",
+      "gloss_en": "student residence / hall of residence",
+      "note": "Trap: Spanish 'colegio mayor' is a university hall of residence (often with meals and traditions), not a school. In Italy a 'collegio universitario' is also a residence, sometimes merit-based (Pavia, Pisa). Public residences in Italy are assigned by the regional agency through the 'bando' for the borsa di studio.",
+      "forms": {
+        "en": {"lemma": "student residence", "alt": ["hall of residence", "dorm"]},
+        "fr": {"lemma": "résidence universitaire", "gender": "f", "article": "la", "alt": ["cité U"]},
+        "ar": {"lemma": "سكن جامعي", "vocalized": "سَكَن جَامِعِيّ", "gender": "m"},
+        "es": {"lemma": "residencia de estudiantes", "gender": "f", "article": "la", "plural": "residencias de estudiantes", "ipa": "resiˈðenθja ðe estuˈðjantes", "alt": ["residencia universitaria", "residencia", "colegio mayor"]},
+        "ca": {"lemma": "residència d'estudiants", "gender": "f", "article": "la", "plural": "residències d'estudiants", "ipa": "rəziˈðɛnsiə ðəstuˈðjans", "alt": ["residència universitària", "residència", "col·legi major"]},
+        "it": {"lemma": "residenza universitaria", "gender": "f", "article": "la", "plural": "residenze universitarie", "ipa": "reziˈdɛntsa universiˈtaːrja", "alt": ["studentato", "collegio universitario", "residenza"]}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "residencia ~ résidence: an easy one."},
+        {"a": "es", "b": "en", "type": "false_friend", "note": "'Colegio mayor' is a hall of residence, not a college where you study. 'Colegio' alone is a school for children."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I'm living in a student residence for the first semester.",
+          "fr": "Je vis en résidence universitaire pour le premier semestre.",
+          "ar": "أسكن في سكن جامعي خلال الفصل الدراسي الأول.",
+          "es": "Vivo en una [residencia de estudiantes] el primer cuatrimestre.",
+          "ca": "Visc en una [residència d'estudiants] el primer quadrimestre.",
+          "it": "Il primo semestre abito in una [residenza universitaria]."}},
+        {"register": "neutral", "text": {
+          "en": "The residence includes breakfast and dinner.",
+          "fr": "La résidence comprend le petit-déjeuner et le dîner.",
+          "ar": "يشمل السكن الفطور والعشاء.",
+          "es": "La [residencia] incluye desayuno y cena.",
+          "ca": "La [residència] inclou l'esmorzar i el sopar.",
+          "it": "La [residenza] include colazione e cena."}}
+      ]
+    },
+    {
+      "id": "uni.noticeboard",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📌",
+      "gloss_en": "noticeboard (also the online announcements board)",
+      "note": "In Italy 'la bacheca' is everywhere: the physical board, the professor's online announcements ('avvisi in bacheca') and the online exam booking area. Spanish students now mostly check the 'campus virtual', but grades and exam rooms are still posted on the 'tablón'.",
+      "forms": {
+        "en": {"lemma": "noticeboard", "alt": ["bulletin board"]},
+        "fr": {"lemma": "tableau d'affichage", "gender": "m", "article": "le"},
+        "ar": {"lemma": "لوحة الإعلانات", "vocalized": "لَوْحَة الإِعْلَانَات", "gender": "f"},
+        "es": {"lemma": "tablón de anuncios", "gender": "m", "article": "el", "plural": "tablones de anuncios", "ipa": "taˈβlon de aˈnunθjos", "alt": ["tablón"]},
+        "ca": {"lemma": "tauler d'anuncis", "gender": "m", "article": "el", "plural": "taulers d'anuncis", "ipa": "təwˈle ðəˈnunsis", "alt": ["tauler"]},
+        "it": {"lemma": "bacheca", "gender": "f", "article": "la", "plural": "bacheche", "ipa": "baˈkɛːka"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "tablón / tauler ~ tableau (all from Latin tabula, 'board')."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses a completely different word, 'bacheca'. Gender flip too: el tablón (m) / la bacheca (f)."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The exam rooms are posted on the noticeboard.",
+          "fr": "Les salles d'examen sont affichées sur le tableau.",
+          "ar": "قاعات الامتحان معلّقة على لوحة الإعلانات.",
+          "es": "Las aulas del examen están colgadas en el [tablón de anuncios].",
+          "ca": "Les aules de l'examen estan penjades al [tauler d'anuncis].",
+          "it": "Le aule dell'esame sono in [bacheca]."}},
+        {"register": "informal", "text": {
+          "en": "Check the board, the professor has cancelled class.",
+          "fr": "Regarde le tableau, le prof a annulé le cours.",
+          "ar": "انظر إلى اللوحة، فقد ألغى الأستاذ المحاضرة.",
+          "es": "Mira el [tablón], el profe ha cancelado la clase.",
+          "ca": "Mira el [tauler], el profe ha anul·lat la classe.",
+          "it": "Guarda in [bacheca], il prof ha annullato la lezione."}}
+      ]
+    },
+    {
+      "id": "uni.copy_shop",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🖨️",
+      "gloss_en": "copy shop / print shop (on or near campus)",
+      "note": "Every faculty has one, and they often sell the professor's 'apuntes' or 'dossier' for the course. In Italy many students buy printed 'dispense' (course packs) at the copisteria near the department. This is also where you print and bind your thesis.",
+      "forms": {
+        "en": {"lemma": "copy shop", "alt": ["print shop"]},
+        "fr": {"lemma": "reprographie", "gender": "f", "article": "la", "alt": ["photocopieur"]},
+        "ar": {"lemma": "مركز النسخ", "vocalized": "مَرْكَز النَّسْخ", "gender": "m"},
+        "es": {"lemma": "copistería", "gender": "f", "article": "la", "plural": "copisterías", "ipa": "kopisteˈɾia", "alt": ["reprografía"]},
+        "ca": {"lemma": "copisteria", "gender": "f", "article": "la", "plural": "copisteries", "ipa": "kupistəˈɾiə", "alt": ["reprografia"]},
+        "it": {"lemma": "copisteria", "gender": "f", "article": "la", "plural": "copisterie", "ipa": "kopisteˈriːa", "alt": ["fotocopisteria"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "Same word in all three targets: copistería / copisteria / copisteria. Note the Spanish accent on -ía."},
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "The alternative 'reprografía' matches French 'reprographie'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The course pack is sold at the copy shop.",
+          "fr": "Le polycopié du cours est vendu à la reprographie.",
+          "ar": "تباع ملزمة المادة في مركز النسخ.",
+          "es": "El dosier de la asignatura lo venden en la [copistería].",
+          "ca": "El dossier de l'assignatura el venen a la [copisteria].",
+          "it": "Le dispense del corso le vendono in [copisteria]."}},
+        {"register": "informal", "text": {
+          "en": "I need to print my thesis at the copy shop.",
+          "fr": "Je dois imprimer mon mémoire à la repro.",
+          "ar": "يجب أن أطبع رسالتي في مركز النسخ.",
+          "es": "Tengo que imprimir el TFM en la [copistería].",
+          "ca": "He d'imprimir el TFM a la [copisteria].",
+          "it": "Devo stampare la tesi in [copisteria]."}}
+      ]
+    },
+    {
+      "id": "uni.online_platform",
+      "subtheme": "campus",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "💻",
+      "gloss_en": "online learning platform (Moodle, virtual campus)",
+      "packs": ["campus_week1"],
+      "note": "Spanish and Catalan universities say 'el campus virtual' (or just 'el Moodle'): slides, assignments and grades all go there. Italians say 'la piattaforma' or 'l'e-learning', and book exams on a separate portal (Esse3, 'il portale dello studente').",
+      "forms": {
+        "en": {"lemma": "online platform", "alt": ["virtual campus", "Moodle"]},
+        "fr": {"lemma": "plateforme en ligne", "gender": "f", "article": "la", "alt": ["ENT", "Moodle"]},
+        "ar": {"lemma": "منصة تعليمية", "vocalized": "مِنَصَّة تَعْلِيمِيَّة", "gender": "f"},
+        "es": {"lemma": "campus virtual", "gender": "m", "article": "el", "ipa": "ˈkampus βiɾˈtwal", "alt": ["Moodle", "plataforma"]},
+        "ca": {"lemma": "campus virtual", "gender": "m", "article": "el", "ipa": "ˈkampus βiɾtuˈal", "alt": ["Moodle", "plataforma"]},
+        "it": {"lemma": "piattaforma", "gender": "f", "article": "la", "plural": "piattaforme", "ipa": "pjattaˈforma", "alt": ["e-learning", "Moodle", "piattaforma online"]}
+      },
+      "links": [
+        {"a": "it", "b": "fr", "type": "cognate", "note": "piattaforma ~ plateforme: Italian turns pl- into pi- (piatto, piazza, pieno)."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spain says 'campus virtual', Italy 'piattaforma'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The slides are uploaded to the platform after each class.",
+          "fr": "Les diapos sont mises sur la plateforme après chaque cours.",
+          "ar": "ترفع الشرائح على المنصة بعد كل محاضرة.",
+          "es": "Las diapositivas se suben al [campus virtual] después de cada clase.",
+          "ca": "Les diapositives es pengen al [campus virtual] després de cada classe.",
+          "it": "Le slide vengono caricate sulla [piattaforma] dopo ogni lezione."}},
+        {"register": "informal", "text": {
+          "en": "I can't log in to Moodle, does it work for you?",
+          "fr": "Je n'arrive pas à me connecter à Moodle, ça marche pour toi ?",
+          "ar": "لا أستطيع الدخول إلى المنصة، هل تعمل عندك؟",
+          "es": "No puedo entrar en el [campus virtual], ¿a ti te funciona?",
+          "ca": "No puc entrar al [campus virtual], a tu et funciona?",
+          "it": "Non riesco a entrare sulla [piattaforma], a te funziona?"}}
+      ]
+    }
+  ]
+}

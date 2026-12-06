@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "theme": "tech",
+  "concepts": [
+    {
+      "id": "tech.mobile_phone",
+      "subtheme": "phone",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📱",
+      "gloss_en": "mobile phone",
+      "packs": ["first_72h"],
+      "note": "In Spain it is 'el móvil', in Barcelona 'el mòbil'. In Italy 'il cellulare', or 'il telefonino' informally. 'Celular' is the Latin American word; don't use it in Spain. In French 'un portable' means a mobile phone.",
+      "forms": {
+        "en": {"lemma": "mobile phone"},
+        "fr": {"lemma": "téléphone portable", "gender": "m", "article": "le"},
+        "ar": {"lemma": "هاتف محمول", "vocalized": "هَاتِف مَحْمُول", "gender": "m"},
+        "es": {"lemma": "móvil", "gender": "m", "article": "el", "plural": "móviles", "ipa": "ˈmoβil", "alt": ["teléfono móvil"]},
+        "ca": {"lemma": "mòbil", "gender": "m", "article": "el", "plural": "mòbils", "ipa": "ˈmɔβil"},
+        "it": {"lemma": "cellulare", "gender": "m", "article": "il", "plural": "cellulari", "ipa": "tʃelluˈlaːre", "alt": ["telefonino"]}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "móvil ~ mòbil, both from the same French-origin root."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spain says móvil, Italy says cellulare. Italian 'mobile' means a piece of furniture, so don't use it for a phone."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Is your mobile charged? Mine is almost dead.",
+          "fr": "Ton portable est chargé ? Le mien est presque mort.",
+          "ar": "هل هاتفك المحمول مشحون؟ هاتفي تقريبا فارغ.",
+          "es": "¿Tienes el [móvil] cargado? El mío casi no tiene batería.",
+          "ca": "Tens el [mòbil] carregat? El meu gairebé no té bateria.",
+          "it": "Hai il [cellulare] carico? Il mio è quasi scarico."}},
+        {"register": "formal", "text": {
+          "en": "Could you give me your mobile number, please?",
+          "fr": "Pourriez-vous me donner votre numéro de portable ?",
+          "ar": "من فضلك، هل يمكنك أن تعطيني رقم هاتفك المحمول؟",
+          "es": "¿Me puede dar su número de [móvil], por favor?",
+          "ca": "Em pot donar el seu número de [mòbil], si us plau?",
+          "it": "Mi può dare il suo numero di [cellulare], per favore?"}}
+      ]
+    },
+    {
+      "id": "tech.sim_card",
+      "subtheme": "phone",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "💳",
+      "gloss_en": "SIM card",
+      "packs": ["first_72h"],
+      "note": "Spain and Italy both ask for your passport or ID to activate a prepaid SIM, so bring it. Shops are usually called tienda de telefonía (es) or negozio di telefonia (it).",
+      "forms": {
+        "en": {"lemma": "SIM card"},
+        "fr": {"lemma": "carte SIM", "gender": "f", "article": "la"},
+        "ar": {"lemma": "شريحة الهاتف", "vocalized": "شَرِيحَة الهَاتِف", "gender": "f"},
+        "es": {"lemma": "tarjeta SIM", "gender": "f", "article": "la", "plural": "tarjetas SIM", "ipa": "taɾˈxeta sim", "alt": ["SIM"]},
+        "ca": {"lemma": "targeta SIM", "gender": "f", "article": "la", "plural": "targetes SIM", "ipa": "təɾˈɣɛtə sim"},
+        "it": {"lemma": "scheda SIM", "gender": "f", "article": "la", "plural": "schede SIM", "ipa": "ˈskɛda sim", "alt": ["SIM"]}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "tarjeta ~ targeta."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish tarjeta and Italian scheda are different roots. Don't say 'tarjeta' in Italy."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I need a SIM card for my new phone.",
+          "fr": "J'ai besoin d'une carte SIM pour mon nouveau téléphone.",
+          "ar": "أحتاج إلى شريحة هاتف لهاتفي الجديد.",
+          "es": "Necesito una [tarjeta SIM] para mi móvil nuevo.",
+          "ca": "Necessito una [targeta SIM] per al mòbil nou.",
+          "it": "Mi serve una [scheda SIM] per il telefono nuovo."}},
+        {"register": "neutral", "text": {
+          "en": "Do I need my passport to activate a SIM?",
+          "fr": "Faut-il mon passeport pour activer la carte SIM ?",
+          "ar": "هل أحتاج إلى جواز سفري لتفعيل الشريحة؟",
+          "es": "¿Necesito el pasaporte para activar la [tarjeta SIM]?",
+          "ca": "Em cal el passaport per activar la [targeta SIM]?",
+          "it": "Serve il passaporto per attivare la [scheda SIM]?"}}
+      ]
+    },
+    {
+      "id": "tech.phone_plan",
+      "subtheme": "phone",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📶",
+      "gloss_en": "phone plan (monthly package of calls and data)",
+      "packs": ["first_72h"],
+      "note": "In Spain 'tarifa' is the monthly phone plan, but it also means a price or rate (tarifa de la luz). In Italy you'll hear 'piano tariffario' or simply 'offerta'. Prepaid is 'tarjeta prepago' in Spain.",
+      "forms": {
+        "en": {"lemma": "phone plan"},
+        "fr": {"lemma": "forfait", "gender": "m", "article": "le", "plural": "forfaits"},
+        "ar": {"lemma": "باقة", "vocalized": "بَاقَة", "gender": "f"},
+        "es": {"lemma": "tarifa", "gender": "f", "article": "la", "plural": "tarifas", "ipa": "taˈɾifa", "alt": ["tarifa móvil"]},
+        "ca": {"lemma": "tarifa", "gender": "f", "article": "la", "plural": "tarifes", "ipa": "təˈɾifə"},
+        "it": {"lemma": "tariffa", "gender": "f", "article": "la", "plural": "tariffe", "ipa": "tarˈriffa", "alt": ["offerta"]}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "ar", "form": "taʿrīf", "form_native": "تَعْرِيف", "gloss": "notification, definition", "note": "The word reached Europe through Italian 'tariffa', a price list. Your Arabic helps you see where it started.", "confidence": "medium"}
+      ],
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "tarifa ~ tarifa: identical, but Catalan uses it for plans as well as prices."},
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "Spanish tarifa is a rate or plan; French 'tarif' is only a price. In France you'd say 'forfait' for a phone plan."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "My phone plan has far too little data.",
+          "fr": "Mon forfait a beaucoup trop peu de données.",
+          "ar": "باقتي لا تحتوي إلا على بيانات قليلة جدًّا.",
+          "es": "Mi [tarifa] tiene muy pocos datos.",
+          "ca": "La meva [tarifa] té molt poques dades.",
+          "it": "La mia [tariffa] ha pochissimi dati."}},
+        {"register": "neutral", "text": {
+          "en": "Which phone plan is cheapest for students?",
+          "fr": "Quel forfait est le moins cher pour les étudiants ?",
+          "ar": "ما أرخص باقة للطلاب؟",
+          "es": "¿Cuál es la [tarifa] más barata para estudiantes?",
+          "ca": "Quina és la [tarifa] més barata per a estudiants?",
+          "it": "Qual è la [tariffa] più economica per gli studenti?"}}
+      ]
+    },
+    {
+      "id": "tech.mobile_data",
+      "subtheme": "phone",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📡",
+      "gloss_en": "mobile data (internet on your phone plan)",
+      "packs": ["first_72h"],
+      "note": "In Spain people say 'tengo tres giga' or 'me quedan datos'. Inside the EU, roaming is usually included in your plan, so mobile data works abroad within Europe. Outside the EU, switch it off to avoid charges.",
+      "forms": {
+        "en": {"lemma": "mobile data"},
+        "fr": {"lemma": "données mobiles"},
+        "ar": {"lemma": "بيانات الهاتف المحمول", "vocalized": "بَيَانَات الهَاتِف المَحْمُول"},
+        "es": {"lemma": "datos móviles", "ipa": "ˈdatos ˈmoβiles", "alt": ["datos"]},
+        "ca": {"lemma": "dades mòbils", "ipa": "ˈdaðes ˈmɔβils", "alt": ["dades"]},
+        "it": {"lemma": "dati mobili", "ipa": "ˈdati ˈmɔːbili", "alt": ["internet mobile"]}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "datos ~ données: both from Latin 'data'. In Spain 'datos' is plural."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "datos ~ dades."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Turn off mobile data, I don't want to pay roaming.",
+          "fr": "Désactive les données mobiles, je ne veux pas payer l'itinérance.",
+          "ar": "أوقف بيانات الهاتف المحمول، لا أريد دفع رسوم التجوال.",
+          "es": "Apaga los [datos móviles], no quiero pagar roaming.",
+          "ca": "Apaga les [dades mòbils], no vull pagar el roaming.",
+          "it": "Spegni i [dati mobili], non voglio pagare il roaming."}},
+        {"register": "neutral", "text": {
+          "en": "I only have three gigabytes of mobile data a month.",
+          "fr": "Je n'ai que 3 Go de données mobiles par mois.",
+          "ar": "ليس لدي سوى ثلاثة غيغابايت من البيانات شهريًا.",
+          "es": "Solo tengo tres giga de [datos móviles] al mes.",
+          "ca": "Només tinc tres giga de [dades mòbils] al mes.",
+          "it": "Ho solo tre giga di [dati mobili] al mese."}}
+      ]
+    },
+    {
+      "id": "tech.recharge",
+      "subtheme": "phone",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔄",
+      "gloss_en": "to top up (phone credit or data)",
+      "packs": ["first_72h"],
+      "note": "Topping up credit is 'recargar' (es), 'recarregar' (ca), 'ricaricare' (it). For a battery, use 'cargar', 'carregar', 'caricare'. Spanish 'saldo' is the credit; in Italy it's 'credito'. Tobacco shops (estancos, tabaccherie) often sell top-ups.",
+      "forms": {
+        "en": {"lemma": "to top up"},
+        "fr": {"lemma": "recharger"},
+        "ar": {"lemma": "يشحن الرصيد", "vocalized": "يَشْحَنُ الرَّصِيد"},
+        "es": {"lemma": "recargar", "ipa": "rekaɾˈɣaɾ"},
+        "ca": {"lemma": "recarregar", "ipa": "rəkəɾəˈɣa"},
+        "it": {"lemma": "ricaricare", "ipa": "rikariˈkaːre"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "recargar ~ ricaricare. Italian 'caricare' is the battery word, so don't mix them up."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "recargar ~ recharger. In French 'recharger' also covers the battery."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I have to top up my credit before I go out.",
+          "fr": "Je dois recharger mon forfait avant de partir.",
+          "ar": "يجب أن أشحن رصيد هاتفي قبل أن أغادر.",
+          "es": "Tengo que [recargar] saldo antes de salir.",
+          "ca": "He de [recarregar] saldo abans de sortir.",
+          "it": "Devo [ricaricare] il credito prima di uscire."}},
+        {"register": "neutral", "text": {
+          "en": "You can top up online or at a tobacco shop.",
+          "fr": "Vous pouvez recharger en ligne ou au bureau de tabac.",
+          "ar": "يمكنك الشحن عبر الإنترنت أو في محل التبغ.",
+          "es": "Puedes [recargar] en la web o en un estanco.",
+          "ca": "Pots [recarregar] per internet o a l'estanc.",
+          "it": "Puoi [ricaricare] online o dal tabaccaio."}}
+      ]
+    },
+    {
+      "id": "tech.no_coverage",
+      "subtheme": "phone",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📵",
+      "gloss_en": "no signal",
+      "packs": ["first_72h"],
+      "note": "Metro tunnels, basements and some old buildings have no signal. Italians often just say 'non prende' (it doesn't catch).",
+      "forms": {
+        "en": {"lemma": "no signal"},
+        "fr": {"lemma": "pas de réseau"},
+        "ar": {"lemma": "لا توجد تغطية", "vocalized": "لَا تُوجَد تَغْطِيَة"},
+        "es": {"lemma": "no hay cobertura", "ipa": "no aj koβeˈtuɾa"},
+        "ca": {"lemma": "no hi ha cobertura", "ipa": "nu i a koβəˈtuɾə"},
+        "it": {"lemma": "non c'è campo", "ipa": "non tʃɛ ˈkampo", "alt": ["non prende"]}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish says 'cobertura' (coverage). Italians say 'c'è campo', literally 'there is field'."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "cobertura ~ cobertura: the same word in both."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Sorry, I couldn't call you, there's no signal in the metro.",
+          "fr": "Désolé, je n'ai pas pu t'appeler, pas de réseau dans le métro.",
+          "ar": "آسف، لم أستطع الاتصال بك، لا توجد تغطية في المترو.",
+          "es": "Perdona, no te he llamado, en el metro [no hay cobertura].",
+          "ca": "Perdona, no t'he trucat, al metro [no hi ha cobertura].",
+          "it": "Scusa, non ti ho chiamato, in metro [non c'è campo]."}},
+        {"register": "neutral", "text": {
+          "en": "There's no signal in the basement, so use the Wi-Fi.",
+          "fr": "Il n'y a pas de réseau au sous-sol, utilise le wifi.",
+          "ar": "لا توجد تغطية في القبو، فاستعمل الواي فاي.",
+          "es": "En el sótano [no hay cobertura], usa el wifi.",
+          "ca": "Al soterrani [no hi ha cobertura], fes servir el wifi.",
+          "it": "Nel seminterrato [non c'è campo], usa il wi-fi."}}
+      ]
+    },
+    {
+      "id": "tech.battery",
+      "subtheme": "phone",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔋",
+      "gloss_en": "battery",
+      "note": "Watch out: in Spain and Italy 'batería' / 'batteria' also means a drum kit. Context makes it clear: 'me queda poca batería' is always the phone.",
+      "forms": {
+        "en": {"lemma": "battery"},
+        "fr": {"lemma": "batterie", "gender": "f", "article": "la"},
+        "ar": {"lemma": "بطارية", "vocalized": "بَطَّارِيَّة", "gender": "f"},
+        "es": {"lemma": "batería", "gender": "f", "article": "la", "plural": "baterías", "ipa": "baˈteɾja"},
+        "ca": {"lemma": "bateria", "gender": "f", "article": "la", "plural": "bateries", "ipa": "bətəˈɾiə"},
+        "it": {"lemma": "batteria", "gender": "f", "article": "la", "plural": "batterie", "ipa": "batteˈriːa"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "batería ~ bateria, the same word."},
+        {"a": "es", "b": "it", "type": "cognate", "note": "batería ~ batteria. Also both mean drum kit."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "My battery is nearly dead, can I charge my phone here?",
+          "fr": "Ma batterie est presque à plat, je peux charger mon téléphone ici ?",
+          "ar": "بطاريتي شبه فارغة، هل يمكنني شحن هاتفي هنا؟",
+          "es": "Me queda poca [batería], ¿puedo cargar el móvil aquí?",
+          "ca": "Em queda poca [bateria], puc carregar el mòbil aquí?",
+          "it": "Mi resta poca [batteria], posso caricare il telefono qui?"}},
+        {"register": "neutral", "text": {
+          "en": "The battery lasts about a day with normal use.",
+          "fr": "La batterie tient environ une journée avec un usage normal.",
+          "ar": "تدوم البطارية يومًا تقريبًا مع الاستعمال العادي.",
+          "es": "La [batería] dura un día con un uso normal.",
+          "ca": "La [bateria] dura un dia amb un ús normal.",
+          "it": "La [batteria] dura un giorno con un uso normale."}}
+      ]
+    },
+    {
+      "id": "tech.screen",
+      "subtheme": "phone",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🖥️",
+      "gloss_en": "screen",
+      "note": "Italians say 'lo schermo', not 'la pantalla'. The Spanish 'pantalla' is also used for a TV or cinema screen.",
+      "forms": {
+        "en": {"lemma": "screen"},
+        "fr": {"lemma": "écran", "gender": "m", "article": "l'"},
+        "ar": {"lemma": "شاشة", "vocalized": "شَاشَة", "gender": "f"},
+        "es": {"lemma": "pantalla", "gender": "f", "article": "la", "plural": "pantallas", "ipa": "panˈtaʎa"},
+        "ca": {"lemma": "pantalla", "gender": "f", "article": "la", "plural": "pantalles", "ipa": "pənˈtaʎə"},
+        "it": {"lemma": "schermo", "gender": "m", "article": "lo", "plural": "schermi", "ipa": "ˈskɛrmo"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "pantalla, the same word."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish pantalla vs Italian schermo. Don't translate 'pantalla' into Italian."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "The screen cracked when I dropped the phone.",
+          "fr": "L'écran s'est fissuré quand j'ai fait tomber le téléphone.",
+          "ar": "انكسرت الشاشة عندما وقع الهاتف مني.",
+          "es": "Se me ha roto la [pantalla] al caer el móvil.",
+          "ca": "M'he trencat la [pantalla] en caure el mòbil.",
+          "it": "Mi si è rotto lo [schermo] quando il telefono è caduto."}},
+        {"register": "neutral", "text": {
+          "en": "Turn down the screen brightness to save battery.",
+          "fr": "Baisse la luminosité de l'écran pour économiser la batterie.",
+          "ar": "خفّض سطوع الشاشة لتوفير البطارية.",
+          "es": "Baja el brillo de la [pantalla] para ahorrar batería.",
+          "ca": "Baixa la brillantor de la [pantalla] per estalviar bateria.",
+          "it": "Abbassa la luminosità dello [schermo] per risparmiare batteria."}}
+      ]
+    },
+    {
+      "id": "tech.app",
+      "subtheme": "phone",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📲",
+      "gloss_en": "app",
+      "packs": ["first_72h"],
+      "note": "Spaniards say 'la app' or 'la aplicación'. In France 'l'appli' is the everyday word. In Italy 'l'app' is used everywhere, with 'applicazione' in formal writing.",
+      "forms": {
+        "en": {"lemma": "app"},
+        "fr": {"lemma": "application", "gender": "f", "article": "l'", "note": "Everyday short form: 'l'appli'."},
+        "ar": {"lemma": "تطبيق", "vocalized": "تَطْبِيق", "gender": "m"},
+        "es": {"lemma": "aplicación", "gender": "f", "article": "la", "plural": "aplicaciones", "ipa": "aplikaˈθjon", "alt": ["app"]},
+        "ca": {"lemma": "aplicació", "gender": "f", "article": "l'", "plural": "aplicacions", "ipa": "əplikəˈsiɔ"},
+        "it": {"lemma": "app", "gender": "f", "article": "l'", "plural": "app", "ipa": "ap", "alt": ["applicazione"]}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "aplicación ~ aplicació."},
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "French 'application' also means a job application or a practical use. For a phone app, say 'l'appli'."},
+        {"a": "ca", "b": "it", "type": "cognate", "note": "aplicació ~ applicazione, but Italians just say 'l'app'."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Download this app, it's free and works offline.",
+          "fr": "Télécharge cette appli, elle est gratuite et marche hors ligne.",
+          "ar": "حمّل هذا التطبيق، فهو مجاني ويعمل دون إنترنت.",
+          "es": "Descarga esta [aplicación], es gratis y funciona sin conexión.",
+          "ca": "Descarrega aquesta [aplicació], és gratuïta i funciona sense connexió.",
+          "it": "Scarica questa [app], è gratuita e funziona anche offline."}},
+        {"register": "neutral", "text": {
+          "en": "Which app do you use to send money?",
+          "fr": "Quelle application utilises-tu pour envoyer de l'argent ?",
+          "ar": "ما التطبيق الذي تستخدمه لإرسال الأموال؟",
+          "es": "¿Qué [aplicación] usas para mandar dinero?",
+          "ca": "Quina [aplicació] fas servir per enviar diners?",
+          "it": "Quale [app] usi per mandare soldi?"}}
+      ]
+    },
+    {
+      "id": "tech.turn_off",
+      "subtheme": "phone",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🔌",
+      "gloss_en": "to switch off",
+      "note": "The opposite is 'encender' (es), 'encendre' (ca), 'accendere' (it). In Italy 'spegnere' is the word for switching off; 'apagare' is not Italian.",
+      "forms": {
+        "en": {"lemma": "switch off"},
+        "fr": {"lemma": "éteindre"},
+        "ar": {"lemma": "أطفأ", "vocalized": "أَطْفَأَ"},
+        "es": {"lemma": "apagar", "ipa": "apaˈɣaɾ"},
+        "ca": {"lemma": "apagar", "ipa": "əpəˈɣa"},
+        "it": {"lemma": "spegnere", "ipa": "ˈspeɲɲere"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "apagar, the same word in both."},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish apagar vs French éteindre. Don't say 'apagar' in French."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Please turn off the light when you leave.",
+          "fr": "Éteins la lumière quand tu sors, s'il te plaît.",
+          "ar": "من فضلك أطفئ الضوء عندما تخرج.",
+          "es": "Por favor, [apaga] la luz cuando salgas.",
+          "ca": "Si us plau, [apaga] la llum quan surtis.",
+          "it": "Per favore, [spegni] la luce quando esci."}},
+        {"register": "neutral", "text": {
+          "en": "Turn your phone off during the exam.",
+          "fr": "Éteignez votre téléphone pendant l'examen.",
+          "ar": "أطفئ هاتفك أثناء الامتحان.",
+          "es": "[Apaga] el móvil durante el examen.",
+          "ca": "[Apaga] el mòbil durant l'examen.",
+          "it": "[Spegni] il cellulare durante l'esame."}}
+      ]
+    },
+    {
+      "id": "tech.charge_battery",
+      "subtheme": "phone",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔌",
+      "gloss_en": "to charge (a battery)",
+      "packs": ["first_72h"],
+      "note": "This is for the battery. For topping up credit, use 'recargar', 'recarregar', 'ricaricare' (see the recharge concept). 'Carregar' in Catalan is the battery word.",
+      "forms": {
+        "en": {"lemma": "charge"},
+        "fr": {"lemma": "charger"},
+        "ar": {"lemma": "شحن", "vocalized": "شَحَنَ"},
+        "es": {"lemma": "cargar", "ipa": "kaɾˈɣaɾ"},
+        "ca": {"lemma": "carregar", "ipa": "kəɾəˈɣa"},
+        "it": {"lemma": "caricare", "ipa": "kariˈkaːre"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "cargar ~ carregar."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "cargar ~ charger, from the same Latin root."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Can you charge my phone while I shower?",
+          "fr": "Tu peux charger mon téléphone pendant que je prends ma douche ?",
+          "ar": "هل يمكنك شحن هاتفي أثناء استحمامي؟",
+          "es": "¿Puedes [cargar] el móvil mientras me ducho?",
+          "ca": "Pots [carregar] el mòbil mentre em dutxo?",
+          "it": "Puoi [caricare] il telefono mentre mi faccio la doccia?"}},
+        {"register": "neutral", "text": {
+          "en": "The battery takes two hours to charge.",
+          "fr": "La batterie met deux heures à se charger.",
+          "ar": "تحتاج البطارية إلى ساعتين لتُشحن.",
+          "es": "La batería tarda dos horas en [cargarse].",
+          "ca": "La bateria triga dues hores a [carregar-se].",
+          "it": "La batteria impiega due ore a [caricarsi]."}}
+      ]
+    }
+  ]
+}

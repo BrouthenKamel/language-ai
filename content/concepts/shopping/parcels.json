@@ -1,0 +1,905 @@
+{
+  "schema_version": 1,
+  "theme": "shopping",
+  "concepts": [
+    {
+      "id": "shopping.parcel",
+      "subtheme": "parcels",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📦",
+      "gloss_en": "parcel / package",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'paquete' and Catalan 'paquet' are the same word. Trap: French 'paquet' is a pack (of cigarettes, of crisps), and the French for parcel is 'colis'. Italian 'pacco' is parcel.",
+      "forms": {
+        "en": {
+          "lemma": "parcel"
+        },
+        "fr": {
+          "lemma": "colis",
+          "gender": "m",
+          "article": "le",
+          "plural": "colis"
+        },
+        "ar": {
+          "lemma": "طرد",
+          "vocalized": "طَرْد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "paquete",
+          "gender": "m",
+          "article": "el",
+          "plural": "paquetes",
+          "ipa": "paˈkete"
+        },
+        "ca": {
+          "lemma": "paquet",
+          "gender": "m",
+          "article": "el",
+          "plural": "paquets",
+          "ipa": "pəˈkɛt"
+        },
+        "it": {
+          "lemma": "pacco",
+          "gender": "m",
+          "article": "il",
+          "plural": "pacchi",
+          "ipa": "ˈpakko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "paquete ~ paquet: same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "fr 'paquet' is a pack (cigarettes, sweets), not a parcel. For a parcel in France say 'colis'."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "pacco / colis: no shared root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A parcel arrived for you this morning.",
+            "fr": "Un colis est arrivé pour vous ce matin.",
+            "ar": "وصل طرد لك هذا الصباح.",
+            "es": "Ha llegado un [paquete] para ti esta mañana.",
+            "ca": "Ha arribat un [paquet] per a tu aquest matí.",
+            "it": "Stamattina è arrivato un [pacco] per te."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The parcel is too big for the letterbox.",
+            "fr": "Le colis est trop grand pour la boîte aux lettres.",
+            "ar": "الطرد أكبر من صندوق البريد.",
+            "es": "El [paquete] es demasiado grande para el buzón.",
+            "ca": "El [paquet] és massa gran per al bústia.",
+            "it": "Il [pacco] è troppo grande per la cassetta della posta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.delivery",
+      "subtheme": "parcels",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🚚",
+      "gloss_en": "delivery / shipping",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'envío' is the sending or shipping. 'Entrega' is the handover. Italian 'spedizione' is shipping; French 'livraison' is delivery. Catalan 'enviament' is the same.",
+      "forms": {
+        "en": {
+          "lemma": "delivery"
+        },
+        "fr": {
+          "lemma": "livraison",
+          "gender": "f",
+          "article": "la",
+          "plural": "livraisons"
+        },
+        "ar": {
+          "lemma": "توصيل",
+          "vocalized": "تَوْصِيل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "envío",
+          "gender": "m",
+          "article": "el",
+          "plural": "envíos",
+          "ipa": "emˈbio"
+        },
+        "ca": {
+          "lemma": "enviament",
+          "gender": "m",
+          "article": "l'",
+          "plural": "enviaments",
+          "ipa": "əmbiˈament"
+        },
+        "it": {
+          "lemma": "spedizione",
+          "gender": "f",
+          "article": "la",
+          "plural": "spedizioni",
+          "ipa": "spediˈtsjone"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "envío ~ enviament: same root (Latin inviare)."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "spedizione / livraison: Italian for 'shipping' and French for 'delivery' are different concepts. The Spanish 'envío' covers both."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How long does delivery take to Spain?",
+            "fr": "Combien de temps prend la livraison vers l'Espagne ?",
+            "ar": "كم يستغرق التوصيل إلى إسبانيا؟",
+            "es": "¿Cuánto tarda el [envío] a España?",
+            "ca": "Quant triga l'[enviament] a Espanya?",
+            "it": "Quanto tempo ci mette la [spedizione] in Spagna?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The delivery was free, which was a nice surprise.",
+            "fr": "La livraison était gratuite, une belle surprise.",
+            "ar": "كان التوصيل مجانيًا، وكانت مفاجأة جميلة.",
+            "es": "El [envío] fue gratis, una buena sorpresa.",
+            "ca": "L'[enviament] va ser gratuït, una bona sorpresa.",
+            "it": "La [spedizione] era gratuita, una bella sorpresa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.collect_parcel",
+      "subtheme": "parcels",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🏃",
+      "gloss_en": "to collect a parcel",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'recoger un paquete' is the phrase for picking up a parcel at a pickup point. Catalan 'recollir un paquet' is the same. Italians say 'ritirare un pacco'; the French is 'retirer un colis'.",
+      "forms": {
+        "en": {
+          "lemma": "to collect a parcel"
+        },
+        "fr": {
+          "lemma": "retirer un colis"
+        },
+        "ar": {
+          "lemma": "استلام طرد",
+          "vocalized": "اسْتِلَام طَرْد"
+        },
+        "es": {
+          "lemma": "recoger un paquete",
+          "ipa": "ɾekoˈxeɾ un paˈkete"
+        },
+        "ca": {
+          "lemma": "recollir un paquet",
+          "ipa": "rəkuˈʎi un pəˈkɛt"
+        },
+        "it": {
+          "lemma": "ritirare un pacco",
+          "ipa": "ritiˈraːre un ˈpakko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "recoger ~ recollir: both from Latin recolligere (to gather again)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm here to collect a parcel for Sánchez.",
+            "fr": "Je viens retirer un colis au nom de Sánchez.",
+            "ar": "جئت لاستلام طرد باسم سانشيز.",
+            "es": "Vengo a [recoger un paquete] a nombre de Sánchez.",
+            "ca": "Vinc a [recollir un paquet] a nom de Sánchez.",
+            "it": "Sono venuto a [ritirare un pacco] a nome di Sánchez."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I collect my parcel on Saturday morning?",
+            "fr": "Je peux retirer mon colis samedi matin ?",
+            "ar": "هل يمكنني استلام طردي صباح السبت؟",
+            "es": "¿Puedo [recoger el paquete] el sábado por la mañana?",
+            "ca": "Puc [recollir el paquet] dissabte al matí?",
+            "it": "Posso [ritirare il pacco] sabato mattina?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.pickup_point",
+      "subtheme": "parcels",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "📍",
+      "gloss_en": "pickup point",
+      "packs": [],
+      "note": "Many parcel services send you to a shop or kiosk to collect a package. In Spain it is 'punto de recogida'. In France it is called a 'point relais'. In Italy 'punto di ritiro'.",
+      "forms": {
+        "en": {
+          "lemma": "pickup point"
+        },
+        "fr": {
+          "lemma": "point relais",
+          "gender": "m",
+          "article": "le",
+          "plural": "points relais"
+        },
+        "ar": {
+          "lemma": "نقطة استلام",
+          "vocalized": "نُقْطَة اسْتِلَام",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "punto de recogida",
+          "gender": "m",
+          "article": "el",
+          "plural": "puntos de recogida",
+          "ipa": "ˈpunto ðe ɾekoˈxiða"
+        },
+        "ca": {
+          "lemma": "punt de recollida",
+          "gender": "m",
+          "article": "el",
+          "plural": "punts de recollida",
+          "ipa": "punt də rəkuˈʎiðə"
+        },
+        "it": {
+          "lemma": "punto di ritiro",
+          "gender": "m",
+          "article": "il",
+          "plural": "punti di ritiro",
+          "ipa": "ˈpunto di riˈtiro"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "recogida ~ recollida: same root."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "punto de recogida / point relais: different ideas. In France 'relais' is the word to look for."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The nearest pickup point is the newsagent's on the corner.",
+            "fr": "Le point relais le plus proche est le marchand de journaux du coin.",
+            "ar": "أقرب نقطة استلام هي محل الصحف عند الزاوية.",
+            "es": "El [punto de recogida] más cercano es el quiosco de la esquina.",
+            "ca": "El [punt de recollida] més proper és el quiosc de la cantonada.",
+            "it": "Il [punto di ritiro] più vicino è l'edicola all'angolo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I change my delivery to the pickup point?",
+            "fr": "Je peux changer la livraison vers le point relais ?",
+            "ar": "هل يمكنني تغيير التوصيل إلى نقطة الاستلام؟",
+            "es": "¿Puedo cambiar el envío al [punto de recogida]?",
+            "ca": "Puc canviar l'enviament al [punt de recollida]?",
+            "it": "Posso cambiare la spedizione al [punto di ritiro]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.tracking",
+      "subtheme": "parcels",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "🔍",
+      "gloss_en": "tracking (where is my parcel)",
+      "packs": [],
+      "note": "The tracking number is 'número de seguimiento' in Spain. Catalan 'seguiment' is the same. Italian 'tracciamento' is tracking; French 'suivi' is tracking.",
+      "forms": {
+        "en": {
+          "lemma": "tracking"
+        },
+        "fr": {
+          "lemma": "suivi",
+          "gender": "m",
+          "article": "le",
+          "plural": "suivis"
+        },
+        "ar": {
+          "lemma": "تتبّع",
+          "vocalized": "تَتَبُّع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "seguimiento",
+          "gender": "m",
+          "article": "el",
+          "plural": "seguimientos",
+          "ipa": "seɣiˈmjento"
+        },
+        "ca": {
+          "lemma": "seguiment",
+          "gender": "m",
+          "article": "el",
+          "plural": "seguiments",
+          "ipa": "səɣiˈment"
+        },
+        "it": {
+          "lemma": "tracciamento",
+          "gender": "m",
+          "article": "il",
+          "plural": "tracciamenti",
+          "ipa": "tratʃaˈmento"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "seguimiento ~ seguiment: same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "seguimiento / suivi: different roots, same idea."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you give me the tracking number?",
+            "fr": "Vous pouvez me donner le numéro de suivi ?",
+            "ar": "هل يمكنك إعطائي رقم التتبع؟",
+            "es": "¿Me puede dar el número de [seguimiento]?",
+            "ca": "Em pot donar el número de [seguiment]?",
+            "it": "Mi può dare il numero di [tracciamento]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The tracking says it was delivered yesterday.",
+            "fr": "Le suivi indique qu'il a été livré hier.",
+            "ar": "يقول التتبع إنه سُلِّم أمس.",
+            "es": "El [seguimiento] dice que se entregó ayer.",
+            "ca": "El [seguiment] diu que es va lliurar ahir.",
+            "it": "Il [tracciamento] dice che è stato consegnato ieri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.courier",
+      "subtheme": "parcels",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🛵",
+      "gloss_en": "courier / delivery driver",
+      "packs": [],
+      "note": "The person who brings the parcel. Spanish 'repartidor' is the usual word; 'mensajero' is a messenger. Catalan 'missatger' is the same. Italian 'corriere' is the courier.",
+      "forms": {
+        "en": {
+          "lemma": "courier"
+        },
+        "fr": {
+          "lemma": "livreur",
+          "gender": "m",
+          "article": "le",
+          "plural": "livreurs"
+        },
+        "ar": {
+          "lemma": "ساعي البريد",
+          "vocalized": "سَاعِي البَرِيد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "repartidor",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "repartidores",
+          "ipa": "repaɾtiˈðoɾ",
+          "alt": [
+            "mensajero"
+          ]
+        },
+        "ca": {
+          "lemma": "missatger",
+          "gender": "m",
+          "article": "el",
+          "plural": "missatgers",
+          "ipa": "misəˈdʒe"
+        },
+        "it": {
+          "lemma": "corriere",
+          "gender": "m",
+          "article": "il",
+          "plural": "corrieri",
+          "ipa": "korˈrjɛre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "repartidor / corriere: different roots. Italian 'corriere' is also a courier company."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "repartidor / livreur: different roots. Same job."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The courier rang the bell but I was in the shower.",
+            "fr": "Le livreur a sonné, mais j'étais sous la douche.",
+            "ar": "رنّ ساعي البريد الجرس، لكنني كنت في الحمّام.",
+            "es": "El [repartidor] llamó al timbre, pero yo estaba en la ducha.",
+            "ca": "El [missatger] va trucar, però jo era a la dutxa.",
+            "it": "Il [corriere] ha suonato, ma io ero in doccia."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The courier left the parcel with the neighbour.",
+            "fr": "Le livreur a laissé le colis chez la voisine.",
+            "ar": "ترك ساعي البريد الطرد عند الجارة.",
+            "es": "El [repartidor] dejó el paquete con la vecina.",
+            "ca": "El [missatger] va deixar el paquet a la veïna.",
+            "it": "Il [corriere] ha lasciato il pacco alla vicina."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.post_office",
+      "subtheme": "parcels",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🏣",
+      "gloss_en": "post office",
+      "packs": [],
+      "note": "In Spain it is 'Correos' (always capitalised, like a name, plural in form). In Italy 'la posta' is the post office; 'la posta' also means the post. Catalan 'Correus' is the same as Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "post office"
+        },
+        "fr": {
+          "lemma": "bureau de poste",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مكتب البريد",
+          "vocalized": "مَكْتَب البَرِيد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "Correos",
+          "gender": "m",
+          "article": "los",
+          "ipa": "koˈreos"
+        },
+        "ca": {
+          "lemma": "Correus",
+          "gender": "m",
+          "article": "els",
+          "ipa": "kuˈrɛws"
+        },
+        "it": {
+          "lemma": "posta",
+          "gender": "f",
+          "article": "la",
+          "plural": "poste",
+          "ipa": "ˈposta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Correos ~ Correus: same word, Catalan spelling."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "posta / bureau de poste: Italian 'posta' is both the post and the post office."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The post office is closed on Sundays.",
+            "fr": "Le bureau de poste est fermé le dimanche.",
+            "ar": "مكتب البريد مغلق يوم الأحد.",
+            "es": "[Correos] está cerrado los domingos.",
+            "ca": "[Correus] està tancat els diumenges.",
+            "it": "La [posta] è chiusa la domenica."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to send this letter from the post office.",
+            "fr": "Je dois envoyer cette lettre depuis le bureau de poste.",
+            "ar": "أحتاج إلى إرسال هذه الرسالة من مكتب البريد.",
+            "es": "Tengo que enviar esta carta desde [Correos].",
+            "ca": "He d'enviar aquesta carta des de [Correus].",
+            "it": "Devo spedire questa lettera dalla [posta]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.stamp",
+      "subtheme": "parcels",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "📮",
+      "gloss_en": "postage stamp",
+      "packs": [],
+      "note": "In Spain a stamp is a 'sello', sold at Correos or at an estanco. French 'timbre' also means doorbell. Catalan 'segell' and Italian 'francobollo' are the stamp.",
+      "forms": {
+        "en": {
+          "lemma": "postage stamp"
+        },
+        "fr": {
+          "lemma": "timbre",
+          "gender": "m",
+          "article": "le",
+          "plural": "timbres"
+        },
+        "ar": {
+          "lemma": "طابع",
+          "vocalized": "طَابِع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "sello",
+          "gender": "m",
+          "article": "el",
+          "plural": "sellos",
+          "ipa": "ˈsejo"
+        },
+        "ca": {
+          "lemma": "segell",
+          "gender": "m",
+          "article": "el",
+          "plural": "segells",
+          "ipa": "səˈʒeʎ"
+        },
+        "it": {
+          "lemma": "francobollo",
+          "gender": "m",
+          "article": "il",
+          "plural": "francobolli",
+          "ipa": "frankoˈbollo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "sello / timbre: different words. Careful: 'timbre' in French is also the doorbell."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "sello / francobollo: Italian uses the compound 'franco' + 'bollo'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How much is a stamp for a letter to the UK?",
+            "fr": "Combien coûte un timbre pour une lettre au Royaume-Uni ?",
+            "ar": "كم يكلّف طابع الرسالة إلى المملكة المتحدة؟",
+            "es": "¿Cuánto cuesta un [sello] para una carta al Reino Unido?",
+            "ca": "Quant costa un [segell] per a una carta al Regne Unit?",
+            "it": "Quanto costa un [francobollo] per una lettera nel Regno Unito?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need two stamps for these postcards.",
+            "fr": "Il me faut deux timbres pour ces cartes postales.",
+            "ar": "أحتاج إلى طابعين لهذه البطاقات البريدية.",
+            "es": "Necesito dos [sellos] para estas postales.",
+            "ca": "Necessito dos [segells] per a aquestes postals.",
+            "it": "Mi servono due [francobolli] per queste cartoline."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.customs",
+      "subtheme": "parcels",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🛃",
+      "gloss_en": "customs (for parcels from outside the EU)",
+      "packs": [],
+      "note": "Parcels from outside the EU can be held at customs and you pay duty. Spanish 'aduana' is an Arabic loan (dīwān). Italian 'dogana' and Catalan 'duana' come from the same source.",
+      "forms": {
+        "en": {
+          "lemma": "customs"
+        },
+        "fr": {
+          "lemma": "douane",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "جمرك",
+          "vocalized": "جُمْرُك",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "aduana",
+          "gender": "f",
+          "article": "la",
+          "plural": "aduanas",
+          "ipa": "aðuˈana"
+        },
+        "ca": {
+          "lemma": "duana",
+          "gender": "f",
+          "article": "la",
+          "plural": "duanes",
+          "ipa": "duˈanə"
+        },
+        "it": {
+          "lemma": "dogana",
+          "gender": "f",
+          "article": "la",
+          "plural": "dogane",
+          "ipa": "doˈɡana"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "ar",
+          "form": "dīwān",
+          "form_native": "ديوان",
+          "gloss": "register, office",
+          "note": "Shared Arabic source for the Spanish, Catalan and Italian words for customs. The forms diverged over time.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "aduana ~ dogana: same origin, different forms. Good for remembering the Arabic link."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "aduana / douane: different words. Use 'douane' in France."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The parcel was held at customs, so I had to pay extra.",
+            "fr": "Le colis a été retenu à la douane, j'ai dû payer davantage.",
+            "ar": "احتُجز الطرد في الجمرك، فاضطررت إلى دفع مبلغ إضافي.",
+            "es": "El paquete se quedó en la [aduana] y tuve que pagar más.",
+            "ca": "El paquet es va quedar a la [duana] i vaig haver de pagar més.",
+            "it": "Il pacco è stato trattenuto in [dogana] e ho dovuto pagare di più."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do I have to pay customs for a parcel from Morocco?",
+            "fr": "Dois-je payer des droits de douane pour un colis du Maroc ?",
+            "ar": "هل يجب أن أدفع رسوم الجمرك على طرد من المغرب؟",
+            "es": "¿Tengo que pagar algo en la [aduana] por un paquete de Marruecos?",
+            "ca": "He de pagar alguna cosa a la [duana] per un paquet del Marroc?",
+            "it": "Devo pagare qualcosa in [dogana] per un pacco dal Marocco?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.parcel_arrived",
+      "subtheme": "parcels",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🙋‍♀️",
+      "gloss_en": "Has my parcel arrived yet?",
+      "packs": [],
+      "note": "Use it when you wait for an order. Spanish 'ya' and Catalan 'ja' both mean 'already'; Italian uses 'già'.",
+      "forms": {
+        "en": {
+          "lemma": "Has my parcel arrived yet?"
+        },
+        "fr": {
+          "lemma": "Mon colis est-il déjà arrivé ?"
+        },
+        "ar": {
+          "lemma": "هل وصل طردي؟",
+          "vocalized": "هَلْ وَصَلَ طَرْدِي؟"
+        },
+        "es": {
+          "lemma": "¿Ha llegado ya mi paquete?",
+          "ipa": "a ʝeˈɡaðo ʝa mi paˈkete"
+        },
+        "ca": {
+          "lemma": "Ja ha arribat el meu paquet?",
+          "ipa": "ʒa a əɾiˈβat əl ˈmew pəˈkɛt"
+        },
+        "it": {
+          "lemma": "È già arrivato il mio pacco?",
+          "ipa": "ɛ dʒa arriˈvato il ˈmio ˈpakko"
+        }
+      },
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I ordered on Monday. Has my parcel arrived yet?",
+            "fr": "J'ai commandé lundi. Mon colis est-il déjà arrivé ?",
+            "ar": "طلبت يوم الاثنين. هل وصل طردي؟",
+            "es": "Lo pedí el lunes. [¿Ha llegado ya mi paquete]?",
+            "ca": "Ho vaig demanar dilluns. [Ja ha arribat el meu paquet]?",
+            "it": "Ho ordinato lunedì. [È già arrivato il mio pacco]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I ordered on Monday. Has my parcel arrived yet?",
+            "fr": "J'ai commandé lundi. Mon colis est-il déjà arrivé ?",
+            "ar": "طلبت يوم الاثنين. هل وصل طردي؟",
+            "es": "Lo pedí el lunes. [¿Ha llegado ya mi paquete]?",
+            "ca": "Ho vaig demanar dilluns. [Ja ha arribat el meu paquet]?",
+            "it": "Ho ordinato lunedì. [È già arrivato il mio pacco]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.free_delivery",
+      "subtheme": "parcels",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🆓",
+      "gloss_en": "free delivery",
+      "packs": [],
+      "note": "Many online shops offer 'envío gratis' above a set amount. Catalan 'enviament gratuït' is the same. Italians say 'spedizione gratuita'.",
+      "forms": {
+        "en": {
+          "lemma": "free delivery"
+        },
+        "fr": {
+          "lemma": "livraison gratuite"
+        },
+        "ar": {
+          "lemma": "توصيل مجاني",
+          "vocalized": "تَوْصِيل مَجَّانِيّ"
+        },
+        "es": {
+          "lemma": "envío gratis",
+          "ipa": "emˈbio ˈɣɾatis"
+        },
+        "ca": {
+          "lemma": "enviament gratuït",
+          "ipa": "əmbiˈament ɡɾəˈtuit"
+        },
+        "it": {
+          "lemma": "spedizione gratuita",
+          "ipa": "spediˈtsjone ɡraˈtuita"
+        }
+      },
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there free delivery if I spend over fifty euros?",
+            "fr": "Y a-t-il une livraison gratuite à partir de cinquante euros ?",
+            "ar": "هل يوجد توصيل مجاني إذا تجاوز المبلغ خمسين يورو؟",
+            "es": "¿Hay [envío gratis] si compro por más de cincuenta euros?",
+            "ca": "Hi ha [enviament gratuït] si compro per més de cinquanta euros?",
+            "it": "C'è la [spedizione gratuita] se spendo più di cinquanta euro?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The sofa was delivered for free, which saved me forty euros.",
+            "fr": "Le canapé a été livré gratuitement, ce qui m'a fait économiser quarante euros.",
+            "ar": "وصلت الأريكة مجانًا، وهذا وفّر عليّ أربعين يورو.",
+            "es": "El sofá llegó con [envío gratis], me ahorré cuarenta euros.",
+            "ca": "El sofà va arribar amb [enviament gratuït], em vaig estalviar quaranta euros.",
+            "it": "Il divano è arrivato con [spedizione gratuita], ho risparmiato quaranta euro."
+          }
+        }
+      ]
+    }
+  ]
+}

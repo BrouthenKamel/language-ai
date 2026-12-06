@@ -1,0 +1,2065 @@
+{
+ "schema_version": 1,
+ "theme": "time",
+ "concepts": [
+  {
+   "id": "time.day",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📅",
+   "gloss_en": "day",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "'Buenos días' is used until lunchtime in Spain; 'buongiorno' in Italy until about the afternoon. In Catalan 'bon dia' is the same greeting.",
+   "forms": {
+    "en": {
+     "lemma": "day"
+    },
+    "fr": {
+     "lemma": "jour",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "يوم",
+     "vocalized": "يَوْم"
+    },
+    "es": {
+     "lemma": "día",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈdia",
+     "plural": "días"
+    },
+    "ca": {
+     "lemma": "dia",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈdi",
+     "plural": "dies"
+    },
+    "it": {
+     "lemma": "giorno",
+     "gender": "m",
+     "article": "il",
+     "ipa": "ˈdʒorno",
+     "plural": "giorni"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'dia' is the same word as 'día'."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Italian 'giorno' comes from Latin diurnum, not dies. Spanish 'día' is the Latin word."
+    },
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "partial_cognate",
+     "note": "French 'jour' and Italian 'giorno' both come from diurnum; Spanish 'día' does not."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I have a free day on Wednesday.",
+      "fr": "J'ai une journée libre le mercredi.",
+      "ar": "عِنْدِي يَوْمٌ فَارِغ يَوْمَ الأَرْبِعَاء.",
+      "es": "Tengo un [día] libre el miércoles.",
+      "ca": "Tinc un [dia] lliure el dimecres.",
+      "it": "Ho un [giorno] libero mercoledì."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "What a beautiful day for a walk!",
+      "fr": "Quelle belle journée pour une promenade !",
+      "ar": "يَا لَهُ مِنْ يَوْمٍ جَمِيلٍ لِلتَّنَزُّه!",
+      "es": "¡Qué [día] tan bonito para pasear!",
+      "ca": "Quin [dia] tan bonic per passejar!",
+      "it": "Che [giorno] bello per una passeggiata!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.week",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "🗓️",
+   "gloss_en": "week",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "'Esta semana' (this week) and 'la semana que viene' (next week) are the common spoken forms. In Catalan the same phrase is 'la setmana que ve'.",
+   "forms": {
+    "en": {
+     "lemma": "week"
+    },
+    "fr": {
+     "lemma": "semaine",
+     "gender": "f",
+     "article": "la"
+    },
+    "ar": {
+     "lemma": "أسبوع",
+     "vocalized": "أُسْبُوع"
+    },
+    "es": {
+     "lemma": "semana",
+     "gender": "f",
+     "article": "la",
+     "ipa": "seˈmana",
+     "plural": "semanas"
+    },
+    "ca": {
+     "lemma": "setmana",
+     "gender": "f",
+     "article": "la",
+     "ipa": "səˈmanə",
+     "plural": "setmanes"
+    },
+    "it": {
+     "lemma": "settimana",
+     "gender": "f",
+     "article": "la",
+     "ipa": "setˈtimana",
+     "plural": "settimane"
+    }
+   },
+   "etymology": [
+    {
+     "langs": [
+      "es",
+      "ca",
+      "it",
+      "fr"
+     ],
+     "source_lang": "la",
+     "form": "septimana",
+     "gloss": "seven days",
+     "note": "All four are the same Latin word: a set of seven days.",
+     "confidence": "high"
+    }
+   ],
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'setmana' and 'semana' are the same word; Catalan has 'e' in the first syllable."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate"
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "cognate",
+     "note": "'semaine' and 'semana' from septimana."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "See you next week, same time.",
+      "fr": "À la semaine prochaine, même heure.",
+      "ar": "أَرَاكَ الأُسْبُوعَ الْقَادِم، فِي الْوَقْتِ نَفْسِه.",
+      "es": "Nos vemos la [semana] que viene, a la misma hora.",
+      "ca": "Ens veiem la [setmana] que ve, a la mateixa hora.",
+      "it": "Ci vediamo la prossima [settimana], stessa ora."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I work four days a week at the library.",
+      "fr": "Je travaille quatre jours par semaine à la bibliothèque.",
+      "ar": "أَعْمَلُ أَرْبَعَةَ أَيَّامٍ فِي الْأُسْبُوعِ فِي الْمَكْتَبَةِ.",
+      "es": "Trabajo cuatro días a la [semana] en la biblioteca.",
+      "ca": "Treballo quatre dies a la [setmana] a la biblioteca.",
+      "it": "Lavoro quattro giorni a la [settimana] in biblioteca."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.today",
+   "subtheme": "calendar",
+   "pos": "adv",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📆",
+   "gloss_en": "today",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "Catalan 'avui' is the Barcelona word; 'hui' is an older or Valencian form you may read in books. Italian 'oggi' and Spanish 'hoy' come from the same Latin.",
+   "forms": {
+    "en": {
+     "lemma": "today"
+    },
+    "fr": {
+     "lemma": "aujourd'hui"
+    },
+    "ar": {
+     "lemma": "اليوم",
+     "vocalized": "اَلْيَوْمَ"
+    },
+    "es": {
+     "lemma": "hoy",
+     "ipa": "oi"
+    },
+    "ca": {
+     "lemma": "avui",
+     "ipa": "əˈβuj"
+    },
+    "it": {
+     "lemma": "oggi",
+     "ipa": "ˈɔddʒi"
+    }
+   },
+   "etymology": [
+    {
+     "langs": [
+      "es",
+      "it"
+     ],
+     "source_lang": "la",
+     "form": "hodie",
+     "gloss": "on this day",
+     "confidence": "high"
+    }
+   ],
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "'hoy' and 'oggi' both from Latin hodie."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Catalan 'avui' comes from ad hodie, a different form. Don't say 'hoy' in Catalan."
+    },
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "divergent",
+     "note": "French 'aujourd'hui' is 'au jour d'hui', a longer phrase, not a form of hodie."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Are you free today after class?",
+      "fr": "Tu es libre aujourd'hui après le cours ?",
+      "ar": "هَلْ أَنْتَ فَارِغٌ الْيَوْمَ بَعْدَ الْمُحَاضَرَة؟",
+      "es": "¿Estás libre [hoy] después de clase?",
+      "ca": "Estàs lliure [avui] després de classe?",
+      "it": "Sei libero [oggi] dopo la lezione?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I'm busy today, but we can talk tomorrow.",
+      "fr": "Je suis occupé aujourd'hui, mais on peut parler demain.",
+      "ar": "أَنَا مَشْغُول الْيَوْم، لَكِنْ يُمْكِنُنَا أَنْ نَتَحَدَّثَ غَدًا.",
+      "es": "Estoy ocupado [hoy], pero podemos hablar mañana.",
+      "ca": "Estic ocupat [avui], però podem parlar demà.",
+      "it": "[Oggi] sono occupato, ma possiamo parlarne domani."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.tomorrow",
+   "subtheme": "calendar",
+   "pos": "adv",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "➡️",
+   "gloss_en": "tomorrow",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "'Mañana' is the Spanish trap: it is also 'morning'. Catalan 'demà' is always tomorrow, and 'demà al matí' is tomorrow morning. Italian 'domani' is tomorrow.",
+   "forms": {
+    "en": {
+     "lemma": "tomorrow"
+    },
+    "fr": {
+     "lemma": "demain"
+    },
+    "ar": {
+     "lemma": "غدا",
+     "vocalized": "غَدًا"
+    },
+    "es": {
+     "lemma": "mañana",
+     "ipa": "maˈɲana"
+    },
+    "ca": {
+     "lemma": "demà",
+     "ipa": "dəˈma"
+    },
+    "it": {
+     "lemma": "domani",
+     "ipa": "doˈmaːni"
+    }
+   },
+   "etymology": [
+    {
+     "langs": [
+      "ca",
+      "it",
+      "fr"
+     ],
+     "source_lang": "la",
+     "form": "de mane",
+     "gloss": "from the morning",
+     "note": "Catalan 'demà', Italian 'domani' and French 'demain' come from Latin 'de mane', 'from the morning'. Spanish 'mañana' comes from the same root but kept the morning meaning too.",
+     "confidence": "high"
+    }
+   ],
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Spanish 'mañana' is tomorrow but also morning. Catalan 'demà' is only tomorrow."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "partial_cognate",
+     "note": "'mañana' and 'domani' come from the same Latin mane, but 'domani' has the 'de' prefix."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "partial_cognate",
+     "note": "French 'demain' and Spanish 'mañana' come from the same Latin root. French 'matin' is the morning, so 'mañana' is the one that means both."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Shall we meet tomorrow at noon?",
+      "fr": "On se retrouve demain à midi ?",
+      "ar": "هَلْ نَلْتَقِي غَدًا عِنْدَ الظُّهْر؟",
+      "es": "¿Quedamos [mañana] a mediodía?",
+      "ca": "Quedem [demà] al migdia?",
+      "it": "Ci vediamo [domani] a mezzogiorno?"
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The exam is tomorrow morning.",
+      "fr": "L'examen est demain matin.",
+      "ar": "الامْتِحَان غَدًا فِي الصَّبَاح.",
+      "es": "El examen es [mañana] por la mañana.",
+      "ca": "L'examen és [demà] al matí.",
+      "it": "L'esame è [domani] mattina."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.yesterday",
+   "subtheme": "calendar",
+   "pos": "adv",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "⬅️",
+   "gloss_en": "yesterday",
+   "packs": [],
+   "note": "Spanish 'ayer' and Italian 'ieri' are the everyday words. Catalan 'ahir' is the Barcelona choice. For the day before yesterday say 'anteayer' (es) or 'abans-d'ahir' (ca).",
+   "forms": {
+    "en": {
+     "lemma": "yesterday"
+    },
+    "fr": {
+     "lemma": "hier"
+    },
+    "ar": {
+     "lemma": "أمس",
+     "vocalized": "أَمْس"
+    },
+    "es": {
+     "lemma": "ayer",
+     "ipa": "aˈjer"
+    },
+    "ca": {
+     "lemma": "ahir",
+     "ipa": "əˈi"
+    },
+    "it": {
+     "lemma": "ieri",
+     "ipa": "ˈjɛːri"
+    }
+   },
+   "etymology": [
+    {
+     "langs": [
+      "fr",
+      "ca",
+      "it",
+      "es"
+     ],
+     "source_lang": "la",
+     "form": "heri",
+     "gloss": "yesterday",
+     "note": "All four trace back to Latin heri. The Spanish form changed the most, so it is the hardest to recognise.",
+     "confidence": "high"
+    }
+   ],
+   "links": [
+    {
+     "a": "fr",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'hier' and 'ahir' both come from heri."
+    },
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "cognate",
+     "note": "'hier' and 'ieri' are close cousins from heri."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "Spanish 'ayer' also comes from heri, but it is worn down a lot."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Yesterday I went to the registration office.",
+      "fr": "Hier, je suis allé au service d'inscription.",
+      "ar": "ذَهَبْتُ أَمْسِ إِلَى مَكْتَبِ التَّسْجِيل.",
+      "es": "[Ayer] fui a la oficina de empadronamiento.",
+      "ca": "[Ahir] vaig anar a l'oficina d'empadronament.",
+      "it": "[Ieri] sono andato all'ufficio anagrafe."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I didn't sleep well yesterday.",
+      "fr": "Je n'ai pas bien dormi hier.",
+      "ar": "لَمْ أَنَمْ جَيِّدًا أَمْسِ.",
+      "es": "No dormí bien [ayer].",
+      "ca": "No vaig dormir bé [ahir].",
+      "it": "Non ho dormito bene [ieri]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.weekend",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "🎉",
+   "gloss_en": "weekend",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "In Barcelona 'cap de setmana' is the everyday word; 'el finde' is the Spanish slang. Italians say 'il weekend' as much as 'fine settimana'.",
+   "forms": {
+    "en": {
+     "lemma": "weekend"
+    },
+    "fr": {
+     "lemma": "week-end",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "عطلة نهاية الأسبوع",
+     "vocalized": "عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ"
+    },
+    "es": {
+     "lemma": "fin de semana",
+     "gender": "m",
+     "article": "el",
+     "ipa": "fin de seˈmana",
+     "plural": "fines de semana",
+     "alt": [
+      "finde"
+     ]
+    },
+    "ca": {
+     "lemma": "cap de setmana",
+     "gender": "m",
+     "article": "el",
+     "ipa": "kap de səˈmanə",
+     "plural": "caps de setmana"
+    },
+    "it": {
+     "lemma": "fine settimana",
+     "gender": "m",
+     "article": "il",
+     "ipa": "ˈfine settiˈmana",
+     "plural": "fine settimana",
+     "alt": [
+      "weekend"
+     ]
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Spanish 'fin de semana' (end of the week) vs Catalan 'cap de setmana' (head of the week). Same idea, different image."
+    },
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "cognate",
+     "note": "'week-end' and Italian 'weekend' are both English loans, so the word is the same."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Are you doing anything this weekend?",
+      "fr": "Tu fais quelque chose ce week-end ?",
+      "ar": "هَلْ تَفْعَلُ شَيْئًا فِي عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ؟",
+      "es": "¿Haces algo este [fin de semana]?",
+      "ca": "Fas alguna cosa aquest [cap de setmana]?",
+      "it": "Fai qualcosa questo [fine settimana]?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I'm going to the coast this weekend with friends.",
+      "fr": "Je vais à la côte ce week-end avec des amis.",
+      "ar": "سَأَذْهَبُ إِلَى السَّاحِلِ هَذِهِ الْعُطْلَة مَعَ أَصْدِقَائِي.",
+      "es": "Me voy a la costa este [finde] con los amigos.",
+      "ca": "Me'n vaig a la costa aquest [cap de setmana] amb els amics.",
+      "it": "Vado al mare questo [weekend] con gli amici."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.monday",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📅",
+   "gloss_en": "monday",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "Spanish and Catalan follow the Latin 'lunae dies'; Italian lunedì takes the same Latin root. Spanish 'el lunes' is the word; 'los lunes' means 'on Mondays' (every Monday).",
+   "forms": {
+    "en": {
+     "lemma": "Monday"
+    },
+    "fr": {
+     "lemma": "lundi",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "الاثنين",
+     "vocalized": "الِاثْنَيْن"
+    },
+    "es": {
+     "lemma": "lunes",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈlunes"
+    },
+    "ca": {
+     "lemma": "dilluns",
+     "gender": "m",
+     "article": "el",
+     "ipa": "diˈʎuns"
+    },
+    "it": {
+     "lemma": "lunedì",
+     "gender": "m",
+     "article": "il",
+     "ipa": "lunedˈi"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin planet or god name; Catalan adds a 'di-' prefix."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "Same Latin root in Spanish and Italian, so the Italian day name is easy to guess."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "partial_cognate",
+     "note": "French 'le' + day name works the same way as Spanish 'el' + day name; the names share a Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We have a class on Monday at nine.",
+      "fr": "Nous avons cours le lundi à neuf heures.",
+      "ar": "لَدَيْنَا مُحَاضَرَة يَوْمَ الاثنين فِي التَّاسِعَة.",
+      "es": "Tenemos clase el [lunes] a las nueve.",
+      "ca": "Tenim classe el [dilluns] a les nou.",
+      "it": "Abbiamo lezione [lunedì] alle nove."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Shall we go out on Monday?",
+      "fr": "On sort lundi ?",
+      "ar": "هَلْ نَخْرُجُ يَوْمَ الاثنين؟",
+      "es": "¿Salimos el [lunes]?",
+      "ca": "Sortim el [dilluns]?",
+      "it": "Usciamo [lunedì]?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.tuesday",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📅",
+   "gloss_en": "tuesday",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "The Spanish 'martes' and Catalan 'dimarts' both come from Mars. Watch the Catalan 'di-' prefix.",
+   "forms": {
+    "en": {
+     "lemma": "Tuesday"
+    },
+    "fr": {
+     "lemma": "mardi",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "الثلاثاء",
+     "vocalized": "الثُّلَاثَاء"
+    },
+    "es": {
+     "lemma": "martes",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈmartes"
+    },
+    "ca": {
+     "lemma": "dimarts",
+     "gender": "m",
+     "article": "el",
+     "ipa": "diˈmarts"
+    },
+    "it": {
+     "lemma": "martedì",
+     "gender": "m",
+     "article": "il",
+     "ipa": "martedˈi"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin planet or god name; Catalan adds a 'di-' prefix."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "Same Latin root in Spanish and Italian, so the Italian day name is easy to guess."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "partial_cognate",
+     "note": "French 'le' + day name works the same way as Spanish 'el' + day name; the names share a Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We have a class on Tuesday at nine.",
+      "fr": "Nous avons cours le mardi à neuf heures.",
+      "ar": "لَدَيْنَا مُحَاضَرَة يَوْمَ الثلاثاء فِي التَّاسِعَة.",
+      "es": "Tenemos clase el [martes] a las nueve.",
+      "ca": "Tenim classe el [dimarts] a les nou.",
+      "it": "Abbiamo lezione [martedì] alle nove."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Shall we go out on Tuesday?",
+      "fr": "On sort mardi ?",
+      "ar": "هَلْ نَخْرُجُ يَوْمَ الثلاثاء؟",
+      "es": "¿Salimos el [martes]?",
+      "ca": "Sortim el [dimarts]?",
+      "it": "Usciamo [martedì]?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.wednesday",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📅",
+   "gloss_en": "wednesday",
+   "packs": [],
+   "note": "Spanish 'miércoles' is from Latin Mercurii dies (day of Mercury). The Catalan 'dimecres' is the same Latin root but with the -cres ending.",
+   "forms": {
+    "en": {
+     "lemma": "Wednesday"
+    },
+    "fr": {
+     "lemma": "mercredi",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "الأربعاء",
+     "vocalized": "الْأَرْبِعَاء"
+    },
+    "es": {
+     "lemma": "miércoles",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈmjerkoles"
+    },
+    "ca": {
+     "lemma": "dimecres",
+     "gender": "m",
+     "article": "el",
+     "ipa": "diˈmɛkrəs"
+    },
+    "it": {
+     "lemma": "mercoledì",
+     "gender": "m",
+     "article": "il",
+     "ipa": "merkoledˈi"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin planet or god name; Catalan adds a 'di-' prefix."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "Same Latin root in Spanish and Italian, so the Italian day name is easy to guess."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "partial_cognate",
+     "note": "French 'le' + day name works the same way as Spanish 'el' + day name; the names share a Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We have a class on Wednesday at nine.",
+      "fr": "Nous avons cours le mercredi à neuf heures.",
+      "ar": "لَدَيْنَا مُحَاضَرَة يَوْمَ الأربعاء فِي التَّاسِعَة.",
+      "es": "Tenemos clase el [miércoles] a las nueve.",
+      "ca": "Tenim classe el [dimecres] a les nou.",
+      "it": "Abbiamo lezione [mercoledì] alle nove."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Shall we go out on Wednesday?",
+      "fr": "On sort mercredi ?",
+      "ar": "هَلْ نَخْرُجُ يَوْمَ الأربعاء؟",
+      "es": "¿Salimos el [miércoles]?",
+      "ca": "Sortim el [dimecres]?",
+      "it": "Usciamo [mercoledì]?"
+     }
+    }
+   ],
+   "etymology": [
+    {
+     "langs": [
+      "es"
+     ],
+     "source_lang": "la",
+     "form": "Mercurii dies",
+     "gloss": "day of Mercury",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "time.thursday",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📅",
+   "gloss_en": "thursday",
+   "packs": [],
+   "note": "Spanish 'jueves' and Catalan 'dijous' come from Latin Iovis dies (day of Jupiter), but the Spanish form lost the 'i' sound.",
+   "forms": {
+    "en": {
+     "lemma": "Thursday"
+    },
+    "fr": {
+     "lemma": "jeudi",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "الخميس",
+     "vocalized": "الْخَمِيس"
+    },
+    "es": {
+     "lemma": "jueves",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈxweβes"
+    },
+    "ca": {
+     "lemma": "dijous",
+     "gender": "m",
+     "article": "el",
+     "ipa": "diˈʒɔus"
+    },
+    "it": {
+     "lemma": "giovedì",
+     "gender": "m",
+     "article": "il",
+     "ipa": "dʒovedˈi"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin planet or god name; Catalan adds a 'di-' prefix."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "Same Latin root in Spanish and Italian, so the Italian day name is easy to guess."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "partial_cognate",
+     "note": "French 'le' + day name works the same way as Spanish 'el' + day name; the names share a Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We have a class on Thursday at nine.",
+      "fr": "Nous avons cours le jeudi à neuf heures.",
+      "ar": "لَدَيْنَا مُحَاضَرَة يَوْمَ الخميس فِي التَّاسِعَة.",
+      "es": "Tenemos clase el [jueves] a las nueve.",
+      "ca": "Tenim classe el [dijous] a les nou.",
+      "it": "Abbiamo lezione [giovedì] alle nove."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Shall we go out on Thursday?",
+      "fr": "On sort jeudi ?",
+      "ar": "هَلْ نَخْرُجُ يَوْمَ الخميس؟",
+      "es": "¿Salimos el [jueves]?",
+      "ca": "Sortim el [dijous]?",
+      "it": "Usciamo [giovedì]?"
+     }
+    }
+   ],
+   "etymology": [
+    {
+     "langs": [
+      "es",
+      "ca"
+     ],
+     "source_lang": "la",
+     "form": "Iovis dies",
+     "gloss": "day of Jupiter",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "time.friday",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📅",
+   "gloss_en": "friday",
+   "packs": [],
+   "note": "Spanish 'viernes' is from Venus. Note that the Arabic 'al-jumu'a' (Friday) is the day of gathering, unrelated to Venus.",
+   "forms": {
+    "en": {
+     "lemma": "Friday"
+    },
+    "fr": {
+     "lemma": "vendredi",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "الجمعة",
+     "vocalized": "الْجُمْعَة"
+    },
+    "es": {
+     "lemma": "viernes",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈbjernes"
+    },
+    "ca": {
+     "lemma": "divendres",
+     "gender": "m",
+     "article": "el",
+     "ipa": "diˈβendrəs"
+    },
+    "it": {
+     "lemma": "venerdì",
+     "gender": "m",
+     "article": "il",
+     "ipa": "venerdˈi"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin planet or god name; Catalan adds a 'di-' prefix."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "Same Latin root in Spanish and Italian, so the Italian day name is easy to guess."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "partial_cognate",
+     "note": "French 'le' + day name works the same way as Spanish 'el' + day name; the names share a Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We have a class on Friday at nine.",
+      "fr": "Nous avons cours le vendredi à neuf heures.",
+      "ar": "لَدَيْنَا مُحَاضَرَة يَوْمَ الجمعة فِي التَّاسِعَة.",
+      "es": "Tenemos clase el [viernes] a las nueve.",
+      "ca": "Tenim classe el [divendres] a les nou.",
+      "it": "Abbiamo lezione [venerdì] alle nove."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Shall we go out on Friday?",
+      "fr": "On sort vendredi ?",
+      "ar": "هَلْ نَخْرُجُ يَوْمَ الجمعة؟",
+      "es": "¿Salimos el [viernes]?",
+      "ca": "Sortim el [divendres]?",
+      "it": "Usciamo [venerdì]?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.saturday",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📅",
+   "gloss_en": "saturday",
+   "packs": [],
+   "note": "Spanish 'sábado' and Italian 'sabato' come from the Hebrew Sabbath via Latin. Catalan 'dissabte' is the same Sabbath word with a different ending.",
+   "forms": {
+    "en": {
+     "lemma": "Saturday"
+    },
+    "fr": {
+     "lemma": "samedi",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "السبت",
+     "vocalized": "السَّبْت"
+    },
+    "es": {
+     "lemma": "sábado",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈsaβaðo"
+    },
+    "ca": {
+     "lemma": "dissabte",
+     "gender": "m",
+     "article": "el",
+     "ipa": "diˈsabtə"
+    },
+    "it": {
+     "lemma": "sabato",
+     "gender": "m",
+     "article": "il",
+     "ipa": "ˈsaːbato"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin planet or god name; Catalan adds a 'di-' prefix."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "Same Latin root in Spanish and Italian, so the Italian day name is easy to guess."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "partial_cognate",
+     "note": "French 'le' + day name works the same way as Spanish 'el' + day name; the names share a Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We have a class on Saturday at nine.",
+      "fr": "Nous avons cours le samedi à neuf heures.",
+      "ar": "لَدَيْنَا مُحَاضَرَة يَوْمَ السبت فِي التَّاسِعَة.",
+      "es": "Tenemos clase el [sábado] a las nueve.",
+      "ca": "Tenim classe el [dissabte] a les nou.",
+      "it": "Abbiamo lezione [sabato] alle nove."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Shall we go out on Saturday?",
+      "fr": "On sort samedi ?",
+      "ar": "هَلْ نَخْرُجُ يَوْمَ السبت؟",
+      "es": "¿Salimos el [sábado]?",
+      "ca": "Sortim el [dissabte]?",
+      "it": "Usciamo [sabato]?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.sunday",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "📅",
+   "gloss_en": "sunday",
+   "packs": [],
+   "note": "The Italian 'domenica' is the one feminine day of the week, unlike 'lunedì' and 'sabato'. In Spain and Catalonia the Sunday is masculine: 'el domingo', 'el diumenge'.",
+   "forms": {
+    "en": {
+     "lemma": "Sunday"
+    },
+    "fr": {
+     "lemma": "dimanche",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "الأحد",
+     "vocalized": "الْأَحَد"
+    },
+    "es": {
+     "lemma": "domingo",
+     "gender": "m",
+     "article": "el",
+     "ipa": "doˈmiŋɡo"
+    },
+    "ca": {
+     "lemma": "diumenge",
+     "gender": "m",
+     "article": "el",
+     "ipa": "diˈumənʒə"
+    },
+    "it": {
+     "lemma": "domenica",
+     "gender": "f",
+     "article": "la",
+     "ipa": "doˈmɛːnika"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin planet or god name; Catalan adds a 'di-' prefix."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "Same Latin root in Spanish and Italian, so the Italian day name is easy to guess."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "partial_cognate",
+     "note": "French 'le' + day name works the same way as Spanish 'el' + day name; the names share a Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We have a class on Sunday at nine.",
+      "fr": "Nous avons cours le dimanche à neuf heures.",
+      "ar": "لَدَيْنَا مُحَاضَرَة يَوْمَ الأحد فِي التَّاسِعَة.",
+      "es": "Tenemos clase el [domingo] a las nueve.",
+      "ca": "Tenim classe el [diumenge] a les nou.",
+      "it": "Abbiamo lezione [domenica] alle nove."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Shall we go out on Sunday?",
+      "fr": "On sort dimanche ?",
+      "ar": "هَلْ نَخْرُجُ يَوْمَ الأحد؟",
+      "es": "¿Salimos el [domingo]?",
+      "ca": "Sortim el [diumenge]?",
+      "it": "Usciamo [domenica]?"
+     }
+    }
+   ],
+   "etymology": [
+    {
+     "langs": [
+      "es"
+     ],
+     "source_lang": "la",
+     "form": "dies dominicus",
+     "gloss": "the Lord's day",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "time.january",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "january",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "January"
+    },
+    "fr": {
+     "lemma": "janvier",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "يناير",
+     "vocalized": "يَنَايِر"
+    },
+    "es": {
+     "lemma": "enero",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈeneɾo"
+    },
+    "ca": {
+     "lemma": "gener",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ʒəˈne"
+    },
+    "it": {
+     "lemma": "gennaio",
+     "gender": "m",
+     "article": "il",
+     "ipa": "dʒenˈnaːjo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I start the course in January.",
+      "fr": "J'ai commencé les cours en janvier.",
+      "ar": "بَدَأْتُ الدِّرَاسَةَ فِي يَنَايِر.",
+      "es": "Empiezo el curso en [enero].",
+      "ca": "Començo el curs al [gener].",
+      "it": "Inizio il corso a [gennaio]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.february",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "february",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "February"
+    },
+    "fr": {
+     "lemma": "février",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "فبراير",
+     "vocalized": "فِبْرَايِر"
+    },
+    "es": {
+     "lemma": "febrero",
+     "gender": "m",
+     "article": "el",
+     "ipa": "feˈβɾeɾo"
+    },
+    "ca": {
+     "lemma": "febrer",
+     "gender": "m",
+     "article": "el",
+     "ipa": "fəˈβɾe"
+    },
+    "it": {
+     "lemma": "febbraio",
+     "gender": "m",
+     "article": "il",
+     "ipa": "febˈbraːjo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I arrived in February.",
+      "fr": "Je suis arrivé en février.",
+      "ar": "وَصَلْتُ فِي فِبْرَايِر.",
+      "es": "Llegué a Madrid en [febrero].",
+      "ca": "Vaig arribar a Barcelona al [febrer].",
+      "it": "Sono arrivato a Roma a [febbraio]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.march",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "march",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "March"
+    },
+    "fr": {
+     "lemma": "mars",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "مارس",
+     "vocalized": "مَارِس"
+    },
+    "es": {
+     "lemma": "marzo",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈmarθo"
+    },
+    "ca": {
+     "lemma": "març",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈmars"
+    },
+    "it": {
+     "lemma": "marzo",
+     "gender": "m",
+     "article": "il",
+     "ipa": "ˈmartso"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The trip is in March.",
+      "fr": "Le voyage est en mars.",
+      "ar": "الرِّحْلَةُ فِي مَارِس.",
+      "es": "El viaje es en [marzo].",
+      "ca": "El viatge és al [març].",
+      "it": "Il viaggio è a [marzo]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.april",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "april",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "April"
+    },
+    "fr": {
+     "lemma": "avril",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "أبريل",
+     "vocalized": "أَبْرِيل"
+    },
+    "es": {
+     "lemma": "abril",
+     "gender": "m",
+     "article": "el",
+     "ipa": "aˈβɾil"
+    },
+    "ca": {
+     "lemma": "abril",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "əˈβɾil"
+    },
+    "it": {
+     "lemma": "aprile",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "aˈprile"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "In April it starts getting warm.",
+      "fr": "En avril, il commence à faire chaud.",
+      "ar": "فِي أَبْرِيل يَبْدَأُ الْجَوُّ بِالدِّفْءِ.",
+      "es": "En [abril] empieza a hacer calor.",
+      "ca": "A l'[abril] comença a fer calor.",
+      "it": "Ad [aprile] comincia a fare caldo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.may",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "may",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "May"
+    },
+    "fr": {
+     "lemma": "mai",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "مايو",
+     "vocalized": "مَايُو"
+    },
+    "es": {
+     "lemma": "mayo",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈmajo"
+    },
+    "ca": {
+     "lemma": "maig",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈmatʃ"
+    },
+    "it": {
+     "lemma": "maggio",
+     "gender": "m",
+     "article": "il",
+     "ipa": "ˈmadʒːo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Classes finish in May.",
+      "fr": "Les cours finissent en mai.",
+      "ar": "تَنْتَهِي الدُّرُوسُ فِي مَايُو.",
+      "es": "Las clases acaban en [mayo].",
+      "ca": "Les classes acaben al [maig].",
+      "it": "Le lezioni finiscono a [maggio]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.june",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "june",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "June"
+    },
+    "fr": {
+     "lemma": "juin",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "يونيو",
+     "vocalized": "يُونْيُو"
+    },
+    "es": {
+     "lemma": "junio",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈxunjo"
+    },
+    "ca": {
+     "lemma": "juny",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈdʒuɲ"
+    },
+    "it": {
+     "lemma": "giugno",
+     "gender": "m",
+     "article": "il",
+     "ipa": "ˈdʒuɲɲo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The exams are in June.",
+      "fr": "Les examens sont en juin.",
+      "ar": "الِامْتِحَانَاتُ فِي يُونْيُو.",
+      "es": "Los exámenes son en [junio].",
+      "ca": "Els exàmens són al [juny].",
+      "it": "Gli esami sono a [giugno]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.july",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "july",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "July"
+    },
+    "fr": {
+     "lemma": "juillet",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "يوليو",
+     "vocalized": "يُولْيُو"
+    },
+    "es": {
+     "lemma": "julio",
+     "gender": "m",
+     "article": "el",
+     "ipa": "ˈxulio"
+    },
+    "ca": {
+     "lemma": "juliol",
+     "gender": "m",
+     "article": "el",
+     "ipa": "dʒuˈliɔl"
+    },
+    "it": {
+     "lemma": "luglio",
+     "gender": "m",
+     "article": "il",
+     "ipa": "ˈluʎʎo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "It's very hot in July.",
+      "fr": "Il fait très chaud en juillet.",
+      "ar": "الْجَوُّ حَارٌّ جِدًّا فِي يُولْيُو.",
+      "es": "Hace mucho calor en [julio].",
+      "ca": "Fa molta calor al [juliol].",
+      "it": "A [luglio] fa molto caldo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.august",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "august",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "August"
+    },
+    "fr": {
+     "lemma": "août",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "أغسطس",
+     "vocalized": "أَغُسْطُس"
+    },
+    "es": {
+     "lemma": "agosto",
+     "gender": "m",
+     "article": "el",
+     "ipa": "aˈɣosto"
+    },
+    "ca": {
+     "lemma": "agost",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "əˈɣɔst"
+    },
+    "it": {
+     "lemma": "agosto",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "aˈɡosto"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Many people leave in August.",
+      "fr": "Beaucoup de gens partent en août.",
+      "ar": "يَذْهَبُ كَثِيرُونَ فِي أَغُسْطُس.",
+      "es": "Mucha gente se va en [agosto].",
+      "ca": "Molta gent se'n va a l'[agost].",
+      "it": "Ad [agosto] molta gente va in vacanza."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.september",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "september",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "September"
+    },
+    "fr": {
+     "lemma": "septembre",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "سبتمبر",
+     "vocalized": "سِبْتَمْبَر"
+    },
+    "es": {
+     "lemma": "septiembre",
+     "gender": "m",
+     "article": "el",
+     "ipa": "sepˈtjembɾe"
+    },
+    "ca": {
+     "lemma": "setembre",
+     "gender": "m",
+     "article": "el",
+     "ipa": "səˈtembɾə"
+    },
+    "it": {
+     "lemma": "settembre",
+     "gender": "m",
+     "article": "il",
+     "ipa": "setˈtɛmbre"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Classes start again in September.",
+      "fr": "En septembre, les cours reprennent.",
+      "ar": "فِي سِبْتَمْبَر تَبْدَأُ الدُّرُوسُ.",
+      "es": "En [septiembre] empiezan las clases.",
+      "ca": "Al [setembre] comencen les classes.",
+      "it": "A [settembre] iniziano le lezioni."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.october",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "october",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "October"
+    },
+    "fr": {
+     "lemma": "octobre",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "أكتوبر",
+     "vocalized": "أُكْتُوبَر"
+    },
+    "es": {
+     "lemma": "octubre",
+     "gender": "m",
+     "article": "el",
+     "ipa": "okˈtuβɾe"
+    },
+    "ca": {
+     "lemma": "octubre",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "ukˈtuβɾə"
+    },
+    "it": {
+     "lemma": "ottobre",
+     "gender": "m",
+     "article": "l'",
+     "ipa": "otˈtɔbre"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The clocks change in October.",
+      "fr": "En octobre, on change d'heure.",
+      "ar": "فِي أُكْتُوبَر تَتَغَيَّرُ السَّاعَة.",
+      "es": "En [octubre] cambia la hora.",
+      "ca": "A l'[octubre] canvia l'hora.",
+      "it": "Ad [ottobre] cambia l'ora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.november",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "november",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "November"
+    },
+    "fr": {
+     "lemma": "novembre",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "نوفمبر",
+     "vocalized": "نُوفِمْبَر"
+    },
+    "es": {
+     "lemma": "noviembre",
+     "gender": "m",
+     "article": "el",
+     "ipa": "noˈβjembɾe"
+    },
+    "ca": {
+     "lemma": "novembre",
+     "gender": "m",
+     "article": "el",
+     "ipa": "nuˈβembɾə"
+    },
+    "it": {
+     "lemma": "novembre",
+     "gender": "m",
+     "article": "il",
+     "ipa": "noˈvɛmbre"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The first of November is a holiday.",
+      "fr": "Le 1er novembre est férié.",
+      "ar": "يَوْمُ الْأَوَّلِ مِنْ نُوفِمْبَرَ عُطْلَة.",
+      "es": "El uno de [noviembre] es festivo.",
+      "ca": "L'[1 de novembre] és festiu.",
+      "it": "Il primo di [novembre] è festivo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.december",
+   "subtheme": "calendar",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 2,
+   "emoji": "🗓️",
+   "gloss_en": "december",
+   "packs": [],
+   "note": "Months are lowercase in Spanish, Catalan and Italian. Say 'en' + month in Spanish, 'al' + month in Catalan, 'a'/'in' + month in Italian.",
+   "forms": {
+    "en": {
+     "lemma": "December"
+    },
+    "fr": {
+     "lemma": "décembre",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "ديسمبر",
+     "vocalized": "دِيسِمْبَر"
+    },
+    "es": {
+     "lemma": "diciembre",
+     "gender": "m",
+     "article": "el",
+     "ipa": "diˈθjembɾe"
+    },
+    "ca": {
+     "lemma": "desembre",
+     "gender": "m",
+     "article": "el",
+     "ipa": "dəˈzembɾə"
+    },
+    "it": {
+     "lemma": "dicembre",
+     "gender": "m",
+     "article": "il",
+     "ipa": "diˈtʃɛmbre"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same Latin month name; Catalan spelling and endings differ, so check the Catalan form."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French months keep the Latin roots, but the spelling drifts (e.g. 'octobre' is close to 'octubre')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "It's cold at night in December.",
+      "fr": "En décembre, il fait froid le soir.",
+      "ar": "فِي دِيسِمْبَر يَبْرُدُ الْجَوُّ لَيْلًا.",
+      "es": "En [diciembre] hace frío por la noche.",
+      "ca": "Al [desembre] fa fred a la nit.",
+      "it": "A [dicembre] fa freddo la sera."
+     }
+    }
+   ]
+  }
+ ]
+}

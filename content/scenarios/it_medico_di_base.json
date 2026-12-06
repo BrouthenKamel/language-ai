@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "it_medico_di_base",
+  "title_en": "Visiting your GP in Italy",
+  "emoji": "🩺",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "health",
+  "cefr": "A2",
+  "npc_role_en": "Dottoressa Greco, a family doctor (medico di base) in a small studio",
+  "npc_voice": "female",
+  "setting_en": "A clinic off a quiet street. A waiting room with a tessera sanitaria check at the desk, a consultation room with an examination couch and a blood pressure cuff on the wall. The doctor is calm and speaks with Lei.",
+  "goal_en": "Describe your symptoms, answer the doctor's questions, show your health card, and get your prescription.",
+  "culture_note_en": "Your medico di base (family doctor) is the first point of contact for most things in Italy. You will be asked for your tessera sanitaria (health card), which you bring every time. Doctors are called 'dottore' or 'dottoressa' even when they're not surgeons. Italians say 'ho mal di testa' (I have a headache) and 'ho la febbre' (I have a fever), not 'me duele' or 'tengo fiebre'. Describing pain: 'mi fa male' works for any ache.",
+  "key_phrases": [
+    {"text": {"it": "Ho mal di testa da tre giorni."}, "en": "I've had a headache for three days."},
+    {"text": {"it": "Ho un po' di febbre."}, "en": "I have a bit of a fever."},
+    {"text": {"it": "Mi fa male la gola."}, "en": "My throat hurts."},
+    {"text": {"it": "Niente altro, dottoressa."}, "en": "Nothing else, doctor."},
+    {"text": {"it": "Ecco la tessera sanitaria."}, "en": "Here is my health card."},
+    {"text": {"it": "Cosa devo fare?"}, "en": "What should I do?"}
+  ],
+  "start": "intro",
+  "nodes": [
+    {"id": "intro", "speaker": "npc", "text": {"it": "Buongiorno, si accomodi. Mi dica, cosa la porta qui oggi?"}, "en": "Good morning, please take a seat. Tell me, what brings you here today?",
+     "choices": [
+       {"text": {"it": "Buongiorno, dottoressa. Ho mal di testa da tre giorni e un po' di febbre."}, "en": "Good morning, doctor. I've had a headache for three days and a bit of a fever.", "next": "symptoms", "quality": "best", "feedback_en": "Textbook. 'Ho mal di testa' is the Italian pattern: 'avere' plus 'mal di'. Spanish 'me duele la cabeza' is the trap here."},
+       {"text": {"it": "Buongiorno. Non sto bene, ho la febbre."}, "en": "Good morning. I'm not well, I have a fever.", "next": "symptoms", "quality": "ok", "feedback_en": "Clear enough. 'Non sto bene' is a good general opener, like French 'je ne vais pas bien'."},
+       {"text": {"it": "Me duele la cabeza desde hace tres días."}, "en": "My head has hurt for three days.", "next": "repair_dolore", "quality": "wrong", "feedback_en": "'Me duele' is Spanish and doesn't work in Italian. Say 'ho mal di testa', and for a general ache 'mi fa male'. 'Desde hace' becomes 'da' in Italian."}
+     ]},
+    {"id": "repair_dolore", "speaker": "npc", "text": {"it": "Scusi? Ha mal di testa? Da quanto tempo?"}, "en": "Sorry? You have a headache? For how long?",
+     "choices": [
+       {"text": {"it": "Sì, ho mal di testa da tre giorni."}, "en": "Yes, I've had a headache for three days.", "next": "symptoms", "quality": "best", "feedback_en": "Excellent repair. The doctor has given you the right structure and you've used it. 'Da tre giorni' is the Italian for 'since three days'."},
+       {"text": {"it": "Ho dolore alla testa, da tre giorni."}, "en": "I have pain in the head, for three days.", "next": "symptoms", "quality": "ok", "feedback_en": "Understood, but 'dolore' sounds clinical. Everyday speech uses 'mal di'."}
+     ]},
+    {"id": "symptoms", "speaker": "npc", "text": {"it": "Ha altri sintomi? Tosse, nausea, dolore allo stomaco?"}, "en": "Do you have other symptoms? Cough, nausea, stomach pain?",
+     "choices": [
+       {"text": {"it": "Sì, un po' di tosse, ma niente nausea."}, "en": "Yes, a bit of a cough, but no nausea.", "next": "exam", "quality": "best", "feedback_en": "Precise and complete. 'Niente' is the everyday word for 'nothing', and 'un po' di' gives the amount. Both are very useful with doctors."},
+       {"text": {"it": "No, niente altro, dottoressa."}, "en": "No, nothing else, doctor.", "next": "exam", "quality": "ok", "feedback_en": "Good and clear. 'Niente altro' is the phrase to close a list of symptoms."},
+       {"text": {"it": "Estoy bien, nada más."}, "en": "I'm fine, nothing more.", "next": "repair_nada", "quality": "wrong", "feedback_en": "'Nada' is 'niente' in Italian, and 'estoy bien' is 'sto bene'. Spanish 'nada más' translates as 'niente altro' in Italian, so use that phrase."}
+     ]},
+    {"id": "repair_nada", "speaker": "npc", "text": {"it": "Mi scusi, ha detto nada? Ah, niente altro. Bene. Si sieda sul lettino, la visito."}, "en": "Sorry, did you say nada? Ah, nothing else. Good. Sit on the couch, I'll examine you.",
+     "choices": [
+       {"text": {"it": "Mi scusi. Niente altro, va bene."}, "en": "Sorry. Nothing else, alright.", "next": "exam", "quality": "best", "feedback_en": "Good repair. Notice how the doctor restates the Italian for you; that's the natural way to correct without embarrassment."},
+       {"text": {"it": "Sì, grazie dottoressa."}, "en": "Yes, thank you doctor.", "next": "exam", "quality": "ok", "feedback_en": "Polite and enough for the moment, though it doesn't confirm the symptoms."}
+     ]},
+    {"id": "exam", "speaker": "narrator", "text": {"it": "La dottoressa le misura la temperatura e le controlla la gola con una piccola luce."}, "en": "The doctor takes your temperature and checks your throat with a small light.",
+     "choices": [
+       {"text": {"it": "Cosa devo fare, dottoressa?"}, "en": "What should I do, doctor?", "next": "card", "quality": "best", "feedback_en": "The right question at the right time. 'Cosa devo fare?' is the everyday phrase, and it's handy for any official or medical setting."},
+       {"text": {"it": "Quanto tempo ci vuole per guarire?"}, "en": "How long does it take to get better?", "next": "card", "quality": "ok", "feedback_en": "Reasonable, and she'll answer. Good to ask, but keep the first question for the treatment."}
+     ]},
+    {"id": "card", "speaker": "npc", "text": {"it": "Si riposi, e le preparo la ricetta. Mi dia la tessera sanitaria, per favore."}, "en": "Rest, and I'll prepare your prescription. Give me your health card, please.",
+     "choices": [
+       {"text": {"it": "Ecco la tessera sanitaria. Grazie, dottoressa."}, "en": "Here is my health card. Thanks, doctor.", "next": "print", "quality": "best", "feedback_en": "The tessera sanitaria is what everyone asks for. 'Ecco' plus the document is the natural way to hand it over."},
+       {"text": {"it": "Ecco. Ho bisogno di una ricetta?"}, "en": "Here. Do I need a prescription?", "next": "print", "quality": "ok", "feedback_en": "Good question. 'Ricetta' is the prescription, and it's the same root as the Spanish 'receta'. Note the double t in 'ricetta'."}
+     ]},
+    {"id": "print", "speaker": "narrator", "text": {"it": "La dottoressa stampa la ricetta e gliela porge."}, "en": "The doctor prints the prescription and hands it to you.",
+     "choices": [
+       {"text": {"it": "Grazie mille, dottoressa. Quando devo tornare?"}, "en": "Thanks very much, doctor. When should I come back?", "next": "end_ok", "quality": "best", "feedback_en": "Smart. Asking about the follow-up is what a local patient does, and it shows you're managing your care."},
+       {"text": {"it": "Grazie, arrivederci."}, "en": "Thanks, goodbye.", "next": "end_ok", "quality": "ok", "feedback_en": "Polite and complete. 'Arrivederci' is the right formal goodbye."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Si riposi, e torni se non migliora. Buona guarigione!"}, "en": "Rest up, and come back if it doesn't get better. Get well soon!", "outcome": "success"}
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "id": "es_renfe_strike",
+  "title_en": "The train is cancelled",
+  "emoji": "🚆",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "transport",
+  "cefr": "A2",
+  "npc_role_en": "Renfe ticket office clerk at a station in Madrid",
+  "npc_voice": "female",
+  "setting_en": "Morning, Atocha station. A strike means many trains are cancelled. A long queue winds past the ticket office. The clerk is tired but helpful, and there's a yellow notice on the wall about the disruption.",
+  "goal_en": "Find out about a cancelled train, ask for an alternative or a refund (devolución), and check what your ticket allows.",
+  "culture_note_en": "Renfe runs most long-distance and commuter trains. During a huelga (strike), it cancels or reduces many services and posts notices on the platforms and online. Ask for the 'alternativa' or check the app. For cancelled services, you can usually request a refund for the ticket instead of travelling. Keep your ticket and the notice. 'Bono' and 'abono' are different: an abono is a monthly pass, a bono is a multi-trip card.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "Mi tren ha sido cancelado."
+      },
+      "en": "My train has been cancelled."
+    },
+    {
+      "text": {
+        "es": "¿Hay alguna alternativa?"
+      },
+      "en": "Is there any alternative?"
+    },
+    {
+      "text": {
+        "es": "¿Me puede devolver el billete?"
+      },
+      "en": "Could you refund my ticket?"
+    },
+    {
+      "text": {
+        "es": "¿Cuándo sale el siguiente?"
+      },
+      "en": "When does the next one leave?"
+    },
+    {
+      "text": {
+        "es": "Vale, entonces me espero."
+      },
+      "en": "OK, then I'll wait."
+    },
+    {
+      "text": {
+        "es": "Perdone, ¿me puede ayudar?"
+      },
+      "en": "Excuse me, could you help me?"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Siguiente. ¿Qué necesita?"
+      },
+      "en": "Next. What do you need?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenos días. Mi tren de las nueve y media está cancelado. ¿Hay alguna alternativa?"
+          },
+          "en": "Good morning. My 9:30 train is cancelled. Is there any alternative?",
+          "next": "options",
+          "quality": "best",
+          "feedback_en": "Exactly right: say what happened, then ask for help. 'Hay alguna alternativa' is the phrase to remember. 'Alternativa' is the same word in French."
+        },
+        {
+          "text": {
+            "es": "Tengo el tren de las nueve y media, pero ha cancelado."
+          },
+          "en": "I have the 9:30 train, but it has cancelled.",
+          "next": "cancel_wrong",
+          "quality": "wrong",
+          "feedback_en": "A common mistake: 'cancelar' is used as a passive or with 'ser' in Spanish ('ha sido cancelado'), not as an intransitive verb like English 'the train cancelled'."
+        },
+        {
+          "text": {
+            "es": "¿Hay trenes hoy? ¿Qué pasa?"
+          },
+          "en": "Are there trains today? What's going on?",
+          "next": "options",
+          "quality": "ok",
+          "feedback_en": "Understood. You get the answer, but the more specific 'mi tren está cancelado' gets faster help."
+        }
+      ]
+    },
+    {
+      "id": "cancel_wrong",
+      "speaker": "npc",
+      "text": {
+        "es": "Sí, ha sido cancelado por la huelga. Vale, ¿a dónde quiere ir?"
+      },
+      "en": "Yes, it's been cancelled because of the strike. OK, where do you want to go?",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, quería decir: mi tren ha sido cancelado. ¿Hay alternativa a Valencia?"
+          },
+          "en": "Sorry, I meant to say: my train has been cancelled. Is there an alternative to Valencia?",
+          "next": "options",
+          "quality": "best",
+          "feedback_en": "A clear correction. Saying 'quería decir' shows you know the right form. 'Ha sido cancelado' is the passive, so the grammar matches the meaning."
+        }
+      ]
+    },
+    {
+      "id": "options",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. Hay un Avant a las once, o puede esperar al de la tarde. ¿Qué prefiere?"
+      },
+      "en": "OK. There's an Avant at eleven, or you can wait for the afternoon one. What would you prefer?",
+      "choices": [
+        {
+          "text": {
+            "es": "El de las once, por favor. ¿Me puede cambiar el billete?"
+          },
+          "en": "The eleven o'clock, please. Could you change my ticket?",
+          "next": "change",
+          "quality": "best",
+          "feedback_en": "Good. 'Cambiar el billete' (change the ticket) is what you say for a new time. 'Avant' is a faster train, and it's useful to know the names."
+        },
+        {
+          "text": {
+            "es": "Me da igual, lo que salga antes."
+          },
+          "en": "I don't mind, whatever leaves first.",
+          "next": "change",
+          "quality": "ok",
+          "feedback_en": "Fine and flexible. 'Me da igual' is useful, but the clerk will ask you which one anyway."
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "speaker": "npc",
+      "text": {
+        "es": "Le cambio el billete sin coste. ¿Lo quiere para hoy o prefiere la devolución?"
+      },
+      "en": "I'll change your ticket at no cost. Do you want it for today or would you prefer a refund?",
+      "choices": [
+        {
+          "text": {
+            "es": "Para hoy, el de las once. Gracias."
+          },
+          "en": "For today, the eleven o'clock. Thanks.",
+          "next": "rs_ask",
+          "quality": "best",
+          "feedback_en": "Clear. 'Sin coste' means no charge, close to French 'sans frais'."
+        },
+        {
+          "text": {
+            "es": "Mejor la devolución, por favor. ¿Me puede devolver el billete?"
+          },
+          "en": "Better the refund, please. Could you refund my ticket?",
+          "next": "rs_ask",
+          "quality": "best",
+          "feedback_en": "Also correct. 'Devolver' is to give back, and it's the verb for refunds. Its noun, 'devolución', is what you'll see on signs at the ticket office."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Listo. Mire la pantalla, que el andén cambia. ¡Buen viaje!"
+      },
+      "en": "Done. Watch the screen, because the platform may change. Have a good trip!",
+      "outcome": "success"
+    },
+    {
+      "id": "rs_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Quiere que le imprima el justificante de la devolución?"
+      },
+      "en": "Shall I print the refund receipt for you?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, por favor. ¿Me lo puede imprimir?"
+          },
+          "en": "Yes, please. Could you print it for me?",
+          "next": "rs_close",
+          "quality": "best",
+          "feedback_en": "Good. 'Justificante' is the proof or receipt, a useful word for official refunds."
+        },
+        {
+          "text": {
+            "es": "No hace falta, me fío de usted."
+          },
+          "en": "No need, I trust you.",
+          "next": "rs_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "rs_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Mejor sí, por si acaso. ¿Me lo imprime?"
+          },
+          "en": "Better yes, just in case. Could you print it?",
+          "next": "rs_close",
+          "quality": "best",
+          "feedback_en": "Keep proof for a refund. 'Por si acaso' (just in case) is a very useful phrase."
+        }
+      ]
+    },
+    {
+      "id": "rs_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Aquí tiene. Que tenga buen viaje, de verdad."
+      },
+      "en": "Here you are. Have a good trip, really.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Buen viaje' is the traditional send-off for travellers."
+        }
+      ]
+    }
+  ]
+}

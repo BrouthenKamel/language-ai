@@ -1,0 +1,1748 @@
+{
+  "schema_version": 1,
+  "theme": "describe",
+  "concepts": [
+    {
+      "id": "describe.good",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "good",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'bueno' shortens to 'buen' before a masculine noun (buen día). Catalan 'bo' becomes 'bon' before masculine nouns (bon dia). Italian 'buono' drops to 'buon' before most masculine nouns (buon giorno).",
+      "forms": {
+        "en": {
+          "lemma": "good"
+        },
+        "fr": {
+          "lemma": "bon",
+          "alt": [
+            "bien"
+          ]
+        },
+        "ar": {
+          "lemma": "جيد",
+          "vocalized": "جَيِّد"
+        },
+        "es": {
+          "lemma": "bueno",
+          "ipa": "bwˈeno",
+          "alt": [
+            "buena"
+          ]
+        },
+        "ca": {
+          "lemma": "bo",
+          "ipa": "bɔ",
+          "alt": [
+            "bona"
+          ]
+        },
+        "it": {
+          "lemma": "buono",
+          "ipa": "bwˈɔːno",
+          "alt": [
+            "buona"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "bueno ~ bon (both from Latin bonus)."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "bo ~ buono (both from Latin bonus)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This flat is good and cheap, isn't it?",
+            "fr": "Cet appartement est bien et pas cher, non ?",
+            "ar": "هذه الشقة جيدة ورخيصة، أليس كذلك؟",
+            "es": "Este piso es [bueno] y barato, ¿no?",
+            "ca": "Aquest pis és [bo] i barat, oi?",
+            "it": "Questo appartamento è [buono] e economico, no?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Good luck with the exam tomorrow!",
+            "fr": "Bonne chance pour l'examen demain !",
+            "ar": "حظًّا سعيدًا في الامتحان غدًا!",
+            "es": "¡[Buena] suerte con el examen mañana!",
+            "ca": "[Bona] sort amb l'examen demà!",
+            "it": "[Buona] fortuna con l'esame domani!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.bad",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "bad",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Catalan rarely says 'malo' in everyday speech: 'dolent' or 'roín' sound natural, 'malo' sounds Spanish. 'Mal' is the adverb for 'badly' and 'malament' in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "bad"
+        },
+        "fr": {
+          "lemma": "mauvais"
+        },
+        "ar": {
+          "lemma": "سيء",
+          "vocalized": "سَيِّئ"
+        },
+        "es": {
+          "lemma": "malo",
+          "ipa": "mˈalo",
+          "alt": [
+            "mala"
+          ]
+        },
+        "ca": {
+          "lemma": "dolent",
+          "ipa": "duˈlen",
+          "alt": [
+            "dolenta"
+          ]
+        },
+        "it": {
+          "lemma": "cattivo",
+          "ipa": "katˈtiːvo",
+          "alt": [
+            "cattiva"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'malo' vs Catalan 'dolent'. Don't say 'malo' in Catalan."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "divergent",
+          "note": "Catalan 'dolent' and Italian 'cattivo' come from different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "This coffee tastes bad, can you make another one?",
+            "fr": "Ce café a mauvais goût, tu peux m'en refaire un ?",
+            "ar": "طعم هذه القهوة سيء، هل تصنع واحدة أخرى؟",
+            "es": "Este café está [malo], ¿me haces otro?",
+            "ca": "Aquest cafè és [dolent], me'n pots fer un altre?",
+            "it": "Questo caffè è [cattivo], me ne fai un altro?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This milk tastes bad, don't drink it.",
+            "fr": "Ce lait a mauvais goût, ne le bois pas.",
+            "ar": "طعم هذا الحليب سيء، لا تشربه.",
+            "es": "Esta leche está [mala], no te la bebas.",
+            "ca": "Aquesta llet està [dolenta], no te la beguis.",
+            "it": "Questo latte è [cattivo], non berlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.new",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "new",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Nuevo' means new in the sense of brand new. 'Nou' in Catalan is masculine; the feminine is 'nova'. 'Nuovo' is also used for 'another' in Italian (un nuovo lavoro).",
+      "forms": {
+        "en": {
+          "lemma": "new"
+        },
+        "fr": {
+          "lemma": "nouveau",
+          "alt": [
+            "neuf"
+          ]
+        },
+        "ar": {
+          "lemma": "جديد",
+          "vocalized": "جَدِيد"
+        },
+        "es": {
+          "lemma": "nuevo",
+          "ipa": "nwˈeβo",
+          "alt": [
+            "nueva"
+          ]
+        },
+        "ca": {
+          "lemma": "nou",
+          "ipa": "nˈɔu",
+          "alt": [
+            "nova"
+          ]
+        },
+        "it": {
+          "lemma": "nuovo",
+          "ipa": "nwˈɔːvo",
+          "alt": [
+            "nuova"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "nuevo ~ nou (both from Latin novus)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "nuevo ~ nuovo, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I bought a new phone last week.",
+            "fr": "J'ai acheté un nouveau téléphone la semaine dernière.",
+            "ar": "اشتريت هاتفًا جديدًا الأسبوع الماضي.",
+            "es": "Me he comprado un móvil [nuevo] la semana pasada.",
+            "ca": "M'he comprat un mòbil [nou] la setmana passada.",
+            "it": "Ho comprato un telefono [nuovo] la settimana scorsa."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the kitchen new or was it renovated?",
+            "fr": "La cuisine est neuve ou elle a été refaite ?",
+            "ar": "هل المطبخ جديد أم تم تجديده؟",
+            "es": "¿La cocina es [nueva] o la han reformado?",
+            "ca": "La cuina és [nova] o l'han reformada?",
+            "it": "La cucina è [nuova] o l'hanno ristrutturata?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.old",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "old",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Spain 'viejo' is used for people and for things that wear out; 'antiguo' is old-as-in-ancient (un edificio antiguo). 'Mi viejo/a' is an affectionate word for your dad or partner. In Catalan 'vell' is for people and things.",
+      "forms": {
+        "en": {
+          "lemma": "old"
+        },
+        "fr": {
+          "lemma": "vieux",
+          "alt": [
+            "ancien"
+          ]
+        },
+        "ar": {
+          "lemma": "قديم",
+          "vocalized": "قَدِيم"
+        },
+        "es": {
+          "lemma": "viejo",
+          "ipa": "βjˈexo",
+          "alt": [
+            "vieja",
+            "antiguo"
+          ]
+        },
+        "ca": {
+          "lemma": "vell",
+          "ipa": "ˈbeʎ",
+          "alt": [
+            "vella"
+          ]
+        },
+        "it": {
+          "lemma": "vecchio",
+          "ipa": "vˈekkjo",
+          "alt": [
+            "vecchia"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "viejo ~ vieux (both from Latin vetulus)."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "vell ~ vecchio, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The building is old, but the flat is bright.",
+            "fr": "L'immeuble est vieux, mais l'appartement est lumineux.",
+            "ar": "المبنى قديم، لكن الشقة مشرقة.",
+            "es": "El edificio es [viejo], pero el piso tiene mucha luz.",
+            "ca": "L'edifici és [vell], però el pis té molta llum.",
+            "it": "L'edificio è [vecchio], ma l'appartamento è luminoso."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My bike is very old, but it still works.",
+            "fr": "Mon vélo est très vieux, mais il marche encore.",
+            "ar": "دراجتي قديمة جدًّا، لكنها ما زالت تعمل.",
+            "es": "Mi bici es muy [vieja], pero todavía funciona.",
+            "ca": "La meva bici és molt [vella], però encara funciona.",
+            "it": "La mia bici è molto [vecchia], ma funziona ancora."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.easy",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "easy",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Use 'fácil' for things and 'es fácil' for it being easy. In Catalan, 'és fàcil' works the same way. Italian 'è facile' is the same pattern.",
+      "forms": {
+        "en": {
+          "lemma": "easy"
+        },
+        "fr": {
+          "lemma": "facile"
+        },
+        "ar": {
+          "lemma": "سهل",
+          "vocalized": "سَهْل"
+        },
+        "es": {
+          "lemma": "fácil",
+          "ipa": "fˈaθil"
+        },
+        "ca": {
+          "lemma": "fàcil",
+          "ipa": "ˈfasil"
+        },
+        "it": {
+          "lemma": "facile",
+          "ipa": "ˈfaːtʃile"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "fácil ~ facile, from Latin facilis."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "fàcil ~ facile, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The exam was easier than I expected.",
+            "fr": "L'examen était plus facile que je ne pensais.",
+            "ar": "كان الامتحان أسهل مما توقعت.",
+            "es": "El examen fue más [fácil] de lo que pensaba.",
+            "ca": "L'examen va ser més [fàcil] del que pensava.",
+            "it": "L'esame è stato più [facile] di quanto pensassi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Cooking pasta is easy, you only need water and salt.",
+            "fr": "Cuisiner des pâtes est facile, il suffit d'eau et de sel.",
+            "ar": "طبخ المعكرونة سهل، تحتاج إلى الماء والملح فقط.",
+            "es": "Cocinar la pasta es muy [fácil], solo necesitas agua y sal.",
+            "ca": "Cuinar la pasta és molt [fàcil], només cal aigua i sal.",
+            "it": "Cucinare la pasta è molto [facile], serve solo acqua e sale."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.difficult",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "difficult, hard",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Use 'difícil' for hard tasks and 'hard to find' alike. In Italian, 'difficile' is the same word; the Catalan 'difícil' has the same stress on the 'fí'.",
+      "forms": {
+        "en": {
+          "lemma": "difficult"
+        },
+        "fr": {
+          "lemma": "difficile"
+        },
+        "ar": {
+          "lemma": "صعب",
+          "vocalized": "صَعْب"
+        },
+        "es": {
+          "lemma": "difícil",
+          "ipa": "difˈiθil"
+        },
+        "ca": {
+          "lemma": "difícil",
+          "ipa": "diˈfisil"
+        },
+        "it": {
+          "lemma": "difficile",
+          "ipa": "difˈfiːtʃile"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "difícil ~ difficile, from Latin difficilis."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "difícil ~ difficile, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Finding a flat in this city is really difficult.",
+            "fr": "Trouver un appartement dans cette ville est vraiment difficile.",
+            "ar": "إيجاد شقة في هذه المدينة صعب جدًّا.",
+            "es": "Encontrar piso en esta ciudad es muy [difícil].",
+            "ca": "Trobar pis en aquesta ciutat és molt [difícil].",
+            "it": "Trovare un appartamento in questa città è molto [difficile]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Learning the subjunctive is difficult for everyone.",
+            "fr": "Apprendre le subjonctif est difficile pour tout le monde.",
+            "ar": "تعلم صيغة الشرط والرجاء صعب على الجميع.",
+            "es": "Aprender el subjuntivo es [difícil] para todos, no te preocupes.",
+            "ca": "Aprendre el subjuntiu és [difícil] per a tothom.",
+            "it": "Imparare il congiuntivo è [difficile] per tutti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.cheap",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "cheap",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Italy 'economico' is the everyday word for cheap, and also 'economical'. For a bargain, Italians say 'un affare'.",
+      "forms": {
+        "en": {
+          "lemma": "cheap"
+        },
+        "fr": {
+          "lemma": "bon marché",
+          "alt": [
+            "pas cher"
+          ]
+        },
+        "ar": {
+          "lemma": "رخيص",
+          "vocalized": "رَخِيص"
+        },
+        "es": {
+          "lemma": "barato",
+          "ipa": "baɾˈato",
+          "alt": [
+            "barata"
+          ]
+        },
+        "ca": {
+          "lemma": "barat",
+          "ipa": "bəɾˈat",
+          "alt": [
+            "barata"
+          ]
+        },
+        "it": {
+          "lemma": "economico",
+          "ipa": "ekoˈnɔːmiko",
+          "alt": [
+            "economica"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "barato ~ barat."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'barato' vs Italian 'economico'. Italian 'economico' also means economical, so 'costa poco' is safer when unsure."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This supermarket is cheaper than the other one.",
+            "fr": "Ce supermarché est moins cher que l'autre.",
+            "ar": "هذا السوبرماركت أرخص من الآخر.",
+            "es": "Este supermercado es más [barato] que el otro.",
+            "ca": "Aquest supermercat és més [barat] que l'altre.",
+            "it": "Questo supermercato è più [economico] dell'altro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Renting a room outside the centre is cheap.",
+            "fr": "Louer une chambre hors du centre, c'est bon marché.",
+            "ar": "استئجار غرفة خارج المركز رخيص.",
+            "es": "Alquilar una habitación fuera del centro es [barato].",
+            "ca": "Llogar una habitació fora del centre és [barat].",
+            "it": "Affittare una stanza fuori dal centro è [economico]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.expensive",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "expensive, dear",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spanish and Italian 'caro' also means 'dear' (affectionate: 'querido' / 'caro' to friends). Catalan says 'car', never 'caro'. Watch out: Catalan 'car' is not the English word 'car'.",
+      "forms": {
+        "en": {
+          "lemma": "expensive"
+        },
+        "fr": {
+          "lemma": "cher"
+        },
+        "ar": {
+          "lemma": "غالٍ",
+          "vocalized": "غَالٍ"
+        },
+        "es": {
+          "lemma": "caro",
+          "ipa": "kˈaɾo",
+          "alt": [
+            "cara"
+          ]
+        },
+        "ca": {
+          "lemma": "car",
+          "ipa": "ˈkaɾ",
+          "alt": [
+            "cara"
+          ]
+        },
+        "it": {
+          "lemma": "caro",
+          "ipa": "ˈkaːro",
+          "alt": [
+            "cara"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "caro ~ cher, both from Latin carus."
+        },
+        {
+          "a": "ca",
+          "b": "en",
+          "type": "false_friend",
+          "note": "Catalan 'car' means expensive, not the English 'car' (Catalan cotxe, Spanish coche)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same word, same meaning in Spanish and Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Living in Barcelona gets more expensive every year.",
+            "fr": "Vivre à Barcelone devient de plus en plus cher.",
+            "ar": "العيش في برشلونة يزداد غلاءً كل عام.",
+            "es": "Vivir en Barcelona es cada vez más [caro].",
+            "ca": "Viure a Barcelona és cada cop més [car].",
+            "it": "Vivere a Barcellona è sempre più [caro]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The restaurant is nice but really expensive.",
+            "fr": "Le restaurant est sympa mais vraiment cher.",
+            "ar": "المطعم لطيف لكنه غالٍ جدًّا.",
+            "es": "El restaurante es bonito, pero muy [caro].",
+            "ca": "El restaurant és bonic, però molt [car].",
+            "it": "Il ristorante è carino, ma molto [caro]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.clean",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "clean",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Catalan 'net' also means 'clean' and 'tidy'. Italian 'pulito' also means 'clean' after you tidy up. Keep 'limpio' vs 'net' apart in the Catalan kitchen.",
+      "forms": {
+        "en": {
+          "lemma": "clean"
+        },
+        "fr": {
+          "lemma": "propre"
+        },
+        "ar": {
+          "lemma": "نظيف",
+          "vocalized": "نَظِيف"
+        },
+        "es": {
+          "lemma": "limpio",
+          "ipa": "lˈimpjo",
+          "alt": [
+            "limpia"
+          ]
+        },
+        "ca": {
+          "lemma": "net",
+          "ipa": "ˈnet",
+          "alt": [
+            "neta"
+          ]
+        },
+        "it": {
+          "lemma": "pulito",
+          "ipa": "puˈliːto",
+          "alt": [
+            "pulita"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'limpio' vs Catalan 'net'. Don't say 'limpi' in Catalan."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "net ~ net (fr 'net' means clean-cut or net weight; the Catalan word is closer to 'nette')."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the kitchen clean? The guests arrive at eight.",
+            "fr": "La cuisine est propre ? Les invités arrivent à huit heures.",
+            "ar": "هل المطبخ نظيف؟ يصل الضيوف في الثامنة.",
+            "es": "¿Está la cocina [limpia]? Llegan los invitados a las ocho.",
+            "ca": "Està la cuina [neta]? Arriben els convidats a les vuit.",
+            "it": "La cucina è [pulita]? Arrivano gli ospiti alle otto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Your bedroom is clean, but the bathroom is not.",
+            "fr": "Ta chambre est propre, mais la salle de bains non.",
+            "ar": "غرفة نومك نظيفة، لكن الحمام ليس كذلك.",
+            "es": "Tu habitación está [limpia], pero el baño no.",
+            "ca": "La teva habitació està [neta], però el lavabo no.",
+            "it": "La tua camera è [pulita], ma il bagno no."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.dirty",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "dirty",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Flatmates often argue about this one. 'Sucio' and 'sporco' are everyday words; in Catalan 'brut' is the normal word for dirty.",
+      "forms": {
+        "en": {
+          "lemma": "dirty"
+        },
+        "fr": {
+          "lemma": "sale"
+        },
+        "ar": {
+          "lemma": "قذر",
+          "vocalized": "قَذِر"
+        },
+        "es": {
+          "lemma": "sucio",
+          "ipa": "sˈuθjo",
+          "alt": [
+            "sucia"
+          ]
+        },
+        "ca": {
+          "lemma": "brut",
+          "ipa": "ˈbɾut",
+          "alt": [
+            "bruta"
+          ]
+        },
+        "it": {
+          "lemma": "sporco",
+          "ipa": "ˈsporko",
+          "alt": [
+            "sporca"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "brut in Catalan means dirty; in French 'brut' means raw or gross (weight). Same root, different meaning."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "The sheets are dirty, we have to wash them today.",
+            "fr": "Les draps sont sales, il faut les laver aujourd'hui.",
+            "ar": "الملاءات قذرة، يجب أن نغسلها اليوم.",
+            "es": "Las sábanas están [sucias], hay que lavarlas hoy.",
+            "ca": "Els llençols estan [bruts], s'han de rentar avui.",
+            "it": "Le lenzuola sono [sporche], bisogna lavarle oggi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The stairs in our building are dirty.",
+            "fr": "Les escaliers de notre immeuble sont sales.",
+            "ar": "السلالم في مبنانا قذرة.",
+            "es": "Las escaleras del edificio están [sucias].",
+            "ca": "Les escales de l'edifici estan [brutes].",
+            "it": "Le scale del palazzo sono [sporche]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.open",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "open",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Shop signs: 'abierto' in Spain and 'obert' in Barcelona. In Italy, 'aperto' is on the door. Spanish shops often close at lunch (la siesta) even in big cities, so check hours.",
+      "forms": {
+        "en": {
+          "lemma": "open"
+        },
+        "fr": {
+          "lemma": "ouvert"
+        },
+        "ar": {
+          "lemma": "مفتوح",
+          "vocalized": "مَفْتُوح"
+        },
+        "es": {
+          "lemma": "abierto",
+          "ipa": "aβjˈeɾto",
+          "alt": [
+            "abierta"
+          ]
+        },
+        "ca": {
+          "lemma": "obert",
+          "ipa": "uˈbɛɾt",
+          "alt": [
+            "oberta"
+          ]
+        },
+        "it": {
+          "lemma": "aperto",
+          "ipa": "aˈpɛrto",
+          "alt": [
+            "aperta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "abierto ~ aperto, from Latin apertus."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "obert ~ ouvert, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The pharmacy is open until nine in the evening.",
+            "fr": "La pharmacie est ouverte jusqu'à neuf heures du soir.",
+            "ar": "الصيدلية مفتوحة حتى التاسعة مساءً.",
+            "es": "La farmacia está [abierta] hasta las nueve de la noche.",
+            "ca": "La farmàcia està [oberta] fins a les nou de la nit.",
+            "it": "La farmacia è [aperta] fino alle nove di sera."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the bank open on Saturday morning?",
+            "fr": "La banque est ouverte le samedi matin ?",
+            "ar": "هل البنك مفتوح صباح يوم السبت؟",
+            "es": "¿El banco está [abierto] el sábado por la mañana?",
+            "ca": "El banc està [obert] el dissabte al matí?",
+            "it": "La banca è [aperta] il sabato mattina?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.closed",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "closed, shut",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Many Spanish shops close at lunchtime and reopen around 17:00. 'Cerrado' also describes a person who keeps to themselves. Catalan 'tancat' and Italian 'chiuso' are the usual sign words.",
+      "forms": {
+        "en": {
+          "lemma": "closed"
+        },
+        "fr": {
+          "lemma": "fermé"
+        },
+        "ar": {
+          "lemma": "مغلق",
+          "vocalized": "مُغْلَق"
+        },
+        "es": {
+          "lemma": "cerrado",
+          "ipa": "θeˈraðo",
+          "alt": [
+            "cerrada"
+          ]
+        },
+        "ca": {
+          "lemma": "tancat",
+          "ipa": "təŋˈkat",
+          "alt": [
+            "tancada"
+          ]
+        },
+        "it": {
+          "lemma": "chiuso",
+          "ipa": "kjˈuːzo",
+          "alt": [
+            "chiusa"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "cerrado / tancat: different roots. Catalan 'tancar' is the verb, not 'cerrar'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Sorry, the office is closed on Mondays.",
+            "fr": "Désolé, le bureau est fermé le lundi.",
+            "ar": "آسف، المكتب مغلق يوم الاثنين.",
+            "es": "Lo siento, la oficina está [cerrada] los lunes.",
+            "ca": "Ho sento, l'oficina està [tancada] els dilluns.",
+            "it": "Mi dispiace, l'ufficio è [chiuso] il lunedì."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The shop is closed for lunch, come back at five.",
+            "fr": "Le magasin est fermé pour le déjeuner, reviens à cinq heures.",
+            "ar": "المتجر مغلق للغداء، عد في الخامسة.",
+            "es": "La tienda está [cerrada] para comer, vuelve a las cinco.",
+            "ca": "La botiga està [tancada] per dinar, torna a les cinc.",
+            "it": "Il negozio è [chiuso] per pranzo, torna alle cinque."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.ready",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "ready",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Careful: Italian 'pronto' means ready AND is how you answer the phone. Spanish 'pronto' means soon (see 'soon'). Catalan 'llest' is the normal word; 'a punt' is also used for things.",
+      "forms": {
+        "en": {
+          "lemma": "ready"
+        },
+        "fr": {
+          "lemma": "prêt"
+        },
+        "ar": {
+          "lemma": "جاهز",
+          "vocalized": "جَاهِز"
+        },
+        "es": {
+          "lemma": "listo",
+          "ipa": "lˈisto",
+          "alt": [
+            "lista"
+          ]
+        },
+        "ca": {
+          "lemma": "llest",
+          "ipa": "ʎˈest",
+          "alt": [
+            "llesta",
+            "a punt"
+          ]
+        },
+        "it": {
+          "lemma": "pronto",
+          "ipa": "prˈɔnto",
+          "alt": [
+            "pronta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'listo' (ready) vs Italian 'pronto' (ready). Spanish 'pronto' is a false friend for Italian 'pronto'."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "llest is not related to French 'prêt'. Use 'a punt' as the 'almost ready' alternative."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Are you ready? The bus leaves in five minutes.",
+            "fr": "Tu es prêt ? Le bus part dans cinq minutes.",
+            "ar": "هل أنت جاهز؟ الحافلة تغادر بعد خمس دقائق.",
+            "es": "¿Estás [listo]? El autobús sale en cinco minutos.",
+            "ca": "Estàs [llest]? L'autobús surt d'aquí a cinc minuts.",
+            "it": "Sei [pronto]? L'autobus parte tra cinque minuti."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Dinner is ready, come and sit down.",
+            "fr": "Le dîner est prêt, viens t'asseoir.",
+            "ar": "العشاء جاهز، تعال واجلس.",
+            "es": "La cena ya está [lista], ven a sentarte.",
+            "ca": "El sopar ja està [llest], vine a seure.",
+            "it": "La cena è [pronta], vieni a sederti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.full",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "full",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Lleno' is full of a space or container; for a full stomach Spanish says 'lleno' too. In Barcelona, the metro at rush hour is 'ple'. Italian 'pieno' is also used for a full tank of fuel.",
+      "forms": {
+        "en": {
+          "lemma": "full"
+        },
+        "fr": {
+          "lemma": "plein"
+        },
+        "ar": {
+          "lemma": "مليء",
+          "vocalized": "مَلِيء"
+        },
+        "es": {
+          "lemma": "lleno",
+          "ipa": "ʎˈeno",
+          "alt": [
+            "llena"
+          ]
+        },
+        "ca": {
+          "lemma": "ple",
+          "ipa": "ˈple",
+          "alt": [
+            "plena"
+          ]
+        },
+        "it": {
+          "lemma": "pieno",
+          "ipa": "pjˈɛːno",
+          "alt": [
+            "piena"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ple ~ plein, both from Latin plenus."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'lleno' and Catalan 'ple' come from the same Latin word, but the Spanish form changed more."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The metro was full at eight in the morning.",
+            "fr": "Le métro était plein à huit heures du matin.",
+            "ar": "كان المترو مليئًا في الثامنة صباحًا.",
+            "es": "El metro estaba [lleno] a las ocho de la mañana.",
+            "ca": "El metro estava [ple] a les vuit del matí.",
+            "it": "La metro era [piena] alle otto del mattino."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The fridge is full, so we don't need to shop today.",
+            "fr": "Le frigo est plein, donc on n'a pas besoin de faire les courses.",
+            "ar": "الثلاجة ممتلئة، لذلك لا نحتاج إلى التسوق اليوم.",
+            "es": "La nevera está [llena], así que hoy no hace falta comprar.",
+            "ca": "La nevera està [plena], així que avui no cal comprar.",
+            "it": "Il frigo è [pieno], quindi oggi non serve fare la spesa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.empty",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "empty",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "A 'piso vacío' is an unfurnished flat. 'Buit' in Catalan and 'vuoto' in Italian come from the same Latin word; the Spanish 'vacío' comes from another.",
+      "forms": {
+        "en": {
+          "lemma": "empty"
+        },
+        "fr": {
+          "lemma": "vide"
+        },
+        "ar": {
+          "lemma": "فارغ",
+          "vocalized": "فَارِغ"
+        },
+        "es": {
+          "lemma": "vacío",
+          "ipa": "baθˈio",
+          "alt": [
+            "vacía"
+          ]
+        },
+        "ca": {
+          "lemma": "buit",
+          "ipa": "ˈbuit",
+          "alt": [
+            "buida"
+          ]
+        },
+        "it": {
+          "lemma": "vuoto",
+          "ipa": "vwˈɔːto",
+          "alt": [
+            "vuota"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "buit ~ vuoto, both from a Latin root meaning empty."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'vacío' vs Catalan 'buit'. In a flat ad, 'buit' is unfurnished and 'moblat' is furnished."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The flat is empty, so we can choose the furniture.",
+            "fr": "L'appartement est vide, donc on peut choisir les meubles.",
+            "ar": "الشقة فارغة، لذلك يمكننا اختيار الأثاث.",
+            "es": "El piso está [vacío], así podemos elegir los muebles.",
+            "ca": "El pis està [buit], així podem triar els mobles.",
+            "it": "L'appartamento è [vuoto], così possiamo scegliere i mobili."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The bottle is empty, can you buy another one?",
+            "fr": "La bouteille est vide, tu peux en acheter une autre ?",
+            "ar": "الزجاجة فارغة، هل يمكنك شراء أخرى؟",
+            "es": "La botella está [vacía], ¿puedes comprar otra?",
+            "ca": "L'ampolla està [buida], pots comprar-ne una altra?",
+            "it": "La bottiglia è [vuota], puoi comprarne un'altra?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.hot",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "hot",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Be careful: in Spain 'caliente' can also mean sexually attractive or horny, so use 'caliente' for food and drink only, and 'hace calor' for the weather. In Italy, 'caldo' also covers the weather ('fa caldo').",
+      "forms": {
+        "en": {
+          "lemma": "hot"
+        },
+        "fr": {
+          "lemma": "chaud"
+        },
+        "ar": {
+          "lemma": "حار",
+          "vocalized": "حَار"
+        },
+        "es": {
+          "lemma": "caliente",
+          "ipa": "kaljˈente",
+          "alt": [
+            "calientes"
+          ]
+        },
+        "ca": {
+          "lemma": "calent",
+          "ipa": "kəˈlen",
+          "alt": [
+            "calenta"
+          ]
+        },
+        "it": {
+          "lemma": "caldo",
+          "ipa": "ˈkaldo",
+          "alt": [
+            "calda"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "caliente ~ chaud: different roots. The French 'chaud' is closer to Italian 'caldo'."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "calent ~ caldo; both from Latin calidus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The soup is hot, so be careful when you eat it.",
+            "fr": "La soupe est chaude, fais attention en la mangeant.",
+            "ar": "الحساء ساخن، فاحذر عندما تأكله.",
+            "es": "La sopa está [caliente], ten cuidado al comerla.",
+            "ca": "La sopa està [calenta], ves amb compte en menjar-la.",
+            "it": "La zuppa è [calda], fai attenzione quando la mangi."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "This coffee is too hot to drink right now.",
+            "fr": "Ce café est trop chaud pour le boire maintenant.",
+            "ar": "هذه القهوة ساخنة جدًّا لشربها الآن.",
+            "es": "Este café está demasiado [caliente] para beberlo ahora.",
+            "ca": "Aquest cafè està massa [calent] per beure'l ara.",
+            "it": "Questo caffè è troppo [caldo] per berlo adesso."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.cold",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "cold",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "For the weather Spanish says 'hace frío', Catalan 'fa fred', Italian 'fa freddo'. Use the adjective ('frío') for things and people feeling cold ('tengo frío').",
+      "forms": {
+        "en": {
+          "lemma": "cold"
+        },
+        "fr": {
+          "lemma": "froid"
+        },
+        "ar": {
+          "lemma": "بارد",
+          "vocalized": "بَارِد"
+        },
+        "es": {
+          "lemma": "frío",
+          "ipa": "frˈio",
+          "alt": [
+            "fría"
+          ]
+        },
+        "ca": {
+          "lemma": "fred",
+          "ipa": "ˈfɾɛt",
+          "alt": [
+            "freda"
+          ]
+        },
+        "it": {
+          "lemma": "freddo",
+          "ipa": "ˈfreddo",
+          "alt": [
+            "fredda"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "frío ~ froid, both from Latin frigidus."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "fred ~ freddo, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The flat is cold in winter, the heating is weak.",
+            "fr": "L'appartement est froid en hiver, le chauffage est faible.",
+            "ar": "الشقة باردة في الشتاء، والتدفئة ضعيفة.",
+            "es": "El piso está [frío] en invierno, la calefacción no funciona bien.",
+            "ca": "El pis està [fred] a l'hivern, la calefacció no escalfa prou.",
+            "it": "L'appartamento è [freddo] d'inverno, il riscaldamento è debole."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm so cold, can we close the window?",
+            "fr": "J'ai tellement froid, on peut fermer la fenêtre ?",
+            "ar": "أنا باردٌ جدًّا، هل يمكننا إغلاق النافذة؟",
+            "es": "Tengo mucho [frío], ¿podemos cerrar la ventana?",
+            "ca": "Tinc molt [fred], podem tancar la finestra?",
+            "it": "Ho molto [freddo], possiamo chiudere la finestra?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.busy",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "busy, occupied, engaged",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "'Ocupado' is the word for a toilet or a seat that is taken, and for someone who is busy. 'Ocupat' does the same in Catalan. 'Libre' is free: on a toilet door, 'libre' means it is free.",
+      "forms": {
+        "en": {
+          "lemma": "busy"
+        },
+        "fr": {
+          "lemma": "occupé"
+        },
+        "ar": {
+          "lemma": "مشغول",
+          "vocalized": "مَشْغُول"
+        },
+        "es": {
+          "lemma": "ocupado",
+          "ipa": "okupˈaðo",
+          "alt": [
+            "ocupada"
+          ]
+        },
+        "ca": {
+          "lemma": "ocupat",
+          "ipa": "ukuˈpat",
+          "alt": [
+            "ocupada"
+          ]
+        },
+        "it": {
+          "lemma": "occupato",
+          "ipa": "okkuˈpaːto",
+          "alt": [
+            "occupata"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ocupado ~ occupé, from Latin occupare."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "ocupat ~ occupato."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is this seat free? Or is it busy?",
+            "fr": "Cette place est libre ou elle est occupée ?",
+            "ar": "هل هذا المقعد فارغ أم مشغول؟",
+            "es": "¿Este asiento está libre o [ocupado]?",
+            "ca": "Aquest seient està lliure o [ocupat]?",
+            "it": "Questo posto è libero o [occupato]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm busy this week, let's talk on Friday.",
+            "fr": "Je suis occupé cette semaine, on se parle vendredi.",
+            "ar": "أنا مشغول هذا الأسبوع، لنتحدث يوم الجمعة.",
+            "es": "Estoy [ocupado] esta semana, hablamos el viernes.",
+            "ca": "Estic [ocupat] aquesta setmana, parlem el divendres.",
+            "it": "Sono [occupato] questa settimana, ci sentiamo venerdì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.beautiful",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "beautiful, pretty, nice-looking",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "In Spain 'bonito' is for things and places; for a person, 'guapo' (man) and 'guapa' (woman) are the words. Catalan 'bonic' works for both. Italian 'bello' works for people and things and is used often.",
+      "forms": {
+        "en": {
+          "lemma": "beautiful"
+        },
+        "fr": {
+          "lemma": "beau",
+          "alt": [
+            "joli"
+          ]
+        },
+        "ar": {
+          "lemma": "جميل",
+          "vocalized": "جَمِيل"
+        },
+        "es": {
+          "lemma": "bonito",
+          "ipa": "bonˈito",
+          "alt": [
+            "bonita",
+            "bello"
+          ]
+        },
+        "ca": {
+          "lemma": "bonic",
+          "ipa": "buˈnik",
+          "alt": [
+            "bonica"
+          ]
+        },
+        "it": {
+          "lemma": "bello",
+          "ipa": "bˈɛllo",
+          "alt": [
+            "bella"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "bello ~ beau, both from Latin bellus."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "bonito ~ bonic. Both from 'bon'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The view from the balcony is beautiful.",
+            "fr": "La vue depuis le balcon est magnifique.",
+            "ar": "المنظر من الشرفة جميل.",
+            "es": "La vista desde el balcón es [bonita].",
+            "ca": "La vista des del balcó és [bonica].",
+            "it": "La vista dal balcone è [bella]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What a beautiful city, I want to stay here.",
+            "fr": "Quelle belle ville, je veux rester ici.",
+            "ar": "يا لها من مدينة جميلة، أريد أن أبقى هنا.",
+            "es": "¡Qué ciudad más [bonita], quiero quedarme aquí!",
+            "ca": "Quina ciutat més [bonica], vull quedar-me aquí!",
+            "it": "Che città [bella], voglio restare qui!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.free_of_charge",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "free (of charge)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "This is 'free' as in no cost. For 'free' as in unoccupied (a free seat) use 'libre' (es), 'lliure' (ca), 'libero' (it). Italian 'gratis' is the everyday word too.",
+      "forms": {
+        "en": {
+          "lemma": "free"
+        },
+        "fr": {
+          "lemma": "gratuit"
+        },
+        "ar": {
+          "lemma": "مجاني",
+          "vocalized": "مَجَّانِيّ"
+        },
+        "es": {
+          "lemma": "gratis",
+          "ipa": "ɡɾˈatis",
+          "alt": [
+            "gratuito"
+          ]
+        },
+        "ca": {
+          "lemma": "gratuït",
+          "ipa": "ɡɾəˈtuit",
+          "alt": [
+            "gratuïta",
+            "gratis"
+          ]
+        },
+        "it": {
+          "lemma": "gratuito",
+          "ipa": "ɡraˈtuːito",
+          "alt": [
+            "gratis"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "gratuito ~ gratuit, both from Latin gratuitus."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Spanish 'gratis' is invariable and everyday; 'gratuito' is more formal. Italian uses 'gratuito' for both."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the Wi-Fi free in this café?",
+            "fr": "Le Wi-Fi est gratuit dans ce café ?",
+            "ar": "هل الواي فاي مجاني في هذا المقهى؟",
+            "es": "¿El Wi-Fi de este bar es [gratis]?",
+            "ca": "El Wi-Fi d'aquest bar és [gratuït]?",
+            "it": "Il Wi-Fi di questo bar è [gratuito]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The museum is free on the first Sunday of the month.",
+            "fr": "Le musée est gratuit le premier dimanche du mois.",
+            "ar": "المتحف مجاني يوم الأحد الأول من كل شهر.",
+            "es": "El museo es [gratis] el primer domingo de cada mes.",
+            "ca": "El museu és [gratuït] el primer diumenge de cada mes.",
+            "it": "Il museo è [gratuito] la prima domenica di ogni mese."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.quiet",
+      "subtheme": "qualities",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "quiet, calm",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Use 'tranquilo' for a calm place or a calm person. 'Callado' or 'silencioso' are for someone who says little or a silent place. In Italian, 'tranquillo' also means 'no worries' ('tranquillo!').",
+      "forms": {
+        "en": {
+          "lemma": "quiet"
+        },
+        "fr": {
+          "lemma": "calme",
+          "alt": [
+            "tranquille"
+          ]
+        },
+        "ar": {
+          "lemma": "هادئ",
+          "vocalized": "هَادِئ"
+        },
+        "es": {
+          "lemma": "tranquilo",
+          "ipa": "tɾaŋkˈilo",
+          "alt": [
+            "tranquila",
+            "silencioso"
+          ]
+        },
+        "ca": {
+          "lemma": "tranquil",
+          "ipa": "tɾəŋˈkil",
+          "alt": [
+            "tranquil·la"
+          ]
+        },
+        "it": {
+          "lemma": "tranquillo",
+          "ipa": "tɾankˈkwillo",
+          "alt": [
+            "tranquilla"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tranquilo ~ tranquillo, both from Latin tranquillus."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "tranquil ~ tranquille."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The street is quiet at night, I sleep well.",
+            "fr": "La rue est calme la nuit, je dors bien.",
+            "ar": "الشارع هادئ في الليل، وأنام جيدًا.",
+            "es": "La calle es muy [tranquila] por la noche, duermo muy bien.",
+            "ca": "El carrer és molt [tranquil] a la nit, dormo molt bé.",
+            "it": "La strada è molto [tranquilla] di notte, dormo bene."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Relax, it's all fine, don't worry!",
+            "fr": "Calme-toi, tout va bien, ne t'inquiète pas !",
+            "ar": "استرخِ، كل شيء على ما يرام، لا تقلق!",
+            "es": "[Tranquilo], todo está bien, no te preocupes.",
+            "ca": "[Tranquil], tot està bé, no et preocupis.",
+            "it": "[Tranquillo], va tutto bene, non preoccuparti."
+          }
+        }
+      ]
+    }
+  ]
+}

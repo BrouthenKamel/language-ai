@@ -1,0 +1,1297 @@
+{
+  "schema_version": 1,
+  "theme": "shopping",
+  "concepts": [
+    {
+      "id": "shopping.clothes",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "👕",
+      "gloss_en": "clothes (general word)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "The big trap. Spanish 'ropa' means clothes; French 'robe' means dress, so never say 'robe' for clothes in Spain. In Catalan 'roba' is both clothes and 'stuff'. Italian has no single 'ropa': say 'abbigliamento' in a shop.",
+      "forms": {
+        "en": {
+          "lemma": "clothes"
+        },
+        "fr": {
+          "lemma": "vêtements",
+          "gender": "m",
+          "article": "les",
+          "plural": "vêtements"
+        },
+        "ar": {
+          "lemma": "ملابس",
+          "vocalized": "مَلَابِس",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "ropa",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈropa"
+        },
+        "ca": {
+          "lemma": "roba",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈrɔβə"
+        },
+        "it": {
+          "lemma": "abbigliamento",
+          "gender": "m",
+          "article": "l'",
+          "plural": "abbigliamenti",
+          "ipa": "abbiʎʎaˈmento"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es 'ropa' is clothes; fr 'robe' is a dress. The Spanish word looks like the French one, which is the trap."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "ropa ~ roba: same root, same meaning."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need new clothes for the winter.",
+            "fr": "J'ai besoin de nouveaux vêtements pour l'hiver.",
+            "ar": "أحتاج إلى ملابس جديدة للشتاء.",
+            "es": "Necesito [ropa] nueva para el invierno.",
+            "ca": "Necessito [roba] nova per a l'hivern.",
+            "it": "Mi servono [vestiti] nuovi per l'inverno."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where do you buy your clothes?",
+            "fr": "Où est-ce que tu achètes tes vêtements ?",
+            "ar": "أين تشتري ملابسك؟",
+            "es": "¿Dónde compras la [ropa]?",
+            "ca": "On compres la [roba]?",
+            "it": "Dove compri l'[abbigliamento]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.size_clothes",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📏",
+      "gloss_en": "size (clothing)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "For clothes use 'talla' in Spain and Catalonia. Shoes have their own word: 'número' in Spain, 'numero' in Italy. French 'taille' is clothing size; 'pointure' is shoe size.",
+      "forms": {
+        "en": {
+          "lemma": "size"
+        },
+        "fr": {
+          "lemma": "taille",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مقاس",
+          "vocalized": "مَقَاس",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "talla",
+          "gender": "f",
+          "article": "la",
+          "plural": "tallas",
+          "ipa": "ˈtaʝa"
+        },
+        "ca": {
+          "lemma": "talla",
+          "gender": "f",
+          "article": "la",
+          "plural": "talles",
+          "ipa": "ˈtaʎə"
+        },
+        "it": {
+          "lemma": "taglia",
+          "gender": "f",
+          "article": "la",
+          "plural": "taglie",
+          "ipa": "ˈtaʎʎa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "talla ~ taille: both from Latin taleare (to cut). Good bridge for clothes."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "talla / taglia: same meaning, different spelling. Italian double 'gl' sounds like 'lli'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What size do you take in this shop?",
+            "fr": "Quelle taille vous faites dans ce magasin ?",
+            "ar": "ما المقاس الذي تلبسه في هذا المحل؟",
+            "es": "¿Qué [talla] usas en esta tienda?",
+            "ca": "Quina [talla] fas en aquesta botiga?",
+            "it": "Che [taglia] porti in questo negozio?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm a medium, I think.",
+            "fr": "Je fais du M, je crois.",
+            "ar": "أظن أن مقاسي متوسط.",
+            "es": "Creo que uso la [talla] M.",
+            "ca": "Crec que faig la [talla] M.",
+            "it": "Credo di portare la [taglia] M."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.fitting_room",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🚪",
+      "gloss_en": "fitting room / changing room",
+      "packs": [],
+      "note": "In Spain 'probador' is the fitting room, and it is the same word in Catalan. Italian 'camerino' is the fitting room. The French is 'cabine d'essayage'.",
+      "forms": {
+        "en": {
+          "lemma": "fitting room"
+        },
+        "fr": {
+          "lemma": "cabine d'essayage",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "غرفة القياس",
+          "vocalized": "غُرْفَة القِيَاس",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "probador",
+          "gender": "m",
+          "article": "el",
+          "plural": "probadores",
+          "ipa": "pɾoβaˈðoɾ"
+        },
+        "ca": {
+          "lemma": "probador",
+          "gender": "m",
+          "article": "el",
+          "plural": "probadors",
+          "ipa": "pɾuβəˈðo"
+        },
+        "it": {
+          "lemma": "camerino",
+          "gender": "m",
+          "article": "il",
+          "plural": "camerini",
+          "ipa": "kameˈɾino"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "probador is the same word in both. Spanish 'probar' is 'to try'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "probador vs camerino: the Italian word has no link to the Spanish one."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where is the fitting room, please?",
+            "fr": "Où se trouve la cabine d'essayage, s'il vous plaît ?",
+            "ar": "أين غرفة القياس، من فضلك؟",
+            "es": "¿Dónde está el [probador], por favor?",
+            "ca": "On és el [probador], si us plau?",
+            "it": "Dov'è il [camerino], per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I leave my bags in the fitting room?",
+            "fr": "Je peux laisser mes sacs dans la cabine ?",
+            "ar": "هل يمكنني ترك حقائبي في غرفة القياس؟",
+            "es": "¿Puedo dejar las bolsas en el [probador]?",
+            "ca": "Puc deixar les bosses al [probador]?",
+            "it": "Posso lasciare le borse nel [camerino]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.try_it_on",
+      "subtheme": "clothes",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🧥",
+      "gloss_en": "Can I try it on?",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Use the clitic: 'Me lo puedo probar?'. Catalan 'Me'l puc emprovar?' uses 'emprovar' (or 'provar'). Italian 'Posso provarlo?' attaches the pronoun to the verb.",
+      "forms": {
+        "en": {
+          "lemma": "Can I try it on?"
+        },
+        "fr": {
+          "lemma": "Est-ce que je peux l'essayer ?"
+        },
+        "ar": {
+          "lemma": "هل يمكنني تجربته؟",
+          "vocalized": "هَلْ يُمْكِنُنِي تَجْرِبَتُهُ؟"
+        },
+        "es": {
+          "lemma": "¿Me lo puedo probar?",
+          "ipa": "me lo ˈpwedo pɾoˈβaɾ"
+        },
+        "ca": {
+          "lemma": "Me'l puc emprovar?",
+          "ipa": "məl ˈpuk əmpɾuˈβa"
+        },
+        "it": {
+          "lemma": "Posso provarlo?",
+          "ipa": "ˈpɔsso proˈvarlo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "probar / emprovar: both mean 'to try' or 'try on', but Catalan 'provar' also means 'to taste'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This jacket looks nice. Can I try it on?",
+            "fr": "Cette veste me plaît. Est-ce que je peux l'essayer ?",
+            "ar": "هذه السترة تعجبني. هل يمكنني تجربتها؟",
+            "es": "Esta chaqueta me gusta. ¿[Me la puedo probar]?",
+            "ca": "Aquesta jaqueta m'agrada. [Me la puc emprovar]?",
+            "it": "Questa giacca mi piace. [Posso provarla]?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "These boots are nice. Can I try them on?",
+            "fr": "Ces bottes sont jolies. Je peux les essayer ?",
+            "ar": "هذه الأحذية جميلة. هل يمكنني تجربتها؟",
+            "es": "Estas botas están bien. ¿[Me las puedo probar]?",
+            "ca": "Aquestes botes estan bé. [Me les puc emprovar]?",
+            "it": "Questi stivali sono belli. [Posso provarli]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.bigger_size",
+      "subtheme": "clothes",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔍",
+      "gloss_en": "Do you have it in a bigger size?",
+      "packs": [],
+      "note": "Use 'más grande' or 'más pequeña' in Spanish, and 'més gran' or 'més petita' in Catalan. In Italian 'più grande' or 'più piccola'.",
+      "forms": {
+        "en": {
+          "lemma": "Do you have it in a bigger size?"
+        },
+        "fr": {
+          "lemma": "Vous l'avez dans une taille au-dessus ?"
+        },
+        "ar": {
+          "lemma": "هل لديكم مقاس أكبر؟",
+          "vocalized": "هَلْ لَدَيْكُمْ مَقَاس أَكْبَر؟"
+        },
+        "es": {
+          "lemma": "¿Tiene una talla más grande?",
+          "ipa": "ˈtjene ˈuna ˈtaʝa ˈmas ˈɡɾande"
+        },
+        "ca": {
+          "lemma": "Té una talla més gran?",
+          "ipa": "ˈte ˈunə ˈtaʎə ˈmez ˈɡɾan"
+        },
+        "it": {
+          "lemma": "Ce l'ha in una taglia più grande?",
+          "ipa": "tʃe l'a in ˈuna ˈtaʎʎa pju ˈɡrande"
+        }
+      },
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Do you have this in a bigger size?",
+            "fr": "Vous avez ceci dans une taille au-dessus ?",
+            "ar": "هل لديكم هذا بمقاس أكبر؟",
+            "es": "¿[Tiene una talla más grande]?",
+            "ca": "[Té una talla més gran]?",
+            "it": "[Ce l'ha in una taglia più grande]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have this coat in a smaller size too?",
+            "fr": "Vous avez ce manteau dans une taille plus petite ?",
+            "ar": "هل لديكم هذا المعطف بمقاس أصغر أيضًا؟",
+            "es": "¿Tiene este abrigo en una [talla más pequeña]?",
+            "ca": "Té aquest abric en una [talla més petita]?",
+            "it": "Ce l'ha questo cappotto in una [taglia più piccola]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.does_it_fit",
+      "subtheme": "clothes",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🙆",
+      "gloss_en": "Does it fit me?",
+      "packs": [],
+      "note": "Spanish 'Me queda bien?' is 'does it suit/fit me?'. 'Me queda grande' means it is too big. In Catalan 'Em va bé?' is the same idea.",
+      "forms": {
+        "en": {
+          "lemma": "Does it fit me?"
+        },
+        "fr": {
+          "lemma": "Ça me va ?"
+        },
+        "ar": {
+          "lemma": "هل يناسبني؟",
+          "vocalized": "هَلْ يُنَاسِبُنِي؟"
+        },
+        "es": {
+          "lemma": "¿Me queda bien?",
+          "ipa": "me ˈkeða ˈβjen"
+        },
+        "ca": {
+          "lemma": "Em va bé?",
+          "ipa": "əm ˈva ˈβɛ"
+        },
+        "it": {
+          "lemma": "Mi sta bene?",
+          "ipa": "mi ˈsta ˈbɛːne"
+        }
+      },
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Does it fit me? It looks a bit tight.",
+            "fr": "Ça me va ? Ça me semble un peu serré.",
+            "ar": "هل يناسبني؟ يبدو ضيقًا قليلًا.",
+            "es": "¿[Me queda bien]? Me parece un poco estrecho.",
+            "ca": "[Em va bé]? Em sembla una mica estret.",
+            "it": "[Mi sta bene]? Mi sembra un po' stretto."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Does it suit me? I'm not sure about the colour.",
+            "fr": "Ça me va bien ? Je ne suis pas sûr de la couleur.",
+            "ar": "هل يناسبني؟ لست متأكدًا من اللون.",
+            "es": "¿[Me queda bien]? No estoy seguro del color.",
+            "ca": "[Em va bé]? No estic segur del color.",
+            "it": "[Mi sta bene]? Non sono sicuro del colore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.jacket",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧥",
+      "gloss_en": "jacket",
+      "packs": [],
+      "note": "A light jacket. In Italy the warm winter one is a 'giacca' too, but the heavy one is a 'cappotto'. French 'veste' is a jacket or suit jacket, not a waistcoat.",
+      "forms": {
+        "en": {
+          "lemma": "jacket"
+        },
+        "fr": {
+          "lemma": "veste",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "سترة",
+          "vocalized": "سُتْرَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "chaqueta",
+          "gender": "f",
+          "article": "la",
+          "plural": "chaquetas",
+          "ipa": "tʃaˈketa"
+        },
+        "ca": {
+          "lemma": "jaqueta",
+          "gender": "f",
+          "article": "la",
+          "plural": "jaquetes",
+          "ipa": "ʒəˈketə"
+        },
+        "it": {
+          "lemma": "giacca",
+          "gender": "f",
+          "article": "la",
+          "plural": "giacche",
+          "ipa": "ˈdʒakka"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "chaqueta and veste are different roots. Use 'veste' in French, 'chaqueta' in Spanish."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "chaqueta ~ jaqueta: same word, Catalan spelling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need a light jacket for the evenings.",
+            "fr": "Il me faut une veste légère pour les soirées.",
+            "ar": "أحتاج إلى سترة خفيفة للمساء.",
+            "es": "Necesito una [chaqueta] ligera para las noches.",
+            "ca": "Necessito una [jaqueta] lleugera per a les nits.",
+            "it": "Mi serve una [giacca] leggera per la sera."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This jacket is too short, I'd like a longer one.",
+            "fr": "Cette veste est trop courte, j'en voudrais une plus longue.",
+            "ar": "هذه السترة قصيرة جدًا، أريد واحدة أطول.",
+            "es": "Esta [chaqueta] es muy corta, quiero una más larga.",
+            "ca": "Aquesta [jaqueta] és molt curta, en vull una més llarga.",
+            "it": "Questa [giacca] è troppo corta, ne vorrei una più lunga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.coat",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧥",
+      "gloss_en": "coat (winter coat)",
+      "packs": [],
+      "note": "The warm, long one. Spanish 'abrigo', Catalan 'abric'. Italian 'cappotto' is coat; French 'manteau' is coat. Do not confuse with 'abrigo' meaning shelter in Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "coat"
+        },
+        "fr": {
+          "lemma": "manteau",
+          "gender": "m",
+          "article": "le",
+          "plural": "manteaux"
+        },
+        "ar": {
+          "lemma": "معطف",
+          "vocalized": "مِعْطَف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "abrigo",
+          "gender": "m",
+          "article": "el",
+          "plural": "abrigos",
+          "ipa": "aˈβɾiɣo"
+        },
+        "ca": {
+          "lemma": "abric",
+          "gender": "m",
+          "article": "l'",
+          "plural": "abrics",
+          "ipa": "əˈβɾik"
+        },
+        "it": {
+          "lemma": "cappotto",
+          "gender": "m",
+          "article": "il",
+          "plural": "cappotti",
+          "ipa": "kapˈpɔtto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "abrigo ~ abric: both from Latin apricare (to be in the sun, to shelter)."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "cappotto / manteau: two different words for the same coat."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Winter is coming, so I need a warm coat.",
+            "fr": "L'hiver arrive, il me faut un manteau chaud.",
+            "ar": "الشتاء قادم، لذلك أحتاج إلى معطف دافئ.",
+            "es": "Ya viene el invierno y necesito un [abrigo] caliente.",
+            "ca": "Ja s'acosta l'hivern i necessito un [abric] calent.",
+            "it": "Arriva l'inverno e mi serve un [cappotto] caldo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a warm coat for winter?",
+            "fr": "Vous avez un manteau chaud pour l'hiver ?",
+            "ar": "هل لديكم معطف دافئ للشتاء؟",
+            "es": "¿Tiene un [abrigo] caliente para el invierno?",
+            "ca": "Té un [abric] càlid per a l'hivern?",
+            "it": "Ha un [cappotto] caldo per l'inverno?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.shirt",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👔",
+      "gloss_en": "shirt",
+      "packs": [],
+      "note": "A Spanish 'camisa' is a button-up shirt; a T-shirt is 'camiseta'. In Italian, 'maglietta' is a T-shirt. The root is the same across four languages.",
+      "forms": {
+        "en": {
+          "lemma": "shirt"
+        },
+        "fr": {
+          "lemma": "chemise",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "قميص",
+          "vocalized": "قَمِيص",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "camisa",
+          "gender": "f",
+          "article": "la",
+          "plural": "camisas",
+          "ipa": "kaˈmisa"
+        },
+        "ca": {
+          "lemma": "camisa",
+          "gender": "f",
+          "article": "la",
+          "plural": "camises",
+          "ipa": "kəˈmizə"
+        },
+        "it": {
+          "lemma": "camicia",
+          "gender": "f",
+          "article": "la",
+          "plural": "camicie",
+          "ipa": "kaˈmitʃa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "camisa ~ camicia: same root, easy to remember."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "camisa ~ chemise: the same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This shirt is too big for me.",
+            "fr": "Cette chemise est trop grande pour moi.",
+            "ar": "هذا القميص كبير عليّ.",
+            "es": "Esta [camisa] me queda grande.",
+            "ca": "Aquesta [camisa] em va gran.",
+            "it": "Questa [camicia] mi sta grande."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have this shirt in white?",
+            "fr": "Vous avez cette chemise en blanc ?",
+            "ar": "هل لديكم هذا القميص باللون الأبيض؟",
+            "es": "¿Tiene esta [camisa] en blanco?",
+            "ca": "Té aquesta [camisa] en blanc?",
+            "it": "Ce l'ha questa [camicia] in bianco?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.trousers",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👖",
+      "gloss_en": "trousers / pants",
+      "packs": [],
+      "note": "Spanish 'pantalón' is singular in the dictionary but used as a plural ('los pantalones'). Catalan 'pantalons' is plural. Italian 'pantaloni' is plural too.",
+      "forms": {
+        "en": {
+          "lemma": "trousers"
+        },
+        "fr": {
+          "lemma": "pantalon",
+          "gender": "m",
+          "article": "le",
+          "plural": "pantalons"
+        },
+        "ar": {
+          "lemma": "بنطلون",
+          "vocalized": "بَنْطَلُون",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pantalón",
+          "gender": "m",
+          "article": "el",
+          "plural": "pantalones",
+          "ipa": "pantaˈlon"
+        },
+        "ca": {
+          "lemma": "pantaló",
+          "gender": "m",
+          "article": "el",
+          "plural": "pantalons",
+          "ipa": "pantəˈlo"
+        },
+        "it": {
+          "lemma": "pantalone",
+          "gender": "m",
+          "article": "il",
+          "plural": "pantaloni",
+          "ipa": "pantaˈlone"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pantalón ~ pantalon: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pantalón ~ pantalone: same root. Italian uses the plural 'pantaloni' in everyday talk."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need new trousers for work.",
+            "fr": "J'ai besoin d'un nouveau pantalon pour le travail.",
+            "ar": "أحتاج إلى بنطلون جديد للعمل.",
+            "es": "Necesito unos [pantalones] nuevos para el trabajo.",
+            "ca": "Necessito uns [pantalons] nous per a la feina.",
+            "it": "Mi servono dei [pantaloni] nuovi per il lavoro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "These trousers are too long for me.",
+            "fr": "Ce pantalon est trop long pour moi.",
+            "ar": "هذا البنطلون طويل عليّ.",
+            "es": "Estos [pantalones] me quedan largos.",
+            "ca": "Aquests [pantalons] em van llargs.",
+            "it": "Questi [pantaloni] mi sono lunghi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.shoes",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👟",
+      "gloss_en": "shoes",
+      "packs": [],
+      "note": "Spanish 'zapato' is a dress or formal shoe; trainers are 'zapatillas'. Catalan 'sabata' is a shoe; trainers are 'sabatilles'. Italian 'scarpa' is the general shoe.",
+      "forms": {
+        "en": {
+          "lemma": "shoes"
+        },
+        "fr": {
+          "lemma": "chaussure",
+          "gender": "f",
+          "article": "la",
+          "plural": "chaussures"
+        },
+        "ar": {
+          "lemma": "حذاء",
+          "vocalized": "حِذَاء",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "zapato",
+          "gender": "m",
+          "article": "el",
+          "plural": "zapatos",
+          "ipa": "θaˈpato"
+        },
+        "ca": {
+          "lemma": "sabata",
+          "gender": "f",
+          "article": "la",
+          "plural": "sabates",
+          "ipa": "səˈβatə"
+        },
+        "it": {
+          "lemma": "scarpa",
+          "gender": "f",
+          "article": "la",
+          "plural": "scarpe",
+          "ipa": "ˈskarpa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "zapato / sabata: different words. Catalan 'sabata' is the shoe; don't say 'sabato'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "zapato vs scarpa: different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My shoes are too tight, I need a bigger pair.",
+            "fr": "Mes chaussures sont trop serrées, il me faut une pointure plus grande.",
+            "ar": "حذائي ضيق، أحتاج إلى حذاء أكبر.",
+            "es": "Estos [zapatos] me aprietan, necesito otro número.",
+            "ca": "Aquestes [sabates] em van petites, en necessito una altra mida.",
+            "it": "Queste [scarpe] mi stringono, ne cerco un altro numero."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Are these shoes comfortable for walking?",
+            "fr": "Ces chaussures sont confortables pour marcher ?",
+            "ar": "هل هذه الأحذية مريحة للمشي؟",
+            "es": "¿Estos [zapatos] son cómodos para caminar?",
+            "ca": "Aquestes [sabates] són còmodes per caminar?",
+            "it": "Queste [scarpe] sono comode per camminare?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.shoe_size",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔢",
+      "gloss_en": "shoe size",
+      "packs": [],
+      "note": "Not 'talla': Spain says 'número' for shoes ('¿Qué número calza?'). Italy says 'numero'. French is 'pointure'. Catalan says 'número' too.",
+      "forms": {
+        "en": {
+          "lemma": "shoe size"
+        },
+        "fr": {
+          "lemma": "pointure",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "مقاس الحذاء",
+          "vocalized": "مَقَاس الحِذَاء",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "número",
+          "gender": "m",
+          "article": "el",
+          "plural": "números",
+          "ipa": "ˈnumeɾo"
+        },
+        "ca": {
+          "lemma": "número",
+          "gender": "m",
+          "article": "el",
+          "plural": "números",
+          "ipa": "ˈnumərə"
+        },
+        "it": {
+          "lemma": "numero",
+          "gender": "m",
+          "article": "il",
+          "plural": "numeri",
+          "ipa": "ˈnumero"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "número / pointure: Spanish uses 'número' (number); French uses 'pointure'. Don't say 'talla' for shoes."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "número ~ numero: same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What shoe size do you take?",
+            "fr": "Quelle est votre pointure ?",
+            "ar": "ما مقاس حذائك؟",
+            "es": "¿Qué [número] calzas?",
+            "ca": "Quin [número] calces?",
+            "it": "Che [numero] porti?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I take a 42 in Spanish shoes.",
+            "fr": "Je fais du 42.",
+            "ar": "مقاس حذائي اثنان وأربعون.",
+            "es": "Calzo el [número] 42.",
+            "ca": "Calço el [número] 42.",
+            "it": "Porto il [numero] 42."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.dress",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👗",
+      "gloss_en": "dress",
+      "packs": [],
+      "note": "The French trap: 'robe' is a dress, but Spanish 'ropa' is clothes. Spanish 'vestido' is a dress and a verb form of 'vestir' (to dress). Catalan 'vestit' is a dress or suit. In Italian 'vestito' is a dress or suit.",
+      "forms": {
+        "en": {
+          "lemma": "dress"
+        },
+        "fr": {
+          "lemma": "robe",
+          "gender": "f",
+          "article": "la",
+          "plural": "robes"
+        },
+        "ar": {
+          "lemma": "فستان",
+          "vocalized": "فُسْتَان",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "vestido",
+          "gender": "m",
+          "article": "el",
+          "plural": "vestidos",
+          "ipa": "βesˈtiðo"
+        },
+        "ca": {
+          "lemma": "vestit",
+          "gender": "m",
+          "article": "el",
+          "plural": "vestits",
+          "ipa": "bəsˈtit"
+        },
+        "it": {
+          "lemma": "vestito",
+          "gender": "m",
+          "article": "il",
+          "plural": "vestiti",
+          "ipa": "vesˈtito"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "vestido ~ vestit: same root (Latin vestire)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es 'vestido' (dress) and fr 'robe' (dress) mean the same, but es 'ropa' does not mean fr 'robe'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She bought a blue dress for the wedding.",
+            "fr": "Elle a acheté une robe bleue pour le mariage.",
+            "ar": "اشترت فستانًا أزرق للزفاف.",
+            "es": "Compró un [vestido] azul para la boda.",
+            "ca": "Va comprar un [vestit] blau per al casament.",
+            "it": "Ha comprato un [vestito] blu per il matrimonio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like to wear this dress to the party.",
+            "fr": "Je voudrais porter cette robe pour la fête.",
+            "ar": "أريد أن أرتدي هذا الفستان في الحفلة.",
+            "es": "Me gustaría ponerme este [vestido] para la fiesta.",
+            "ca": "M'agradaria posar-me aquest [vestit] per a la festa.",
+            "it": "Vorrei mettermi questo [vestito] per la festa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.socks",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🧦",
+      "gloss_en": "socks",
+      "packs": [],
+      "note": "Spanish 'calcetines' and Catalan 'mitjons' are different roots. Italian 'calzini' and French 'chaussettes' are different again.",
+      "forms": {
+        "en": {
+          "lemma": "socks"
+        },
+        "fr": {
+          "lemma": "chaussette",
+          "gender": "f",
+          "article": "la",
+          "plural": "chaussettes"
+        },
+        "ar": {
+          "lemma": "جورب",
+          "vocalized": "جَوْرَب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "calcetín",
+          "gender": "m",
+          "article": "el",
+          "plural": "calcetines",
+          "ipa": "kalθeˈtin"
+        },
+        "ca": {
+          "lemma": "mitjó",
+          "gender": "m",
+          "article": "el",
+          "plural": "mitjons",
+          "ipa": "miˈdʒɔ"
+        },
+        "it": {
+          "lemma": "calzino",
+          "gender": "m",
+          "article": "il",
+          "plural": "calzini",
+          "ipa": "kalˈtsino"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "calcetín / mitjó: different roots. Say 'mitjons' in Barcelona."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "calcetín ~ calzino: both from Latin calceus (shoe)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need two pairs of warm socks.",
+            "fr": "J'ai besoin de deux paires de chaussettes chaudes.",
+            "ar": "أحتاج إلى زوجين من الجوارب الدافئة.",
+            "es": "Necesito dos pares de [calcetines] de lana.",
+            "ca": "Necessito dos parells de [mitjons] de llana.",
+            "it": "Mi servono due paia di [calzini] di lana."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where are the socks?",
+            "fr": "Où sont les chaussettes ?",
+            "ar": "أين الجوارب؟",
+            "es": "¿Dónde están los [calcetines]?",
+            "ca": "On són els [mitjons]?",
+            "it": "Dove sono i [calzini]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.hat",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🧢",
+      "gloss_en": "hat / cap",
+      "packs": [],
+      "note": "Spanish 'sombrero' is any hat; Catalan 'barret' is a hat or cap. Italian 'cappello' and French 'chapeau' come from the same Latin word.",
+      "forms": {
+        "en": {
+          "lemma": "hat"
+        },
+        "fr": {
+          "lemma": "chapeau",
+          "gender": "m",
+          "article": "le",
+          "plural": "chapeaux"
+        },
+        "ar": {
+          "lemma": "قبعة",
+          "vocalized": "قُبَّعَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "sombrero",
+          "gender": "m",
+          "article": "el",
+          "plural": "sombreros",
+          "ipa": "somˈbɾeɾo"
+        },
+        "ca": {
+          "lemma": "barret",
+          "gender": "m",
+          "article": "el",
+          "plural": "barrets",
+          "ipa": "bəˈret"
+        },
+        "it": {
+          "lemma": "cappello",
+          "gender": "m",
+          "article": "il",
+          "plural": "cappelli",
+          "ipa": "kapˈpɛllo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "sombrero vs barret: Catalan uses 'barret' for a hat, not 'sombrero'."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cappello ~ chapeau: both from Latin cappellus (hood)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Don't forget your hat, it's sunny outside.",
+            "fr": "N'oublie pas ton chapeau, il fait soleil dehors.",
+            "ar": "لا تنسَ قبعتك، الجو مشمس في الخارج.",
+            "es": "No olvides el [sombrero], hace sol fuera.",
+            "ca": "No t'oblidis del [barret], fa sol a fora.",
+            "it": "Non dimenticare il [cappello], fuori c'è il sole."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.jumper",
+      "subtheme": "clothes",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧶",
+      "gloss_en": "jumper / sweater",
+      "packs": [],
+      "note": "In Spain 'jersey' is a knitted sweater. The French 'jersey' is a knit fabric, not a jumper. French says 'pull'. Italians say 'maglione'.",
+      "forms": {
+        "en": {
+          "lemma": "jumper"
+        },
+        "fr": {
+          "lemma": "pull",
+          "gender": "m",
+          "article": "le",
+          "plural": "pulls"
+        },
+        "ar": {
+          "lemma": "كنزة",
+          "vocalized": "كَنْزَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "jersey",
+          "gender": "m",
+          "article": "el",
+          "plural": "jerseis",
+          "ipa": "xeɾˈsei"
+        },
+        "ca": {
+          "lemma": "jersei",
+          "gender": "m",
+          "article": "el",
+          "plural": "jerseis",
+          "ipa": "ʒəɾˈsɛj"
+        },
+        "it": {
+          "lemma": "maglione",
+          "gender": "m",
+          "article": "il",
+          "plural": "maglioni",
+          "ipa": "maʎˈʎone"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es 'jersey' is a knitted sweater; fr 'jersey' is a knit fabric. Say 'pull' in French for the sweater."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "jersey ~ jersei: same word, Catalan spelling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I bought a warm jumper for the evenings.",
+            "fr": "J'ai acheté un pull chaud pour les soirées.",
+            "ar": "اشتريت كنزة دافئة للمساء.",
+            "es": "Me compré un [jersey] calentito para las noches.",
+            "ca": "Em vaig comprar un [jersei] calent per a les nits.",
+            "it": "Ho comprato un [maglione] caldo per le sere."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Lend me your jumper, it's cold in here.",
+            "fr": "Prête-moi ton pull, il fait froid ici.",
+            "ar": "أعرني كنزتك، الجو بارد هنا.",
+            "es": "Dame tu [jersey], que aquí hace frío.",
+            "ca": "Deixa'm el teu [jersei], que aquí fa fred.",
+            "it": "Prestami il tuo [maglione], qui fa freddo."
+          }
+        }
+      ]
+    }
+  ]
+}

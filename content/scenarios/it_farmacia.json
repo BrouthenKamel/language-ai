@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "it_farmacia",
+  "title_en": "Asking the pharmacist for help",
+  "emoji": "💊",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "health",
+  "cefr": "A2",
+  "npc_role_en": "Pharmacist (farmacista) at a neighbourhood pharmacy in Turin",
+  "npc_voice": "male",
+  "setting_en": "Mid-afternoon at a busy pharmacy. A green cross sign outside, shelves of boxes behind the counter, and a pharmacist in a white coat who speaks with Lei and asks questions before recommending anything.",
+  "goal_en": "Describe a cold, ask for advice on which medicine to buy, mention any allergies, and pay.",
+  "culture_note_en": "Italian pharmacists are trained to advise on minor ailments, so you can describe your symptoms and ask for a recommendation rather than always needing a doctor's prescription. They will ask about allergies first. Many medicines are sold without a prescription, but some need a ricetta from your doctor. Look for the green cross (croce verde) sign. For a cold, Italians often say 'ho il raffreddore' or 'ho l'influenza'; 'raffreddore' means a common cold.",
+  "key_phrases": [
+    {"text": {"it": "Ho il raffreddore."}, "en": "I have a cold."},
+    {"text": {"it": "Cosa mi consiglia?"}, "en": "What do you recommend?"},
+    {"text": {"it": "Sono allergica alla penicillina."}, "en": "I'm allergic to penicillin."},
+    {"text": {"it": "Vorrei qualcosa per la tosse."}, "en": "I'd like something for a cough."},
+    {"text": {"it": "Posso pagare con il bancomat?"}, "en": "Can I pay by debit card?"},
+    {"text": {"it": "Lo sciroppo o le compresse?"}, "en": "The syrup or the tablets?"}
+  ],
+  "start": "greet",
+  "nodes": [
+    {"id": "greet", "speaker": "npc", "text": {"it": "Buongiorno. Mi dica, di cosa ha bisogno?"}, "en": "Good morning. Tell me, what do you need?",
+     "choices": [
+       {"text": {"it": "Buongiorno. Ho il raffreddore, cosa mi consiglia?"}, "en": "Good morning. I have a cold, what do you recommend?", "next": "advice", "quality": "best", "feedback_en": "Perfect. 'Cosa mi consiglia?' is the exact phrase you want at a pharmacy, and it's far more useful than asking for a specific brand."},
+       {"text": {"it": "Buongiorno. Vorrei qualcosa per la tosse."}, "en": "Good morning. I'd like something for a cough.", "next": "advice", "quality": "ok", "feedback_en": "Clear. 'Qualcosa per' is the handy structure for 'something for'. Compare French 'quelque chose pour'."},
+       {"text": {"it": "Quiero un jarabe para la tos."}, "en": "I want a syrup for the cough.", "next": "repair_sciroppo", "quality": "wrong", "feedback_en": "'Jarabe' is Spanish. Italian is 'sciroppo'. 'Quiero' becomes 'vorrei', and 'tos' is 'tosse'. Pharmacists understand, but using Italian words shows you're trying."}
+     ]},
+    {"id": "repair_sciroppo", "speaker": "npc", "text": {"it": "Lo sciroppo per la tosse? Ha la ricetta del medico?"}, "en": "The cough syrup? Do you have your doctor's prescription?",
+     "choices": [
+       {"text": {"it": "Sì, ce l'ho. Ecco la ricetta."}, "en": "Yes, I have it. Here's the prescription.", "next": "advice", "quality": "best", "feedback_en": "Good. 'Ce l'ho' (I have it) is a useful expression, and the elision is the same as in 'ce l'ha' from the doctor scene."},
+       {"text": {"it": "No, quale mi consiglia senza ricetta?"}, "en": "No, which would you recommend without a prescription?", "next": "advice", "quality": "ok", "feedback_en": "Good question. 'Senza ricetta' is the phrase for over-the-counter, and it's worth remembering."}
+     ]},
+    {"id": "advice", "speaker": "npc", "text": {"it": "Per il raffreddore le consiglio queste compresse. Ha allergie?"}, "en": "For a cold I recommend these tablets. Do you have any allergies?",
+     "choices": [
+       {"text": {"it": "No, nessuna allergia. Prendo le compresse, grazie."}, "en": "No, no allergies. I'll take the tablets, thanks.", "next": "prep", "quality": "best", "feedback_en": "Clear and complete. 'Nessuna' is the feminine form, matching 'allergia'. 'Prendo' means 'I'll take' and it's what you say at the counter."},
+       {"text": {"it": "No, niente allergie."}, "en": "No, no allergies.", "next": "prep", "quality": "ok", "feedback_en": "Fine. 'Niente' works in this informal answer, though 'nessuna' sounds more precise."},
+       {"text": {"it": "Tengo alergia a la penicilina."}, "en": "I have an allergy to penicillin.", "next": "repair_allergia", "quality": "wrong", "feedback_en": "Spanish 'tengo alergia' won't do. Italian says 'sono allergica a' or 'sono allergico a', and for a woman it's 'allergica'. Note 'penicillina' is also the Italian word."}
+     ]},
+    {"id": "repair_allergia", "speaker": "npc", "text": {"it": "Scusi, allergia? A quale medicina è allergica?"}, "en": "Sorry, allergy? To which medicine are you allergic?",
+     "choices": [
+       {"text": {"it": "Sono allergica alla penicillina. Mi scusi."}, "en": "I'm allergic to penicillin. Sorry.", "next": "prep", "quality": "best", "feedback_en": "Excellent. The 'alla' is 'a + la', the same contraction you use with 'alla cassa' and 'alla farmacia'. Keep an eye on those."},
+       {"text": {"it": "Alla penicillina, sì."}, "en": "To penicillin, yes.", "next": "prep", "quality": "ok", "feedback_en": "Short but clear. The pharmacist just needs the medicine name."}
+     ]},
+    {"id": "prep", "speaker": "narrator", "text": {"it": "Il farmacista prende le scatole dallo scaffale e le mette in un sacchetto di carta."}, "en": "The pharmacist takes the boxes from the shelf and puts them in a paper bag.",
+     "choices": [
+       {"text": {"it": "Grazie. Posso pagare con il bancomat?"}, "en": "Thanks. Can I pay by debit card?", "next": "pay", "quality": "best", "feedback_en": "Good question. 'Bancomat' is the Italian word for debit card, and it's the most common way to pay."},
+       {"text": {"it": "Grazie. Quanto devo pagare?"}, "en": "Thanks. How much do I have to pay?", "next": "pay", "quality": "ok", "feedback_en": "Correct. 'Quanto devo pagare?' is a useful question, and the answer will include a receipt."}
+     ]},
+    {"id": "pay", "speaker": "npc", "text": {"it": "Certo, il bancomat va bene. Ecco lo scontrino. Mi raccomando, legga il foglietto illustrativo."}, "en": "Of course, the debit card is fine. Here's the receipt. Please do read the leaflet.",
+     "choices": [
+       {"text": {"it": "Grazie, lo leggo. Buona giornata!"}, "en": "Thanks, I'll read it. Have a good day!", "next": "end_ok", "quality": "best", "feedback_en": "Warm and polite. 'Mi raccomando' is a common Italian phrase meaning 'please remember' or 'make sure'."},
+       {"text": {"it": "Grazie. Arrivederci."}, "en": "Thanks. Goodbye.", "next": "end_ok", "quality": "ok", "feedback_en": "Polite and correct, if a little brief."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Buona guarigione! Arrivederci."}, "en": "Get well soon! Goodbye.", "outcome": "success"}
+  ]
+}

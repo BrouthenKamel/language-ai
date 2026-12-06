@@ -1,0 +1,430 @@
+{"schema_version":1,"theme":"food","concepts":[
+{
+  "id": "food.supermarket",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A1",
+  "freq": 5,
+  "emoji": "🛒",
+  "gloss_en": "supermarket",
+  "packs": ["first_72h"],
+  "note": "Spain has big chains (Mercadona, Carrefour, Dia) and small 'ultramarinos'. Italy has 'supermercato' and 'alimentari' (corner shop).",
+  "forms": {
+    "en": {"lemma": "supermarket"},
+    "fr": {"lemma": "supermarché", "gender": "m", "article": "le"},
+    "ar": {"lemma": "سوبرماركت", "vocalized": "سُوبَرْمَارْكِت", "gender": "m"},
+    "es": {"lemma": "supermercado", "gender": "m", "article": "el", "plural": "supermercados", "ipa": "supeɾmeɾˈkaðo"},
+    "ca": {"lemma": "supermercat", "gender": "m", "article": "el", "plural": "supermercats", "ipa": "supəɾməɾˈkat"},
+    "it": {"lemma": "supermercato", "gender": "m", "article": "il", "plural": "supermercati", "ipa": "supermerˈkaːto"}
+  },
+  "links": [
+    {"a": "es", "b": "it", "type": "cognate", "note": "supermercado ~ supermercato"},
+    {"a": "es", "b": "ca", "type": "cognate", "note": "supermercado ~ supermercat"},
+    {"a": "es", "b": "fr", "type": "partial_cognate", "note": "supermercado ~ supermarché: same English-origin word, different French spelling."}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Is there a supermarket near here?",
+      "fr": "Il y a un supermarché près d'ici ?",
+      "ar": "هل يوجد سوبرماركت قريب من هنا؟",
+      "es": "¿Hay un [supermercado] cerca de aquí?",
+      "ca": "Hi ha un [supermercat] a prop d'aquí?",
+      "it": "C'è un [supermercato] qui vicino?"}},
+    {"register": "neutral", "text": {
+      "en": "The supermarket is open until ten at night.",
+      "fr": "Le supermarché est ouvert jusqu'à vingt-deux heures.",
+      "ar": "السوبرماركت مفتوح حتى العاشرة مساءً.",
+      "es": "El [supermercado] abre hasta las diez de la noche.",
+      "ca": "El [supermercat] obre fins a les deu de la nit.",
+      "it": "Il [supermercato] è aperto fino alle dieci di sera."}}
+  ]
+},
+{
+  "id": "food.shopping_cart",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A1",
+  "freq": 4,
+  "emoji": "🛒",
+  "gloss_en": "shopping trolley / cart",
+  "packs": ["first_72h"],
+  "note": "In Spain you need a coin (often 1 euro) to unlock a trolley, returned when you put it back.",
+  "forms": {
+    "en": {"lemma": "trolley"},
+    "fr": {"lemma": "caddie", "gender": "m", "article": "le"},
+    "ar": {"lemma": "عربة تسوق", "vocalized": "عَرَبَة تَسَوُّق", "gender": "f"},
+    "es": {"lemma": "carro", "gender": "m", "article": "el", "plural": "carros", "ipa": "ˈkaro"},
+    "ca": {"lemma": "carro", "gender": "m", "article": "el", "plural": "carros", "ipa": "ˈkaro"},
+    "it": {"lemma": "carrello", "gender": "m", "article": "il", "plural": "carrelli", "ipa": "karˈrɛllo"}
+  },
+  "links": [
+    {"a": "es", "b": "ca", "type": "cognate", "note": "carro is the same word in both."},
+    {"a": "es", "b": "it", "type": "cognate", "note": "carro ~ carrello, both from Latin carrus."},
+    {"a": "es", "b": "fr", "type": "divergent", "note": "carro vs caddie: the French word is a brand-like loan. Spanish 'carro' also means car in some regions."}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Can you grab a trolley for me?",
+      "fr": "Tu peux prendre un caddie pour moi ?",
+      "ar": "هل يمكنك أن تحضر عربة تسوق لي؟",
+      "es": "¿Me traes un [carro]?",
+      "ca": "Em portes un [carro]?",
+      "it": "Mi prendi un [carrello]?"}},
+    {"register": "neutral", "text": {
+      "en": "Put the bags in the trolley, please.",
+      "fr": "Mets les sacs dans le caddie, s'il te plaît.",
+      "ar": "ضع الأكياس في العربة من فضلك.",
+      "es": "Pon las bolsas en el [carro], por favor.",
+      "ca": "Posa les bosses al [carro], si us plau.",
+      "it": "Metti le borse nel [carrello], per favore."}}
+  ]
+},
+{
+  "id": "food.basket",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A1",
+  "freq": 3,
+  "emoji": "🧺",
+  "gloss_en": "basket (hand)",
+  "packs": [],
+  "forms": {
+    "en": {"lemma": "basket"},
+    "fr": {"lemma": "panier", "gender": "m", "article": "le"},
+    "ar": {"lemma": "سلة", "vocalized": "سَلَّة", "gender": "f"},
+    "es": {"lemma": "cesta", "gender": "f", "article": "la", "plural": "cestas", "ipa": "ˈθesta"},
+    "ca": {"lemma": "cistella", "gender": "f", "article": "la", "plural": "cistelles", "ipa": "siˈstɛʎə"},
+    "it": {"lemma": "cestino", "gender": "m", "article": "il", "plural": "cestini", "ipa": "tʃesˈtiːno"}
+  },
+  "links": [
+    {"a": "es", "b": "ca", "type": "divergent", "note": "cesta vs cistella: same Latin origin (cista), but Catalan uses the other form. Don't say 'cesta' in Barcelona."},
+    {"a": "es", "b": "it", "type": "cognate", "note": "cesta ~ cestino"}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Take a basket, we only need a few things.",
+      "fr": "Prends un panier, on n'a besoin que de quelques trucs.",
+      "ar": "خذ سلة، نحتاج إلى بضعة أشياء فقط.",
+      "es": "Coge una [cesta], solo necesitamos un par de cosas.",
+      "ca": "Agafa una [cistella], només necessitem un parell de coses.",
+      "it": "Prendi un [cestino], ci servono solo due cose."}},
+    {"register": "neutral", "text": {
+      "en": "The baskets are next to the entrance.",
+      "fr": "Les paniers sont à côté de l'entrée.",
+      "ar": "السلال بجانب المدخل.",
+      "es": "Las [cestas] están junto a la entrada.",
+      "ca": "Les [cistelles] són al costat de l'entrada.",
+      "it": "I [cestini] sono accanto all'ingresso."}}
+  ]
+},
+{
+  "id": "food.bag",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A1",
+  "freq": 4,
+  "emoji": "🛍️",
+  "gloss_en": "bag (carrier bag)",
+  "packs": ["first_72h"],
+  "note": "Many supermarkets charge for plastic bags. A reusable bag ('bolsa reutilizable', 'bossa reutilitzable') is cheap and common.",
+  "forms": {
+    "en": {"lemma": "bag"},
+    "fr": {"lemma": "sac", "gender": "m", "article": "le"},
+    "ar": {"lemma": "كيس", "vocalized": "كِيس", "gender": "m"},
+    "es": {"lemma": "bolsa", "gender": "f", "article": "la", "plural": "bolsas", "ipa": "ˈbolsa"},
+    "ca": {"lemma": "bossa", "gender": "f", "article": "la", "plural": "bosses", "ipa": "ˈbɔsə"},
+    "it": {"lemma": "sacchetto", "gender": "m", "article": "il", "plural": "sacchetti", "ipa": "sakˈketto"}
+  },
+  "links": [
+    {"a": "es", "b": "ca", "type": "cognate", "note": "bolsa ~ bossa"},
+    {"a": "es", "b": "fr", "type": "divergent", "note": "bolsa vs sac: different roots."},
+    {"a": "es", "b": "it", "type": "divergent", "note": "bolsa vs sacchetto: 'sacchetto' is the small bag; Italian 'borsa' means handbag."}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Do I need to pay for a bag?",
+      "fr": "Je dois payer le sac ?",
+      "ar": "هل يجب أن أدفع ثمن الكيس؟",
+      "es": "¿Tengo que pagar por la [bolsa]?",
+      "ca": "He de pagar per la [bossa]?",
+      "it": "Devo pagare il [sacchetto]?"}},
+    {"register": "neutral", "text": {
+      "en": "I brought my own bag, so I don't need a new one.",
+      "fr": "J'ai apporté mon sac, je n'en ai pas besoin d'un nouveau.",
+      "ar": "أحضرت كيسي، فلست بحاجة إلى كيس جديد.",
+      "es": "He traído mi propia [bolsa], no necesito otra.",
+      "ca": "He portat la meva pròpia [bossa], no n'necessito una altra.",
+      "it": "Ho portato il mio [sacchetto], non ne serve un altro."}}
+  ]
+},
+{
+  "id": "food.receipt",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A2",
+  "freq": 4,
+  "emoji": "🧾",
+  "gloss_en": "receipt (till receipt)",
+  "packs": ["first_72h"],
+  "note": "Keep the receipt ('ticket') for returns and for checking the prices. Italian 'scontrino' is the fiscal receipt.",
+  "forms": {
+    "en": {"lemma": "receipt"},
+    "fr": {"lemma": "ticket", "gender": "m", "article": "le"},
+    "ar": {"lemma": "إيصال", "vocalized": "إِيصَال", "gender": "m"},
+    "es": {"lemma": "ticket", "gender": "m", "article": "el", "plural": "tickets", "ipa": "tiˈket"},
+    "ca": {"lemma": "tiquet", "gender": "m", "article": "el", "plural": "tiquets", "ipa": "tiˈkɛt"},
+    "it": {"lemma": "scontrino", "gender": "m", "article": "lo", "plural": "scontrini", "ipa": "skonˈtriːno"}
+  },
+  "links": [
+    {"a": "es", "b": "ca", "type": "cognate", "note": "ticket ~ tiquet, both from English 'ticket'."},
+    {"a": "es", "b": "fr", "type": "cognate", "note": "ticket ~ ticket. Same word."},
+    {"a": "es", "b": "it", "type": "divergent", "note": "ticket vs scontrino: in Italy 'il ticket' is a medical fee, not a receipt."}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Can I have the receipt, please?",
+      "fr": "Je peux avoir le ticket, s'il vous plaît ?",
+      "ar": "هل يمكنني الحصول على الإيصال من فضلك؟",
+      "es": "¿Me da el [ticket], por favor?",
+      "ca": "Em dona el [tiquet], si us plau?",
+      "it": "Mi dà lo [scontrino], per favore?"}},
+    {"register": "neutral", "text": {
+      "en": "Keep the receipt in case you need to return something.",
+      "fr": "Garde le ticket au cas où tu voudrais rendre quelque chose.",
+      "ar": "احتفظ بالإيصال في حال أردت إرجاع شيء.",
+      "es": "Guarda el [ticket] por si quieres devolver algo.",
+      "ca": "Guarda el [tiquet] per si vols tornar alguna cosa.",
+      "it": "Conservi lo [scontrino] nel caso voglia restituire qualcosa."}}
+  ]
+},
+{
+  "id": "food.checkout",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A1",
+  "freq": 4,
+  "emoji": "💳",
+  "gloss_en": "checkout / till",
+  "packs": ["first_72h"],
+  "note": "In Catalan 'caixa' is also the word for bank (La Caixa). In a shop it's the till.",
+  "forms": {
+    "en": {"lemma": "checkout"},
+    "fr": {"lemma": "caisse", "gender": "f", "article": "la"},
+    "ar": {"lemma": "صندوق", "vocalized": "صُنْدُوق", "gender": "m"},
+    "es": {"lemma": "caja", "gender": "f", "article": "la", "plural": "cajas", "ipa": "ˈkaxa"},
+    "ca": {"lemma": "caixa", "gender": "f", "article": "la", "plural": "caixes", "ipa": "ˈkaʃə"},
+    "it": {"lemma": "cassa", "gender": "f", "article": "la", "plural": "casse", "ipa": "ˈkassa"}
+  },
+  "links": [
+    {"a": "es", "b": "ca", "type": "cognate", "note": "caja ~ caixa"},
+    {"a": "es", "b": "fr", "type": "cognate", "note": "caja ~ caisse"},
+    {"a": "es", "b": "it", "type": "partial_cognate", "note": "cassa ~ caja: same Latin root (capsa), Italian changed the sound."}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Which checkout is open?",
+      "fr": "Quelle caisse est ouverte ?",
+      "ar": "أي صندوق مفتوح؟",
+      "es": "¿Qué [caja] está abierta?",
+      "ca": "Quina [caixa] està oberta?",
+      "it": "Quale [cassa] è aperta?"}},
+    {"register": "neutral", "text": {
+      "en": "There's a long queue at the checkout.",
+      "fr": "Il y a une longue file à la caisse.",
+      "ar": "هناك طابور طويل عند الصندوق.",
+      "es": "Hay mucha cola en la [caja].",
+      "ca": "Hi ha molta cua a la [caixa].",
+      "it": "C'è molta fila alla [cassa]."}}
+  ]
+},
+{
+  "id": "food.price",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A1",
+  "freq": 4,
+  "emoji": "🏷️",
+  "gloss_en": "price",
+  "packs": ["first_72h"],
+  "note": "Spain and Italy write prices with a comma for decimals: 1,50 €. The euro sign comes after the number in Spain.",
+  "forms": {
+    "en": {"lemma": "price"},
+    "fr": {"lemma": "prix", "gender": "m", "article": "le"},
+    "ar": {"lemma": "سعر", "vocalized": "سِعْر", "gender": "m"},
+    "es": {"lemma": "precio", "gender": "m", "article": "el", "plural": "precios", "ipa": "ˈpɾeθjo"},
+    "ca": {"lemma": "preu", "gender": "m", "article": "el", "plural": "preus", "ipa": "ˈprɛw"},
+    "it": {"lemma": "prezzo", "gender": "m", "article": "il", "plural": "prezzi", "ipa": "ˈprettso"}
+  },
+  "links": [
+    {"a": "es", "b": "fr", "type": "cognate", "note": "precio ~ prix. Both from Latin pretium."},
+    {"a": "es", "b": "it", "type": "cognate", "note": "precio ~ prezzo"},
+    {"a": "es", "b": "ca", "type": "cognate", "note": "precio ~ preu"}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "What's the price of this cheese per kilo?",
+      "fr": "Quel est le prix de ce fromage au kilo ?",
+      "ar": "ما سعر هذا الجبن للكيلو؟",
+      "es": "¿Cuál es el [precio] de este queso por kilo?",
+      "ca": "Quin és el [preu] d'aquest formatge per quilo?",
+      "it": "Qual è il [prezzo] di questo formaggio al chilo?"}},
+    {"register": "neutral", "text": {
+      "en": "The price is written on the shelf.",
+      "fr": "Le prix est indiqué sur l'étagère.",
+      "ar": "السعر مكتوب على الرف.",
+      "es": "El [precio] está en la etiqueta del estante.",
+      "ca": "El [preu] és a l'etiqueta de la prestatgeria.",
+      "it": "Il [prezzo] è scritto sullo scaffale."}}
+  ]
+},
+{
+  "id": "food.offer",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A2",
+  "freq": 3,
+  "emoji": "🏷️",
+  "gloss_en": "special offer / on sale",
+  "packs": [],
+  "note": "'En oferta' (Spain and Catalonia), 'in offerta' (Italy), 'en promotion' (France). Check the sticker, it's often in the price tag.",
+  "forms": {
+    "en": {"lemma": "special offer"},
+    "fr": {"lemma": "promotion", "gender": "f", "article": "la"},
+    "ar": {"lemma": "عرض", "vocalized": "عَرْض", "gender": "m"},
+    "es": {"lemma": "oferta", "gender": "f", "article": "la", "plural": "ofertas", "ipa": "ofeɾta"},
+    "ca": {"lemma": "oferta", "gender": "f", "article": "l'", "plural": "ofertes", "ipa": "ofəɾtə"},
+    "it": {"lemma": "offerta", "gender": "f", "article": "l'", "plural": "offerte", "ipa": "ofˈfɛrta"}
+  },
+  "links": [
+    {"a": "es", "b": "ca", "type": "cognate", "note": "oferta is the same word in both."},
+    {"a": "es", "b": "it", "type": "cognate", "note": "oferta ~ offerta"},
+    {"a": "es", "b": "fr", "type": "divergent", "note": "oferta vs promotion: French uses 'promo' for a sale. Don't say 'promoción' for a grocery sale."}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Is this yogurt on offer this week?",
+      "fr": "Ce yaourt est en promotion cette semaine ?",
+      "ar": "هل هذا الزبادي في عرض هذا الأسبوع؟",
+      "es": "¿Este yogur está en [oferta] esta semana?",
+      "ca": "Aquest iogurt és en [oferta] aquesta setmana?",
+      "it": "Questo yogurt è in [offerta] questa settimana?"}},
+    {"register": "neutral", "text": {
+      "en": "Olive oil is on offer at the supermarket today.",
+      "fr": "L'huile d'olive est en promotion au supermarché aujourd'hui.",
+      "ar": "الزيت الزيتون في عرض في السوبرماركت اليوم.",
+      "es": "El aceite de oliva está en [oferta] hoy en el supermercado.",
+      "ca": "L'oli d'oliva és en [oferta] avui al supermercat.",
+      "it": "L'olio d'oliva è in [offerta] oggi al supermercato."}}
+  ]
+},
+{
+  "id": "food.kilo",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A1",
+  "freq": 4,
+  "emoji": "⚖️",
+  "gloss_en": "kilo (kilogram)",
+  "packs": ["first_72h"],
+  "note": "Groceries are priced per kilo, and you say 'medio kilo' for 500 g. In Spain 'un cuarto' (a quarter) means 250 g.",
+  "forms": {
+    "en": {"lemma": "kilo"},
+    "fr": {"lemma": "kilo", "gender": "m", "article": "le"},
+    "ar": {"lemma": "كيلو", "vocalized": "كِيلُو", "gender": "m"},
+    "es": {"lemma": "kilo", "gender": "m", "article": "el", "plural": "kilos", "ipa": "ˈkilo"},
+    "ca": {"lemma": "quilo", "gender": "m", "article": "el", "plural": "quilos", "ipa": "ˈkilu"},
+    "it": {"lemma": "chilo", "gender": "m", "article": "il", "plural": "chili", "ipa": "ˈkilo"}
+  },
+  "links": [
+    {"a": "es", "b": "ca", "type": "cognate", "note": "kilo ~ quilo"},
+    {"a": "es", "b": "it", "type": "cognate", "note": "kilo ~ chilo. Italian is written chilo, pronounced 'kilo'."},
+    {"a": "es", "b": "en", "type": "cognate", "note": "kilo ~ kilo. Same word, same spelling."}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Half a kilo of tomatoes, please.",
+      "fr": "Un demi-kilo de tomates, s'il vous plaît.",
+      "ar": "نصف كيلو من الطماطم من فضلك.",
+      "es": "Medio [kilo] de tomates, por favor.",
+      "ca": "Mig [quilo] de tomàquets, si us plau.",
+      "it": "Mezzo [chilo] di pomodori, per favore."}},
+    {"register": "neutral", "text": {
+      "en": "A kilo of apples is about two euros.",
+      "fr": "Un kilo de pommes coûte environ deux euros.",
+      "ar": "كيلو التفاح بحوالي يورو واحد ونصف.",
+      "es": "Un [kilo] de manzanas cuesta unos dos euros.",
+      "ca": "Un [quilo] de pomes costa uns dos euros.",
+      "it": "Un [chilo] di mele costa circa due euro."}}
+  ]
+},
+{
+  "id": "food.frozen",
+  "subtheme": "supermarket",
+  "pos": "adj",
+  "cefr": "A2",
+  "freq": 2,
+  "emoji": "🧊",
+  "gloss_en": "frozen",
+  "packs": [],
+  "forms": {
+    "en": {"lemma": "frozen"},
+    "fr": {"lemma": "surgelé"},
+    "ar": {"lemma": "مجمد", "vocalized": "مُجَمَّد"},
+    "es": {"lemma": "congelado", "ipa": "koŋxeˈlaðo"},
+    "ca": {"lemma": "congelat", "ipa": "kuŋʒəˈlat"},
+    "it": {"lemma": "surgelato", "ipa": "surdʒeˈlaːto"}
+  },
+  "links": [
+    {"a": "es", "b": "it", "type": "divergent", "note": "congelado vs surgelato: different Latin roots. 'Congelado' is also used for frozen food in Spain."},
+    {"a": "es", "b": "fr", "type": "divergent", "note": "congelado vs surgelé: different words."}
+  ],
+  "examples": [
+    {"register": "neutral", "text": {
+      "en": "Are the frozen peas in the freezer section?",
+      "fr": "Les petits pois surgelés sont au rayon congélateur ?",
+      "ar": "هل البازلاء المجمدة في قسم الفريزر؟",
+      "es": "¿Los guisantes [congelados] están en la sección de congelados?",
+      "ca": "Els pèsols [congelats] són a la secció de congelats?",
+      "it": "I piselli [surgelati] sono nel reparto surgelati?"}}
+  ]
+},
+{
+  "id": "food.can",
+  "subtheme": "supermarket",
+  "pos": "noun",
+  "cefr": "A2",
+  "freq": 3,
+  "emoji": "🥫",
+  "gloss_en": "tin / can",
+  "packs": [],
+  "note": "Canned food (conservas) is a common pantry item. Catalan 'llauna' is the metal tin.",
+  "forms": {
+    "en": {"lemma": "can"},
+    "fr": {"lemma": "boîte de conserve", "gender": "f", "article": "la"},
+    "ar": {"lemma": "علبة", "vocalized": "عُلْبَة", "gender": "f"},
+    "es": {"lemma": "lata", "gender": "f", "article": "la", "plural": "latas", "ipa": "ˈlata"},
+    "ca": {"lemma": "llauna", "gender": "f", "article": "la", "plural": "llaunes", "ipa": "ʎˈawnə"},
+    "it": {"lemma": "lattina", "gender": "f", "article": "la", "plural": "lattine", "ipa": "latˈtina"}
+  },
+  "links": [
+    {"a": "es", "b": "it", "type": "cognate", "note": "lata ~ lattina, both from 'latta' (tin plate)."},
+    {"a": "es", "b": "ca", "type": "divergent", "note": "lata vs llauna: different words. Don't say 'lata' in Catalan."}
+  ],
+  "examples": [
+    {"register": "informal", "text": {
+      "en": "Do we have a can of tomatoes at home?",
+      "fr": "On a une boîte de tomates à la maison ?",
+      "ar": "هل عندنا علبة طماطم في البيت؟",
+      "es": "¿Tenemos una [lata] de tomate en casa?",
+      "ca": "Tenim una [llauna] de tomàquet a casa?",
+      "it": "Abbiamo una [lattina] di pomodori a casa?"}},
+    {"register": "neutral", "text": {
+      "en": "I'll buy two cans of tuna for the trip.",
+      "fr": "J'achèterai deux boîtes de thon pour le voyage.",
+      "ar": "سأشتري علبتين من التونة للرحلة.",
+      "es": "Compro dos [latas] de atún para el viaje.",
+      "ca": "Compro dues [llaunes] de tonyina per al viatge.",
+      "it": "Compro due [lattine] di tonno per il viaggio."}}
+  ]
+}
+]}

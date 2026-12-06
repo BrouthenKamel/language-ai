@@ -1,0 +1,929 @@
+{
+ "schema_version": 1,
+ "theme": "people",
+ "concepts": [
+  {
+   "id": "people.tall",
+   "subtheme": "appearance",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "📏",
+   "gloss_en": "tall",
+   "packs": [],
+   "note": "In Spain and Italy 'alto' is the everyday word for a tall person. French says 'grand' for people and 'haut' for height of things, so don't say 'haut' about a person.",
+   "forms": {
+    "en": {
+     "lemma": "tall"
+    },
+    "fr": {
+     "lemma": "grand"
+    },
+    "ar": {
+     "lemma": "طويل",
+     "vocalized": "طَوِيل"
+    },
+    "es": {
+     "lemma": "alto",
+     "ipa": "ˈalto"
+    },
+    "ca": {
+     "lemma": "alt",
+     "ipa": "alt"
+    },
+    "it": {
+     "lemma": "alto",
+     "ipa": "ˈalto"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "divergent",
+     "note": "es 'alto' (tall, also high) vs fr 'grand' (tall). French 'haut' is only for height of things."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Is he very tall? I think he is two metres.",
+      "fr": "Il est très grand ? Je crois qu'il mesure deux mètres.",
+      "ar": "هل هو طويل جدًا؟ أظن أنه يبلغ مترين.",
+      "es": "¿Es muy [alto]? Creo que mide dos metros.",
+      "ca": "És molt [alt]? Crec que fa dos metres.",
+      "it": "È molto [alto]? Credo che sia due metri."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The man over there is really tall.",
+      "fr": "L'homme là-bas est vraiment très grand.",
+      "ar": "الرجل هناك طويل جدًا فعلًا.",
+      "es": "El hombre de allí es muy [alto].",
+      "ca": "L'home d'allà és molt [alt].",
+      "it": "L'uomo laggiù è molto [alto]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.short_person",
+   "subtheme": "appearance",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "📐",
+   "gloss_en": "short (of a person)",
+   "packs": [],
+   "note": "For people use 'bajo' / 'bajito' in Spain and 'basso' in Italy. 'Corto' in Spanish is short in length, not a short person, and 'petit' in French is small or short.",
+   "forms": {
+    "en": {
+     "lemma": "short"
+    },
+    "fr": {
+     "lemma": "petit"
+    },
+    "ar": {
+     "lemma": "قصير",
+     "vocalized": "قَصِير"
+    },
+    "es": {
+     "lemma": "bajo",
+     "ipa": "ˈbaxo",
+     "alt": [
+      "bajito"
+     ]
+    },
+    "ca": {
+     "lemma": "baix",
+     "ipa": "baʃ",
+     "alt": [
+      "baixet"
+     ]
+    },
+    "it": {
+     "lemma": "basso",
+     "ipa": "ˈbasso"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "divergent",
+     "note": "es/ca/it use 'low' (bajo, baix, basso) for a short person. French uses 'petit', which also means small."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "My sister is short, but very strong.",
+      "fr": "Ma sœur est petite, mais très forte.",
+      "ar": "أختي قصيرة لكنها قوية جدًا.",
+      "es": "Mi hermana es [bajita], pero muy fuerte.",
+      "ca": "La meva germana és [baixeta], però molt forta.",
+      "it": "Mia sorella è [bassa], ma molto forte."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The guy at the counter is quite short.",
+      "fr": "Le garçon au comptoir est assez petit.",
+      "ar": "الشاب عند الصندوق قصير نسبيًا.",
+      "es": "El chico del mostrador es bastante [bajo].",
+      "ca": "El noi del taulell és força [baix].",
+      "it": "Il ragazzo al banco è piuttosto [basso]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.thin",
+   "subtheme": "appearance",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🧍",
+   "gloss_en": "thin, slim",
+   "packs": [],
+   "note": "'Delgado' is the neutral word in Spain. In Italy 'magro' can sound harsh about a person; 'snello' (slim) is the polite choice. Catalan 'prim' is the everyday word.",
+   "forms": {
+    "en": {
+     "lemma": "thin"
+    },
+    "fr": {
+     "lemma": "mince"
+    },
+    "ar": {
+     "lemma": "نحيف",
+     "vocalized": "نَحِيف"
+    },
+    "es": {
+     "lemma": "delgado",
+     "ipa": "delˈɣaðo"
+    },
+    "ca": {
+     "lemma": "prim",
+     "ipa": "pɾim"
+    },
+    "it": {
+     "lemma": "magro",
+     "ipa": "ˈmagro"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Spanish 'delgado' and Italian 'magro' are not the same. Italian 'magro' often means lean, as with meat or cheese."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "She has been thin since she started running.",
+      "fr": "Elle est très mince depuis qu'elle court.",
+      "ar": "هي نحيفة جدًا منذ أن بدأت الجري.",
+      "es": "Desde que corre está muy [delgada].",
+      "ca": "Des que corre està molt [prima].",
+      "it": "Da quando corre è molto [magra]."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "He looks thin, is he eating well?",
+      "fr": "Il a l'air très maigre, il mange bien ?",
+      "ar": "يبدو نحيفًا، هل يأكل جيدًا؟",
+      "es": "Parece muy [delgado], ¿come bien?",
+      "ca": "Sembla molt [prim], menja bé?",
+      "it": "Sembra molto [magro], mangia bene?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.fat",
+   "subtheme": "appearance",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "⚖️",
+   "gloss_en": "fat, overweight",
+   "packs": [],
+   "note": "'Gordo' is blunt and can be hurtful, so avoid it about people you don't know well. Speak about weight with care, and use 'con sobrepeso' in medical contexts.",
+   "forms": {
+    "en": {
+     "lemma": "fat"
+    },
+    "fr": {
+     "lemma": "gros"
+    },
+    "ar": {
+     "lemma": "سمين",
+     "vocalized": "سَمِين"
+    },
+    "es": {
+     "lemma": "gordo",
+     "ipa": "ˈɡorðo"
+    },
+    "ca": {
+     "lemma": "gras",
+     "ipa": "ɡɾas"
+    },
+    "it": {
+     "lemma": "grasso",
+     "ipa": "ˈɡrasso"
+    }
+   },
+   "links": [
+    {
+     "a": "it",
+     "b": "fr",
+     "type": "false_friend",
+     "note": "Italian 'grosso' means big or large, not fat. French 'gros' means fat. 'Un ragazzo grosso' is a big boy."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "That cat is getting fat from all the biscuits.",
+      "fr": "Ce chat devient gros à force de manger.",
+      "ar": "هذا القط يسمن من كثرة الأكل.",
+      "es": "Ese gato está [gordo] de tanto comer.",
+      "ca": "Aquell gat està [gras] de tant menjar.",
+      "it": "Quel gatto è [grasso] da quanto mangia."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I wanted to lose weight because I felt fat.",
+      "fr": "Je voulais maigrir parce que je me sentais gros.",
+      "ar": "أردت أن أخسر وزني لأنني شعرت بالسمنة.",
+      "es": "Quería adelgazar porque me sentía [gordo].",
+      "ca": "Volia perdre pes perquè em sentia [gras].",
+      "it": "Volevo dimagrire perché mi sentivo [grasso]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.handsome",
+   "subtheme": "appearance",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "😎",
+   "gloss_en": "handsome, good-looking",
+   "packs": [],
+   "note": "Spanish 'guapo' is used for both men and women. Italian 'bello' is the strong compliment, and 'avvenente' is the polite word for attractive. Catalan 'maco' is the local word; 'guapo' is Spanish.",
+   "forms": {
+    "en": {
+     "lemma": "handsome"
+    },
+    "fr": {
+     "lemma": "beau"
+    },
+    "ar": {
+     "lemma": "وسيم",
+     "vocalized": "وَسِيم"
+    },
+    "es": {
+     "lemma": "guapo",
+     "ipa": "ˈɡwapo",
+     "alt": [
+      "guapa"
+     ]
+    },
+    "ca": {
+     "lemma": "maco",
+     "ipa": "ˈmakɔ",
+     "alt": [
+      "bonic"
+     ]
+    },
+    "it": {
+     "lemma": "avvenente",
+     "ipa": "avveˈnɛnte"
+    }
+   },
+   "links": [
+    {
+     "a": "it",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "avvenente is 'attractive'; French 'beau' is the closer word for 'handsome'."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Spanish 'guapo' and Italian 'bello' are different words. Use 'bello' for a strong compliment, 'avvenente' for attractive."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Your new flatmate is quite handsome, isn't he?",
+      "fr": "Ton nouveau colocataire est très beau, non ?",
+      "ar": "زميلك الجديد في السكن وسيم جدًا، أليس كذلك؟",
+      "es": "Tu nuevo compañero de piso es muy [guapo], ¿no?",
+      "ca": "El teu nou company de pis és molt [maco], oi?",
+      "it": "Il tuo nuovo coinquilino è molto [avvenente], no?"
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The guy at the bar is really handsome.",
+      "fr": "Le garçon au comptoir est très beau.",
+      "ar": "الشاب عند البار وسيم جدًا.",
+      "es": "El chico de la barra es muy [guapo].",
+      "ca": "El noi de la barra és molt [maco].",
+      "it": "Il ragazzo al bancone è molto [avvenente]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.old_person",
+   "subtheme": "appearance",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🧓",
+   "gloss_en": "old (of a person)",
+   "packs": [],
+   "note": "'Mayor' is the polite word for an older person in Spain; 'viejo' is blunt for people but normal for objects. Italians say 'anziano' for elderly people. Catalan 'gran' is the polite word.",
+   "forms": {
+    "en": {
+     "lemma": "old"
+    },
+    "fr": {
+     "lemma": "vieux"
+    },
+    "ar": {
+     "lemma": "عجوز",
+     "vocalized": "عَجُوز"
+    },
+    "es": {
+     "lemma": "mayor",
+     "ipa": "maˈʝoɾ",
+     "alt": [
+      "viejo"
+     ]
+    },
+    "ca": {
+     "lemma": "gran",
+     "ipa": "ɡɾan"
+    },
+    "it": {
+     "lemma": "anziano",
+     "ipa": "anˈtsjaːno",
+     "alt": [
+      "vecchio"
+     ]
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "divergent",
+     "note": "Spanish 'mayor' (greater) vs French 'vieux'. 'Viejo' is cognate with 'vieux', but for people 'mayor' is more polite."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "My grandfather is very old, but he is in good shape.",
+      "fr": "Mon grand-père est vieux, mais il est en forme.",
+      "ar": "جدي كبير في السن، لكنه في صحة جيدة.",
+      "es": "Mi abuelo es muy [mayor], pero está en forma.",
+      "ca": "El meu avi és molt [gran], però està en forma.",
+      "it": "Mio nonno è molto [anziano], ma è in forma."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "That old building needs a new roof.",
+      "fr": "Ce vieil immeuble a besoin d'un nouveau toit.",
+      "ar": "ذلك المبنى القديم يحتاج إلى سقف جديد.",
+      "es": "Ese edificio [viejo] necesita un tejado nuevo.",
+      "ca": "Aquell edifici [vell] necessita una teulada nova.",
+      "it": "Quell'edificio [vecchio] ha bisogno di un tetto nuovo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.hair",
+   "subtheme": "appearance",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "💇",
+   "gloss_en": "hair",
+   "packs": [],
+   "note": "French 'poil' means body hair or fur, not hair on the head. Use 'cheveux' in French for the hair on your head.",
+   "forms": {
+    "en": {
+     "lemma": "hair"
+    },
+    "fr": {
+     "lemma": "cheveux",
+     "gender": "m",
+     "article": "les"
+    },
+    "ar": {
+     "lemma": "شعر",
+     "vocalized": "شَعْر",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "pelo",
+     "gender": "m",
+     "article": "el",
+     "plural": "pelos",
+     "ipa": "ˈpelo",
+     "alt": [
+      "cabello"
+     ]
+    },
+    "ca": {
+     "lemma": "cabell",
+     "gender": "m",
+     "article": "el",
+     "plural": "cabells",
+     "ipa": "kəˈβeʎ",
+     "alt": [
+      "cabells"
+     ]
+    },
+    "it": {
+     "lemma": "capelli",
+     "gender": "m",
+     "article": "i",
+     "plural": "capelli",
+     "ipa": "kaˈpelli"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "pelo ~ poil: both from Latin pilus. In French 'poil' is body hair or fur; hair on the head is 'cheveux'."
+    },
+    {
+     "a": "ca",
+     "b": "es",
+     "type": "divergent",
+     "note": "Catalan 'cabell' is hair on the head, 'pèl' is body hair. Don't use 'pel' for the hair on your head."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "She has long hair and wears it in a braid.",
+      "fr": "Elle a les cheveux longs et les attache.",
+      "ar": "شعرها طويل وتربطه.",
+      "es": "Tiene el [pelo] largo y se lo recoge.",
+      "ca": "Té els [cabells] llargs i se'ls recull.",
+      "it": "Ha i [capelli] lunghi e li raccoglie."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Can I cut my hair next week?",
+      "fr": "Je peux me couper les cheveux la semaine prochaine ?",
+      "ar": "هل يمكنني قص شعري الأسبوع القادم؟",
+      "es": "¿Puedo cortarme el [pelo] la semana que viene?",
+      "ca": "Puc tallar-me els [cabells] la setmana queve?",
+      "it": "Posso tagliarmi i [capelli] la settimana prossima?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.eyes",
+   "subtheme": "appearance",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "👀",
+   "gloss_en": "eyes",
+   "packs": [],
+   "note": "'Ojo' and 'ull' are the singular forms for one eye; the plural is used for both eyes. Italians say 'gli occhi' for both.",
+   "forms": {
+    "en": {
+     "lemma": "eyes"
+    },
+    "fr": {
+     "lemma": "yeux",
+     "gender": "m",
+     "article": "les"
+    },
+    "ar": {
+     "lemma": "عين",
+     "vocalized": "عَيْن",
+     "gender": "f"
+    },
+    "es": {
+     "lemma": "ojos",
+     "gender": "m",
+     "article": "los",
+     "plural": "ojos",
+     "ipa": "ˈoxos"
+    },
+    "ca": {
+     "lemma": "ulls",
+     "gender": "m",
+     "article": "els",
+     "plural": "ulls",
+     "ipa": "uʎs"
+    },
+    "it": {
+     "lemma": "occhi",
+     "gender": "m",
+     "article": "gli",
+     "plural": "occhi",
+     "ipa": "ˈɔkki"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "partial_cognate",
+     "note": "ojo ~ occhio, both from Latin oculus. The sounds have changed a lot."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "He has big brown eyes and a kind smile.",
+      "fr": "Il a de grands yeux bruns et un sourire gentil.",
+      "ar": "له عينان كبيرتان بنيّتان وابتسامة لطيفة.",
+      "es": "Tiene unos [ojos] grandes y una sonrisa amable.",
+      "ca": "Té els [ulls] grans i un somriure amable.",
+      "it": "Ha gli [occhi] grandi e un sorriso gentile."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Your eyes look tired, you should sleep.",
+      "fr": "Tu as les yeux fatigués, tu devrais dormir.",
+      "ar": "عيناك متعبتان، يجب أن تنام.",
+      "es": "Tienes los [ojos] cansados, deberías dormir.",
+      "ca": "Tens els [ulls] cansats, hauries de dormir.",
+      "it": "Hai gli [occhi] stanchi, dovresti dormire."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.beard",
+   "subtheme": "appearance",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🧔",
+   "gloss_en": "beard",
+   "packs": [],
+   "note": "In Spanish you 'llevar barba' (wear a beard), and 'barbería' is a barber shop. Italian and Catalan use the same word for beard.",
+   "forms": {
+    "en": {
+     "lemma": "beard"
+    },
+    "fr": {
+     "lemma": "barbe",
+     "gender": "f",
+     "article": "la"
+    },
+    "ar": {
+     "lemma": "لحية",
+     "vocalized": "لِحْيَة",
+     "gender": "f"
+    },
+    "es": {
+     "lemma": "barba",
+     "gender": "f",
+     "article": "la",
+     "plural": "barbas",
+     "ipa": "ˈbaɾba"
+    },
+    "ca": {
+     "lemma": "barba",
+     "gender": "f",
+     "article": "la",
+     "plural": "barbes",
+     "ipa": "ˈbaɾbə"
+    },
+    "it": {
+     "lemma": "barba",
+     "gender": "f",
+     "article": "la",
+     "plural": "barbe",
+     "ipa": "ˈbarba"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "barba ~ barbe, same word."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Does he still have his beard?",
+      "fr": "Il porte toujours la barbe ?",
+      "ar": "هل ما زال يُطيل لحيته؟",
+      "es": "¿Todavía lleva [barba]?",
+      "ca": "Encara porta [barba]?",
+      "it": "Porta ancora la [barba]?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.glasses",
+   "subtheme": "appearance",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "👓",
+   "gloss_en": "glasses",
+   "packs": [],
+   "note": "Each language has a different word: Spanish 'gafas', Catalan 'ulleres', Italian 'occhiali', French 'lunettes'. Use 'gafas de sol' for sunglasses.",
+   "forms": {
+    "en": {
+     "lemma": "glasses"
+    },
+    "fr": {
+     "lemma": "lunettes",
+     "gender": "f",
+     "article": "les"
+    },
+    "ar": {
+     "lemma": "نظارة",
+     "vocalized": "نَظَّارَة",
+     "gender": "f"
+    },
+    "es": {
+     "lemma": "gafas",
+     "gender": "f",
+     "article": "las",
+     "plural": "gafas",
+     "ipa": "ˈɡafas"
+    },
+    "ca": {
+     "lemma": "ulleres",
+     "gender": "f",
+     "article": "les",
+     "plural": "ulleres",
+     "ipa": "uˈʎeɾəs"
+    },
+    "it": {
+     "lemma": "occhiali",
+     "gender": "m",
+     "article": "gli",
+     "plural": "occhiali",
+     "ipa": "okˈkjali"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "divergent",
+     "note": "Spanish 'gafas' and French 'lunettes' are different words for the same thing. Don't translate word for word."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Where did you put your glasses?",
+      "fr": "Où as-tu mis tes lunettes ?",
+      "ar": "أين وضعت نظارتك؟",
+      "es": "¿Dónde has dejado las [gafas]?",
+      "ca": "On has deixat les [ulleres]?",
+      "it": "Dove hai lasciato gli [occhiali]?"
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I need new glasses, I can't read the menu.",
+      "fr": "J'ai besoin de nouvelles lunettes, je ne lis pas le menu.",
+      "ar": "أحتاج إلى نظارة جديدة، لا أستطيع قراءة القائمة.",
+      "es": "Necesito unas [gafas] nuevas, no leo el menú.",
+      "ca": "Necessito unes [ulleres] noves, no llegeixo el menú.",
+      "it": "Mi servono nuovi [occhiali], non leggo il menù."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.bald",
+   "subtheme": "appearance",
+   "pos": "adj",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🥚",
+   "gloss_en": "bald",
+   "packs": [],
+   "note": "Say 'calvo' in Spanish and Italian. Don't be surprised if people use it without any offence; it is simply a description.",
+   "forms": {
+    "en": {
+     "lemma": "bald"
+    },
+    "fr": {
+     "lemma": "chauve"
+    },
+    "ar": {
+     "lemma": "أصلع",
+     "vocalized": "أَصْلَع"
+    },
+    "es": {
+     "lemma": "calvo",
+     "ipa": "ˈkalbo"
+    },
+    "ca": {
+     "lemma": "calb",
+     "ipa": "kalb"
+    },
+    "it": {
+     "lemma": "calvo",
+     "ipa": "ˈkalvo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "calvo, same word in Spanish and Italian, from Latin calvus."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "He has been bald since his thirties.",
+      "fr": "Il est chauve depuis la trentaine.",
+      "ar": "هو أصلع منذ الثلاثين.",
+      "es": "Está [calvo] desde los treinta años.",
+      "ca": "És [calb] des dels trenta anys.",
+      "it": "È [calvo] dai trent'anni."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.curly",
+   "subtheme": "appearance",
+   "pos": "adj",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🌀",
+   "gloss_en": "curly",
+   "packs": [],
+   "note": "Used for hair. Catalan 'arrissat' is the usual word; Spanish 'rizado' is also used for hair.",
+   "forms": {
+    "en": {
+     "lemma": "curly"
+    },
+    "fr": {
+     "lemma": "bouclé"
+    },
+    "ar": {
+     "lemma": "مجعّد",
+     "vocalized": "مُجَعَّد"
+    },
+    "es": {
+     "lemma": "rizado",
+     "ipa": "riˈθaðo"
+    },
+    "ca": {
+     "lemma": "arrissat",
+     "ipa": "əɾiˈsat"
+    },
+    "it": {
+     "lemma": "riccio",
+     "ipa": "ˈrittʃo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Spanish 'rizado' and Catalan 'arrissat' are different words."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Her hair is curly and very long.",
+      "fr": "Elle a les cheveux bouclés et très longs.",
+      "ar": "شعرها مجعّد وطويل جدًا.",
+      "es": "Tiene el pelo [rizado] y muy largo.",
+      "ca": "Té els cabells [arrissats] i molt llargs.",
+      "it": "Ha i capelli [ricci] e molto lunghi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.tattoo",
+   "subtheme": "appearance",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🖋️",
+   "gloss_en": "tattoo",
+   "packs": [],
+   "note": "Many people in Barcelona and Italy have tattoos, so it is a normal topic. Ask first before taking a photo of someone's tattoo.",
+   "forms": {
+    "en": {
+     "lemma": "tattoo"
+    },
+    "fr": {
+     "lemma": "tatouage",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "وشم",
+     "vocalized": "وَشْم",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "tatuaje",
+     "gender": "m",
+     "article": "el",
+     "plural": "tatuajes",
+     "ipa": "tatwaxe"
+    },
+    "ca": {
+     "lemma": "tatuatge",
+     "gender": "m",
+     "article": "el",
+     "plural": "tatuatges",
+     "ipa": "tətuˈadʒə"
+    },
+    "it": {
+     "lemma": "tatuaggio",
+     "gender": "m",
+     "article": "il",
+     "plural": "tatuaggi",
+     "ipa": "tatuˈaddʒo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "tatuaje ~ tatouage, both from the same source."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Is it a problem if I have a tattoo?",
+      "fr": "Y a-t-il un problème si j'ai un tatouage ?",
+      "ar": "هل تُشكّل مشكلة إذا كان لدي وشم؟",
+      "es": "¿Hay problema si tengo un [tatuaje]?",
+      "ca": "Hi ha problema si tinc un [tatuatge]?",
+      "it": "C'è un problema se ho un [tatuaggio]?"
+     }
+    }
+   ]
+  }
+ ]
+}

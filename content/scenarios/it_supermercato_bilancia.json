@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "id": "it_supermercato_bilancia",
+  "title_en": "Weighing your fruit at the supermarket",
+  "emoji": "🍅",
+  "context": "italy",
+  "langs": [
+    "it"
+  ],
+  "theme": "food",
+  "cefr": "A1",
+  "npc_role_en": "Shop assistant at the fruit and vegetable counter of a supermarket in Rome",
+  "npc_voice": "male",
+  "setting_en": "Saturday morning at a busy supermarket. Crates of tomatoes and pears, a scale with a printed label machine, and a queue at the till. The assistant is quick and practical.",
+  "goal_en": "Ask for a kilo of tomatoes, weigh them on the scale, print the label, and find the cash desk.",
+  "culture_note_en": "In Italian supermarkets, loose fruit and vegetables are weighed at the produce counter. You put the items in a bag, place it on the scale, and press the button for your produce code to print a label (etichetta) that you stick on the bag. Weights are in chilo (kilo) and grammi; 'mezzo chilo' is half a kilo. Don't use 'kilo' from Spanish; the Italian is chilo. Many shops ask if you have a loyalty card (carta fedeltà) at the till.",
+  "key_phrases": [
+    {
+      "text": {
+        "it": "Vorrei un chilo di pomodori, per favore."
+      },
+      "en": "I'd like a kilo of tomatoes, please."
+    },
+    {
+      "text": {
+        "it": "Mezzo chilo di pere, grazie."
+      },
+      "en": "Half a kilo of pears, thanks."
+    },
+    {
+      "text": {
+        "it": "Lo metto sulla bilancia."
+      },
+      "en": "I'll put it on the scale."
+    },
+    {
+      "text": {
+        "it": "Dov'è la cassa?"
+      },
+      "en": "Where is the till?"
+    },
+    {
+      "text": {
+        "it": "Ho la carta fedeltà."
+      },
+      "en": "I have the loyalty card."
+    },
+    {
+      "text": {
+        "it": "Ecco l'etichetta."
+      },
+      "en": "Here's the label."
+    }
+  ],
+  "start": "counter",
+  "nodes": [
+    {
+      "id": "counter",
+      "speaker": "npc",
+      "text": {
+        "it": "Buongiorno! Dica, cosa le serve?"
+      },
+      "en": "Good morning! Go ahead, what do you need?",
+      "choices": [
+        {
+          "text": {
+            "it": "Buongiorno. Vorrei un chilo di pomodori, per favore."
+          },
+          "en": "Good morning. I'd like a kilo of tomatoes, please.",
+          "next": "weigh",
+          "quality": "best",
+          "feedback_en": "Clear and polite. 'Un chilo di' is the Italian quantity pattern, close to French 'un kilo de'. 'Vorrei' keeps it polite."
+        },
+        {
+          "text": {
+            "it": "Mezzo chilo di pere, grazie."
+          },
+          "en": "Half a kilo of pears, thanks.",
+          "next": "weigh",
+          "quality": "ok",
+          "feedback_en": "Quick and clear. 'Mezzo' means half and is very handy at the market."
+        },
+        {
+          "text": {
+            "it": "Dame un kilo de tomates."
+          },
+          "en": "Give me a kilo of tomatoes.",
+          "next": "repair_kilo",
+          "quality": "wrong",
+          "feedback_en": "'Dame' is rude in Italian and 'kilo' is 'chilo'. 'Tomates' is 'pomodori'. Use 'vorrei' and 'chilo'."
+        }
+      ]
+    },
+    {
+      "id": "repair_kilo",
+      "speaker": "npc",
+      "text": {
+        "it": "Un chilo di pomodori? Va bene. Li peso io sulla bilancia."
+      },
+      "en": "A kilo of tomatoes? Okay. I'll weigh them on the scale.",
+      "choices": [
+        {
+          "text": {
+            "it": "Sì, grazie. Li prendo maturi, per favore."
+          },
+          "en": "Yes, thanks. I'll take ripe ones, please.",
+          "next": "weigh",
+          "quality": "best",
+          "feedback_en": "Good. 'Maturi' means ripe, and asking for them shows you know your produce. 'Li prendo' works like Spanish 'los cojo'."
+        },
+        {
+          "text": {
+            "it": "Sì, va bene."
+          },
+          "en": "Yes, that's fine.",
+          "next": "weigh",
+          "quality": "ok",
+          "feedback_en": "Fine. He'll weigh them right away."
+        }
+      ]
+    },
+    {
+      "id": "weigh",
+      "speaker": "npc",
+      "text": {
+        "it": "Ecco, li peso. Sono un chilo e cento grammi. Altro?"
+      },
+      "en": "Here, I'll weigh them. That's a kilo and a hundred grams. Anything else?",
+      "choices": [
+        {
+          "text": {
+            "it": "No, grazie, solo questo. Quanto viene?"
+          },
+          "en": "No, thanks, just this. How much is it?",
+          "next": "label",
+          "quality": "best",
+          "feedback_en": "Exactly right. 'Quanto viene?' is the natural way to ask how much something comes to at a counter."
+        },
+        {
+          "text": {
+            "it": "Sì, anche delle mele."
+          },
+          "en": "Yes, also some apples.",
+          "next": "apples",
+          "quality": "ok",
+          "feedback_en": "Good. 'Anche' means 'also', and 'delle' is the partitive for an unspecified amount."
+        },
+        {
+          "text": {
+            "it": "No, gracias. Cuánto es?"
+          },
+          "en": "No, thanks. How much is it?",
+          "next": "repair_quanto",
+          "quality": "wrong",
+          "feedback_en": "'Gracias' and 'cuánto es' are Spanish. In Italy it's 'grazie' and 'quanto viene?' For the bilancia, the scale is 'bilancia', not the Spanish 'balanza'."
+        }
+      ]
+    },
+    {
+      "id": "apples",
+      "speaker": "narrator",
+      "text": {
+        "it": "Tre mele rosse finiscono in un sacchetto sulla bilancia."
+      },
+      "en": "Three red apples go into a bag on the scale.",
+      "choices": [
+        {
+          "text": {
+            "it": "Va bene, tre mele. Quanto viene?"
+          },
+          "en": "Fine, three apples. How much is it?",
+          "next": "label",
+          "quality": "best",
+          "feedback_en": "Smooth. Counting the items in Italian with the number is easy: 'tre mele'."
+        },
+        {
+          "text": {
+            "it": "Grazie, prendo anche queste."
+          },
+          "en": "Thanks, I'll take these as well.",
+          "next": "label",
+          "quality": "ok",
+          "feedback_en": "Correct. 'Queste' means 'these', the plural of 'questa'."
+        }
+      ]
+    },
+    {
+      "id": "repair_quanto",
+      "speaker": "npc",
+      "text": {
+        "it": "Quanto? Glielo dico alla cassa. Prima metta l'etichetta sul sacchetto, poi decida."
+      },
+      "en": "How much? I'll tell you at the till. First put the label on the bag, then decide.",
+      "choices": [
+        {
+          "text": {
+            "it": "Ah, scusi. Quanto viene, allora?"
+          },
+          "en": "Oh, sorry. So how much is it?",
+          "next": "label",
+          "quality": "best",
+          "feedback_en": "Good repair. 'Quanto viene, allora?' is the natural way to restate the question, and 'allora' sounds very Italian."
+        },
+        {
+          "text": {
+            "it": "Va bene, grazie."
+          },
+          "en": "Alright, thanks.",
+          "next": "label",
+          "quality": "ok",
+          "feedback_en": "Fine. The clerk moves things along, so going with the flow works."
+        }
+      ]
+    },
+    {
+      "id": "label",
+      "speaker": "npc",
+      "text": {
+        "it": "Ecco l'etichetta. La attacchi al sacchetto, poi va alla cassa."
+      },
+      "en": "Here's the label. Stick it on the bag, then go to the till.",
+      "choices": [
+        {
+          "text": {
+            "it": "Grazie. Dov'è la cassa?"
+          },
+          "en": "Thanks. Where is the till?",
+          "next": "till",
+          "quality": "best",
+          "feedback_en": "Clear. 'Dov'è la cassa?' is the key question in any supermarket, and it's the same pattern as 'dov'è il bagno'."
+        },
+        {
+          "text": {
+            "it": "Dónde está la caja?"
+          },
+          "en": "Where is the till?",
+          "next": "repair_cassa",
+          "quality": "wrong",
+          "feedback_en": "'Caja' is Spanish. In Italy it's 'cassa' (the cash desk), and 'dov'è' is the question word."
+        }
+      ]
+    },
+    {
+      "id": "repair_cassa",
+      "speaker": "npc",
+      "text": {
+        "it": "La cassa? È là in fondo, a destra, con la spesa."
+      },
+      "en": "The till? It's down there at the end, on the right, with your shopping.",
+      "choices": [
+        {
+          "text": {
+            "it": "Grazie, vado alla cassa."
+          },
+          "en": "Thanks, I'm going to the till.",
+          "next": "till",
+          "quality": "best",
+          "feedback_en": "Good. 'Vado alla cassa' uses the 'a + la' contraction, the same as 'alla farmacia'."
+        },
+        {
+          "text": {
+            "it": "Ah, grazie!"
+          },
+          "en": "Oh, thanks!",
+          "next": "till",
+          "quality": "ok",
+          "feedback_en": "Quick and friendly, which is what the shop assistant wants."
+        }
+      ]
+    },
+    {
+      "id": "till",
+      "speaker": "npc",
+      "text": {
+        "it": "Buongiorno, ha la carta fedeltà?"
+      },
+      "en": "Good morning, do you have a loyalty card?",
+      "choices": [
+        {
+          "text": {
+            "it": "Sì, ho la carta fedeltà. Ecco."
+          },
+          "en": "Yes, I have a loyalty card. Here it is.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Perfect. 'Ho la carta fedeltà' is the phrase to use, and 'ecco' hands it over."
+        },
+        {
+          "text": {
+            "it": "No, grazie. Pago con il bancomat."
+          },
+          "en": "No, thanks. I'll pay by debit card.",
+          "next": "end_ok",
+          "quality": "ok",
+          "feedback_en": "Fine. 'Bancomat' works everywhere in Italy."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "it": "Grazie, buona giornata! Arrivederci."
+      },
+      "en": "Thanks, have a good day! Goodbye.",
+      "outcome": "success"
+    }
+  ]
+}

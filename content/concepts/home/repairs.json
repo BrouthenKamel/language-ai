@@ -1,0 +1,188 @@
+{"schema_version":1,"theme":"home","concepts":[
+{"id":"home.leak","subtheme":"repairs","pos":"noun","cefr":"A2","freq":5,"emoji":"💦","gloss_en":"leak / drip","packs":["flat_hunt","first_72h"],
+"note":"Spain: 'gotera' is a drip from the ceiling or roof; 'fuga' is a leak from a pipe. Report leaks in writing (WhatsApp or email) and keep the message.",
+"forms":{
+"en":{"lemma":"leak"},
+"fr":{"lemma":"fuite","gender":"f","article":"la"},
+"ar":{"lemma":"تسرب","vocalized":"تَسَرُّب","gender":"m"},
+"es":{"lemma":"gotera","gender":"f","article":"la","plural":"goteras","ipa":"ɡoˈteɾa","alt":["fuga"]},
+"ca":{"lemma":"degoteig","gender":"m","article":"el","plural":"degoteigs","ipa":"ðəɣuˈtɛtʃ","alt":["fuita"]},
+"it":{"lemma":"perdita","gender":"f","article":"la","plural":"perdite","ipa":"perˈdiːta"}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"Spanish 'gotera' or 'fuga' vs Catalan 'degoteig' or 'fuita'. Use the Catalan words in Barcelona."},
+{"a":"fr","b":"it","type":"divergent","note":"French 'fuite' and Italian 'perdita' are different roots. 'Perdita' also means loss in general."}],
+"examples":[
+{"register":"formal","text":{"en":"There is a leak in the bathroom ceiling.","fr":"Il y a une fuite au plafond de la salle de bain.","ar":"يوجد تسرب في سقف الحمام.","es":"Hay una [gotera] en el techo del baño.","ca":"Hi ha un [degoteig] al sostre del bany.","it":"C'è una [perdita] nel soffitto del bagno."}},
+{"register":"informal","text":{"en":"Something is leaking from the sink.","fr":"Il y a une fuite sous l'évier.","ar":"هناك تسرب من الحوض.","es":"Hay una [fuga] debajo del fregadero.","ca":"Hi ha una [fuita] sota el lavabo.","it":"C'è una [perdita] sotto il lavello."}}]},
+
+{"id":"home.plumber","subtheme":"repairs","pos":"noun","cefr":"A2","freq":4,"emoji":"🔧","gloss_en":"plumber","packs":["flat_hunt","emergency"],
+"note":"Spain: 'fontanero' (Madrid, most places). Barcelona: 'lampista' is the everyday word. Italy: 'idraulico'. Ask for a receipt and a quote before work starts.",
+"forms":{
+"en":{"lemma":"plumber"},
+"fr":{"lemma":"plombier","gender":"m","article":"le"},
+"ar":{"lemma":"سباك","vocalized":"سَبَّاك","gender":"m"},
+"es":{"lemma":"fontanero","gender":"m","article":"el","plural":"fontaneros","ipa":"fontaˈneɾo","alt":["plomero"]},
+"ca":{"lemma":"lampista","gender":"mf","article":"el","plural":"lampistes","ipa":"lamˈpistə"},
+"it":{"lemma":"idraulico","gender":"m","article":"l'","plural":"idraulici","ipa":"iˈdraːuliko"}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"Fontanero is common in Spain, but in Barcelona say 'lampista'. Catalan 'fontaner' exists too, but 'lampista' is the local word."},
+{"a":"es","b":"fr","type":"divergent","note":"French 'plombier' comes from 'plomb' (lead). Spanish 'fontanero' comes from 'fuente' (water). Different roots."}],
+"examples":[
+{"register":"formal","text":{"en":"Can you call a plumber for the leak?","fr":"Pouvez-vous appeler un plombier pour la fuite ?","ar":"هل يمكنك استدعاء سباك لإصلاح التسرب؟","es":"¿Puede llamar a un [fontanero] para la gotera?","ca":"Pot trucar a un [lampista] per al degoteig?","it":"Può chiamare un [idraulico] per la perdita?"}},
+{"register":"informal","text":{"en":"We need a plumber this afternoon.","fr":"Il nous faut un plombier cet après-midi.","ar":"نحتاج إلى سباك بعد الظهر.","es":"Necesitamos un [fontanero] esta tarde.","ca":"Necessitem un [lampista] aquesta tarda.","it":"Ci serve un [idraulico] questo pomeriggio."}}]},
+
+{"id":"home.electrician","subtheme":"repairs","pos":"noun","cefr":"B1","freq":3,"emoji":"⚡","gloss_en":"electrician","packs":["flat_hunt","emergency"],
+"note":"For anything on the wiring, use a qualified electrician and ask for a written quote before they start. Never try to fix live wires yourself.",
+"forms":{
+"en":{"lemma":"electrician"},
+"fr":{"lemma":"électricien","gender":"m","article":"l'"},
+"ar":{"lemma":"كهربائي","vocalized":"كَهْرَبَائِيّ","gender":"m"},
+"es":{"lemma":"electricista","gender":"mf","article":"el","plural":"electricistas","ipa":"elektɾiˈθista"},
+"ca":{"lemma":"electricista","gender":"mf","article":"l'","plural":"electricistes","ipa":"elɛktɾiˈsistə"},
+"it":{"lemma":"elettricista","gender":"mf","article":"l'","plural":"elettricisti","ipa":"elettriˈtʃista"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"electricista ~ elettricista"}],
+"examples":[
+{"register":"formal","text":{"en":"We need an electrician to check the socket.","fr":"Il nous faut un électricien pour vérifier la prise.","ar":"نحتاج إلى كهربائي لفحص المقبس.","es":"Necesitamos un [electricista] para revisar el enchufe.","ca":"Necessitem un [electricista] per revisar el endoll.","it":"Ci serve un [elettricista] per controllare la presa."}},
+{"register":"informal","text":{"en":"The light is flickering, call the electrician.","fr":"La lumière clignote, appelle l'électricien.","ar":"الضوء يومض، اتصل بالكهربائي.","es":"La luz parpadea, llama al [electricista].","ca":"La llum parpelleja, truca a l'[electricista].","it":"La luce sfarfalla, chiama l'[elettricista]."}}]},
+
+{"id":"home.repair","subtheme":"repairs","pos":"verb","cefr":"A2","freq":5,"emoji":"🛠️","gloss_en":"to repair / fix","packs":["flat_hunt","first_72h"],
+"note":"Ask the landlord or agency who pays for the repair before anyone starts work. Damage you caused is normally your cost, so get the answer in writing.",
+"forms":{
+"en":{"lemma":"to repair"},
+"fr":{"lemma":"réparer"},
+"ar":{"lemma":"أصلح","vocalized":"أَصْلَحَ"},
+"es":{"lemma":"reparar","ipa":"repaˈɾaɾ"},
+"ca":{"lemma":"reparar","ipa":"ɾəpəˈɾa"},
+"it":{"lemma":"riparare","ipa":"ripaˈraːre"}},
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"reparar ~ réparer, both from Latin reparare"}],
+"examples":[
+{"register":"formal","text":{"en":"Could you repair the window before winter?","fr":"Pourriez-vous réparer la fenêtre avant l'hiver ?","ar":"هل يمكنك إصلاح النافذة قبل الشتاء؟","es":"¿Podría [reparar] la ventana antes del invierno?","ca":"Podria [reparar] la finestra abans de l'hivern?","it":"Potrebbe [riparare] la finestra prima dell'inverno?"}},
+{"register":"informal","text":{"en":"Can you fix the tap? It keeps dripping.","fr":"Tu peux réparer le robinet ? Il goutte tout le temps.","ar":"هل تستطيع إصلاح الصنبور؟ إنه يقطر باستمرار.","es":"¿Puedes [reparar] el grifo? Gotea siempre.","ca":"Pots [reparar] el aixeta? Degota sempre.","it":"Puoi [riparare] il rubinetto? Gocciola sempre."}}]},
+
+{"id":"home.broken","subtheme":"repairs","pos":"adj","cefr":"A2","freq":5,"emoji":"💔","gloss_en":"broken","packs":["flat_hunt","first_72h"],
+"note":"Use 'estar roto' in Spanish for things that are broken now. 'Trencat' in Catalan and 'rotto' in Italian follow the same logic.",
+"forms":{
+"en":{"lemma":"broken"},
+"fr":{"lemma":"cassé"},
+"ar":{"lemma":"مكسور","vocalized":"مَكْسُور"},
+"es":{"lemma":"roto","ipa":"ˈroto"},
+"ca":{"lemma":"trencat","ipa":"tɾənˈkat"},
+"it":{"lemma":"rotto","ipa":"ˈrotto"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"roto ~ rotto, both from Latin rumpere"},
+{"a":"es","b":"fr","type":"divergent","note":"Spanish 'roto' vs French 'cassé'. Don't translate 'roto' with 'cassé' without thinking."}],
+"examples":[
+{"register":"neutral","text":{"en":"The washing machine is broken.","fr":"La machine à laver est cassée.","ar":"الغسالة مكسورة.","es":"La lavadora está [rota].","ca":"La rentadora està [trencada].","it":"La lavatrice è [rotta]."}},
+{"register":"informal","text":{"en":"The lock is broken, we can't close the door.","fr":"La serrure est cassée, on ne peut pas fermer la porte.","ar":"القفل مكسور، لا نستطيع إغلاق الباب.","es":"La cerradura está [rota], no podemos cerrar la puerta.","ca":"La pany està [trencat], no podem tancar la porta.","it":"La serratura è [rotta], non possiamo chiudere la porta."}}]},
+
+{"id":"home.mould","subtheme":"repairs","pos":"noun","cefr":"B1","freq":3,"emoji":"🍄","gloss_en":"mould","packs":["flat_hunt"],
+"note":"Common in old flats with damp. Report it early in writing: it can affect the health of the flat's occupants and it's the landlord's job to fix the cause.",
+"forms":{
+"en":{"lemma":"mould"},
+"fr":{"lemma":"moisissure","gender":"f","article":"la"},
+"ar":{"lemma":"عفن","vocalized":"عَفَن","gender":"m"},
+"es":{"lemma":"moho","gender":"m","article":"el","plural":"mohos","ipa":"ˈmoo"},
+"ca":{"lemma":"floridura","gender":"f","article":"la","plural":"floriduras","ipa":"fluɾiˈðuɾə"},
+"it":{"lemma":"muffa","gender":"f","article":"la","plural":"muffe","ipa":"ˈmuffa"}},
+"links":[
+{"a":"es","b":"it","type":"divergent","note":"Spanish 'moho' vs Italian 'muffa'. Different words."}],
+"examples":[
+{"register":"formal","text":{"en":"There is mould behind the wardrobe.","fr":"Il y a de la moisissure derrière l'armoire.","ar":"يوجد عفن خلف الخزانة.","es":"Hay [moho] detrás del armario.","ca":"Hi ha [floridura] darrere de l'armari.","it":"C'è della [muffa] dietro l'armadio."}},
+{"register":"informal","text":{"en":"Smells damp, and there's mould in the corner.","fr":"Ça sent l'humidité, et il y a de la moisissure dans le coin.","ar":"رائحة رطوبة، وهناك عفن في الزاوية.","es":"Huele a humedad y hay [moho] en la esquina.","ca":"Fa olor d'humitat i hi ha [floridura] al racó.","it":"Sa di umido e c'è della [muffa] nell'angolo."}}]},
+
+{"id":"home.damp","subtheme":"repairs","pos":"noun","cefr":"B1","freq":4,"emoji":"💧","gloss_en":"damp","packs":["flat_hunt"],
+"note":"Check the walls and corners for damp when you view the flat. Ask 'hay humedades?' before you sign.",
+"forms":{
+"en":{"lemma":"damp"},
+"fr":{"lemma":"humidité","gender":"f","article":"l'"},
+"ar":{"lemma":"رطوبة","vocalized":"رُطُوبَة","gender":"f"},
+"es":{"lemma":"humedad","gender":"f","article":"la","plural":"humedades","ipa":"umeˈðað"},
+"ca":{"lemma":"humitat","gender":"f","article":"la","plural":"humitats","ipa":"umiˈtat"},
+"it":{"lemma":"umidità","gender":"f","article":"l'","plural":"umidità","ipa":"umiˈdita"}},
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"humedad ~ humidité"},
+{"a":"es","b":"it","type":"cognate","note":"humedad ~ umidità, both from Latin umidus"}],
+"examples":[
+{"register":"formal","text":{"en":"There is damp in the bedroom wall.","fr":"Il y a de l'humidité sur le mur de la chambre.","ar":"توجد رطوبة في جدار غرفة النوم.","es":"Hay [humedad] en la pared del dormitorio.","ca":"Hi ha [humitat] a la paret del dormitori.","it":"C'è [umidità] sulla parete della camera da letto."}},
+{"register":"informal","text":{"en":"The flat smells of damp, be careful.","fr":"L'appartement sent l'humidité, fais attention.","ar":"الشقة رائحتها رطوبة، انتبه.","es":"El piso huele a [humedad], ten cuidado.","ca":"El pis fa olor d'[humitat], ves amb compte.","it":"L'appartamento sa di [umidità], attento."}}]},
+
+{"id":"home.boiler","subtheme":"repairs","pos":"noun","cefr":"B1","freq":4,"emoji":"🔥","gloss_en":"boiler","packs":["flat_hunt","first_72h"],
+"note":"Spain: 'caldera' is the central heating boiler; 'calentador' is the small instant gas water heater. Italy: 'caldaia' for the boiler.",
+"forms":{
+"en":{"lemma":"boiler"},
+"fr":{"lemma":"chaudière","gender":"f","article":"la"},
+"ar":{"lemma":"سخان","vocalized":"سَخَّان","gender":"m"},
+"es":{"lemma":"caldera","gender":"f","article":"la","plural":"calderas","ipa":"kalˈdeɾa","alt":["calentador"]},
+"ca":{"lemma":"caldera","gender":"f","article":"la","plural":"calderes","ipa":"kəlˈdeɾə"},
+"it":{"lemma":"caldaia","gender":"f","article":"la","plural":"caldaie","ipa":"kalˈdaːja"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"caldera ~ caldaia, both from Latin caldaria"},
+{"a":"es","b":"fr","type":"cognate","note":"caldera ~ chaudière"}],
+"examples":[
+{"register":"neutral","text":{"en":"The boiler makes a strange noise.","fr":"La chaudière fait un bruit étrange.","ar":"السخان يصدر صوتا غريبا.","es":"La [caldera] hace un ruido raro.","ca":"La [caldera] fa un soroll estrany.","it":"La [caldaia] fa un rumore strano."}},
+{"register":"informal","text":{"en":"Has the boiler been checked this year?","fr":"La chaudière a été vérifiée cette année ?","ar":"هل تم فحص السخان هذا العام؟","es":"¿Han revisado la [caldera] este año?","ca":"Han revisat la [caldera] aquest any?","it":"Hanno controllato la [caldaia] quest'anno?"}}]},
+
+{"id":"home.bulb","subtheme":"repairs","pos":"noun","cefr":"A1","freq":4,"emoji":"💡","gloss_en":"light bulb","packs":["flat_hunt","first_72h"],
+"note":"Check which size and type you need (screw or bayonet) before you buy. Spain: 'bombilla' or 'bombilla LED'. Italy: 'lampadina'.",
+"forms":{
+"en":{"lemma":"light bulb"},
+"fr":{"lemma":"ampoule","gender":"f","article":"l'"},
+"ar":{"lemma":"مصباح","vocalized":"مِصْبَاح","gender":"m"},
+"es":{"lemma":"bombilla","gender":"f","article":"la","plural":"bombillas","ipa":"bomˈbiʎa","alt":["foco"]},
+"ca":{"lemma":"bombeta","gender":"f","article":"la","plural":"bombetes","ipa":"bumˈbɛtə"},
+"it":{"lemma":"lampadina","gender":"f","article":"la","plural":"lampadine","ipa":"lampaˈdiːna"}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"bombilla vs bombeta. Catalan 'bombeta' is the everyday word."},
+{"a":"es","b":"it","type":"divergent","note":"bombilla vs lampadina: different roots."}],
+"examples":[
+{"register":"informal","text":{"en":"We need a new light bulb in the hall.","fr":"Il nous faut une nouvelle ampoule dans le couloir.","ar":"نحتاج إلى مصباح جديد في الممر.","es":"Necesitamos una [bombilla] nueva en el pasillo.","ca":"Necessitem una [bombeta] nova al passadís.","it":"Ci serve una [lampadina] nuova nel corridoio."}},
+{"register":"neutral","text":{"en":"The bulb in the kitchen has blown.","fr":"L'ampoule de la cuisine a grillé.","ar":"احترق المصباح في المطبخ.","es":"La [bombilla] de la cocina se ha fundido.","ca":"La [bombeta] de la cuina s'ha fos.","it":"La [lampadina] della cucina si è fulminata."}}]},
+
+{"id":"home.fuse","subtheme":"repairs","pos":"noun","cefr":"B1","freq":3,"emoji":"⚡","gloss_en":"fuse / circuit breaker","packs":["flat_hunt","emergency"],
+"note":"If the whole flat goes dark, look at the fuse box (cuadro eléctrico) first. In Spain the old 'plomos' are fuses; the modern switch is an 'interruptor' or 'diferencial'.",
+"forms":{
+"en":{"lemma":"fuse"},
+"fr":{"lemma":"fusible","gender":"m","article":"le"},
+"ar":{"lemma":"منصهر","vocalized":"مِنْصَهِر","gender":"m"},
+"es":{"lemma":"fusible","gender":"m","article":"el","plural":"fusibles","ipa":"fuˈsiβle","alt":["plomo"]},
+"ca":{"lemma":"fusible","gender":"m","article":"el","plural":"fusibles","ipa":"fuˈzibləs"},
+"it":{"lemma":"fusibile","gender":"m","article":"il","plural":"fusibili","ipa":"fuˈziːbile"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"fusible ~ fusibile"}],
+"examples":[
+{"register":"neutral","text":{"en":"The fuse has blown again.","fr":"Le fusible a encore sauté.","ar":"انصهر المنصهر مرة أخرى.","es":"Se ha vuelto a fundir el [fusible].","ca":"S'ha tornat a fondre el [fusible].","it":"Il [fusibile] è saltato di nuovo."}},
+{"register":"informal","text":{"en":"Where is the fuse box? Everything went off.","fr":"Où est le tableau électrique ? Tout s'est éteint.","ar":"أين لوحة المنصهرات؟ انطفأ كل شيء.","es":"¿Dónde está el [cuadro eléctrico]? Se ha ido todo.","ca":"On és el quadre elèctric? S'ha apagat tot.","it":"Dov'è il quadro elettrico? È andato via tutto."}}]},
+
+{"id":"home.problem","subtheme":"repairs","pos":"noun","cefr":"A1","freq":5,"emoji":"❗","gloss_en":"problem","packs":["flat_hunt","first_72h"],
+"note":"Gender flip: Arabic 'مشكلة' is feminine, while French, Spanish, Catalan and Italian 'problème / problema' are masculine. Same meaning, opposite gender.",
+"forms":{
+"en":{"lemma":"problem"},
+"fr":{"lemma":"problème","gender":"m","article":"le"},
+"ar":{"lemma":"مشكلة","vocalized":"مُشْكِلَة","gender":"f"},
+"es":{"lemma":"problema","gender":"m","article":"el","plural":"problemas","ipa":"pɾoˈβlema"},
+"ca":{"lemma":"problema","gender":"m","article":"el","plural":"problemes","ipa":"pɾuˈβlemə"},
+"it":{"lemma":"problema","gender":"m","article":"il","plural":"problemi","ipa":"proˈblɛːma"}},
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"problema ~ problème, from Greek problema"}],
+"examples":[
+{"register":"neutral","text":{"en":"There's a problem with the heating.","fr":"Il y a un problème avec le chauffage.","ar":"هناك مشكلة في التدفئة.","es":"Hay un [problema] con la calefacción.","ca":"Hi ha un [problema] amb la calefacció.","it":"C'è un [problema] con il riscaldamento."}},
+{"register":"informal","text":{"en":"No problem, we'll fix it tomorrow.","fr":"Pas de problème, on arrangera ça demain.","ar":"لا مشكلة، سنصلحه غداً.","es":"No hay [problema], lo arreglamos mañana.","ca":"No hi ha cap [problema], ho arreglem demà.","it":"Nessun [problema], lo sistemiamo domani."}}]},
+
+{"id":"home.report","subtheme":"repairs","pos":"verb","cefr":"A2","freq":4,"emoji":"📣","gloss_en":"to report / let know","packs":["flat_hunt"],
+"note":"Report damage in writing to the landlord or agency, with a photo and the date. 'Avisar' in Spanish means to let someone know, which is what you need here.",
+"forms":{
+"en":{"lemma":"to report"},
+"fr":{"lemma":"signaler"},
+"ar":{"lemma":"أبلغ","vocalized":"أَبْلَغَ"},
+"es":{"lemma":"avisar","ipa":"aβiˈsaɾ"},
+"ca":{"lemma":"avisar","ipa":"əβiˈzaɾ"},
+"it":{"lemma":"segnalare","ipa":"seɲaˈlaːre"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"avisar ~ avisar: same verb in both"},
+{"a":"es","b":"it","type":"divergent","note":"Italian 'segnalare' is closer to 'report'. 'Avvisare' means to tell someone."}],
+"examples":[
+{"register":"formal","text":{"en":"Please report the leak to the agency in writing.","fr":"Veuillez signaler la fuite à l'agence par écrit.","ar":"يرجى إبلاغ الوكالة بالتسرب كتابةً.","es":"Por favor, [avise] a la inmobiliaria del problema por escrito.","ca":"Si us plau, [aviseu] la immobiliària del problema per escrit.","it":"Per favore, [segnali] la perdita all'agenzia per iscritto."}},
+{"register":"informal","text":{"en":"Did you tell the landlord about the mould?","fr":"Tu as signalé la moisissure au propriétaire ?","ar":"هل أبلغت صاحب البيت بالعفن؟","es":"¿Has [avisado] al casero del moho?","ca":"Has [avisat] el propietari de la floridura?","it":"Hai [segnalato] al padrone di casa la muffa?"}}]}
+]}

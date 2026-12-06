@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "id": "bcn_flatmate_rules",
+  "title_en": "House rules with your flatmate",
+  "emoji": "🏠",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "home",
+  "cefr": "A2",
+  "npc_role_en": "Flatmate, a Barcelona local, in the shared kitchen of a flat in Sant Antoni",
+  "npc_voice": "male",
+  "setting_en": "Sunday evening. Your flatmate is at the kitchen table with a list of house rules on a sticky note. The conversation is relaxed, informal, and in Catalan with lots of 'tu'.",
+  "goal_en": "Agree on the bin separation, kitchen cleaning and guest rules, in informal Catalan.",
+  "culture_note_en": "Flatmates in Barcelona usually talk in Catalan with 'tu'. Rules are often about 'la brossa' (rubbish): the yellow bin for packaging, the brown one for organic waste, and the grey one for the rest. Many locals switch to Spanish when they're arguing or joking, but house rules are typically set in Catalan. 'Vale' and 'ya' are Spanish; 'd'acord' and 'ja' are Catalan.",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "Has de separar la brossa.",
+        "es": "Tienes que separar la basura."
+      },
+      "en": "You have to separate the rubbish."
+    },
+    {
+      "text": {
+        "ca": "Fem una cosa: cada setmana ens toca la cuina.",
+        "es": "Hagamos una cosa: cada semana nos toca la cocina."
+      },
+      "en": "Let's do this: every week it's our turn for the kitchen."
+    },
+    {
+      "text": {
+        "ca": "Els convidats, avisa'm abans.",
+        "es": "Los invitados, avísame antes."
+      },
+      "en": "Guests, let me know before."
+    },
+    {
+      "text": {
+        "ca": "D'acord, ho faré.",
+        "es": "De acuerdo, lo haré."
+      },
+      "en": "Okay, I'll do it."
+    },
+    {
+      "text": {
+        "ca": "Vull dir que...",
+        "es": "Quiero decir que..."
+      },
+      "en": "I mean that..."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Ei! Tens un moment per parlar de les normes del pis?",
+        "es": "¡Eh! ¿Tienes un momento para hablar de las normas del piso?"
+      },
+      "en": "Hey! Have you got a moment to talk about the flat rules?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, clar! Digues.",
+            "es": "¡Sí, claro! Dime."
+          },
+          "en": "Yes, sure! Go on.",
+          "next": "rubbish",
+          "quality": "best",
+          "feedback_en": "Natural and friendly. 'Digues' is the Catalan 'dis-moi', and it's what locals say."
+        },
+        {
+          "text": {
+            "ca": "Vale, de què?",
+            "es": "Vale, ¿de qué?"
+          },
+          "en": "Okay, about what?",
+          "next": "vale_repair",
+          "quality": "wrong",
+          "feedback_en": "'Vale' is Castilian. In Catalan say 'd'acord' or 'sí'. Between flatmates it's a mild slip, but it marks you as a Spanish speaker."
+        },
+        {
+          "text": {
+            "ca": "Sí, què passa?",
+            "es": "Sí, ¿qué pasa?"
+          },
+          "en": "Yes, what's happening?",
+          "next": "rubbish",
+          "quality": "ok",
+          "feedback_en": "Fine and relaxed. 'Què passa' sounds a bit suspicious, so add something friendly after it."
+        }
+      ]
+    },
+    {
+      "id": "vale_repair",
+      "speaker": "npc",
+      "text": {
+        "ca": "Ah, d'acord! Doncs, de la brossa i de la cuina.",
+        "es": "¡Ah, vale! Pues, de la basura y de la cocina."
+      },
+      "en": "Ah, okay! So, about the rubbish and the kitchen.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord, digues.",
+            "es": "D'acord, digues."
+          },
+          "en": "Okay, go on.",
+          "next": "rubbish",
+          "quality": "best",
+          "feedback_en": "Good repair: you switched to 'd'acord' and kept it short."
+        }
+      ]
+    },
+    {
+      "id": "rubbish",
+      "speaker": "npc",
+      "text": {
+        "ca": "Primer, la brossa. Has de separar el plàstic al contenidor groc, i l'orgànic al marró.",
+        "es": "Primero, la basura. Tienes que separar el plástico en el contenedor amarillo, y lo orgánico en el marrón."
+      },
+      "en": "First, the rubbish. You have to put plastic in the yellow bin and organic waste in the brown one.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord, ho faré. Has de dir-me on van les escombraries?",
+            "es": "De acuerdo, lo haré. ¿Me tienes que decir dónde van las basuras?"
+          },
+          "en": "Okay, I'll do it. Do you have to tell me where the rubbish goes?",
+          "next": "bins",
+          "quality": "best",
+          "feedback_en": "Good: 'has de' is the Catalan 'tu must' pattern, the equivalent of the French 'tu dois'."
+        },
+        {
+          "text": {
+            "ca": "Sí, i el vidre?",
+            "es": "Sí, ¿y el vidrio?"
+          },
+          "en": "Yes, and the glass?",
+          "next": "bins",
+          "quality": "ok",
+          "feedback_en": "Good question. Glass goes to the green bin, and in Catalan 'vidre' is close to the French 'verre'."
+        }
+      ]
+    },
+    {
+      "id": "bins",
+      "speaker": "narrator",
+      "text": {
+        "ca": "Al costat de la porta hi ha un full amb els horaris de recollida de la brossa.",
+        "es": "Al lado de la puerta hay una hoja con los horarios de recogida de la basura."
+      },
+      "en": "Next to the door there's a sheet with the bin collection times.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord, ho mirem després.",
+            "es": "De acuerdo, lo miramos después."
+          },
+          "en": "Okay, we'll look at it later.",
+          "next": "kitchen",
+          "quality": "best",
+          "feedback_en": "'Després' is the Catalan 'après', a useful bridge word."
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "speaker": "npc",
+      "text": {
+        "ca": "I la cuina: fem una cosa, cada setmana ens toca a un de nosaltres. Et va bé dimecres?",
+        "es": "Y la cocina: hagamos una cosa, cada semana nos toca a uno de nosotros. ¿Te va bien el miércoles?"
+      },
+      "en": "And the kitchen: let's do this, every week it's one of us. Is Wednesday okay for you?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, dimecres em va bé.",
+            "es": "Sí, el miércoles me va bien."
+          },
+          "en": "Yes, Wednesday suits me.",
+          "next": "guests",
+          "quality": "best",
+          "feedback_en": "Smart. 'Em va bé' is the natural Catalan way to say a time suits you."
+        },
+        {
+          "text": {
+            "ca": "Sí, però els dimarts no puc.",
+            "es": "Sí, pero los martes no puedo."
+          },
+          "en": "Yes, but I can't on Tuesdays.",
+          "next": "guests",
+          "quality": "ok",
+          "feedback_en": "Good. 'Però' is the Catalan 'mais', not 'pero'."
+        }
+      ]
+    },
+    {
+      "id": "guests",
+      "speaker": "npc",
+      "text": {
+        "ca": "Els convidats, avisa'm abans, si us plau. Vull dir que si ve algú a dormir, em dius.",
+        "es": "Los invitados, avísame antes, por favor. Quiero decir que si viene alguien a dormir, me lo dices."
+      },
+      "en": "Guests: please let me know beforehand. I mean, if someone stays over, tell me.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord, ho faré. Llavors, no puc tenir ningú a dormir sense avisar?",
+            "es": "De acuerdo, lo haré. Entonces, ¿no puedo tener a nadie a dormir sin avisar?"
+          },
+          "en": "Okay, I'll do it. So I can't have anyone stay without telling you?",
+          "next": "fridge",
+          "quality": "best",
+          "feedback_en": "Good check. 'Ningú' means 'nobody' and 'llavors' is 'alors' / 'donc'. Confirming the rule out loud is what a good flatmate does."
+        },
+        {
+          "text": {
+            "ca": "Sí, sí, cap problema.",
+            "es": "Sí, sí, ningún problema."
+          },
+          "en": "Yes, yes, no problem.",
+          "next": "fridge",
+          "quality": "ok",
+          "feedback_en": "Relaxed and friendly. 'Cap problema' is the Catalan 'no problem'."
+        },
+        {
+          "text": {
+            "ca": "Vale, tranquil.",
+            "es": "Vale, tranquilo."
+          },
+          "en": "Okay, relax.",
+          "next": "fridge",
+          "quality": "wrong",
+          "feedback_en": "'Vale' and 'tranquilo' are Castilian. Use 'tranquil' and 'd'acord' in Catalan."
+        }
+      ]
+    },
+    {
+      "id": "fridge",
+      "speaker": "npc",
+      "text": {
+        "ca": "I la nevera? Posa el nom a tot el que guardis, d'acord?",
+        "es": "¿Y la nevera? Pon tu nombre en todo lo que guardes, ¿vale?"
+      },
+      "en": "And the fridge? Put your name on everything you store, okay?",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord, ho faré. Gràcies per avisar-me.",
+            "es": "De acuerdo, lo haré. Gracias por avisarme."
+          },
+          "en": "Okay, I'll do it. Thanks for telling me.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Avisar' means to let someone know in advance, close to the French 'prévenir'."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Perfecte, ja ho tenim. Ara et deixo tranquil. Bona nit!",
+        "es": "Perfecto, ya lo tenemos. Ahora te dejo tranquilo. ¡Buenas noches!"
+      },
+      "en": "Perfect, we've got it. I'll leave you in peace now. Good night!",
+      "outcome": "success"
+    }
+  ]
+}

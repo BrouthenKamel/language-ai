@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "it_codice_fiscale",
+  "title_en": "Getting your codice fiscale",
+  "emoji": "🪪",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "admin",
+  "cefr": "A2",
+  "npc_role_en": "Clerk at the tax office (Agenzia delle Entrate) who issues tax codes",
+  "npc_voice": "female",
+  "setting_en": "Ground floor of a provincial tax office. A ticket machine, a line of people, and a clerk behind a glass desk who calls you by your surname.",
+  "goal_en": "Ask for your codice fiscale, show your documents, spell your name, and get the printout.",
+  "culture_note_en": "The codice fiscale is a 16-character tax code that Italians need for almost everything: bank accounts, the doctor, phone contracts, rentals. Clerks in public offices use 'Lei' with adults you do not know, so do the same. Spanish speakers will recognise the logic of an NIE; the codice fiscale is the everyday equivalent you will use far more often.",
+  "key_phrases": [
+    {"text": {"it": "Vorrei il codice fiscale, per favore."}, "en": "I'd like my tax code, please."},
+    {"text": {"it": "Ho un appuntamento alle dieci."}, "en": "I have an appointment at ten."},
+    {"text": {"it": "Ecco il passaporto."}, "en": "Here is my passport."},
+    {"text": {"it": "Il mio cognome è Ruiz."}, "en": "My surname is Ruiz."},
+    {"text": {"it": "Mi scusi, come si scrive?"}, "en": "Sorry, how is it spelled?"},
+    {"text": {"it": "Mi dica, prego."}, "en": "Go ahead, please."}
+  ],
+  "start": "greet",
+  "nodes": [
+    {"id": "greet", "speaker": "npc", "text": {"it": "Buongiorno, dica. Cosa le serve?"}, "en": "Good morning, go ahead. What do you need?",
+     "choices": [
+       {"text": {"it": "Buongiorno. Vorrei il codice fiscale, per favore."}, "en": "Good morning. I'd like my tax code, please.", "next": "docs", "quality": "best", "feedback_en": "Textbook. 'Vorrei' plus the noun is the most useful polite request in Italian. French 'je voudrais' works the same way."},
+       {"text": {"it": "Ho bisogno del codice fiscale."}, "en": "I need the tax code.", "next": "docs", "quality": "ok", "feedback_en": "Correct and clear. 'Avere bisogno di' works like Spanish 'necesitar', but in Italian you always need 'di' after it."},
+       {"text": {"it": "Tengo cita para el código fiscal."}, "en": "I have an appointment for the tax code.", "next": "cita_repair", "quality": "wrong", "feedback_en": "'Cita' is Spanish. In Italian 'appuntamento' means appointment, and 'cita' is not used. Also, 'codice fiscale' is the Italian name, not 'código fiscal'."}
+     ]},
+    {"id": "cita_repair", "speaker": "npc", "text": {"it": "Scusi, un appuntamento? Ce l'ha? Se no, prende il numero e aspetta."}, "en": "Sorry, an appointment? Do you have one? If not, take a number and wait.",
+     "choices": [
+       {"text": {"it": "No, non ho un appuntamento. Prendo il numero, va bene?"}, "en": "No, I don't have an appointment. I'll take a number, is that alright?", "next": "docs", "quality": "best", "feedback_en": "Excellent. Note 'prendere il numero': the Spanish 'coger' also means to take, but in Italy 'prendere' is the everyday verb for taking anything. Avoid 'coger' completely: 'cogliere' means to pick flowers."},
+       {"text": {"it": "Sì, ho un appuntamento alle dieci."}, "en": "Yes, I have an appointment at ten.", "next": "docs", "quality": "ok", "feedback_en": "Fine if you really do have one. 'Ho un appuntamento' is the correct phrase, not 'tengo una cita'."}
+     ]},
+    {"id": "docs", "speaker": "npc", "text": {"it": "Mi serve un documento di identità. Ce l'ha?"}, "en": "I need an identity document. Do you have one?",
+     "choices": [
+       {"text": {"it": "Sì, ecco il passaporto."}, "en": "Yes, here is my passport.", "next": "name", "quality": "best", "feedback_en": "Clear and polite. 'Ecco' is the handy word that comes with handing over anything, like Spanish 'aquí tienes' but shorter."},
+       {"text": {"it": "Scusa, come ti chiami tu?"}, "en": "Sorry, what's your name? (informal)", "next": "tu_repair", "quality": "wrong", "feedback_en": "Here you're addressing a clerk. Switch to 'Lei' ('come si chiama?') and the formal verb forms. Using 'tu' with a public official can sound careless, like tutear a funcionario in Spain."}
+     ]},
+    {"id": "tu_repair", "speaker": "npc", "text": {"it": "Con me usi pure il Lei. Mi dica il nome, per favore."}, "en": "You can use Lei with me. Tell me your name, please.",
+     "choices": [
+       {"text": {"it": "Mi scusi. Il mio nome è Elena Ruiz."}, "en": "Sorry. My name is Elena Ruiz.", "next": "name", "quality": "best", "feedback_en": "Perfect repair. Apologising with 'mi scusi' and giving the name immediately is exactly right."},
+       {"text": {"it": "Ah, scusi. Elena Ruiz."}, "en": "Oh, sorry. Elena Ruiz.", "next": "name", "quality": "ok", "feedback_en": "Short and fine. 'Scusi' with 'Lei' is the Italian formal apology."}
+     ]},
+    {"id": "name", "speaker": "npc", "text": {"it": "Mi dica il cognome e il nome, e la data di nascita."}, "en": "Tell me your surname and first name, and your date of birth.",
+     "choices": [
+       {"text": {"it": "Il mio cognome è Ruiz, il nome è Elena."}, "en": "My surname is Ruiz, my first name is Elena.", "next": "spell", "quality": "best", "feedback_en": "Italian forms do it surname first in official contexts. 'Cognome' is the word to remember, and it's close to French 'nom de famille' but shorter."},
+       {"text": {"it": "Me llamo Elena Ruiz, nací en Madrid."}, "en": "My name is Elena Ruiz, I was born in Madrid.", "next": "name_repair", "quality": "wrong", "feedback_en": "The Spanish 'me llamo' and 'nací' won't work here. Use 'il mio nome è' and 'sono nata a'. The Italian officials will ask for the surname first."}
+     ]},
+    {"id": "name_repair", "speaker": "npc", "text": {"it": "Non ho capito. Il cognome? E poi il nome, e dove è nata?"}, "en": "I didn't understand. The surname? And then the first name, and where were you born?",
+     "choices": [
+       {"text": {"it": "Scusi. Il cognome è Ruiz. Sono nata a Madrid."}, "en": "Sorry. The surname is Ruiz. I was born in Madrid.", "next": "spell", "quality": "best", "feedback_en": "This is the repair structure you want: apologise, restate the key data in Italian, then move on. 'Sono nata' with a female ending is correct for a woman speaking about herself."},
+       {"text": {"it": "Ruiz, Elena, Madrid."}, "en": "Ruiz, Elena, Madrid.", "next": "spell", "quality": "ok", "feedback_en": "Efficient, and clerks accept it. Full sentences sound more natural in person, but lists are fine when you're nervous."}
+     ]},
+    {"id": "spell", "speaker": "npc", "text": {"it": "Mi scusi, come si scrive Ruiz? Con la zeta o con la esse?"}, "en": "Sorry, how is Ruiz spelled? With a z or an s?",
+     "choices": [
+       {"text": {"it": "R, U, I, Z. Con la zeta."}, "en": "R, U, I, Z. With a z.", "next": "code", "quality": "best", "feedback_en": "Italian spelling-out uses the letter names: 'zeta', 'esse', 'vu', 'acca'. Spell slowly; these clerks type fast and they care about accuracy."},
+       {"text": {"it": "Con la z de zapato."}, "en": "With the z from zapato.", "next": "code", "quality": "ok", "feedback_en": "Clear, but Italian clerks prefer the letter name 'zeta'. Mixing in Spanish words is understood, but it sounds less natural."}
+     ]},
+    {"id": "code", "speaker": "narrator", "text": {"it": "La funzionaria batte sulla tastiera. Dopo qualche minuto stampa il foglio."}, "en": "The clerk types on her keyboard. After a few minutes she prints the sheet.",
+     "choices": [
+       {"text": {"it": "Grazie mille. Buona giornata!"}, "en": "Thanks very much. Have a good day!", "next": "end_ok", "quality": "best", "feedback_en": "Natural closing. 'Buona giornata' is the everyday goodbye in offices and shops."},
+       {"text": {"it": "Grazie. Ecco il foglio, quanto costa?"}, "en": "Thanks. Here's the sheet, how much does it cost?", "next": "end_ok", "quality": "ok", "feedback_en": "Correct, but the clerk is already moving on. Thanking and leaving is the more natural close; save your questions for things you actually don't understand."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Ecco il suo codice fiscale. Arrivederci, buona giornata!"}, "en": "Here is your tax code. Goodbye, have a good day!", "outcome": "success"}
+  ]
+}

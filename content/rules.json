@@ -1,0 +1,1696 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {
+      "id": "fr_tion_es",
+      "title": "French -tion ↔ Spanish -ción",
+      "from_lang": "fr",
+      "to_lang": "es",
+      "pattern": "tion$",
+      "replacement": "ción",
+      "explanation_md": "Both come from Latin -tio, -tionis, so French -tion almost always becomes Spanish -ción on the same stem, with an accent added. For an unknown -tion word, drop -tion and add -ción. Doubled consonants in French (attention) are usually simplified in Spanish, so check those by hand.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "nation",
+          "target": "nación",
+          "gloss_en": "nation",
+          "exception": false
+        },
+        {
+          "source": "information",
+          "target": "información",
+          "gloss_en": "information",
+          "exception": false
+        },
+        {
+          "source": "action",
+          "target": "acción",
+          "gloss_en": "action",
+          "exception": false
+        },
+        {
+          "source": "section",
+          "target": "sección",
+          "gloss_en": "section",
+          "exception": false
+        },
+        {
+          "source": "question",
+          "target": "cuestión",
+          "gloss_en": "question",
+          "exception": true
+        },
+        {
+          "source": "attention",
+          "target": "atención",
+          "gloss_en": "attention",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_tion_it",
+      "title": "French -tion ↔ Italian -zione",
+      "from_lang": "fr",
+      "to_lang": "it",
+      "pattern": "tion$",
+      "replacement": "zione",
+      "explanation_md": "The Latin -tio gives French -tion and Italian -zione, so the same stem usually works. Replace -tion with -zione and the word is often right. Watch the consonant before -tion: section becomes sezione, not seczione, so check those words directly.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "nation",
+          "target": "nazione",
+          "gloss_en": "nation",
+          "exception": false
+        },
+        {
+          "source": "information",
+          "target": "informazione",
+          "gloss_en": "information",
+          "exception": false
+        },
+        {
+          "source": "action",
+          "target": "azione",
+          "gloss_en": "action",
+          "exception": true
+        },
+        {
+          "source": "attention",
+          "target": "attenzione",
+          "gloss_en": "attention",
+          "exception": false
+        },
+        {
+          "source": "section",
+          "target": "sezione",
+          "gloss_en": "section",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_tion_ca",
+      "title": "French -tion ↔ Catalan -ció",
+      "from_lang": "fr",
+      "to_lang": "ca",
+      "pattern": "tion$",
+      "replacement": "ció",
+      "explanation_md": "French -tion and Catalan -ció both come from Latin -tio, so the stem is usually shared. Replace -tion with -ció for an unknown word. Catalan keeps the French spelling of the stem in most cases, but double consonants are simplified, as in atenció.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "nation",
+          "target": "nació",
+          "gloss_en": "nation",
+          "exception": false
+        },
+        {
+          "source": "information",
+          "target": "informació",
+          "gloss_en": "information",
+          "exception": false
+        },
+        {
+          "source": "action",
+          "target": "acció",
+          "gloss_en": "action",
+          "exception": false
+        },
+        {
+          "source": "section",
+          "target": "secció",
+          "gloss_en": "section",
+          "exception": false
+        },
+        {
+          "source": "attention",
+          "target": "atenció",
+          "gloss_en": "attention",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_te_es",
+      "title": "French -té ↔ Spanish -dad",
+      "from_lang": "fr",
+      "to_lang": "es",
+      "pattern": "té$",
+      "replacement": "dad",
+      "explanation_md": "French -té and Spanish -dad both come from Latin -tas, -tatis. Replace -té with -dad, but note that the Spanish stem sometimes changes (sociedad, calidad) and the rule then fails. Use it as a first guess and check the stem.",
+      "reliability": "medium",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "université",
+          "target": "universidad",
+          "gloss_en": "university",
+          "exception": false
+        },
+        {
+          "source": "réalité",
+          "target": "realidad",
+          "gloss_en": "reality",
+          "exception": false
+        },
+        {
+          "source": "société",
+          "target": "sociedad",
+          "gloss_en": "society",
+          "exception": false
+        },
+        {
+          "source": "qualité",
+          "target": "calidad",
+          "gloss_en": "quality",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_te_it",
+      "title": "French -té ↔ Italian -tà",
+      "from_lang": "fr",
+      "to_lang": "it",
+      "pattern": "té$",
+      "replacement": "tà",
+      "explanation_md": "French -té, Italian -tà and Latin -tas all share the same ending. Replace the French -té with -tà and the word is usually correct, with the accent on the final vowel. Irregular stems such as réalité (realtà) break the pattern.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "université",
+          "target": "università",
+          "gloss_en": "university",
+          "exception": false
+        },
+        {
+          "source": "société",
+          "target": "società",
+          "gloss_en": "society",
+          "exception": false
+        },
+        {
+          "source": "qualité",
+          "target": "qualità",
+          "gloss_en": "quality",
+          "exception": false
+        },
+        {
+          "source": "liberté",
+          "target": "libertà",
+          "gloss_en": "freedom",
+          "exception": false
+        },
+        {
+          "source": "réalité",
+          "target": "realtà",
+          "gloss_en": "reality",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_te_ca",
+      "title": "French -té ↔ Catalan -tat",
+      "from_lang": "fr",
+      "to_lang": "ca",
+      "pattern": "té$",
+      "replacement": "tat",
+      "explanation_md": "French -té and Catalan -tat both descend from Latin -tatem, so the Catalan form is usually the French one with -tat. Replace -té with -tat for an unknown word. Words with a different Catalan root, such as beauté, need the dictionary.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "université",
+          "target": "universitat",
+          "gloss_en": "university",
+          "exception": false
+        },
+        {
+          "source": "réalité",
+          "target": "realitat",
+          "gloss_en": "reality",
+          "exception": false
+        },
+        {
+          "source": "société",
+          "target": "societat",
+          "gloss_en": "society",
+          "exception": false
+        },
+        {
+          "source": "qualité",
+          "target": "qualitat",
+          "gloss_en": "quality",
+          "exception": false
+        },
+        {
+          "source": "beauté",
+          "target": "bellesa",
+          "gloss_en": "beauty",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_eux_es",
+      "title": "French -eux ↔ Spanish -oso",
+      "from_lang": "fr",
+      "to_lang": "es",
+      "pattern": "eux$",
+      "replacement": "oso",
+      "explanation_md": "French -eux comes from Latin -osus, the same root as Spanish -oso. Replace -eux with -oso for adjectives describing qualities, such as delicioso or curioso. Some words take a different Spanish root (peligroso, nervioso) and must be learned.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "délicieux",
+          "target": "delicioso",
+          "gloss_en": "delicious",
+          "exception": false
+        },
+        {
+          "source": "curieux",
+          "target": "curioso",
+          "gloss_en": "curious",
+          "exception": false
+        },
+        {
+          "source": "précieux",
+          "target": "precioso",
+          "gloss_en": "precious",
+          "exception": false
+        },
+        {
+          "source": "nerveux",
+          "target": "nervioso",
+          "gloss_en": "nervous",
+          "exception": true
+        },
+        {
+          "source": "dangereux",
+          "target": "peligroso",
+          "gloss_en": "dangerous",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_eux_it",
+      "title": "French -eux ↔ Italian -oso",
+      "from_lang": "fr",
+      "to_lang": "it",
+      "pattern": "eux$",
+      "replacement": "oso",
+      "explanation_md": "The Latin -osus root gives French -eux and Italian -oso, so adjectives match on the stem. Replace -eux with -oso and check the result. Some Italian adjectives use another root (delizioso, prezioso, pericoloso), so treat those as exceptions.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "curieux",
+          "target": "curioso",
+          "gloss_en": "curious",
+          "exception": false
+        },
+        {
+          "source": "nerveux",
+          "target": "nervoso",
+          "gloss_en": "nervous",
+          "exception": false
+        },
+        {
+          "source": "délicieux",
+          "target": "delizioso",
+          "gloss_en": "delicious",
+          "exception": true
+        },
+        {
+          "source": "précieux",
+          "target": "prezioso",
+          "gloss_en": "precious",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_eux_ca",
+      "title": "French -eux ↔ Catalan -ós",
+      "from_lang": "fr",
+      "to_lang": "ca",
+      "pattern": "eux$",
+      "replacement": "ós",
+      "explanation_md": "French -eux and Catalan -ós both come from Latin -osus. Replace -eux with -ós and add the accent to get the Catalan adjective. It works for most descriptive adjectives, but words like nerviós use a different stem.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "curieux",
+          "target": "curiós",
+          "gloss_en": "curious",
+          "exception": false
+        },
+        {
+          "source": "délicieux",
+          "target": "deliciós",
+          "gloss_en": "delicious",
+          "exception": false
+        },
+        {
+          "source": "précieux",
+          "target": "preciós",
+          "gloss_en": "precious",
+          "exception": false
+        },
+        {
+          "source": "nerveux",
+          "target": "nerviós",
+          "gloss_en": "nervous",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_ique_es",
+      "title": "French -ique ↔ Spanish -ico",
+      "from_lang": "fr",
+      "to_lang": "es",
+      "pattern": "ique$",
+      "replacement": "ico",
+      "explanation_md": "French -ique and Spanish -ico both come from Greek -ikos through Latin -icus. Replace -ique with -ico and add an accent on the stressed vowel where Spanish needs one. The ch of French words like technique becomes c in Spanish, which is where the rule breaks.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "politique",
+          "target": "político",
+          "gloss_en": "political",
+          "exception": false
+        },
+        {
+          "source": "économique",
+          "target": "económico",
+          "gloss_en": "economic",
+          "exception": false
+        },
+        {
+          "source": "historique",
+          "target": "histórico",
+          "gloss_en": "historical",
+          "exception": false
+        },
+        {
+          "source": "technique",
+          "target": "técnico",
+          "gloss_en": "technical",
+          "exception": true
+        },
+        {
+          "source": "pratique",
+          "target": "práctico",
+          "gloss_en": "practical",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_ique_it",
+      "title": "French -ique ↔ Italian -ico",
+      "from_lang": "fr",
+      "to_lang": "it",
+      "pattern": "ique$",
+      "replacement": "ico",
+      "explanation_md": "The Greek -ikos suffix became French -ique and Italian -ico. Replace -ique with -ico for an unknown adjective. Words where Italian uses an entirely different root (storico, tecnico) need to be learned separately.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "politique",
+          "target": "politico",
+          "gloss_en": "political",
+          "exception": false
+        },
+        {
+          "source": "économique",
+          "target": "economico",
+          "gloss_en": "economic",
+          "exception": false
+        },
+        {
+          "source": "pratique",
+          "target": "pratico",
+          "gloss_en": "practical",
+          "exception": false
+        },
+        {
+          "source": "historique",
+          "target": "storico",
+          "gloss_en": "historical",
+          "exception": true
+        },
+        {
+          "source": "technique",
+          "target": "tecnico",
+          "gloss_en": "technical",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_ique_ca",
+      "title": "French -ique ↔ Catalan -ic",
+      "from_lang": "fr",
+      "to_lang": "ca",
+      "pattern": "ique$",
+      "replacement": "ic",
+      "explanation_md": "Catalan -ic is the same Greek-Latin suffix as French -ique, with the final -e dropped. Replace -ique with -ic. Catalan spelling marks the stressed vowel with an accent in some words (polític, històric), but the letters match.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "politique",
+          "target": "polític",
+          "gloss_en": "political",
+          "exception": false
+        },
+        {
+          "source": "économique",
+          "target": "econòmic",
+          "gloss_en": "economic",
+          "exception": false
+        },
+        {
+          "source": "historique",
+          "target": "històric",
+          "gloss_en": "historical",
+          "exception": false
+        },
+        {
+          "source": "technique",
+          "target": "tècnic",
+          "gloss_en": "technical",
+          "exception": true
+        },
+        {
+          "source": "pratique",
+          "target": "pràctic",
+          "gloss_en": "practical",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_aire_es",
+      "title": "French -aire ↔ Spanish -ario",
+      "from_lang": "fr",
+      "to_lang": "es",
+      "pattern": "aire$",
+      "replacement": "ario",
+      "explanation_md": "French -aire and Spanish -ario both come from Latin -arius. Replace -aire with -ario for an unknown noun or adjective. Words where Spanish has a different form (diccionario) are rare, but learners should check words of learned, technical kind.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "salaire",
+          "target": "salario",
+          "gloss_en": "salary",
+          "exception": false
+        },
+        {
+          "source": "solitaire",
+          "target": "solitario",
+          "gloss_en": "solitary",
+          "exception": false
+        },
+        {
+          "source": "ordinaire",
+          "target": "ordinario",
+          "gloss_en": "ordinary",
+          "exception": false
+        },
+        {
+          "source": "secrétaire",
+          "target": "secretario",
+          "gloss_en": "secretary",
+          "exception": false
+        },
+        {
+          "source": "dictionnaire",
+          "target": "diccionario",
+          "gloss_en": "dictionary",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_aire_it",
+      "title": "French -aire ↔ Italian -ario",
+      "from_lang": "fr",
+      "to_lang": "it",
+      "pattern": "aire$",
+      "replacement": "ario",
+      "explanation_md": "Latin -arius gives French -aire and Italian -ario. Replace -aire with -ario for many adjectives and nouns. Some nouns have a different Italian root (segretario, dizionario), so use the rule only as a first guess.",
+      "reliability": "medium",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "salaire",
+          "target": "salario",
+          "gloss_en": "salary",
+          "exception": false
+        },
+        {
+          "source": "solitaire",
+          "target": "solitario",
+          "gloss_en": "solitary",
+          "exception": false
+        },
+        {
+          "source": "ordinaire",
+          "target": "ordinario",
+          "gloss_en": "ordinary",
+          "exception": false
+        },
+        {
+          "source": "secrétaire",
+          "target": "segretario",
+          "gloss_en": "secretary",
+          "exception": true
+        },
+        {
+          "source": "dictionnaire",
+          "target": "dizionario",
+          "gloss_en": "dictionary",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_aire_ca",
+      "title": "French -aire ↔ Catalan -ari",
+      "from_lang": "fr",
+      "to_lang": "ca",
+      "pattern": "aire$",
+      "replacement": "ari",
+      "explanation_md": "Catalan -ari and French -aire both come from Latin -arius, with the final vowel dropped in Catalan. Replace -aire with -ari for an unknown noun or adjective. Dictionnaire is one of the exceptions because Catalan uses diccionari.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "salaire",
+          "target": "salari",
+          "gloss_en": "salary",
+          "exception": false
+        },
+        {
+          "source": "solitaire",
+          "target": "solitari",
+          "gloss_en": "solitary",
+          "exception": false
+        },
+        {
+          "source": "ordinaire",
+          "target": "ordinari",
+          "gloss_en": "ordinary",
+          "exception": false
+        },
+        {
+          "source": "secrétaire",
+          "target": "secretari",
+          "gloss_en": "secretary",
+          "exception": false
+        },
+        {
+          "source": "dictionnaire",
+          "target": "diccionari",
+          "gloss_en": "dictionary",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_eur_es",
+      "title": "French -eur ↔ Spanish -or",
+      "from_lang": "fr",
+      "to_lang": "es",
+      "pattern": "eur$",
+      "replacement": "or",
+      "explanation_md": "French -eur and Spanish -or both come from Latin -or, -orem. Replace -eur with -or to get agent nouns such as actor or autor. Words with a different vowel in the stem, such as couleur (color), are exceptions.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "acteur",
+          "target": "actor",
+          "gloss_en": "actor",
+          "exception": false
+        },
+        {
+          "source": "docteur",
+          "target": "doctor",
+          "gloss_en": "doctor",
+          "exception": false
+        },
+        {
+          "source": "auteur",
+          "target": "autor",
+          "gloss_en": "author",
+          "exception": false
+        },
+        {
+          "source": "moteur",
+          "target": "motor",
+          "gloss_en": "engine",
+          "exception": false
+        },
+        {
+          "source": "couleur",
+          "target": "color",
+          "gloss_en": "colour",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_eur_it",
+      "title": "French -eur ↔ Italian -ore",
+      "from_lang": "fr",
+      "to_lang": "it",
+      "pattern": "eur$",
+      "replacement": "ore",
+      "explanation_md": "French -eur and Italian -ore come from the same Latin -orem ending. Replace -eur with -ore for an unknown noun, then check the stem. Some Italian nouns change the stem (attore, dottore, colore), so the rule fails on those.",
+      "reliability": "medium",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "auteur",
+          "target": "autore",
+          "gloss_en": "author",
+          "exception": false
+        },
+        {
+          "source": "moteur",
+          "target": "motore",
+          "gloss_en": "engine",
+          "exception": false
+        },
+        {
+          "source": "acteur",
+          "target": "attore",
+          "gloss_en": "actor",
+          "exception": true
+        },
+        {
+          "source": "docteur",
+          "target": "dottore",
+          "gloss_en": "doctor",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_eur_ca",
+      "title": "French -eur ↔ Catalan -or",
+      "from_lang": "fr",
+      "to_lang": "ca",
+      "pattern": "eur$",
+      "replacement": "or",
+      "explanation_md": "Catalan -or and French -eur both come from Latin -or, -orem, so most agent and object nouns match. Replace -eur with -or for an unknown word. The stem vowel can differ, as in color for couleur, so learn those.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "acteur",
+          "target": "actor",
+          "gloss_en": "actor",
+          "exception": false
+        },
+        {
+          "source": "auteur",
+          "target": "autor",
+          "gloss_en": "author",
+          "exception": false
+        },
+        {
+          "source": "moteur",
+          "target": "motor",
+          "gloss_en": "engine",
+          "exception": false
+        },
+        {
+          "source": "couleur",
+          "target": "color",
+          "gloss_en": "colour",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_eau_it",
+      "title": "French -eau ↔ Italian -ello",
+      "from_lang": "fr",
+      "to_lang": "it",
+      "pattern": "eau$",
+      "replacement": "ello",
+      "explanation_md": "French -eau comes from Latin -ellus, and so does Italian -ello, so some short words match. Replace -eau with -ello for an unknown word, but only as a guess: most -eau nouns use an unrelated Italian word (uccello, castello), so the rule works only for a few adjectives and nouns.",
+      "reliability": "medium",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "beau",
+          "target": "bello",
+          "gloss_en": "beautiful",
+          "exception": false
+        },
+        {
+          "source": "agneau",
+          "target": "agnello",
+          "gloss_en": "lamb",
+          "exception": false
+        },
+        {
+          "source": "château",
+          "target": "castello",
+          "gloss_en": "castle",
+          "exception": true
+        },
+        {
+          "source": "oiseau",
+          "target": "uccello",
+          "gloss_en": "bird",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "fr_ct_it",
+      "title": "French -ct ↔ Italian -tto",
+      "from_lang": "fr",
+      "to_lang": "it",
+      "pattern": "ct$",
+      "replacement": "tto",
+      "explanation_md": "Latin -ctus became French -t in writing and Italian -tto, with the c assimilated. For a French noun or adjective ending in -ct, replace the ending with -tto. It works for technical and formal words, but not for every -ct word.",
+      "reliability": "medium",
+      "category": "cluster",
+      "examples": [
+        {
+          "source": "contact",
+          "target": "contatto",
+          "gloss_en": "contact",
+          "exception": false
+        },
+        {
+          "source": "direct",
+          "target": "diretto",
+          "gloss_en": "direct",
+          "exception": false
+        },
+        {
+          "source": "impact",
+          "target": "impatto",
+          "gloss_en": "impact",
+          "exception": false
+        },
+        {
+          "source": "exact",
+          "target": "esatto",
+          "gloss_en": "exact",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "en_tion_es",
+      "title": "English -tion ↔ Spanish -ción",
+      "from_lang": "en",
+      "to_lang": "es",
+      "pattern": "tion$",
+      "replacement": "ción",
+      "explanation_md": "English -tion comes through French from Latin -tio, -tionis, so it matches Spanish -ción in the same way as French. Replace -tion with -ción for an unknown abstract noun. Words that double a consonant in English (attention, question) need the Spanish spelling checked.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "education",
+          "target": "educación",
+          "gloss_en": "education",
+          "exception": false
+        },
+        {
+          "source": "information",
+          "target": "información",
+          "gloss_en": "information",
+          "exception": false
+        },
+        {
+          "source": "nation",
+          "target": "nación",
+          "gloss_en": "nation",
+          "exception": false
+        },
+        {
+          "source": "question",
+          "target": "cuestión",
+          "gloss_en": "question",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "en_tion_it",
+      "title": "English -tion ↔ Italian -zione",
+      "from_lang": "en",
+      "to_lang": "it",
+      "pattern": "tion$",
+      "replacement": "zione",
+      "explanation_md": "English -tion and Italian -zione share the Latin -tio root, so most abstract nouns match. Replace -tion with -zione for an unknown word. Italian keeps the stem for attention, but question and section are exceptions.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "education",
+          "target": "educazione",
+          "gloss_en": "education",
+          "exception": false
+        },
+        {
+          "source": "nation",
+          "target": "nazione",
+          "gloss_en": "nation",
+          "exception": false
+        },
+        {
+          "source": "attention",
+          "target": "attenzione",
+          "gloss_en": "attention",
+          "exception": false
+        },
+        {
+          "source": "question",
+          "target": "questione",
+          "gloss_en": "question",
+          "exception": true
+        },
+        {
+          "source": "section",
+          "target": "sezione",
+          "gloss_en": "section",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "en_ly_es",
+      "title": "English -ly ↔ Spanish -mente",
+      "from_lang": "en",
+      "to_lang": "es",
+      "pattern": "ly$",
+      "replacement": "mente",
+      "explanation_md": "English -ly adverbs are formed from an adjective in the same way as Spanish -mente, which is from Latin mente, 'in mind'. Replace the -ly with -mente on the adjective stem (general → generalmente). Adjectives ending in -y (easy, happy) take a different Spanish stem and must be learned.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "generally",
+          "target": "generalmente",
+          "gloss_en": "generally",
+          "exception": false
+        },
+        {
+          "source": "normally",
+          "target": "normalmente",
+          "gloss_en": "normally",
+          "exception": false
+        },
+        {
+          "source": "finally",
+          "target": "finalmente",
+          "gloss_en": "finally",
+          "exception": false
+        },
+        {
+          "source": "usually",
+          "target": "usualmente",
+          "gloss_en": "usually",
+          "exception": false
+        },
+        {
+          "source": "easily",
+          "target": "facilmente",
+          "gloss_en": "easily",
+          "exception": true
+        },
+        {
+          "source": "happily",
+          "target": "felizmente",
+          "gloss_en": "happily",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "en_ly_it",
+      "title": "English -ly ↔ Italian -mente",
+      "from_lang": "en",
+      "to_lang": "it",
+      "pattern": "ly$",
+      "replacement": "mente",
+      "explanation_md": "Italian -mente, like Spanish, is formed from the feminine adjective, from Latin mente. Replace -ly with -mente on the adjective stem for regular adverbs (general → generalmente). Adjectives ending in -y or with an irregular stem need a dictionary check.",
+      "reliability": "medium",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "generally",
+          "target": "generalmente",
+          "gloss_en": "generally",
+          "exception": false
+        },
+        {
+          "source": "normally",
+          "target": "normalmente",
+          "gloss_en": "normally",
+          "exception": false
+        },
+        {
+          "source": "finally",
+          "target": "finalmente",
+          "gloss_en": "finally",
+          "exception": false
+        },
+        {
+          "source": "easily",
+          "target": "facilmente",
+          "gloss_en": "easily",
+          "exception": true
+        },
+        {
+          "source": "happily",
+          "target": "felicemente",
+          "gloss_en": "happily",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "en_ty_es",
+      "title": "English -ty ↔ Spanish -dad",
+      "from_lang": "en",
+      "to_lang": "es",
+      "pattern": "ty$",
+      "replacement": "dad",
+      "explanation_md": "English -ty and Spanish -dad both come from Latin -tas, -tatis. Replace -ty with -dad for an abstract noun such as universidad or realidad. Words where the stem changes (city, liberty) need the dictionary, because English 'ty' does not always map to a Spanish -dad.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "university",
+          "target": "universidad",
+          "gloss_en": "university",
+          "exception": false
+        },
+        {
+          "source": "society",
+          "target": "sociedad",
+          "gloss_en": "society",
+          "exception": false
+        },
+        {
+          "source": "reality",
+          "target": "realidad",
+          "gloss_en": "reality",
+          "exception": false
+        },
+        {
+          "source": "city",
+          "target": "ciudad",
+          "gloss_en": "city",
+          "exception": true
+        },
+        {
+          "source": "liberty",
+          "target": "libertad",
+          "gloss_en": "freedom",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "en_ty_it",
+      "title": "English -ty ↔ Italian -tà",
+      "from_lang": "en",
+      "to_lang": "it",
+      "pattern": "ty$",
+      "replacement": "tà",
+      "explanation_md": "English -ty and Italian -tà both come from Latin -tas. Replace -ty with -tà for an abstract noun, which gives forms such as università. Italian keeps the stem for most words, but the vowel before the ending can change (città, realtà).",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "university",
+          "target": "università",
+          "gloss_en": "university",
+          "exception": false
+        },
+        {
+          "source": "society",
+          "target": "società",
+          "gloss_en": "society",
+          "exception": false
+        },
+        {
+          "source": "liberty",
+          "target": "libertà",
+          "gloss_en": "freedom",
+          "exception": false
+        },
+        {
+          "source": "city",
+          "target": "città",
+          "gloss_en": "city",
+          "exception": true
+        },
+        {
+          "source": "reality",
+          "target": "realtà",
+          "gloss_en": "reality",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "en_ty_ca",
+      "title": "English -ty ↔ Catalan -tat",
+      "from_lang": "en",
+      "to_lang": "ca",
+      "pattern": "ty$",
+      "replacement": "tat",
+      "explanation_md": "English -ty and Catalan -tat both come from Latin -tas, -tatis. Replace -ty with -tat for an abstract noun. This works for words like universitat and societat, but city (ciutat) and liberty (llibertat) need the dictionary.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "university",
+          "target": "universitat",
+          "gloss_en": "university",
+          "exception": false
+        },
+        {
+          "source": "society",
+          "target": "societat",
+          "gloss_en": "society",
+          "exception": false
+        },
+        {
+          "source": "reality",
+          "target": "realitat",
+          "gloss_en": "reality",
+          "exception": false
+        },
+        {
+          "source": "city",
+          "target": "ciutat",
+          "gloss_en": "city",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "en_ism_es",
+      "title": "English -ism ↔ Spanish -ismo",
+      "from_lang": "en",
+      "to_lang": "es",
+      "pattern": "ism$",
+      "replacement": "ismo",
+      "explanation_md": "English -ism and Spanish -ismo both come from Greek -ismos. Replace -ism with -ismo for a movement, belief or system, such as capitalismo or optimismo. The rule breaks on words like tourism (turismo), which have a different stem in Spanish.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "capitalism",
+          "target": "capitalismo",
+          "gloss_en": "capitalism",
+          "exception": false
+        },
+        {
+          "source": "socialism",
+          "target": "socialismo",
+          "gloss_en": "socialism",
+          "exception": false
+        },
+        {
+          "source": "optimism",
+          "target": "optimismo",
+          "gloss_en": "optimism",
+          "exception": false
+        },
+        {
+          "source": "terrorism",
+          "target": "terrorismo",
+          "gloss_en": "terrorism",
+          "exception": false
+        },
+        {
+          "source": "tourism",
+          "target": "turismo",
+          "gloss_en": "tourism",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_cion_it",
+      "title": "Spanish -ción ↔ Italian -zione",
+      "from_lang": "es",
+      "to_lang": "it",
+      "pattern": "ción$",
+      "replacement": "zione",
+      "explanation_md": "Spanish -ción and Italian -zione both come from Latin -tio, -tionis. Replace -ción with -zione for an abstract noun such as nación (nazione) or acción (azione). Double consonants (atención → attenzione) and some irregular words (canción → canzone) need the Italian spelling checked.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "nación",
+          "target": "nazione",
+          "gloss_en": "nation",
+          "exception": false
+        },
+        {
+          "source": "información",
+          "target": "informazione",
+          "gloss_en": "information",
+          "exception": false
+        },
+        {
+          "source": "acción",
+          "target": "azione",
+          "gloss_en": "action",
+          "exception": true
+        },
+        {
+          "source": "atención",
+          "target": "attenzione",
+          "gloss_en": "attention",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_cion_ca",
+      "title": "Spanish -ción ↔ Catalan -ció",
+      "from_lang": "es",
+      "to_lang": "ca",
+      "pattern": "ción$",
+      "replacement": "ció",
+      "explanation_md": "Spanish -ción and Catalan -ció come from the same Latin -tio, so the stem is shared. Replace -ción with -ció and the word is usually right in Central Catalan, as in nació and informació. Words like canción (cançó) use a different Catalan stem.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "nación",
+          "target": "nació",
+          "gloss_en": "nation",
+          "exception": false
+        },
+        {
+          "source": "información",
+          "target": "informació",
+          "gloss_en": "information",
+          "exception": false
+        },
+        {
+          "source": "acción",
+          "target": "acció",
+          "gloss_en": "action",
+          "exception": false
+        },
+        {
+          "source": "atención",
+          "target": "atenció",
+          "gloss_en": "attention",
+          "exception": false
+        },
+        {
+          "source": "canción",
+          "target": "cançó",
+          "gloss_en": "song",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_dad_it",
+      "title": "Spanish -dad ↔ Italian -tà",
+      "from_lang": "es",
+      "to_lang": "it",
+      "pattern": "dad$",
+      "replacement": "tà",
+      "explanation_md": "Spanish -dad and Italian -tà both come from Latin -tas, -tatis. Replace -dad with -tà to get forms such as libertà or università. Words where the stem changes (ciudad → città, realidad → realtà) are the exceptions to learn.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "libertad",
+          "target": "libertà",
+          "gloss_en": "freedom",
+          "exception": true
+        },
+        {
+          "source": "universidad",
+          "target": "università",
+          "gloss_en": "university",
+          "exception": false
+        },
+        {
+          "source": "sociedad",
+          "target": "società",
+          "gloss_en": "society",
+          "exception": false
+        },
+        {
+          "source": "ciudad",
+          "target": "città",
+          "gloss_en": "city",
+          "exception": true
+        },
+        {
+          "source": "realidad",
+          "target": "realtà",
+          "gloss_en": "reality",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_dad_ca",
+      "title": "Spanish -dad ↔ Catalan -tat",
+      "from_lang": "es",
+      "to_lang": "ca",
+      "pattern": "dad$",
+      "replacement": "tat",
+      "explanation_md": "Spanish -dad and Catalan -tat come from the same Latin -tatem. Replace -dad with -tat for abstract nouns, as in universitat or realitat. Libertad (llibertat) needs an extra ll, which the rule cannot add.",
+      "reliability": "high",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "ciudad",
+          "target": "ciutat",
+          "gloss_en": "city",
+          "exception": false
+        },
+        {
+          "source": "sociedad",
+          "target": "societat",
+          "gloss_en": "society",
+          "exception": false
+        },
+        {
+          "source": "universidad",
+          "target": "universitat",
+          "gloss_en": "university",
+          "exception": false
+        },
+        {
+          "source": "realidad",
+          "target": "realitat",
+          "gloss_en": "reality",
+          "exception": false
+        },
+        {
+          "source": "libertad",
+          "target": "llibertat",
+          "gloss_en": "freedom",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_ie_it",
+      "title": "Spanish -ie- ↔ Italian -e-",
+      "from_lang": "es",
+      "to_lang": "it",
+      "pattern": "ie",
+      "replacement": "e",
+      "explanation_md": "Spanish diphthong ie from Latin short e often became a plain e in Italian, as in tiempo → tempo and tierra → terra. Replace ie with e in the stem to get a good guess. The rule fails when the ie is not from Latin e (cielo → cielo, siete → sette).",
+      "reliability": "medium",
+      "category": "vowel",
+      "examples": [
+        {
+          "source": "tiempo",
+          "target": "tempo",
+          "gloss_en": "time",
+          "exception": false
+        },
+        {
+          "source": "viento",
+          "target": "vento",
+          "gloss_en": "wind",
+          "exception": false
+        },
+        {
+          "source": "tierra",
+          "target": "terra",
+          "gloss_en": "earth",
+          "exception": false
+        },
+        {
+          "source": "cielo",
+          "target": "cielo",
+          "gloss_en": "sky",
+          "exception": true
+        },
+        {
+          "source": "siete",
+          "target": "sette",
+          "gloss_en": "seven",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_ue_it",
+      "title": "Spanish -ue- ↔ Italian -o-",
+      "from_lang": "es",
+      "to_lang": "it",
+      "pattern": "ue",
+      "replacement": "o",
+      "explanation_md": "Spanish ue from Latin short o often became Italian o, as in puerta → porta and cuerpo → corpo. Replace ue with o to guess the Italian stem. Italian sometimes keeps uo (nuevo → nuovo), so check the vowel for those.",
+      "reliability": "high",
+      "category": "vowel",
+      "examples": [
+        {
+          "source": "puerta",
+          "target": "porta",
+          "gloss_en": "door",
+          "exception": false
+        },
+        {
+          "source": "fuerte",
+          "target": "forte",
+          "gloss_en": "strong",
+          "exception": false
+        },
+        {
+          "source": "cuerpo",
+          "target": "corpo",
+          "gloss_en": "body",
+          "exception": false
+        },
+        {
+          "source": "muerte",
+          "target": "morte",
+          "gloss_en": "death",
+          "exception": false
+        },
+        {
+          "source": "nuevo",
+          "target": "nuovo",
+          "gloss_en": "new",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_ue_ca",
+      "title": "Spanish -ue- ↔ Catalan -o-",
+      "from_lang": "es",
+      "to_lang": "ca",
+      "pattern": "ue",
+      "replacement": "o",
+      "explanation_md": "Some Spanish ue words match a Catalan o, as in puerta → porta, cuerda → corda and huerta → horta. Replace ue with o for a guess. Many Catalan words have a different vowel or stem (fuerte → fort, nuevo → nou), so this rule is only reliable for a few words.",
+      "reliability": "low",
+      "category": "vowel",
+      "examples": [
+        {
+          "source": "puerta",
+          "target": "porta",
+          "gloss_en": "door",
+          "exception": false
+        },
+        {
+          "source": "cuerda",
+          "target": "corda",
+          "gloss_en": "rope",
+          "exception": false
+        },
+        {
+          "source": "huerta",
+          "target": "horta",
+          "gloss_en": "orchard",
+          "exception": false
+        },
+        {
+          "source": "fuerte",
+          "target": "fort",
+          "gloss_en": "strong",
+          "exception": true
+        },
+        {
+          "source": "nuevo",
+          "target": "nou",
+          "gloss_en": "new",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_h_it",
+      "title": "Spanish h- ↔ Italian f-",
+      "from_lang": "es",
+      "to_lang": "it",
+      "pattern": "^h",
+      "replacement": "f",
+      "explanation_md": "Spanish initial h is silent today but comes from Latin f, and Italian keeps the f. Replace the initial h with f to recover the Italian form (humo → fumo, harina → farina, horno → forno). Words where the Latin root was lost or replaced (hijo → figlio, hablar → parlare) are exceptions.",
+      "reliability": "medium",
+      "category": "consonant",
+      "examples": [
+        {
+          "source": "humo",
+          "target": "fumo",
+          "gloss_en": "smoke",
+          "exception": false
+        },
+        {
+          "source": "harina",
+          "target": "farina",
+          "gloss_en": "flour",
+          "exception": false
+        },
+        {
+          "source": "horno",
+          "target": "forno",
+          "gloss_en": "oven",
+          "exception": false
+        },
+        {
+          "source": "hijo",
+          "target": "figlio",
+          "gloss_en": "son",
+          "exception": true
+        },
+        {
+          "source": "hablar",
+          "target": "parlare",
+          "gloss_en": "to speak",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_ll_ca",
+      "title": "Spanish initial ll- ↔ Catalan pl-",
+      "from_lang": "es",
+      "to_lang": "ca",
+      "pattern": "^ll",
+      "replacement": "pl",
+      "explanation_md": "Some Spanish words beginning with ll correspond to Catalan pl-, as in llorar → plorar, from Latin plorare. Replace an initial ll with pl only as a guess. Many words with ll have a different Catalan root (llama → flama, llave → clau), so verify the Catalan word.",
+      "reliability": "low",
+      "category": "consonant",
+      "examples": [
+        {
+          "source": "llorar",
+          "target": "plorar",
+          "gloss_en": "to cry",
+          "exception": false
+        },
+        {
+          "source": "llover",
+          "target": "ploure",
+          "gloss_en": "to rain",
+          "exception": true
+        },
+        {
+          "source": "llama",
+          "target": "flama",
+          "gloss_en": "flame",
+          "exception": true
+        },
+        {
+          "source": "llave",
+          "target": "clau",
+          "gloss_en": "key",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_ll_it",
+      "title": "Spanish ll- ↔ Italian pi-",
+      "from_lang": "es",
+      "to_lang": "it",
+      "pattern": "ll",
+      "replacement": "pi",
+      "explanation_md": "Spanish ll in a word such as llano comes from Latin pl-, which gives Italian pi-, as in llano → piano and lleno → pieno. Replace ll with pi as a guess. Some ll words became Italian ch or gl (llave → chiave) or another root (llover → piovere), so check the Italian word.",
+      "reliability": "medium",
+      "category": "consonant",
+      "examples": [
+        {
+          "source": "llano",
+          "target": "piano",
+          "gloss_en": "flat",
+          "exception": false
+        },
+        {
+          "source": "lleno",
+          "target": "pieno",
+          "gloss_en": "full",
+          "exception": false
+        },
+        {
+          "source": "llover",
+          "target": "piovere",
+          "gloss_en": "to rain",
+          "exception": true
+        },
+        {
+          "source": "llave",
+          "target": "chiave",
+          "gloss_en": "key",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_o_ca",
+      "title": "Spanish final -o ↔ Catalan final consonant",
+      "from_lang": "es",
+      "to_lang": "ca",
+      "pattern": "o$",
+      "replacement": "",
+      "explanation_md": "Catalan dropped the final unstressed -o of many masculine nouns, so gato becomes gat and plato becomes plat. Remove the final o of a masculine Spanish noun to guess its Catalan form. Some words change the stem vowel or consonant (amigo → amic, vino → vi), so check those.",
+      "reliability": "medium",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "gato",
+          "target": "gat",
+          "gloss_en": "cat",
+          "exception": false
+        },
+        {
+          "source": "plato",
+          "target": "plat",
+          "gloss_en": "plate",
+          "exception": false
+        },
+        {
+          "source": "pato",
+          "target": "pat",
+          "gloss_en": "duck",
+          "exception": false
+        },
+        {
+          "source": "vino",
+          "target": "vi",
+          "gloss_en": "wine",
+          "exception": true
+        },
+        {
+          "source": "amigo",
+          "target": "amic",
+          "gloss_en": "friend",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_ct_it",
+      "title": "Spanish -cto ↔ Italian -tto",
+      "from_lang": "es",
+      "to_lang": "it",
+      "pattern": "ct",
+      "replacement": "tt",
+      "explanation_md": "Latin ct became Spanish ct in these words and Italian tt, as in acto → atto and contacto → contatto. Replace ct with tt to guess an Italian word from a Spanish formal or technical noun. The rule fails for words whose Italian root is different (director → direttore needs the ending too).",
+      "reliability": "high",
+      "category": "cluster",
+      "examples": [
+        {
+          "source": "acto",
+          "target": "atto",
+          "gloss_en": "act",
+          "exception": false
+        },
+        {
+          "source": "perfecto",
+          "target": "perfetto",
+          "gloss_en": "perfect",
+          "exception": false
+        },
+        {
+          "source": "contacto",
+          "target": "contatto",
+          "gloss_en": "contact",
+          "exception": false
+        },
+        {
+          "source": "director",
+          "target": "direttore",
+          "gloss_en": "director",
+          "exception": true
+        }
+      ]
+    },
+    {
+      "id": "es_ar_it",
+      "title": "Spanish -ar ↔ Italian -are",
+      "from_lang": "es",
+      "to_lang": "it",
+      "pattern": "ar$",
+      "replacement": "are",
+      "explanation_md": "The Spanish infinitive -ar and the Italian infinitive -are both come from Latin -are. Replace -ar with -are to get the Italian infinitive of a regular verb such as cantar → cantare or mandar → mandare. Many Spanish verbs have an unrelated Italian verb (tomar → prendere, trabajar → lavorare), so only use it as a guess.",
+      "reliability": "medium",
+      "category": "suffix",
+      "examples": [
+        {
+          "source": "cantar",
+          "target": "cantare",
+          "gloss_en": "to sing",
+          "exception": false
+        },
+        {
+          "source": "mandar",
+          "target": "mandare",
+          "gloss_en": "to send",
+          "exception": false
+        },
+        {
+          "source": "pasar",
+          "target": "passare",
+          "gloss_en": "to pass",
+          "exception": true
+        },
+        {
+          "source": "tomar",
+          "target": "prendere",
+          "gloss_en": "to take",
+          "exception": true
+        }
+      ]
+    }
+  ]
+}

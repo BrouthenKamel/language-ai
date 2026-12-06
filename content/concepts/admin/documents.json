@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "theme": "admin",
+  "concepts": [
+    {
+      "id": "admin.passport", "subtheme": "documents", "pos": "noun", "cefr": "A1", "freq": 5, "emoji": "🛂",
+      "gloss_en": "passport", "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "Offices in Spain and Italy often want the original passport, not a phone photo. Keep a photocopy with you as well.",
+      "forms": {
+        "en": {"lemma": "passport"},
+        "fr": {"lemma": "passeport", "gender": "m", "article": "le"},
+        "ar": {"lemma": "جواز السفر", "vocalized": "جَوَاز السَّفَر", "gender": "m"},
+        "es": {"lemma": "pasaporte", "gender": "m", "article": "el", "plural": "pasaportes", "ipa": "pasaˈporte"},
+        "ca": {"lemma": "passaport", "gender": "m", "article": "el", "plural": "passaports", "ipa": "pəsəˈpɔɾt"},
+        "it": {"lemma": "passaporto", "gender": "m", "article": "il", "plural": "passaporti", "ipa": "passaˈpɔrto"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "pasaporte ~ passeport: same French source, Spanish spelled as it sounds."},
+        {"a": "it", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Do you have your passport with you?",
+          "fr": "Vous avez votre passeport sur vous ?",
+          "ar": "هل معك جواز سفرك؟",
+          "es": "¿Tiene usted el [pasaporte] consigo?",
+          "ca": "Porta el [passaport] amb vostè?",
+          "it": "Ha con sé il [passaporto]?"}},
+        {"register": "informal", "text": {
+          "en": "I left my passport at home.",
+          "fr": "J'ai laissé mon passeport à la maison.",
+          "ar": "تركت جواز سفري في البيت.",
+          "es": "Me he dejado el [pasaporte] en casa.",
+          "ca": "M'he deixat el [passaport] a casa.",
+          "it": "Ho lasciato il [passaporto] a casa."}}
+      ]
+    },
+    {
+      "id": "admin.identity_card", "subtheme": "documents", "pos": "noun", "cefr": "A2", "freq": 4, "emoji": "🪪",
+      "gloss_en": "identity card (ID)",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "Spain: the DNI is only for Spanish citizens. As a foreign student you will get an NIE or TIE instead. Italy: the carta d'identità is issued to citizens.",
+      "forms": {
+        "en": {"lemma": "identity card"},
+        "fr": {"lemma": "carte d'identité", "gender": "f", "article": "la"},
+        "ar": {"lemma": "بطاقة الهوية", "vocalized": "بِطَاقَة اَلْهُوِيَّة", "gender": "f"},
+        "es": {"lemma": "DNI", "gender": "m", "article": "el", "plural": "DNI", "ipa": "ˈdeni", "note": "Spain only, for citizens."},
+        "ca": {"lemma": "DNI", "gender": "m", "article": "el", "ipa": "ˈdeni", "note": "Spain only, for citizens."},
+        "it": {"lemma": "carta d'identità", "gender": "f", "article": "la", "plural": "carte d'identità", "ipa": "ˈkarta didentiˈta"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "DNI is an acronym (Documento Nacional de Identidad). Italian says carta d'identità, literally 'identity card'."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Show me your identity card, please.",
+          "fr": "Montrez-moi votre carte d'identité, s'il vous plaît.",
+          "ar": "أرني بطاقة هويتك من فضلك.",
+          "es": "Enséñeme su [DNI], por favor.",
+          "ca": "Ensenyi'm el [DNI], si us plau.",
+          "it": "Mi mostri la [carta d'identità], per favore."}},
+        {"register": "informal", "text": {
+          "en": "I don't have my ID card with me.",
+          "fr": "Je n'ai pas ma carte d'identité sur moi.",
+          "ar": "ليست معي بطاقة هويتي.",
+          "es": "No llevo el [DNI] encima.",
+          "ca": "No porto el [DNI] a sobre.",
+          "it": "Non ho con me la [carta d'identità]."}}
+      ]
+    },
+    {
+      "id": "admin.nie", "subtheme": "documents", "pos": "noun", "cefr": "A2", "freq": 5, "emoji": "🔢",
+      "gloss_en": "NIE (foreigner's identity number, Spain)",
+      "packs": ["spain_paperwork"],
+      "note": "Spain only. The NIE is the number that identifies a foreigner. It appears on the TIE card and on most Spanish forms. Italy has no equivalent; the nearest is the codice fiscale.",
+      "forms": {
+        "en": {"lemma": "foreigner's identity number (NIE)"},
+        "fr": {"lemma": "numéro d'identité d'étranger (NIE)", "gender": "m", "article": "le"},
+        "ar": {"lemma": "رقم هوية الأجانب (NIE)", "vocalized": "رَقْم هُوِيَّة اَلْأَجَانِب", "gender": "m"},
+        "es": {"lemma": "NIE", "gender": "m", "article": "el", "ipa": "ˈnie"},
+        "ca": {"lemma": "NIE", "gender": "m", "article": "el", "ipa": "ˈnie"},
+        "it": {"lemma": "numero di identità per stranieri", "gender": "m", "article": "il", "ipa": "ˈnumero di identiˈta per straˈnjeri", "note": "Not used in Italy. Shown only so you can translate the Spanish term."}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "No Italian equivalent. Italy uses the codice fiscale for most of the same jobs."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "What is your NIE?",
+          "fr": "Quel est votre NIE ?",
+          "ar": "ما هو رقم NIE الخاص بكم؟",
+          "es": "¿Cuál es su [NIE]?",
+          "ca": "Quin és el seu [NIE]?",
+          "it": "In Spagna serve il [NIE] per quasi ogni pratica."}},
+        {"register": "informal", "text": {
+          "en": "I don't have my NIE yet.",
+          "fr": "Je n'ai pas encore mon NIE.",
+          "ar": "ليس عندي رقم NIE بعد.",
+          "es": "Aún no tengo el [NIE].",
+          "ca": "Encara no tinc el [NIE].",
+          "it": "Non ho ancora il [NIE] spagnolo."}}
+      ]
+    },
+    {
+      "id": "admin.tie", "subtheme": "documents", "pos": "noun", "cefr": "A2", "freq": 4, "emoji": "💳",
+      "gloss_en": "TIE (foreigner's residence card, Spain)",
+      "packs": ["spain_paperwork"],
+      "note": "Spain only. The TIE is the physical card issued after your NIE and residence papers are approved. Italy's closest equivalent is the permesso di soggiorno card.",
+      "forms": {
+        "en": {"lemma": "foreigner ID card (TIE)"},
+        "fr": {"lemma": "carte de séjour", "gender": "f", "article": "la"},
+        "ar": {"lemma": "بطاقة هوية الأجانب", "vocalized": "بِطَاقَة هُوِيَّة اَلْأَجَانِب", "gender": "f"},
+        "es": {"lemma": "TIE", "gender": "f", "article": "la", "ipa": "ˈtie", "alt": ["tarjeta de identidad de extranjero"]},
+        "ca": {"lemma": "TIE", "gender": "f", "article": "la", "ipa": "ˈtie", "alt": ["targeta d'identitat d'estranger"]},
+        "it": {"lemma": "permesso di soggiorno", "gender": "m", "article": "il", "ipa": "perˈmesso di sodˈdʒorno", "note": "Italy's card. The Spanish TIE is closest to this, not to the Italian carta d'identità."}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "TIE (Spain) and permesso di soggiorno (Italy) are both residence cards, but they are separate systems."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Have they already given you your TIE?",
+          "fr": "On vous a déjà remis votre carte de séjour ?",
+          "ar": "هل أعطوك بطاقة الإقامة بعد؟",
+          "es": "¿Ya le han entregado la [TIE]?",
+          "ca": "Ja li han lliurat la [TIE]?",
+          "it": "Le hanno già consegnato il [permesso di soggiorno]?"}},
+        {"register": "informal", "text": {
+          "en": "I still haven't collected my TIE.",
+          "fr": "Je n'ai pas encore récupéré ma carte.",
+          "ar": "لم أستلم بطاقتي بعد.",
+          "es": "Todavía no he recogido la [TIE].",
+          "ca": "Encara no he recollit la [TIE].",
+          "it": "Non ho ancora ritirato il [permesso]."}}
+      ]
+    },
+    {
+      "id": "admin.document", "subtheme": "documents", "pos": "noun", "cefr": "A1", "freq": 5, "emoji": "📄",
+      "gloss_en": "document",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "Any official paper. Officials usually ask for originals, and copies if you have them.",
+      "forms": {
+        "en": {"lemma": "document"},
+        "fr": {"lemma": "document", "gender": "m", "article": "le"},
+        "ar": {"lemma": "وثيقة", "vocalized": "وَثِيقَة", "gender": "f"},
+        "es": {"lemma": "documento", "gender": "m", "article": "el", "plural": "documentos", "ipa": "dokuˈmento"},
+        "ca": {"lemma": "document", "gender": "m", "article": "el", "plural": "documents", "ipa": "dukuˈment"},
+        "it": {"lemma": "documento", "gender": "m", "article": "il", "plural": "documenti", "ipa": "dokuˈmento"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate"},
+        {"a": "it", "b": "en", "type": "cognate", "note": "documento ~ document: the same Latin docere / documentum root."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Do you have another document with your name on it?",
+          "fr": "Avez-vous un autre document à votre nom ?",
+          "ar": "هل لديك وثيقة أخرى باسمك؟",
+          "es": "¿Tiene algún otro [documento] con su nombre?",
+          "ca": "Té algun altre [document] amb el seu nom?",
+          "it": "Ha un altro [documento] con il suo nome?"}},
+        {"register": "neutral", "text": {
+          "en": "I'm missing two documents for the appointment.",
+          "fr": "Il me manque deux documents pour le rendez-vous.",
+          "ar": "ينقصني وثيقتان للموعد.",
+          "es": "Me faltan dos [documentos] para la cita.",
+          "ca": "Em falten dos [documents] per a la cita.",
+          "it": "Mi mancano due [documenti] per l'appuntamento."}}
+      ]
+    },
+    {
+      "id": "admin.documentation", "subtheme": "documents", "pos": "noun", "cefr": "B1", "freq": 4, "emoji": "🗂️",
+      "gloss_en": "paperwork (the whole set of documents)",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "The collective word: 'la documentación' is your whole bundle of papers. Italian offices say 'la documentazione' the same way.",
+      "forms": {
+        "en": {"lemma": "paperwork"},
+        "fr": {"lemma": "documentation", "gender": "f", "article": "la"},
+        "ar": {"lemma": "وثائق", "vocalized": "وَثَائِق", "gender": "f"},
+        "es": {"lemma": "documentación", "gender": "f", "article": "la", "ipa": "dokumentaˈθjon"},
+        "ca": {"lemma": "documentació", "gender": "f", "article": "la", "ipa": "dukumənteˈsiu"},
+        "it": {"lemma": "documentazione", "gender": "f", "article": "la", "ipa": "dokumentatˈtsjone"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "I'm sending you the paperwork by email.",
+          "fr": "Je vous envoie la documentation par e-mail.",
+          "ar": "أرسل لكم الوثائق بالبريد الإلكتروني.",
+          "es": "Le envío la [documentación] por correo electrónico.",
+          "ca": "Us envio la [documentació] per correu electrònic.",
+          "it": "Le invio la [documentazione] via email."}},
+        {"register": "neutral", "text": {
+          "en": "You must bring all the original paperwork.",
+          "fr": "Il faut apporter toute la documentation originale.",
+          "ar": "يجب إحضار جميع الوثائق الأصلية.",
+          "es": "Hay que llevar toda la [documentación] original.",
+          "ca": "Cal portar tota la [documentació] original.",
+          "it": "Bisogna portare tutta la [documentazione] originale."}}
+      ]
+    },
+    {
+      "id": "admin.passport_photo", "subtheme": "documents", "pos": "noun", "cefr": "A2", "freq": 3, "emoji": "📷",
+      "gloss_en": "passport-style photo",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "Small ID-size photo with a plain background. Many offices require one; you can get them at photo shops in town.",
+      "forms": {
+        "en": {"lemma": "passport photo"},
+        "fr": {"lemma": "photo d'identité", "gender": "f", "article": "la"},
+        "ar": {"lemma": "صورة للهوية", "vocalized": "صُورَة لِلْهُوِيَّة", "gender": "f"},
+        "es": {"lemma": "foto de carnet", "gender": "f", "article": "la", "plural": "fotos de carnet", "ipa": "ˈfoto de karˈnet", "alt": ["foto carnet"]},
+        "ca": {"lemma": "foto de carnet", "gender": "f", "article": "la", "plural": "fotos de carnet", "ipa": "ˈfɔtu de kərˈnet"},
+        "it": {"lemma": "foto tessera", "gender": "f", "article": "la", "plural": "foto tessera", "ipa": "ˈfɔto tesˈsɛra"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "carnet (ES) and tessera (IT) both mean a small card-sized photo."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I need two recent passport photos.",
+          "fr": "Il me faut deux photos d'identité récentes.",
+          "ar": "أحتاج صورتين شخصيتين حديثتين.",
+          "es": "Necesito dos [fotos de carnet] recientes.",
+          "ca": "Necessito dues [fotos de carnet] recents.",
+          "it": "Mi servono due [foto tessera] recenti."}},
+        {"register": "informal", "text": {
+          "en": "Have you had your photo taken yet?",
+          "fr": "Tu as déjà fait ta photo d'identité ?",
+          "ar": "هل التقطت صورتك الشخصية بالفعل؟",
+          "es": "¿Ya te has hecho la [foto de carnet]?",
+          "ca": "Ja t'has fet la [foto de carnet]?",
+          "it": "Ti sei già fatto la [foto tessera]?"}}
+      ]
+    },
+    {
+      "id": "admin.photocopy", "subtheme": "documents", "pos": "noun", "cefr": "A1", "freq": 4, "emoji": "🖨️",
+      "gloss_en": "photocopy",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "Bring photocopies of everything, and keep the originals in a folder. Many offices have no copier, so copy at home or in a shop beforehand.",
+      "forms": {
+        "en": {"lemma": "photocopy"},
+        "fr": {"lemma": "photocopie", "gender": "f", "article": "la"},
+        "ar": {"lemma": "نسخة مصورة", "vocalized": "نُسْخَة مُصَوَّرَة", "gender": "f"},
+        "es": {"lemma": "fotocopia", "gender": "f", "article": "la", "plural": "fotocopias", "ipa": "fotoˈkopja"},
+        "ca": {"lemma": "fotocòpia", "gender": "f", "article": "la", "plural": "fotocòpies", "ipa": "fudukˈɔpiə"},
+        "it": {"lemma": "fotocopia", "gender": "f", "article": "la", "plural": "fotocopie", "ipa": "fotoˈkɔpja"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Do you have a photocopy of your passport?",
+          "fr": "Vous avez une photocopie de votre passeport ?",
+          "ar": "هل لديك نسخة مصورة من جواز سفرك؟",
+          "es": "¿Tiene una [fotocopia] del pasaporte?",
+          "ca": "Té una [fotocòpia] del passaport?",
+          "it": "Ha una [fotocopia] del passaporto?"}},
+        {"register": "informal", "text": {
+          "en": "I'll make you a photocopy at the café.",
+          "fr": "Je te fais une photocopie au café.",
+          "ar": "سأصنع لك نسخة مصورة في المقهى.",
+          "es": "Te hago una [fotocopia] en el bar.",
+          "ca": "Et faig una [fotocòpia] al bar.",
+          "it": "Ti faccio una [fotocopia] al bar."}}
+      ]
+    },
+    {
+      "id": "admin.original", "subtheme": "documents", "pos": "noun", "cefr": "A2", "freq": 3, "emoji": "📑",
+      "gloss_en": "original (document)",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "Officials want to see the original and usually keep a copy. Do not hand over your only original.",
+      "forms": {
+        "en": {"lemma": "original"},
+        "fr": {"lemma": "original", "gender": "m", "article": "l'"},
+        "ar": {"lemma": "أصل", "vocalized": "أَصْل", "gender": "m"},
+        "es": {"lemma": "original", "gender": "m", "article": "el", "plural": "originales", "ipa": "oɾixiˈnal"},
+        "ca": {"lemma": "original", "gender": "m", "article": "l'", "plural": "originals", "ipa": "uɾiʒiˈnal"},
+        "it": {"lemma": "originale", "gender": "m", "article": "l'", "plural": "originali", "ipa": "oridʒiˈnale"}
+      },
+      "links": [
+        {"a": "es", "b": "en", "type": "cognate", "note": "original is the same word in all three; for documents, 'copia' is the non-original."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I need to see the original, not a copy.",
+          "fr": "Il me faut voir l'original, pas une copie.",
+          "ar": "أحتاج أن أرى الأصل، لا نسخة.",
+          "es": "Necesito ver el [original], no una copia.",
+          "ca": "Necessito veure l'[original], no una còpia.",
+          "it": "Mi serve vedere l'[originale], non una copia."}},
+        {"register": "informal", "text": {
+          "en": "Do you have the original or just the copy?",
+          "fr": "Tu as l'original ou juste la copie ?",
+          "ar": "هل معك الأصل أم النسخة فقط؟",
+          "es": "¿Tienes el [original] o solo la copia?",
+          "ca": "Tens l'[original] o només la còpia?",
+          "it": "Hai l'[originale] o solo la copia?"}}
+      ]
+    },
+    {
+      "id": "admin.certificate", "subtheme": "documents", "pos": "noun", "cefr": "B1", "freq": 4, "emoji": "🏅",
+      "gloss_en": "certificate",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "A certificate is an official statement issued by an office, such as a birth or registration certificate. Ask exactly which one the office needs.",
+      "forms": {
+        "en": {"lemma": "certificate"},
+        "fr": {"lemma": "certificat", "gender": "m", "article": "le"},
+        "ar": {"lemma": "شهادة", "vocalized": "شَهَادَة", "gender": "f"},
+        "es": {"lemma": "certificado", "gender": "m", "article": "el", "plural": "certificados", "ipa": "θeɾtifiˈkaðo"},
+        "ca": {"lemma": "certificat", "gender": "m", "article": "el", "plural": "certificats", "ipa": "sərtifiˈkat"},
+        "it": {"lemma": "certificato", "gender": "m", "article": "il", "plural": "certificati", "ipa": "tʃertifiˈkato"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate"},
+        {"a": "ar", "b": "es", "type": "divergent", "note": "Arabic shahāda means certificate or diploma, but also 'testimony of faith'. In paperwork, the meaning is the certificate."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Could you give me a registration certificate?",
+          "fr": "Pourriez-vous me donner un certificat d'inscription ?",
+          "ar": "هل يمكنك أن تعطيني شهادة تسجيل؟",
+          "es": "¿Me puede dar un [certificado] de empadronamiento?",
+          "ca": "Em pot donar un [certificat] d'empadronament?",
+          "it": "Mi può dare un [certificato] di residenza?"}},
+        {"register": "neutral", "text": {
+          "en": "I have to translate my birth certificate.",
+          "fr": "Je dois traduire mon acte de naissance.",
+          "ar": "عليّ ترجمة شهادة ميلادي.",
+          "es": "Tengo que traducir el [certificado] de nacimiento.",
+          "ca": "He de traduir el [certificat] de naixement.",
+          "it": "Devo tradurre il [certificato] di nascita."}}
+      ]
+    },
+    {
+      "id": "admin.sworn_translation", "subtheme": "documents", "pos": "noun", "cefr": "B1", "freq": 3, "emoji": "🌐",
+      "gloss_en": "certified (sworn) translation",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "A translation certified by an official sworn translator. Foreign documents often need one. Ask who can certify it in your city.",
+      "forms": {
+        "en": {"lemma": "sworn translation"},
+        "fr": {"lemma": "traduction assermentée", "gender": "f", "article": "la"},
+        "ar": {"lemma": "ترجمة معتمدة", "vocalized": "تَرْجَمَة مُعْتَمَدَة", "gender": "f"},
+        "es": {"lemma": "traducción jurada", "gender": "f", "article": "la", "plural": "traducciones juradas", "ipa": "tɾaðukˈθjon xuˈɾaða"},
+        "ca": {"lemma": "traducció jurada", "gender": "f", "article": "la", "plural": "traduccions jurades", "ipa": "trəðukˈsiu ʒuˈɾaðə"},
+        "it": {"lemma": "traduzione giurata", "gender": "f", "article": "la", "plural": "traduzioni giurate", "ipa": "tradutˈtsjone dʒuˈrata"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'jurada' (sworn) and French 'assermentée' (sworn) use different roots."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I need a sworn translation of my degree.",
+          "fr": "J'ai besoin d'une traduction assermentée de mon diplôme.",
+          "ar": "أحتاج ترجمة معتمدة لشهادتي.",
+          "es": "Necesito una [traducción jurada] de mi título.",
+          "ca": "Necessito una [traducció jurada] del meu títol.",
+          "it": "Mi serve una [traduzione giurata] del diploma."}},
+        {"register": "formal", "text": {
+          "en": "Do you have a sworn translation of the document?",
+          "fr": "Vous avez la traduction assermentée du document ?",
+          "ar": "هل لديكم الترجمة المعتمدة للوثيقة؟",
+          "es": "¿Tiene la [traducción jurada] del documento?",
+          "ca": "Té la [traducció jurada] del document?",
+          "it": "Ha la [traduzione giurata] del documento?"}}
+      ]
+    },
+    {
+      "id": "admin.apostille", "subtheme": "documents", "pos": "noun", "cefr": "B2", "freq": 2, "emoji": "🔏",
+      "gloss_en": "apostille (Hague certification stamp)",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "A Hague Convention certificate that makes a foreign public document valid abroad. Ask your home country's authorities whether they issue it.",
+      "forms": {
+        "en": {"lemma": "apostille"},
+        "fr": {"lemma": "apostille", "gender": "f", "article": "l'"},
+        "ar": {"lemma": "أبوستيل", "vocalized": "أَبُوسْتِيل", "gender": "m"},
+        "es": {"lemma": "apostilla", "gender": "f", "article": "la", "plural": "apostillas", "ipa": "apoˈstiʎa"},
+        "ca": {"lemma": "apostil·la", "gender": "f", "article": "l'", "plural": "apostil·les", "ipa": "əpustiʎə"},
+        "it": {"lemma": "apostille", "gender": "f", "article": "l'", "plural": "apostille", "ipa": "apoˈstil"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "it", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Does the document have the Hague apostille?",
+          "fr": "Le document a-t-il l'apostille de La Haye ?",
+          "ar": "هل الوثيقة مصدّقة بأبوستيل لاهاي؟",
+          "es": "¿El documento tiene la [apostilla] de La Haya?",
+          "ca": "El document té l'[apostil·la] de l'Haia?",
+          "it": "Il documento ha l'[apostille] dell'Aia?"}},
+        {"register": "neutral", "text": {
+          "en": "Without the apostille, they won't accept it.",
+          "fr": "Sans l'apostille, ils ne l'acceptent pas.",
+          "ar": "بدون الأبوستيل لن يقبلوه.",
+          "es": "Sin la [apostilla] no lo aceptan.",
+          "ca": "Sense l'[apostil·la] no l'accepten.",
+          "it": "Senza l'[apostille] non lo accettano."}}
+      ]
+    },
+    {
+      "id": "admin.revenue_stamp", "subtheme": "documents", "pos": "noun", "cefr": "B1", "freq": 3, "emoji": "🧾",
+      "gloss_en": "revenue stamp (marca da bollo)",
+      "packs": ["italy_paperwork"],
+      "note": "Italy: a small tax stamp (marca da bollo) is stuck on many official applications. Buy it at a tabaccheria or post office. Spain: this system barely exists; payments are made through the form and a bank.",
+      "forms": {
+        "en": {"lemma": "revenue stamp"},
+        "fr": {"lemma": "timbre fiscal", "gender": "m", "article": "le"},
+        "ar": {"lemma": "طابع ضريبي", "vocalized": "طَابِع ضَرِيبِيّ", "gender": "m"},
+        "es": {"lemma": "timbre fiscal", "gender": "m", "article": "el", "ipa": "ˈtimbɾe fisˈkal"},
+        "ca": {"lemma": "timbre fiscal", "gender": "m", "article": "el", "ipa": "ˈtimbɾə fisˈkal"},
+        "it": {"lemma": "marca da bollo", "gender": "f", "article": "la", "plural": "marche da bollo", "ipa": "ˈmarka da ˈbɔllo"}
+      },
+      "links": [
+        {"a": "it", "b": "es", "type": "divergent", "note": "Italian marca da bollo (stamp) vs Spanish timbre fiscal: the object exists in both but is used differently."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I need a revenue stamp for the application.",
+          "fr": "Il me faut un timbre fiscal pour la demande.",
+          "ar": "أحتاج طابعًا ضريبيًا للطلب.",
+          "es": "Necesito un [timbre fiscal] para la solicitud.",
+          "ca": "Necessito un [timbre fiscal] per a la sol·licitud.",
+          "it": "Mi serve una [marca da bollo] per la domanda."}},
+        {"register": "informal", "text": {
+          "en": "You buy the stamp at a tobacconist's.",
+          "fr": "On achète le timbre au bureau de tabac.",
+          "ar": "تُشترى الطابع من محل التبغ.",
+          "es": "El [timbre] se compra en el estanco.",
+          "ca": "El [timbre] es compra a l'estanc.",
+          "it": "La [marca da bollo] si compra in tabaccheria."}}
+      ]
+    },
+    {
+      "id": "admin.self_certification", "subtheme": "documents", "pos": "noun", "cefr": "B2", "freq": 3, "emoji": "✍️",
+      "gloss_en": "self-certification (signed declaration replacing a certificate)",
+      "packs": ["italy_paperwork"],
+      "note": "Italy: a signed statement replacing some official certificates. Not every office accepts it for every document, so ask first. Spain uses a similar 'declaración responsable'.",
+      "forms": {
+        "en": {"lemma": "self-declaration"},
+        "fr": {"lemma": "auto-certification", "gender": "f", "article": "l'"},
+        "ar": {"lemma": "إقرار ذاتي", "vocalized": "إِقْرَار ذَاتِيّ", "gender": "m"},
+        "es": {"lemma": "declaración responsable", "gender": "f", "article": "la", "plural": "declaraciones responsables", "ipa": "deklaɾaˈθjon resˈponsable"},
+        "ca": {"lemma": "declaració responsable", "gender": "f", "article": "la", "plural": "declaracions responsables", "ipa": "dəkləɾəˈsiu rəspuŋˈsablə"},
+        "it": {"lemma": "autocertificazione", "gender": "f", "article": "l'", "plural": "autocertificazioni", "ipa": "autotʃertifikatˈtsjone"}
+      },
+      "links": [
+        {"a": "it", "b": "es", "type": "divergent", "note": "Italy says autocertificazione. Spain says declaración responsable, which is broader."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Can you submit a self-certification instead of the certificate?",
+          "fr": "Pouvez-vous fournir une auto-certification à la place du certificat ?",
+          "ar": "هل يمكنك تقديم إقرار ذاتي بدلًا من الشهادة؟",
+          "es": "¿Puede presentar una [declaración responsable] en lugar del certificado?",
+          "ca": "Pot presentar una [declaració responsable] en lloc del certificat?",
+          "it": "Può presentare un'[autocertificazione] al posto del certificato?"}},
+        {"register": "neutral", "text": {
+          "en": "I filled in the self-certification and signed it.",
+          "fr": "J'ai rempli l'auto-certification et je l'ai signée.",
+          "ar": "ملأتُ الإقرار الذاتي ووقّعته.",
+          "es": "He rellenado la [declaración responsable] y la he firmado.",
+          "ca": "He omplert la [declaració responsable] i l'he signada.",
+          "it": "Ho compilato l'[autocertificazione] e l'ho firmata."}}
+      ]
+    },
+    {
+      "id": "admin.validity", "subtheme": "documents", "pos": "noun", "cefr": "B1", "freq": 3, "emoji": "⏳",
+      "gloss_en": "validity (how long a document counts)",
+      "packs": ["spain_paperwork", "italy_paperwork"],
+      "note": "Check the validity of each document before you rely on it. Offices often reject expired papers.",
+      "forms": {
+        "en": {"lemma": "validity"},
+        "fr": {"lemma": "validité", "gender": "f", "article": "la"},
+        "ar": {"lemma": "صلاحية", "vocalized": "صَلَاحِيَّة", "gender": "f"},
+        "es": {"lemma": "validez", "gender": "f", "article": "la", "ipa": "baliˈðeθ"},
+        "ca": {"lemma": "validesa", "gender": "f", "article": "la", "ipa": "bəliˈðezə"},
+        "it": {"lemma": "validità", "gender": "f", "article": "la", "ipa": "validiˈta"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate"},
+        {"a": "it", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "How long is this document valid for?",
+          "fr": "Jusqu'à quand ce document est-il valable ?",
+          "ar": "حتى متى هذه الوثيقة صالحة؟",
+          "es": "¿Hasta cuándo tiene [validez] este documento?",
+          "ca": "Fins quan té [validesa] aquest document?",
+          "it": "Fino a quando ha [validità] questo documento?"}},
+        {"register": "neutral", "text": {
+          "en": "The document is no longer valid.",
+          "fr": "Le document n'est plus valable.",
+          "ar": "لم تعد الوثيقة صالحة.",
+          "es": "El documento ya no tiene [validez].",
+          "ca": "El document ja no té [validesa].",
+          "it": "Il documento non ha più [validità]."}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "theme": "leisure",
+  "concepts": [
+    {
+      "id": "leisure.gym",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🏋️",
+      "gloss_en": "gym",
+      "packs": [],
+      "note": "In Spain 'gimnasio' is the everyday word; in Barcelona 'gimnàs'. Italian 'palestra' is the gym, so do not reach for 'palestra' in Spain. A French 'gymnase' is a school sports hall, not a gym.",
+      "forms": {
+        "en": {"lemma": "gym"},
+        "fr": {"lemma": "salle de sport", "gender": "f", "article": "la", "plural": "salles de sport"},
+        "ar": {"lemma": "صالة رياضية", "vocalized": "صَالَة رِيَاضِيَّة", "gender": "f"},
+        "es": {"lemma": "gimnasio", "gender": "m", "article": "el", "plural": "gimnasios", "ipa": "ximˈnasjo"},
+        "ca": {"lemma": "gimnàs", "gender": "m", "article": "el", "plural": "gimnassos", "ipa": "ʒimˈnas"},
+        "it": {"lemma": "palestra", "gender": "f", "article": "la", "plural": "palestre", "ipa": "paˈlɛstra"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "false_friend", "note": "Italian 'palestra' means gym. In Spanish 'palestra' is a literary word for arena or platform. Say 'gimnasio'."},
+        {"a": "fr", "b": "es", "type": "false_friend", "note": "French 'gymnase' is a school sports hall, not a gym. The Spanish 'gimnasio' is the gym."},
+        {"a": "es", "b": "ca", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I go to the gym three days a week.",
+          "fr": "Je vais à la salle de sport trois jours par semaine.",
+          "ar": "أذهب إلى الصالة الرياضية ثلاثة أيام في الأسبوع.",
+          "es": "Voy al [gimnasio] tres días a la semana.",
+          "ca": "Vaig al [gimnàs] tres dies a la setmana.",
+          "it": "Vado in [palestra] tre giorni alla settimana."}},
+        {"register": "informal", "text": {
+          "en": "Is there a gym near home?",
+          "fr": "Il y a une salle de sport près de chez toi ?",
+          "ar": "هل توجد صالة رياضية قريبة من المنزل؟",
+          "es": "¿Hay algún [gimnasio] cerca de casa?",
+          "ca": "Hi ha algun [gimnàs] a prop de casa?",
+          "it": "C'è una [palestra] vicino a casa?"}}
+      ]
+    },
+    {
+      "id": "leisure.join_gym",
+      "subtheme": "sport_gym",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📝",
+      "gloss_en": "to sign up for a gym, to join a gym",
+      "packs": [],
+      "note": "In Spain and Catalonia you 'apuntarse' (or 'apuntar-se') to a gym, which is literally 'to put yourself on the list'. Ask about the monthly fee ('cuota mensual') and whether there is a minimum contract ('permanencia') before you sign.",
+      "forms": {
+        "en": {"lemma": "to join a gym"},
+        "fr": {"lemma": "s'inscrire à la salle de sport"},
+        "ar": {"lemma": "يشترك في الصالة الرياضية", "vocalized": "يَشْتَرِكُ فِي الصَّالَة الرِّيَاضِيَّة"},
+        "es": {"lemma": "apuntarse al gimnasio", "ipa": "apunˈtarse al ximˈnasjo"},
+        "ca": {"lemma": "apuntar-se al gimnàs", "ipa": "əpunˈtaɾsə əl ʒimˈnas"},
+        "it": {"lemma": "iscriversi in palestra", "ipa": "iskriˈvɛrsi in paˈlɛstra"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "The same verb in both: apuntarse / apuntar-se."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian has no 'apuntarsi'. Use 'iscriversi' (to enrol)."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I finally signed up at the gym.",
+          "fr": "Je me suis enfin inscrit à la salle de sport.",
+          "ar": "اشتركت أخيراً في الصالة الرياضية.",
+          "es": "Me he [apuntado al gimnasio] por fin.",
+          "ca": "Finalment m'he [apuntat al gimnàs].",
+          "it": "Mi sono [iscritto in palestra] finalmente."}},
+        {"register": "informal", "text": {
+          "en": "How much does it cost to join the gym?",
+          "fr": "Combien coûte l'inscription à la salle de sport ?",
+          "ar": "كم تكلفة الاشتراك في الصالة الرياضية؟",
+          "es": "¿Cuánto cuesta [apuntarse] al gimnasio?",
+          "ca": "Quant costa [apuntar-se] al gimnàs?",
+          "it": "Quanto costa [iscriversi] in palestra?"}}
+      ]
+    },
+    {
+      "id": "leisure.sport",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🏅",
+      "gloss_en": "sport",
+      "packs": [],
+      "note": "Spanish says 'deporte' (hacer deporte, to do sport). Do not say 'hacer sport'. Catalan 'esport' and Italian 'lo sport' are the same idea.",
+      "forms": {
+        "en": {"lemma": "sport"},
+        "fr": {"lemma": "sport", "gender": "m", "article": "le"},
+        "ar": {"lemma": "رياضة", "vocalized": "رِيَاضَة", "gender": "f"},
+        "es": {"lemma": "deporte", "gender": "m", "article": "el", "plural": "deportes", "ipa": "deˈpoɾte"},
+        "ca": {"lemma": "esport", "gender": "m", "article": "l'", "plural": "esports", "ipa": "əsˈpɔɾt"},
+        "it": {"lemma": "sport", "gender": "m", "article": "lo", "plural": "sport", "ipa": "sport"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish uses 'deporte'; English, French and Italian all say 'sport'. Use 'deporte' in Spanish."},
+        {"a": "es", "b": "ca", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I do sport three times a week.",
+          "fr": "Je fais du sport trois fois par semaine.",
+          "ar": "أمارس الرياضة ثلاث مرات في الأسبوع.",
+          "es": "Hago [deporte] tres veces por semana.",
+          "ca": "Faig [esport] tres cops a la setmana.",
+          "it": "Faccio [sport] tre volte alla settimana."}},
+        {"register": "informal", "text": {
+          "en": "Which sport do you like most?",
+          "fr": "Quel sport tu aimes le plus ?",
+          "ar": "أي رياضة تحب أكثر؟",
+          "es": "¿Qué [deporte] te gusta más?",
+          "ca": "Quin [esport] t'agrada més?",
+          "it": "Quale [sport] ti piace di più?"}}
+      ]
+    },
+    {
+      "id": "leisure.football",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "⚽",
+      "gloss_en": "football, soccer",
+      "packs": [],
+      "note": "In Spain, Catalonia and Italy 'football' means the round-ball game. Italians say 'calcio'; the English 'soccer' is not used. Football is the easiest small-talk topic in Barcelona and in Italy, so know your team.",
+      "forms": {
+        "en": {"lemma": "football", "alt": ["soccer"]},
+        "fr": {"lemma": "football", "gender": "m", "article": "le"},
+        "ar": {"lemma": "كرة القدم", "vocalized": "كُرَة القَدَم", "gender": "f"},
+        "es": {"lemma": "fútbol", "gender": "m", "article": "el", "ipa": "ˈfutβol"},
+        "ca": {"lemma": "futbol", "gender": "m", "article": "el", "ipa": "futˈbɔl"},
+        "it": {"lemma": "calcio", "gender": "m", "article": "il", "ipa": "ˈkaltʃo"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "Same word: fútbol / football."},
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italians say 'calcio' (the old word for kick). 'Il futbol' sounds foreign in Italy."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Do you play football on Sundays?",
+          "fr": "Tu joues au football le dimanche ?",
+          "ar": "هل تلعب كرة القدم أيام الأحد؟",
+          "es": "¿Juegas al [fútbol] los domingos?",
+          "ca": "Jugues a [futbol] els diumenges?",
+          "it": "Giochi a [calcio] la domenica?"}},
+        {"register": "informal", "text": {
+          "en": "Let's watch football at the bar tonight.",
+          "fr": "On regarde le football au bar ce soir ?",
+          "ar": "هيا نشاهد كرة القدم في المقهى الليلة.",
+          "es": "Vamos a ver el [fútbol] en el bar esta noche.",
+          "ca": "Anem a veure el [futbol] al bar aquesta nit.",
+          "it": "Andiamo a vedere il [calcio] al bar stasera."}}
+      ]
+    },
+    {
+      "id": "leisure.fan",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "📣",
+      "gloss_en": "supporter, fan (of a team)",
+      "packs": [],
+      "note": "In Spain a football supporter is an 'aficionado' or, in slang, a 'hincha'. Italian 'tifoso' is the supporter of a team. Use 'tifoso' only for a sports fan in Italy.",
+      "forms": {
+        "en": {"lemma": "fan", "alt": ["supporter"]},
+        "fr": {"lemma": "supporter", "gender": "m", "article": "le"},
+        "ar": {"lemma": "مشجع", "vocalized": "مُشَجِّع", "gender": "m"},
+        "es": {"lemma": "aficionado", "gender": "m", "article": "el", "plural": "aficionados", "ipa": "afiθjoˈnaðo", "alt": ["hincha"]},
+        "ca": {"lemma": "aficionat", "gender": "m", "article": "l'", "plural": "aficionats", "ipa": "əfisjuˈnat"},
+        "it": {"lemma": "tifoso", "gender": "m", "article": "il", "plural": "tifosi", "ipa": "tiˈfozo"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'tifoso' is a team supporter. Spanish has no single twin: 'aficionado' or 'hincha'."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I've supported Barça since I was a kid.",
+          "fr": "Je suis supporter du Barça depuis tout petit.",
+          "ar": "أنا مشجع لبرشلونة منذ طفولتي.",
+          "es": "Soy [aficionado] del Barça desde pequeño.",
+          "ca": "Sóc [aficionat] del Barça des de petit.",
+          "it": "Sono [tifoso] del Barça da bambino."}},
+        {"register": "informal", "text": {
+          "en": "Do you support any team?",
+          "fr": "Tu es supporter d'une équipe ?",
+          "ar": "هل أنت مشجع لأي فريق؟",
+          "es": "¿Eres [aficionado] de algún equipo?",
+          "ca": "Ets [aficionat] a algun equip?",
+          "it": "Sei [tifoso] di qualche squadra?"}}
+      ]
+    },
+    {
+      "id": "leisure.match",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥅",
+      "gloss_en": "match, game (sport)",
+      "packs": [],
+      "note": "Italian 'partita' is the match, but 'partito' is a political party, and Spanish 'partido' also means party in politics. Do not mix them up when you talk about the news.",
+      "forms": {
+        "en": {"lemma": "match", "alt": ["game"]},
+        "fr": {"lemma": "match", "gender": "m", "article": "le"},
+        "ar": {"lemma": "مباراة", "vocalized": "مُبَارَاة", "gender": "f"},
+        "es": {"lemma": "partido", "gender": "m", "article": "el", "plural": "partidos", "ipa": "paɾˈtiðo"},
+        "ca": {"lemma": "partit", "gender": "m", "article": "el", "plural": "partits", "ipa": "pəɾˈtit"},
+        "it": {"lemma": "partita", "gender": "f", "article": "la", "plural": "partite", "ipa": "parˈtita"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'partido' and Italian 'partita' are different words for the same game. Italian 'partito' means political party."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Shall we go to the match on Saturday?",
+          "fr": "On va au match samedi ?",
+          "ar": "هل نذهب إلى المباراة يوم السبت؟",
+          "es": "¿Vamos al [partido] el sábado?",
+          "ca": "Anem al [partit] dissabte?",
+          "it": "Andiamo alla [partita] sabato?"}},
+        {"register": "neutral", "text": {
+          "en": "The match starts at nine.",
+          "fr": "Le match commence à neuf heures.",
+          "ar": "تبدأ المباراة في التاسعة.",
+          "es": "El [partido] empieza a las nueve.",
+          "ca": "El [partit] comença a les nou.",
+          "it": "La [partita] inizia alle nove."}}
+      ]
+    },
+    {
+      "id": "leisure.stadium",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏟️",
+      "gloss_en": "stadium",
+      "packs": [],
+      "note": "Barcelona has two big stadiums: Camp Nou (the Barça ground) and Estadi Olímpic in Montjuïc. In Italy 'lo stadio' is the football ground; the word is the same in all the target languages.",
+      "forms": {
+        "en": {"lemma": "stadium"},
+        "fr": {"lemma": "stade", "gender": "m", "article": "le", "plural": "stades"},
+        "ar": {"lemma": "ملعب", "vocalized": "مَلْعَب", "gender": "m"},
+        "es": {"lemma": "estadio", "gender": "m", "article": "el", "plural": "estadios", "ipa": "esˈtaðjo"},
+        "ca": {"lemma": "estadi", "gender": "m", "article": "l'", "plural": "estadis", "ipa": "esˈtaði"},
+        "it": {"lemma": "stadio", "gender": "m", "article": "lo", "plural": "stadi", "ipa": "ˈstadjo"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The stadium is very close to my flat.",
+          "fr": "Le stade est tout près de chez moi.",
+          "ar": "الملعب قريب جداً من بيتي.",
+          "es": "El [estadio] está muy cerca de mi casa.",
+          "ca": "L'[estadi] és molt a prop de casa.",
+          "it": "Lo [stadio] è molto vicino a casa mia."}},
+        {"register": "neutral", "text": {
+          "en": "What time does the concert start at the stadium?",
+          "fr": "À quelle heure commence le concert au stade ?",
+          "ar": "في أي ساعة يبدأ الحفل في الملعب؟",
+          "es": "¿A qué hora empieza el concierto en el [estadio]?",
+          "ca": "A quina hora comença el concert a l'[estadi]?",
+          "it": "A che ora inizia il concerto allo [stadio]?"}}
+      ]
+    },
+    {
+      "id": "leisure.team",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👥",
+      "gloss_en": "team",
+      "packs": [],
+      "note": "In Italy the sports team is 'la squadra'. 'Equipe' is used more for work or medical teams. In Spain 'el equipo' covers both.",
+      "forms": {
+        "en": {"lemma": "team"},
+        "fr": {"lemma": "équipe", "gender": "f", "article": "l'", "plural": "équipes"},
+        "ar": {"lemma": "فريق", "vocalized": "فَرِيق", "gender": "m"},
+        "es": {"lemma": "equipo", "gender": "m", "article": "el", "plural": "equipos", "ipa": "eˈkipo"},
+        "ca": {"lemma": "equip", "gender": "m", "article": "l'", "plural": "equips", "ipa": "əˈkip"},
+        "it": {"lemma": "squadra", "gender": "f", "article": "la", "plural": "squadre", "ipa": "skwaˈdra"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate"},
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'squadra' is the sports team. 'Equipe' sounds like a work or medical team."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "My team wins almost always.",
+          "fr": "Mon équipe gagne presque toujours.",
+          "ar": "فريقي يفوز في أغلب الأحيان.",
+          "es": "Mi [equipo] gana casi siempre.",
+          "ca": "El meu [equip] guanya quasi sempre.",
+          "it": "La mia [squadra] vince quasi sempre."}},
+        {"register": "informal", "text": {
+          "en": "Which team do you support?",
+          "fr": "Tu supportes quelle équipe ?",
+          "ar": "أي فريق تشجع؟",
+          "es": "¿De qué [equipo] eres?",
+          "ca": "De quin [equip] ets?",
+          "it": "Per quale [squadra] tifi?"}}
+      ]
+    },
+    {
+      "id": "leisure.referee",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🟨",
+      "gloss_en": "referee",
+      "packs": [],
+      "note": "Spanish and Italian stress the first part of the word differently from Catalan; the Catalan 'àrbitre' keeps the accent. In football, a referee who gives a penalty is 'un penal' in Catalan and 'un penalti' in Spanish.",
+      "forms": {
+        "en": {"lemma": "referee"},
+        "fr": {"lemma": "arbitre", "gender": "m", "article": "l'", "plural": "arbitres"},
+        "ar": {"lemma": "حكم", "vocalized": "حَكَم", "gender": "m"},
+        "es": {"lemma": "árbitro", "gender": "m", "article": "el", "plural": "árbitros", "ipa": "ˈaɾβitɾo"},
+        "ca": {"lemma": "àrbitre", "gender": "m", "article": "l'", "plural": "àrbitres", "ipa": "ˈaɾβitɾə"},
+        "it": {"lemma": "arbitro", "gender": "m", "article": "l'", "plural": "arbitri", "ipa": "ˈarbitro"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr", "en"], "source_lang": "la", "form": "arbiter", "gloss": "judge, witness", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The referee gave a doubtful penalty.",
+          "fr": "L'arbitre a sifflé un penalty douteux.",
+          "ar": "أشار الحكم إلى ركلة جزاء مشكوك فيها.",
+          "es": "El [árbitro] pitó un penalti dudoso.",
+          "ca": "L'[àrbitre] va xiular un penal dubtós.",
+          "it": "L'[arbitro] ha fischiato un rigore dubbio."}}
+      ]
+    },
+    {
+      "id": "leisure.swim",
+      "subtheme": "sport_gym",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏊",
+      "gloss_en": "to swim",
+      "packs": [],
+      "note": "Spanish 'nadar' and Catalan 'nedar' are close. Italian 'nuotare' has a different root, so do not guess it from Spanish.",
+      "forms": {
+        "en": {"lemma": "swim"},
+        "fr": {"lemma": "nager"},
+        "ar": {"lemma": "سبح", "vocalized": "سَبَحَ"},
+        "es": {"lemma": "nadar", "ipa": "naˈðaɾ"},
+        "ca": {"lemma": "nedar", "ipa": "nəˈðaɾ"},
+        "it": {"lemma": "nuotare", "ipa": "nwoˈtare"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "partial_cognate", "note": "Both come from Latin verbs for swimming, but Italian 'nuotare' took a different form. Do not guess it."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Can you swim?",
+          "fr": "Tu sais nager ?",
+          "ar": "هل تعرف السباحة؟",
+          "es": "¿Sabes [nadar]?",
+          "ca": "Saps [nedar]?",
+          "it": "Sai [nuotare]?"}},
+        {"register": "neutral", "text": {
+          "en": "Let's go swimming at the beach tomorrow.",
+          "fr": "On va nager à la plage demain.",
+          "ar": "سنذهب للسباحة في الشاطئ غداً.",
+          "es": "Vamos a [nadar] a la playa mañana.",
+          "ca": "Anem a [nedar] a la platja demà.",
+          "it": "Andiamo a [nuotare] al mare domani."}}
+      ]
+    },
+    {
+      "id": "leisure.run",
+      "subtheme": "sport_gym",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏃",
+      "gloss_en": "to run (for exercise)",
+      "packs": [],
+      "note": "'Salir a correr' is to go for a run. In Spain 'correr' also means to hurry, as in 'corre, que llegamos tarde'. Italians say 'fare jogging' or 'correre' for exercise.",
+      "forms": {
+        "en": {"lemma": "run"},
+        "fr": {"lemma": "courir"},
+        "ar": {"lemma": "جرى", "vocalized": "جَرَى"},
+        "es": {"lemma": "correr", "ipa": "koˈreɾ"},
+        "ca": {"lemma": "córrer", "ipa": "ˈkɔɾə"},
+        "it": {"lemma": "correre", "ipa": "ˈkorːere"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate"},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'courir' has a different root. Do not guess from 'correr'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I go running in the park on Tuesdays.",
+          "fr": "Je vais courir dans le parc le mardi.",
+          "ar": "أخرج للجري في الحديقة يوم الثلاثاء.",
+          "es": "Salgo a [correr] por el parque los martes.",
+          "ca": "Surto a [córrer] pel parc els dimarts.",
+          "it": "Esco a [correre] nel parco il martedì."}},
+        {"register": "informal", "text": {
+          "en": "Do you feel like running tomorrow morning?",
+          "fr": "Tu as envie de courir demain matin ?",
+          "ar": "هل تريد الجري صباح الغد؟",
+          "es": "¿Te apetece [correr] mañana por la mañana?",
+          "ca": "Et ve de gust [córrer] demà al matí?",
+          "it": "Ti va di [correre] domani mattina?"}}
+      ]
+    },
+    {
+      "id": "leisure.train",
+      "subtheme": "sport_gym",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "💪",
+      "gloss_en": "to train (for sport)",
+      "packs": [],
+      "note": "In Italian the sports word is 'allenarsi' (to train oneself); 'allenare' is to coach a team. 'Entrenarse' and 'entrenar' are the Spanish and Catalan sports verbs.",
+      "forms": {
+        "en": {"lemma": "train"},
+        "fr": {"lemma": "s'entraîner"},
+        "ar": {"lemma": "يتدرب", "vocalized": "يَتَدَرَّب"},
+        "es": {"lemma": "entrenar", "ipa": "entɾeˈnaɾ"},
+        "ca": {"lemma": "entrenar", "ipa": "əntɾəˈnaɾ"},
+        "it": {"lemma": "allenarsi", "ipa": "alleˈnarsi"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian uses 'allenarsi' for sports training. 'Allenare' is coaching."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I train at the gym on Mondays.",
+          "fr": "Je m'entraîne à la salle le lundi.",
+          "ar": "أتدرب في الصالة يوم الاثنين.",
+          "es": "Me [entreno] en el gimnasio los lunes.",
+          "ca": "Em [entreno] al gimnàs els dilluns.",
+          "it": "Mi [alleno] in palestra il lunedì."}},
+        {"register": "informal", "text": {
+          "en": "When do you train for the race?",
+          "fr": "Quand t'entraînes-tu pour la course ?",
+          "ar": "متى تتدرب للسباق؟",
+          "es": "¿Cuándo [entrenas] para la carrera?",
+          "ca": "Quan [entrenes] per a la cursa?",
+          "it": "Quando [ti alleni] per la corsa?"}}
+      ]
+    },
+    {
+      "id": "leisure.ticket",
+      "subtheme": "sport_gym",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🎫",
+      "gloss_en": "ticket (for a show, match or concert)",
+      "packs": [],
+      "note": "For a show or match say 'entrada' in Spain. For a train or bus ticket say 'billete'. Italian 'biglietto' covers both. French 'entrée' means entrance or starter, not a ticket.",
+      "forms": {
+        "en": {"lemma": "ticket"},
+        "fr": {"lemma": "billet", "gender": "m", "article": "le", "plural": "billets"},
+        "ar": {"lemma": "تذكرة", "vocalized": "تَذْكِرَة", "gender": "f"},
+        "es": {"lemma": "entrada", "gender": "f", "article": "la", "plural": "entradas", "ipa": "enˈtɾaða"},
+        "ca": {"lemma": "entrada", "gender": "f", "article": "l'", "plural": "entrades", "ipa": "ənˈtɾaðə"},
+        "it": {"lemma": "biglietto", "gender": "m", "article": "il", "plural": "biglietti", "ipa": "biʎˈʎetto"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'entrada' is a show ticket; Italian 'biglietto' also covers travel tickets. Spanish uses 'billete' for travel."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I'd like two tickets for the concert.",
+          "fr": "Je voudrais deux billets pour le concert.",
+          "ar": "أريد تذكرتين للحفل.",
+          "es": "Quiero dos [entradas] para el concierto.",
+          "ca": "Vull dues [entrades] per al concert.",
+          "it": "Vorrei due [biglietti] per il concerto."}},
+        {"register": "neutral", "text": {
+          "en": "How much is the ticket?",
+          "fr": "Combien coûte le billet ?",
+          "ar": "كم سعر التذكرة؟",
+          "es": "¿Cuánto cuesta la [entrada]?",
+          "ca": "Quant costa l'[entrada]?",
+          "it": "Quanto costa il [biglietto]?"}}
+      ]
+    }
+  ]
+}

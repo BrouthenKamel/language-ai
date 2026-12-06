@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "id": "es_tapas_friends",
+  "title_en": "Tapas with friends",
+  "emoji": "🍢",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "social",
+  "cefr": "A1",
+  "npc_role_en": "Your Spanish friend Dani, who is ordering for the table",
+  "npc_voice": "male",
+  "setting_en": "Friday night in a crowded tapas bar in Granada. Plates of jamón and olives are on the bar, a free tapa comes with each drink. Dani is your friend from the language exchange, and he wants you to join in the ordering.",
+  "goal_en": "Join the group, order a round of drinks and a few tapas, and say what you like.",
+  "culture_note_en": "In Granada, many bars give a free tapa with each drink, which is a real part of going out. Rounds are often shared, so people say 'una ronda' and take turns paying. You'll hear 'venga' and 'vale' all the time; 'tomar algo' means have a drink. Tú is normal among friends. A little 'salud' or 'chin chin' when the drinks arrive is a nice touch.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "¿Qué pedimos?"
+      },
+      "en": "What shall we order?"
+    },
+    {
+      "text": {
+        "es": "Yo quiero una caña."
+      },
+      "en": "I'd like a small draught beer."
+    },
+    {
+      "text": {
+        "es": "¿Te apetece una ronda?"
+      },
+      "en": "Do you fancy a round?"
+    },
+    {
+      "text": {
+        "es": "Está buenísimo."
+      },
+      "en": "It's really good."
+    },
+    {
+      "text": {
+        "es": "Me toca a mí pagar."
+      },
+      "en": "It's my turn to pay."
+    },
+    {
+      "text": {
+        "es": "¡Salud!"
+      },
+      "en": "Cheers!"
+    }
+  ],
+  "start": "invite",
+  "nodes": [
+    {
+      "id": "invite",
+      "speaker": "npc",
+      "text": {
+        "es": "¡Ey, qué tal! Venga, siéntate, que pedimos algo. ¿Qué te apetece?"
+      },
+      "en": "Hey, how's it going! Come on, sit down, we're ordering something. What do you fancy?",
+      "choices": [
+        {
+          "text": {
+            "es": "¡Hola, Dani! Pues una caña, y lo que vosotros pidáis."
+          },
+          "en": "Hi, Dani! Well, a small beer, and whatever you guys order.",
+          "next": "drinks",
+          "quality": "best",
+          "feedback_en": "Great. 'Lo que vosotros pidáis' uses the vosotros subjunctive with friends, a nice touch in Spain. 'Caña' is a small draught beer, typical of Andalusia."
+        },
+        {
+          "text": {
+            "es": "Yo quiero una cerveza."
+          },
+          "en": "I want a beer.",
+          "next": "drinks",
+          "quality": "ok",
+          "feedback_en": "Fine. In Spain, a 'cerveza' is usually a bottle or a larger glass, so 'una caña' is the local word."
+        },
+        {
+          "text": {
+            "es": "Ey, ¿me puedes decir el menú ya?"
+          },
+          "en": "Hey, can you tell me the menu already?",
+          "next": "rushed",
+          "quality": "wrong",
+          "feedback_en": "Bluntly demanding. Friends in Spain start with a greeting and small talk. Try 'qué tal' and then ask."
+        }
+      ]
+    },
+    {
+      "id": "rushed",
+      "speaker": "npc",
+      "text": {
+        "es": "Jaja, tranquilo, hombre. Primero saluda, que la carta ya llega."
+      },
+      "en": "Ha, relax, mate. First say hello, the menu's coming.",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdona, ¡hola Dani! ¿Qué tal todo?"
+          },
+          "en": "Sorry, hi Dani! How's everything?",
+          "next": "drinks",
+          "quality": "best",
+          "feedback_en": "Perfect repair. 'Qué tal todo' is a warm opener, and 'perdona' fits well between friends. 'Hombre' and 'tranquilo' are casual fillers you'll hear."
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. Aquí se pide la ronda. ¿Pedimos unas cañas y unas tapas? ¿Qué te gusta, carne o pescado?"
+      },
+      "en": "OK. Here we order a round. Shall we get some small beers and some tapas? What do you like, meat or fish?",
+      "choices": [
+        {
+          "text": {
+            "es": "Me gusta todo, pero el pescado me encanta. ¿Te apetece una ronda?"
+          },
+          "en": "I like everything, but I love fish. Do you fancy a round?",
+          "next": "tapas",
+          "quality": "best",
+          "feedback_en": "Great answer. 'Me encanta' (I love) is stronger than 'me gusta' (I like). 'Te apetece' is the way to ask whether someone fancies something."
+        },
+        {
+          "text": {
+            "es": "Lo que sea, me da igual."
+          },
+          "en": "Whatever, I don't mind.",
+          "next": "tapas",
+          "quality": "ok",
+          "feedback_en": "Friendly, but giving a preference makes it easier for the group. 'Me da igual' is useful, but say what you like too."
+        }
+      ]
+    },
+    {
+      "id": "tapas",
+      "speaker": "npc",
+      "text": {
+        "es": "Mira, esto es jamón, aquí las patatas bravas son buenísimas. ¿Pruebas?"
+      },
+      "en": "Look, this is ham, and the patatas bravas here are really good. Want to try them?",
+      "choices": [
+        {
+          "text": {
+            "es": "¡Sí! Está buenísimo. ¿Y esas aceitunas?"
+          },
+          "en": "Yes! It's really good. And those olives?",
+          "next": "payment",
+          "quality": "best",
+          "feedback_en": "Very natural. 'Buenísimo' is the intensifier of 'bueno' and you'll hear it all the time. 'Aceituna' is the olive. It comes from Arabic az-zaytūna, the same root as 'aceite' (oil), so Spanish keeps its Arabic history in the food words."
+        },
+        {
+          "text": {
+            "es": "No, gracias, no me gustan las patatas."
+          },
+          "en": "No thanks, I don't like potatoes.",
+          "next": "payment",
+          "quality": "ok",
+          "feedback_en": "Fine. Being honest is good, but 'no me gustan' is strong. Try 'no me apetece ahora' to soften it."
+        }
+      ]
+    },
+    {
+      "id": "payment",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues luego te toca a ti pagar una ronda, ¿eh? Hoy invito yo."
+      },
+      "en": "Well, then it's your turn to buy a round later, OK? Today I'm treating.",
+      "choices": [
+        {
+          "text": {
+            "es": "¡Gracias, Dani! La próxima me toca a mí. ¡Salud!"
+          },
+          "en": "Thanks, Dani! Next time it's my turn. Cheers!",
+          "next": "tf_ask",
+          "quality": "best",
+          "feedback_en": "Lovely. 'Me toca a mí' (it's my turn) is the phrase for taking your share, and 'invitar' means to treat someone."
+        },
+        {
+          "text": {
+            "es": "Vale, sin problema. ¿Cuánto es?"
+          },
+          "en": "OK, no problem. How much is it?",
+          "next": "tf_ask",
+          "quality": "ok",
+          "feedback_en": "Fine, though it's a bit transactional for friends. It's more natural to thank the person first."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "¡Salud! Esto es lo bueno de Granada, ¿eh?"
+      },
+      "en": "Cheers! This is what's great about Granada, isn't it?",
+      "outcome": "success"
+    },
+    {
+      "id": "tf_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Quieres otra ronda antes de irnos?"
+      },
+      "en": "Do you want another round before we go?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, venga, pero esta la pago yo."
+          },
+          "en": "Yes, come on, but I'll pay for this one.",
+          "next": "tf_close",
+          "quality": "best",
+          "feedback_en": "Good. 'Venga' is the everyday 'come on' with friends."
+        },
+        {
+          "text": {
+            "es": "No, yo ya no bebo más, la verdad."
+          },
+          "en": "No, I don't drink any more, honestly.",
+          "next": "tf_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "tf_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Yo ya voy bien, gracias. Otra vez será."
+          },
+          "en": "I'm fine, thanks. Another time, then.",
+          "next": "tf_close",
+          "quality": "best",
+          "feedback_en": "Soft refusals work well in Spain. 'Otra vez será' is a classic."
+        }
+      ]
+    },
+    {
+      "id": "tf_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Venga, otro día. ¡Hasta la próxima!"
+      },
+      "en": "Come on, another time. See you next time!",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Hasta la próxima' is a warm closer among friends."
+        }
+      ]
+    }
+  ]
+}

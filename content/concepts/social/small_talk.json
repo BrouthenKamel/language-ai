@@ -1,0 +1,176 @@
+{"schema_version":1,"theme":"social","concepts":[
+{"id":"social.how_are_you","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":5,"gloss_en":"how's it going?","packs":["first_72h"],
+"note":"Informal opener with friends. With strangers in Italy use the formal 'Come sta?'. In Spain 'Qué tal?' is also a reply to a greeting.",
+"forms":{
+"en":{"lemma":"How's it going?"},
+"fr":{"lemma":"Ça va ?"},
+"ar":{"lemma":"كيف حالك؟","vocalized":"كَيْفَ حَالُكَ؟"},
+"es":{"lemma":"¿Qué tal?","alt":["¿Cómo estás?"],"ipa":"ˈke ˈtal"},
+"ca":{"lemma":"Què tal?","alt":["Com va?"],"ipa":"ˈkɛ ˈtal"},
+"it":{"lemma":"Come va?","alt":["Come stai?"],"ipa":"ˈkɔme ˈva"}},
+"links":[
+{"a":"ca","b":"es","type":"cognate","note":"'Què tal?' and '¿Qué tal?' are the same phrase in Catalan and Spanish."},
+{"a":"es","b":"it","type":"divergent","note":"Italian 'come va' (how does it go) and Spanish 'qué tal' (how is it) do the same job with different words."}],
+"examples":[
+{"register":"informal","text":{"en":"Hey Marta, how's it going?","fr":"Salut Marta, ça va ?","ar":"مرحباً مارتا! كيف حالك؟","es":"¡Hola, Marta! [¿Qué tal]?","ca":"Hola, Marta! [Què tal]?","it":"Ciao, Marta! [Come va]?"}},
+{"register":"formal","text":{"en":"Good morning, how are you today?","fr":"Bonjour, comment allez-vous aujourd'hui ?","ar":"صباح الخير، كيف حالك اليوم؟","es":"Buenos días, [¿cómo está] usted hoy?","ca":"Bon dia, [com està] avui?","it":"Buongiorno, [come sta] oggi?"}}]},
+
+{"id":"social.good_thanks","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":5,"gloss_en":"good, thanks","packs":["first_72h"],
+"note":"The standard reply to 'how are you'. In Spain you usually add '¿Y tú?' right after.",
+"forms":{
+"en":{"lemma":"Good, thanks"},
+"fr":{"lemma":"Bien, merci"},
+"ar":{"lemma":"بخير، شكراً","vocalized":"بِخَيْرٍ، شُكْرًا"},
+"es":{"lemma":"Bien, gracias","alt":["Muy bien, gracias"],"ipa":"ˈbjen ɣɾaˈθjas"},
+"ca":{"lemma":"Bé, gràcies","alt":["Molt bé, gràcies"],"ipa":"ˈbɛ ˈɡɾasiəs"},
+"it":{"lemma":"Bene, grazie","alt":["Tutto bene, grazie"],"ipa":"ˈbɛne ɡrˈattsje"}},
+"etymology":[{"langs":["es","ca","it","fr"],"source_lang":"la","form":"bene","gloss":"well","confidence":"high"}],
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"'Bien' is the same word in Spanish and French. Free win."},
+{"a":"ca","b":"it","type":"cognate","note":"'Bé' and 'bene' both come from Latin bene."}],
+"examples":[
+{"register":"informal","text":{"en":"Good, thanks. And you?","fr":"Bien, merci. Et toi ?","ar":"بخير، شكراً. وأنت؟","es":"[Bien], gracias. ¿Y tú?","ca":"[Bé], gràcies. I tu?","it":"[Bene], grazie. E tu?"}},
+{"register":"formal","text":{"en":"Very well, thank you, and you?","fr":"Très bien, merci, et vous ?","ar":"بخير والحمد لله، وأنتَ؟","es":"[Muy bien], gracias, ¿y usted?","ca":"[Molt bé], gràcies, i vostè?","it":"[Molto bene], grazie, e Lei?"}}]},
+
+{"id":"social.long_time_no_see","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":4,"gloss_en":"long time no see!","packs":[],
+"note":"Said when you meet someone you have not seen for ages. Spanish 'tiempo' (time) is the same word as Italian 'tempo'.",
+"forms":{
+"en":{"lemma":"Long time no see!"},
+"fr":{"lemma":"Ça fait longtemps !"},
+"ar":{"lemma":"لم أرك منذ زمن!","vocalized":"لَمْ أَرَكَ مُنْذُ زَمَنٍ!"},
+"es":{"lemma":"¡Cuánto tiempo sin verte!","alt":["¡Cuánto tiempo!"],"ipa":"ˈkwanto ˈtjempo sin ˈβeɾte"},
+"ca":{"lemma":"Quant de temps sense veure't!","alt":["Quant de temps!"],"ipa":"kwant də ˈtɛmps"},
+"it":{"lemma":"Quanto tempo!","alt":["Quanto tempo senza vederti!"],"ipa":"ˈkwanto ˈtɛmpo"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"tiempo and tempo both come from Latin tempus."}],
+"examples":[
+{"register":"informal","text":{"en":"Long time no see! How have you been?","fr":"Ça fait longtemps ! Comment ça va ?","ar":"لم أرك منذ زمن! كيف حالك؟","es":"¡[Cuánto tiempo] sin verte! ¿Cómo estás?","ca":"[Quant de temps] sense veure't! Com estàs?","it":"[Quanto tempo]! Come stai?"}},
+{"register":"informal","text":{"en":"Wow, it's been years!","fr":"Ça fait des années !","ar":"يا إلهي، مضت سنوات!","es":"¡Madre mía, [cuánto tiempo]!","ca":"Ostres, [quant de temps]!","it":"Accidenti, [quanto tempo]!"}}]},
+
+{"id":"social.how_was_your_weekend","subtheme":"small_talk","pos":"phrase","cefr":"A2","freq":4,"gloss_en":"how was your weekend?","packs":[],
+"note":"Monday small talk. In Spain the casual short form is 'el finde'. Catalan 'cap de setmana' (head of the week) is the normal word; Italians borrowed 'weekend' from English.",
+"forms":{
+"en":{"lemma":"How was your weekend?"},
+"fr":{"lemma":"Ça s'est bien passé, le week-end ?"},
+"ar":{"lemma":"كيف كانت عطلة نهاية الأسبوع؟","vocalized":"كَيْفَ كَانَتْ عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ؟"},
+"es":{"lemma":"¿Qué tal el fin de semana?","alt":["¿Qué tal el finde?"],"ipa":"ˈke ˈtal el fin de seˈmana"},
+"ca":{"lemma":"Què tal el cap de setmana?","alt":["Com ha anat el cap de setmana?"],"ipa":"kɛ ˈtal əl ˈkap də səˈmanə"},
+"it":{"lemma":"Com è stato il weekend?","alt":["Com è andato il fine settimana?"],"ipa":"kɔm ɛ stˈato il ˈwiːkɛnd"}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"Spanish 'fin de semana' and Catalan 'cap de setmana' are different words for the same thing. Don't mix them."}],
+"examples":[
+{"register":"informal","text":{"en":"Hi! How was your weekend?","fr":"Salut ! Ça s'est bien passé, le week-end ?","ar":"مرحباً! كيف كانت عطلتك؟","es":"¡Hola! ¿[Qué tal el fin de semana]?","ca":"Hola! [Què tal el cap de setmana]?","it":"Ciao! [Com è stato il weekend]?"}},
+{"register":"neutral","text":{"en":"Mine was quiet. And how was your weekend?","fr":"Le mien était calme. Et le tien ?","ar":"عطلتي كانت هادئة. وكيف كانت عطلتك؟","es":"El mío fue tranquilo. ¿[Qué tal el fin de semana]?","ca":"El meu va ser tranquil. [Què tal el cap de setmana]?","it":"Il mio è stato tranquillo. [Com è stato il weekend]?"}}]},
+
+{"id":"social.so_so","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":3,"gloss_en":"so-so","packs":[],
+"note":"A neutral answer to 'how are you?' or 'how was it?'. Avoid 'así así' in Catalan: use 'més o menys'.",
+"forms":{
+"en":{"lemma":"So-so"},
+"fr":{"lemma":"Comme ci comme ça"},
+"ar":{"lemma":"متوسط","vocalized":"مُتَوَسِّطٌ"},
+"es":{"lemma":"Así así","alt":["Más o menos"],"ipa":"ˈasi ˈasi"},
+"ca":{"lemma":"Més o menys","ipa":"ˈmɛs o ˈmenys"},
+"it":{"lemma":"Così così","ipa":"kɔˈzi kɔˈzi"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"así and così both come from Latin sic (thus)."}],
+"examples":[
+{"register":"informal","text":{"en":"How was the exam? So-so.","fr":"Comment s'est passé l'examen ? Comme ci comme ça.","ar":"كيف كان الامتحان؟ متوسط.","es":"¿Qué tal el examen? [Así así].","ca":"Com va l'examen? [Més o menys].","it":"Com è andato l'esame? [Così così]."}},
+{"register":"neutral","text":{"en":"To be honest, I'm doing so-so.","fr":"Bof, comme ci comme ça, honnêtement.","ar":"بصراحة، أنا متوسط الحال.","es":"Pues [así así], la verdad.","ca":"Doncs [més o menys], la veritat.","it":"Beh, [così così], a dire la verità."}}]},
+
+{"id":"social.no_worries","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":4,"gloss_en":"no worries / it's fine","packs":[],
+"note":"The answer to an apology. Don't reply 'de nada' (that means 'you're welcome'). 'No pasa nada' is also a casual 'it's OK' in Spain.",
+"forms":{
+"en":{"lemma":"No worries"},
+"fr":{"lemma":"Pas de souci"},
+"ar":{"lemma":"لا عليك","vocalized":"لَا عَلَيْكَ"},
+"es":{"lemma":"No pasa nada","ipa":"no ˈpasa ˈnaða"},
+"ca":{"lemma":"No passa res","ipa":"nu ˈpasə ˈrɛs"},
+"it":{"lemma":"Non fa niente","alt":["Figurati"],"ipa":"non fa ˈnjɛnte"}},
+"links":[
+{"a":"ca","b":"es","type":"cognate","note":"passa and pasa both come from Latin passare-like roots: pass. Keep 'res' (nothing) for Catalan, not 'nada'."},
+{"a":"es","b":"it","type":"divergent","note":"Spanish 'no pasa nada' (nothing happens) and Italian 'non fa niente' (it does nothing) use different verbs."}],
+"examples":[
+{"register":"informal","text":{"en":"Sorry I'm late! No worries.","fr":"Désolé, je suis en retard ! Pas de souci.","ar":"آسف، أنا متأخر! لا عليك.","es":"¡Perdona, llego tarde! [No pasa nada].","ca":"Perdona, arribo tard! [No passa res].","it":"Scusa, sono in ritardo! [Non fa niente]."}},
+{"register":"neutral","text":{"en":"Sorry I broke your mug. No worries.","fr":"Désolé, j'ai cassé ta tasse. Pas de problème.","ar":"آسف، كسرت كوبك. لا عليك.","es":"Perdona, he roto tu taza. [No pasa nada].","ca":"Perdona, he trencat la teva tassa. [No passa res].","it":"Scusa, ho rotto la tua tazza. [Non fa niente]."}}]},
+
+{"id":"social.have_a_good_one","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":4,"gloss_en":"have a good one!","packs":[],
+"note":"A farewell wish for the day or evening. Spanish 'Que te vaya bien' also wishes luck for something specific.",
+"forms":{
+"en":{"lemma":"Have a good one!"},
+"fr":{"lemma":"Bonne journée !"},
+"ar":{"lemma":"أتمنى لك يوماً سعيداً","vocalized":"أَتَمَنَّى لَكَ يَوْمًا سَعِيدًا"},
+"es":{"lemma":"¡Que te vaya bien!","alt":["¡Que tengas un buen día!"],"ipa":"ke te ˈbaja ˈbjen"},
+"ca":{"lemma":"Que vagi bé!","alt":["Que tingueu un bon dia!"],"ipa":"kə ˈvaʒi ˈbɛ"},
+"it":{"lemma":"Buona giornata!","alt":["Buona serata!"],"ipa":"ˈbwɔna dʒornˈata"}},
+"links":[
+{"a":"fr","b":"it","type":"cognate","note":"journée and giornata both come from Latin diurnum (day)."}],
+"examples":[
+{"register":"informal","text":{"en":"See you Friday! Have a good one!","fr":"À vendredi ! Bonne journée !","ar":"نراك يوم الجمعة! أتمنى لك يوماً سعيداً.","es":"¡Nos vemos el viernes! [¡Que te vaya bien]!","ca":"Ens veiem divendres! [Que vagi bé]!","it":"Ci vediamo venerdì! [Buona giornata]!"}},
+{"register":"neutral","text":{"en":"The baker smiled: 'Have a good one!'","fr":"La boulangère a souri : « Bonne journée ! »","ar":"ابتسمت الخبازة: أتمنى لك يوماً سعيداً.","es":"La panadera sonrió: [¡Que te vaya bien]!","ca":"La forner va somriure: [Que vagi bé]!","it":"Il fornaio sorrise: [Buona giornata]!"}}]},
+
+{"id":"social.congratulations","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":4,"gloss_en":"congratulations!","packs":[],
+"note":"For achievements and news. For birthdays and holidays use 'happy birthday' style wishes. In Spain 'enhorabuena' is for success; 'felicidades' is for birthdays.",
+"forms":{
+"en":{"lemma":"Congratulations!"},
+"fr":{"lemma":"Félicitations !"},
+"ar":{"lemma":"مبروك!","vocalized":"مَبْرُوك!"},
+"es":{"lemma":"¡Enhorabuena!","alt":["¡Felicidades!"],"ipa":"enoɾaˈβwena"},
+"ca":{"lemma":"Felicitats!","alt":["Enhorabona!"],"ipa":"fəlisiˈtats"},
+"it":{"lemma":"Complimenti!","alt":["Congratulazioni!"],"ipa":"kompliˈmɛnti"}},
+"etymology":[{"langs":["ca","fr"],"source_lang":"la","form":"felicitas","gloss":"happiness, good fortune","confidence":"high"}],
+"links":[
+{"a":"ca","b":"fr","type":"cognate","note":"felicitats and félicitations both come from Latin felicitas."},
+{"a":"es","b":"it","type":"divergent","note":"Spanish 'enhorabuena' (good hour) and Italian 'complimenti' are different words for the same moment."}],
+"examples":[
+{"register":"informal","text":{"en":"You got the job? Congratulations!","fr":"Tu as eu le poste ? Félicitations !","ar":"هل حصلت على الوظيفة؟ مبروك!","es":"¿Te han dado el trabajo? [¡Enhorabuena]!","ca":"T'han donat la feina? [Felicitats]!","it":"Ti hanno assunto? [Complimenti]!"}},
+{"register":"neutral","text":{"en":"Congratulations on the baby!","fr":"Félicitations pour le bébé !","ar":"مبروك على المولود!","es":"[¡Enhorabuena] por el bebé!","ca":"[Felicitats] pel nadó!","it":"[Complimenti] per il bambino!"}}]},
+
+{"id":"social.happy_birthday","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":4,"gloss_en":"happy birthday!","packs":[],
+"note":"Spain says 'Feliz cumpleaños'; Catalonia often 'Feliç aniversari'. Italians say 'Buon compleanno' or 'Tanti auguri' (many good wishes).",
+"forms":{
+"en":{"lemma":"Happy birthday!"},
+"fr":{"lemma":"Joyeux anniversaire !"},
+"ar":{"lemma":"عيد ميلاد سعيد!","vocalized":"عِيدُ مِيلَادٍ سَعِيدٌ!"},
+"es":{"lemma":"¡Feliz cumpleaños!","alt":["¡Feliz cumple!"],"ipa":"feˈliθ kumpleˈaɲos"},
+"ca":{"lemma":"Feliç aniversari!","alt":["Bon aniversari!"],"ipa":"fəˈlis ənibəɾˈsaɾi"},
+"it":{"lemma":"Buon compleanno!","alt":["Tanti auguri!"],"ipa":"bwɔn kompleˈanno"}},
+"etymology":[{"langs":["ca","fr"],"source_lang":"la","form":"anniversarius","gloss":"recurring yearly","confidence":"high"}],
+"links":[
+{"a":"ca","b":"fr","type":"cognate","note":"aniversari and anniversaire share the same Latin root."},
+{"a":"es","b":"fr","type":"divergent","note":"Spanish 'cumpleaños' is built from 'cumplir' (to complete) plus años. French uses 'anniversaire'. Don't translate word for word."}],
+"examples":[
+{"register":"informal","text":{"en":"Happy birthday, Marta! This is for you.","fr":"Joyeux anniversaire, Marta ! C'est pour toi.","ar":"عيد ميلاد سعيد يا مارتا! هذا لكِ.","es":"[¡Feliz cumpleaños], Marta! Esto es para ti.","ca":"[Feliç aniversari], Marta! Això és per a tu.","it":"[Buon compleanno], Marta! Questo è per te."}},
+{"register":"neutral","text":{"en":"Let's sing! Happy birthday!","fr":"On chante ! Joyeux anniversaire !","ar":"لنغنِّ! عيد ميلاد سعيد!","es":"¡Vamos a cantar! [¡Feliz cumpleaños]!","ca":"Cantem! [Feliç aniversari]!","it":"Cantiamo! [Buon compleanno]!"}}]},
+
+{"id":"social.whats_new","subtheme":"small_talk","pos":"phrase","cefr":"A2","freq":3,"gloss_en":"what's new?","packs":[],
+"note":"Casual opener. Typical replies: 'Nada especial' (Spain), 'Res de particular' (Catalan), 'Niente di speciale' (Italian).",
+"forms":{
+"en":{"lemma":"What's new?"},
+"fr":{"lemma":"Quoi de neuf ?"},
+"ar":{"lemma":"ما الجديد؟","vocalized":"مَا الْجَدِيدُ؟"},
+"es":{"lemma":"¿Qué hay de nuevo?","alt":["¿Qué hay?"],"ipa":"ke ˈai de ˈnweβo"},
+"ca":{"lemma":"Què hi ha de nou?","alt":["Què hi ha?"],"ipa":"kɛ i a də ˈnɔu"},
+"it":{"lemma":"Che c'è di nuovo?","alt":["Novità?"],"ipa":"ke tʃɛ di ˈnwɔːvo"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"nuevo and nuovo both come from Latin novus."}],
+"examples":[
+{"register":"informal","text":{"en":"Hey! What's new?","fr":"Salut ! Quoi de neuf ?","ar":"مرحباً! ما الجديد؟","es":"¡Hola! ¿[Qué hay de nuevo]?","ca":"Hola! [Què hi ha de nou]?","it":"Ciao! [Che c'è di nuovo]?"}},
+{"register":"informal","text":{"en":"Not much. And you? What's new?","fr":"Pas grand-chose. Et toi, quoi de neuf ?","ar":"لا شيء كثيراً. وأنت؟ ما الجديد؟","es":"Pues nada. ¿Y tú? ¿[Qué hay de nuevo]?","ca":"Res de particular. I tu? [Què hi ha de nou]?","it":"Niente di speciale. E tu? [Che c'è di nuovo]?"}}]},
+
+{"id":"social.take_care","subtheme":"small_talk","pos":"phrase","cefr":"A1","freq":4,"gloss_en":"take care","packs":[],
+"note":"A warm goodbye. In Italy 'Stammi bene' is affectionate, closer to 'stay well'. Use 'Cuídate' with people you know, not with a stranger.",
+"forms":{
+"en":{"lemma":"Take care"},
+"fr":{"lemma":"Prends soin de toi"},
+"ar":{"lemma":"اعتنِ بنفسك","vocalized":"اعْتَنِ بِنَفْسِكَ"},
+"es":{"lemma":"Cuídate","alt":["Cuídese"],"ipa":"kwiˈðaðe"},
+"ca":{"lemma":"Cuida't","ipa":"kwiˈðat"},
+"it":{"lemma":"Stammi bene","alt":["Mi raccomando"],"ipa":"ˈstammi ˈbɛne"}},
+"etymology":[{"langs":["es","ca"],"source_lang":"la","form":"cogitare","gloss":"to think about, care for","confidence":"high"}],
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"cuidar and cuidar share the same root, Latin cogitare. Catalan 'cuidar' is the same verb."},
+{"a":"es","b":"it","type":"divergent","note":"Spanish 'cuídate' (look after yourself) and Italian 'stammi bene' (stay well for me) say different things."}],
+"examples":[
+{"register":"informal","text":{"en":"See you soon, take care!","fr":"À bientôt, prends soin de toi !","ar":"إلى اللقاء، اعتنِ بنفسك!","es":"¡Hasta luego, [cuídate]!","ca":"Ens veiem, [cuida't]!","it":"A presto, [stammi bene]!"}},
+{"register":"informal","text":{"en":"Thanks for the lift. Take care!","fr":"Merci pour le trajet. Prends soin de toi !","ar":"شكراً على التوصيل. اعتنِ بنفسك!","es":"Gracias por llevarme. ¡[Cuídate]!","ca":"Gràcies per portar-me. [Cuida't]!","it":"Grazie del passaggio. [Stammi bene]!"}}]}
+]}

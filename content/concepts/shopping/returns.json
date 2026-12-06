@@ -1,0 +1,902 @@
+{
+  "schema_version": 1,
+  "theme": "shopping",
+  "concepts": [
+    {
+      "id": "shopping.return_item",
+      "subtheme": "returns",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "↩️",
+      "gloss_en": "to return (an item to a shop)",
+      "packs": [],
+      "note": "Spanish 'devolver' is to give back. Catalan 'tornar' means 'to return' in shops, but also 'to go back' and, in Spanish, 'tornar' means 'to turn/become': a trap. Italian 'restituire' is formal; shops say 'fare un reso'.",
+      "forms": {
+        "en": {
+          "lemma": "to return"
+        },
+        "fr": {
+          "lemma": "rendre",
+          "ipa": "ʁɑ̃dʁ"
+        },
+        "ar": {
+          "lemma": "أرجع",
+          "vocalized": "أَرْجَعَ"
+        },
+        "es": {
+          "lemma": "devolver",
+          "ipa": "devolˈβeɾ"
+        },
+        "ca": {
+          "lemma": "tornar",
+          "ipa": "tuɾˈna"
+        },
+        "it": {
+          "lemma": "restituire",
+          "ipa": "restiˈtwire"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "false_friend",
+          "note": "ca 'tornar' is 'to return' (an item), but es 'tornar' means 'to turn' or 'to become'. Spanish says 'devolver' for returning an item."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want to return these shoes.",
+            "fr": "Je voudrais rendre ces chaussures.",
+            "ar": "أريد أن أرجع هذا الحذاء.",
+            "es": "Quiero [devolver] estos zapatos.",
+            "ca": "Vull [tornar] aquestes sabates.",
+            "it": "Vorrei [restituire] queste scarpe."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I return this if I haven't worn it?",
+            "fr": "Je peux le rendre si je ne l'ai pas porté ?",
+            "ar": "هل يمكنني إرجاعه إذا لم ألبسه؟",
+            "es": "¿Puedo [devolverlo] si no me lo he puesto?",
+            "ca": "Puc [tornar-lo] si no me l'he posat?",
+            "it": "Posso [restituirlo] se non l'ho indossato?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.return_policy",
+      "subtheme": "returns",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "📜",
+      "gloss_en": "return (refund) policy / a return",
+      "packs": [],
+      "note": "Spanish 'devolución' is a return; Catalan 'devolució' is the same. Italian 'reso' is the return of goods. Shops set a time limit, often 14 or 30 days: ask 'Cuántos días tengo para devolverlo?'.",
+      "forms": {
+        "en": {
+          "lemma": "return"
+        },
+        "fr": {
+          "lemma": "retour",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "إرجاع",
+          "vocalized": "إِرْجَاع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "devolución",
+          "gender": "f",
+          "article": "la",
+          "plural": "devoluciones",
+          "ipa": "deβoluˈθjon"
+        },
+        "ca": {
+          "lemma": "devolució",
+          "gender": "f",
+          "article": "la",
+          "plural": "devolucions",
+          "ipa": "dəβuluˈsiu"
+        },
+        "it": {
+          "lemma": "reso",
+          "gender": "m",
+          "article": "il",
+          "plural": "resi",
+          "ipa": "ˈreːzo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "devolución ~ devolució: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "devolución / reso: Italian uses a short 'reso' for a return of goods."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What is the return policy for this shop?",
+            "fr": "Quelle est la politique de retour de ce magasin ?",
+            "ar": "ما سياسة الإرجاع في هذا المحل؟",
+            "es": "¿Cuál es la política de [devoluciones] de esta tienda?",
+            "ca": "Quina és la política de [devolucions] d'aquesta botiga?",
+            "it": "Qual è la politica dei [resi] di questo negozio?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I make a return without the receipt?",
+            "fr": "Je peux faire un retour sans le ticket ?",
+            "ar": "هل يمكنني الإرجاع بدون الإيصال؟",
+            "es": "¿Puedo hacer una [devolución] sin el ticket?",
+            "ca": "Puc fer una [devolució] sense el tiquet?",
+            "it": "Posso fare un [reso] senza lo scontrino?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.exchange",
+      "subtheme": "returns",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🔄",
+      "gloss_en": "exchange (swap for another item)",
+      "packs": [],
+      "note": "'Cambio' in Spain is an exchange, but also the change you get back from a coin. Catalan 'canvi' is the same idea. Use 'cambiar' with the item: 'cambiar por otra talla'.",
+      "forms": {
+        "en": {
+          "lemma": "exchange"
+        },
+        "fr": {
+          "lemma": "échange",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "تبديل",
+          "vocalized": "تَبْدِيل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cambio",
+          "gender": "m",
+          "article": "el",
+          "plural": "cambios",
+          "ipa": "ˈkambjo"
+        },
+        "ca": {
+          "lemma": "canvi",
+          "gender": "m",
+          "article": "el",
+          "plural": "canvis",
+          "ipa": "ˈkanβi"
+        },
+        "it": {
+          "lemma": "cambio",
+          "gender": "m",
+          "article": "il",
+          "plural": "cambi",
+          "ipa": "ˈkambjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cambio ~ cambio: the same word, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "cambio and échange have different roots. Use 'échange' in French."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'd like to make an exchange, not a refund.",
+            "fr": "Je voudrais faire un échange, pas un remboursement.",
+            "ar": "أريد تبديل القطعة، لا استرداد المال.",
+            "es": "Quiero hacer un [cambio], no que me devuelvan el dinero.",
+            "ca": "Vull fer un [canvi], no que me'n tornin els diners.",
+            "it": "Vorrei fare un [cambio], non un rimborso."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The exchange is free within thirty days.",
+            "fr": "L'échange est gratuit dans les trente jours.",
+            "ar": "التبديل مجاني خلال ثلاثين يومًا.",
+            "es": "El [cambio] es gratis durante treinta días.",
+            "ca": "El [canvi] és gratuït durant trenta dies.",
+            "it": "Il [cambio] è gratuito entro trenta giorni."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.have_receipt",
+      "subtheme": "returns",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🧾",
+      "gloss_en": "Do you have the receipt?",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "The first thing a shop asks for a return. In Italy the shop may also want your 'scontrino' with the tax code.",
+      "forms": {
+        "en": {
+          "lemma": "Do you have the receipt?"
+        },
+        "fr": {
+          "lemma": "Vous avez le ticket ?"
+        },
+        "ar": {
+          "lemma": "هل معك الإيصال؟",
+          "vocalized": "هَلْ مَعَكَ الإِيصَال؟"
+        },
+        "es": {
+          "lemma": "¿Tiene el ticket?",
+          "ipa": "ˈtjene el tiˈket"
+        },
+        "ca": {
+          "lemma": "Té el tiquet?",
+          "ipa": "ˈte əl tiˈkɛt"
+        },
+        "it": {
+          "lemma": "Ha lo scontrino?",
+          "ipa": "a lo skonˈtrino"
+        }
+      },
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Hi, I bought it yesterday. Do you have the receipt?",
+            "fr": "Je l'ai acheté hier. Vous avez le ticket ?",
+            "ar": "اشتريته أمس. هل معك الإيصال؟",
+            "es": "Lo compré ayer. ¿[Tiene el ticket]?",
+            "ca": "Ho vaig comprar ahir. [Té el tiquet]?",
+            "it": "L'ho comprato ieri. [Ha lo scontrino]?"
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Without the receipt, I can only offer you a voucher.",
+            "fr": "Sans le ticket, je ne peux vous proposer qu'un bon d'achat.",
+            "ar": "بدون الإيصال لا يمكنني إلا أن أعرض عليك قسيمة شراء.",
+            "es": "Sin el [ticket] solo le puedo ofrecer un vale.",
+            "ca": "Sense el [tiquet] només li puc oferir un val.",
+            "it": "Senza lo [scontrino] posso offrirle solo un buono."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.want_to_return",
+      "subtheme": "returns",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "🙋",
+      "gloss_en": "I'd like to return this.",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Use 'Quiero devolver esto' in Spain. In Barcelona say 'Vull tornar això'. Use the conditional 'Vorrei' in Italian and 'Je voudrais' in French to sound polite.",
+      "forms": {
+        "en": {
+          "lemma": "I'd like to return this."
+        },
+        "fr": {
+          "lemma": "Je voudrais rendre ça."
+        },
+        "ar": {
+          "lemma": "أريد إرجاع هذا.",
+          "vocalized": "أُرِيدُ إِرْجَاعَ هَذَا."
+        },
+        "es": {
+          "lemma": "Quiero devolver esto.",
+          "ipa": "ˈkjeɾo ðeβolˈβeɾ ˈesto"
+        },
+        "ca": {
+          "lemma": "Vull tornar això.",
+          "ipa": "ˈvuʎ tuɾˈna əˈʃo"
+        },
+        "it": {
+          "lemma": "Vorrei restituire questo.",
+          "ipa": "voˈrɛi restiˈtwire ˈkwesto"
+        }
+      },
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Hello, I'd like to return this jumper.",
+            "fr": "Bonjour, je voudrais rendre ce pull.",
+            "ar": "مرحبًا، أريد إرجاع هذه الكنزة.",
+            "es": "Hola, [quiero devolver esto]. Es el jersey que compré ayer.",
+            "ca": "Hola, [vull tornar això]. És el jersei que vaig comprar ahir.",
+            "it": "Buongiorno, [vorrei restituire questo]. È il maglione che ho comprato ieri."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It doesn't fit, so I'd like to return it.",
+            "fr": "Ça ne me va pas, je voudrais le rendre.",
+            "ar": "لا يناسبني، لذلك أريد إرجاعه.",
+            "es": "No me sirve, así que [quiero devolverlo].",
+            "ca": "No em serveix, així que [vull tornar-lo].",
+            "it": "Non mi va bene, quindi [vorrei restituirlo]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.exchange_size",
+      "subtheme": "returns",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 4,
+      "emoji": "🔁",
+      "gloss_en": "Could you change it for another size?",
+      "packs": [],
+      "note": "Use 'cambiar' in Spain and Catalonia ('me lo cambia'). Italians say 'cambiarlo con un'altra taglia'. In French, 'échanger contre' is the verb.",
+      "forms": {
+        "en": {
+          "lemma": "Could you change it for another size?"
+        },
+        "fr": {
+          "lemma": "Vous pouvez l'échanger contre une autre taille ?"
+        },
+        "ar": {
+          "lemma": "هل يمكنك استبداله بمقاس آخر؟",
+          "vocalized": "هَلْ يُمْكِنُكَ اسْتِبْدَالُهُ بِمَقَاسٍ آخَرَ؟"
+        },
+        "es": {
+          "lemma": "¿Me lo cambia por otra talla?",
+          "ipa": "me lo ˈkambja poɾ ˈotɾa ˈtaʝa"
+        },
+        "ca": {
+          "lemma": "Me'l canvia per una altra talla?",
+          "ipa": "məl ˈkanβiə pəɾ ˈunə ˈaltɾə ˈtaʎə"
+        },
+        "it": {
+          "lemma": "Potrebbe cambiarlo con un'altra taglia?",
+          "ipa": "potˈtrɛbbe kamˈbjarlo kon unˈaltra ˈtaʎʎa"
+        }
+      },
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could you change it for another size, please?",
+            "fr": "Vous pouvez l'échanger contre une autre taille, s'il vous plaît ?",
+            "ar": "هل يمكنك استبداله بمقاس آخر، من فضلك؟",
+            "es": "[¿Me lo cambia por otra talla], por favor?",
+            "ca": "[Me'l canvia per una altra talla], si us plau?",
+            "it": "[Potrebbe cambiarlo con un'altra taglia], per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "This one is too small. Could you change it?",
+            "fr": "Celui-ci est trop petit. Vous pouvez l'échanger ?",
+            "ar": "هذا صغير جدًا. هل يمكنك استبداله؟",
+            "es": "Este me queda pequeño. ¿[Me lo cambia por otra talla]?",
+            "ca": "Aquest em va petit. [Me'l canvia per una altra talla]?",
+            "it": "Questo è piccolo. [Potrebbe cambiarlo con un'altra taglia]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.refund",
+      "subtheme": "returns",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "💶",
+      "gloss_en": "refund (money back)",
+      "packs": [],
+      "note": "Spain: 'reembolso' or 'devolución del dinero'. In Catalan 'reemborsament'. Italy: 'rimborso'. France: 'remboursement'. Ask for 'un reembolso' when you want the money back, not a voucher ('vale' in Spain, 'buono' in Italy).",
+      "forms": {
+        "en": {
+          "lemma": "refund"
+        },
+        "fr": {
+          "lemma": "remboursement",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "استرداد المال",
+          "vocalized": "اسْتِرْدَاد المَال",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "reembolso",
+          "gender": "m",
+          "article": "el",
+          "plural": "reembolsos",
+          "ipa": "reemˈbolso"
+        },
+        "ca": {
+          "lemma": "reemborsament",
+          "gender": "m",
+          "article": "el",
+          "plural": "reemborsaments",
+          "ipa": "rəembuɾsəˈment"
+        },
+        "it": {
+          "lemma": "rimborso",
+          "gender": "m",
+          "article": "il",
+          "plural": "rimborsi",
+          "ipa": "rimˈbɔrso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "reembolso ~ remboursement: both come from the idea of the purse (bolsa / bourse)."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "rimborso / reembolso: both mean 'put back in the purse', but they are separate words."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I would like a refund, not a voucher.",
+            "fr": "Je voudrais un remboursement, pas un bon d'achat.",
+            "ar": "أريد استرداد المال، لا قسيمة شراء.",
+            "es": "Quiero un [reembolso], no un vale.",
+            "ca": "Vull un [reemborsament], no un val.",
+            "it": "Vorrei un [rimborso], non un buono."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The refund will arrive on your card in five days.",
+            "fr": "Le remboursement arrivera sur votre carte dans cinq jours.",
+            "ar": "سيصل استرداد المال إلى بطاقتك خلال خمسة أيام.",
+            "es": "El [reembolso] llegará a su tarjeta en cinco días.",
+            "ca": "El [reemborsament] arribarà a la seva targeta en cinc dies.",
+            "it": "Il [rimborso] arriverà sulla sua carta in cinque giorni."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.warranty",
+      "subtheme": "returns",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🛡️",
+      "gloss_en": "warranty / guarantee",
+      "packs": [],
+      "note": "A 'garantía' in Spain covers faults for a set time. Italian 'garanzia' is the same word. Keep the receipt with the warranty card.",
+      "forms": {
+        "en": {
+          "lemma": "warranty"
+        },
+        "fr": {
+          "lemma": "garantie",
+          "gender": "f",
+          "article": "la",
+          "plural": "garanties"
+        },
+        "ar": {
+          "lemma": "ضمان",
+          "vocalized": "ضَمَان",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "garantía",
+          "gender": "f",
+          "article": "la",
+          "plural": "garantías",
+          "ipa": "ɡaɾanˈtia"
+        },
+        "ca": {
+          "lemma": "garantia",
+          "gender": "f",
+          "article": "la",
+          "plural": "garanties",
+          "ipa": "ɡəɾənˈtiə"
+        },
+        "it": {
+          "lemma": "garanzia",
+          "gender": "f",
+          "article": "la",
+          "plural": "garanzie",
+          "ipa": "ɡaranˈtsia"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "garantía ~ garanzia: same word, Italian spelling."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "garantía ~ garantie: same root, a little different spelling."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The warranty lasts two years.",
+            "fr": "La garantie dure deux ans.",
+            "ar": "يدوم الضمان سنتين.",
+            "es": "La [garantía] dura dos años.",
+            "ca": "La [garantia] dura dos anys.",
+            "it": "La [garanzia] dura due anni."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is the warranty still valid on this laptop?",
+            "fr": "La garantie est-elle encore valable sur cet ordinateur ?",
+            "ar": "هل الضمان ساري على هذا الحاسوب؟",
+            "es": "¿Sigue en vigor la [garantía] de este portátil?",
+            "ca": "Encara està vigent la [garantia] d'aquest portàtil?",
+            "it": "È ancora valida la [garanzia] di questo portatile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.defective",
+      "subtheme": "returns",
+      "pos": "adj",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "⚠️",
+      "gloss_en": "defective / faulty",
+      "packs": [],
+      "note": "Use it for a faulty product: 'Está defectuoso.' Italian 'difettoso' is the same idea. Catalan 'defectuós' is the same.",
+      "forms": {
+        "en": {
+          "lemma": "faulty"
+        },
+        "fr": {
+          "lemma": "défectueux",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "معيب",
+          "vocalized": "مَعِيب"
+        },
+        "es": {
+          "lemma": "defectuoso",
+          "ipa": "defektuˈoso"
+        },
+        "ca": {
+          "lemma": "defectuós",
+          "ipa": "dəfektuˈɔs"
+        },
+        "it": {
+          "lemma": "difettoso",
+          "ipa": "difetˈtoso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "defectuoso ~ défectueux: same word, French spelling."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "defectuoso ~ difettoso: same root (Latin defectus)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The screen is faulty, so I want to return it.",
+            "fr": "L'écran est défectueux, donc je veux le rendre.",
+            "ar": "الشاشة معيبة، لذلك أريد إرجاعها.",
+            "es": "La pantalla está [defectuosa], quiero devolverla.",
+            "ca": "La pantalla està [defectuosa], la vull tornar.",
+            "it": "Lo schermo è [difettoso], voglio restituirlo."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The zip is broken after one wash.",
+            "fr": "La fermeture éclair est cassée après un seul lavage.",
+            "ar": "السحّاب معطل بعد غسلة واحدة.",
+            "es": "La cremallera está [defectuosa] después de un lavado.",
+            "ca": "La cremallera està [defectuosa] després d'un rentat.",
+            "it": "La cerniera è [difettosa] dopo un solo lavaggio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.complaint",
+      "subtheme": "returns",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📣",
+      "gloss_en": "complaint",
+      "packs": [],
+      "note": "In Spain you can ask for the official 'hoja de reclamaciones'. Catalan 'reclamació' is the same. Italian 'reclamo' is a complaint, but 'reclamo' also means a claim.",
+      "forms": {
+        "en": {
+          "lemma": "complaint"
+        },
+        "fr": {
+          "lemma": "réclamation",
+          "gender": "f",
+          "article": "la",
+          "plural": "réclamations"
+        },
+        "ar": {
+          "lemma": "شكوى",
+          "vocalized": "شَكْوَى",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "reclamación",
+          "gender": "f",
+          "article": "la",
+          "plural": "reclamaciones",
+          "ipa": "reklamaˈθjon"
+        },
+        "ca": {
+          "lemma": "reclamació",
+          "gender": "f",
+          "article": "la",
+          "plural": "reclamacions",
+          "ipa": "rəkləmaˈsiu"
+        },
+        "it": {
+          "lemma": "reclamo",
+          "gender": "m",
+          "article": "il",
+          "plural": "reclami",
+          "ipa": "reˈklamo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "reclamación ~ réclamation: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "reclamación / reclamo: same root, but Italian 'reclamo' can mean a complaint or a claim."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "I would like to make a complaint about this product.",
+            "fr": "Je voudrais faire une réclamation au sujet de ce produit.",
+            "ar": "أود تقديم شكوى بخصوص هذا المنتج.",
+            "es": "Quisiera presentar una [reclamación] sobre este producto.",
+            "ca": "Voldria presentar una [reclamació] sobre aquest producte.",
+            "it": "Vorrei fare un [reclamo] su questo prodotto."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Is there a way to put a complaint in writing?",
+            "fr": "Y a-t-il un moyen de faire une réclamation par écrit ?",
+            "ar": "هل هناك طريقة لتقديم شكوى كتابية؟",
+            "es": "¿Hay alguna forma de dejar una [reclamación] por escrito?",
+            "ca": "Hi ha alguna manera de deixar una [reclamació] per escrit?",
+            "it": "C'è un modo per presentare un [reclamo] per iscritto?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.make_complaint",
+      "subtheme": "returns",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🗣️",
+      "gloss_en": "I'd like to make a complaint.",
+      "packs": [],
+      "note": "Use the official form when a shop refuses. 'Quiero presentar una reclamación' is the formal line; Spanish shops must offer the 'hoja de reclamaciones' on request.",
+      "forms": {
+        "en": {
+          "lemma": "I'd like to make a complaint."
+        },
+        "fr": {
+          "lemma": "Je voudrais faire une réclamation."
+        },
+        "ar": {
+          "lemma": "أريد تقديم شكوى.",
+          "vocalized": "أُرِيدُ تَقْدِيمَ شَكْوَى."
+        },
+        "es": {
+          "lemma": "Quiero presentar una reclamación.",
+          "ipa": "ˈkjeɾo pɾesenˈtaɾ ˈuna ɾeklamaˈθjon"
+        },
+        "ca": {
+          "lemma": "Vull presentar una reclamació.",
+          "ipa": "ˈvuʎ pɾəzənˈta ˈunə rəkləmaˈsiu"
+        },
+        "it": {
+          "lemma": "Vorrei fare un reclamo.",
+          "ipa": "voˈrɛi ˈfaːre un reˈklamo"
+        }
+      },
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "I'm not happy with the service, I'd like to make a complaint.",
+            "fr": "Je ne suis pas content du service, je voudrais faire une réclamation.",
+            "ar": "لست راضيًا عن الخدمة، أريد تقديم شكوى.",
+            "es": "No estoy conforme con el servicio. [Quiero presentar una reclamación].",
+            "ca": "No estic satisfet amb el servei. [Vull presentar una reclamació].",
+            "it": "Non sono soddisfatto del servizio. [Vorrei fare un reclamo]."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "I've been waiting for a refund for three weeks. I'd like to make a complaint.",
+            "fr": "J'attends un remboursement depuis trois semaines. Je voudrais faire une réclamation.",
+            "ar": "أنتظر استرداد المال منذ ثلاثة أسابيع. أريد تقديم شكوى.",
+            "es": "Llevo tres semanas esperando el reembolso. [Quiero presentar una reclamación].",
+            "ca": "Fa tres setmanes que espero el reemborsament. [Vull presentar una reclamació].",
+            "it": "Aspetto il rimborso da tre settimane. [Vorrei fare un reclamo]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.gift",
+      "subtheme": "returns",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🎁",
+      "gloss_en": "gift / present",
+      "packs": [],
+      "note": "Many shops ask 'Es para regalo?' and wrap it. Spanish 'regalo' and Italian 'regalo' are the same word; French 'cadeau' is a different root.",
+      "forms": {
+        "en": {
+          "lemma": "gift"
+        },
+        "fr": {
+          "lemma": "cadeau",
+          "gender": "m",
+          "article": "le",
+          "plural": "cadeaux"
+        },
+        "ar": {
+          "lemma": "هدية",
+          "vocalized": "هَدِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "regalo",
+          "gender": "m",
+          "article": "el",
+          "plural": "regalos",
+          "ipa": "reˈɡalo"
+        },
+        "ca": {
+          "lemma": "regal",
+          "gender": "m",
+          "article": "el",
+          "plural": "regals",
+          "ipa": "rəˈɣal"
+        },
+        "it": {
+          "lemma": "regalo",
+          "gender": "m",
+          "article": "il",
+          "plural": "regali",
+          "ipa": "reˈɡaːlo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "regalo ~ regalo: exactly the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "regalo / cadeau: French 'cadeau' does not look like 'regalo'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you wrap this as a gift, please?",
+            "fr": "Vous pouvez l'emballer comme cadeau, s'il vous plaît ?",
+            "ar": "هل يمكنك تغليفه كهدية، من فضلك؟",
+            "es": "¿Me lo envuelve como [regalo], por favor?",
+            "ca": "Me'l pot embolicar com a [regal], si us plau?",
+            "it": "Me lo incarta come [regalo], per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It's a birthday gift for my sister.",
+            "fr": "C'est un cadeau d'anniversaire pour ma sœur.",
+            "ar": "إنها هدية عيد ميلاد لأختي.",
+            "es": "Es un [regalo] de cumpleaños para mi hermana.",
+            "ca": "És un [regal] d'aniversari per a la meva germana.",
+            "it": "È un [regalo] di compleanno per mia sorella."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "theme": "city",
+  "concepts": [
+    {
+      "id": "city.beach",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🏖️",
+      "gloss_en": "beach",
+      "packs": [],
+      "note": "Barcelona has city beaches (Barceloneta, Bogatell) reached by metro. Italians say 'al mare' for a seaside holiday, not only 'in spiaggia'.",
+      "forms": {
+        "en": {"lemma": "beach"},
+        "fr": {"lemma": "plage", "gender": "f", "article": "la"},
+        "ar": {"lemma": "شاطئ", "vocalized": "شَاطِئ", "gender": "m"},
+        "es": {"lemma": "playa", "gender": "f", "article": "la", "plural": "playas", "ipa": "ˈplaja"},
+        "ca": {"lemma": "platja", "gender": "f", "article": "la", "plural": "platges", "ipa": "ˈplad͡ʒə"},
+        "it": {"lemma": "spiaggia", "gender": "f", "article": "la", "plural": "spiagge", "ipa": "ˈspjadd͡ʒa"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "playa / platja: the same word in two spellings."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'spiaggia' is a different word from Spanish 'playa'."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "On weekends we go to the beach with friends.",
+          "fr": "Le week-end, on va à la plage avec les amis.",
+          "ar": "في عطلة نهاية الأسبوع نذهب إلى الشاطئ مع الأصدقاء.",
+          "es": "Los fines de semana vamos a la [playa] con los amigos.",
+          "ca": "Els caps de setmana anem a la [platja] amb els amics.",
+          "it": "Nel fine settimana andiamo alla [spiaggia] con gli amici."}},
+        {"register": "neutral", "text": {
+          "en": "The beach is about twenty minutes from the city centre by metro.",
+          "fr": "La plage est à vingt minutes du centre-ville en métro.",
+          "ar": "الشاطئ يبعد نحو عشرين دقيقة عن وسط المدينة بالمترو.",
+          "es": "La [playa] está a unos veinte minutos del centro en metro.",
+          "ca": "La [platja] és a uns vint minuts del centre en metro.",
+          "it": "La [spiaggia] è a una ventina di minuti dal centro in metro."}}
+      ]
+    },
+    {
+      "id": "city.mountain",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "⛰️",
+      "gloss_en": "mountain",
+      "packs": [],
+      "note": "Montserrat near Barcelona and the Pyrenees are the classic day trips. Mountain huts and trails are very popular on weekends.",
+      "forms": {
+        "en": {"lemma": "mountain"},
+        "fr": {"lemma": "montagne", "gender": "f", "article": "la"},
+        "ar": {"lemma": "جبل", "vocalized": "جَبَل", "gender": "m"},
+        "es": {"lemma": "montaña", "gender": "f", "article": "la", "plural": "montañas", "ipa": "monˈtaɲa"},
+        "ca": {"lemma": "muntanya", "gender": "f", "article": "la", "plural": "muntanyes", "ipa": "munˈtaɲə"},
+        "it": {"lemma": "montagna", "gender": "f", "article": "la", "plural": "montagne", "ipa": "monˈtaɲːa"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "montaña / montagna: same Latin root (mons)."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "montaña ~ montagne: same root."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "This summer we're going up the mountain to go hiking.",
+          "fr": "Cet été, on monte à la montagne pour faire de la randonnée.",
+          "ar": "هذا الصيف سنصعد الجبل للمشي.",
+          "es": "Este verano subimos a la [montaña] para hacer senderismo.",
+          "ca": "Aquest estiu pugem a la [muntanya] per fer excursionisme.",
+          "it": "Quest'estate andiamo in [montagna] a fare escursioni."}},
+        {"register": "neutral", "text": {
+          "en": "The mountain views from the train are spectacular.",
+          "fr": "Les vues sur la montagne depuis le train sont spectaculaires.",
+          "ar": "مناظر الجبال من القطار مذهلة.",
+          "es": "Las vistas de la [montaña] desde el tren son espectaculares.",
+          "ca": "Les vistes de la [muntanya] des del tren són espectaculars.",
+          "it": "Le viste della [montagna] dal treno sono spettacolari."}}
+      ]
+    },
+    {
+      "id": "city.river",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🏞️",
+      "gloss_en": "river",
+      "packs": [],
+      "note": "Italian 'fiume' (from Latin flumen) and Spanish 'río' (from Latin rivus) are different words. Use 'riu' in Catalan, not 'río'.",
+      "forms": {
+        "en": {"lemma": "river"},
+        "fr": {"lemma": "rivière", "gender": "f", "article": "la"},
+        "ar": {"lemma": "نهر", "vocalized": "نَهْر", "gender": "m"},
+        "es": {"lemma": "río", "gender": "m", "article": "el", "plural": "ríos", "ipa": "ˈrio"},
+        "ca": {"lemma": "riu", "gender": "m", "article": "el", "plural": "rius", "ipa": "ˈriw"},
+        "it": {"lemma": "fiume", "gender": "m", "article": "il", "plural": "fiumi", "ipa": "ˈfjuːme"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "río / riu: both from Latin rivus."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'fiume' comes from Latin flumen. Spanish 'río' comes from rivus. Different roots."},
+        {"a": "ca", "b": "it", "type": "divergent", "note": "'Riu' and 'fiume' are different words. Don't mix them."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We walk along the river on Sunday mornings.",
+          "fr": "On se promène au bord de la rivière le dimanche matin.",
+          "ar": "نمشي على ضفة النهر صباح يوم الأحد.",
+          "es": "Paseamos por la orilla del [río] los domingos por la mañana.",
+          "ca": "Passegem per la riba del [riu] els diumenges al matí.",
+          "it": "Passeggiamo lungo la riva del [fiume] la domenica mattina."}},
+        {"register": "neutral", "text": {
+          "en": "The river in this city is very clean now.",
+          "fr": "La rivière de cette ville est très propre maintenant.",
+          "ar": "النهر في هذه المدينة نظيف جداً الآن.",
+          "es": "El [río] de esta ciudad está muy limpio ahora.",
+          "ca": "El [riu] d'aquesta ciutat està molt net ara.",
+          "it": "Il [fiume] di questa città ora è molto pulito."}}
+      ]
+    },
+    {
+      "id": "city.sea",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🌊",
+      "gloss_en": "sea",
+      "packs": [],
+      "note": "Gender flip: Spanish says 'el mar' but Catalan says 'la mar'. Italian 'il mare' is masculine too, so only the Catalan one differs.",
+      "forms": {
+        "en": {"lemma": "sea"},
+        "fr": {"lemma": "mer", "gender": "f", "article": "la"},
+        "ar": {"lemma": "بحر", "vocalized": "بَحْر", "gender": "m"},
+        "es": {"lemma": "mar", "gender": "m", "article": "el", "plural": "mares", "ipa": "maɾ"},
+        "ca": {"lemma": "mar", "gender": "f", "article": "la", "plural": "maries", "ipa": "maɾ"},
+        "it": {"lemma": "mare", "gender": "m", "article": "il", "plural": "mari", "ipa": "ˈmare"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Gender flip: es 'el mar', ca 'la mar'. Same word, different gender. Remember it when you talk about the sea."},
+        {"a": "es", "b": "it", "type": "cognate", "note": "mar / mare: both from Latin mare."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "mar ~ mer: same Latin root, but the French word is feminine."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I love swimming in the sea in summer.",
+          "fr": "J'adore nager dans la mer en été.",
+          "ar": "أحب السباحة في البحر في الصيف.",
+          "es": "Me encanta nadar en el [mar] en verano.",
+          "ca": "M'encanta nedar a la [mar] a l'estiu.",
+          "it": "Mi piace nuotare nel [mare] d'estate."}},
+        {"register": "neutral", "text": {
+          "en": "The sea was calm all morning, perfect for the boat.",
+          "fr": "La mer était calme toute la matinée, parfait pour le bateau.",
+          "ar": "كان البحر هادئاً طوال الصباح، مثالي للقارب.",
+          "es": "El [mar] estuvo en calma toda la mañana, perfecto para el barco.",
+          "ca": "La [mar] va estar en calma tot el matí, perfecta per al vaixell.",
+          "it": "Il [mare] è stato calmo tutta la mattina, perfetto per la barca."}}
+      ]
+    },
+    {
+      "id": "city.lake",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🏞️",
+      "gloss_en": "lake",
+      "packs": [],
+      "note": "Catalan 'llac' is pronounced with the 'll' as a palatal sound, like the Spanish 'll' in 'llave'. Italian 'lago' and Spanish 'lago' are identical.",
+      "forms": {
+        "en": {"lemma": "lake"},
+        "fr": {"lemma": "lac", "gender": "m", "article": "le"},
+        "ar": {"lemma": "بحيرة", "vocalized": "بُحَيْرَة", "gender": "f"},
+        "es": {"lemma": "lago", "gender": "m", "article": "el", "plural": "lagos", "ipa": "ˈlaɣo"},
+        "ca": {"lemma": "llac", "gender": "m", "article": "el", "plural": "llacs", "ipa": "ʎak"},
+        "it": {"lemma": "lago", "gender": "m", "article": "il", "plural": "laghi", "ipa": "ˈlaɡo"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "lago is identical in Spanish and Italian."},
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "llac ~ lac: both from Latin lacus."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There is a very pretty lake near the city.",
+          "fr": "Il y a un très joli lac près de la ville.",
+          "ar": "هناك بحيرة جميلة جداً قرب المدينة.",
+          "es": "Hay un [lago] muy bonito cerca de la ciudad.",
+          "ca": "Hi ha un [llac] molt bonic a prop de la ciutat.",
+          "it": "C'è un [lago] molto bello vicino alla città."}}
+      ]
+    },
+    {
+      "id": "city.hill",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "⛰️",
+      "gloss_en": "hill",
+      "packs": [],
+      "note": "Barcelona has many hills (turons) like Montjuïc and Tibidabo. A 'turó' is a small hill, and Spanish 'colina' is the literary equivalent.",
+      "forms": {
+        "en": {"lemma": "hill"},
+        "fr": {"lemma": "colline", "gender": "f", "article": "la"},
+        "ar": {"lemma": "تل", "vocalized": "تَلّ", "gender": "m"},
+        "es": {"lemma": "colina", "gender": "f", "article": "la", "plural": "colinas", "ipa": "koˈlina"},
+        "ca": {"lemma": "turó", "gender": "m", "article": "el", "plural": "turons", "ipa": "tuˈɾo"},
+        "it": {"lemma": "collina", "gender": "f", "article": "la", "plural": "colline", "ipa": "kolˈliːna"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "colina / collina: same Latin root (collis)."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan 'turó' is a different word from Spanish 'colina'. Use 'turó' in Barcelona."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "We climb the hill to see the sunset.",
+          "fr": "On monte sur la colline pour voir le coucher du soleil.",
+          "ar": "نصعد التل لنرى غروب الشمس.",
+          "es": "Subimos a la [colina] para ver la puesta de sol.",
+          "ca": "Pugem al [turó] per veure la posta de sol.",
+          "it": "Saliamo sulla [collina] per vedere il tramonto."}},
+        {"register": "neutral", "text": {
+          "en": "The old monastery stands on top of the hill.",
+          "fr": "Le vieux monastère se dresse au sommet de la colline.",
+          "ar": "يقع الدير القديم على قمة التل.",
+          "es": "El viejo monasterio se alza en lo alto de la [colina].",
+          "ca": "El vell monestir s'aixeca al capdamunt del [turó].",
+          "it": "Il vecchio monastero sorge in cima alla [collina]."}}
+      ]
+    },
+    {
+      "id": "city.forest",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌲",
+      "gloss_en": "forest, wood",
+      "packs": [],
+      "note": "Trap: French 'forêt' is a different word from Spanish 'bosque'. Use 'bosc' in Catalan and 'bosco' in Italian; they are close to Spanish.",
+      "forms": {
+        "en": {"lemma": "forest"},
+        "fr": {"lemma": "forêt", "gender": "f", "article": "la"},
+        "ar": {"lemma": "غابة", "vocalized": "غَابَة", "gender": "f"},
+        "es": {"lemma": "bosque", "gender": "m", "article": "el", "plural": "bosques", "ipa": "ˈboske"},
+        "ca": {"lemma": "bosc", "gender": "m", "article": "el", "plural": "boscos", "ipa": "bɔsk"},
+        "it": {"lemma": "bosco", "gender": "m", "article": "il", "plural": "boschi", "ipa": "ˈbosko"}
+      },
+      "links": [
+        {"a": "ca", "b": "it", "type": "cognate", "note": "bosc / bosco: same word, different spelling."},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'bosque' and French 'forêt' are different words. Don't translate 'bosque' as 'forêt' by sound."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "On Saturdays we walk in the forest near home.",
+          "fr": "Le samedi, on se promène dans la forêt près de chez nous.",
+          "ar": "نتمشى في الغابة قرب البيت أيام السبت.",
+          "es": "Los sábados paseamos por el [bosque] cerca de casa.",
+          "ca": "Els dissabtes passegem pel [bosc] a prop de casa.",
+          "it": "Il sabato passeggiamo nel [bosco] vicino a casa."}},
+        {"register": "neutral", "text": {
+          "en": "The forest path is shady, so it's cool in summer.",
+          "fr": "Le chemin dans la forêt est ombragé, donc il fait frais en été.",
+          "ar": "طريق الغابة مظلل، لذلك يكون الجو بارداً في الصيف.",
+          "es": "El camino del [bosque] tiene sombra, así que en verano se está fresco.",
+          "ca": "El camí del [bosc] té ombra, així que a l'estiu s'hi està fresc.",
+          "it": "Il sentiero nel [bosco] è ombreggiato, quindi d'estate si sta freschi."}}
+      ]
+    },
+    {
+      "id": "city.tree",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🌳",
+      "gloss_en": "tree",
+      "packs": [],
+      "note": "Barcelona and Italian cities plant many trees along the avenues. In summer the shade is valued; ask for 'una sombra' or 'a l'ombra'.",
+      "forms": {
+        "en": {"lemma": "tree"},
+        "fr": {"lemma": "arbre", "gender": "m", "article": "l'"},
+        "ar": {"lemma": "شجرة", "vocalized": "شَجَرَة", "gender": "f"},
+        "es": {"lemma": "árbol", "gender": "m", "article": "el", "plural": "árboles", "ipa": "ˈaɾβol"},
+        "ca": {"lemma": "arbre", "gender": "m", "article": "l'", "plural": "arbres", "ipa": "ˈaɾβɾə"},
+        "it": {"lemma": "albero", "gender": "m", "article": "l'", "plural": "alberi", "ipa": "ˈalbero"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "árbol / arbre: same Latin root (arbor)."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "árbol ~ arbre: identical in French, close in Spanish."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We sat in the shade of a tree in the park.",
+          "fr": "On s'est assis à l'ombre d'un arbre dans le parc.",
+          "ar": "جلسنا في ظل شجرة في الحديقة.",
+          "es": "Nos sentamos a la sombra de un [árbol] en el parque.",
+          "ca": "Ens asseiem a l'ombra d'un [arbre] al parc.",
+          "it": "Ci sediamo all'ombra di un [albero] nel parco."}},
+        {"register": "informal", "text": {
+          "en": "Let's wait under that big tree until the rain stops.",
+          "fr": "Attendons sous ce grand arbre que la pluie s'arrête.",
+          "ar": "لننتظر تحت تلك الشجرة الكبيرة حتى يتوقف المطر.",
+          "es": "Esperemos bajo aquel [árbol] grande hasta que pare la lluvia.",
+          "ca": "Esperem sota aquell [arbre] gran fins que pari la pluja.",
+          "it": "Aspettiamo sotto quel grande [albero] finché non smette di piovere."}}
+      ]
+    },
+    {
+      "id": "city.countryside",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌾",
+      "gloss_en": "countryside, fields",
+      "packs": [],
+      "note": "Trap: Italian 'campo' means a field or a sports pitch. For the countryside Italians say 'campagna'. Spanish 'campo' covers both.",
+      "forms": {
+        "en": {"lemma": "countryside"},
+        "fr": {"lemma": "campagne", "gender": "f", "article": "la"},
+        "ar": {"lemma": "ريف", "vocalized": "رِيف", "gender": "m"},
+        "es": {"lemma": "campo", "gender": "m", "article": "el", "plural": "campos", "ipa": "ˈkampo"},
+        "ca": {"lemma": "camp", "gender": "m", "article": "el", "plural": "camps", "ipa": "kamp"},
+        "it": {"lemma": "campagna", "gender": "f", "article": "la", "plural": "campagne", "ipa": "kamˈpaɲːa"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "campo / camp: same word, Catalan spelling."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'campo' is a field or pitch, 'campagna' is the countryside. Spanish 'campo' covers both."},
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "camp ~ campagne in Catalan and French share the Latin root campus."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "This weekend we're going to the countryside to see my parents.",
+          "fr": "Ce week-end, on va à la campagne voir mes parents.",
+          "ar": "هذا الأسبوع سنذهب إلى الريف لزيارة والديّ.",
+          "es": "Este fin de semana vamos al [campo] a ver a mis padres.",
+          "ca": "Aquest cap de setmana anem al [camp] a veure els meus pares.",
+          "it": "Questo fine settimana andiamo in [campagna] a trovare i miei genitori."}},
+        {"register": "neutral", "text": {
+          "en": "The countryside around the village is beautiful in spring.",
+          "fr": "La campagne autour du village est magnifique au printemps.",
+          "ar": "الريف حول القرية جميل في الربيع.",
+          "es": "El [campo] alrededor del pueblo es precioso en primavera.",
+          "ca": "El [camp] al voltant del poble és preciós a la primavera.",
+          "it": "La [campagna] intorno al paese è bellissima in primavera."}}
+      ]
+    },
+    {
+      "id": "city.island",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🏝️",
+      "gloss_en": "island",
+      "packs": [],
+      "note": "In Catalan 'illa' is an island. In Barcelona 'illa' also means a city block, so context matters.",
+      "forms": {
+        "en": {"lemma": "island"},
+        "fr": {"lemma": "île", "gender": "f", "article": "l'"},
+        "ar": {"lemma": "جزيرة", "vocalized": "جَزِيرَة", "gender": "f"},
+        "es": {"lemma": "isla", "gender": "f", "article": "la", "plural": "islas", "ipa": "ˈisla"},
+        "ca": {"lemma": "illa", "gender": "f", "article": "l'", "plural": "illes", "ipa": "ˈiʎə"},
+        "it": {"lemma": "isola", "gender": "f", "article": "l'", "plural": "isole", "ipa": "ˈizola"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "isla / illa: same Latin root (insula). Watch out: Catalan 'illa' also means city block."},
+        {"a": "es", "b": "it", "type": "cognate", "note": "isla / isola: same root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We took the ferry to the island for the day.",
+          "fr": "Nous avons pris le ferry pour aller à l'île pour la journée.",
+          "ar": "أخذنا العبّارة إلى الجزيرة ليوم كامل.",
+          "es": "Cogimos el ferri para ir a la [isla] durante el día.",
+          "ca": "Vam agafar el ferri per anar a l'[illa] durant el dia.",
+          "it": "Abbiamo preso il traghetto per andare sull'[isola] per la giornata."}},
+        {"register": "neutral", "text": {
+          "en": "The island is famous for its beaches and quiet villages.",
+          "fr": "L'île est célèbre pour ses plages et ses villages calmes.",
+          "ar": "الجزيرة مشهورة بشواطئها وقراها الهادئة.",
+          "es": "La [isla] es famosa por sus playas y sus pueblos tranquilos.",
+          "ca": "L'[illa] és famosa per les seves platges i els seus pobles tranquils.",
+          "it": "L'[isola] è famosa per le sue spiagge e i suoi paesini tranquilli."}}
+      ]
+    },
+    {
+      "id": "city.sunset",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌇",
+      "gloss_en": "sunset",
+      "packs": [],
+      "note": "The sunset over the sea is a common social plan in Spain and Italy. Italians say 'tramonto', Spanish 'puesta de sol', Catalan 'posta de sol'.",
+      "forms": {
+        "en": {"lemma": "sunset"},
+        "fr": {"lemma": "coucher de soleil", "gender": "m", "article": "le"},
+        "ar": {"lemma": "غروب الشمس", "vocalized": "غُرُوب الشَّمْس", "gender": "m"},
+        "es": {"lemma": "puesta de sol", "gender": "f", "article": "la", "plural": "puestas de sol", "ipa": "ˈpwesta ðe ˈsol"},
+        "ca": {"lemma": "posta de sol", "gender": "f", "article": "la", "plural": "postes de sol", "ipa": "ˈpɔstə ðə ˈsɔl"},
+        "it": {"lemma": "tramonto", "gender": "m", "article": "il", "plural": "tramonti", "ipa": "traˈmonto"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "puesta / posta: same root (ponere, to put)."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'tramonto' is a different word from Spanish 'puesta'. Don't translate 'puesta de sol' into Italian."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "From the hill you can see the sunset over the sea.",
+          "fr": "Depuis la colline, on voit le coucher de soleil sur la mer.",
+          "ar": "من التل نرى غروب الشمس فوق البحر.",
+          "es": "Desde la colina se ve la [puesta de sol] sobre el mar.",
+          "ca": "Des del turó es veu la [posta de sol] sobre la mar.",
+          "it": "Dalla collina si vede il [tramonto] sul mare."}},
+        {"register": "informal", "text": {
+          "en": "Let's go to the seafront for the sunset tonight.",
+          "fr": "Allons au bord de mer pour le coucher de soleil ce soir.",
+          "ar": "لنذهب إلى الكورنيش لمشاهدة غروب الشمس الليلة.",
+          "es": "Vamos al paseo marítimo a ver la [puesta de sol] esta noche.",
+          "ca": "Anem al passeig marítim a veure la [posta de sol] aquesta nit.",
+          "it": "Andiamo sul lungomare a vedere il [tramonto] stasera."}}
+      ]
+    },
+    {
+      "id": "city.garden",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🪴",
+      "gloss_en": "garden (private garden, yard)",
+      "packs": ["flat_hunt"],
+      "note": "Many flats in Barcelona and Italian cities have no garden, but may share a 'patio' or 'terrazza'. Check 'jardín' or 'jardí' in the listing.",
+      "forms": {
+        "en": {"lemma": "garden"},
+        "fr": {"lemma": "jardin", "gender": "m", "article": "le"},
+        "ar": {"lemma": "حديقة", "vocalized": "حَدِيقَة", "gender": "f"},
+        "es": {"lemma": "jardín", "gender": "m", "article": "el", "plural": "jardines", "ipa": "xaɾˈðin"},
+        "ca": {"lemma": "jardí", "gender": "m", "article": "el", "plural": "jardins", "ipa": "ʒəɾˈði"},
+        "it": {"lemma": "giardino", "gender": "m", "article": "il", "plural": "giardini", "ipa": "dʒarˈdino"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "jardín ~ jardin: both from a Germanic root, same word in French."},
+        {"a": "es", "b": "it", "type": "cognate", "note": "jardín / giardino: same root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We have a small garden behind the building.",
+          "fr": "On a un petit jardin derrière l'immeuble.",
+          "ar": "عندنا حديقة صغيرة خلف المبنى.",
+          "es": "Tenemos un pequeño [jardín] detrás del edificio.",
+          "ca": "Tenim un petit [jardí] darrere de l'edifici.",
+          "it": "Abbiamo un piccolo [giardino] dietro il palazzo."}},
+        {"register": "informal", "text": {
+          "en": "Can we have dinner in the garden when it's warm?",
+          "fr": "On peut dîner dans le jardin quand il fait chaud ?",
+          "ar": "هل يمكننا أن نتعشى في الحديقة عندما يكون الجو دافئاً؟",
+          "es": "¿Podemos cenar en el [jardín] cuando haga calor?",
+          "ca": "Podem sopar al [jardí] quan faci calor?",
+          "it": "Possiamo cenare nel [giardino] quando fa caldo?"}}
+      ]
+    },
+    {
+      "id": "city.path",
+      "subtheme": "nature",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🥾",
+      "gloss_en": "path, trail",
+      "packs": [],
+      "note": "Trap: Catalan 'camí' is the everyday word for a path or road in the countryside. Spanish 'camino' also means a path, and the Camino de Santiago is a famous trail.",
+      "forms": {
+        "en": {"lemma": "path"},
+        "fr": {"lemma": "chemin", "gender": "m", "article": "le"},
+        "ar": {"lemma": "مسار", "vocalized": "مَسَار", "gender": "m"},
+        "es": {"lemma": "sendero", "gender": "m", "article": "el", "plural": "senderos", "ipa": "senˈdeɾo"},
+        "ca": {"lemma": "camí", "gender": "m", "article": "el", "plural": "camins", "ipa": "kəˈmi"},
+        "it": {"lemma": "sentiero", "gender": "m", "article": "il", "plural": "sentieri", "ipa": "senˈtjɛːro"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "sendero / sentiero: both from Latin semita (a narrow path)."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'sendero' (trail) and Catalan 'camí' (path or road) are different words."},
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "camí ~ chemin: both from Latin camminus."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We follow the path to the lake, it takes two hours.",
+          "fr": "On suit le chemin jusqu'au lac, ça prend deux heures.",
+          "ar": "نتبع المسار حتى البحيرة، ويستغرق ساعتين.",
+          "es": "Seguimos el [sendero] hasta el lago, son dos horas.",
+          "ca": "Seguim el [camí] fins al llac, són dues hores.",
+          "it": "Seguiamo il [sentiero] fino al lago, sono due ore."}},
+        {"register": "informal", "text": {
+          "en": "This trail is easy, so let's do it on Sunday.",
+          "fr": "Ce chemin est facile, on le fait dimanche.",
+          "ar": "هذا المسار سهل، فلنسلكه يوم الأحد.",
+          "es": "Este [sendero] es fácil, lo hacemos el domingo.",
+          "ca": "Aquest [camí] és fàcil, el fem el diumenge.",
+          "it": "Questo [sentiero] è facile, lo facciamo domenica."}}
+      ]
+    }
+  ]
+}

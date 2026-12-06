@@ -1,0 +1,1573 @@
+{
+  "schema_version": 1,
+  "theme": "verbs",
+  "concepts": [
+    {
+      "id": "verbs.be_permanent",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🪪",
+      "gloss_en": "to be (identity, origin, time, profession, lasting traits)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spain splits 'to be' in two. Use ser for who or what something is: name, nationality, job, time ('son las tres'), material. Use estar for how or where things are (see 'estar'). Catalan keeps the same split with ser and estar. Italian has one verb, essere, for both; French être also has one. You learn the split once and reuse it everywhere.",
+      "forms": {
+        "en": {
+          "lemma": "to be"
+        },
+        "fr": {
+          "lemma": "être"
+        },
+        "ar": {
+          "lemma": "كان",
+          "vocalized": "كَانَ",
+          "note": "Arabic has no present-tense copula: 'أنا طالب' is 'I am a student' with no verb."
+        },
+        "es": {
+          "lemma": "ser",
+          "ipa": "seɾ",
+          "alt": [
+            "soy",
+            "eres",
+            "es"
+          ]
+        },
+        "ca": {
+          "lemma": "ser",
+          "ipa": "seɾ",
+          "alt": [
+            "és",
+            "sóc"
+          ]
+        },
+        "it": {
+          "lemma": "essere",
+          "ipa": "ˈɛssere",
+          "alt": [
+            "sono",
+            "è"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "sedere",
+          "gloss": "to sit",
+          "note": "Spanish and Catalan ser grew from Latin sedere ('to sit'), not from esse. Italian essere and French être come from esse, so the 'to be' verbs of your sibling languages do not share a root.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French être covers all uses. Spanish needs ser or estar. Pick by asking: is it lasting or located/changing?"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian essere does the work of both ser and estar for most uses, but it is not a free swap: 'sono stanco' (I am tired) needs essere while Spanish says 'estoy cansado' with estar."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm a master's student, not a teacher.",
+            "fr": "Je suis étudiant en master, pas professeur.",
+            "ar": "أنا طالب ماجستير، لست أستاذًا.",
+            "es": "[Soy] estudiante de máster, no profesor.",
+            "ca": "[Sóc] estudiant de màster, no professor.",
+            "it": "[Sono] studente di master, non professore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "This flat is big, but the kitchen is tiny.",
+            "fr": "Cet appartement est grand, mais la cuisine est minuscule.",
+            "ar": "الشقة كبيرة، لكن المطبخ صغير جدًا.",
+            "es": "Este piso [es] grande, pero la cocina es pequeña.",
+            "ca": "Aquest pis [és] gran, però la cuina és petita.",
+            "it": "Questo appartamento [è] grande, ma la cucina è piccola."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.be_temporary",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📍",
+      "gloss_en": "to be (location, state, mood, temporary condition)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "The Spanish 'estar' is the one that trips people up: use it for where something is ('estoy en la plaza'), for moods and conditions ('estoy cansado'), and for the -ndo form ('estoy estudiando'). Catalan estar works the same way. Italian stare (to stand, to be in a state) is the cousin: 'come stai?' is the Italian 'how are you'. Also 'Estoy' is never used for origin: 'soy de Lyon'.",
+      "forms": {
+        "en": {
+          "lemma": "to be (temporarily)"
+        },
+        "fr": {
+          "lemma": "être",
+          "note": "French has no split, so the French learner must learn estar from examples."
+        },
+        "ar": {
+          "lemma": "تواجد",
+          "vocalized": "تَوَاجَدَ",
+          "note": "Modern MSA uses this verb for 'to be present / located'. For states, Arabic uses the adjective alone."
+        },
+        "es": {
+          "lemma": "estar",
+          "ipa": "esˈtaɾ",
+          "alt": [
+            "estoy",
+            "está"
+          ]
+        },
+        "ca": {
+          "lemma": "estar",
+          "ipa": "əsˈta",
+          "alt": [
+            "estic",
+            "està"
+          ]
+        },
+        "it": {
+          "lemma": "stare",
+          "ipa": "ˈstaːre",
+          "alt": [
+            "sto",
+            "sta"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "stare",
+          "gloss": "to stand",
+          "note": "Estar, estar and stare share the Latin root 'stare' (to stand). The meaning shifted from 'standing' to 'being in a state'.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Same root and same temporary sense. 'Estoy bien' and 'sto bene' both work."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French être does it all. Don't copy 'être' into 'estar' sentences: 'Estoy en casa' is 'Je suis à la maison'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where are you? I'm at the bar near the station.",
+            "fr": "Tu es où ? Je suis au bar près de la gare.",
+            "ar": "أين أنت؟ أنا في المقهى قرب المحطة.",
+            "es": "¿Dónde [estás]? Estoy en el bar cerca de la estación.",
+            "ca": "On [ets]? Sóc al bar prop de l'estació.",
+            "it": "Dove [sei]? Sono al bar vicino alla stazione."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm tired today, so I'm going to bed early.",
+            "fr": "Je suis fatigué aujourd'hui, donc je vais me coucher tôt.",
+            "ar": "أنا متعب اليوم، لذلك سأنام مبكرًا.",
+            "es": "[Estoy] cansado hoy, así que me acuesto temprano.",
+            "ca": "[Estic] cansat avui, així que me'n vaig al llit d'hora.",
+            "it": "[Sono] stanco oggi, quindi vado a letto presto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.have",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🤲",
+      "gloss_en": "to have (possess, own, hold)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'tener' is for possession and for age ('tengo 25 años'), and it is the base of 'tener que'. Italian 'avere' is also the auxiliary for past tenses ('ho mangiato') and is used for age and hunger ('ho fame'). Catalan 'tenir' is close to the Spanish word. Do not use tener for 'there is' (that's 'haber', see below).",
+      "forms": {
+        "en": {
+          "lemma": "to have"
+        },
+        "fr": {
+          "lemma": "avoir",
+          "note": "French avoir is the auxiliary too, so Italian avere is the closest match in function."
+        },
+        "ar": {
+          "lemma": "امتلك",
+          "vocalized": "امْتَلَكَ",
+          "note": "For everyday 'I have', Arabic often uses 'عندي' (I have at me) instead of a verb."
+        },
+        "es": {
+          "lemma": "tener",
+          "ipa": "teˈneɾ",
+          "alt": [
+            "tengo",
+            "tienes",
+            "tiene"
+          ]
+        },
+        "ca": {
+          "lemma": "tenir",
+          "ipa": "təˈni",
+          "alt": [
+            "tinc",
+            "tens",
+            "té"
+          ]
+        },
+        "it": {
+          "lemma": "avere",
+          "ipa": "aˈvɛːre",
+          "alt": [
+            "ho",
+            "hai",
+            "ha"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "tenere",
+          "gloss": "to hold",
+          "note": "Spanish and Catalan tener/tenir come from Latin tenere ('to hold'), so 'have' is grounded in holding.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "habere",
+          "gloss": "to have, to hold",
+          "note": "Italian avere and French avoir come from Latin habere. Same meaning, different root from tener.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Siblings with different roots: tener (hold) vs avere (have). You'll never match 'tengo' with 'ho' by sound. Also, 'avere' is the auxiliary for the Italian past; 'tener' is never an auxiliary in Spanish."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "tener / tenir: almost the same word. Catalan 'tinc' is the first-person form."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish tener vs French avoir. 'J'ai 25 ans' is 'Tengo 25 años'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a sim card for a Spanish phone?",
+            "fr": "Vous avez une carte SIM pour un téléphone espagnol ?",
+            "ar": "هل لديك بطاقة شريحة لهاتف إسباني؟",
+            "es": "¿[Tiene] tarjeta SIM para un móvil español?",
+            "ca": "[Teniu] targeta SIM per a un mòbil espanyol?",
+            "it": "[Ha] una scheda SIM per un telefono spagnolo?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have a spare key, if you need it.",
+            "fr": "J'ai une clé de rechange, si tu en as besoin.",
+            "ar": "عندي مفتاح احتياطي، إن احتجته.",
+            "es": "[Tengo] una llave de repuesto, si la necesitas.",
+            "ca": "[Tinc] una clau de recanvi, si la necessites.",
+            "it": "[Ho] una chiave di scorta, se ti serve."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.there_is",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔎",
+      "gloss_en": "there is / there are (existence)",
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
+      "note": "Spanish 'hay' is always singular in form, whatever follows: 'hay dos baños'. Catalan 'hi ha' works the same way. Italian uses 'c'è' (singular) or 'ci sono' (plural). Do not use 'estar' for 'there is' ('está un bar' is wrong; 'hay un bar' is right). In Spanish, 'haber' appears on its own only in this form or as a helper for the past ('he comido').",
+      "forms": {
+        "en": {
+          "lemma": "there is / there are"
+        },
+        "fr": {
+          "lemma": "il y a"
+        },
+        "ar": {
+          "lemma": "وجد",
+          "vocalized": "وُجِدَ",
+          "note": "Modern MSA: 'يوجد' (there is) is the usual form, for example 'يوجد مطعم قريب'."
+        },
+        "es": {
+          "lemma": "haber",
+          "ipa": "aˈβeɾ",
+          "alt": [
+            "hay",
+            "había"
+          ]
+        },
+        "ca": {
+          "lemma": "haver-hi",
+          "ipa": "əβəɾˈi",
+          "alt": [
+            "hi ha",
+            "hi havia"
+          ]
+        },
+        "it": {
+          "lemma": "esserci",
+          "ipa": "ˈɛssertʃi",
+          "alt": [
+            "c'è",
+            "ci sono"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "la",
+          "form": "habere",
+          "gloss": "to have",
+          "note": "Spanish haber comes from Latin habere ('have'), like French avoir. The 'there is' meaning is a later use.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'hay' vs Italian 'c'è / ci sono'. Italian marks number, Spanish 'hay' does not: 'ci sono due bagni' vs 'hay dos baños'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Catalan 'hi ha' is the exact same idea. Spanish 'hay' sounds like 'ai' and Catalan 'hi' is the locative 'there' plus 'ha'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a supermarket near here?",
+            "fr": "Est-ce qu'il y a un supermarché près d'ici ?",
+            "ar": "هل يوجد سوبرماركت قريب من هنا؟",
+            "es": "¿[Hay] algún supermercado cerca de aquí?",
+            "ca": "Hi [ha] algun supermercat per aquí a prop?",
+            "it": "C'[è] un supermercato qui vicino?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There are two bathrooms and one small balcony.",
+            "fr": "Il y a deux salles de bains et un petit balcon.",
+            "ar": "يوجد حمامان وشرفة صغيرة واحدة.",
+            "es": "[Hay] dos baños y un balcón pequeño.",
+            "ca": "[Hi ha] dos lavabos i un balcó petit.",
+            "it": "[Ci sono] due bagni e un piccolo balcone."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.live",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🏡",
+      "gloss_en": "to live (reside), to live in a place",
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
+      "note": "'Vivir en' is 'live in' (a city or a flat). Don't use 'estar' for 'I live here'. Spanish 'vivir de' means 'to live off' (vivo de la beca: I live off my grant). In Catalan, 'viure a' is typical with towns, 'viure a Barcelona'. Italian uses 'abitare' for living in a house and 'vivere' for life in general.",
+      "forms": {
+        "en": {
+          "lemma": "to live"
+        },
+        "fr": {
+          "lemma": "vivre",
+          "alt": [
+            "habiter"
+          ]
+        },
+        "ar": {
+          "lemma": "عاش",
+          "vocalized": "عَاشَ",
+          "note": "For 'to live in a place' MSA uses 'يسكن' (sakana), as in 'أسكن في برشلونة'."
+        },
+        "es": {
+          "lemma": "vivir",
+          "ipa": "biˈβiɾ",
+          "alt": [
+            "vivo",
+            "vives"
+          ]
+        },
+        "ca": {
+          "lemma": "viure",
+          "ipa": "ˈbiwə",
+          "alt": [
+            "visc",
+            "vius"
+          ]
+        },
+        "it": {
+          "lemma": "abitare",
+          "ipa": "abiˈtaːre",
+          "alt": [
+            "vivere"
+          ],
+          "note": "Italian 'abitare' means to live (in a place); 'vivere' means to be alive."
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "vivere",
+          "gloss": "to live",
+          "note": "Spanish vivir and Catalan viure come from Latin vivere. Italian uses abitare (from habitare) for housing, so the Italian choice is different.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "vivir / viure: same root. Catalan 'viure' is pronounced with a stronger 'w' sound at the end."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'vivir en' for the house; Italian 'abitare a / in'. Don't say 'vivere a Roma' for living in a flat."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "vivir ~ vivre. In French 'habiter' is the everyday verb for living in a flat, and it is the same as Italian 'abitare'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where do you live? I'm in a flat near the centre.",
+            "fr": "Où habites-tu ? J'habite un appartement près du centre.",
+            "ar": "أين تسكن؟ أسكن في شقة قرب المركز.",
+            "es": "¿Dónde [vives]? Vivo en un piso cerca del centro.",
+            "ca": "On [vius]? Visc en un pis a prop del centre.",
+            "it": "Dove [abiti]? Abito in un appartamento vicino al centro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We live together with three other students.",
+            "fr": "On vit à quatre étudiants dans le même appartement.",
+            "ar": "نعيش معًا مع ثلاثة طلاب آخرين.",
+            "es": "[Vivimos] juntos con otros tres estudiantes.",
+            "ca": "[Vivim] junts amb tres estudiants més.",
+            "it": "[Viviamo] insieme con altri tre studenti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.be_called",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🏷️",
+      "gloss_en": "to be called (my name is...)",
+      "packs": [
+        "first_72h",
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Spanish 'me llamo' is the standard way to give your name; 'llamarse' is reflexive, so the pronoun changes with the person. Catalan people say 'em dic' (I'm called) and ask 'com et dius?'. Italians say 'mi chiamo'. Officials will ask 'nombre y apellidos', so have your full name ready.",
+      "forms": {
+        "en": {
+          "lemma": "to be called"
+        },
+        "fr": {
+          "lemma": "s'appeler"
+        },
+        "ar": {
+          "lemma": "سمّى",
+          "vocalized": "سُمِّيَ",
+          "note": "The usual intro is 'اسمي...' (my name is...), without a verb."
+        },
+        "es": {
+          "lemma": "llamarse",
+          "ipa": "ʎaˈmaɾse",
+          "alt": [
+            "me llamo",
+            "te llamas"
+          ]
+        },
+        "ca": {
+          "lemma": "dir-se",
+          "ipa": "ˈdiɾse",
+          "alt": [
+            "em dic",
+            "et dius"
+          ]
+        },
+        "it": {
+          "lemma": "chiamarsi",
+          "ipa": "kjaˈmarsi",
+          "alt": [
+            "mi chiamo",
+            "ti chiami"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish llamar (to call) is in the name 'llamarse'. Catalan uses dir-se (to say oneself): 'em dic Marc' is 'I'm called Marc'. Don't say 'em llamo' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Both 'llamarse' and 'chiamarsi' use the 'call' root. Italian 'chiamare' also means to phone, so 'chiamarsi' is the reflexive of the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French s'appeler is the same reflexive idea as llamarse, but the French word for 'call' is appeler: a near match."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Hello, my name is Sara Ben Ali.",
+            "fr": "Bonjour, je m'appelle Sara Ben Ali.",
+            "ar": "مرحبًا، اسمي سارة بن علي.",
+            "es": "Buenos días, [me llamo] Sara Ben Ali.",
+            "ca": "Bon dia, [em dic] Sara Ben Ali.",
+            "it": "Buongiorno, [mi chiamo] Sara Ben Ali."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "What's your name? I'm Marc, nice to meet you.",
+            "fr": "Tu t'appelles comment ? Moi, c'est Marc, enchanté.",
+            "ar": "ما اسمك؟ أنا مارك، تشرفت بمعرفتك.",
+            "es": "¿Cómo [te llamas]? Yo soy Marc, encantado.",
+            "ca": "Com [et dius]? Jo sóc en Marc, encantat.",
+            "it": "Come [ti chiami]? Io sono Marco, piacere."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.become",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🌱",
+      "gloss_en": "to become, to get (a state or role)",
+      "packs": [],
+      "note": "Spanish 'hacerse' (to become, as a result of effort: 'hacerse médico') and 'ponerse' (to become a state: 'ponerse nervioso') are both used. 'Ponerse' with feelings is more common in everyday speech. Italian 'diventare' is a true 'become'. Be careful: 'se hizo' is not 'he was made' in Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "to become"
+        },
+        "fr": {
+          "lemma": "devenir"
+        },
+        "ar": {
+          "lemma": "صار",
+          "vocalized": "صَارَ"
+        },
+        "es": {
+          "lemma": "hacerse",
+          "ipa": "aˈθeɾse",
+          "alt": [
+            "ponerse",
+            "volverse"
+          ]
+        },
+        "ca": {
+          "lemma": "fer-se",
+          "ipa": "ˈfɛɾse",
+          "alt": [
+            "tornar-se",
+            "fer-se gran"
+          ]
+        },
+        "it": {
+          "lemma": "diventare",
+          "ipa": "diventˈaːre",
+          "alt": [
+            "farsi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Italian diventare has the 'become' meaning clearly. Spanish 'hacerse' is for becoming by effort and 'ponerse' for becoming a mood."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French devenir is 'become' and it is always clear. Spanish has to choose between hacerse and ponerse. French 'devenir' does not map to one Spanish verb."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "After a year here, I'm becoming fluent in Spanish.",
+            "fr": "Après un an ici, je deviens courant en espagnol.",
+            "ar": "بعد سنة هنا، أصبحت أتقن الإسبانية.",
+            "es": "Tras un año aquí, me [estoy haciendo] fluido en español.",
+            "ca": "Després d'un any aquí, em [estic fent] fluït en castellà.",
+            "it": "Dopo un anno qui, [sto diventando] fluente in spagnolo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm getting used to the metro, it's becoming easy.",
+            "fr": "Je m'habitue au métro, ça devient facile.",
+            "ar": "أعتاد على المترو، وصار الأمر سهلًا.",
+            "es": "Ya me [estoy acostumbrando] al metro, cada vez es más fácil.",
+            "ca": "Ja me'n [estic acostumant] al metro, cada cop és més fàcil.",
+            "it": "Mi [sto abituando] alla metro, sta diventando facile."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.be_born",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "👶",
+      "gloss_en": "to be born",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Forms say 'lugar de nacimiento' (place of birth) and 'fecha de nacimiento' (date of birth). In forms you will mostly see the noun, not the verb. Spanish 'nacer' and Catalan 'néixer' are the same root; Italian 'nascere' too.",
+      "forms": {
+        "en": {
+          "lemma": "to be born"
+        },
+        "fr": {
+          "lemma": "naître"
+        },
+        "ar": {
+          "lemma": "ولد",
+          "vocalized": "وُلِدَ"
+        },
+        "es": {
+          "lemma": "nacer",
+          "ipa": "naˈθeɾ",
+          "alt": [
+            "nací"
+          ]
+        },
+        "ca": {
+          "lemma": "néixer",
+          "ipa": "ˈnɛʃə",
+          "alt": [
+            "vaig néixer"
+          ]
+        },
+        "it": {
+          "lemma": "nascere",
+          "ipa": "ˈnaʃʃere",
+          "alt": [
+            "sono nato",
+            "sono nata"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "nacer ~ naître. The root is the same, but the French verb is irregular, so do not build French forms from the Spanish stem."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'néixer' is a different verb from 'nacer', with a different ending, even though the meaning is the same. In forms, Catalan says 'nascut' for the participle ('nascut a Girona')."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Place of birth: Naples, Italy.",
+            "fr": "Lieu de naissance : Naples, Italie.",
+            "ar": "مكان الولادة: نابولي، إيطاليا.",
+            "es": "Lugar en el que [nací]: Nápoles, Italia.",
+            "ca": "Lloc on [vaig néixer]: Nàpols, Itàlia.",
+            "it": "Luogo in cui [sono nato]: Napoli, Italia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.die",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🪦",
+      "gloss_en": "to die",
+      "packs": [
+        "emergency"
+      ],
+      "note": "Spanish 'morir' is irregular (muero, mueres, muere) and is often softened in polite talk: 'se nos ha ido' (he has passed away). For an emergency, the important phrase is 'se está muriendo' (he's dying), not the verb alone. Note the Spanish 'morirse de hambre' = 'to be starving', which is hyperbole.",
+      "forms": {
+        "en": {
+          "lemma": "to die"
+        },
+        "fr": {
+          "lemma": "mourir"
+        },
+        "ar": {
+          "lemma": "مات",
+          "vocalized": "مَاتَ"
+        },
+        "es": {
+          "lemma": "morir",
+          "ipa": "moˈɾiɾ",
+          "alt": [
+            "morirse",
+            "muero"
+          ]
+        },
+        "ca": {
+          "lemma": "morir",
+          "ipa": "muˈɾi",
+          "alt": [
+            "morir-se",
+            "mor"
+          ]
+        },
+        "it": {
+          "lemma": "morire",
+          "ipa": "moˈriːre",
+          "alt": [
+            "morirsi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "morir ~ mourir, same Latin root. Spanish 'morir de' + hunger = to be starving."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "morir ~ morire. Italian 'morire di fame' is the same hyperbole as 'morirse de hambre'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My phone is dead; I'm going to die of boredom here.",
+            "fr": "Mon téléphone est mort ; je vais mourir d'ennui ici.",
+            "ar": "هاتفي تعطّل؛ سأموت من الملل هنا.",
+            "es": "Se me ha [muerto] el móvil y me voy a morir de aburrimiento.",
+            "ca": "M'ha [mort] el mòbil i em moriré d'avorriment.",
+            "it": "Il telefono è [morto] e muoio di noia qui."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.be_missing",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "❓",
+      "gloss_en": "to be missing, to lack (me falta = I'm missing it)",
+      "packs": [
+        "first_72h",
+        "flat_hunt"
+      ],
+      "note": "Spanish 'faltar' works like 'gustar': 'me falta un papel' = 'I'm missing a document' (the missing thing is the subject). Catalan 'faltar' and Italian 'mancare' work the same way. 'Falta' alone can mean 'it's missing' or 'it's needed'. Italian 'mi manca' also means 'I miss' someone. Don't say 'yo falta'.",
+      "forms": {
+        "en": {
+          "lemma": "to be missing"
+        },
+        "fr": {
+          "lemma": "manquer"
+        },
+        "ar": {
+          "lemma": "افتقد",
+          "vocalized": "افْتَقَدَ",
+          "note": "Modern MSA also uses 'ينقص' (is lacking) with a noun subject: 'ينقصني مال' (I'm short of money)."
+        },
+        "es": {
+          "lemma": "faltar",
+          "ipa": "faɬˈtaɾ",
+          "alt": [
+            "hace falta"
+          ]
+        },
+        "ca": {
+          "lemma": "faltar",
+          "ipa": "fəlˈtaɾ",
+          "alt": [
+            "fer falta"
+          ]
+        },
+        "it": {
+          "lemma": "mancare",
+          "ipa": "maŋˈkaːre",
+          "alt": [
+            "servire"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Spanish faltar (lack) and French manquer (miss) share the reversed 'gustar' structure. 'Il me manque un papier' = 'me falta un papel'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian mancare means 'to be missing' and also 'to miss someone' ('mi manchi'). Spanish uses echar de menos for 'miss someone'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm missing one document for the residence permit.",
+            "fr": "Il me manque un document pour le titre de séjour.",
+            "ar": "ينقصني مستند واحد لتصريح الإقامة.",
+            "es": "Me [falta] un documento para el permiso de residencia.",
+            "ca": "Em [falta] un document per al permís de residència.",
+            "it": "Mi [manca] un documento per il permesso di soggiorno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "There's no milk left; the sugar is missing too.",
+            "fr": "Il n'y a plus de lait ; il manque aussi le sucre.",
+            "ar": "لم يبقَ حليب، والسكر أيضًا ناقص.",
+            "es": "No queda leche y también [falta] azúcar.",
+            "ca": "No queda llet i també [falta] sucre.",
+            "it": "Non c'è più latte e [manca] anche lo zucchero."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.happen",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "💥",
+      "gloss_en": "to happen (what happened?)",
+      "packs": [
+        "emergency"
+      ],
+      "note": "'¿Qué pasa?' is the everyday Spanish 'what's going on?'. 'Ocurrir' is more formal ('¿qué ha ocurrido?'). Catalan 'què passa?' is the same question. Italian 'succedere' is the formal version and 'che succede?' is common. Don't confuse 'pasar' (to pass) with 'pasar algo' (to happen): it's the same verb.",
+      "forms": {
+        "en": {
+          "lemma": "to happen"
+        },
+        "fr": {
+          "lemma": "arriver",
+          "note": "'Qu'est-ce qui se passe ?' is the French equivalent of '¿Qué pasa?'."
+        },
+        "ar": {
+          "lemma": "حدث",
+          "vocalized": "حَدَثَ"
+        },
+        "es": {
+          "lemma": "ocurrir",
+          "ipa": "okuˈriɾ",
+          "alt": [
+            "pasar"
+          ]
+        },
+        "ca": {
+          "lemma": "passar",
+          "ipa": "pəˈsa",
+          "alt": [
+            "esdevenir"
+          ]
+        },
+        "it": {
+          "lemma": "succedere",
+          "ipa": "suˈtʃɛːdere",
+          "alt": [
+            "accadere"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "succedere",
+          "gloss": "to come after, to follow",
+          "note": "Italian succedere means 'to succeed' in the sense of 'to follow', and it developed the meaning 'to happen'.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "pasar / passar. Spanish 'pasar' and Catalan 'passar' both mean 'to happen' and 'to pass'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'pasar' vs Italian 'succedere'. Don't use 'passare' for 'happen' in Italian; 'che è successo?' is the right question."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "What happened? Why is the landlord shouting?",
+            "fr": "Qu'est-ce qui s'est passé ? Pourquoi le propriétaire crie ?",
+            "ar": "ماذا حدث؟ لماذا يصيح صاحب البيت؟",
+            "es": "¿Qué [ha pasado]? ¿Por qué grita el casero?",
+            "ca": "Què [ha passat]? Per què crida el propietari?",
+            "it": "Che cosa [è successo]? Perché urla il padrone di casa?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What happens if I miss the first payment?",
+            "fr": "Que se passe-t-il si je rate le premier paiement ?",
+            "ar": "ماذا يحدث إذا فاتتني الدفعة الأولى؟",
+            "es": "¿Qué [pasa] si no pago el primer plazo a tiempo?",
+            "ca": "Què [passa] si no pago el primer termini a temps?",
+            "it": "Cosa [succede] se non pago la prima rata in tempo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.work_function",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "⚙️",
+      "gloss_en": "to work, to function (machine, device, system)",
+      "packs": [
+        "flat_hunt",
+        "first_72h"
+      ],
+      "note": "For things that work, Spanish and Catalan use 'funcionar' ('no funciona el wifi'). For people, use 'trabajar'. Italian 'funzionare' is the same word, but in Italian 'va' or 'non va' is very common ('il wifi non va'). Note the French 'ça marche' is the spoken equivalent. Learn 'no funciona' for the flat.",
+      "forms": {
+        "en": {
+          "lemma": "to work (of a machine)"
+        },
+        "fr": {
+          "lemma": "marcher",
+          "alt": [
+            "fonctionner"
+          ]
+        },
+        "ar": {
+          "lemma": "اشتغل",
+          "vocalized": "اشْتَغَلَ",
+          "note": "Also 'يعمل' (ya'malu), which is the usual word for a machine working in MSA."
+        },
+        "es": {
+          "lemma": "funcionar",
+          "ipa": "funθjoˈnaɾ",
+          "alt": [
+            "ir"
+          ]
+        },
+        "ca": {
+          "lemma": "funcionar",
+          "ipa": "funsiuˈna",
+          "alt": [
+            "anar"
+          ]
+        },
+        "it": {
+          "lemma": "funzionare",
+          "ipa": "funtsjoˈnaːre",
+          "alt": [
+            "andare"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "funcionar / funcionar: the same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'ça marche' is 'it works' in everyday speech. Spanish 'funciona' is the same meaning, but 'marcha' means 'pace' or 'party'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "The heating doesn't work, can you come and check it?",
+            "fr": "Le chauffage ne marche pas, tu peux venir voir ?",
+            "ar": "المدفأة لا تعمل، هل يمكنك أن تأتي لتفحصها؟",
+            "es": "La calefacción no [funciona], ¿puedes venir a mirarla?",
+            "ca": "La calefacció no [funciona], pots venir a mirar-la?",
+            "it": "Il riscaldamento non [funziona], puoi venire a controllarlo?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The washing machine doesn't work, who should I call?",
+            "fr": "Le lave-linge ne marche pas, qui dois-je appeler ?",
+            "ar": "الغسالة لا تعمل، من يجب أن أتصل به؟",
+            "es": "La lavadora no [funciona], ¿a quién debo llamar?",
+            "ca": "La rentadora no [funciona], a qui hi he de trucar?",
+            "it": "La lavatrice non [funziona], a chi devo telefonare?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.last",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "⏳",
+      "gloss_en": "to last, to take (time, duration)",
+      "packs": [],
+      "note": "'¿Cuánto dura?' asks how long something lasts, for films, flights, batteries and contracts. 'Durar' is also 'to take' for time, but the usual word for 'it takes me 20 minutes' is 'tardar' (see daily actions). Italian 'durare' is the same and is also used for contracts.",
+      "forms": {
+        "en": {
+          "lemma": "to last"
+        },
+        "fr": {
+          "lemma": "durer"
+        },
+        "ar": {
+          "lemma": "دام",
+          "vocalized": "دَامَ"
+        },
+        "es": {
+          "lemma": "durar",
+          "ipa": "duˈɾaɾ",
+          "alt": [
+            "aguantar"
+          ]
+        },
+        "ca": {
+          "lemma": "durar",
+          "ipa": "duˈɾa",
+          "alt": [
+            "aguantar"
+          ]
+        },
+        "it": {
+          "lemma": "durare",
+          "ipa": "duˈraːre",
+          "alt": [
+            "resistere"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "durar ~ durer, same Latin root durare."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "durar ~ durare. 'Quanto dura?' is the Italian question for the same meaning."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How long does the contract last, one year or two?",
+            "fr": "Combien de temps dure le contrat, un an ou deux ?",
+            "ar": "كم تدوم مدة العقد، سنة أم سنتان؟",
+            "es": "¿Cuánto [dura] el contrato, un año o dos?",
+            "ca": "Quant [dura] el contracte, un any o dos?",
+            "it": "Quanto [dura] il contratto, un anno o due?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "How long does this battery last on the train?",
+            "fr": "Combien de temps dure cette batterie dans le train ?",
+            "ar": "كم تدوم هذه البطارية في القطار؟",
+            "es": "¿Cuánto [dura] la batería en el tren?",
+            "ca": "Quant [dura] la bateria al tren?",
+            "it": "Quanto [dura] la batteria sul treno?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.seem",
+      "subtheme": "being_having",
+      "pos": "verb",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🤔",
+      "gloss_en": "to seem, to look (like), to appear",
+      "packs": [],
+      "note": "'Parece que' (it seems that) is a useful hedge: 'parece que llueve'. 'Parecerse a' means 'to look like someone': 'te pareces a tu madre'. Catalan 'semblar' is the same root as Italian 'sembrare' and both work the same way. Don't confuse parecer with 'parecer bien' (to think it's good, to approve).",
+      "forms": {
+        "en": {
+          "lemma": "to seem"
+        },
+        "fr": {
+          "lemma": "sembler",
+          "alt": [
+            "paraître"
+          ]
+        },
+        "ar": {
+          "lemma": "بدا",
+          "vocalized": "بَدَا"
+        },
+        "es": {
+          "lemma": "parecer",
+          "ipa": "paɾeˈθeɾ",
+          "alt": [
+            "parece",
+            "parecerse"
+          ]
+        },
+        "ca": {
+          "lemma": "semblar",
+          "ipa": "səmˈbla",
+          "alt": [
+            "sembla"
+          ]
+        },
+        "it": {
+          "lemma": "sembrare",
+          "ipa": "semˈbraːre",
+          "alt": [
+            "parere"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "parecer ~ paraître: same meaning, different root. French 'il semble' is the closest match for 'parece'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan uses 'semblar' where Spanish uses 'parecer'. 'Em sembla que...' is 'me parece que...'. Don't say 'em pareix' in Barcelona."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "It seems the rent is high, but the flat is nice.",
+            "fr": "Il semble que le loyer soit cher, mais l'appartement est joli.",
+            "ar": "يبدو أن الإيجار مرتفع، لكن الشقة جميلة.",
+            "es": "[Parece] que el alquiler es caro, pero el piso es bonito.",
+            "ca": "[Sembla] que el lloguer és car, però el pis és maco.",
+            "it": "[Sembra] che l'affitto sia alto, ma l'appartamento è bello."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It seems the landlord likes you, he replied quickly.",
+            "fr": "On dirait que le propriétaire t'apprécie, il a répondu vite.",
+            "ar": "يبدو أن صاحب البيت يحبك، فقد ردّ بسرعة.",
+            "es": "[Parece] que el casero te tiene aprecio, te ha contestado enseguida.",
+            "ca": "[Sembla] que el propietari t'aprecia, t'ha respost de seguida.",
+            "it": "[Sembra] che il padrone di casa ti apprezzi, ti ha risposto subito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.hungry",
+      "subtheme": "being_having",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍽️",
+      "gloss_en": "to be hungry (have hunger)",
+      "packs": [
+        "first_72h",
+        "bar_cafe"
+      ],
+      "note": "Spanish has no 'ser hambre'. Use 'tener hambre' and 'tener sed' (thirst) with the same structure. In Catalan, 'tenir fam' and 'tenir set' are the everyday forms. Italian 'avere fame' is the exact same structure. Don't translate 'I am hungry' as 'estoy hambre' or 'sono fame'.",
+      "forms": {
+        "en": {
+          "lemma": "to be hungry"
+        },
+        "fr": {
+          "lemma": "avoir faim"
+        },
+        "ar": {
+          "lemma": "جاع",
+          "vocalized": "جَاعَ",
+          "note": "Also 'أنا جائع' (I am hungry) with the adjective."
+        },
+        "es": {
+          "lemma": "tener hambre",
+          "ipa": "teˈneɾ ˈambɾe",
+          "alt": [
+            "tengo hambre"
+          ]
+        },
+        "ca": {
+          "lemma": "tenir fam",
+          "ipa": "təˈni ˈfam",
+          "alt": [
+            "tinc fam"
+          ]
+        },
+        "it": {
+          "lemma": "avere fame",
+          "ipa": "aˈvɛːre ˈfaːme",
+          "alt": [
+            "ho fame"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "calque",
+          "note": "Same structure as French 'avoir faim'. Italian 'avere fame' also matches, so the 'have hunger' pattern transfers."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'fame' vs Spanish 'hambre': different roots, same structure. Catalan uses 'fam', the Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm starving, let's grab a bite before the film.",
+            "fr": "J'ai une faim de loup, on mange un truc avant le film.",
+            "ar": "أنا جائع جدًا، لنأكل شيئًا قبل الفيلم.",
+            "es": "Tengo [hambre], vamos a comer algo antes de la peli.",
+            "ca": "Tinc [fam], anem a menjar alguna cosa abans de la peli.",
+            "it": "Ho [fame], andiamo a mangiare qualcosa prima del film."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Are you hungry? I'm also a little thirsty.",
+            "fr": "Tu as faim ? Moi, j'ai un peu soif aussi.",
+            "ar": "هل أنت جائع؟ أنا عطشان أيضًا قليلًا.",
+            "es": "¿Tienes [hambre]? Yo también tengo un poco de sed.",
+            "ca": "Tens [fam]? Jo també tinc una mica de set.",
+            "it": "Hai [fame]? Io ho anche un po' di sete."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.be_years_old",
+      "subtheme": "being_having",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🎂",
+      "gloss_en": "to be (age) years old",
+      "packs": [
+        "spain_paperwork",
+        "italy_paperwork"
+      ],
+      "note": "Age uses 'tener', never 'ser': 'tengo 28 años'. Catalan 'tinc 28 anys' and Italian 'ho 28 anni' follow the same pattern. Forms ask 'edad' (age) or 'fecha de nacimiento' (birth date). For a doctor or a flat share, age is often asked directly.",
+      "forms": {
+        "en": {
+          "lemma": "to be ... years old"
+        },
+        "fr": {
+          "lemma": "avoir ... ans"
+        },
+        "ar": {
+          "lemma": "بلغ",
+          "vocalized": "بَلَغَ",
+          "note": "Standard MSA: 'عمري ثمانية وعشرون عامًا' (my age is 28 years)."
+        },
+        "es": {
+          "lemma": "tener años",
+          "ipa": "teˈneɾ ˈaɲos",
+          "alt": [
+            "tengo años"
+          ]
+        },
+        "ca": {
+          "lemma": "tenir anys",
+          "ipa": "təˈni ˈaɲs",
+          "alt": [
+            "tinc anys"
+          ]
+        },
+        "it": {
+          "lemma": "avere anni",
+          "ipa": "aˈvɛːre ˈanni",
+          "alt": [
+            "ho anni"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "calque",
+          "note": "French 'avoir 25 ans' uses the same 'have' structure. Italian 'avere anni' matches too; always 'have', never 'be'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tener años ~ avere anni: same structure, different verb."
+        }
+      ],
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "How old are you? I'm twenty-eight.",
+            "fr": "Quel âge avez-vous ? J'ai vingt-huit ans.",
+            "ar": "كم عمرك؟ عمري ثمانية وعشرون عامًا.",
+            "es": "¿Cuántos años [tiene] usted? Tengo veintiocho años.",
+            "ca": "Quants anys [té]? Tinc vint-i-vuit anys.",
+            "it": "Quanti anni [ha]? Ho ventotto anni."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My brother is nine years old and speaks Catalan already.",
+            "fr": "Mon frère a neuf ans et parle déjà catalan.",
+            "ar": "أخي عمره تسع سنوات ويتكلم الكتالانية بالفعل.",
+            "es": "Mi hermano [tiene] nueve años y ya habla catalán.",
+            "ca": "El meu germà [té] nou anys i ja parla català.",
+            "it": "Mio fratello [ha] nove anni e parla già catalano."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbs.be_from",
+      "subtheme": "being_having",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧭",
+      "gloss_en": "to be from (origin, where someone comes from)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Soy de Lyon' is the everyday answer to 'where are you from?'. The verb is ser, not estar, even though you're physically somewhere else. Catalan 'sóc de' works the same. Italians say 'sono di', or 'vengo da' for the place you came from today.",
+      "forms": {
+        "en": {
+          "lemma": "to be from"
+        },
+        "fr": {
+          "lemma": "être de"
+        },
+        "ar": {
+          "lemma": "انحدر",
+          "vocalized": "اِنْحَدَرَ",
+          "note": "Everyday MSA answer: 'أنا من...' (I am from...)."
+        },
+        "es": {
+          "lemma": "ser de",
+          "ipa": "seɾ de",
+          "alt": [
+            "venir de"
+          ]
+        },
+        "ca": {
+          "lemma": "ser de",
+          "ipa": "seɾ de",
+          "alt": [
+            "venir de"
+          ]
+        },
+        "it": {
+          "lemma": "essere di",
+          "ipa": "ˈɛssere di",
+          "alt": [
+            "venire da"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ser de ~ être de: 'Je suis de Marseille' = 'Soy de Marsella'. A direct match."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "essere di: same structure. But Italian has 'da' for origin with a place ('sono da Napoli' is also common)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where are you from? I'm from Algeria, originally.",
+            "fr": "Tu es d'où ? Je suis d'Algérie, à l'origine.",
+            "ar": "من أين أنت؟ أنا من الجزائر أصلًا.",
+            "es": "¿De dónde eres? [Soy] de Argelia, originalmente.",
+            "ca": "De on ets? [Sóc] d'Algèria, originàriament.",
+            "it": "Di dove sei? [Sono] di origine algerina."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We're from Italy, but we've lived in Madrid for years.",
+            "fr": "Nous sommes d'Italie, mais nous vivons à Madrid depuis des années.",
+            "ar": "نحن من إيطاليا، لكننا نعيش في مدريد منذ سنوات.",
+            "es": "[Somos] de Italia, pero llevamos años viviendo en Madrid.",
+            "ca": "[Som] d'Itàlia, però fa anys que vivim a Madrid.",
+            "it": "[Siamo] italiani, ma viviamo a Madrid da anni."
+          }
+        }
+      ]
+    }
+  ]
+}

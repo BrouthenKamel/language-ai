@@ -1,0 +1,1280 @@
+{
+  "schema_version": 1,
+  "theme": "work",
+  "concepts": [
+    {
+      "id": "work.boss",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧑‍💼",
+      "gloss_en": "boss",
+      "note": "In Spain people say 'mi jefe' even casually. In Catalonia 'el cap' is the boss, but 'cap' alone also means 'no' or 'nobody' ('cap problema'). In Italy 'capo' is the boss, and also a mafia boss.",
+      "forms": {
+        "en": {
+          "lemma": "boss",
+          "alt": [
+            "manager"
+          ]
+        },
+        "fr": {
+          "lemma": "chef",
+          "gender": "m",
+          "article": "le",
+          "alt": [
+            "patron"
+          ]
+        },
+        "ar": {
+          "lemma": "رئيس",
+          "vocalized": "رَئِيس",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "jefe",
+          "gender": "m",
+          "article": "el",
+          "plural": "jefes",
+          "ipa": "ˈxefe",
+          "alt": [
+            "jefa"
+          ]
+        },
+        "ca": {
+          "lemma": "cap",
+          "gender": "m",
+          "article": "el",
+          "plural": "caps",
+          "ipa": "kap"
+        },
+        "it": {
+          "lemma": "capo",
+          "gender": "m",
+          "article": "il",
+          "plural": "capi",
+          "ipa": "ˈkapo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "loan",
+          "note": "jefe was borrowed from French 'chef' long ago. Your French gives you this one."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate",
+          "note": "cap and capo both come from Latin caput (head)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'jefe' and Catalan 'cap' are different words. Don't say 'jefe' in Catalan."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Both mean boss, but Italian 'capo' is from Latin caput. Spanish 'jefe' is the French loan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My boss wants to see me at ten.",
+            "fr": "Mon chef veut me voir à dix heures.",
+            "ar": "يريد رئيسي أن يراني الساعة العاشرة.",
+            "es": "Mi [jefe] quiere verme a las diez.",
+            "ca": "El meu [cap] vol veure'm a les deu.",
+            "it": "Il mio [capo] vuole vedermi alle dieci."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Don't tell the boss, okay?",
+            "fr": "Ne le dis pas au chef, d'accord ?",
+            "ar": "لا تخبر رئيسي، حسنًا؟",
+            "es": "No se lo digas al [jefe], ¿vale?",
+            "ca": "No li diguis res al [cap], d'acord?",
+            "it": "Non dirlo al [capo], va bene?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.colleague",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🤝",
+      "gloss_en": "colleague / coworker",
+      "note": "In Spain 'compañero' also means classmate or mate. In Italy and France the word works for both men and women ('il/la collega', 'le/la collègue').",
+      "forms": {
+        "en": {
+          "lemma": "colleague",
+          "alt": [
+            "coworker"
+          ]
+        },
+        "fr": {
+          "lemma": "collègue",
+          "gender": "mf",
+          "article": "le/la"
+        },
+        "ar": {
+          "lemma": "زميل",
+          "vocalized": "زَمِيل",
+          "gender": "m",
+          "alt": [
+            "زميلة"
+          ]
+        },
+        "es": {
+          "lemma": "compañero",
+          "gender": "m",
+          "article": "el",
+          "plural": "compañeros",
+          "ipa": "kompaˈɲeɾo",
+          "alt": [
+            "compañera"
+          ]
+        },
+        "ca": {
+          "lemma": "company",
+          "gender": "m",
+          "article": "el",
+          "plural": "companys",
+          "ipa": "kəmˈpaɲi"
+        },
+        "it": {
+          "lemma": "collega",
+          "gender": "mf",
+          "article": "il/la",
+          "plural": "colleghi",
+          "ipa": "kolˈlɛɡa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "compañero ~ company: both from Latin companio (one who shares bread)."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "fr 'compagnon' means partner or companion, not a work colleague. Say 'collègue'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My colleague is helping me with the forms.",
+            "fr": "Ma collègue m'aide avec les papiers.",
+            "ar": "زميلتي تساعدني في الأوراق.",
+            "es": "Mi [compañero] me está ayudando con los papeles.",
+            "ca": "El meu [company] m'està ajudant amb els papers.",
+            "it": "La mia [collega] mi sta aiutando con i documenti."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We have lunch with our colleagues on Fridays.",
+            "fr": "Le vendredi, on déjeune avec les collègues.",
+            "ar": "نتغدى مع زملائي يوم الجمعة.",
+            "es": "Los viernes comemos con los [compañeros].",
+            "ca": "Els divendres dinem amb els [companys].",
+            "it": "Il venerdì pranziamo con i [colleghi]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.employee",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🪪",
+      "gloss_en": "employee",
+      "note": "'Empleado' is the everyday word in Spain, including for office staff. In Italy 'impiegato' is the office worker, a broader word than factory staff.",
+      "forms": {
+        "en": {
+          "lemma": "employee",
+          "alt": [
+            "staff member"
+          ]
+        },
+        "fr": {
+          "lemma": "employé",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "موظف",
+          "vocalized": "مُوَظَّف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "empleado",
+          "gender": "m",
+          "article": "el",
+          "plural": "empleados",
+          "ipa": "emplejˈaðo",
+          "alt": [
+            "empleada"
+          ]
+        },
+        "ca": {
+          "lemma": "empleat",
+          "gender": "m",
+          "article": "l'",
+          "plural": "empleats",
+          "ipa": "əmpləˈat",
+          "alt": [
+            "empleada"
+          ]
+        },
+        "it": {
+          "lemma": "impiegato",
+          "gender": "m",
+          "article": "l'",
+          "plural": "impiegati",
+          "ipa": "impjeˈɡaːto",
+          "alt": [
+            "impiegata"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate",
+          "note": "empleado ~ employee: same root, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "empleado ~ employé: same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The company has forty employees.",
+            "fr": "L'entreprise a quarante employés.",
+            "ar": "لدى الشركة أربعون موظفًا.",
+            "es": "La empresa tiene cuarenta [empleados].",
+            "ca": "L'empresa té quaranta [empleats].",
+            "it": "L'azienda ha quaranta [impiegati]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "She's a new employee, she started last week.",
+            "fr": "C'est une nouvelle employée, elle a commencé la semaine dernière.",
+            "ar": "إنها موظفة جديدة، بدأت الأسبوع الماضي.",
+            "es": "Es una [empleada] nueva, empezó la semana pasada.",
+            "ca": "És una [empleada] nova, va començar la setmana passada.",
+            "it": "È una nuova [impiegata], ha iniziato la settimana scorsa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.meeting",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🗂️",
+      "gloss_en": "meeting",
+      "note": "Work meetings in Spain and Catalonia are 'reunión' and 'reunió'. Italians say 'riunione' at work and 'incontro' for a casual meeting.",
+      "forms": {
+        "en": {
+          "lemma": "meeting",
+          "alt": [
+            "call"
+          ]
+        },
+        "fr": {
+          "lemma": "réunion",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "اجتماع",
+          "vocalized": "اجْتِمَاع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "reunión",
+          "gender": "f",
+          "article": "la",
+          "plural": "reuniones",
+          "ipa": "ɾeuˈnjon"
+        },
+        "ca": {
+          "lemma": "reunió",
+          "gender": "f",
+          "article": "la",
+          "plural": "reunions",
+          "ipa": "ɾəunˈjo"
+        },
+        "it": {
+          "lemma": "riunione",
+          "gender": "f",
+          "article": "la",
+          "plural": "riunioni",
+          "ipa": "riuˈnjone"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "reunión ~ réunion: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "reunión ~ riunione: same Latin root."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "reunión ~ reunió: Catalan drops the n and keeps the accent on the vowel."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can we move the meeting to Thursday?",
+            "fr": "On peut décaler la réunion à jeudi ?",
+            "ar": "هل يمكننا تأجيل الاجتماع إلى يوم الخميس؟",
+            "es": "¿Podemos cambiar la [reunión] al jueves?",
+            "ca": "Podem canviar la [reunió] al dijous?",
+            "it": "Possiamo spostare la [riunione] a giovedì?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The meeting starts at nine, don't be late.",
+            "fr": "La réunion commence à neuf heures, ne sois pas en retard.",
+            "ar": "يبدأ الاجتماع في التاسعة، لا تتأخر.",
+            "es": "La [reunión] empieza a las nueve, no llegues tarde.",
+            "ca": "La [reunió] comença a les nou, no arribis tard.",
+            "it": "La [riunione] inizia alle nove, non arrivare in ritardo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.office",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🏢",
+      "gloss_en": "office (workplace room or building)",
+      "note": "In Italy 'officina' means a mechanic's workshop, not an office. Use 'ufficio'. In Spain 'oficina' also means a bank branch.",
+      "forms": {
+        "en": {
+          "lemma": "office"
+        },
+        "fr": {
+          "lemma": "bureau",
+          "gender": "m",
+          "article": "le",
+          "alt": [
+            "entreprise"
+          ]
+        },
+        "ar": {
+          "lemma": "مكتب",
+          "vocalized": "مَكْتَب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "oficina",
+          "gender": "f",
+          "article": "la",
+          "plural": "oficinas",
+          "ipa": "ofiˈθina"
+        },
+        "ca": {
+          "lemma": "oficina",
+          "gender": "f",
+          "article": "l'",
+          "plural": "oficines",
+          "ipa": "ofiˈsinə"
+        },
+        "it": {
+          "lemma": "ufficio",
+          "gender": "m",
+          "article": "l'",
+          "plural": "uffici",
+          "ipa": "ufˈfitʃo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "oficina ~ oficina: same word, Catalan pronounced with s."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'oficina' and Italian 'ufficio' are different words for office. Italian 'officina' is a workshop."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French 'bureau' also means desk. Spanish 'oficina' is the building or room."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My office is on the third floor.",
+            "fr": "Mon bureau est au troisième étage.",
+            "ar": "مكتبي في الطابق الثالث.",
+            "es": "Mi [oficina] está en la tercera planta.",
+            "ca": "La meva [oficina] és a la tercera planta.",
+            "it": "Il mio [ufficio] è al terzo piano."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Come to my office after lunch.",
+            "fr": "Viens à mon bureau après le déjeuner.",
+            "ar": "تعال إلى مكتبي بعد الغداء.",
+            "es": "Ven a mi [oficina] después de comer.",
+            "ca": "Vine a la meva [oficina] després de dinar.",
+            "it": "Vieni nel mio [ufficio] dopo pranzo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.shift",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🌙",
+      "gloss_en": "shift",
+      "note": "'Turno de noche' is the night shift in Spain. In French, 'service de nuit' or 'être de garde' is the usual phrase for night duty.",
+      "forms": {
+        "en": {
+          "lemma": "shift"
+        },
+        "fr": {
+          "lemma": "service",
+          "gender": "m",
+          "article": "le",
+          "alt": [
+            "garde"
+          ]
+        },
+        "ar": {
+          "lemma": "نوبة",
+          "vocalized": "نَوْبَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "turno",
+          "gender": "m",
+          "article": "el",
+          "plural": "turnos",
+          "ipa": "ˈtuɾno"
+        },
+        "ca": {
+          "lemma": "torn",
+          "gender": "m",
+          "article": "el",
+          "plural": "torns",
+          "ipa": "tɔɾn"
+        },
+        "it": {
+          "lemma": "turno",
+          "gender": "m",
+          "article": "il",
+          "plural": "turni",
+          "ipa": "ˈturno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "turno ~ turno: the same word."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan 'torn' and Spanish 'turno' look different but mean the same. Use 'torn' in Catalan."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I work the night shift on weekends.",
+            "fr": "Je fais le service de nuit le week-end.",
+            "ar": "أعمل في نوبة الليل في عطلة نهاية الأسبوع.",
+            "es": "[Trabajo] el turno de noche los fines de semana.",
+            "ca": "Faig el [torn] de nit els caps de setmana.",
+            "it": "Lavoro al [turno] di notte nel fine settimana."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My shift ends at six, so we can meet then.",
+            "fr": "Mon service finit à dix-huit heures, on se voit après.",
+            "ar": "تنتهي نوبتي في السادسة، إذن نلتقي بعدها.",
+            "es": "Mi [turno] termina a las seis, así que podemos vernos.",
+            "ca": "El meu [torn] acaba a les sis, així que podem quedar.",
+            "it": "Il mio [turno] finisce alle sei, quindi ci vediamo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.schedule",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🕘",
+      "gloss_en": "schedule / working hours",
+      "note": "Spanish 'horario' is your timetable or working hours. Watch the word 'hora' (single hour or time), which is different.",
+      "forms": {
+        "en": {
+          "lemma": "schedule",
+          "alt": [
+            "hours"
+          ]
+        },
+        "fr": {
+          "lemma": "horaire",
+          "gender": "m",
+          "article": "l'",
+          "plural": "horaires"
+        },
+        "ar": {
+          "lemma": "دوام",
+          "vocalized": "دَوَام",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "horario",
+          "gender": "m",
+          "article": "el",
+          "plural": "horarios",
+          "ipa": "oˈɾaɾjo"
+        },
+        "ca": {
+          "lemma": "horari",
+          "gender": "m",
+          "article": "l'",
+          "plural": "horaris",
+          "ipa": "uˈɾaɾi"
+        },
+        "it": {
+          "lemma": "orario",
+          "gender": "m",
+          "article": "l'",
+          "plural": "orari",
+          "ipa": "oˈraːrjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "horario ~ horari: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "horario ~ orario: same Latin root, Italian drops the h."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "horario ~ horaire: same root from Greek hora."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "What are your hours this week?",
+            "fr": "Quels sont tes horaires cette semaine ?",
+            "ar": "ما هو دوامك هذا الأسبوع؟",
+            "es": "¿Cuál es tu [horario] esta semana?",
+            "ca": "Quin és el teu [horari] aquesta setmana?",
+            "it": "Qual è il tuo [orario] questa settimana?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have a flexible schedule, mornings only.",
+            "fr": "J'ai des horaires flexibles, seulement le matin.",
+            "ar": "دوامي مرن، صباحًا فقط.",
+            "es": "Tengo un [horario] flexible, solo por las mañanas.",
+            "ca": "Tinc un [horari] flexible, només als matins.",
+            "it": "Ho un [orario] flessibile, solo la mattina."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.break",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "☕",
+      "gloss_en": "break",
+      "note": "In Spain 'la pausa' is the short coffee break; the lunch break is 'la hora de comer'. Catalan 'pausa' works the same way.",
+      "forms": {
+        "en": {
+          "lemma": "break"
+        },
+        "fr": {
+          "lemma": "pause",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "استراحة",
+          "vocalized": "اسْتِرَاحَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "pausa",
+          "gender": "f",
+          "article": "la",
+          "plural": "pausas",
+          "ipa": "ˈpausa"
+        },
+        "ca": {
+          "lemma": "pausa",
+          "gender": "f",
+          "article": "la",
+          "plural": "pauses",
+          "ipa": "ˈpauzə"
+        },
+        "it": {
+          "lemma": "pausa",
+          "gender": "f",
+          "article": "la",
+          "plural": "pause",
+          "ipa": "ˈpaːuza"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pausa ~ pause: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pausa ~ pausa: identical."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "pausa ~ pausa: identical in Catalan too."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's take a break and have a coffee.",
+            "fr": "On fait une pause et on prend un café.",
+            "ar": "لنأخذ استراحة ونشرب قهوة.",
+            "es": "Hagamos una [pausa] y tomamos un café.",
+            "ca": "Fem una [pausa] i prenem un cafè.",
+            "it": "Facciamo una [pausa] e prendiamo un caffè."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm on a break until two.",
+            "fr": "Je suis en pause jusqu'à deux heures.",
+            "ar": "أنا في استراحة حتى الثانية.",
+            "es": "Estoy de [pausa] hasta las dos.",
+            "ca": "Estic de [pausa] fins a les dues.",
+            "it": "Sono in [pausa] fino alle due."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.overtime",
+      "subtheme": "workplace",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "⏰",
+      "gloss_en": "overtime (extra hours)",
+      "note": "In Italy 'fare straordinari' means to work overtime. Italian 'straordinario' also means extraordinary, so don't translate it literally.",
+      "forms": {
+        "en": {
+          "lemma": "overtime"
+        },
+        "fr": {
+          "lemma": "heures supplémentaires"
+        },
+        "ar": {
+          "lemma": "ساعات إضافية",
+          "vocalized": "سَاعَات إِضَافِيَّة"
+        },
+        "es": {
+          "lemma": "horas extra",
+          "ipa": "ˈoɾas ˈekstɾa"
+        },
+        "ca": {
+          "lemma": "hores extra",
+          "ipa": "ˈɔɾəs ˈɛkstɾə"
+        },
+        "it": {
+          "lemma": "straordinario",
+          "plural": "straordinari",
+          "ipa": "straoɾdiˈnaːrjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "horas extra ~ hores extra: same words."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'straordinario' for overtime. Spanish 'extra' is a loan but Italian doesn't use it here."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm working overtime this week.",
+            "fr": "Cette semaine, je fais des heures supplémentaires.",
+            "ar": "هذا الأسبوع أعمل ساعات إضافية.",
+            "es": "Esta semana hago [horas extra].",
+            "ca": "Aquesta setmana faig [hores extra].",
+            "it": "Questa settimana faccio [straordinari]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you get paid for overtime?",
+            "fr": "Est-ce qu'on te paie les heures supplémentaires ?",
+            "ar": "هل يدفعون لك أجرًا على الساعات الإضافية؟",
+            "es": "¿Te pagan las [horas extra]?",
+            "ca": "Et paguen les [hores extra]?",
+            "it": "Ti pagano gli [straordinari]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.team",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👥",
+      "gloss_en": "team",
+      "note": "Spanish 'equipo' is used for work teams and sports teams. Italian offices often say 'il team' (English loan); 'squadra' is mostly for sport.",
+      "forms": {
+        "en": {
+          "lemma": "team",
+          "alt": [
+            "group"
+          ]
+        },
+        "fr": {
+          "lemma": "équipe",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "فريق",
+          "vocalized": "فَرِيق",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "equipo",
+          "gender": "m",
+          "article": "el",
+          "plural": "equipos",
+          "ipa": "eˈkipo"
+        },
+        "ca": {
+          "lemma": "equip",
+          "gender": "m",
+          "article": "l'",
+          "plural": "equips",
+          "ipa": "əˈkip"
+        },
+        "it": {
+          "lemma": "team",
+          "gender": "m",
+          "article": "il",
+          "plural": "team",
+          "ipa": "tiːm",
+          "alt": [
+            "squadra"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "loan",
+          "note": "equipo comes from Old French 'equipe', the same word as French 'équipe'."
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "loan",
+          "note": "Italian 'team' is English."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "equipo ~ equip: same word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm part of the sales team.",
+            "fr": "Je fais partie de l'équipe commerciale.",
+            "ar": "أنا جزء من فريق المبيعات.",
+            "es": "Formo parte del [equipo] de ventas.",
+            "ca": "Formo part de l'[equip] de vendes.",
+            "it": "Faccio parte del [team] commerciale."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The team is small, but we get on very well.",
+            "fr": "L'équipe est petite, mais on s'entend très bien.",
+            "ar": "الفريق صغير، لكننا نتفاهم جيدًا.",
+            "es": "El [equipo] es pequeño, pero nos llevamos muy bien.",
+            "ca": "L'[equip] és petit, però ens portem molt bé.",
+            "it": "Il [team] è piccolo, ma andiamo molto d'accordo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.deadline",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "⏳",
+      "gloss_en": "deadline",
+      "note": "'Plazo' is the time limit in Spanish, 'termini' in Catalan. Italian 'scadenza' also means expiry date, of food or a document.",
+      "forms": {
+        "en": {
+          "lemma": "deadline",
+          "alt": [
+            "due date"
+          ]
+        },
+        "fr": {
+          "lemma": "délai",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "موعد نهائي",
+          "vocalized": "مَوْعِد نِهَائِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "plazo",
+          "gender": "m",
+          "article": "el",
+          "plural": "plazos",
+          "ipa": "ˈplaθo"
+        },
+        "ca": {
+          "lemma": "termini",
+          "gender": "m",
+          "article": "el",
+          "plural": "terminis",
+          "ipa": "təɾˈmini"
+        },
+        "it": {
+          "lemma": "scadenza",
+          "gender": "f",
+          "article": "la",
+          "plural": "scadenze",
+          "ipa": "skaˈdɛntsa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'plazo' (time limit) and Italian 'scadenza' (due date) are different words for the same deadline."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "plazo ~ délai: both mean a time limit, from different roots."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The deadline is Friday, so we need to hurry.",
+            "fr": "Le délai est vendredi, il faut se dépêcher.",
+            "ar": "الموعد النهائي يوم الجمعة، لذلك علينا أن نسرع.",
+            "es": "El [plazo] termina el viernes, así que hay que darse prisa.",
+            "ca": "El [termini] acaba el divendres, així que cal anar ràpid.",
+            "it": "La [scadenza] è venerdì, quindi dobbiamo sbrigarci."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "Could we get an extension on the deadline?",
+            "fr": "Est-ce qu'on peut avoir un délai supplémentaire ?",
+            "ar": "هل يمكننا تمديد الموعد؟",
+            "es": "¿Podemos ampliar el [plazo]?",
+            "ca": "Podem ampliar el [termini]?",
+            "it": "Possiamo avere una proroga della [scadenza]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.company",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🏭",
+      "gloss_en": "company / firm",
+      "note": "Italian 'compagnia' means an airline or a group of friends, not a firm. Use 'azienda', or 'ditta' for a small firm.",
+      "forms": {
+        "en": {
+          "lemma": "company",
+          "alt": [
+            "firm"
+          ]
+        },
+        "fr": {
+          "lemma": "entreprise",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "شركة",
+          "vocalized": "شَرِكَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "empresa",
+          "gender": "f",
+          "article": "la",
+          "plural": "empresas",
+          "ipa": "emˈpɾesa"
+        },
+        "ca": {
+          "lemma": "empresa",
+          "gender": "f",
+          "article": "l'",
+          "plural": "empreses",
+          "ipa": "emˈpɾezə"
+        },
+        "it": {
+          "lemma": "azienda",
+          "gender": "f",
+          "article": "l'",
+          "plural": "aziende",
+          "ipa": "adˈdzjɛnda",
+          "alt": [
+            "ditta"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "empresa: the same word in Spanish and Catalan."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "empresa ~ entreprise: same meaning, different roots (Spanish from Latin impraesa, French from entreprendre)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian uses 'azienda' where Spanish uses 'empresa'. Don't say 'compagnia' for a company."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Which company do you work for?",
+            "fr": "Pour quelle entreprise travailles-tu ?",
+            "ar": "لأي شركة تعمل؟",
+            "es": "¿Para qué [empresa] trabajas?",
+            "ca": "Per a quina [empresa] treballes?",
+            "it": "Per quale [azienda] lavori?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I work for a small company near the station.",
+            "fr": "Je travaille dans une petite entreprise près de la gare.",
+            "ar": "أعمل في شركة صغيرة قرب المحطة.",
+            "es": "Trabajo en una [empresa] pequeña cerca de la estación.",
+            "ca": "Treballo en una petita [empresa] a prop de l'estació.",
+            "it": "Lavoro in una piccola [azienda] vicino alla stazione."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.teleworking",
+      "subtheme": "workplace",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏠",
+      "gloss_en": "remote work / working from home",
+      "note": "Spain and Catalonia have official words 'teletrabajo' and 'teletreball'. In Italy people say 'smart working', an English loan.",
+      "forms": {
+        "en": {
+          "lemma": "remote work",
+          "alt": [
+            "telework",
+            "working from home"
+          ]
+        },
+        "fr": {
+          "lemma": "télétravail",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "عمل عن بُعد",
+          "vocalized": "العَمَل عَنْ بُعْد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "teletrabajo",
+          "gender": "m",
+          "article": "el",
+          "plural": "teletrabajos",
+          "ipa": "teletɾaˈβaxo"
+        },
+        "ca": {
+          "lemma": "teletreball",
+          "gender": "m",
+          "article": "el",
+          "plural": "teletreballs",
+          "ipa": "tələtɾəˈβaʎ"
+        },
+        "it": {
+          "lemma": "smart working",
+          "gender": "m",
+          "article": "lo",
+          "ipa": "ˈzmart ˈwɔrkin"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "teletrabajo ~ télétravail: same structure, tele- plus work."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'smart working' is an English loan. Spanish has no English loan here."
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "loan",
+          "note": "'Smart working' is English and Italian borrowed it whole."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I work from home two days a week.",
+            "fr": "Je fais du télétravail deux jours par semaine.",
+            "ar": "أعمل من المنزل يومين في الأسبوع.",
+            "es": "Hago [teletrabajo] dos días a la semana.",
+            "ca": "Faig [teletreball] dos dies a la setmana.",
+            "it": "Lavoro in [smart working] due giorni alla settimana."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Remote work is allowed on Mondays.",
+            "fr": "Le télétravail est autorisé le lundi.",
+            "ar": "العمل عن بعد مسموح به يوم الاثنين.",
+            "es": "El [teletrabajo] está permitido los lunes.",
+            "ca": "El [teletreball] està permès els dilluns.",
+            "it": "Lo [smart working] è permesso il lunedì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work.to_work",
+      "subtheme": "workplace",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🛠️",
+      "gloss_en": "to work",
+      "note": "The verb is different from the noun. Spanish 'trabajar' and Catalan 'treballar' are close; Italian 'lavorare' is a different root entirely.",
+      "forms": {
+        "en": {
+          "lemma": "work"
+        },
+        "fr": {
+          "lemma": "travailler"
+        },
+        "ar": {
+          "lemma": "عمل",
+          "vocalized": "عَمِلَ"
+        },
+        "es": {
+          "lemma": "trabajar",
+          "ipa": "tɾaβaˈxaɾ"
+        },
+        "ca": {
+          "lemma": "treballar",
+          "ipa": "trəβəˈʎa"
+        },
+        "it": {
+          "lemma": "lavorare",
+          "ipa": "lavoˈraːre"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "trabajar ~ travailler: same root (tripalium), same meaning."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "trabajar ~ treballar: same root and meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'lavorare' is from Latin labor. Don't expect a match with Spanish 'trabajar'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I work in a bakery on Saturdays.",
+            "fr": "Je travaille dans une boulangerie le samedi.",
+            "ar": "أعمل في مخبز يوم السبت.",
+            "es": "[Trabajo] en una panadería los sábados.",
+            "ca": "[Treballo] en una fleca els dissabtes.",
+            "it": "[Lavoro] in una panetteria il sabato."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you want to work with us next year?",
+            "fr": "Tu veux travailler avec nous l'année prochaine ?",
+            "ar": "هل تريد أن تعمل معنا السنة القادمة؟",
+            "es": "¿Quieres [trabajar] con nosotros el año que viene?",
+            "ca": "Vols [treballar] amb nosaltres l'any que ve?",
+            "it": "Vuoi [lavorare] con noi l'anno prossimo?"
+          }
+        }
+      ]
+    }
+  ]
+}

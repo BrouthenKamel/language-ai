@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "es_cafe_morning",
+  "title_en": "Your first café con leche",
+  "emoji": "☕",
+  "context": "spain",
+  "langs": ["es"],
+  "theme": "eating_out",
+  "cefr": "A1",
+  "npc_role_en": "Waiter at a busy neighbourhood bar in Madrid",
+  "npc_voice": "male",
+  "setting_en": "8:15 a.m., a crowded bar near campus. People call out their orders across the counter; the waiter is fast, joking and friendly. Napkins on the floor, a TV with the morning news, a tray of pastries under glass.",
+  "goal_en": "Order a coffee and something to eat, then get the waiter's attention and pay.",
+  "culture_note_en": "In a Spanish bar you order at the counter and pay at the end, not when you order. To get attention, a simple '¡Perdona!' is normal, not rude. 'Un café' on its own is an espresso (café solo); 'cortado' has a dash of milk, 'con leche' is half and half. The classic breakfast is 'una tostada con tomate' (often 'media', half a toast, is plenty), drizzled with olive oil. Waiters use tú with young customers; you can use tú back.",
+  "key_phrases": [
+    {"text": {"es": "¿Me pones un café con leche?"}, "en": "Can I have a white coffee?"},
+    {"text": {"es": "Una tostada con tomate"}, "en": "A toast with tomato"},
+    {"text": {"es": "¿Qué tenéis de bollería?"}, "en": "What pastries do you have?"},
+    {"text": {"es": "Para tomar aquí / para llevar"}, "en": "To have here / to take away"},
+    {"text": {"es": "¡Perdona!"}, "en": "Excuse me! (to get attention)"},
+    {"text": {"es": "¿Qué te debo?"}, "en": "What do I owe you?"},
+    {"text": {"es": "¿Me cobras cuando puedas?"}, "en": "Can I pay when you have a moment?"},
+    {"text": {"es": "Nada más, gracias."}, "en": "Nothing else, thanks."}
+  ],
+  "start": "greet",
+  "nodes": [
+    {"id": "greet", "speaker": "npc", "text": {"es": "¡Buenos días! ¿Qué te pongo?"}, "en": "Good morning! What can I get you?",
+     "choices": [
+       {"text": {"es": "¿Me pones un café con leche, por favor?"}, "en": "Can I have a white coffee, please?", "next": "food", "quality": "best", "feedback_en": "Perfect. '¿Me pones...?' (literally 'do you put me...?') is exactly how locals order in a bar. It mirrors the waiter's own '¿Qué te pongo?'."},
+       {"text": {"es": "Quiero un café."}, "en": "I want a coffee.", "next": "which_coffee", "quality": "ok", "feedback_en": "Understood, but 'quiero' on its own sounds a bit flat. And 'un café' in Spain means an espresso, so the waiter has to ask which one."},
+       {"text": {"es": "¿Puedo tener un café con leche?"}, "en": "Can I have a white coffee?", "next": "food", "quality": "ok", "feedback_en": "That's English 'Can I have...?' translated word for word. People will understand you, but no one in Spain orders like that. Say '¿Me pones...?' or '¿Me pone...?' instead."}
+     ]},
+    {"id": "which_coffee", "speaker": "npc", "text": {"es": "Vale, ¿pero cómo lo quieres? ¿Solo, cortado o con leche?"}, "en": "OK, but how do you want it? Black, cortado or with milk?",
+     "choices": [
+       {"text": {"es": "Con leche, por favor."}, "en": "With milk, please.", "next": "food", "quality": "best", "feedback_en": "Good. Remember it's 'la leche' (feminine), while French says 'le lait'."},
+       {"text": {"es": "Un cortado, gracias."}, "en": "A cortado, thanks.", "next": "food", "quality": "best", "feedback_en": "A cortado is an espresso 'cut' with a little milk. It's a great choice if you find café con leche too milky."}
+     ]},
+    {"id": "food", "speaker": "npc", "text": {"es": "Marchando. ¿Vas a comer algo?"}, "en": "Coming right up. Are you having anything to eat?",
+     "choices": [
+       {"text": {"es": "Sí, una tostada con tomate, por favor."}, "en": "Yes, a toast with tomato, please.", "next": "toast_size", "quality": "best", "feedback_en": "The local classic: toasted bread, grated tomato, olive oil and salt."},
+       {"text": {"es": "¿Qué tenéis de bollería?"}, "en": "What pastries do you have?", "next": "pastries", "quality": "best", "feedback_en": "'Bollería' covers all sweet pastries. Notice 'tenéis': you're asking the whole bar, so you use vosotros. In Spain that's normal."},
+       {"text": {"es": "No, nada más, gracias."}, "en": "No, nothing else, thanks.", "next": "here_or_go", "quality": "ok", "feedback_en": "Fine. 'Nada más' (nothing more) is one of the most useful chunks you'll learn."}
+     ]},
+    {"id": "toast_size", "speaker": "npc", "text": {"es": "¿Entera o media?"}, "en": "A whole one or a half?",
+     "choices": [
+       {"text": {"es": "Media, por favor."}, "en": "A half, please.", "next": "here_or_go", "quality": "best", "feedback_en": "'Media tostada' is a normal breakfast portion. 'Media' agrees with 'tostada' (feminine)."},
+       {"text": {"es": "Entera, que tengo hambre."}, "en": "A whole one, I'm hungry.", "next": "here_or_go", "quality": "best", "feedback_en": "Nice. 'Que' at the start of the clause gives a casual reason, like 'because' or 'since'. Also note that it's 'tengo hambre' (I have hunger), just like French 'j'ai faim'."}
+     ]},
+    {"id": "pastries", "speaker": "npc", "text": {"es": "Pues tenemos cruasán, napolitana de chocolate y magdalenas."}, "en": "Well, we've got croissant, chocolate napolitana and magdalenas.",
+     "choices": [
+       {"text": {"es": "Una napolitana de chocolate, por favor."}, "en": "A chocolate napolitana, please.", "next": "here_or_go", "quality": "best", "feedback_en": "A napolitana is the Spanish cousin of the French pain au chocolat. Easy transfer."},
+       {"text": {"es": "Un cruasán. ¿Lleva preservativos?"}, "en": "(You meant: A croissant. Does it have preservatives?)", "next": "condoms", "quality": "wrong", "feedback_en": "'Preservativo' means CONDOM in Spanish! It's a classic false friend for English 'preservative' (French 'conservateur' is closer). The word you want is 'conservantes'."}
+     ]},
+    {"id": "condoms", "speaker": "npc", "text": {"es": "¿Preservativos? ¡Hombre, aquí no, que esto es un bar! Conservantes, querrás decir. No, no, los traen de la panadería de al lado."}, "en": "Condoms? Not here, this is a bar! You mean preservatives. No, no, they come from the bakery next door.",
+     "choices": [
+       {"text": {"es": "¡Ay, perdón! Conservantes. Vale, un cruasán, entonces."}, "en": "Oh, sorry! Preservatives. OK, a croissant then.", "next": "here_or_go", "quality": "best", "feedback_en": "Good repair. Laughing along and correcting yourself is the best move. Spaniards love this mistake and won't hold it against you."},
+       {"text": {"es": "Qué vergüenza... Un cruasán, por favor."}, "en": "How embarrassing... A croissant, please.", "next": "here_or_go", "quality": "best", "feedback_en": "'¡Qué vergüenza!' is how you say 'How embarrassing!' (and not 'estoy embarazado/a', which means pregnant)."}
+     ]},
+    {"id": "here_or_go", "speaker": "npc", "text": {"es": "Venga. ¿Para tomar aquí o para llevar?"}, "en": "Right. To have here or to take away?",
+     "choices": [
+       {"text": {"es": "Para tomar aquí."}, "en": "To have here.", "next": "pay", "quality": "best", "feedback_en": "Correct. 'Tomar' is the everyday verb for having food or drink."},
+       {"text": {"es": "Para llevar, por favor."}, "en": "To take away, please.", "next": "pay", "quality": "best", "feedback_en": "Correct. 'Para llevar' works for coffee, food and anything you take out."}
+     ]},
+    {"id": "pay", "speaker": "narrator", "text": {"es": "Diez minutos después, quieres pagar. El camarero pasa delante de ti con una bandeja llena."}, "en": "Ten minutes later, you want to pay. The waiter walks past you carrying a full tray.",
+     "choices": [
+       {"text": {"es": "¡Perdona! ¿Qué te debo?"}, "en": "Excuse me! What do I owe you?", "next": "end_ok", "quality": "best", "feedback_en": "Natural and friendly. '¡Perdona!' (tú) is the standard way to get attention in a bar."},
+       {"text": {"es": "¿Me cobras cuando puedas?"}, "en": "Can you charge me when you get a chance?", "next": "end_ok", "quality": "best", "feedback_en": "Very local and polite: 'cobrar' is what the waiter does (charge), 'pagar' is what you do (pay)."},
+       {"text": {"es": "La adición, por favor."}, "en": "(You meant: The bill, please.)", "next": "adicion", "quality": "wrong", "feedback_en": "French 'l'addition' doesn't transfer. In Spanish 'adición' only means addition (in maths). In a restaurant you say 'la cuenta', and in a bar '¿Qué te debo?'."},
+       {"text": {"es": "¡Camarero! ¡La cuenta, rápido!"}, "en": "Waiter! The bill, quick!", "next": "blunt", "quality": "wrong", "feedback_en": "The words are right, but your tone isn't. Shouting 'Camarero' plus 'rápido' comes across as bossy. '¡Perdona!' and '¿me cobras cuando puedas?' get you served just as fast."}
+     ]},
+    {"id": "adicion", "speaker": "npc", "text": {"es": "¿La qué? Ah, ¿quieres pagar? ¡Vale, vale, ahora mismo!"}, "en": "The what? Oh, you want to pay? OK, OK, right away!",
+     "choices": [
+       {"text": {"es": "Sí, perdona. ¿Qué te debo?"}, "en": "Yes, sorry. What do I owe you?", "next": "end_ok", "quality": "best", "feedback_en": "Repair done. '¿Qué te debo?' is the phrase to remember for bars."}
+     ]},
+    {"id": "blunt", "speaker": "npc", "text": {"es": "Ya voy, ya voy... Un momentito, ¿eh?"}, "en": "I'm coming, I'm coming... Just a sec, OK?",
+     "choices": [
+       {"text": {"es": "Perdona, sin prisa. Cuando puedas."}, "en": "Sorry, no rush. Whenever you can.", "next": "end_ok", "quality": "best", "feedback_en": "Nice save. 'Sin prisa' and 'cuando puedas' soften everything."},
+       {"text": {"es": "Es que tengo clase."}, "en": "It's just that I have class.", "next": "end_partial", "quality": "ok", "feedback_en": "'Es que...' is a great way to give an excuse, but you haven't apologised for the tone, so the mood stays cool."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"es": "Son tres con veinte. ¡Gracias, que vaya bien!"}, "en": "That's 3.20. Thanks, have a good one!", "outcome": "success"},
+    {"id": "end_partial", "speaker": "npc", "text": {"es": "Tres veinte. Gracias."}, "en": "3.20. Thanks. (Curt: you paid, but the friendliness is gone.)", "outcome": "partial"}
+  ]
+}

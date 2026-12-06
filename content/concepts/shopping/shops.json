@@ -1,0 +1,1046 @@
+{
+  "schema_version": 1,
+  "theme": "shopping",
+  "concepts": [
+    {
+      "id": "shopping.shop",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🏪",
+      "gloss_en": "shop",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Three words, three roots. In Spain 'tienda' is any shop, and Catalonia says 'botiga' on the sign. Italians say 'negozio'; 'tenda' in Italian is a tent. A 'tienda' in Spain is never a tent in your head, so keep 'negozio' separate.",
+      "forms": {
+        "en": {
+          "lemma": "shop"
+        },
+        "fr": {
+          "lemma": "magasin",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "متجر",
+          "vocalized": "مَتْجَر",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "tienda",
+          "gender": "f",
+          "article": "la",
+          "plural": "tiendas",
+          "ipa": "tˈjenda"
+        },
+        "ca": {
+          "lemma": "botiga",
+          "gender": "f",
+          "article": "la",
+          "plural": "botigues",
+          "ipa": "buˈtiɣə"
+        },
+        "it": {
+          "lemma": "negozio",
+          "gender": "m",
+          "article": "il",
+          "plural": "negozi",
+          "ipa": "neˈɡɔtsjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Same meaning, different roots: tienda / botiga. Say 'botiga' in Barcelona."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "tienda and negozio share nothing. Watch out: it 'tenda' is a tent, not a shop."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "fr 'magasin' (shop) has no Spanish cognate; say 'tienda' in Spain."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There is a clothes shop near our flat.",
+            "fr": "Il y a un magasin de vêtements près de notre appartement.",
+            "ar": "هناك متجر للملابس قرب شقتنا.",
+            "es": "Hay una [tienda] de ropa cerca de nuestro piso.",
+            "ca": "Hi ha una [botiga] de roba a prop del nostre pis.",
+            "it": "C'è un [negozio] di abbigliamento vicino al nostro appartamento."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Which shop do you usually go to?",
+            "fr": "Dans quel magasin tu vas d'habitude ?",
+            "ar": "في أي متجر تذهب عادة؟",
+            "es": "¿En qué [tienda] sueles comprar?",
+            "ca": "A quina [botiga] acostumes a comprar?",
+            "it": "In quale [negozio] di solito fai la spesa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.tobacconist",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🚬",
+      "gloss_en": "tobacconist's (tobacco shop, also sells stamps)",
+      "packs": [],
+      "note": "In Spain an 'estanco' sells tobacco, stamps, and sometimes bus cards and lottery. For postage stamps, go here, not to the post office. Italy's 'tabaccheria' does the same job, often with a bar next door.",
+      "forms": {
+        "en": {
+          "lemma": "tobacconist's"
+        },
+        "fr": {
+          "lemma": "bureau de tabac",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "محل التبغ",
+          "vocalized": "مَحَلّ التَّبْغ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "estanco",
+          "gender": "m",
+          "article": "el",
+          "plural": "estancos",
+          "ipa": "esˈtaŋko"
+        },
+        "ca": {
+          "lemma": "estanc",
+          "gender": "m",
+          "article": "l'",
+          "plural": "estancs",
+          "ipa": "esˈtaŋk"
+        },
+        "it": {
+          "lemma": "tabaccheria",
+          "gender": "f",
+          "article": "la",
+          "plural": "tabaccherie",
+          "ipa": "tabakkeˈria"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "tabaccheria ~ tabac: same root (tobacco)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "estanco / tabaccheria: one word for the Spanish shop, one Latin-derived word for the Italian."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need a stamp, so I'll go to the tobacconist's.",
+            "fr": "Il me faut un timbre, donc je vais au bureau de tabac.",
+            "ar": "أحتاج إلى طابع، لذلك سأذهب إلى محل التبغ.",
+            "es": "Necesito un sello, así que voy al [estanco].",
+            "ca": "Necessito un segell, així que vaig a l'[estanc].",
+            "it": "Mi serve un francobollo, quindi vado in [tabaccheria]."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do they sell bus cards at the tobacconist's?",
+            "fr": "Ils vendent des cartes de bus au bureau de tabac ?",
+            "ar": "هل يبيعون بطاقات الحافلة في محل التبغ؟",
+            "es": "¿En el [estanco] venden tarjetas de autobús?",
+            "ca": "A l'[estanc] venen targetes d'autobús?",
+            "it": "In [tabaccheria] vendono le tessere dell'autobus?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.hardware_store",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🔧",
+      "gloss_en": "hardware shop (tools, screws, DIY)",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Ideal for shelves, screws, plugs and light bulbs. A 'ferretería' is a hardware shop, not an iron-goods factory. Italian 'ferramenta' is the same kind of shop, and Catalan 'ferreteria' too.",
+      "forms": {
+        "en": {
+          "lemma": "hardware shop"
+        },
+        "fr": {
+          "lemma": "quincaillerie",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "محل أدوات الحديد",
+          "vocalized": "مَحَلّ أَدَوَات الحَدِيد",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ferretería",
+          "gender": "f",
+          "article": "la",
+          "plural": "ferreterías",
+          "ipa": "feretˈeɾia"
+        },
+        "ca": {
+          "lemma": "ferreteria",
+          "gender": "f",
+          "article": "la",
+          "plural": "ferreteries",
+          "ipa": "fəɾətəˈɾiə"
+        },
+        "it": {
+          "lemma": "ferramenta",
+          "gender": "f",
+          "article": "la",
+          "plural": "ferramenta",
+          "ipa": "ferraˈmenta"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "ferretería ~ ferramenta: both from Latin ferrum (iron). Shape is close."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "fr 'quincaillerie' has no link to es 'ferretería'. Don't guess."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The hardware shop sells screws and shelf brackets.",
+            "fr": "La quincaillerie vend des vis et des équerres.",
+            "ar": "يبيع المحل أدوات الحديد والبراغي والأرفف.",
+            "es": "En la [ferretería] venden tornillos y tacos.",
+            "ca": "A la [ferreteria] venen cargols i tacs.",
+            "it": "In [ferramenta] vendono viti e tasselli."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to buy a light bulb and some tape.",
+            "fr": "Je dois acheter une ampoule et du scotch.",
+            "ar": "أحتاج إلى شراء مصباح وشريط لاصق.",
+            "es": "Tengo que comprar una bombilla en la [ferretería].",
+            "ca": "He de comprar una bombeta a la [ferreteria].",
+            "it": "Devo comprare una lampadina in [ferramenta]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.shopping_centre",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🛒",
+      "gloss_en": "shopping centre / mall",
+      "packs": [],
+      "note": "A 'centro comercial' is a covered mall. In Italy a 'centro commerciale' sits on the edge of town; in Barcelona people say 'centre comercial' and 'C.C.' on the map.",
+      "forms": {
+        "en": {
+          "lemma": "shopping centre"
+        },
+        "fr": {
+          "lemma": "centre commercial",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "مركز تجاري",
+          "vocalized": "مَرْكَز تِجَارِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "centro comercial",
+          "gender": "m",
+          "article": "el",
+          "plural": "centros comerciales",
+          "ipa": "ˈθentɾo komeɾˈθjal"
+        },
+        "ca": {
+          "lemma": "centre comercial",
+          "gender": "m",
+          "article": "el",
+          "plural": "centres comercials",
+          "ipa": "ˈsɛntɾə kumərˈsjal"
+        },
+        "it": {
+          "lemma": "centro commerciale",
+          "gender": "m",
+          "article": "il",
+          "plural": "centri commerciali",
+          "ipa": "ˈtʃɛntro kommerˈtʃale"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "centro comercial ~ centre commercial: the same two words."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "centro ~ centro, comercial ~ commerciale: same structure."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The shopping centre is open until ten at night.",
+            "fr": "Le centre commercial est ouvert jusqu'à vingt-deux heures.",
+            "ar": "المركز التجاري مفتوح حتى العاشرة مساءً.",
+            "es": "El [centro comercial] abre hasta las diez de la noche.",
+            "ca": "El [centre comercial] obre fins a les deu de la nit.",
+            "it": "Il [centro commerciale] è aperto fino alle dieci di sera."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is there a shopping centre near the station?",
+            "fr": "Y a-t-il un centre commercial près de la gare ?",
+            "ar": "هل يوجد مركز تجاري قرب المحطة؟",
+            "es": "¿Hay un [centro comercial] cerca de la estación?",
+            "ca": "Hi ha un [centre comercial] a prop de l'estació?",
+            "it": "C'è un [centro commerciale] vicino alla stazione?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.what_time_close",
+      "subtheme": "shops",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🕘",
+      "gloss_en": "What time do you close?",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Ask it before you walk to a shop: many Spanish and Catalan shops close at lunchtime, and Italian shops often open again at 16:00 or 17:00.",
+      "forms": {
+        "en": {
+          "lemma": "What time do you close?"
+        },
+        "fr": {
+          "lemma": "Vous fermez à quelle heure ?"
+        },
+        "ar": {
+          "lemma": "متى تغلقون؟",
+          "vocalized": "مَتَى تُغْلِقُونَ؟"
+        },
+        "es": {
+          "lemma": "¿A qué hora cierran?",
+          "ipa": "a ke ˈoɾa ˈθjeran"
+        },
+        "ca": {
+          "lemma": "A quina hora tanquen?",
+          "ipa": "ə ˈkinə ˈɔɾə ˈtaŋkən"
+        },
+        "it": {
+          "lemma": "A che ora chiudete?",
+          "ipa": "a ke ˈɔːra kjuˈdete"
+        }
+      },
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Excuse me, what time do you close today?",
+            "fr": "Excusez-moi, vous fermez à quelle heure aujourd'hui ?",
+            "ar": "معذرة، متى تغلقون اليوم؟",
+            "es": "Perdone, ¿[a qué hora cierran] hoy?",
+            "ca": "Perdoni, [a quina hora tanquen] avui?",
+            "it": "Scusi, [a che ora chiudete] oggi?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you know when the bakery closes?",
+            "fr": "Vous savez à quelle heure ferme la boulangerie ?",
+            "ar": "هل تعرف متى يغلق المخبز؟",
+            "es": "¿Sabe [a qué hora cierra] la panadería?",
+            "ca": "Sap [a quina hora tanca] la fleca?",
+            "it": "Sa [a che ora chiude] il panificio?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.queue",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧍",
+      "gloss_en": "queue / line",
+      "packs": [],
+      "note": "In Spain you 'hacer cola'. Trap: 'cola' is also glue in Catalan, so 'cua' is the Catalan word for queue. In Italian a queue is 'la fila' (or 'la coda').",
+      "forms": {
+        "en": {
+          "lemma": "queue"
+        },
+        "fr": {
+          "lemma": "file d'attente",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "صف",
+          "vocalized": "صَفّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cola",
+          "gender": "f",
+          "article": "la",
+          "plural": "colas",
+          "ipa": "ˈkola",
+          "alt": [
+            "fila"
+          ]
+        },
+        "ca": {
+          "lemma": "cua",
+          "gender": "f",
+          "article": "la",
+          "plural": "cues",
+          "ipa": "ˈkwa"
+        },
+        "it": {
+          "lemma": "coda",
+          "gender": "f",
+          "article": "la",
+          "plural": "code",
+          "ipa": "ˈkɔda"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "cola ~ cua: both from Latin cauda (tail). Don't say 'cola' in Catalan: it means glue."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es 'cola' is queue, fr 'colle' is glue, and fr 'queue' is tail. Catch the trap: you say 'faire la queue' in French, 'hacer cola' in Spanish."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There is a long queue at the cashier.",
+            "fr": "Il y a une longue file d'attente à la caisse.",
+            "ar": "يوجد صف طويل عند الصندوق.",
+            "es": "Hay mucha [cola] en la caja.",
+            "ca": "Hi ha molta [cua] a la caixa.",
+            "it": "C'è molta [coda] alla cassa."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Are you in the queue, or is that the entrance?",
+            "fr": "Vous êtes dans la file, ou c'est l'entrée ?",
+            "ar": "هل أنت في الصف، أم أن هذا هو المدخل؟",
+            "es": "¿Estás en la [cola] o es la entrada?",
+            "ca": "Estàs a la [cua] o és l'entrada?",
+            "it": "Sei in [coda] o è l'entrata?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.cashier",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "💳",
+      "gloss_en": "checkout / till",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "In Spain 'la caja' is the checkout. The person working it is 'el/la cajero/a'. Italian 'cassa' is the till and 'il cassiere' is the cashier. Catalan 'la caixa' works the same way.",
+      "forms": {
+        "en": {
+          "lemma": "checkout"
+        },
+        "fr": {
+          "lemma": "caisse",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "أمين الصندوق",
+          "vocalized": "أَمِين الصُّنْدُوق",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "caja",
+          "gender": "f",
+          "article": "la",
+          "plural": "cajas",
+          "ipa": "ˈkaxa"
+        },
+        "ca": {
+          "lemma": "caixa",
+          "gender": "f",
+          "article": "la",
+          "plural": "caixes",
+          "ipa": "ˈkaʃə"
+        },
+        "it": {
+          "lemma": "cassa",
+          "gender": "f",
+          "article": "la",
+          "plural": "casse",
+          "ipa": "ˈkassa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "caja ~ caixa: the same word, different spelling (Catalan x = sh)."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "cassa ~ caisse: both from Latin capsa (box)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Please pay at the checkout over there.",
+            "fr": "Veuillez payer à la caisse là-bas.",
+            "ar": "رجاءً ادفع عند الصندوق هناك.",
+            "es": "Pague en la [caja] de allí, por favor.",
+            "ca": "Pagui a la [caixa] d'allà, si us plau.",
+            "it": "Paghi alla [cassa] laggiù, per favore."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll pay at the till, then I'll bag my things.",
+            "fr": "Je paie à la caisse, puis je range mes affaires.",
+            "ar": "سأدفع عند الصندوق ثم أرتب أغراضي.",
+            "es": "Pago en la [caja] y luego guardo las cosas.",
+            "ca": "Pago a la [caixa] i després guardo les coses.",
+            "it": "Pago alla [cassa] e poi sistemo la spesa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.shop_assistant",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧑‍💼",
+      "gloss_en": "shop assistant / salesperson",
+      "packs": [],
+      "note": "The Spanish 'dependiente/a' is the shop assistant. In Catalan 'dependent/a' is the same. Italian 'commesso/a' is the same. Use it to ask for help.",
+      "forms": {
+        "en": {
+          "lemma": "shop assistant"
+        },
+        "fr": {
+          "lemma": "vendeur",
+          "gender": "m",
+          "article": "le",
+          "plural": "vendeurs"
+        },
+        "ar": {
+          "lemma": "بائع",
+          "vocalized": "بَائِع",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "dependiente",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "dependientes",
+          "ipa": "dependˈjente"
+        },
+        "ca": {
+          "lemma": "dependent",
+          "gender": "mf",
+          "article": "el/la",
+          "plural": "dependents",
+          "ipa": "dəpənˈdent"
+        },
+        "it": {
+          "lemma": "commesso",
+          "gender": "mf",
+          "article": "il/la",
+          "plural": "commessi",
+          "ipa": "komˈmesso"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "dependiente ~ dependent: both from Latin dependere (to hang from)."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "commesso and vendeur have no shared root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The shop assistant helped me find a smaller size.",
+            "fr": "Le vendeur m'a aidé à trouver une taille plus petite.",
+            "ar": "ساعدني البائع في إيجاد مقاس أصغر.",
+            "es": "El [dependiente] me ayudó a encontrar otra talla.",
+            "ca": "El [dependent] em va ajudar a trobar una altra talla.",
+            "it": "Il [commesso] mi ha aiutato a trovare un'altra taglia."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The assistant said the jacket is only in black.",
+            "fr": "Le vendeur a dit que la veste n'existe qu'en noir.",
+            "ar": "قال البائع إن السترة متوفرة باللون الأسود فقط.",
+            "es": "El [dependiente] dice que la chaqueta solo está en negro.",
+            "ca": "El [dependent] diu que la jaqueta només és en negre.",
+            "it": "Il [commesso] dice che la giacca c'è solo in nero."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.receipt",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧾",
+      "gloss_en": "receipt (till receipt)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Keep it: you need it for returns and exchanges. In Spain 'ticket' is used for shop receipts; in Italy 'scontrino' is the official fiscal receipt and 'ticket' is rare.",
+      "forms": {
+        "en": {
+          "lemma": "receipt"
+        },
+        "fr": {
+          "lemma": "ticket de caisse",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "إيصال",
+          "vocalized": "إِيصَال",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "ticket",
+          "gender": "m",
+          "article": "el",
+          "plural": "tickets",
+          "ipa": "tiˈket",
+          "alt": [
+            "recibo"
+          ]
+        },
+        "ca": {
+          "lemma": "tiquet",
+          "gender": "m",
+          "article": "el",
+          "plural": "tiquets",
+          "ipa": "tiˈkɛt"
+        },
+        "it": {
+          "lemma": "scontrino",
+          "gender": "m",
+          "article": "lo",
+          "plural": "scontrini",
+          "ipa": "skonˈtrino"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "ticket ~ ticket: same word, but the French one is more likely a shop receipt."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "ticket / scontrino: Italian 'ticket' means a transport or event ticket, not a receipt."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Keep the receipt in case you need to return it.",
+            "fr": "Gardez le ticket de caisse au cas où vous voudriez le rendre.",
+            "ar": "احتفظ بالإيصال في حال أردت إرجاعه.",
+            "es": "Guarde el [ticket] por si quiere devolverlo.",
+            "ca": "Guardi el [tiquet] per si el vol tornar.",
+            "it": "Conservi lo [scontrino] nel caso volesse restituirlo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I have the receipt, please?",
+            "fr": "Vous pouvez me donner le ticket, s'il vous plaît ?",
+            "ar": "هل يمكنني الحصول على الإيصال، من فضلك؟",
+            "es": "¿Me da el [ticket], por favor?",
+            "ca": "Em dona el [tiquet], si us plau?",
+            "it": "Mi dà lo [scontrino], per favore?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.sale",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏷️",
+      "gloss_en": "sales (seasonal)",
+      "packs": [],
+      "note": "Spain's big sales are 'las rebajas' (January and July). Italy's are 'i saldi'; France's are 'les soldes'. Catalan 'rebaixes' is the same word for the sales.",
+      "forms": {
+        "en": {
+          "lemma": "sales"
+        },
+        "fr": {
+          "lemma": "soldes",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "تخفيضات",
+          "vocalized": "تَخْفِيضَات",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "rebajas",
+          "gender": "f",
+          "article": "las",
+          "ipa": "reˈβaxas"
+        },
+        "ca": {
+          "lemma": "rebaixes",
+          "gender": "f",
+          "article": "les",
+          "ipa": "rəˈβaʃəs"
+        },
+        "it": {
+          "lemma": "saldi",
+          "gender": "m",
+          "article": "i",
+          "ipa": "ˈsaldi"
+        }
+      },
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "saldi ~ soldes: both from the idea of 'sold' or 'settled'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "rebajas and soldes are different roots. Don't expect 'soldes' to mean 'soldiers' or 'sold'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Are the summer sales already on?",
+            "fr": "Les soldes d'été ont-ils déjà commencé ?",
+            "ar": "هل بدأت تخفيضات الصيف؟",
+            "es": "¿Ya han empezado las [rebajas] de verano?",
+            "ca": "Ja han començat les [rebaixes] d'estiu?",
+            "it": "Sono già iniziati i [saldi] estivi?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The sales start in January in Spain.",
+            "fr": "En Espagne, les soldes commencent en janvier.",
+            "ar": "تبدأ التخفيضات في إسبانيا في يناير.",
+            "es": "En España, las [rebajas] empiezan en enero.",
+            "ca": "A Espanya, les [rebaixes] comencen al gener.",
+            "it": "In Spagna, i [saldi] iniziano a gennaio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.shop_window",
+      "subtheme": "shops",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🪟",
+      "gloss_en": "shop window",
+      "packs": [],
+      "note": "Spanish 'escaparate' is the shop window display; Catalan 'aparador' is the same. Italian 'vetrina' and French 'vitrine' also mean shop window, but French 'vitrine' is also a display cabinet.",
+      "forms": {
+        "en": {
+          "lemma": "shop window"
+        },
+        "fr": {
+          "lemma": "vitrine",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "واجهة المحل",
+          "vocalized": "وَاجِهَة المَحَلّ",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "escaparate",
+          "gender": "m",
+          "article": "el",
+          "plural": "escaparates",
+          "ipa": "eskapaˈɾate"
+        },
+        "ca": {
+          "lemma": "aparador",
+          "gender": "m",
+          "article": "l'",
+          "plural": "aparadors",
+          "ipa": "əpərəˈðo"
+        },
+        "it": {
+          "lemma": "vetrina",
+          "gender": "f",
+          "article": "la",
+          "plural": "vetrine",
+          "ipa": "veˈtriːna"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "escaparate vs vitrine: different roots. Use 'escaparate' in Spain."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "vetrina ~ vitrine: both from the Latin for glass."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The shop window shows the new winter coats.",
+            "fr": "La vitrine présente les nouveaux manteaux d'hiver.",
+            "ar": "تعرض واجهة المحل معاطف الشتاء الجديدة.",
+            "es": "El [escaparate] muestra los abrigos de invierno.",
+            "ca": "L'[aparador] mostra els abrics d'hivern.",
+            "it": "La [vetrina] mostra i cappotti invernali."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.just_looking",
+      "subtheme": "shops",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "👀",
+      "gloss_en": "I'm just looking.",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Your polite shield when a shop assistant approaches. Spanish 'solo' and Catalan 'només' are the words to hold on to.",
+      "forms": {
+        "en": {
+          "lemma": "I'm just looking."
+        },
+        "fr": {
+          "lemma": "Je regarde juste."
+        },
+        "ar": {
+          "lemma": "أنا أنظر فقط.",
+          "vocalized": "أَنَا أَنْظُرُ فَقَط."
+        },
+        "es": {
+          "lemma": "Solo estoy mirando.",
+          "ipa": "ˈsolo esˈtoj miˈɾando"
+        },
+        "ca": {
+          "lemma": "Només estic mirant.",
+          "ipa": "ˈnɔmes ˈɛstik miˈɾan"
+        },
+        "it": {
+          "lemma": "Sto solo guardando.",
+          "ipa": "sto ˈsɔlo ɡwarˈdando"
+        }
+      },
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "No thanks, I'm just looking.",
+            "fr": "Non merci, je regarde juste.",
+            "ar": "لا شكرًا، أنا أنظر فقط.",
+            "es": "No, gracias. [Solo estoy mirando].",
+            "ca": "No, gràcies. [Només estic mirant].",
+            "it": "No, grazie. [Sto solo guardando]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm just looking, I'll let you know if I need help.",
+            "fr": "Je regarde juste, je vous dirai si j'ai besoin d'aide.",
+            "ar": "أنا أنظر فقط، وسأخبرك إذا احتجت إلى مساعدة.",
+            "es": "[Solo estoy mirando], ya le aviso si necesito algo.",
+            "ca": "[Només estic mirant], ja us avisaré si necessito alguna cosa.",
+            "it": "[Sto solo guardando], vi chiamo se mi serve qualcosa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.can_i_help",
+      "subtheme": "shops",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🙋",
+      "gloss_en": "Can I help you? (shop assistant)",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spaniards say '¿Le ayudo en algo?' and Catalans say 'Li puc ajudar?' in shops. Italians often say 'Desidera?' (Do you wish?). Reply 'Sí, gracias' to accept help.",
+      "forms": {
+        "en": {
+          "lemma": "Can I help you?"
+        },
+        "fr": {
+          "lemma": "Je peux vous aider ?"
+        },
+        "ar": {
+          "lemma": "هل تحتاج إلى مساعدة؟",
+          "vocalized": "هَلْ تَحْتَاجُ إِلَى مُسَاعَدَةٍ؟"
+        },
+        "es": {
+          "lemma": "¿Le ayudo en algo?",
+          "ipa": "le aˈjuðo en ˈalɣo"
+        },
+        "ca": {
+          "lemma": "Li puc ajudar?",
+          "ipa": "li puk əʒuˈðaʁ"
+        },
+        "it": {
+          "lemma": "Posso aiutarla?",
+          "ipa": "ˈpɔsso ajuˈtarla"
+        }
+      },
+      "examples": [
+        {
+          "register": "formal",
+          "text": {
+            "en": "Hello, can I help you with anything?",
+            "fr": "Bonjour, je peux vous aider ?",
+            "ar": "مرحبًا، هل تحتاج إلى مساعدة في شيء؟",
+            "es": "Buenas, ¿[le ayudo en algo]?",
+            "ca": "Bon dia, [li puc ajudar] en alguna cosa?",
+            "it": "Buongiorno, [posso aiutarla] in qualcosa?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I help you find something, or are you just browsing?",
+            "fr": "Je peux vous aider à trouver quelque chose ?",
+            "ar": "هل تحتاج إلى مساعدة في العثور على شيء ما؟",
+            "es": "¿[Le ayudo en algo] o solo mira?",
+            "ca": "[Li puc ajudar] en alguna cosa o només mira?",
+            "it": "[Posso aiutarla] a trovare qualcosa o sta solo guardando?"
+          }
+        }
+      ]
+    }
+  ]
+}

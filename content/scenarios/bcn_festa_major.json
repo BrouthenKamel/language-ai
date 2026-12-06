@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "id": "bcn_festa_major",
+  "title_en": "Festa major de Gràcia: where to see the castells",
+  "emoji": "🏰",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "leisure",
+  "cefr": "B1",
+  "npc_role_en": "Neighbour and friend in the carrer decorations of Gràcia during the August festa major",
+  "npc_voice": "male",
+  "setting_en": "Mid-August, Carrer Verdi in Gràcia is hung with paper decorations. A friend from the building is heading out to see the human towers (castells). He's in a hurry and switches languages when he's excited.",
+  "goal_en": "Find out where and when the castells are, understand the festival basics, and agree to meet.",
+  "culture_note_en": "The Festa Major de Gràcia (mid-August) is a neighbourhood festival: streets are decorated by residents, and there are concerts, correfocs (fire runs) and castells, the human towers that are a Catalan tradition. Castells are performed by teams of 'castellers' in the squares. Friends often switch to Spanish when excited, especially with newcomers, but the festival's words are Catalan: 'castell', 'pinya' (base), 'enxaneta' (top child), 'correfoc'.",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "On es fan els castells?",
+        "es": "¿Dónde se hacen los castells?"
+      },
+      "en": "Where are the castells performed?"
+    },
+    {
+      "text": {
+        "ca": "A quina hora comença?",
+        "es": "¿A qué hora empieza?"
+      },
+      "en": "What time does it start?"
+    },
+    {
+      "text": {
+        "ca": "Quedem a la plaça, d'acord?",
+        "es": "Quedamos en la plaza, ¿vale?"
+      },
+      "en": "Let's meet in the square, okay?"
+    },
+    {
+      "text": {
+        "ca": "Tinc ganes de veure-ho.",
+        "es": "Tengo ganas de verlo."
+      },
+      "en": "I'm eager to see it."
+    },
+    {
+      "text": {
+        "ca": "Vinga, anem!",
+        "es": "¡Venga, vamos!"
+      },
+      "en": "Come on, let's go!"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Ei! Vas a veure els castells? Ja són a la plaça!",
+        "es": "¡Eh! ¿Vas a ver los castells? ¡Ya están en la plaza!"
+      },
+      "en": "Hey! Are you going to see the castells? They're already in the square!",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí! On es fan? Quan comencen?",
+            "es": "¡Sí! ¿Dónde se hacen? ¿Cuándo empiezan?"
+          },
+          "en": "Yes! Where are they? When do they start?",
+          "next": "where",
+          "quality": "best",
+          "feedback_en": "Two useful questions at once. 'On' is the same as the French 'où', and 'comencen' is 'commencent'."
+        },
+        {
+          "text": {
+            "ca": "Sí, on són els castells?",
+            "es": "Sí, ¿dónde están los castells?"
+          },
+          "en": "Yes, where are the castells?",
+          "next": "where",
+          "quality": "ok",
+          "feedback_en": "Good. 'On són' is fine, though 'on es fan' sounds more natural for performances."
+        },
+        {
+          "text": {
+            "ca": "Sí, dónde se hacen los castells?",
+            "es": "Sí, ¿dónde se hacen los castells?"
+          },
+          "en": "Yes, where do they do the castells?",
+          "next": "switch_repair",
+          "quality": "wrong",
+          "feedback_en": "Spanish in a Catalan sentence. Your friend will laugh and answer in Catalan, so try 'on es fan'."
+        }
+      ]
+    },
+    {
+      "id": "switch_repair",
+      "speaker": "npc",
+      "text": {
+        "ca": "Ahh, en castellà! Doncs, a la plaça de la Vila. Vinga, què, anem?",
+        "es": "¡Ahh, en castellano! Pues, en la plaza de la Vila. ¡Venga! ¿Vamos?"
+      },
+      "en": "Ahh, in Spanish! Well, in the Plaça de la Vila. Come on, shall we go?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Perdona, on es fan? A quina hora comencen?",
+            "es": "Perdona, ¿dónde se hacen? ¿A qué hora empiezan?"
+          },
+          "en": "Sorry, where are they? What time do they start?",
+          "next": "where",
+          "quality": "best",
+          "feedback_en": "Good repair: you go back to Catalan, which the friend clearly appreciates."
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "speaker": "npc",
+      "text": {
+        "ca": "A la plaça de la Vila de Gràcia, a les set. Després, a la plaça del Diamant. Ara tenen una pinya enorme!",
+        "es": "En la plaza de la Vila de Gràcia, a las siete. Después, en la plaza del Diamante. ¡Ahora tienen una piña enorme!"
+      },
+      "en": "In the Plaça de la Vila de Gràcia, at seven. Then at the Plaça del Diamant. They've got a huge base right now!",
+      "choices": [
+        {
+          "text": {
+            "ca": "Quina pinya? Qui fa la base?",
+            "es": "¿Qué piña? ¿Quién hace la base?"
+          },
+          "en": "Which base? Who makes the base?",
+          "next": "explain",
+          "quality": "best",
+          "feedback_en": "Lovely question. 'Pinya' is the base of the tower, a bit like 'la base' but also the crowd: the castellers. A 'pinya' in Catalan is also a pineapple, which is a fun cognate trap."
+        },
+        {
+          "text": {
+            "ca": "Ah, d'acord. Quedem a la plaça?",
+            "es": "Ah, vale. ¿Quedamos en la plaza?"
+          },
+          "en": "Ah, okay. Shall we meet in the square?",
+          "next": "crowd",
+          "quality": "ok",
+          "feedback_en": "Good. Skipping the explanation is fine, but you'd miss the castell vocabulary."
+        }
+      ]
+    },
+    {
+      "id": "crowd",
+      "speaker": "narrator",
+      "text": {
+        "ca": "La plaça ja és plena de gent, amb cadires i nens amb globus.",
+        "es": "La plaza ya está llena de gente, con sillas y niños con globos."
+      },
+      "en": "The square is already full of people, with chairs and kids with balloons.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Vinga, anem a dins!",
+            "es": "¡Venga, vamos dentro!"
+          },
+          "en": "Come on, let's go in!",
+          "next": "meet",
+          "quality": "best",
+          "feedback_en": "'Dins' is 'dedans' and 'vinga' is the Barcelona 'allez'."
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "speaker": "npc",
+      "text": {
+        "ca": "La pinya és la base, i l'enxaneta és el nen de dalt, el més petit. Quan arriba a dalt, tothom crida!",
+        "es": "La piña es la base, y el enxaneta es el niño de arriba, el más pequeño. ¡Cuando llega arriba, todo el mundo grita!"
+      },
+      "en": "The pinya is the base, and the enxaneta is the little child at the top. When they reach the top, everyone cheers!",
+      "choices": [
+        {
+          "text": {
+            "ca": "Tinc ganes de veure-ho. Quedem a la plaça, d'acord?",
+            "es": "Tengo ganas de verlo. Quedamos en la plaza, ¿vale?"
+          },
+          "en": "I'm eager to see it. Let's meet in the square, okay?",
+          "next": "tower",
+          "quality": "best",
+          "feedback_en": "'Tinc ganes de' is the Catalan 'avoir envie de', and it's far more natural than 'tinc ganes que'."
+        },
+        {
+          "text": {
+            "ca": "Vinga, anem a la plaça!",
+            "es": "¡Venga, vamos a la plaza!"
+          },
+          "en": "Come on, let's go to the square!",
+          "next": "tower",
+          "quality": "ok",
+          "feedback_en": "Excited and natural. 'Vinga' is the Catalan 'allez', and it's a Barcelona favourite."
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "speaker": "narrator",
+      "text": {
+        "ca": "Sona un tambor i tothom es gira cap a la plaça.",
+        "es": "Suena un tambor y todo el mundo se gira hacia la plaza."
+      },
+      "en": "A drum sounds and everyone turns towards the square.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Ja vaig, ja vaig!",
+            "es": "¡Ya voy, ya voy!"
+          },
+          "en": "I'm coming, I'm coming!",
+          "next": "meet",
+          "quality": "best",
+          "feedback_en": "'Ja vaig' is 'j'y vais', a natural way to say you're on your way."
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Perfecte! Ens veiem a la font de la plaça, a les set i mitja. No arribis tard!",
+        "es": "¡Perfecto! Nos vemos en la fuente de la plaza, a las siete y media. ¡No llegues tarde!"
+      },
+      "en": "Perfect! We'll meet at the fountain in the square at half past seven. Don't be late!",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord, hi seré. No arribo mai tard, ho prometo!",
+            "es": "De acuerdo, estaré allí. ¡Nunca llego tarde, lo prometo!"
+          },
+          "en": "Okay, I'll be there. I never arrive late, I promise!",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Fun and well formed. 'No ... mai' wraps the verb in Catalan, the same as the French 'ne ... jamais'."
+        },
+        {
+          "text": {
+            "ca": "Vale, allà estaré.",
+            "es": "Vale, allí estaré."
+          },
+          "en": "Okay, I'll be there.",
+          "next": "end_ok",
+          "quality": "wrong",
+          "feedback_en": "'Vale' and 'allí' are Castilian. Use 'd'acord' and 'allà' in Catalan."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Genial! Vinga, a veure els castells!",
+        "es": "¡Genial! ¡Venga, a ver los castells!"
+      },
+      "en": "Great! Come on, let's see the castells!",
+      "outcome": "success"
+    }
+  ]
+}

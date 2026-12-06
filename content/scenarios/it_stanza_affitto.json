@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "it_stanza_affitto",
+  "title_en": "Viewing a flat and talking deposit",
+  "emoji": "🔑",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "home",
+  "cefr": "B1",
+  "npc_role_en": "Signora Bianchi, a landlady who rents out her flat in Bologna",
+  "npc_voice": "female",
+  "setting_en": "Early evening, a third-floor flat with high ceilings and a small balcony. The landlady shows you the rooms, then sits you down at the kitchen table to talk about the contract.",
+  "goal_en": "Ask to see the flat, understand the monthly rent and condominium costs, and find out what the caparra is before you sign.",
+  "culture_note_en": "Italian rentals usually include 'spese condominiali', shared building costs such as the stairwell, lift and the caretaker, which are often billed separately from rent. Ask what they cover. The 'caparra' is an earnest-money deposit that is normally forfeited if you back out; 'deposito cauzionale' is a security deposit, and the two can be confused, so ask which one is meant. Spanish 'fianza' sounds like the right word but is not used this way in Italy.",
+  "key_phrases": [
+    {"text": {"it": "Posso dare un'occhiata?"}, "en": "May I have a look?"},
+    {"text": {"it": "Quando posso entrare ad abitare?"}, "en": "When can I move in?"},
+    {"text": {"it": "Quali sono le spese condominiali?"}, "en": "What are the condominium costs?"},
+    {"text": {"it": "Quanto devo pagare di caparra?"}, "en": "How much do I have to pay as deposit?"},
+    {"text": {"it": "Vorrei leggere il contratto prima."}, "en": "I'd like to read the contract first."},
+    {"text": {"it": "Ci sentiamo domani, va bene?"}, "en": "We'll talk tomorrow, okay?"}
+  ],
+  "start": "viewing",
+  "nodes": [
+    {"id": "viewing", "speaker": "npc", "text": {"it": "Buonasera! È venuto per l'appartamento? Entri pure."}, "en": "Good evening! Have you come about the flat? Come in.",
+     "choices": [
+       {"text": {"it": "Buonasera. Sì, sono qui per l'appartamento. Posso dare un'occhiata?"}, "en": "Good evening. Yes, I'm here about the flat. May I have a look?", "next": "tour", "quality": "best", "feedback_en": "Warm and polite. 'Dare un'occhiata' is the phrase for 'have a look', and it's more natural than 'guardar' in Italian. Compare Spanish 'echar un vistazo'."},
+       {"text": {"it": "Buonasera, sono qui per la stanza."}, "en": "Good evening, I'm here for the room.", "next": "tour", "quality": "ok", "feedback_en": "Fine, but 'stanza' is any room, and an 'appartamento' is the whole flat. Being precise helps the landlady understand what you want."},
+       {"text": {"it": "Cuánto cuesta el piso?"}, "en": "How much is the flat?", "next": "repair_prezzo", "quality": "wrong", "feedback_en": "Don't open with money, and remember Spanish 'piso' is 'appartamento' in Italian. 'Quanto costa' is the Italian form, and 'piano' is floor."}
+     ]},
+    {"id": "repair_prezzo", "speaker": "npc", "text": {"it": "Il prezzo? Ne parliamo dopo. Prima guardi la casa, così capisce."}, "en": "The price? We'll talk about it later. First look at the flat, so you can get an idea.",
+     "choices": [
+       {"text": {"it": "Certo, mi scusi. Allora la guardo volentieri."}, "en": "Of course, sorry. Then I'll gladly have a look.", "next": "tour", "quality": "best", "feedback_en": "Good repair. 'Volentieri' is a handy word meaning 'gladly', like French 'avec plaisir'."},
+       {"text": {"it": "Va bene, grazie."}, "en": "Alright, thanks.", "next": "tour", "quality": "ok", "feedback_en": "Accepted. Italian landladies often prefer you see the flat first, so going along with it works."}
+     ]},
+    {"id": "tour", "speaker": "npc", "text": {"it": "Ecco il soggiorno, la cucina, e questa è la camera. Le piace?"}, "en": "Here's the living room, the kitchen, and this is the bedroom. Do you like it?",
+     "choices": [
+       {"text": {"it": "Sì, è luminoso. Ci vive qualcun altro?"}, "en": "Yes, it's bright. Does anyone else live here?", "next": "condominio", "quality": "best", "feedback_en": "Excellent question. 'Ci vive' uses 'ci' for 'here', like French 'y'. And 'qualcun altro' is a useful shape to remember."},
+       {"text": {"it": "Sì, carino."}, "en": "Yes, nice.", "next": "condominio", "quality": "ok", "feedback_en": "Friendly and fine, but 'carino' is quite light. 'Luminoso' (bright) is more specific and it's what Italians say about flats."},
+       {"text": {"it": "Cuándo puedo salir?"}, "en": "When can I go out?", "next": "repair_salire", "quality": "wrong", "feedback_en": "'Salire' means to go up, not to move out. The Spanish 'salir' becomes 'uscire' in Italian. For moving in, the right phrase is 'entrare ad abitare'."}
+     ]},
+    {"id": "repair_salire", "speaker": "npc", "text": {"it": "Salire? Intende entrare ad abitare? Ne parliamo nel contratto."}, "en": "Go up? You mean moving in? We'll talk about it in the contract.",
+     "choices": [
+       {"text": {"it": "Sì, scusi. Quando posso entrare ad abitare?"}, "en": "Yes, sorry. When can I move in?", "next": "condominio", "quality": "best", "feedback_en": "Good repair. 'Entrare ad abitare' is the phrase, and 'quando posso' is the polite way to ask about timing."},
+       {"text": {"it": "Ah, scusi, intendevo entrare."}, "en": "Oh, sorry, I meant to move in.", "next": "condominio", "quality": "ok", "feedback_en": "Clear. Using 'intendevo' to clarify is a good Italian habit."}
+     ]},
+    {"id": "condominio", "speaker": "npc", "text": {"it": "L'affitto è questo. Poi ci sono le spese condominiali, per le scale, l'ascensore e il portone."}, "en": "This is the rent. Then there are the condominium costs, for the stairs, the lift and the front door.",
+     "choices": [
+       {"text": {"it": "Ah, le spese condominiali. Sono incluse nell'affitto?"}, "en": "Ah, the condominium costs. Are they included in the rent?", "next": "deposit", "quality": "best", "feedback_en": "Exactly the question. 'Incluse' is the key word, and it's the same root as French 'inclus'."},
+       {"text": {"it": "Capito, grazie."}, "en": "Got it, thanks.", "next": "deposit", "quality": "ok", "feedback_en": "Understood, but this is the moment to clarify what you'll pay each month."}
+     ]},
+    {"id": "deposit", "speaker": "npc", "text": {"it": "Per firmare serve una caparra. Ne parliamo nel contratto, è semplice."}, "en": "To sign, we need a deposit. We'll go through it in the contract; it's simple.",
+     "choices": [
+       {"text": {"it": "Va bene. Quanto devo pagare di caparra?"}, "en": "Alright. How much do I have to pay as deposit?", "next": "contract", "quality": "best", "feedback_en": "Clear and practical. 'Quanto devo pagare di caparra' is a sentence you'll need often; 'di' follows 'caparra' just as in 'caparra di un mese'."},
+       {"text": {"it": "Quanta fianza devo pagare?"}, "en": "How much bail do I have to pay?", "next": "repair_fianza", "quality": "wrong", "feedback_en": "'Fianza' in Spanish is a deposit, but in Italian it has nothing to do with rent. Use 'caparra' for an earnest-money deposit or 'deposito cauzionale' for a security deposit."}
+     ]},
+    {"id": "repair_fianza", "speaker": "npc", "text": {"it": "La fianza? Intende la caparra, o il deposito cauzionale? Sono cose diverse."}, "en": "The fianza? Do you mean the caparra, or the security deposit? They're different things.",
+     "choices": [
+       {"text": {"it": "Ah, scusi. La caparra. Quando la pago?"}, "en": "Oh, sorry. The caparra. When do I pay it?", "next": "contract", "quality": "best", "feedback_en": "Excellent. She has given you the distinction, and you've used the right word. Ask about timing as well as the amount."},
+       {"text": {"it": "Sì, la caparra. Ci sentiamo domani?"}, "en": "Yes, the caparra. Shall we talk tomorrow?", "next": "contract", "quality": "ok", "feedback_en": "Good enough, but 'ci sentiamo' is for a casual chat; for the next step, a clearer question works better."}
+     ]},
+    {"id": "contract", "speaker": "npc", "text": {"it": "Il contratto lo prepariamo insieme. Vuole firmare questa settimana?"}, "en": "We'll prepare the contract together. Would you like to sign this week?",
+     "choices": [
+       {"text": {"it": "Vorrei leggere il contratto prima."}, "en": "I'd like to read the contract first.", "next": "end_ok", "quality": "best", "feedback_en": "The smart move. Reading the contract first is normal in Italy, and it shows you're careful. 'Prima' means 'first' here."},
+       {"text": {"it": "Sì, va bene. Ci sentiamo domani, va bene?"}, "en": "Yes, that's fine. We'll talk tomorrow, okay?", "next": "end_ok", "quality": "ok", "feedback_en": "A bit fast, since you haven't read anything. But the tone is warm and friendly."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Perfetto. Allora ci sentiamo domani. Buona serata!"}, "en": "Perfect. Then we'll talk tomorrow. Have a good evening!", "outcome": "success"}
+  ]
+}

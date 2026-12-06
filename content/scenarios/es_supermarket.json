@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "id": "es_supermarket",
+  "title_en": "Shopping for dinner at the supermarket",
+  "emoji": "🛒",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "food",
+  "cefr": "A1",
+  "npc_role_en": "Friendly cashier at a supermarket in Valencia",
+  "npc_voice": "female",
+  "setting_en": "Thursday, 7:45 p.m., a supermarket near your flat. You have a basket with tomatoes, bread and cheese. The cashier scans fast and talks while she works.",
+  "goal_en": "Ask where things are, weigh your fruit, pay, and decide on a bag.",
+  "culture_note_en": "Spanish supermarkets sell fruit and vegetables loose, so you weigh them yourself at the scale and print a label (or the cashier does it). Bags are not free; you buy a reusable one or a small plastic bag. Many shops have 'self checkout' (autopago). 'Pan' is any bread, 'barra' is a long baguette. Ask 'dónde está' before you wander: staff are happy to point you to the aisle.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "¿Dónde está el pan?"
+      },
+      "en": "Where is the bread?"
+    },
+    {
+      "text": {
+        "es": "¿Me lo pesa, por favor?"
+      },
+      "en": "Could you weigh this for me, please?"
+    },
+    {
+      "text": {
+        "es": "Quiero un kilo de tomates."
+      },
+      "en": "I'd like a kilo of tomatoes."
+    },
+    {
+      "text": {
+        "es": "¿Tiene bolsa?"
+      },
+      "en": "Do you have a bag?"
+    },
+    {
+      "text": {
+        "es": "¿Pago con tarjeta?"
+      },
+      "en": "Can I pay by card?"
+    },
+    {
+      "text": {
+        "es": "No, gracias, nada más."
+      },
+      "en": "No thanks, nothing else."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Buenas tardes. ¿Lo tiene todo?"
+      },
+      "en": "Good evening. Have you got everything?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenas tardes. Perdone, ¿dónde está el pan?"
+          },
+          "en": "Good evening. Excuse me, where's the bread?",
+          "next": "bread",
+          "quality": "best",
+          "feedback_en": "Polite and useful. 'Perdone' gets attention in a shop, and 'dónde está' is the standard question for where things are."
+        },
+        {
+          "text": {
+            "es": "¿Dónde pongo las frutas?"
+          },
+          "en": "Where do I put the fruit?",
+          "next": "fruit",
+          "quality": "ok",
+          "feedback_en": "Fine. Let's check the fruit in the next step."
+        },
+        {
+          "text": {
+            "es": "¡Oye! ¿Dónde está el pan?"
+          },
+          "en": "Hey! Where's the bread?",
+          "next": "rude",
+          "quality": "wrong",
+          "feedback_en": "'¡Oye!' gets attention, but without 'perdone' it sounds rude. Shop staff in Spain are friendly; a warm opening makes the answer easier."
+        }
+      ]
+    },
+    {
+      "id": "rude",
+      "speaker": "npc",
+      "text": {
+        "es": "Ah, pues está al fondo, a la derecha, junto a los dulces."
+      },
+      "en": "Ah, it's at the back, on the right, next to the sweets.",
+      "choices": [
+        {
+          "text": {
+            "es": "Ah, gracias. Perdone el tono, ¿eh? Muchas gracias."
+          },
+          "en": "Ah, thanks. Sorry about my tone, OK? Many thanks.",
+          "next": "bread",
+          "quality": "best",
+          "feedback_en": "A quick, human repair. Naming the tone is less common than 'perdone', but in Spain it works well when you're in a shop."
+        }
+      ]
+    },
+    {
+      "id": "bread",
+      "speaker": "npc",
+      "text": {
+        "es": "Al fondo, a la derecha. ¿Algo más?"
+      },
+      "en": "At the back, on the right. Anything else?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, también quiero un kilo de tomates, por favor."
+          },
+          "en": "Yes, I also want a kilo of tomatoes, please.",
+          "next": "fruit",
+          "quality": "best",
+          "feedback_en": "Good. 'Un kilo de' is the normal quantity phrase in Spain. Note 'también' (also), which is 'aussi' in French."
+        },
+        {
+          "text": {
+            "es": "No, gracias, nada más."
+          },
+          "en": "No thanks, nothing else.",
+          "next": "pay",
+          "quality": "best",
+          "feedback_en": "Clean and useful. 'Nada más' is the chunk to remember for every shop."
+        }
+      ]
+    },
+    {
+      "id": "fruit",
+      "speaker": "npc",
+      "text": {
+        "es": "Los tomates están en la bolsa de la fruta. Pésalos en la balanza, cariño, y pulsa el botón de tomate."
+      },
+      "en": "The tomatoes are in the fruit bag. Weigh them on the scale, love, and press the tomato button.",
+      "choices": [
+        {
+          "text": {
+            "es": "¿Me lo pesa, por favor? No sé cuál es el botón."
+          },
+          "en": "Could you weigh it for me, please? I don't know which button it is.",
+          "next": "pay",
+          "quality": "best",
+          "feedback_en": "Great. 'Pesar' (to weigh) is the verb, and 'me lo pesa' is the polite form. Notice 'cariño' is a term of affection, used with strangers in Spain."
+        },
+        {
+          "text": {
+            "es": "Ya los peso yo. Son tomates, ¿no?"
+          },
+          "en": "I'll weigh them myself. They're tomatoes, right?",
+          "next": "pay",
+          "quality": "ok",
+          "feedback_en": "Fine, but 'ya los peso yo' is a bit direct. You could also ask the cashier to check the code if you're unsure."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "speaker": "npc",
+      "text": {
+        "es": "Son cuatro con setenta. ¿Pago con tarjeta o en efectivo? ¿Quiere bolsa?"
+      },
+      "en": "That's four seventy. Card or cash? Do you want a bag?",
+      "choices": [
+        {
+          "text": {
+            "es": "Con tarjeta, por favor. Sí, tiene bolsa, ¿no?"
+          },
+          "en": "By card, please. Yes, you have bags, right?",
+          "next": "sm_ask",
+          "quality": "best",
+          "feedback_en": "Clear. 'Con tarjeta' and 'en efectivo' are the two options. A reusable bag costs extra in Spain, so check first."
+        },
+        {
+          "text": {
+            "es": "En efectivo. No necesito bolsa, gracias."
+          },
+          "en": "Cash. I don't need a bag, thanks.",
+          "next": "sm_ask",
+          "quality": "best",
+          "feedback_en": "Good. Saying 'no necesito' is a neat, direct way to refuse, and it's perfectly polite."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, aquí tiene el ticket. ¡Que aproveche!"
+      },
+      "en": "OK, here's your receipt. Enjoy your meal!",
+      "outcome": "success"
+    },
+    {
+      "id": "sm_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Necesita ayuda con algo más? Tenemos ofertas hoy."
+      },
+      "en": "Do you need help with anything else? We have offers today.",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, ¿dónde están las ofertas de fruta?"
+          },
+          "en": "Yes, where are the fruit offers?",
+          "next": "sm_close",
+          "quality": "best",
+          "feedback_en": "Good. 'Oferta' is the word for a sale or deal, the same root as French 'offre'."
+        },
+        {
+          "text": {
+            "es": "No me interesan, que yo solo quiero lo mío."
+          },
+          "en": "I'm not interested, I only want my own things.",
+          "next": "sm_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "sm_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "No, gracias, ya tengo lo que necesito."
+          },
+          "en": "No, thanks, I already have what I need.",
+          "next": "sm_close",
+          "quality": "best",
+          "feedback_en": "A short, polite no works in shops even when you don't want something."
+        }
+      ]
+    },
+    {
+      "id": "sm_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, que tenga buena noche. Hasta luego."
+      },
+      "en": "OK, have a good night. See you later.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Que tenga buena noche' is the evening farewell."
+        }
+      ]
+    }
+  ]
+}

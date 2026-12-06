@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "id": "bcn_cap_doctor",
+  "title_en": "At the CAP: feeling unwell",
+  "emoji": "🩺",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "health",
+  "cefr": "A2",
+  "npc_role_en": "GP at the local CAP (primary care centre) in Gràcia",
+  "npc_voice": "female",
+  "setting_en": "A small consulting room with a poster about vaccinations. The GP is calm, uses 'vostè', and asks precise questions. You've had a bad cold for three days.",
+  "goal_en": "Explain your symptoms clearly in Catalan and understand the advice you're given.",
+  "culture_note_en": "The CAP (Centre d'Atenció Primària) is the first stop for most health problems in Catalonia; you book a 'visita' by phone or through the app. Doctors are formal with patients (vostè) and often start in Catalan, switching to Spanish if needed. Describing pain: in Catalan 'tinc mal de cap' (headache), 'em fa mal la gola' (sore throat). Warning: 'la cama' is the leg in Catalan, not the bed (which is 'el llit').",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "Tinc mal de cap i febre.",
+        "es": "Tengo dolor de cabeza y fiebre."
+      },
+      "en": "I have a headache and a fever."
+    },
+    {
+      "text": {
+        "ca": "Em fa mal la gola.",
+        "es": "Me duele la garganta."
+      },
+      "en": "My throat hurts."
+    },
+    {
+      "text": {
+        "ca": "Hi ha alguna medicina que pugui prendre?",
+        "es": "¿Hay alguna medicina que pueda tomar?"
+      },
+      "en": "Is there any medicine I can take?"
+    },
+    {
+      "text": {
+        "ca": "Estic al llit tot el dia.",
+        "es": "Estoy en la cama todo el día."
+      },
+      "en": "I've been in bed all day."
+    },
+    {
+      "text": {
+        "ca": "Quan he de tornar?",
+        "es": "¿Cuándo tengo que volver?"
+      },
+      "en": "When do I have to come back?"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Bon dia. Què li passa?",
+        "es": "Buenos días. ¿Qué le pasa?"
+      },
+      "en": "Good morning. What's wrong?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Bon dia. Tinc mal de cap i febre des de dimarts.",
+            "es": "Buenos días. Tengo dolor de cabeza y fiebre desde el martes."
+          },
+          "en": "Good morning. I've had a headache and fever since Tuesday.",
+          "next": "where",
+          "quality": "best",
+          "feedback_en": "Clear and complete: what, and since when. 'Dimarts' is Tuesday, and 'des de' is 'depuis'."
+        },
+        {
+          "text": {
+            "ca": "Estic malament, doctora.",
+            "es": "Estoy mal, doctora."
+          },
+          "en": "I'm unwell, doctor.",
+          "next": "where",
+          "quality": "ok",
+          "feedback_en": "Fine, but 'malament' is vague. Doctors need specifics."
+        },
+        {
+          "text": {
+            "ca": "Em fa mal la cama, tot el dia.",
+            "es": "Me duele la cama, todo el día."
+          },
+          "en": "My leg hurts, all day.",
+          "next": "leg_confusion",
+          "quality": "wrong",
+          "feedback_en": "False friend. In Catalan 'la cama' is the leg. Spanish 'cama' means bed, so you've just told the doctor your leg hurts."
+        }
+      ]
+    },
+    {
+      "id": "leg_confusion",
+      "speaker": "npc",
+      "text": {
+        "ca": "Perdoni, la cama? Vol dir la cama, com a extremitat, o el llit? On li fa mal exactament?",
+        "es": "Perdone, ¿la cama? ¿Quiere decir la pierna o la cama, como el llit? ¿Dónde le duele exactamente?"
+      },
+      "en": "Sorry, the leg? Do you mean the leg, or the bed? Where exactly does it hurt?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Perdoni, vull dir el llit: estic al llit. Tinc mal de cap i febre.",
+            "es": "Perdone, quiero decir la cama, el llit: estoy en la cama. Tengo dolor de cabeza y fiebre."
+          },
+          "en": "Sorry, I mean the bed: I'm in bed. I have a headache and fever.",
+          "next": "where",
+          "quality": "best",
+          "feedback_en": "Good repair. Saying 'llit' for bed and then giving the symptoms gets you back on track."
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "speaker": "npc",
+      "text": {
+        "ca": "Té més símptomes? Tos, mal de gola, o alguna altra cosa?",
+        "es": "¿Tiene más síntomas? ¿Tos, dolor de garganta o alguna otra cosa?"
+      },
+      "en": "Do you have other symptoms? A cough, a sore throat, or anything else?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Em fa mal la gola i tinc tos.",
+            "es": "Me duele la garganta y tengo tos."
+          },
+          "en": "My throat hurts and I have a cough.",
+          "next": "temp",
+          "quality": "best",
+          "feedback_en": "Exactly what a GP needs. 'Em fa mal' is the Catalan way of saying 'it hurts me'."
+        },
+        {
+          "text": {
+            "ca": "No, res més.",
+            "es": "No, nada más."
+          },
+          "en": "No, nothing else.",
+          "next": "temp",
+          "quality": "ok",
+          "feedback_en": "Acceptable. 'Res més' is the Catalan form; 'nada más' would be Spanish."
+        }
+      ]
+    },
+    {
+      "id": "temp",
+      "speaker": "npc",
+      "text": {
+        "ca": "Deixi'm mirar. Té trenta-vuit graus i mig. Obri la boca, si us plau.",
+        "es": "Déjeme ver. Tiene treinta y ocho y medio de fiebre. Abra la boca, por favor."
+      },
+      "en": "Let me look. You have 38.5 degrees. Open your mouth, please.",
+      "choices": [
+        {
+          "text": {
+            "ca": "He de fer-me una anàlisi?",
+            "es": "¿Tengo que hacerme un análisis?"
+          },
+          "en": "Do I have to do a test?",
+          "next": "advice",
+          "quality": "best",
+          "feedback_en": "'He de' is 'haver de' (I have to) with 'jo'. With the doctor you'll switch between 'he' and 'ha' as the person changes."
+        }
+      ]
+    },
+    {
+      "id": "advice",
+      "speaker": "npc",
+      "text": {
+        "ca": "És un refredat fort. Descansi, begui molt líquid i prengui paracetamol cada sis hores, si cal.",
+        "es": "Es un resfriado fuerte. Descanse, beba mucho líquido y tome paracetamol cada seis horas, si es necesario."
+      },
+      "en": "It's a bad cold. Rest, drink plenty of fluids, and take paracetamol every six hours if needed.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Hi ha alguna medicina que pugui prendre?",
+            "es": "¿Hay alguna medicina que pueda tomar?"
+          },
+          "en": "Is there any medicine I can take?",
+          "next": "return",
+          "quality": "best",
+          "feedback_en": "A useful question. 'Prendre' is 'prendre' in Catalan (take), and 'pugui' is the subjunctive you need."
+        },
+        {
+          "text": {
+            "ca": "Vale, gràcies.",
+            "es": "Vale, gracias."
+          },
+          "en": "Okay, thanks.",
+          "next": "return",
+          "quality": "wrong",
+          "feedback_en": "'Vale' is Castilian. In Catalan say 'd'acord'. The doctor will understand, but it marks you as Spanish-speaking."
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "speaker": "npc",
+      "text": {
+        "ca": "Si la febre no baixa en tres dies, torni a visitar-se.",
+        "es": "Si la fiebre no baja en tres días, vuelva a visitarse."
+      },
+      "en": "If the fever doesn't go down in three days, come back to see me.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord. Quan he de tornar, si no millora?",
+            "es": "De acuerdo. ¿Cuándo tengo que volver si no mejoro?"
+          },
+          "en": "Okay. When do I have to come back if I don't get better?",
+          "next": "pharm",
+          "quality": "best",
+          "feedback_en": "Great. 'Haver de' plus infinitive (here 'he de tornar') is the Catalan obligation pattern, not 'tenir que'."
+        },
+        {
+          "text": {
+            "ca": "D'acord, ja tornaré.",
+            "es": "De acuerdo, ya volveré."
+          },
+          "en": "Okay, I'll come back.",
+          "next": "pharm",
+          "quality": "ok",
+          "feedback_en": "Good enough. 'Ja tornaré' is 'je reviendrai'."
+        }
+      ]
+    },
+    {
+      "id": "pharm",
+      "speaker": "narrator",
+      "text": {
+        "ca": "A la farmàcia del carrer, la farmacèutica li recomana paracetamol i moltes infusions.",
+        "es": "En la farmacia de la calle, la farmacéutica le recomienda paracetamol y muchas infusiones."
+      },
+      "en": "At the pharmacy down the street, the pharmacist recommends paracetamol and lots of herbal teas.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Gràcies, em quedo amb el paracetamol.",
+            "es": "Gracias, me quedo con el paracetamol."
+          },
+          "en": "Thanks, I'll go with the paracetamol.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "'Em quedo amb' means choosing one thing, like the French 'je prends'."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Cuidi's molt i que es recuperi aviat.",
+        "es": "Cuídese mucho y que se recupere pronto."
+      },
+      "en": "Take care of yourself. Get well soon.",
+      "outcome": "success"
+    }
+  ]
+}

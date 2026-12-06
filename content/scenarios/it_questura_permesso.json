@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "it_questura_permesso",
+  "title_en": "At the Questura: renewing your permit",
+  "emoji": "🛂",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "admin",
+  "cefr": "B1",
+  "npc_role_en": "Officer at the immigration desk of the Questura (police headquarters)",
+  "npc_voice": "male",
+  "setting_en": "Immigration office on the second floor of the Questura. Pale lights, a numbered queue, a desk with a fingerprint scanner. The officer is brisk but fair and speaks with Lei.",
+  "goal_en": "Explain what you came for, give your fingerprints when asked, hand over your documents, and ask when the permit will be ready.",
+  "culture_note_en": "Officers at the Questura use Lei with everyone and expect it back. Fingerprints (impronte digitali) are taken at the appointment itself, with a scanner glass; you press each finger in turn and roll it slightly. Don't be surprised if the officer speaks quickly; ask 'può ripetere, per favore?' rather than guessing. Don't reach for Spanish 'huellas': in Italy the word is 'impronte', and 'impronte digitali' is what you'll hear.",
+  "key_phrases": [
+    {"text": {"it": "Sono qui per il rinnovo del permesso di soggiorno."}, "en": "I'm here to renew my residence permit."},
+    {"text": {"it": "Devo appoggiare il dito?"}, "en": "Do I have to press my finger down?"},
+    {"text": {"it": "Può ripetere, per favore?"}, "en": "Could you repeat that, please?"},
+    {"text": {"it": "Ecco il passaporto e il modulo firmato."}, "en": "Here is my passport and the signed form."},
+    {"text": {"it": "Quando sarà pronto?"}, "en": "When will it be ready?"},
+    {"text": {"it": "Ho tutto, grazie."}, "en": "I have everything, thanks."}
+  ],
+  "start": "greet",
+  "nodes": [
+    {"id": "greet", "speaker": "npc", "text": {"it": "Buongiorno. Mi dica, che pratica deve fare?"}, "en": "Good morning. Tell me, what do you need to do?",
+     "choices": [
+       {"text": {"it": "Buongiorno. Sono qui per il rinnovo del permesso di soggiorno."}, "en": "Good morning. I'm here to renew my residence permit.", "next": "fingers", "quality": "best", "feedback_en": "Exactly the right formal opening. 'Sono qui per' is the Italian equivalent of French 'je suis là pour'. Keep 'rinnovo' in mind; it's the noun for renewal."},
+       {"text": {"it": "Il permesso di soggiorno, per favore."}, "en": "The residence permit, please.", "next": "fingers", "quality": "ok", "feedback_en": "Clear and polite enough. Adding 'rinnovo' tells him it's a renewal rather than a first application."},
+       {"text": {"it": "Estoy aquí para renovar el permiso."}, "en": "I'm here to renew the permit.", "next": "repair_permesso", "quality": "wrong", "feedback_en": "Spanish 'permiso' is a different word in Italian. A residence permit is 'permesso di soggiorno', and 'renovar' is 'rinnovare'. Spanish 'permiso' and Italian 'permesso' look alike, but the official term is 'permesso di soggiorno', and 'rinnovare' is the verb for renewing."}
+     ]},
+    {"id": "repair_permesso", "speaker": "npc", "text": {"it": "Scusi, come? Il permesso di soggiorno? Ha l'appuntamento o il modulo?"}, "en": "Sorry, what? The residence permit? Do you have the appointment or the form?",
+     "choices": [
+       {"text": {"it": "Mi scusi. Il rinnovo del permesso, ho l'appuntamento."}, "en": "Sorry. The renewal of the permit, I have the appointment.", "next": "fingers", "quality": "best", "feedback_en": "Good repair: apologise, restate the key phrase in Italian, then give the document. 'Ho l'appuntamento' with the elision is exactly how an official will expect it."},
+       {"text": {"it": "Sì, ho il modulo compilato."}, "en": "Yes, I have the completed form.", "next": "fingers", "quality": "ok", "feedback_en": "Right, and the officer has what he needs. 'Modulo' is the Italian word for a form, like French 'formulaire' but shorter."}
+     ]},
+    {"id": "fingers", "speaker": "npc", "text": {"it": "Adesso le prendiamo le impronte digitali. Appoggi il dito qui, sul vetro."}, "en": "Now we take your fingerprints. Press your finger here, on the glass.",
+     "choices": [
+       {"text": {"it": "Certo. Come devo fare?"}, "en": "Of course. How do I do it?", "next": "steps", "quality": "best", "feedback_en": "The polite question is 'come devo fare?'. 'Devo' is the Italian 'I must'; in Spanish 'debo' is close but less frequent in speech."},
+       {"text": {"it": "Va bene."}, "en": "Alright.", "next": "forms", "quality": "ok", "feedback_en": "Fine, but a bit passive. If you are unsure how to do something, ask; officers expect questions."},
+       {"text": {"it": "Tengo que poner el dedo aquí?"}, "en": "Do I have to put the finger here?", "next": "repair_dedo", "quality": "wrong", "feedback_en": "'Tengo que' is a Spanish structure. In Italian use 'devo' followed by an infinitive. And the finger is 'il dito', not 'el dedo'."}
+     ]},
+    {"id": "repair_dedo", "speaker": "npc", "text": {"it": "Sì, il dito. Appoggi il dito qui, sul vetro, uno alla volta."}, "en": "Yes, the finger. Press your finger here on the glass, one at a time.",
+     "choices": [
+       {"text": {"it": "Ah, sì. Capito, grazie."}, "en": "Ah, yes. Got it, thanks.", "next": "forms", "quality": "best", "feedback_en": "Good. 'Capito' means 'got it' in Italian, the equivalent of Spanish 'entendido' or French 'compris'."},
+       {"text": {"it": "Scusi, devo appoggiare il dito?"}, "en": "Sorry, do I have to press the finger?", "next": "steps", "quality": "ok", "feedback_en": "Correct and polite. You're checking, which officers like better than guessing."}
+     ]},
+    {"id": "steps", "speaker": "npc", "text": {"it": "Appoggi il dito sul vetro, poi lo giri piano da un lato all'altro. Così."}, "en": "Press your finger on the glass, then roll it slowly from one side to the other. Like this.",
+     "choices": [
+       {"text": {"it": "Ho capito, grazie."}, "en": "I understand, thanks.", "next": "forms", "quality": "best", "feedback_en": "Clear and polite. 'Ho capito' is more natural than 'entiendo' in Italian speech."},
+       {"text": {"it": "Scusi, può ripetere, per favore?"}, "en": "Sorry, could you repeat that, please?", "next": "forms", "quality": "best", "feedback_en": "Perfect. 'Può ripetere' is the formal request. Asking this is a sign of confidence, not weakness."}
+     ]},
+    {"id": "forms", "speaker": "npc", "text": {"it": "Bene. Ha il passaporto e il modulo firmato?"}, "en": "Good. Do you have your passport and the signed form?",
+     "choices": [
+       {"text": {"it": "Sì, ecco il passaporto e il modulo firmato."}, "en": "Yes, here are the passport and the signed form.", "next": "when", "quality": "best", "feedback_en": "Exactly right. 'Ecco' plus the list is the Italian way to hand over documents. Note 'firmato', the past participle of 'firmare', close to Spanish 'firmado'."},
+       {"text": {"it": "Sì, ecco. Hai bisogno di altro?"}, "en": "Yes, here. Do you need anything else?", "next": "tu_repair", "quality": "wrong", "feedback_en": "'Hai' is the informal 'you' from 'avere'. Speaking to an officer in the Questura, use 'Lei': 'ha bisogno di altro?'. The Spanish 'tú' habit is common, but Italian officials will notice."}
+     ]},
+    {"id": "tu_repair", "speaker": "npc", "text": {"it": "Con me usi il Lei, per favore. Allora, le serve altro?"}, "en": "Please use Lei with me. So, do you need anything else?",
+     "choices": [
+       {"text": {"it": "Mi scusi. No, ho tutto, grazie."}, "en": "Sorry. No, I have everything, thanks.", "next": "when", "quality": "best", "feedback_en": "Good repair, and 'ho tutto' is the natural answer when nothing else is needed."},
+       {"text": {"it": "Mi scusi. Quando sarà pronto?"}, "en": "Sorry. When will it be ready?", "next": "when", "quality": "ok", "feedback_en": "A good way to move the conversation along. Note the future tense 'sarà', which is useful for asking about processing times."}
+     ]},
+    {"id": "when", "speaker": "npc", "text": {"it": "Le faremo sapere quando è pronto. Le arriverà una comunicazione."}, "en": "We'll let you know when it's ready. You'll receive a notice.",
+     "choices": [
+       {"text": {"it": "Grazie mille, arrivederci."}, "en": "Thanks very much, goodbye.", "next": "end_ok", "quality": "best", "feedback_en": "Polite and complete. 'Arrivederci' is the formal goodbye; 'ciao' is for friends."},
+       {"text": {"it": "Quando sarà pronto?"}, "en": "When will it be ready?", "next": "end_ok", "quality": "ok", "feedback_en": "He already said he'd let you know, so asking again is a little repetitive. But it's clear and polite."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Buona giornata. Arrivederci."}, "en": "Have a good day. Goodbye.", "outcome": "success"}
+  ]
+}

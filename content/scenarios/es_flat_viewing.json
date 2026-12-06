@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "es_flat_viewing",
+  "title_en": "Viewing a room in a shared flat",
+  "emoji": "🏠",
+  "context": "spain",
+  "langs": ["es"],
+  "theme": "home",
+  "cefr": "A2",
+  "npc_role_en": "Carmen, the owner of a flat she rents out room by room",
+  "npc_voice": "female",
+  "setting_en": "Saturday, 11 a.m., a fourth-floor flat in Lavapiés, Madrid. You found the room online. Carmen, the owner, is in her fifties: chatty, practical, and showing the room to several people this week.",
+  "goal_en": "See the room, then find out the rent, what bills (gastos) are included, the deposit (fianza), and whether you'll get a contract you can use to register (empadronarte).",
+  "culture_note_en": "'Gastos' means bills (electricity, gas, water, internet). Always ask '¿Los gastos están incluidos?', because a low rent can hide a lot of extras. 'Fianza' is the deposit you get back when you leave. Ask for a written contract: you need one (or the owner's written authorisation) to register at the town hall (empadronamiento), and it protects your deposit. An 'habitación exterior' faces the street (more light and noise); an 'interior' one faces the inner courtyard (quieter). Never pay anything before you've seen the room and the owner.",
+  "key_phrases": [
+    {"text": {"es": "¿Cuánto es el alquiler al mes?"}, "en": "How much is the rent per month?"},
+    {"text": {"es": "¿Los gastos están incluidos?"}, "en": "Are bills included?"},
+    {"text": {"es": "¿Hay que pagar fianza?"}, "en": "Do I need to pay a deposit?"},
+    {"text": {"es": "¿Hacemos contrato?"}, "en": "Will we sign a contract?"},
+    {"text": {"es": "¿Me puedo empadronar aquí?"}, "en": "Can I register my address here?"},
+    {"text": {"es": "¿Da a la calle?"}, "en": "Does it face the street?"},
+    {"text": {"es": "Me la quedo."}, "en": "I'll take it."},
+    {"text": {"es": "Me lo tengo que pensar."}, "en": "I need to think about it."}
+  ],
+  "start": "door",
+  "nodes": [
+    {"id": "door", "speaker": "npc", "text": {"es": "¡Hola! Vienes por la habitación, ¿verdad? Pasa, pasa."}, "en": "Hi! You're here about the room, right? Come in, come in.",
+     "choices": [
+       {"text": {"es": "Sí, hola, mucho gusto. ¿Es usted Carmen?"}, "en": "Yes, hi, nice to meet you. Are you Carmen?", "next": "tour", "quality": "best", "feedback_en": "Starting with usted for an older owner you've never met is a safe, polite choice. She'll tell you if she prefers tú."},
+       {"text": {"es": "Sí. ¿Cuánto cuesta?"}, "en": "Yes. How much is it?", "next": "tour", "quality": "ok", "feedback_en": "Grammatically fine, but asking the price before you even say hello comes across as abrupt. Greet first, look around, then talk money."}
+     ]},
+    {"id": "tour", "speaker": "npc", "text": {"es": "Sí, soy yo, pero háblame de tú, que me haces mayor. Mira, esta es la habitación."}, "en": "Yes, that's me, but call me tú, you're making me feel old. Look, this is the room.",
+     "choices": [
+       {"text": {"es": "¡Qué bonita! ¿Da a la calle?"}, "en": "How nice! Does it face the street?", "next": "details", "quality": "best", "feedback_en": "'Dar a' means to face or overlook: 'da a la calle', 'da a un patio'. Starting with a compliment also gets things off to a good start."},
+       {"text": {"es": "Es muy pequeña y oscura."}, "en": "It's very small and dark.", "next": "defensive", "quality": "wrong", "feedback_en": "It may be true, but saying it straight to the owner's face sounds rude in Spanish, just as it would in French. Ask neutral questions instead: '¿Cuántos metros tiene?', '¿Entra luz?'."},
+       {"text": {"es": "¿Los muebles están incluidos?"}, "en": "Is the furniture included?", "next": "details", "quality": "ok", "feedback_en": "A useful question. Note that 'muebles' is plural in Spanish, while English 'furniture' and French 'mobilier' are singular."}
+     ]},
+    {"id": "defensive", "speaker": "npc", "text": {"es": "Hombre, pequeña, pequeña... tiene sus doce metros, ¿eh? Y por la tarde entra bastante luz."}, "en": "Well, small, small... it's a good twelve square metres, you know. And it gets quite a bit of light in the afternoon.",
+     "choices": [
+       {"text": {"es": "Perdona, me he expresado mal. Es acogedora. ¿Da a un patio?"}, "en": "Sorry, I didn't put that well. It's cosy. Does it face a courtyard?", "next": "details", "quality": "best", "feedback_en": "Great repair. 'Me he expresado mal' saves face for both of you, and 'acogedora' (cosy) turns 'small' into a compliment."},
+       {"text": {"es": "Ya, bueno. Es que tengo muchas cosas. ¿Hay armario?"}, "en": "Yeah, well. It's just that I have a lot of stuff. Is there a wardrobe?", "next": "details", "quality": "ok", "feedback_en": "'Es que...' softens things by giving a reason. It's OK, but a quick 'perdona' would have warmed her up again."}
+     ]},
+    {"id": "details", "speaker": "npc", "text": {"es": "Da a un patio interior, así que es muy tranquila. La cama, el escritorio y el armario se quedan. Sois cuatro en total, todos estudiantes."}, "en": "It faces an inner courtyard, so it's very quiet. The bed, desk and wardrobe stay. There are four of you in total, all students.",
+     "choices": [
+       {"text": {"es": "Genial. ¿Y cuánto es el alquiler al mes?"}, "en": "Great. And how much is the rent per month?", "next": "rent", "quality": "best", "feedback_en": "'El alquiler' is the standard word for rent in Spain. Your bridge is Arabic, not French: it comes from al-kirāʼ (الكراء, rent or hire). 'Alquilar' = to rent."},
+       {"text": {"es": "Genial. ¿Y cuánto es la renta?"}, "en": "Great. And how much is the rent?", "next": "rent", "quality": "ok", "feedback_en": "She'll understand, but in Spain 'la renta' usually means income: 'la declaración de la renta' is the tax return. For rent, say 'el alquiler'."}
+     ]},
+    {"id": "rent", "speaker": "npc", "text": {"es": "Son cuatrocientos cincuenta al mes."}, "en": "It's four hundred and fifty a month.",
+     "choices": [
+       {"text": {"es": "¿Los gastos están incluidos?"}, "en": "Are bills included?", "next": "bills", "quality": "best", "feedback_en": "The key question. 'Gastos' (literally expenses) is how people refer to bills in a flat."},
+       {"text": {"es": "¿Eso incluye el agua, la luz e internet?"}, "en": "Does that include water, electricity and internet?", "next": "bills", "quality": "best", "feedback_en": "Precise. In Spain the electricity bill is simply 'la luz' (the light). Also note 'e' instead of 'y' before a word starting with an i sound: 'agua, luz e internet'."}
+     ]},
+    {"id": "bills", "speaker": "npc", "text": {"es": "El agua y la comunidad, sí. La luz, el gas e internet se dividen entre los cuatro. Suelen salir unos cuarenta euros por cabeza, depende del mes."}, "en": "Water and the building fees, yes. Electricity, gas and internet are split between the four of you. It usually comes to about forty euros each, depending on the month.",
+     "choices": [
+       {"text": {"es": "Vale. ¿Y hay que pagar fianza?"}, "en": "OK. And do I need to pay a deposit?", "next": "deposit", "quality": "best", "feedback_en": "'Fianza' is the word you'll see in every contract. 'Hay que' + infinitive = 'one has to', a structure you'll use constantly."},
+       {"text": {"es": "Vale. ¿Hay que pagar una caución?"}, "en": "(You meant: Do I need to pay a deposit?)", "next": "caution", "quality": "wrong", "feedback_en": "French 'caution' doesn't carry over: 'caución' is a rare legal term most people won't recognise. In a flat, the deposit is 'la fianza'."}
+     ]},
+    {"id": "caution", "speaker": "npc", "text": {"es": "¿Una qué? Ah, ¿la fianza, dices? Sí, sí, claro."}, "en": "A what? Oh, the deposit, you mean? Yes, yes, of course.",
+     "choices": [
+       {"text": {"es": "Eso, la fianza. ¿Cuánto es?"}, "en": "That's it, the deposit. How much is it?", "next": "deposit", "quality": "best", "feedback_en": "Good recovery. 'Eso' (that's it) is the quickest way to confirm when someone guesses what you meant."}
+     ]},
+    {"id": "deposit", "speaker": "npc", "text": {"es": "Un mes de fianza, que te devuelvo cuando te vayas si todo está bien. Y el primer mes se paga por adelantado, claro."}, "en": "One month's deposit, which I give back when you leave if everything's fine. And the first month is paid in advance, of course.",
+     "choices": [
+       {"text": {"es": "Perfecto. ¿Hacemos contrato? Lo necesito para empadronarme."}, "en": "Perfect. Will we do a contract? I need it to register.", "next": "contract", "quality": "best", "feedback_en": "Exactly what you need to ask. Without a contract or the owner's authorisation you can't get your padrón, and many other procedures depend on it."},
+       {"text": {"es": "¿Y me puedo empadronar aquí?"}, "en": "And can I register my address here?", "next": "contract", "quality": "best", "feedback_en": "A direct question, and an important one. Some owners refuse, so ask before you commit."},
+       {"text": {"es": "¿Puedo pagar en efectivo, sin contrato?"}, "en": "Can I pay cash, without a contract?", "next": "no_contract", "quality": "ok", "feedback_en": "The Spanish is perfect, but it's a risky deal: with no contract you have no proof of address and no protection for your deposit."}
+     ]},
+    {"id": "no_contract", "speaker": "npc", "text": {"es": "Bueno, si lo prefieres... Pero entonces no te puedo empadronar, ¿eh? Tú verás."}, "en": "Well, if you prefer... But then I can't register you here, OK? It's up to you.",
+     "choices": [
+       {"text": {"es": "Ah, no, entonces mejor con contrato. Necesito el padrón."}, "en": "Oh no, then better with a contract. I need the padrón.", "next": "contract", "quality": "best", "feedback_en": "Smart. 'Tú verás' (literally 'you'll see') means 'it's your call', and it often signals a trap."},
+       {"text": {"es": "Vale, no pasa nada."}, "en": "OK, no problem.", "next": "end_no_contract", "quality": "ok", "feedback_en": "Linguistically natural, but you've just agreed to a room you can't register at."}
+     ]},
+    {"id": "contract", "speaker": "npc", "text": {"es": "Sí, claro. Te hago un contrato de habitación por un año y te empadronas sin problema. ¿Cuándo te quieres mudar?"}, "en": "Yes, of course. I'll draw up a one-year room contract and you can register, no problem. When do you want to move in?",
+     "choices": [
+       {"text": {"es": "El uno de septiembre, si puede ser."}, "en": "On the first of September, if possible.", "next": "decide", "quality": "best", "feedback_en": "Remember that months aren't capitalised in Spanish. 'Si puede ser' is a soft, polite 'if possible'."},
+       {"text": {"es": "Lo antes posible."}, "en": "As soon as possible.", "next": "decide", "quality": "ok", "feedback_en": "Clear and useful. 'Lo antes posible' works just like French 'le plus tôt possible'."}
+     ]},
+    {"id": "decide", "speaker": "npc", "text": {"es": "Perfecto. Mira, la están viendo más personas esta semana. ¿Qué me dices?"}, "en": "Perfect. Look, other people are seeing it this week. What do you say?",
+     "choices": [
+       {"text": {"es": "Me la quedo. ¿Me mandas el contrato para leerlo antes de firmar?"}, "en": "I'll take it. Can you send me the contract so I can read it before signing?", "next": "end_ok", "quality": "best", "feedback_en": "'Me la quedo' (la = la habitación) is the natural way to say 'I'll take it'. Asking to read the contract first is wise too."},
+       {"text": {"es": "Me lo tengo que pensar. ¿Te digo algo mañana?"}, "en": "I need to think about it. Can I let you know tomorrow?", "next": "end_think", "quality": "ok", "feedback_en": "Perfectly polite. '¿Te digo algo?' = 'I'll get back to you'. Just remember that good rooms go fast."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"es": "¡Estupendo! Te lo mando hoy por WhatsApp y quedamos el viernes para firmar. ¡Ya eres de la casa!"}, "en": "Great! I'll send it today on WhatsApp and we'll meet on Friday to sign. You're part of the household now!", "outcome": "success"},
+    {"id": "end_think", "speaker": "npc", "text": {"es": "Vale, pero no tardes mucho, que estas habitaciones vuelan. Escríbeme mañana antes de las doce."}, "en": "OK, but don't take too long, these rooms go fast. Message me tomorrow before twelve.", "outcome": "partial"},
+    {"id": "end_no_contract", "speaker": "npc", "text": {"es": "Pues nada, en efectivo el día uno de cada mes y listo."}, "en": "Right then, cash on the first of every month and that's it. (You have a room, but no contract and no padrón.)", "outcome": "partial"}
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "id": "es_lost_wallet_police",
+  "title_en": "Reporting a lost wallet",
+  "emoji": "👛",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "admin",
+  "cefr": "A2",
+  "npc_role_en": "Police officer at a comisaría (police station) in Barcelona, taking a report",
+  "npc_voice": "male",
+  "setting_en": "Saturday, 11 a.m., a police station in Barcelona. A bench, a desk with a computer, and a notice about how to file reports. You lost your wallet on the metro this morning and need a report for your bank and insurance.",
+  "goal_en": "Report the lost wallet, describe what was in it, and ask for a denuncia copy (police report) for your bank.",
+  "culture_note_en": "In Spain you report a loss or theft at a comisaría de policía, or sometimes online. The formal report is called a 'denuncia', and asking for a copy is standard. For a lost wallet, you need the denuncia to cancel cards and to claim with insurance. The police may ask for your passport or NIE and a list of what was in the wallet. Keep the reference number. In Catalonia you may also meet the Mossos d'Esquadra, the regional police.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "He perdido la cartera en el metro."
+      },
+      "en": "I've lost my wallet on the metro."
+    },
+    {
+      "text": {
+        "es": "Quiero poner una denuncia."
+      },
+      "en": "I'd like to file a report."
+    },
+    {
+      "text": {
+        "es": "¿Me puede dar una copia de la denuncia?"
+      },
+      "en": "Could you give me a copy of the report?"
+    },
+    {
+      "text": {
+        "es": "Llevaba la tarjeta del banco y el DNI."
+      },
+      "en": "It had my bank card and my ID in it."
+    },
+    {
+      "text": {
+        "es": "Me robaron la cartera."
+      },
+      "en": "My wallet was stolen."
+    },
+    {
+      "text": {
+        "es": "¿Qué tengo que hacer ahora?"
+      },
+      "en": "What do I have to do now?"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Buenos días. Dígame, ¿en qué le puedo ayudar?"
+      },
+      "en": "Good morning. Tell me, how can I help you?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenos días. He perdido la cartera en el metro y quiero poner una denuncia."
+          },
+          "en": "Good morning. I've lost my wallet on the metro and I'd like to file a report.",
+          "next": "details",
+          "quality": "best",
+          "feedback_en": "Clear and complete. 'Perder' (to lose, in the sense of misplacing) and 'robar' (to steal) are different. Here 'perder' is the honest word."
+        },
+        {
+          "text": {
+            "es": "Oiga, me han robado la cartera, ¡en el metro!"
+          },
+          "en": "Excuse me, my wallet was stolen, on the metro!",
+          "next": "details",
+          "quality": "ok",
+          "feedback_en": "Understood, and 'me han robado' is the right phrase if it was stolen. Be accurate: the police will ask whether it was stolen or just lost."
+        },
+        {
+          "text": {
+            "es": "¡Oye, quiero una denuncia ya, que me han quitado todo!"
+          },
+          "en": "Hey, I want a report now, they've taken everything!",
+          "next": "urgent",
+          "quality": "wrong",
+          "feedback_en": "Upset and urgent is natural, but 'oye' and 'ya' sound demanding. In an official setting, a respectful 'buenos días' and 'quiero poner una denuncia' gets you served faster."
+        }
+      ]
+    },
+    {
+      "id": "urgent",
+      "speaker": "npc",
+      "text": {
+        "es": "Tranquilo, que aquí le atendemos. Siéntese y cuénteme qué ha pasado."
+      },
+      "en": "Calm down, we'll help you here. Sit down and tell me what happened.",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, tiene razón. Estoy nervioso. He perdido la cartera en el metro."
+          },
+          "en": "Sorry, you're right. I'm nervous. I've lost my wallet on the metro.",
+          "next": "details",
+          "quality": "best",
+          "feedback_en": "A calm, honest repair. 'Estoy nervioso' describes your feeling, which is the right form in Spanish: 'estar' for states."
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. ¿Qué llevaba dentro? ¿Tenía documentación, tarjetas, dinero?"
+      },
+      "en": "OK. What was in it? Did it have ID, cards, money?",
+      "choices": [
+        {
+          "text": {
+            "es": "Llevaba la tarjeta del banco y el NIE. Y unos cuarenta euros en efectivo."
+          },
+          "en": "It had my bank card and my NIE. And about forty euros in cash.",
+          "next": "copy",
+          "quality": "best",
+          "feedback_en": "Excellent detail. 'Llevar' (to carry or have on you) is how you describe what was in the wallet. 'Efectivo' is cash, a false friend for 'effective'."
+        },
+        {
+          "text": {
+            "es": "Había muchas cosas, no sé bien, la tarjeta y eso."
+          },
+          "en": "There were lots of things, I don't really know, the card and so on.",
+          "next": "copy",
+          "quality": "ok",
+          "feedback_en": "Fine, but the police need specifics for the report and your bank. Make a list before you go next time."
+        }
+      ]
+    },
+    {
+      "id": "copy",
+      "speaker": "npc",
+      "text": {
+        "es": "Bien. Le hago la denuncia y le doy un número de referencia. ¿Quiere una copia impresa?"
+      },
+      "en": "Good. I'll do the report and give you a reference number. Do you want a printed copy?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, por favor. ¿Me puede dar una copia de la denuncia para el banco?"
+          },
+          "en": "Yes, please. Could you give me a copy of the report for the bank?",
+          "next": "lw_ask",
+          "quality": "best",
+          "feedback_en": "Exactly right. 'Denuncia' is the official report, and you'll need a copy to cancel cards and claim insurance. Ask for it clearly."
+        },
+        {
+          "text": {
+            "es": "No hace falta, con el número me vale."
+          },
+          "en": "No need, the number will do.",
+          "next": "end_partial",
+          "quality": "wrong",
+          "feedback_en": "Risky. Banks and insurers often ask for the printed or PDF denuncia, not just a number. Always ask for a copy while you're there."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues aquí tiene la copia y el número. Llame al banco para cancelar la tarjeta. Que se mejore el día."
+      },
+      "en": "Here is the copy and the number. Call the bank to cancel the card. Have a good day, and I hope you get your things back.",
+      "outcome": "success"
+    },
+    {
+      "id": "end_partial",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues con el número sirve. Que tenga suerte."
+      },
+      "en": "Well, the number works. Good luck.",
+      "outcome": "partial"
+    },
+    {
+      "id": "lw_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Tiene algún teléfono de contacto para el banco?"
+      },
+      "en": "Do you have a contact number for your bank?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, lo tengo en el móvil. Muchas gracias por todo."
+          },
+          "en": "Yes, I have it on my mobile. Thanks very much for everything.",
+          "next": "lw_close",
+          "quality": "best",
+          "feedback_en": "Good. 'Lo tengo en el móvil' is a natural way to say where something is."
+        },
+        {
+          "text": {
+            "es": "Ya, pero es que no me acuerdo de nada."
+          },
+          "en": "Yes, but I can't remember anything.",
+          "next": "lw_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "lw_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Pues me acuerdo de poco. ¿Podría ayudarme con eso?"
+          },
+          "en": "Well, I remember little. Could you help me with that?",
+          "next": "lw_close",
+          "quality": "best",
+          "feedback_en": "Say 'me acuerdo de poco' to be precise rather than vague. Asking 'podría ayudarme' is the polite way to request help."
+        }
+      ]
+    },
+    {
+      "id": "lw_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Claro. Aquí tiene su copia. Cuídese mucho."
+      },
+      "en": "Of course. Here is your copy. Take care.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Cuídese' (take care) is the usted form for the closing."
+        }
+      ]
+    }
+  ]
+}

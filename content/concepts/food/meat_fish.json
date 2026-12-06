@@ -1,0 +1,1074 @@
+{
+ "schema_version": 1,
+ "theme": "food",
+ "concepts": [
+  {
+   "id": "food.chicken",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "🍗",
+   "gloss_en": "chicken",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "Chicken is sold whole ('pollo entero') or in pieces. In Barcelona 'pollastre' is the word for chicken meat.",
+   "forms": {
+    "en": {
+     "lemma": "chicken"
+    },
+    "fr": {
+     "lemma": "poulet",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "دجاج",
+     "vocalized": "دَجَاج",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "pollo",
+     "gender": "m",
+     "article": "el",
+     "plural": "pollos",
+     "ipa": "ˈpoʎo"
+    },
+    "ca": {
+     "lemma": "pollastre",
+     "gender": "m",
+     "article": "el",
+     "plural": "pollastres",
+     "ipa": "pəˈʎastɾə"
+    },
+    "it": {
+     "lemma": "pollo",
+     "gender": "m",
+     "article": "il",
+     "plural": "polli",
+     "ipa": "ˈpollo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "pollo ~ pollo. Same word."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "pollo vs pollastre: Catalan has a different word for the meat, and 'pollastre' also means a young chicken."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "divergent",
+     "note": "pollo vs poulet. Different root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I'd like half a chicken, please.",
+      "fr": "Je voudrais un demi-poulet, s'il vous plaît.",
+      "ar": "أريد نصف دجاجة من فضلك.",
+      "es": "Quiero medio [pollo], por favor.",
+      "ca": "Voldria mig [pollastre], si us plau.",
+      "it": "Vorrei mezzo [pollo], per favore."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "We're having roast chicken for Sunday lunch.",
+      "fr": "On mange du poulet rôti pour le déjeuner du dimanche.",
+      "ar": "سنتناول الدجاج المشوي على غداء يوم الأحد.",
+      "es": "Para comer el domingo hacemos [pollo] asado.",
+      "ca": "Per dinar el diumenge fem [pollastre] al forn.",
+      "it": "Per pranzo di domenica facciamo il [pollo] arrosto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.beef",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 3,
+   "emoji": "🥩",
+   "gloss_en": "beef",
+   "packs": [],
+   "note": "In Spain 'ternera' is beef from young cattle, often more tender. Italian 'manzo' is beef.",
+   "forms": {
+    "en": {
+     "lemma": "beef"
+    },
+    "fr": {
+     "lemma": "bœuf",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "لحم بقر",
+     "vocalized": "لَحْم بَقَر",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "ternera",
+     "gender": "f",
+     "article": "la",
+     "plural": "terneras",
+     "ipa": "teɾˈnera"
+    },
+    "ca": {
+     "lemma": "vedella",
+     "gender": "f",
+     "article": "la",
+     "plural": "vedelles",
+     "ipa": "βəˈðɛʎə"
+    },
+    "it": {
+     "lemma": "manzo",
+     "gender": "m",
+     "article": "il",
+     "plural": "manzi",
+     "ipa": "ˈmandzo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "ternera vs vedella: different words. Catalan 'vedella' is also veal-like, so ask at the butcher."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "ternera vs manzo: different words for beef."
+    },
+    {
+     "a": "it",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "manzo and bœuf are both beef, but the French word has a different root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Do you have minced beef today?",
+      "fr": "Vous avez du bœuf haché aujourd'hui ?",
+      "ar": "هل عندكم لحم بقر مفروم اليوم؟",
+      "es": "¿Tiene [ternera] picada hoy?",
+      "ca": "Teniu [vedella] picada avui?",
+      "it": "Avete del [manzo] macinato oggi?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "We're making beef stew with carrots and onions.",
+      "fr": "On fait un bœuf en daube avec des carottes et des oignons.",
+      "ar": "سنعد يخنة اللحم البقري مع الجزر والبصل.",
+      "es": "Hacemos un guiso de [ternera] con zanahorias y cebolla.",
+      "ca": "Fem un guisat de [vedella] amb pastanagues i ceba.",
+      "it": "Facciamo uno spezzatino di [manzo] con carote e cipolla."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.pork",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 3,
+   "emoji": "🐖",
+   "gloss_en": "pork",
+   "packs": [],
+   "note": "Many Spanish and Catalan products are pork-based (jamón, chorizo, botifarra). In Italy 'maiale' is pig and pork meat.",
+   "forms": {
+    "en": {
+     "lemma": "pork"
+    },
+    "fr": {
+     "lemma": "porc",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "لحم خنزير",
+     "vocalized": "لَحْم خِنْزِير",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "cerdo",
+     "gender": "m",
+     "article": "el",
+     "plural": "cerdos",
+     "ipa": "ˈθeɾðo"
+    },
+    "ca": {
+     "lemma": "porc",
+     "gender": "m",
+     "article": "el",
+     "plural": "porcs",
+     "ipa": "pɔɾk"
+    },
+    "it": {
+     "lemma": "maiale",
+     "gender": "m",
+     "article": "il",
+     "plural": "maiali",
+     "ipa": "maˈjaːle"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "cerdo vs porc: Catalan kept the Latin porcus, Spanish uses cerdo for the meat and the animal."
+    },
+    {
+     "a": "ca",
+     "b": "fr",
+     "type": "cognate",
+     "note": "porc ~ porc. Same word."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I don't eat pork, so I'll have the chicken.",
+      "fr": "Je ne mange pas de porc, donc je prendrai le poulet.",
+      "ar": "لا آكل لحم الخنزير، لذلك سآخذ الدجاج.",
+      "es": "No como [cerdo], así que tomaré el pollo.",
+      "ca": "No menjo [porc], així que prendré el pollastre.",
+      "it": "Non mangio [maiale], quindi prendo il pollo."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Is there pork in this dish?",
+      "fr": "Il y a du porc dans ce plat ?",
+      "ar": "هل فيه لحم خنزير في هذا الطبق؟",
+      "es": "¿Este plato lleva [cerdo]?",
+      "ca": "Aquest plat du [porc]?",
+      "it": "Questo piatto contiene [maiale]?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.lamb",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🍖",
+   "gloss_en": "lamb",
+   "packs": [],
+   "forms": {
+    "en": {
+     "lemma": "lamb"
+    },
+    "fr": {
+     "lemma": "agneau",
+     "gender": "m",
+     "article": "l'"
+    },
+    "ar": {
+     "lemma": "لحم ضأن",
+     "vocalized": "لَحْم ضَأْن",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "cordero",
+     "gender": "m",
+     "article": "el",
+     "plural": "corderos",
+     "ipa": "koɾˈðeɾo"
+    },
+    "ca": {
+     "lemma": "xai",
+     "gender": "m",
+     "article": "el",
+     "plural": "xais",
+     "ipa": "ʃaj"
+    },
+    "it": {
+     "lemma": "agnello",
+     "gender": "m",
+     "article": "l'",
+     "plural": "agnelli",
+     "ipa": "aɲˈɲɛllo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "cordero vs xai: different words. Don't say 'cordero' in Catalan."
+    },
+    {
+     "a": "it",
+     "b": "fr",
+     "type": "cognate",
+     "note": "agnello ~ agneau. Both from Latin agnus."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Roast lamb takes about two hours in the oven.",
+      "fr": "L'agneau rôti prend environ deux heures au four.",
+      "ar": "يحتاج لحم الضأن المشوي إلى ساعتين تقريباً في الفرن.",
+      "es": "El [cordero] asado tarda unas dos horas en el horno.",
+      "ca": "El [xai] al forn triga unes dues hores.",
+      "it": "L'[agnello] arrosto impiega circa due ore nel forno."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.ham",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🍖",
+   "gloss_en": "ham (cured)",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "In Spain 'jamón' means cured ham (serrano, ibérico). Cooked ham is 'jamón York' or 'jamón cocido'. In Catalonia cured ham is 'pernil'.",
+   "forms": {
+    "en": {
+     "lemma": "ham"
+    },
+    "fr": {
+     "lemma": "jambon",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "لحم مدخن",
+     "vocalized": "لَحْم مُدَخَّن",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "jamón",
+     "gender": "m",
+     "article": "el",
+     "plural": "jamones",
+     "ipa": "xaˈmon"
+    },
+    "ca": {
+     "lemma": "pernil",
+     "gender": "m",
+     "article": "el",
+     "plural": "pernils",
+     "ipa": "pərˈnil"
+    },
+    "it": {
+     "lemma": "prosciutto",
+     "gender": "m",
+     "article": "il",
+     "plural": "prosciutti",
+     "ipa": "proʃˈʃutto"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "jamón ~ jambon. Same Latin root (gamba, leg)."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "jamón vs pernil: pernil is the Catalan word for the cured leg."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "jamón vs prosciutto: different roots."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Two hundred grams of cured ham, please.",
+      "fr": "Deux cents grammes de jambon cru, s'il vous plaît.",
+      "ar": "مئتي غرام من لحم مدخن من فضلك.",
+      "es": "Doscientos gramos de [jamón] serrano, por favor.",
+      "ca": "Dos-cents grams de [pernil] salat, si us plau.",
+      "it": "Duecento grammi di [prosciutto] crudo, per favore."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Do you want ham or cheese in your sandwich?",
+      "fr": "Tu veux du jambon ou du fromage dans ton sandwich ?",
+      "ar": "هل تريد اللحم المدخن أم الجبن في الساندويتش؟",
+      "es": "¿Quieres [jamón] o queso en el bocadillo?",
+      "ca": "Vols [pernil] o formatge al entrepà?",
+      "it": "Vuoi del [prosciutto] o del formaggio nel panino?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.sausage",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 3,
+   "emoji": "🌭",
+   "gloss_en": "sausage (chorizo)",
+   "packs": [],
+   "note": "Chorizo is a cured, smoked sausage, ready to eat. Italian 'salsiccia' is usually fresh sausage, to be cooked. Cured Italian sausage is 'salame'.",
+   "forms": {
+    "en": {
+     "lemma": "sausage"
+    },
+    "fr": {
+     "lemma": "saucisse",
+     "gender": "f",
+     "article": "la"
+    },
+    "ar": {
+     "lemma": "سجق",
+     "vocalized": "سُجُق",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "chorizo",
+     "gender": "m",
+     "article": "el",
+     "plural": "chorizos",
+     "ipa": "tʃoˈɾiθo"
+    },
+    "ca": {
+     "lemma": "xoriç",
+     "gender": "m",
+     "article": "el",
+     "plural": "xoriços",
+     "ipa": "ʃuˈɾis"
+    },
+    "it": {
+     "lemma": "salsiccia",
+     "gender": "f",
+     "article": "la",
+     "plural": "salsicce",
+     "ipa": "salˈsittʃa"
+    }
+   },
+   "etymology": [],
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "chorizo ~ xoriç"
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "chorizo (cured, ready to eat) vs salsiccia (usually fresh, cook it first). Don't swap them in Italy."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "A slice of chorizo on the bread is perfect.",
+      "fr": "Une tranche de chorizo sur le pain, c'est parfait.",
+      "ar": "شريحة من السجق على الخبز مثالية.",
+      "es": "Un bocadillo de [chorizo] con pan es perfecto.",
+      "ca": "Un entrepà de [xoriç] és perfecte.",
+      "it": "Un panino con la [salsiccia] è perfetto."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Cook the sausage for ten minutes over medium heat.",
+      "fr": "Faites cuire la saucisse dix minutes à feu moyen.",
+      "ar": "اطبخ السجق عشر دقائق على نار متوسطة.",
+      "es": "Cocina el [chorizo] diez minutos a fuego medio.",
+      "ca": "Cuina el [xoriç] deu minuts a foc mitjà.",
+      "it": "Cuoci la [salsiccia] per dieci minuti a fuoco medio."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.fish",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🐟",
+   "gloss_en": "fish (food)",
+   "packs": [
+    "first_72h"
+   ],
+   "note": "In Spain 'pescado' is fish to eat; 'pez' is a live fish or the animal. In Catalonia 'peix' is the word for fish as food.",
+   "forms": {
+    "en": {
+     "lemma": "fish"
+    },
+    "fr": {
+     "lemma": "poisson",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "سمك",
+     "vocalized": "سَمَك",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "pescado",
+     "gender": "m",
+     "article": "el",
+     "plural": "pescados",
+     "ipa": "pesˈkaðo"
+    },
+    "ca": {
+     "lemma": "peix",
+     "gender": "m",
+     "article": "el",
+     "plural": "peixos",
+     "ipa": "pɛʃ"
+    },
+    "it": {
+     "lemma": "pesce",
+     "gender": "m",
+     "article": "il",
+     "plural": "pesci",
+     "ipa": "ˈpeʃʃe"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "pescado ~ peix, both from piscis."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "partial_cognate",
+     "note": "pescado ~ pesce. Same root, different form."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "divergent",
+     "note": "poisson vs pescado: different roots."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Is the fish fresh today?",
+      "fr": "Le poisson est frais aujourd'hui ?",
+      "ar": "هل السمك طازج اليوم؟",
+      "es": "¿El [pescado] es fresco hoy?",
+      "ca": "El [peix] és fresc avui?",
+      "it": "Il [pesce] è fresco oggi?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I'm cooking fish tonight, not meat.",
+      "fr": "Ce soir je cuisine du poisson, pas de la viande.",
+      "ar": "سأطبخ السمك الليلة، لا اللحم.",
+      "es": "Esta noche cocino [pescado], no carne.",
+      "ca": "Aquesta nit cuino [peix], no carn.",
+      "it": "Stasera cucino il [pesce], non la carne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.tuna",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 3,
+   "emoji": "🐟",
+   "gloss_en": "tuna",
+   "packs": [],
+   "note": "Tinned tuna is a pantry staple in Spain. Italian 'tonno' is also the word for tinned tuna.",
+   "forms": {
+    "en": {
+     "lemma": "tuna"
+    },
+    "fr": {
+     "lemma": "thon",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "تونة",
+     "vocalized": "تُونَة",
+     "gender": "f"
+    },
+    "es": {
+     "lemma": "atún",
+     "gender": "m",
+     "article": "el",
+     "plural": "atunes",
+     "ipa": "aˈtun"
+    },
+    "ca": {
+     "lemma": "tonyina",
+     "gender": "f",
+     "article": "la",
+     "plural": "tonyines",
+     "ipa": "tuˈɲinə"
+    },
+    "it": {
+     "lemma": "tonno",
+     "gender": "m",
+     "article": "il",
+     "plural": "tonni",
+     "ipa": "ˈtonno"
+    }
+   },
+   "etymology": [
+    {
+     "langs": [
+      "es"
+     ],
+     "source_lang": "ar",
+     "form": "al-tūn",
+     "form_native": "التُّون",
+     "gloss": "tuna",
+     "note": "The article al- fused into atún, like in azúcar and aceite.",
+     "confidence": "high"
+    },
+    {
+     "langs": [
+      "it",
+      "ca"
+     ],
+     "source_lang": "la",
+     "form": "thunnus",
+     "gloss": "tuna",
+     "confidence": "high"
+    }
+   ],
+   "links": [
+    {
+     "a": "es",
+     "b": "ar",
+     "type": "loan",
+     "note": "atún = al-tūn. Your Arabic gives you this one."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "atún vs tonyina: Spanish from Arabic, Catalan from Latin. Don't say 'atún' in Barcelona."
+    },
+    {
+     "a": "ca",
+     "b": "it",
+     "type": "cognate",
+     "note": "tonyina ~ tonno, both from Latin thunnus."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "I'll make a salad with tuna and tomatoes.",
+      "fr": "Je vais faire une salade avec du thon et des tomates.",
+      "ar": "سأعد سلطة بالتونة والطماطم.",
+      "es": "Preparo una ensalada con [atún] y tomate.",
+      "ca": "Faig una amanida amb [tonyina] i tomàquet.",
+      "it": "Preparo un'insalata con il [tonno] e il pomodoro."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Do you have tuna in olive oil?",
+      "fr": "Vous avez du thon à l'huile d'olive ?",
+      "ar": "هل عندكم تونة في زيت الزيتون؟",
+      "es": "¿Tienen [atún] en aceite de oliva?",
+      "ca": "Teniu [tonyina] amb oli d'oliva?",
+      "it": "Avete del [tonno] sott'olio?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.shrimp",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 3,
+   "emoji": "🦐",
+   "gloss_en": "shrimp / prawns",
+   "packs": [],
+   "note": "In Spain 'gamba' is a prawn; 'camarón' is used in Andalusia and Latin America. In Barcelona 'gamba' too.",
+   "forms": {
+    "en": {
+     "lemma": "shrimp"
+    },
+    "fr": {
+     "lemma": "crevette",
+     "gender": "f",
+     "article": "la"
+    },
+    "ar": {
+     "lemma": "جمبري",
+     "vocalized": "جَمْبَرِي",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "gamba",
+     "gender": "f",
+     "article": "la",
+     "plural": "gambas",
+     "ipa": "ˈɡamba"
+    },
+    "ca": {
+     "lemma": "gamba",
+     "gender": "f",
+     "article": "la",
+     "plural": "gambes",
+     "ipa": "ˈɡambə"
+    },
+    "it": {
+     "lemma": "gambero",
+     "gender": "m",
+     "article": "il",
+     "plural": "gamberi",
+     "ipa": "ˈɡambero"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "gamba is the same word in both."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "gamba ~ gambero, shrimp / prawn."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "divergent",
+     "note": "gamba vs crevette: different words."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I'd like the prawns with garlic, please.",
+      "fr": "Je voudrais les crevettes à l'ail, s'il vous plaît.",
+      "ar": "أريد الجمبري بالثوم من فضلك.",
+      "es": "Quiero las [gambas] al ajillo, por favor.",
+      "ca": "Voldria les [gambes] amb all, si us plau.",
+      "it": "Vorrei i [gamberi] con aglio, per favore."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Shall we cook shrimp with rice tonight?",
+      "fr": "On cuisine des crevettes avec du riz ce soir ?",
+      "ar": "هل نطبخ الجمبري مع الأرز الليلة؟",
+      "es": "¿Hacemos [gambas] con arroz esta noche?",
+      "ca": "Fem [gambes] amb arròs aquesta nit?",
+      "it": "Facciamo i [gamberi] con il riso stasera?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.minced_meat",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 3,
+   "emoji": "🥩",
+   "gloss_en": "minced meat",
+   "packs": [],
+   "note": "Ask at the butcher ('carnicería') for 'carne picada'. In Italy 'carne macinata' is ground meat.",
+   "forms": {
+    "en": {
+     "lemma": "minced meat"
+    },
+    "fr": {
+     "lemma": "viande hachée",
+     "gender": "f",
+     "article": "la"
+    },
+    "ar": {
+     "lemma": "لحم مفروم",
+     "vocalized": "لَحْم مَفْرُوم",
+     "gender": "m"
+    },
+    "es": {
+     "lemma": "carne picada",
+     "gender": "f",
+     "article": "la",
+     "ipa": "ˈkaɾne piˈkaða"
+    },
+    "ca": {
+     "lemma": "carn picada",
+     "gender": "f",
+     "article": "la",
+     "ipa": "ˈkaɾn piˈkaðə"
+    },
+    "it": {
+     "lemma": "carne macinata",
+     "gender": "f",
+     "article": "la",
+     "ipa": "ˈkarne matʃiˈnata"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "picada (chopped) vs macinata (ground). Different roots: say 'picada' in Spain."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "carne ~ carn, the same word."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Half a kilo of minced meat for the burgers, please.",
+      "fr": "Un demi-kilo de viande hachée pour les burgers, s'il vous plaît.",
+      "ar": "نصف كيلو من اللحم المفروم للبرغر من فضلك.",
+      "es": "Medio kilo de [carne picada] para las hamburguesas, por favor.",
+      "ca": "Mig quilo de [carn picada] per a les hamburgueses, si us plau.",
+      "it": "Mezzo chilo di [carne macinata] per gli hamburger, per favore."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I'll make meatballs with minced meat.",
+      "fr": "Je vais faire des boulettes avec la viande hachée.",
+      "ar": "سأصنع كرات اللحم باللحم المفروم.",
+      "es": "Hago albóndigas con [carne picada].",
+      "ca": "Faig mandonguilles amb [carn picada].",
+      "it": "Faccio le polpette con la [carne macinata]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.meatball",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🧆",
+   "gloss_en": "meatball",
+   "packs": [],
+   "note": "Spanish 'albóndiga' is meatball; Catalan 'mandonguilla' is the same thing. Italian 'polpetta' is a meatball, often in tomato sauce.",
+   "forms": {
+    "en": {
+     "lemma": "meatball"
+    },
+    "fr": {
+     "lemma": "boulette",
+     "gender": "f",
+     "article": "la"
+    },
+    "ar": {
+     "lemma": "كرة لحم",
+     "vocalized": "كُرَة لَحْم",
+     "gender": "f"
+    },
+    "es": {
+     "lemma": "albóndiga",
+     "gender": "f",
+     "article": "la",
+     "plural": "albóndigas",
+     "ipa": "albˈondiɣa"
+    },
+    "ca": {
+     "lemma": "mandonguilla",
+     "gender": "f",
+     "article": "la",
+     "plural": "mandonguilles",
+     "ipa": "mənduŋˈɡiʎə"
+    },
+    "it": {
+     "lemma": "polpetta",
+     "gender": "f",
+     "article": "la",
+     "plural": "polpette",
+     "ipa": "polˈpetta"
+    }
+   },
+   "etymology": [
+    {
+     "langs": [
+      "es"
+     ],
+     "source_lang": "ar",
+     "form": "al-bunduqa",
+     "form_native": "البندقة",
+     "gloss": "hazelnut, then a ball of meat",
+     "note": "The Arabic word for hazelnut, applied to a round meat ball. Medium confidence on the exact route.",
+     "confidence": "medium"
+    }
+   ],
+   "links": [
+    {
+     "a": "es",
+     "b": "ar",
+     "type": "loan",
+     "note": "albóndiga = al-bunduqa (ball, hazelnut)."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "albóndiga vs mandonguilla: different roots. Don't say 'albóndiga' in Catalonia."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "albóndiga vs polpetta: different roots."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The meatballs in tomato sauce are my favourite.",
+      "fr": "Les boulettes à la sauce tomate sont mes préférées.",
+      "ar": "كرات اللحم بصلصة الطماطم هي المفضلة عندي.",
+      "es": "Las [albóndigas] en salsa de tomate son mis favoritas.",
+      "ca": "Les [mandonguilles] amb salsa de tomàquet són les meves preferides.",
+      "it": "Le [polpette] al sugo sono le mie preferite."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food.steak",
+   "subtheme": "meat_fish",
+   "pos": "noun",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🥩",
+   "gloss_en": "steak / thin fillet",
+   "packs": [],
+   "note": "In Spain 'filete' is a fillet or a thin cut. Ask 'a la plancha' for grilled.",
+   "forms": {
+    "en": {
+     "lemma": "steak"
+    },
+    "fr": {
+     "lemma": "steak",
+     "gender": "m",
+     "article": "le"
+    },
+    "ar": {
+     "lemma": "شريحة لحم",
+     "vocalized": "شَرِيحَة لَحْم",
+     "gender": "f"
+    },
+    "es": {
+     "lemma": "filete",
+     "gender": "m",
+     "article": "el",
+     "plural": "filetes",
+     "ipa": "fiˈlete"
+    },
+    "ca": {
+     "lemma": "filet",
+     "gender": "m",
+     "article": "el",
+     "plural": "filets",
+     "ipa": "fiˈlet"
+    },
+    "it": {
+     "lemma": "bistecca",
+     "gender": "f",
+     "article": "la",
+     "plural": "bistecche",
+     "ipa": "bisˈtekka"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "filete (fillet) vs bistecca (steak): different words for similar cuts."
+    },
+    {
+     "a": "fr",
+     "b": "en",
+     "type": "cognate",
+     "note": "steak ~ steak"
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I'd like the steak medium, please.",
+      "fr": "Je voudrais le steak à point, s'il vous plaît.",
+      "ar": "أريد شريحة اللحم متوسطة النضج من فضلك.",
+      "es": "Quiero el [filete] al punto, por favor.",
+      "ca": "Voldria el [filet] al punt, si us plau.",
+      "it": "Vorrei la [bistecca] al sangue, per favore."
+     }
+    }
+   ]
+  }
+ ]
+}

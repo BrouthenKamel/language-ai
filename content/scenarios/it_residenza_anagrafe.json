@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "it_residenza_anagrafe",
+  "title_en": "Registering your address at the anagrafe",
+  "emoji": "🏘️",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "admin",
+  "cefr": "B1",
+  "npc_role_en": "Clerk at the anagrafe (municipal registry office) of your new comune",
+  "npc_voice": "female",
+  "setting_en": "Municipal office on a Tuesday morning. A small waiting room with numbered tickets, and a clerk at a wooden desk with a stack of forms and a computer. She is patient and direct.",
+  "goal_en": "Register your residence in your new flat by presenting your rental contract and filling in the address details.",
+  "culture_note_en": "In Italy, moving house means registering your residenza at the anagrafe of your comune; the clerk will ask for your rental contract (contratto d'affitto). The anagrafe is where you get your residency record, and many other offices ask for it later. Note that 'residenza' is not the same as 'domicilio' (where you actually live if different), and Spanish 'empadronamiento' is the closest parallel to 'iscrizione anagrafica'.",
+  "key_phrases": [
+    {"text": {"it": "Vorrei registrare la mia residenza."}, "en": "I'd like to register my residence."},
+    {"text": {"it": "Ho firmato il contratto d'affitto."}, "en": "I've signed the rental contract."},
+    {"text": {"it": "Abito in via Roma, numero dodici."}, "en": "I live at 12 Via Roma."},
+    {"text": {"it": "Secondo piano, interno cinque."}, "en": "Second floor, apartment five."},
+    {"text": {"it": "Ecco il modulo compilato."}, "en": "Here is the completed form."},
+    {"text": {"it": "Dove devo firmare?"}, "en": "Where do I sign?"}
+  ],
+  "start": "desk",
+  "nodes": [
+    {"id": "desk", "speaker": "npc", "text": {"it": "Buongiorno, dica. Cosa le serve?"}, "en": "Good morning, go ahead. What do you need?",
+     "choices": [
+       {"text": {"it": "Buongiorno. Vorrei registrare la mia residenza, ho appena affittato un appartamento."}, "en": "Good morning. I'd like to register my residence, I've just rented a flat.", "next": "docs", "quality": "best", "feedback_en": "Clear and complete. 'Vorrei registrare la residenza' is the standard phrasing; the French equivalent is 'je voudrais enregistrer ma résidence'."},
+       {"text": {"it": "Vorrei la residenza, per favore."}, "en": "I'd like the residence, please.", "next": "docs", "quality": "ok", "feedback_en": "Understood, but 'la residenza' alone sounds like you want the document. Say you want to register."},
+       {"text": {"it": "Quiero empadronarme aquí."}, "en": "I want to register here.", "next": "repair_iscrizione", "quality": "wrong", "feedback_en": "'Empadronarse' is a Spanish verb with no Italian equivalent. The Italian expression is 'iscriversi all'anagrafe' or 'registrare la residenza'. 'Quiero' also isn't Italian; use 'vorrei'."}
+     ]},
+    {"id": "repair_iscrizione", "speaker": "npc", "text": {"it": "Scusi, empadronarsi? Vuole iscriversi all'anagrafe, cioè la residenza?"}, "en": "Sorry, to register as what? Do you want to register at the anagrafe, meaning residence?",
+     "choices": [
+       {"text": {"it": "Sì, scusi. Vorrei iscrivermi all'anagrafe."}, "en": "Yes, sorry. I'd like to register at the anagrafe.", "next": "docs", "quality": "best", "feedback_en": "Good. 'Iscriversi' is the reflexive verb, and the clerk will hear you're using the correct term. Compare Spanish 'inscribirse'."},
+       {"text": {"it": "Sì, la residenza. Ho firmato il contratto."}, "en": "Yes, the residence. I've signed the contract.", "next": "docs", "quality": "ok", "feedback_en": "Clear, and giving the contract right away helps. Good repair."}
+     ]},
+    {"id": "docs", "speaker": "npc", "text": {"it": "Mi porta il contratto d'affitto, il passaporto e il modulo?"}, "en": "Did you bring your rental contract, your passport and the form?",
+     "choices": [
+       {"text": {"it": "Sì, ecco il contratto, il passaporto e il modulo."}, "en": "Yes, here are the contract, the passport and the form.", "next": "form", "quality": "best", "feedback_en": "Exactly. The Italian 'ecco' does the work of Spanish 'aquí tiene' in one word."},
+       {"text": {"it": "Ho il contratto, ma non il modulo."}, "en": "I have the contract, but not the form.", "next": "form_missing", "quality": "ok", "feedback_en": "Honest and clear. Good that you say what you're missing; the clerk can help."},
+       {"text": {"it": "Tengo el contrato y el pasaporte."}, "en": "I have the contract and the passport.", "next": "repair_tengo", "quality": "wrong", "feedback_en": "'Tengo' is the Spanish verb. In Italian, use 'ho', from 'avere'. 'Pasaporte' is 'passaporto' and 'contrato' is 'contratto', with a double t."}
+     ]},
+    {"id": "repair_tengo", "speaker": "npc", "text": {"it": "Scusi? Ah, il contratto e il passaporto. Li ha entrambi?"}, "en": "Sorry? Ah, the contract and the passport. Do you have both?",
+     "choices": [
+       {"text": {"it": "Sì, scusi. Ecco il contratto e il passaporto."}, "en": "Yes, sorry. Here are the contract and the passport.", "next": "form", "quality": "best", "feedback_en": "Smooth repair. 'Entrambi' means 'both', like Spanish 'ambos'."},
+       {"text": {"it": "Sì, li ho."}, "en": "Yes, I have them.", "next": "form", "quality": "ok", "feedback_en": "Correct. 'Li' is the pronoun for plural objects, and it sounds natural in speech."}
+     ]},
+    {"id": "form_missing", "speaker": "npc", "text": {"it": "Nessun problema. Lo compili qui, al tavolo accanto, poi torna da me."}, "en": "No problem. Fill it in here at the table next to you, then come back to me.",
+     "choices": [
+       {"text": {"it": "Grazie. Lo compilo subito."}, "en": "Thanks. I'll fill it in right away.", "next": "form", "quality": "best", "feedback_en": "Perfect. 'Subito' is a word you'll hear in offices all the time."}
+     ]},
+    {"id": "form", "speaker": "npc", "text": {"it": "Mi dica l'indirizzo: via, numero civico, piano e interno."}, "en": "Tell me the address: street, street number, floor and apartment number.",
+     "choices": [
+       {"text": {"it": "Via Roma, numero dodici, secondo piano, interno cinque."}, "en": "12 Via Roma, second floor, apartment five.", "next": "confirm", "quality": "best", "feedback_en": "Complete and in the right order. Italian addresses go street, number, floor, then 'interno' for the flat."},
+       {"text": {"it": "Via Roma 12, secondo piano."}, "en": "Via Roma 12, second floor.", "next": "confirm", "quality": "ok", "feedback_en": "Good, but she'll ask for the interno (flat number) next, so add it if you know it."},
+       {"text": {"it": "Calle Roma, número doce, segundo piso."}, "en": "Calle Roma, number twelve, second floor.", "next": "repair_piso", "quality": "wrong", "feedback_en": "'Calle' is 'via' in Italian, 'piso' is 'piano' (floor), and 'número' is 'numero'. Spanish 'piso' also means flat, which is 'appartamento' in Italian."}
+     ]},
+    {"id": "repair_piso", "speaker": "npc", "text": {"it": "Scusi, un piso? Qui diciamo piano. Via Roma, che numero civico?"}, "en": "Sorry, a piso? Here we say piano. Via Roma, which street number?",
+     "choices": [
+       {"text": {"it": "Mi scusi. Via Roma, numero dodici, secondo piano."}, "en": "Sorry. 12 Via Roma, second floor.", "next": "confirm", "quality": "best", "feedback_en": "Good repair. Note how the clerk gently corrects 'piso' to 'piano', a useful pair."},
+       {"text": {"it": "Dodici, sì. Secondo piano."}, "en": "Twelve, yes. Second floor.", "next": "confirm", "quality": "ok", "feedback_en": "Short and accurate, which is what she needs."}
+     ]},
+    {"id": "confirm", "speaker": "npc", "text": {"it": "Perfetto. Dove devo firmare? Ecco il modulo, qui in fondo."}, "en": "Perfect. Where do I sign? Here's the form, at the bottom.",
+     "choices": [
+       {"text": {"it": "Ecco, qui. Grazie mille."}, "en": "Here, there. Many thanks.", "next": "end_ok", "quality": "best", "feedback_en": "Correct. 'Qui' is 'here', and it's the word for pointing at the place on the form."},
+       {"text": {"it": "Quando arriva il certificato?"}, "en": "When does the certificate arrive?", "next": "end_ok", "quality": "ok", "feedback_en": "A sensible question. She'll tell you the timing, which varies by office, so ask rather than assume."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Bene, è tutto. Buona giornata!"}, "en": "Good, that's everything. Have a good day!", "outcome": "success"}
+  ]
+}

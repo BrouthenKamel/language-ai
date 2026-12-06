@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "id": "bcn_neighbour_noise",
+  "title_en": "The neighbour upstairs",
+  "emoji": "🔊",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "home",
+  "cefr": "B1",
+  "npc_role_en": "Older neighbour from the flat upstairs, who has knocked on your door about the noise",
+  "npc_voice": "female",
+  "setting_en": "Thursday, 11 p.m. Your neighbour, a retired teacher from the floor above, stands at your door in her dressing gown. She is polite but firm, and uses 'vostè' since you have never met properly.",
+  "goal_en": "Apologise, agree to lower the noise, and keep the relationship friendly, in formal Catalan.",
+  "culture_note_en": "Neighbour disputes in Barcelona's old buildings are usually handled with a polite knock and a conversation, not a complaint to the landlord. Older neighbours use 'vostè' with people they don't know well. Apologies are short ('perdoni, em sap greu'). Quiet hours are generally from 10 p.m., and there's a saying that people in Barcelona 'fan de veïns' by talking through it rather than escalating.",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "Perdoni, tens raó.",
+        "es": "Perdone, tiene razón."
+      },
+      "en": "Sorry, you're right."
+    },
+    {
+      "text": {
+        "ca": "Em sap greu, no me n'havia adonat.",
+        "es": "Lo siento, no me había dado cuenta."
+      },
+      "en": "I'm sorry, I hadn't noticed."
+    },
+    {
+      "text": {
+        "ca": "Baixaré el volum a partir de les deu.",
+        "es": "Bajaré el volumen a partir de las diez."
+      },
+      "en": "I'll turn the volume down from ten."
+    },
+    {
+      "text": {
+        "ca": "Gràcies per avisar-me.",
+        "es": "Gracias por avisarme."
+      },
+      "en": "Thanks for letting me know."
+    },
+    {
+      "text": {
+        "ca": "Que li vagi bé.",
+        "es": "Que le vaya bien."
+      },
+      "en": "Have a good evening."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Bona nit. Sóc la veïna de dalt. Li puc parlar un moment?",
+        "es": "Buenas noches. Soy la vecina de arriba. ¿Le puedo hablar un momento?"
+      },
+      "en": "Good evening. I'm the neighbour upstairs. May I speak with you for a moment?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Bona nit. Clar, digui'm.",
+            "es": "Buenas noches. Claro, dígame."
+          },
+          "en": "Good evening. Of course, tell me.",
+          "next": "lift",
+          "quality": "best",
+          "feedback_en": "Calm and polite. 'Digui'm' is the formal 'dites-moi', the right tone for an older neighbour."
+        },
+        {
+          "text": {
+            "ca": "Hola, què passa?",
+            "es": "Hola, ¿qué pasa?"
+          },
+          "en": "Hi, what's happening?",
+          "next": "lift",
+          "quality": "wrong",
+          "feedback_en": "Too casual. 'Què passa' with a stranger at 11 p.m. sounds defensive. Use 'bona nit' and 'vostè'."
+        },
+        {
+          "text": {
+            "ca": "Bona nit, sí, parli.",
+            "es": "Buenas noches, sí, hable."
+          },
+          "en": "Good evening, yes, speak.",
+          "next": "lift",
+          "quality": "ok",
+          "feedback_en": "Correct, but 'parli' is a bit abrupt. 'Digui' sounds warmer."
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "speaker": "narrator",
+      "text": {
+        "ca": "Al replà, la veïna es recolza a la barana i sembla cansada.",
+        "es": "En el rellano, la vecina se apoya en la barandilla y parece cansada."
+      },
+      "en": "On the landing, the neighbour leans on the railing and looks tired.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, digui'm, si us plau.",
+            "es": "Sí, dígame, por favor."
+          },
+          "en": "Yes, tell me, please.",
+          "next": "complaint",
+          "quality": "best",
+          "feedback_en": "'Digui'm' with 'si us plau' is a calm, formal tone."
+        }
+      ]
+    },
+    {
+      "id": "complaint",
+      "speaker": "npc",
+      "text": {
+        "ca": "Escolti, és que fa molt de soroll. Sento la música i els passos fins tard, i demà he de matinar.",
+        "es": "Escuche, es que hay mucho ruido. Oigo la música y los pasos hasta tarde, y mañana tengo que madrugar."
+      },
+      "en": "Listen, it's just that it's very noisy. I hear music and footsteps until late, and I have to get up early tomorrow.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Perdoni, tens raó. Em sap greu, no me n'havia adonat.",
+            "es": "Perdone, tiene razón. Lo siento, no me había dado cuenta."
+          },
+          "en": "Sorry, you're right. I'm sorry, I hadn't noticed.",
+          "next": "apology",
+          "quality": "best",
+          "feedback_en": "Good apology, but here you must use 'vostè': 'perdoni' and 'tingui' are the forms. Keep the register consistent."
+        },
+        {
+          "text": {
+            "ca": "Perdona, no ho sabia, eh?",
+            "es": "Perdona, no lo sabía, ¿eh?"
+          },
+          "en": "Sorry, I didn't know, eh?",
+          "next": "apology",
+          "quality": "wrong",
+          "feedback_en": "Wrong register: 'perdona' is 'tu' and 'eh?' is too casual for an older neighbour you don't know."
+        },
+        {
+          "text": {
+            "ca": "No hi ha cap problema, no és tan fort.",
+            "es": "No hay ningún problema, no es tan fuerte."
+          },
+          "en": "There's no problem, it's not that loud.",
+          "next": "argue_repair",
+          "quality": "wrong",
+          "feedback_en": "Defensive. 'Cap problema' is fine Catalan, but saying it wasn't loud argues with her. You need to back off and apologise."
+        }
+      ]
+    },
+    {
+      "id": "apology",
+      "speaker": "npc",
+      "text": {
+        "ca": "Gràcies. Sovint és la música, sobretot els dijous. No és res greu, però de tant en tant sí.",
+        "es": "Gracias. A menudo es la música, sobre todo los jueves. No es nada grave, pero de vez en cuando sí."
+      },
+      "en": "Thank you. It's often the music, especially on Thursdays. It's nothing serious, but now and then it is.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Baixaré el volum a partir de les deu. Gràcies per avisar-me.",
+            "es": "Bajaré el volumen a partir de las diez. Gracias por avisarme."
+          },
+          "en": "I'll turn the volume down from ten. Thanks for letting me know.",
+          "next": "walk",
+          "quality": "best",
+          "feedback_en": "Concrete and warm. 'Avisar' means 'to let someone know', like the French 'prévenir'."
+        },
+        {
+          "text": {
+            "ca": "Vale, d'acord, ja ho faré.",
+            "es": "Vale, de acuerdo, ya lo haré."
+          },
+          "en": "Okay, fine, I'll do it.",
+          "next": "walk",
+          "quality": "ok",
+          "feedback_en": "The agreement is clear, but 'vale' is Castilian. Use 'd'acord' with 'vostè' too."
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "speaker": "npc",
+      "text": {
+        "ca": "Molt bé. Ja m'ho ha dit. Que vagi bé, doncs.",
+        "es": "Muy bien. Ya me lo ha dicho. Que le vaya bien, pues."
+      },
+      "en": "Very good. You've said it. Have a good evening, then.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Igualment, bona nit!",
+            "es": "¡Igualmente, buenas noches!"
+          },
+          "en": "Same to you, good night!",
+          "next": "smile",
+          "quality": "best",
+          "feedback_en": "'Igualment' means 'likewise', like the French 'de même'."
+        }
+      ]
+    },
+    {
+      "id": "smile",
+      "speaker": "narrator",
+      "text": {
+        "ca": "Ella assenteix amb un petit somriure i torna a la seva escala.",
+        "es": "Ella asiente con una pequeña sonrisa y vuelve a su escalera."
+      },
+      "en": "She nods with a small smile and goes back up her stairs.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Adéu, bona nit.",
+            "es": "Adiós, buenas noches."
+          },
+          "en": "Goodbye, good night.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Ending warmly is a good way to close a neighbour disagreement."
+        }
+      ]
+    },
+    {
+      "id": "argue_repair",
+      "speaker": "npc",
+      "text": {
+        "ca": "Doncs, jo ho sento cada nit. Hi pensi, si us plau.",
+        "es": "Pues yo lo oigo cada noche. Piénselo, por favor."
+      },
+      "en": "Well, I hear it every night. Please think about it.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Perdoni, tens raó. Ho sento de veritat.",
+            "es": "Perdone, tiene razón. Lo siento de verdad."
+          },
+          "en": "Sorry, you're right. I'm truly sorry.",
+          "next": "apology",
+          "quality": "best",
+          "feedback_en": "Good repair: you dropped the defensiveness and apologised. 'De veritat' is the Catalan 'vraiment'."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Molt bé, moltes gràcies. Que li vagi bé!",
+        "es": "Muy bien, muchas gracias. ¡Que le vaya bien!"
+      },
+      "en": "Very good, many thanks. Have a good evening!",
+      "outcome": "success"
+    }
+  ]
+}

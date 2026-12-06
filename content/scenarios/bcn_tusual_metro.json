@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "id": "bcn_tusual_metro",
+  "title_en": "Buying a T-usual at the metro",
+  "emoji": "🎫",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "transport",
+  "cefr": "A2",
+  "npc_role_en": "Helpful passenger at the TMB ticket machine in Passeig de Gràcia",
+  "npc_voice": "male",
+  "setting_en": "Passeig de Gràcia metro station, rush hour. The ticket machine is in Catalan and Spanish, and a man in front of you is struggling with the card reader.",
+  "goal_en": "Buy a T-usual (ten-trip card) and ask which line gets you to your stop.",
+  "culture_note_en": "In Barcelona the metro and bus network is run by TMB, and the multi-trip card is the 'T-usual' (ten trips, shared across metro, bus and Rodalies in the city zones). You validate it at the gate, every trip, including transfers. In Catalan you 'validar' the card and 'agafar' a bus, while in Spanish people say 'validar' and 'coger'. Passengers help each other in the station and often answer in Catalan first.",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "Vull un T-usual, si us plau.",
+        "es": "Quiero un T-usual, por favor."
+      },
+      "en": "I want a T-usual, please."
+    },
+    {
+      "text": {
+        "ca": "Com es valida?",
+        "es": "¿Cómo se valida?"
+      },
+      "en": "How do you validate it?"
+    },
+    {
+      "text": {
+        "ca": "Quina línia va a Passeig de Gràcia?",
+        "es": "¿Qué línea va a Paseo de Gracia?"
+      },
+      "en": "Which line goes to Passeig de Gràcia?"
+    },
+    {
+      "text": {
+        "ca": "Hi ha un transbord?",
+        "es": "¿Hay transbordo?"
+      },
+      "en": "Is there a transfer?"
+    },
+    {
+      "text": {
+        "ca": "Quants viatges té?",
+        "es": "¿Cuántos viajes tiene?"
+      },
+      "en": "How many trips does it have?"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Ei, necessites ajuda amb la màquina?",
+        "es": "Oye, ¿necesitas ayuda con la máquina?"
+      },
+      "en": "Hey, do you need help with the machine?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, vull un T-usual, si us plau. Com es fa?",
+            "es": "Sí, quiero un T-usual, por favor. ¿Cómo se hace?"
+          },
+          "en": "Yes, I want a T-usual, please. How do you do it?",
+          "next": "screen",
+          "quality": "best",
+          "feedback_en": "Clear and polite. 'Com es fa?' is the Catalan 'comment ça se fait?'. It's a natural first question."
+        },
+        {
+          "text": {
+            "ca": "Sí, vull un billete de metro, per favor.",
+            "es": "Sí, quiero un billete de metro, por favor."
+          },
+          "en": "Yes, I want a metro ticket, please.",
+          "next": "ticket_repair",
+          "quality": "wrong",
+          "feedback_en": "In Barcelona it's a 'bitllet' and the product is a 'T-usual', not a 'billete'. Also 'quiero' is Castilian."
+        },
+        {
+          "text": {
+            "ca": "No, gràcies, ja ho faig.",
+            "es": "No, gracias, ya lo hago."
+          },
+          "en": "No thanks, I'll manage.",
+          "next": "screen",
+          "quality": "ok",
+          "feedback_en": "Fine, though you could use the help. 'Ja ho faig' is 'je m'en occupe'."
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "speaker": "narrator",
+      "text": {
+        "ca": "A la pantalla pots triar el català o el castellà. Tries el català.",
+        "es": "En la pantalla puedes elegir catalán o castellano. Eliges catalán."
+      },
+      "en": "On the screen you can choose Catalan or Spanish. You choose Catalan.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Perfecte, en català.",
+            "es": "Perfecto, en catalán."
+          },
+          "en": "Perfect, in Catalan.",
+          "next": "machine",
+          "quality": "best",
+          "feedback_en": "Choosing Catalan on the machine is a small daily habit. 'En català' works like the French 'en français'."
+        }
+      ]
+    },
+    {
+      "id": "ticket_repair",
+      "speaker": "npc",
+      "text": {
+        "ca": "Un bitllet? Ah, el T-usual! Mira, és aquí, a la pantalla.",
+        "es": "¿Un billete? ¡Ah, el T-usual! Mira, es aquí, en la pantalla."
+      },
+      "en": "A ticket? Ah, the T-usual! Look, it's here on the screen.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Ah, gràcies! Vull el T-usual, doncs.",
+            "es": "¡Ah, gracias! Quiero el T-usual, pues."
+          },
+          "en": "Ah, thanks! I want the T-usual, then.",
+          "next": "machine",
+          "quality": "best",
+          "feedback_en": "Good repair. Hearing the product name and repeating it is the fastest way to learn the Barcelona vocabulary."
+        }
+      ]
+    },
+    {
+      "id": "machine",
+      "speaker": "npc",
+      "text": {
+        "ca": "Tria el T-usual de deu viatges. Després pagues amb targeta o amb monedes.",
+        "es": "Elige el T-usual de diez viajes. Luego pagas con tarjeta o con monedas."
+      },
+      "en": "Pick the ten-trip T-usual. Then pay by card or coins.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Quants viatges té? I com es valida?",
+            "es": "¿Cuántos viajes tiene? ¿Y cómo se valida?"
+          },
+          "en": "How many trips does it have? And how do you validate it?",
+          "next": "validate",
+          "quality": "best",
+          "feedback_en": "Smart questions. 'Valida' is the same word in both languages, but you have to validate every single trip."
+        },
+        {
+          "text": {
+            "ca": "Ja està. Pago amb targeta.",
+            "es": "Ya está. Pago con tarjeta."
+          },
+          "en": "That's it. I'll pay by card.",
+          "next": "validate",
+          "quality": "ok",
+          "feedback_en": "Good, and 'ja està' is the natural 'ça y est'."
+        }
+      ]
+    },
+    {
+      "id": "validate",
+      "speaker": "npc",
+      "text": {
+        "ca": "Has de validar-lo a la porta cada vegada. Fins i tot en els transbordos.",
+        "es": "Tienes que validarlo en la puerta cada vez. Incluso en los transbordos."
+      },
+      "en": "You have to validate it at the gate every time. Even when you transfer.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord. Hi ha un transbord fins a Passeig de Gràcia?",
+            "es": "De acuerdo. ¿Hay un transbordo hasta Paseo de Gracia?"
+          },
+          "en": "Okay. Is there a transfer to Passeig de Gràcia?",
+          "next": "gate",
+          "quality": "best",
+          "feedback_en": "Good. 'Fins a' is the Catalan 'jusqu'à', and it's the word you need for destinations."
+        },
+        {
+          "text": {
+            "ca": "Vale, moltes gràcies.",
+            "es": "Vale, muchas gracias."
+          },
+          "en": "Okay, thank you very much.",
+          "next": "gate",
+          "quality": "wrong",
+          "feedback_en": "Castilian. 'Vale' and 'muchas gracias' should be 'd'acord' and 'moltes gràcies'."
+        }
+      ]
+    },
+    {
+      "id": "gate",
+      "speaker": "narrator",
+      "text": {
+        "ca": "Passes la targeta per la porta i la màquina fa un pitet.",
+        "es": "Pasas la tarjeta por la puerta y la máquina hace un pitido."
+      },
+      "en": "You pass the card at the gate and the machine beeps.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord, la validaré cada cop.",
+            "es": "De acuerdo, la validaré cada vez."
+          },
+          "en": "Okay, I'll validate it every time.",
+          "next": "line",
+          "quality": "best",
+          "feedback_en": "'Cada cop' is the Catalan 'each time', like the French 'à chaque fois'."
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "speaker": "npc",
+      "text": {
+        "ca": "Passeig de Gràcia és a la línia 3 o a la 2. Si vas a Sants, la 3 és directe.",
+        "es": "Paseo de Gracia está en la línea 3 o la 2. Si vas a Sants, la 3 es directa."
+      },
+      "en": "Passeig de Gràcia is on line 3 or line 2. If you're going to Sants, line 3 is direct.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Gràcies. Agafo la línia 3, doncs.",
+            "es": "Gracias. Cojo la línea 3, pues."
+          },
+          "en": "Thanks. I'll take line 3, then.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "'Agafo' is the Catalan verb for catching a train or bus, like the French 'prendre'."
+        },
+        {
+          "text": {
+            "ca": "Quina és la sortida més propera?",
+            "es": "¿Cuál es la salida más cercana?"
+          },
+          "en": "Which exit is closest?",
+          "next": "end_ok",
+          "quality": "ok",
+          "feedback_en": "A good question, though 'sortida' is the Catalan word for exit (like the French 'sortie')."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Perfecte! Bon viatge.",
+        "es": "¡Perfecto! Buen viaje."
+      },
+      "en": "Perfect! Have a good trip.",
+      "outcome": "success"
+    }
+  ]
+}

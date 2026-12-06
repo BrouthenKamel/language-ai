@@ -1,0 +1,149 @@
+{"schema_version":1,"theme":"social","concepts":[
+{"id":"social.nice_to_meet_you","subtheme":"meeting","pos":"phrase","cefr":"A1","freq":5,"gloss_en":"nice to meet you","packs":["first_72h"],
+"note":"Said right after you are introduced. Spanish 'Encantado' changes to 'Encantada' for a woman; Catalan 'Molt de gust' and Italian 'Piacere' never change.",
+"forms":{
+"en":{"lemma":"Nice to meet you"},
+"fr":{"lemma":"Enchanté"},
+"ar":{"lemma":"تشرفنا","vocalized":"تَشَرَّفْنَا"},
+"es":{"lemma":"Encantado","alt":["Encantada"],"ipa":"enkanˈtaðo"},
+"ca":{"lemma":"Molt de gust","ipa":"ˈmɔl ðə ˈɣust"},
+"it":{"lemma":"Piacere","ipa":"pjaˈtʃeːre"}},
+"etymology":[{"langs":["es","fr"],"source_lang":"la","form":"incantare","gloss":"to enchant","confidence":"high"}],
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"Encantado and enchanté both come from incantare. Same idea: 'enchanted to meet you'."},
+{"a":"ca","b":"es","type":"cognate","note":"'gust' and 'gusto' share the Latin gustus. But Catalan says 'molt de gust', never 'molt gust'."},
+{"a":"es","b":"it","type":"divergent","note":"Italian 'piacere' (it pleases me) has a different root. Don't look for 'encantado' in Italian."}],
+"examples":[
+{"register":"informal","text":{"en":"Hi, I'm Marta. Nice to meet you!","fr":"Salut, moi c'est Marta. Enchantée !","ar":"أهلاً، أنا مارتا. تشرّفنا!","es":"Hola, soy Marta. [¡Encantada!]","ca":"Hola, sóc la Marta. [Molt de gust]!","it":"Ciao, sono Marta. [Piacere]!"}},
+{"register":"neutral","text":{"en":"Thank you for coming. It was nice to meet you.","fr":"Merci d'être venu. Enchanté de t'avoir rencontré.","ar":"شكراً على حضورك. تشرفت بمعرفتك.","es":"Gracias por venir. [Encantado] de conocerte.","ca":"Gràcies per venir. [Molt de gust] de conèixer-te.","it":"Grazie di essere venuto. [Piacere] di conoscerti."}}]},
+
+{"id":"social.where_are_you_from","subtheme":"meeting","pos":"phrase","cefr":"A1","freq":5,"gloss_en":"where are you from?","packs":["first_72h"],
+"note":"Use 'eres' with friends and 'es usted' in formal settings. Answer with 'Soy de...' (Spanish), 'Sóc de...' (Catalan) or 'Sono di...' (Italian).",
+"forms":{
+"en":{"lemma":"Where are you from?"},
+"fr":{"lemma":"D'où viens-tu ?"},
+"ar":{"lemma":"من أين أنت؟","vocalized":"مِنْ أَيْنَ أَنْتَ؟"},
+"es":{"lemma":"¿De dónde eres?","alt":["¿De dónde es usted?"],"ipa":"de ˈdonde ˈeɾes"},
+"ca":{"lemma":"D'on ets?","alt":["D'on és?"],"ipa":"dˈɔn ˈɛts"},
+"it":{"lemma":"Di dove sei?","alt":["Di dove è?"],"ipa":"di ˈdove ˈsei"}},
+"etymology":[{"langs":["es","ca","it","fr"],"source_lang":"la","form":"de unde","gloss":"from where","confidence":"high"}],
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"dónde and d'où both come from de + unde. Your French gives you the shape."},
+{"a":"ca","b":"es","type":"cognate","note":"d'on is the same Latin unde, shorter. Catalan 'd'on' is never 'de dónde' with a space."}],
+"examples":[
+{"register":"informal","text":{"en":"Hi! Where are you from?","fr":"Salut ! Tu viens d'où ?","ar":"مرحباً! من أين أنت؟","es":"¡Hola! ¿[De dónde eres]?","ca":"Hola! [D'on ets]?","it":"Ciao! [Di dove sei]?"}},
+{"register":"neutral","text":{"en":"Sorry, where are you from? I can't place your accent.","fr":"Désolé, tu viens d'où ? Je n'arrive pas à situer ton accent.","ar":"عذراً، من أين أنت؟ لا أستطيع تحديد لهجتك.","es":"Perdona, ¿[de dónde eres]? No consigo ubicar tu acento.","ca":"Perdona, [d'on ets]? No aconsegueixo situar el teu accent.","it":"Scusa, [di dove sei]? Non riesco a capire il tuo accento."}}]},
+
+{"id":"social.my_name_is","subtheme":"meeting","pos":"phrase","cefr":"A1","freq":5,"gloss_en":"my name is","packs":["first_72h"],
+"note":"Catalan 'Em dic' comes from dir-se (to call oneself), not from a word for 'call'. Spanish and Italian use the 'call' verb.",
+"forms":{
+"en":{"lemma":"My name is"},
+"fr":{"lemma":"Je m'appelle"},
+"ar":{"lemma":"اسمي","vocalized":"اسْمِي"},
+"es":{"lemma":"Me llamo","ipa":"me ˈʎamo"},
+"ca":{"lemma":"Em dic","ipa":"ˈɛm ˈdik"},
+"it":{"lemma":"Mi chiamo","ipa":"mi kiˈamo"}},
+"etymology":[{"langs":["es","it"],"source_lang":"la","form":"clamare","gloss":"to call out","confidence":"high"}],
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"llamar and chiamare both come from clamare. 'Me llamo' and 'Mi chiamo' are close cousins."},
+{"a":"ca","b":"es","type":"divergent","note":"Catalan 'Em dic' is from dicere (to say). Don't translate 'me llamo' into Catalan."}],
+"examples":[
+{"register":"informal","text":{"en":"Hi, my name is Youssef.","fr":"Salut, je m'appelle Youssef.","ar":"مرحباً، اسمي يوسف.","es":"Hola, [me llamo] Youssef.","ca":"Hola, [em dic] Youssef.","it":"Ciao, [mi chiamo] Youssef."}},
+{"register":"neutral","text":{"en":"Sorry, I didn't catch that. My name is Youssef.","fr":"Pardon, je n'ai pas entendu. Je m'appelle Youssef.","ar":"آسف، لم أسمعك. اسمي يوسف.","es":"Perdona, no te he oído. [Me llamo] Youssef.","ca":"Perdona, no t'ho he sentit. [Em dic] Youssef.","it":"Scusa, non ho sentito. [Mi chiamo] Youssef."}}]},
+
+{"id":"social.and_you","subtheme":"meeting","pos":"phrase","cefr":"A1","freq":5,"gloss_en":"and you?","packs":["first_72h"],
+"note":"The turn-taking phrase of every first conversation. Say your answer, then hand the question back.",
+"forms":{
+"en":{"lemma":"And you?"},
+"fr":{"lemma":"Et toi ?"},
+"ar":{"lemma":"وأنت؟","vocalized":"وَأَنْتَ؟"},
+"es":{"lemma":"¿Y tú?","alt":["¿Y usted?"],"ipa":"i ˈtu"},
+"ca":{"lemma":"I tu?","alt":["I vostè?"],"ipa":"i ˈtu"},
+"it":{"lemma":"E tu?","alt":["E Lei?"],"ipa":"e ˈtu"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"'Y' and 'e' both come from Latin et. Catalan 'i' too."},
+{"a":"ca","b":"es","type":"cognate","note":"Catalan 'i' is the same word as Spanish 'y'. Watch the pronunciation, not the spelling."}],
+"examples":[
+{"register":"informal","text":{"en":"I'm a student. And you?","fr":"Je suis étudiant. Et toi ?","ar":"أنا طالب. وأنت؟","es":"Soy estudiante. [¿Y tú]?","ca":"Sóc estudiant. [I tu]?","it":"Sono studente. [E tu]?"}},
+{"register":"neutral","text":{"en":"We're from Madrid. And you?","fr":"On est de Madrid. Et toi ?","ar":"نحن من مدريد. وأنت؟","es":"Somos de Madrid. [¿Y tú]?","ca":"Som de Madrid. [I tu]?","it":"Siamo di Madrid. [E tu]?"}}]},
+
+{"id":"social.how_do_you_know_each_other","subtheme":"meeting","pos":"phrase","cefr":"A2","freq":3,"gloss_en":"how do you know each other?","packs":["first_72h"],
+"note":"Spanish 'os conocéis' is the Spain form for 'you two' (vosotros). Use 'se conocen' with people you address formally.",
+"forms":{
+"en":{"lemma":"How do you know each other?"},
+"fr":{"lemma":"Comment vous connaissez-vous ?"},
+"ar":{"lemma":"كيف تعرفتم على بعضكم؟","vocalized":"كَيْفَ تَعَرَّفْتُمْ عَلَى بَعْضِكُمْ؟"},
+"es":{"lemma":"¿De qué os conocéis?","alt":["¿De qué se conocen?"],"ipa":"de ke os koˈnoθeis"},
+"ca":{"lemma":"D'on us coneixeu?","alt":["D'on es coneixen?"],"ipa":"dˈɔn us kuˈnəʃɛw"},
+"it":{"lemma":"Come vi conoscete?","ipa":"ˈkɔme vi konoʃˈʃete"}},
+"etymology":[{"langs":["es","ca","it","fr"],"source_lang":"la","form":"cognoscere","gloss":"to know","confidence":"high"}],
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"conocer and connaître both come from Latin cognoscere. Good bridge for the verb."}],
+"examples":[
+{"register":"informal","text":{"en":"Hi! How do you two know each other?","fr":"Salut ! Comment vous connaissez-vous ?","ar":"مرحباً! كيف تعرفتم على بعضكم؟","es":"¡Hola! [¿De qué os conocéis]?","ca":"Hola! [D'on us coneixeu]?","it":"Ciao! [Come vi conoscete]?"}},
+{"register":"neutral","text":{"en":"Ana, how do you know Marc?","fr":"Ana, tu connais Marc comment ?","ar":"آنا، كيف تعرفين ماركو؟","es":"Ana, ¿[de qué conoces] a Marc?","ca":"Ana, [d'on el coneixes] en Marc?","it":"Ana, [come lo conosci] Marc?"}}]},
+
+{"id":"social.what_do_you_do","subtheme":"meeting","pos":"phrase","cefr":"A2","freq":4,"gloss_en":"what do you do? (job)","packs":["first_72h"],
+"note":"Standard small talk. In Spain 'a qué te dedicas' is the usual form. Italians ask 'Che lavoro fai?' directly; 'Sono studente' is a fine answer if you are still studying.",
+"forms":{
+"en":{"lemma":"What do you do?"},
+"fr":{"lemma":"Tu fais quoi dans la vie ?"},
+"ar":{"lemma":"ما عملك؟","vocalized":"مَا عَمَلُكَ؟"},
+"es":{"lemma":"¿A qué te dedicas?","alt":["¿En qué trabaja usted?"],"ipa":"a ˈke te ðeˈðikas"},
+"ca":{"lemma":"A què et dediques?","alt":["En què treballes?"],"ipa":"ə ˈkɛ ət ðəˈðikəs"},
+"it":{"lemma":"Che lavoro fai?","alt":["Che lavoro fa?"],"ipa":"ke ˈlavoro ˈfai"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"dedicar and dedicar-se share the same root and meaning in Catalan."},
+{"a":"es","b":"it","type":"divergent","note":"Spanish 'trabajo' and Italian 'lavoro' have different roots. Catalan says 'feina' for a job."}],
+"examples":[
+{"register":"informal","text":{"en":"So, what do you do?","fr":"Alors, tu fais quoi dans la vie ?","ar":"إذن، ما عملك؟","es":"Y bueno, [¿a qué te dedicas]?","ca":"I bé, [a què et dediques]?","it":"Allora, [che lavoro fai]?"}},
+{"register":"neutral","text":{"en":"Interesting job! What do you do exactly?","fr":"Intéressant ! Tu fais quoi exactement ?","ar":"عمل مثير للاهتمام! ما عملك بالضبط؟","es":"¡Qué interesante! [¿A qué te dedicas] exactamente?","ca":"Quina feina tan interessant! [A què et dediques] exactament?","it":"Che lavoro interessante! [Che lavoro fai] esattamente?"}}]},
+
+{"id":"social.let_me_introduce_you","subtheme":"meeting","pos":"phrase","cefr":"A2","freq":4,"gloss_en":"let me introduce you to","packs":["first_72h"],
+"note":"Followed by the person's name: 'Te presento a Marta'. The structure is the same in Italian ('Ti presento a...').",
+"forms":{
+"en":{"lemma":"Let me introduce you to"},
+"fr":{"lemma":"Je te présente à"},
+"ar":{"lemma":"أقدم لك","vocalized":"أُقَدِّمُ لَكَ"},
+"es":{"lemma":"Te presento a","ipa":"te preˈsento a"},
+"ca":{"lemma":"Et presento a","ipa":"ət pɾəˈzɛntu a"},
+"it":{"lemma":"Ti presento a","ipa":"ti preˈzɛnto a"}},
+"etymology":[{"langs":["es","ca","it","fr"],"source_lang":"la","form":"praesentare","gloss":"to present","confidence":"high"}],
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"presentar and présenter both come from praesentare. Easy to remember."}],
+"examples":[
+{"register":"informal","text":{"en":"Lucas, let me introduce you to Ana.","fr":"Lucas, je te présente Ana.","ar":"لوكاس، أقدم لك آنا.","es":"Lucas, [te presento a] Ana.","ca":"Lucas, [et presento a] l'Ana.","it":"Lucas, [ti presento a] Ana."}},
+{"register":"neutral","text":{"en":"Let me introduce you to my cousin, Sofia.","fr":"Je te présente ma cousine Sofia.","ar":"أقدم لك ابنة عمي صوفيا.","es":"[Te presento a] mi prima Sofía.","ca":"[Et presento a] la meva cosina, la Sofia.","it":"[Ti presento a] mia cugina Sofia."}}]},
+
+{"id":"social.what_is_your_name","subtheme":"meeting","pos":"phrase","cefr":"A1","freq":5,"gloss_en":"what's your name?","packs":["first_72h"],
+"note":"Use 'te llamas' or 'Come ti chiami' with people you know; 'se llama' and 'Come si chiama' are the formal versions.",
+"forms":{
+"en":{"lemma":"What's your name?"},
+"fr":{"lemma":"Tu t'appelles comment ?"},
+"ar":{"lemma":"ما اسمك؟","vocalized":"مَا اسْمُكَ؟"},
+"es":{"lemma":"¿Cómo te llamas?","alt":["¿Cómo se llama usted?"],"ipa":"ˈkomo te ˈʎamas"},
+"ca":{"lemma":"Com et dius?","alt":["Com es diu?"],"ipa":"kəm ət diˈu"},
+"it":{"lemma":"Come ti chiami?","alt":["Come si chiama?"],"ipa":"ˈkome ti kiˈami"}},
+"links":[
+{"a":"ca","b":"es","type":"divergent","note":"Catalan asks 'Com et dius?' (how do they say you), Spanish 'llamar'. Different verbs for the same question."}],
+"examples":[
+{"register":"informal","text":{"en":"Hi! What's your name?","fr":"Salut ! Tu t'appelles comment ?","ar":"مرحباً! ما اسمك؟","es":"¡Hola! [¿Cómo te llamas]?","ca":"Hola! [Com et dius]?","it":"Ciao! [Come ti chiami]?"}},
+{"register":"formal","text":{"en":"Good morning, what is your name, please?","fr":"Bonjour, quel est votre nom, s'il vous plaît ?","ar":"صباح الخير، ما اسمك من فضلك؟","es":"Buenos días, [¿cómo se llama] usted, por favor?","ca":"Bon dia, [com es diu] vostè, si us plau?","it":"Buongiorno, [come si chiama] Lei, per favore?"}}]},
+
+{"id":"social.its_a_pleasure","subtheme":"meeting","pos":"phrase","cefr":"A2","freq":3,"gloss_en":"it's a pleasure","packs":[],
+"note":"A warmer reply than 'nice to meet you'. Useful when someone thanks you for a favour.",
+"forms":{
+"en":{"lemma":"It's a pleasure"},
+"fr":{"lemma":"C'est un plaisir"},
+"ar":{"lemma":"من دواعي سروري","vocalized":"مِنْ دَوَاعِي سُرُورِي"},
+"es":{"lemma":"Es un placer","ipa":"es un plaˈθeɾ"},
+"ca":{"lemma":"És un plaer","ipa":"ˈɛs un plaˈe"},
+"it":{"lemma":"È un piacere","ipa":"ɛ un pjaˈtʃeːre"}},
+"etymology":[{"langs":["es","ca","it","fr"],"source_lang":"la","form":"placere","gloss":"to please","confidence":"high"}],
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"placer and plaisir both come from placere."},
+{"a":"es","b":"it","type":"cognate","note":"placer and piacere are the same word in Latin. Italian 'piacere' also means 'nice to meet you'."}],
+"examples":[
+{"register":"neutral","text":{"en":"Thanks for coming, it's a pleasure.","fr":"Merci d'être venu, c'est un plaisir.","ar":"شكراً على حضورك، إنه لمن دواعي سروري.","es":"Gracias por venir, [es un placer].","ca":"Gràcies per venir, [és un plaer].","it":"Grazie per essere venuto, [è un piacere]."}},
+{"register":"neutral","text":{"en":"Thanks for your help, it's a real pleasure.","fr":"Merci pour ton aide, c'est un vrai plaisir.","ar":"شكراً على مساعدتك، إنه لمن دواعي سروري حقاً.","es":"Gracias por tu ayuda, [es un placer].","ca":"Gràcies per la teva ajuda, [és un plaer].","it":"Grazie per il tuo aiuto, [è un piacere]."}}]}
+]}

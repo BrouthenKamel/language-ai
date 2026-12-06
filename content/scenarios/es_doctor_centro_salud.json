@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "id": "es_doctor_centro_salud",
+  "title_en": "Booking a doctor at the health centre",
+  "emoji": "🩺",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "health",
+  "cefr": "A2",
+  "npc_role_en": "Receptionist at a centro de salud, booking a GP appointment",
+  "npc_voice": "female",
+  "setting_en": "Monday, 8:30 a.m., the reception desk of a centro de salud in Sevilla. Patients wait on plastic chairs. The receptionist has a headset, speaks quickly and is busy but helpful.",
+  "goal_en": "Book a GP appointment (cita con el médico de cabecera) for a persistent cough, and confirm when and how you'll be called.",
+  "culture_note_en": "In Spain, public healthcare starts at the centro de salud, where you are assigned a family doctor (médico de familia or de cabecera). You usually book by phone or in person and often get a same-day or next-day slot for urgent things. Bring your tarjeta sanitaria (health card) or ID. Students can access the public system once they're registered. If something is an emergency, go to urgencias instead.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "Quiero pedir cita con el médico."
+      },
+      "en": "I'd like to book an appointment with the doctor."
+    },
+    {
+      "text": {
+        "es": "Tengo tos desde hace dos semanas."
+      },
+      "en": "I've had a cough for two weeks."
+    },
+    {
+      "text": {
+        "es": "¿Hay algo para hoy?"
+      },
+      "en": "Is there anything for today?"
+    },
+    {
+      "text": {
+        "es": "Aquí tiene la tarjeta sanitaria."
+      },
+      "en": "Here's my health card."
+    },
+    {
+      "text": {
+        "es": "¿Me avisan por el móvil?"
+      },
+      "en": "Will you call me on my mobile?"
+    },
+    {
+      "text": {
+        "es": "Muchas gracias, hasta luego."
+      },
+      "en": "Many thanks, see you."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Centro de salud, buenos días. Dígame."
+      },
+      "en": "Health centre, good morning. Go ahead.",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenos días. Quiero pedir cita con el médico, por favor."
+          },
+          "en": "Good morning. I'd like to book an appointment with the doctor, please.",
+          "next": "reason",
+          "quality": "best",
+          "feedback_en": "Perfect opening. 'Pedir cita' is the phrase in Spain, and 'cita' is an appointment, not a 'cite' or 'citation' as English might suggest. The same word works for the dentist."
+        },
+        {
+          "text": {
+            "es": "Hola, necesito un doctor ya, es urgente, ¿me atiende?"
+          },
+          "en": "Hi, I need a doctor now, it's urgent, can you help me?",
+          "next": "urgent",
+          "quality": "wrong",
+          "feedback_en": "Urgency is fine, but in primary care staff triage first. Say 'Tengo un problema de salud' and explain. 'Urgencias' is the emergency department, not the GP."
+        },
+        {
+          "text": {
+            "es": "Hola, quería cita para el médico."
+          },
+          "en": "Hi, I wanted an appointment with the doctor.",
+          "next": "reason",
+          "quality": "ok",
+          "feedback_en": "Good and clear. Adding 'buenos días' makes it more polite, as Spanish phone calls start with a greeting."
+        }
+      ]
+    },
+    {
+      "id": "urgent",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, tranquilo. Cuénteme qué le pasa, y le digo si es para hoy o para urgencias."
+      },
+      "en": "OK, calm down. Tell me what's happening, and I'll tell you whether it's for today or for the emergency department.",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone. Tengo tos desde hace dos semanas y fiebre por la noche."
+          },
+          "en": "Sorry. I've had a cough for two weeks and a fever at night.",
+          "next": "reason",
+          "quality": "best",
+          "feedback_en": "Good repair and a clear description. 'Desde hace dos semanas' is the way to say 'for two weeks' with ongoing time, unlike 'hace dos semanas' (two weeks ago)."
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. ¿Qué le pasa? ¿Desde cuándo?"
+      },
+      "en": "OK. What's the matter? Since when?",
+      "choices": [
+        {
+          "text": {
+            "es": "Tengo tos desde hace dos semanas. ¿Hay algo para hoy?"
+          },
+          "en": "I've had a cough for two weeks. Is there anything for today?",
+          "next": "card",
+          "quality": "best",
+          "feedback_en": "Strong. 'Hay algo para hoy?' is the phrase to ask for a same-day slot."
+        },
+        {
+          "text": {
+            "es": "Pues tengo tos. Nada más, no es grave."
+          },
+          "en": "Well, I have a cough. Nothing else, it's not serious.",
+          "next": "card",
+          "quality": "ok",
+          "feedback_en": "Honest, but the receptionist needs the duration. Add 'desde hace...' so they can prioritise."
+        }
+      ]
+    },
+    {
+      "id": "card",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. ¿Tiene la tarjeta sanitaria? Y dígame su nombre completo."
+      },
+      "en": "OK. Do you have your health card? And tell me your full name.",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, aquí tiene la tarjeta sanitaria. Me llamo Ana Pérez."
+          },
+          "en": "Yes, here's my health card. My name is Ana Pérez.",
+          "next": "call",
+          "quality": "best",
+          "feedback_en": "Smooth. 'Me llamo' is the correct form for giving your name, and 'aquí tiene' hands over the card neatly."
+        },
+        {
+          "text": {
+            "es": "No la tengo aquí, pero tengo el pasaporte."
+          },
+          "en": "I don't have it here, but I have my passport.",
+          "next": "call",
+          "quality": "ok",
+          "feedback_en": "Good. Passports are usually fine for foreigners, but ask whether they need the health card number later."
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "speaker": "npc",
+      "text": {
+        "es": "Le doy hora para mañana a las nueve y cuarto. ¿Le aviso por el móvil?"
+      },
+      "en": "I'll give you a slot for tomorrow at quarter past nine. Shall I call you on your mobile?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, por favor. ¿Me avisan por el móvil si hay algo antes?"
+          },
+          "en": "Yes, please. Will you call me on my mobile if something opens earlier?",
+          "next": "dc_ask",
+          "quality": "best",
+          "feedback_en": "Excellent planning. 'Avisar' means to notify or let someone know, and it's a great verb for appointments and deadlines."
+        },
+        {
+          "text": {
+            "es": "Vale, perfecto. A las nueve y cuarto."
+          },
+          "en": "OK, perfect. At quarter past nine.",
+          "next": "dc_ask",
+          "quality": "best",
+          "feedback_en": "Clear and correct. Repeating the time back is a good habit in Spanish."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Perfecto. Hasta mañana. Si empeora, vaya a urgencias."
+      },
+      "en": "Perfect. See you tomorrow. If it gets worse, go to the emergency department.",
+      "outcome": "success"
+    },
+    {
+      "id": "dc_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Tiene alguna otra cosa que quiera comentar?"
+      },
+      "en": "Is there anything else you'd like to mention?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, también me duele un poco el pecho al toser."
+          },
+          "en": "Yes, my chest hurts a bit when I cough too.",
+          "next": "dc_close",
+          "quality": "best",
+          "feedback_en": "Good: useful information. 'Al toser' means 'when coughing', like French 'en toussant'."
+        },
+        {
+          "text": {
+            "es": "No, nada, qué más da."
+          },
+          "en": "No, nothing, what does it matter.",
+          "next": "dc_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "dc_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, sí, me cansa mucho subir las escaleras."
+          },
+          "en": "Sorry, yes, I get very tired climbing the stairs.",
+          "next": "dc_close",
+          "quality": "best",
+          "feedback_en": "Clinicians need every symptom. 'Qué más da' sounds dismissive, so offer what you know."
+        }
+      ]
+    },
+    {
+      "id": "dc_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, lo anoto. Hasta mañana a las nueve y cuarto."
+      },
+      "en": "OK, I'll note that. See you tomorrow at quarter past nine.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Anotar' (to note down) is the right verb for a receptionist or a doctor."
+        }
+      ]
+    }
+  ]
+}

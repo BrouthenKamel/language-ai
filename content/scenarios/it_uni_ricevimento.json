@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "it_uni_ricevimento",
+  "title_en": "Office hours with your professor",
+  "emoji": "🎓",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "uni",
+  "cefr": "B1",
+  "npc_role_en": "Professoressa Ferri, who holds office hours (ricevimento) for a history course",
+  "npc_voice": "female",
+  "setting_en": "Wednesday office hours in a second-floor office of a university building. A small desk piled with books, a sign on the door reading 'Ricevimento', and a queue of students in the corridor.",
+  "goal_en": "Ask about registering for an exam session (appello), show your student booklet (libretto), and confirm the next step with the professor.",
+  "culture_note_en": "In Italy, professors have set office hours called ricevimento; you usually book or simply show up in the scheduled slot. Exam sessions are called appelli, and you register for them on the university portal. The libretto is the paper student booklet where grades are recorded, though many universities now use online records. Professors are addressed as 'professore' or 'professoressa' and most use Lei with students at first. The Spanish 'examen' is 'esame', and 'llamada' is never used for an exam date.",
+  "key_phrases": [
+    {"text": {"it": "Posso farle una domanda sull'esame?"}, "en": "May I ask you a question about the exam?"},
+    {"text": {"it": "Quale appello devo scegliere?"}, "en": "Which exam session should I choose?"},
+    {"text": {"it": "Non vedo il mio nome sul portale."}, "en": "I can't see my name on the portal."},
+    {"text": {"it": "Ecco il libretto."}, "en": "Here is my student booklet."},
+    {"text": {"it": "Mi scusi, mi dia del Lei, per favore."}, "en": "Sorry, please use Lei with me."},
+    {"text": {"it": "Buono studio!"}, "en": "Good luck with your studies!"}
+  ],
+  "start": "office",
+  "nodes": [
+    {"id": "office", "speaker": "npc", "text": {"it": "Avanti, si accomodi. Mi dica."}, "en": "Come in, please sit down. Tell me.",
+     "choices": [
+       {"text": {"it": "Buongiorno, professoressa. Posso farle una domanda sull'esame?"}, "en": "Good morning, professor. May I ask you a question about the exam?", "next": "question", "quality": "best", "feedback_en": "Textbook opener. 'Posso farle una domanda' is the polite way to ask for attention, and 'farle' uses the Lei form of the object pronoun."},
+       {"text": {"it": "Buongiorno. Ho una domanda sull'esame di storia."}, "en": "Good morning. I have a question about the history exam.", "next": "question", "quality": "ok", "feedback_en": "Clear and polite. Naming the subject right away helps her place you."},
+       {"text": {"it": "Hola profe, quería preguntarte una cosa del examen."}, "en": "Hi prof, I wanted to ask you something about the exam.", "next": "repair_prof", "quality": "wrong", "feedback_en": "'Profe', 'quería', 'preguntarte' and 'examen' are all Spanish. Use 'professoressa', 'volevo chiederle' (Lei form) and 'esame'."}
+     ]},
+    {"id": "repair_prof", "speaker": "npc", "text": {"it": "Scusi? Esame, non examen. E mi dia del Lei, per favore."}, "en": "Sorry? Esame, not examen. And please use Lei with me.",
+     "choices": [
+       {"text": {"it": "Mi scusi, professoressa. Posso farle una domanda sull'esame?"}, "en": "Sorry, professor. May I ask you a question about the exam?", "next": "question", "quality": "best", "feedback_en": "Excellent. Accepting the correction with 'mi scusi' and restating the question in Lei form is exactly how a student recovers."},
+       {"text": {"it": "Sì, scusi. Ho una domanda."}, "en": "Yes, sorry. I have a question.", "next": "question", "quality": "ok", "feedback_en": "Short and fine. 'Scusi' with Lei does the job."}
+     ]},
+    {"id": "question", "speaker": "npc", "text": {"it": "Dica pure. Parla dell'appello di giugno o di quello di luglio?"}, "en": "Go ahead. Are you talking about the June session or the July one?",
+     "choices": [
+       {"text": {"it": "Parlo dell'appello di giugno. Ho un problema con l'iscrizione."}, "en": "I'm talking about the June session. I have a problem with the registration.", "next": "portal", "quality": "best", "feedback_en": "Clear and specific. 'Iscrizione' is the registration, close to Spanish 'inscripción' and French 'inscription'."},
+       {"text": {"it": "Di giugno, grazie."}, "en": "June, thanks.", "next": "portal", "quality": "ok", "feedback_en": "Correct. Adding 'l'appello' is more precise, but she understands."},
+       {"text": {"it": "Quale llamada? El de junio."}, "en": "Which call? The June one.", "next": "repair_appello", "quality": "wrong", "feedback_en": "'Llamada' is not the Italian for an exam date; the word is 'appello', which is also the word for a roll call. 'Junio' is 'giugno'."}
+     ]},
+    {"id": "repair_appello", "speaker": "npc", "text": {"it": "L'appello? Sì, quello di giugno. Ha già iscritto l'esame sul portale?"}, "en": "The exam session? Yes, the June one. Have you already registered for the exam on the portal?",
+     "choices": [
+       {"text": {"it": "Sì, ma non vedo il mio nome. Posso controllare con lei?"}, "en": "Yes, but I can't see my name. Can I check with you?", "next": "portal", "quality": "best", "feedback_en": "Good repair and a clear next step. 'Posso controllare con lei' uses the Lei form and the preposition 'con'."},
+       {"text": {"it": "No, non ancora."}, "en": "No, not yet.", "next": "portal", "quality": "ok", "feedback_en": "Honest answer. She'll now tell you what to do."}
+     ]},
+    {"id": "portal", "speaker": "npc", "text": {"it": "Controlli sul portale. Se il nome non c'è, mi porti il libretto."}, "en": "Check the portal. If your name isn't there, bring me your booklet.",
+     "choices": [
+       {"text": {"it": "Certo, controllo subito. Ecco il libretto."}, "en": "Of course, I'll check straight away. Here's the booklet.", "next": "check", "quality": "best", "feedback_en": "Efficient and polite. 'Subito' is the word to use in offices; it means 'right away'."},
+       {"text": {"it": "Puoi firmare tu, professoressa?"}, "en": "Can you sign it yourself, professor?", "next": "repair_tu", "quality": "wrong", "feedback_en": "'Puoi' is the informal 'tu' form. Professors expect 'Lei' from students in office hours, so use 'può' and 'mi firma'."}
+     ]},
+    {"id": "repair_tu", "speaker": "npc", "text": {"it": "Mi scusi, con me usi il Lei. Sì, firmo io quando me lo porta."}, "en": "Please use Lei with me. Yes, I'll sign it when you bring it to me.",
+     "choices": [
+       {"text": {"it": "Mi scusi. Certo, glielo porto subito."}, "en": "Sorry. Of course, I'll bring it to you straight away.", "next": "check", "quality": "best", "feedback_en": "Perfect repair. 'Glielo porto' is 'gli' plus 'lo', the Lei form of 'lo porto a lei'."},
+       {"text": {"it": "Sì, grazie, lo porto io."}, "en": "Yes, thanks, I'll bring it.", "next": "check", "quality": "ok", "feedback_en": "Accepted. Even without the Lei form, the meaning comes across."}
+     ]},
+    {"id": "check", "speaker": "narrator", "text": {"it": "Lei apre il portale sul telefono e cerca il suo nome nell'elenco degli iscritti."}, "en": "You open the portal on your phone and look for your name in the list of registered students.",
+     "choices": [
+       {"text": {"it": "Ecco, c'è il mio nome. Grazie, professoressa!"}, "en": "Here it is, my name is there. Thanks, professor!", "next": "end_ok", "quality": "best", "feedback_en": "Great. 'C'è il mio nome' is the phrase for 'my name is there'. The exclamation is natural in relief."},
+       {"text": {"it": "Non lo trovo. La porto in segreteria?"}, "en": "I can't find it. Should I go to the student office?", "next": "end_ok", "quality": "ok", "feedback_en": "A sensible next step. 'Segreteria' is the student office, and it's the right place to fix registration issues."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Bene. Buona giornata, e buono studio!"}, "en": "Good. Have a good day, and good luck with your studies!", "outcome": "success"}
+  ]
+}

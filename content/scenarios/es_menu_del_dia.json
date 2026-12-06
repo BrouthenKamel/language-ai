@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "id": "es_menu_del_dia",
+  "title_en": "The menú del día",
+  "emoji": "🥘",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "eating_out",
+  "cefr": "A1",
+  "npc_role_en": "Waiter at a family restaurant near the university in Sevilla",
+  "npc_voice": "male",
+  "setting_en": "Weekday, 2:15 p.m., a busy comedor with a chalkboard menu. Lunchtime regulars shout to the kitchen. The waiter has a cloth over his shoulder and speaks quickly.",
+  "goal_en": "Order the menú del día, choose a first and second course, and ask for the bill.",
+  "culture_note_en": "The menú del día is a fixed-price lunch with a first course (primero), a main (segundo), bread, a drink and dessert, served on weekdays. It is usually the best-value meal of the day, and many places serve it only at lunchtime. Ask 'qué hay de primero' to see the choices. Bread and water are sometimes included, and the bill is often 'la cuenta'. You don't need to tip, but rounding up is common.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "¿Qué hay de primero?"
+      },
+      "en": "What's on as a first course?"
+    },
+    {
+      "text": {
+        "es": "De primero, la sopa, por favor."
+      },
+      "en": "For the first course, the soup, please."
+    },
+    {
+      "text": {
+        "es": "¿Qué tiene de segundo?"
+      },
+      "en": "What do you have for the main?"
+    },
+    {
+      "text": {
+        "es": "Yo quiero el pescado."
+      },
+      "en": "I'd like the fish."
+    },
+    {
+      "text": {
+        "es": "¿Me trae la cuenta?"
+      },
+      "en": "Could you bring me the bill?"
+    },
+    {
+      "text": {
+        "es": "Estaba todo buenísimo."
+      },
+      "en": "Everything was really good."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Buenas. Hoy tenemos el menú del día. ¿Qué le pongo de beber?"
+      },
+      "en": "Hello. Today we have the menú del día. What would you like to drink?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenas. Agua del grifo, por favor, y ¿qué hay de primero?"
+          },
+          "en": "Hello. Tap water, please, and what's on as a first course?",
+          "next": "first",
+          "quality": "best",
+          "feedback_en": "Great. 'Agua del grifo' is tap water, and in Spain tap water is free and safe. 'De primero' is how to ask about starters on the menú del día."
+        },
+        {
+          "text": {
+            "es": "Quiero una cerveza. ¿Qué tenéis de comer?"
+          },
+          "en": "I want a beer. What do you have to eat?",
+          "next": "first",
+          "quality": "ok",
+          "feedback_en": "Fine. 'Tenéis' is the vosotros form you hear in Spain. Using 'tenéis' in a group context is normal, and the waiter understands."
+        },
+        {
+          "text": {
+            "es": "Quiero el menú, y quiero ya, por favor, rápido."
+          },
+          "en": "I want the menu, and I want it now, please, fast.",
+          "next": "pushy",
+          "quality": "wrong",
+          "feedback_en": "The words are polite but the tone is pushy. 'Rápido' sounds like you're rushing a waiter. A relaxed 'sin prisa' keeps things friendly."
+        }
+      ]
+    },
+    {
+      "id": "pushy",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, vale. Ahora mismo. Hoy hay sopa de ajo y lentejas, de primero."
+      },
+      "en": "OK, OK. Right away. Today there's garlic soup and lentils, for the first course.",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, no hay prisa. Me pone la sopa de ajo, por favor."
+          },
+          "en": "Sorry, no rush. Could you get me the garlic soup, please?",
+          "next": "second",
+          "quality": "best",
+          "feedback_en": "Good repair. 'Sin prisa' and 'no hay prisa' both mean 'no rush'. 'Me pone' is the way to order in Spanish bars and restaurants."
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues de primero tenemos sopa de ajo, lentejas y ensalada. ¿Cuál quiere?"
+      },
+      "en": "For the first course we have garlic soup, lentils and salad. Which would you like?",
+      "choices": [
+        {
+          "text": {
+            "es": "De primero, la sopa de ajo, por favor."
+          },
+          "en": "For the first course, the garlic soup, please.",
+          "next": "second",
+          "quality": "best",
+          "feedback_en": "Clear. 'De primero' is the pattern to use for each course: 'de primero', 'de segundo', 'de postre'. Think of it as 'as a first course'."
+        },
+        {
+          "text": {
+            "es": "Las lentejas, que tienen buena pinta."
+          },
+          "en": "The lentils, they look good.",
+          "next": "second",
+          "quality": "best",
+          "feedback_en": "Nice. 'Tener buena pinta' (to look good) is a very Spanish compliment for food, and it's an easy one to remember."
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "speaker": "npc",
+      "text": {
+        "es": "Y de segundo, pollo al horno, merluza a la plancha o el cocido del jueves. ¿Qué le apetece?"
+      },
+      "en": "And for the main, roast chicken, grilled hake or the stew (today is Thursday). What do you fancy?",
+      "choices": [
+        {
+          "text": {
+            "es": "Yo quiero la merluza, por favor."
+          },
+          "en": "I'd like the hake, please.",
+          "next": "md_ask",
+          "quality": "best",
+          "feedback_en": "Simple and clear. 'Yo quiero' is a common way to choose, and 'merluza' is hake, the fish you'll see a lot in Spain. Note the French 'merlu' is the same fish."
+        },
+        {
+          "text": {
+            "es": "Yo quiero el pescado, que lo que es el pollo me da igual."
+          },
+          "en": "I'll have the fish, I don't mind about the chicken.",
+          "next": "md_ask",
+          "quality": "ok",
+          "feedback_en": "Understood. 'Me da igual' (I don't mind) is great, and 'pescado' is the general word for fish once it's cooked and served."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Marchando. Y de postre, ¿le traigo algo? Tenemos flan y arroz con leche."
+      },
+      "en": "Coming up. And for dessert, can I bring something? We have flan and rice pudding.",
+      "outcome": "success"
+    },
+    {
+      "id": "md_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Quiere café o postre al final?"
+      },
+      "en": "Would you like coffee or dessert at the end?",
+      "choices": [
+        {
+          "text": {
+            "es": "Un café solo, por favor, y la cuenta después."
+          },
+          "en": "An espresso, please, and the bill after.",
+          "next": "md_close",
+          "quality": "best",
+          "feedback_en": "Good. 'Café solo' is an espresso, and 'después' gives the order of events."
+        },
+        {
+          "text": {
+            "es": "¡Pues claro que sí! Traiga lo que sea."
+          },
+          "en": "Of course! Bring whatever.",
+          "next": "md_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "md_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Un café con leche, por favor."
+          },
+          "en": "A white coffee, please.",
+          "next": "md_close",
+          "quality": "best",
+          "feedback_en": "Vague orders can be confusing. Name the drink."
+        }
+      ]
+    },
+    {
+      "id": "md_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Marchando. Aquí tiene la cuenta, cuando quiera."
+      },
+      "en": "Coming up. Here's the bill, whenever you like.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Cuando quiera' means 'whenever you want', and it's polite."
+        }
+      ]
+    }
+  ]
+}

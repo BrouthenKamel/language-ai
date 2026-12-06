@@ -1,0 +1,955 @@
+{
+ "schema_version": 1,
+ "theme": "time",
+ "concepts": [
+  {
+   "id": "time.at_what_time",
+   "subtheme": "plans",
+   "pos": "phrase",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "🕰️",
+   "gloss_en": "at what time?",
+   "packs": [],
+   "note": "The answer is 'a las...', 'a les...', 'alle...' (plural hour for everything but one). Catalan 'a quina hora' keeps 'quina', like the question word for time.",
+   "forms": {
+    "en": {
+     "lemma": "at what time?"
+    },
+    "fr": {
+     "lemma": "à quelle heure ?"
+    },
+    "ar": {
+     "lemma": "في أي ساعة؟",
+     "vocalized": "فِي أَيِّ سَاعَةٍ؟"
+    },
+    "es": {
+     "lemma": "¿A qué hora?",
+     "ipa": "a ke ˈoɾa"
+    },
+    "ca": {
+     "lemma": "A quina hora?",
+     "ipa": "a ˈkinə ˈɔɾə"
+    },
+    "it": {
+     "lemma": "A che ora?",
+     "ipa": "a ke ˈɔːra"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'a hora' / 'a quina hora': same hour word, Catalan uses 'quina' for 'which'."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Italian 'a che ora' has 'che' (what), Spanish 'a qué hora' has 'qué'. The structure matches, the word for 'which' doesn't."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "[At what time] does the class start?",
+      "fr": "[À quelle heure] commence le cours ?",
+      "ar": "[في أي ساعة] تبدأ المحاضرة؟",
+      "es": "¿[A qué hora] empieza la clase?",
+      "ca": "[A quina hora] comença la classe?",
+      "it": "[A che ora] inizia la lezione?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "[At what time] shall we meet tomorrow?",
+      "fr": "[À quelle heure] on se voit demain ?",
+      "ar": "[في أي ساعة] نلتقي غدا؟",
+      "es": "¿[A qué hora] quedamos mañana?",
+      "ca": "[A quina hora] quedem demà?",
+      "it": "[A che ora] ci vediamo domani?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.meet_at",
+   "subtheme": "plans",
+   "pos": "phrase",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "🤝",
+   "gloss_en": "to meet at (time)",
+   "packs": [],
+   "note": "'Quedar' in Spanish and Catalan means to arrange a meeting, not 'to remain' (that's 'quedarse'). In Italian you say 'ci vediamo alle...' (we see each other at...).",
+   "forms": {
+    "en": {
+     "lemma": "meet at"
+    },
+    "fr": {
+     "lemma": "se retrouver à"
+    },
+    "ar": {
+     "lemma": "نلتقي في الساعة",
+     "vocalized": "نَلْتَقِي فِي السَّاعَةِ"
+    },
+    "es": {
+     "lemma": "quedar a las",
+     "ipa": "keˈðaɾ a las"
+    },
+    "ca": {
+     "lemma": "quedar a les",
+     "ipa": "kəˈða a les"
+    },
+    "it": {
+     "lemma": "ci vediamo alle",
+     "ipa": "tʃi vedˈjamo ˈalle"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'quedar' means to arrange to meet in both languages."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Italian has no single verb for 'quedar'. 'Ci vediamo' (we'll see each other) is the natural way."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Let's meet at eight in the square.",
+      "fr": "On se retrouve à huit heures sur la place.",
+      "ar": "نلتقي في الثامنة في الساحة.",
+      "es": "[Quedamos a las] ocho en la plaza.",
+      "ca": "[Quedem a les] vuit a la plaça.",
+      "it": "[Ci vediamo alle] otto in piazza."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Shall we meet at ten at the station?",
+      "fr": "On se retrouve à dix heures à la gare ?",
+      "ar": "هل نلتقي في العاشرة في المحطة؟",
+      "es": "¿[Quedamos a las] diez en la estación?",
+      "ca": "[Quedem a les] deu a l'estació?",
+      "it": "[Ci vediamo alle] dieci alla stazione?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.plan",
+   "subtheme": "plans",
+   "pos": "noun",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🗒️",
+   "gloss_en": "plan, arrangement",
+   "packs": [],
+   "note": "Italian 'piano' means plan for a project, but also floor and 'softly'. For a social plan, 'programma' is safer.",
+   "forms": {
+    "en": {
+     "lemma": "plan"
+    },
+    "fr": {
+     "lemma": "plan",
+     "gender": "m",
+     "article": "le",
+     "ipa": "plɑ̃"
+    },
+    "ar": {
+     "lemma": "خطة",
+     "vocalized": "خُطَّة"
+    },
+    "es": {
+     "lemma": "plan",
+     "gender": "m",
+     "article": "el",
+     "ipa": "plan",
+     "plural": "planes"
+    },
+    "ca": {
+     "lemma": "pla",
+     "gender": "m",
+     "article": "el",
+     "ipa": "pla",
+     "plural": "plans"
+    },
+    "it": {
+     "lemma": "piano",
+     "gender": "m",
+     "article": "il",
+     "ipa": "ˈpjaːno",
+     "plural": "piani"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'plan' and 'pla' are the same word."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "false_friend",
+     "note": "Italian 'piano' also means floor and softly; for a social plan use 'programma' instead."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Do you have any plans for the weekend?",
+      "fr": "Tu as des projets pour le week-end ?",
+      "ar": "هَلْ لَدَيْكَ خُطَطٌ لِعُطْلَةِ نِهَايَةِ الْأُسْبُوع؟",
+      "es": "¿Tienes algún [plan] para el fin de semana?",
+      "ca": "Tens algun [pla] per al cap de setmana?",
+      "it": "Hai qualche [progetto] per il weekend?"
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "That's a good plan, let's do it.",
+      "fr": "C'est un bon plan, faisons-le.",
+      "ar": "هَذِهِ خُطَّةٌ جَيِّدَة، لِنَقُمْ بِهَا.",
+      "es": "Es un buen [plan], hagámoslo.",
+      "ca": "És un bon [pla], fem-ho.",
+      "it": "È un buon [piano], facciamolo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.have_time",
+   "subtheme": "plans",
+   "pos": "phrase",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "⌛",
+   "gloss_en": "do you have time?",
+   "packs": [],
+   "note": "Spanish and Catalan use 'tener' / 'tenir' as the verb 'have'. Italian 'hai' is the same idea. The French 'tu as le temps' needs the article.",
+   "forms": {
+    "en": {
+     "lemma": "do you have time?"
+    },
+    "fr": {
+     "lemma": "tu as le temps ?"
+    },
+    "ar": {
+     "lemma": "هل عندك وقت؟",
+     "vocalized": "هَلْ عِنْدَكَ وَقْتٌ؟"
+    },
+    "es": {
+     "lemma": "¿Tienes tiempo?",
+     "ipa": "ˈtjenes ˈtjempo"
+    },
+    "ca": {
+     "lemma": "Tens temps?",
+     "ipa": "ˈtɛns ˈtɛmps"
+    },
+    "it": {
+     "lemma": "Hai tempo?",
+     "ipa": "ˈai ˈtɛmpo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'tiempo' and 'temps' both mean time and weather; here it's time."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Do you have time for a coffee after class?",
+      "fr": "Tu as le temps de prendre un café après le cours ?",
+      "ar": "هل عندك وقت لفنجان قهوة بعد المحاضرة؟",
+      "es": "¿[Tienes tiempo] para un café después de clase?",
+      "ca": "[Tens temps] per a un cafè després de classe?",
+      "it": "[Hai tempo] per un caffè dopo la lezione?"
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "I don't have time today, sorry.",
+      "fr": "Je n'ai pas le temps aujourd'hui, désolé.",
+      "ar": "ليس عِنْدِي وَقْتٌ الْيَوْم، آسِف.",
+      "es": "[No tengo tiempo] hoy, lo siento.",
+      "ca": "[No tinc temps] avui, ho sento.",
+      "it": "[Oggi non ho tempo], scusa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.tonight",
+   "subtheme": "plans",
+   "pos": "adv",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🌃",
+   "gloss_en": "tonight",
+   "packs": [],
+   "note": "'Esta tarde' is this afternoon, 'esta noche' is tonight. Italian 'stasera' is the one-word form for tonight; 'questa sera' is also used.",
+   "forms": {
+    "en": {
+     "lemma": "tonight"
+    },
+    "fr": {
+     "lemma": "ce soir"
+    },
+    "ar": {
+     "lemma": "هذه الليلة",
+     "vocalized": "هَذِهِ اللَّيْلَةَ"
+    },
+    "es": {
+     "lemma": "esta noche",
+     "ipa": "ˈesta ˈnotʃe"
+    },
+    "ca": {
+     "lemma": "aquesta nit",
+     "ipa": "əˈkɛstə ˈnit"
+    },
+    "it": {
+     "lemma": "stasera",
+     "ipa": "staˈsɛːra"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Italian 'stasera' is one word, from 'questa sera' (this evening); Spanish 'esta noche' is 'this night'."
+    },
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'esta' / 'aquesta' (this) and 'noche' / 'nit' (night): same structure with different roots."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Are you coming out tonight?",
+      "fr": "Tu sors ce soir ?",
+      "ar": "هل ستخرج الليلة؟",
+      "es": "¿Sales [esta noche]?",
+      "ca": "Surts [aquesta nit]?",
+      "it": "Esci [stasera]?"
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We have a dinner party tonight at eight.",
+      "fr": "Nous avons un dîner ce soir à vingt heures.",
+      "ar": "عِنْدَنَا عَشَاءٌ هَذِهِ اللَّيْلَةَ فِي الثَّامِنَةِ.",
+      "es": "Tenemos una cena [esta noche] a las ocho.",
+      "ca": "Tenim un sopar [aquesta nit] a les vuit.",
+      "it": "Abbiamo una cena [stasera] alle otto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.at_noon",
+   "subtheme": "plans",
+   "pos": "phrase",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🕛",
+   "gloss_en": "at midday, at noon",
+   "packs": [],
+   "note": "'Al mediodía' for the midday moment. In Spain it's the lunch window, so a 'comida' at 'mediodía' means around 13:30-14:00.",
+   "forms": {
+    "en": {
+     "lemma": "at noon"
+    },
+    "fr": {
+     "lemma": "à midi"
+    },
+    "ar": {
+     "lemma": "عند الظهر",
+     "vocalized": "عِنْدَ الظُّهْر"
+    },
+    "es": {
+     "lemma": "al mediodía",
+     "ipa": "al meðjoˈðia"
+    },
+    "ca": {
+     "lemma": "al migdia",
+     "ipa": "al miɣˈðiə"
+    },
+    "it": {
+     "lemma": "a mezzogiorno",
+     "ipa": "a mɛddzoˈdʒorno"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Spanish 'mediodía' vs Catalan 'migdia': different roots for the same time. Learn the Catalan word separately."
+    },
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "cognate",
+     "note": "French 'à midi' and Italian 'a mezzogiorno' both mean 'at midday'."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I'll call you at noon.",
+      "fr": "Je t'appelle à midi.",
+      "ar": "سَأَتَّصِلُ بِكَ عِنْدَ الظُّهْر.",
+      "es": "Te llamo [al mediodía].",
+      "ca": "Et trucaré [al migdia].",
+      "it": "Ti chiamo [a mezzogiorno]."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The office is closed at noon on Fridays.",
+      "fr": "Le bureau ferme à midi le vendredi.",
+      "ar": "يُغْلَقُ الْمَكْتَبُ عِنْدَ الظُّهْرِ يَوْمَ الْجُمْعَةِ.",
+      "es": "La oficina cierra [al mediodía] los viernes.",
+      "ca": "L'oficina tanca [al migdia] els divendres.",
+      "it": "L'ufficio chiude [a mezzogiorno] il venerdì."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.in_the_afternoon",
+   "subtheme": "plans",
+   "pos": "phrase",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🌤️",
+   "gloss_en": "in the afternoon",
+   "packs": [],
+   "note": "Spanish 'por la tarde' and Catalan 'a la tarda' are both the afternoon in general. Italian 'di pomeriggio' is the same idea, with 'di'.",
+   "forms": {
+    "en": {
+     "lemma": "in the afternoon"
+    },
+    "fr": {
+     "lemma": "l'après-midi"
+    },
+    "ar": {
+     "lemma": "بعد الظهر",
+     "vocalized": "بَعْدَ الظُّهْر"
+    },
+    "es": {
+     "lemma": "por la tarde",
+     "ipa": "poɾ la ˈtarðe"
+    },
+    "ca": {
+     "lemma": "a la tarda",
+     "ipa": "a la ˈtarðə"
+    },
+    "it": {
+     "lemma": "di pomeriggio",
+     "ipa": "di pomeˈridʒo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'tarde' / 'tarda' are the same word; Catalan uses 'a la' where Spanish uses 'por la'."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "divergent",
+     "note": "French 'l'après-midi' is a noun, Spanish 'por la tarde' is a phrase with 'por'."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I'm free in the afternoon.",
+      "fr": "Je suis libre l'après-midi.",
+      "ar": "أَنَا فَارِغٌ بَعْدَ الظُّهْر.",
+      "es": "Estoy libre [por la tarde].",
+      "ca": "Estic lliure [a la tarda].",
+      "it": "Sono libero [di pomeriggio]."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The bank opens in the afternoon only on Thursdays.",
+      "fr": "La banque ouvre l'après-midi seulement le jeudi.",
+      "ar": "يَفْتَحُ الْبَنْكُ بَعْدَ الظُّهْرِ يَوْمَ الْخَمِيسِ فَقَط.",
+      "es": "El banco abre [por la tarde] solo los jueves.",
+      "ca": "El banc obre [a la tarda] només els dijous.",
+      "it": "La banca apre [di pomeriggio] solo il giovedì."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.in_the_morning",
+   "subtheme": "plans",
+   "pos": "phrase",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🌄",
+   "gloss_en": "in the morning",
+   "packs": [],
+   "note": "Catalan 'al matí' is the everyday way; 'de matí' is also heard. Spanish 'por la mañana' has the 'mañana' trap: it's the morning, not tomorrow.",
+   "forms": {
+    "en": {
+     "lemma": "in the morning"
+    },
+    "fr": {
+     "lemma": "le matin"
+    },
+    "ar": {
+     "lemma": "صباحا",
+     "vocalized": "صَبَاحًا"
+    },
+    "es": {
+     "lemma": "por la mañana",
+     "ipa": "poɾ la maˈɲana"
+    },
+    "ca": {
+     "lemma": "al matí",
+     "ipa": "al məˈti"
+    },
+    "it": {
+     "lemma": "di mattina",
+     "ipa": "di matˈtiːna"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "'Al matí' is the everyday Catalan phrase; Spanish 'por la mañana' doesn't translate word for word."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "French 'le matin' is shorter, no preposition, like Italian 'di mattina' minus the 'di'."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I go to the library in the morning.",
+      "fr": "Je vais à la bibliothèque le matin.",
+      "ar": "أَذْهَبُ إِلَى الْمَكْتَبَةِ صَبَاحًا.",
+      "es": "Voy a la biblioteca [por la mañana].",
+      "ca": "Vaig a la biblioteca [al matí].",
+      "it": "Vado in biblioteca [di mattina]."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The post office opens in the morning.",
+      "fr": "La poste ouvre le matin.",
+      "ar": "يَفْتَحُ مَكْتَبُ الْبَرِيدِ صَبَاحًا.",
+      "es": "La oficina de correos abre [por la mañana].",
+      "ca": "L'oficina de correus obre [al matí].",
+      "it": "L'ufficio postale apre [di mattina]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.early",
+   "subtheme": "plans",
+   "pos": "adv",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🐤",
+   "gloss_en": "early",
+   "packs": [],
+   "note": "Catalan 'd'hora' is 'early' (and 'aviat' is 'soon'). Spanish 'temprano' and Italian 'presto' (also 'quickly') are the everyday words.",
+   "forms": {
+    "en": {
+     "lemma": "early"
+    },
+    "fr": {
+     "lemma": "tôt"
+    },
+    "ar": {
+     "lemma": "مبكرا",
+     "vocalized": "مُبَكِّرًا"
+    },
+    "es": {
+     "lemma": "temprano",
+     "ipa": "temˈpɾano"
+    },
+    "ca": {
+     "lemma": "d'hora",
+     "ipa": "ˈdɔɾə"
+    },
+    "it": {
+     "lemma": "presto",
+     "ipa": "ˈprɛsto"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "divergent",
+     "note": "Spanish 'temprano' and Italian 'presto' are different words for early. 'Presto' also means 'soon' in Italian."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "divergent",
+     "note": "French 'tôt' and Spanish 'temprano' have no shared root; learn them as separate words."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "We need to get there early.",
+      "fr": "Il faut y arriver tôt.",
+      "ar": "يَجِبُ أَنْ نَصِلَ مُبَكِّرًا.",
+      "es": "Tenemos que llegar [temprano].",
+      "ca": "Hem d'arribar [d'hora].",
+      "it": "Dobbiamo arrivare [presto]."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "You're up early today!",
+      "fr": "Tu es matinal aujourd'hui !",
+      "ar": "أَنْتَ مُسْتَيْقِظٌ مُبَكِّرًا الْيَوْم!",
+      "es": "¡Qué pronto te levantas hoy, [temprano]!",
+      "ca": "Ja et lleves [d'hora] avui!",
+      "it": "Ti sei alzato [presto] oggi!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.late",
+   "subtheme": "plans",
+   "pos": "adv",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🐢",
+   "gloss_en": "late",
+   "packs": [],
+   "note": "'Llego tarde' means I'm late. 'Esta tarde' is this afternoon, so 'tarde' alone can be confusing.",
+   "forms": {
+    "en": {
+     "lemma": "late"
+    },
+    "fr": {
+     "lemma": "en retard"
+    },
+    "ar": {
+     "lemma": "متأخرا",
+     "vocalized": "مُتَأَخِّرًا"
+    },
+    "es": {
+     "lemma": "tarde",
+     "ipa": "ˈtarðe"
+    },
+    "ca": {
+     "lemma": "tard",
+     "ipa": "tard"
+    },
+    "it": {
+     "lemma": "tardi",
+     "ipa": "ˈtardi"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'tarde' and 'tard' are the same word; Catalan 'tard' is the adverb, 'tarda' the afternoon noun."
+    },
+    {
+     "a": "es",
+     "b": "it",
+     "type": "false_friend",
+     "note": "Spanish 'tarde' means both late and afternoon. Italian 'tardi' only means late; afternoon is 'pomeriggio'."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Sorry, I'm late, the bus was delayed.",
+      "fr": "Désolé, je suis en retard, le bus a eu du retard.",
+      "ar": "آسِف، أَنَا مُتَأَخِّرٌ، فَقَدْ تَأَخَّرَتِ الْحَافِلَة.",
+      "es": "Perdón, llego [tarde], el autobús se retrasó.",
+      "ca": "Perdona, arribo [tard], l'autobús s'ha retardat.",
+      "it": "Scusa, arrivo [tardi], l'autobus è in ritardo."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "It's late, I have to go home.",
+      "fr": "Il est tard, je dois rentrer.",
+      "ar": "الْوَقْتُ مُتَأَخِّرٌ، يَجِبُ أَنْ أَعُودَ إِلَى الْبَيْتِ.",
+      "es": "Es [tarde], tengo que irme a casa.",
+      "ca": "És [tard], he d'anar a casa.",
+      "it": "È [tardi], devo tornare a casa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.on_time",
+   "subtheme": "plans",
+   "pos": "phrase",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "✅",
+   "gloss_en": "on time",
+   "packs": [],
+   "note": "'A tiempo' and 'a temps' mean on time, with no article. Italian 'in orario' is 'on schedule'; for a person, 'puntuale' is the word.",
+   "forms": {
+    "en": {
+     "lemma": "on time"
+    },
+    "fr": {
+     "lemma": "à l'heure"
+    },
+    "ar": {
+     "lemma": "في الوقت المحدد",
+     "vocalized": "فِي الْوَقْتِ الْمُحَدَّدِ"
+    },
+    "es": {
+     "lemma": "a tiempo",
+     "ipa": "a ˈtjempo"
+    },
+    "ca": {
+     "lemma": "a temps",
+     "ipa": "a ˈtɛmps"
+    },
+    "it": {
+     "lemma": "in orario",
+     "ipa": "in oˈrarjo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "'a tiempo' / 'a temps': same preposition and same word for time."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Please be on time for the exam.",
+      "fr": "Soyez à l'heure pour l'examen.",
+      "ar": "رَجَاءً كُنْ فِي الْوَقْتِ الْمُحَدَّدِ لِلِامْتِحَان.",
+      "es": "Por favor, llega [a tiempo] para el examen.",
+      "ca": "Si us plau, arriba [a temps] a l'examen.",
+      "it": "Per favore, arriva [in orario] all'esame."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The train was on time today.",
+      "fr": "Le train était à l'heure aujourd'hui.",
+      "ar": "كَانَ الْقِطَارُ فِي الْوَقْتِ الْمُحَدَّدِ الْيَوْم.",
+      "es": "El tren llegó [a tiempo] hoy.",
+      "ca": "El tren va arribar [a temps] avui.",
+      "it": "Il treno oggi è arrivato [in orario]."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.one_moment",
+   "subtheme": "plans",
+   "pos": "phrase",
+   "cefr": "A1",
+   "freq": 5,
+   "emoji": "⏳",
+   "gloss_en": "one moment, just a second",
+   "packs": [],
+   "note": "The phrase every shop assistant says. 'Un momento' is the same in Spanish and Italian; in Catalan 'un moment' works too.",
+   "forms": {
+    "en": {
+     "lemma": "one moment"
+    },
+    "fr": {
+     "lemma": "un instant"
+    },
+    "ar": {
+     "lemma": "لحظة",
+     "vocalized": "لَحْظَة"
+    },
+    "es": {
+     "lemma": "un momento",
+     "ipa": "um moˈmento"
+    },
+    "ca": {
+     "lemma": "un moment",
+     "ipa": "um muˈmen"
+    },
+    "it": {
+     "lemma": "un momento",
+     "ipa": "un moˈmento"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "'un momento' is the same phrase in Spanish and Italian."
+    },
+    {
+     "a": "fr",
+     "b": "es",
+     "type": "divergent",
+     "note": "French 'un instant' is the common way; Spanish and Italian use 'momento'."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Wait one moment, please, I'm checking.",
+      "fr": "Attendez un instant, je vérifie.",
+      "ar": "انْتَظِرْ لَحْظَةً رَجَاءً، أَنَا أَتَحَقَّق.",
+      "es": "[Un momento], por favor, estoy mirando.",
+      "ca": "[Un moment], si us plau, ho estic mirant.",
+      "it": "[Un momento], per favore, sto controllando."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "One moment, I'm coming!",
+      "fr": "Un instant, j'arrive !",
+      "ar": "لَحْظَةً، أَنَا قَادِم!",
+      "es": "¡[Un momento], ya voy!",
+      "ca": "[Un moment], ara vinc!",
+      "it": "[Un momento], arrivo!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "time.cancel",
+   "subtheme": "plans",
+   "pos": "verb",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "❌",
+   "gloss_en": "to cancel",
+   "packs": [],
+   "note": "Use 'cancelar' / 'cancel·lar' / 'cancellare' for an appointment, a class or a booking. In Italian 'disdire' is used for a reservation.",
+   "forms": {
+    "en": {
+     "lemma": "cancel"
+    },
+    "fr": {
+     "lemma": "annuler"
+    },
+    "ar": {
+     "lemma": "ألغى",
+     "vocalized": "أَلْغَى"
+    },
+    "es": {
+     "lemma": "cancelar",
+     "ipa": "kanθeˈlaɾ"
+    },
+    "ca": {
+     "lemma": "cancel·lar",
+     "ipa": "kənsəˈla"
+    },
+    "it": {
+     "lemma": "cancellare",
+     "ipa": "kantʃelˈlaːre"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "Same verb: Catalan spells the double 'l' as 'l·l'."
+    },
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "French 'annuler' is the more Latin-looking form; the Spanish one is 'cancel' from the same root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "I need to cancel my appointment on Monday.",
+      "fr": "Je dois annuler mon rendez-vous lundi.",
+      "ar": "أَحْتَاجُ إِلَى إِلْغَاءِ مَوْعِدِي يَوْمَ الِاثْنَيْن.",
+      "es": "Tengo que [cancelar] mi cita del lunes.",
+      "ca": "He de [cancel·lar] la meva cita de dilluns.",
+      "it": "Devo [cancellare] l'appuntamento di lunedì."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "The class was cancelled today.",
+      "fr": "Le cours a été annulé aujourd'hui.",
+      "ar": "أُلْغِيَتِ الْمُحَاضَرَةُ الْيَوْم.",
+      "es": "Han [cancelado] la clase hoy.",
+      "ca": "Han [cancel·lat] la classe avui.",
+      "it": "Hanno [cancellato] la lezione oggi."
+     }
+    }
+   ]
+  }
+ ]
+}

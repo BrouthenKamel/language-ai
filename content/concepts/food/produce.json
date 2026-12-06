@@ -1,0 +1,2412 @@
+{
+  "schema_version": 1,
+  "theme": "food",
+  "concepts": [
+    {
+      "id": "food.fruit",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍎",
+      "gloss_en": "fruit",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish, Catalan and Italian treat fruit as a singular mass noun: 'como mucha fruta', 'mangio molta frutta'. A shop that sells it is a frutería / fruiteria / fruttivendolo.",
+      "forms": {
+        "en": {
+          "lemma": "fruit"
+        },
+        "fr": {
+          "lemma": "fruits",
+          "gender": "m",
+          "article": "les",
+          "note": "Plural in French when talking about fruit in general."
+        },
+        "ar": {
+          "lemma": "فاكهة",
+          "gender": "f",
+          "plural": "فواكه",
+          "vocalized": "فَاكِهَة"
+        },
+        "es": {
+          "lemma": "fruta",
+          "gender": "f",
+          "article": "la",
+          "plural": "frutas",
+          "ipa": "ˈfɾuta"
+        },
+        "ca": {
+          "lemma": "fruita",
+          "gender": "f",
+          "article": "la",
+          "plural": "fruites",
+          "ipa": "ˈfɾujtə"
+        },
+        "it": {
+          "lemma": "frutta",
+          "gender": "f",
+          "article": "la",
+          "ipa": "ˈfrutta",
+          "note": "Uncountable: 'la frutta' = fruit in general; 'un frutto' is botanical."
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "fructus",
+          "gloss": "enjoyment, produce",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "fruita ~ fruit; Catalan keeps the diphthong."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Italian 'la frutta' is a singular mass noun where French says 'des fruits'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I need to buy fruit for the week.",
+            "fr": "Je dois acheter des fruits pour la semaine.",
+            "ar": "يجب أن أشتري فاكهة للأسبوع.",
+            "es": "Tengo que comprar [fruta] para la semana.",
+            "ca": "He de comprar [fruita] per a la setmana.",
+            "it": "Devo comprare la [frutta] per la settimana."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Fruit is cheaper at the market than at the supermarket.",
+            "fr": "Les fruits sont moins chers au marché qu'au supermarché.",
+            "ar": "الفاكهة أرخص في السوق منها في السوبرماركت.",
+            "es": "La [fruta] es más barata en el mercado que en el súper.",
+            "ca": "La [fruita] és més barata al mercat que al súper.",
+            "it": "La [frutta] costa meno al mercato che al supermercato."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.vegetables",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🥦",
+      "gloss_en": "vegetables, greens",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Trap for French speakers: fr légumes = verdura(s) / verdura / verdura; es legumbres, ca llegums, it legumi = pulses (lentils, chickpeas, beans).",
+      "forms": {
+        "en": {
+          "lemma": "vegetables"
+        },
+        "fr": {
+          "lemma": "légumes",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "خضار",
+          "gender": "m",
+          "vocalized": "خُضَار",
+          "note": "Also خضراوات in formal writing."
+        },
+        "es": {
+          "lemma": "verdura",
+          "gender": "f",
+          "article": "la",
+          "plural": "verduras",
+          "ipa": "beɾˈðuɾa",
+          "alt": [
+            "verduras",
+            "hortalizas"
+          ]
+        },
+        "ca": {
+          "lemma": "verdura",
+          "gender": "f",
+          "article": "la",
+          "plural": "verdures",
+          "ipa": "bəɾˈðuɾə",
+          "alt": [
+            "verdures"
+          ]
+        },
+        "it": {
+          "lemma": "verdura",
+          "gender": "f",
+          "article": "la",
+          "plural": "verdure",
+          "ipa": "verˈduːra",
+          "alt": [
+            "verdure",
+            "ortaggi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "Don't look for 'legumbre': in Spanish legumbres are pulses (lentils, chickpeas). Vegetables are verduras."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I try to eat vegetables every day.",
+            "fr": "J'essaie de manger des légumes tous les jours.",
+            "ar": "أحاول أن آكل الخضار كل يوم.",
+            "es": "Intento comer [verdura] todos los días.",
+            "ca": "Intento menjar [verdura] cada dia.",
+            "it": "Cerco di mangiare [verdura] tutti i giorni."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we make a vegetable soup tonight?",
+            "fr": "On fait une soupe de légumes ce soir ?",
+            "ar": "هل نحضّر حساء خضار الليلة؟",
+            "es": "¿Hacemos una sopa de [verduras] esta noche?",
+            "ca": "Fem una sopa de [verdures] aquesta nit?",
+            "it": "Facciamo una zuppa di [verdure] stasera?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.tomato",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍅",
+      "gloss_en": "tomato",
+      "note": "In Barcelona 'pa amb tomàquet' is a staple: rub tomato on toasted bread, add oil and salt. Use the Catalan form; 'tomate' in Catalan sounds Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "tomato"
+        },
+        "fr": {
+          "lemma": "tomate",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "طماطم",
+          "gender": "f",
+          "vocalized": "طَمَاطِم",
+          "note": "Levantine speakers say بندورة; طماطم is the safe MSA word."
+        },
+        "es": {
+          "lemma": "tomate",
+          "gender": "m",
+          "article": "el",
+          "plural": "tomates",
+          "ipa": "toˈmate"
+        },
+        "ca": {
+          "lemma": "tomàquet",
+          "gender": "m",
+          "article": "el",
+          "plural": "tomàquets",
+          "ipa": "tuˈmakət"
+        },
+        "it": {
+          "lemma": "pomodoro",
+          "gender": "m",
+          "article": "il",
+          "plural": "pomodori",
+          "ipa": "pomoˈdɔːro"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "en",
+            "fr"
+          ],
+          "source_lang": "other",
+          "form": "tomatl",
+          "gloss": "tomato (Nahuatl)",
+          "note": "Brought from Mexico by the Spanish; Catalan tomàquet comes from the same word with a local ending.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "it",
+          "form": "pomo d'oro",
+          "gloss": "golden apple",
+          "note": "The first tomatoes known in Italy were yellow.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "Gender flip: el tomate (m) vs la tomate (f)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian didn't take 'tomate': it's il pomodoro (plural pomodori)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "tomate → tomàquet: same root, stress moves and the word ends in -quet."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Bread with tomato and olive oil is my favourite breakfast.",
+            "fr": "Le pain à la tomate avec de l'huile d'olive, c'est mon petit-déj préféré.",
+            "ar": "الخبز بالطماطم وزيت الزيتون فطوري المفضل.",
+            "es": "El pan con [tomate] y aceite es mi desayuno favorito.",
+            "ca": "El pa amb [tomàquet] i oli és el meu esmorzar preferit.",
+            "it": "Pane, [pomodoro] e olio: la mia colazione preferita."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A kilo of ripe tomatoes, please.",
+            "fr": "Un kilo de tomates bien mûres, s'il vous plaît.",
+            "ar": "كيلو طماطم ناضجة من فضلك.",
+            "es": "Un kilo de [tomates] maduros, por favor.",
+            "ca": "Un quilo de [tomàquets] madurs, si us plau.",
+            "it": "Un chilo di [pomodori] maturi, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.potato",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🥔",
+      "gloss_en": "potato",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Catalan 'truita' means omelette (and trout!): 'truita de patates' is the Spanish tortilla. 'Patatas bravas' and 'patates braves' are fried potato cubes with spicy sauce.",
+      "forms": {
+        "en": {
+          "lemma": "potato"
+        },
+        "fr": {
+          "lemma": "pomme de terre",
+          "gender": "f",
+          "article": "la",
+          "plural": "pommes de terre",
+          "alt": [
+            "patate"
+          ]
+        },
+        "ar": {
+          "lemma": "بطاطس",
+          "gender": "f",
+          "vocalized": "بَطَاطِس",
+          "note": "Also بطاطا in many countries."
+        },
+        "es": {
+          "lemma": "patata",
+          "gender": "f",
+          "article": "la",
+          "plural": "patatas",
+          "ipa": "paˈtata",
+          "note": "Spain usage; 'papa' is Latin American and Canarian."
+        },
+        "ca": {
+          "lemma": "patata",
+          "gender": "f",
+          "article": "la",
+          "plural": "patates",
+          "ipa": "pəˈtatə"
+        },
+        "it": {
+          "lemma": "patata",
+          "gender": "f",
+          "article": "la",
+          "plural": "patate",
+          "ipa": "paˈtaːta"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "en"
+          ],
+          "source_lang": "other",
+          "form": "batata (Taíno) + papa (Quechua)",
+          "gloss": "sweet potato + potato",
+          "note": "Spanish blended two American words: Taíno batata and Quechua papa gave 'patata'.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French uses a calque, 'apple of the earth'; colloquial 'patate' is your bridge."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate",
+          "note": "patata ~ potato"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "We can make a Spanish omelette with potatoes and onion.",
+            "fr": "On peut faire une tortilla avec des pommes de terre et de l'oignon.",
+            "ar": "يمكننا أن نحضّر عجة إسبانية بالبطاطس والبصل.",
+            "es": "Podemos hacer una tortilla de [patatas] con cebolla.",
+            "ca": "Podem fer una truita de [patates] amb ceba.",
+            "it": "Possiamo fare una frittata di [patate] e cipolla."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you sell potatoes by the bag?",
+            "fr": "Vous vendez les pommes de terre en sac ?",
+            "ar": "هل تبيعون البطاطس بالكيس؟",
+            "es": "¿Venden las [patatas] por bolsas?",
+            "ca": "Veneu les [patates] per bosses?",
+            "it": "Vendete le [patate] a sacchi?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.onion",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧅",
+      "gloss_en": "onion",
+      "note": "The 'sofrito' (es) / 'sofregit' (ca) / 'soffritto' (it), onion slowly fried in oil, is the base of countless dishes.",
+      "forms": {
+        "en": {
+          "lemma": "onion"
+        },
+        "fr": {
+          "lemma": "oignon",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "بصل",
+          "gender": "m",
+          "vocalized": "بَصَل",
+          "note": "One onion: بصلة."
+        },
+        "es": {
+          "lemma": "cebolla",
+          "gender": "f",
+          "article": "la",
+          "plural": "cebollas",
+          "ipa": "θeˈβoʎa"
+        },
+        "ca": {
+          "lemma": "ceba",
+          "gender": "f",
+          "article": "la",
+          "plural": "cebes",
+          "ipa": "ˈsɛβə"
+        },
+        "it": {
+          "lemma": "cipolla",
+          "gender": "f",
+          "article": "la",
+          "plural": "cipolle",
+          "ipa": "tʃiˈpolla"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "caepulla",
+          "gloss": "little onion (from caepa)",
+          "note": "Catalan ceba comes straight from caepa; Spanish and Italian from the diminutive.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "cebolla ~ cipolla"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate"
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Gender flip and different root: la cebolla / la ceba / la cipolla vs l'oignon (m)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you put onion in your tortilla?",
+            "fr": "Tu mets de l'oignon dans ta tortilla ?",
+            "ar": "هل تضع البصل في العجة؟",
+            "es": "¿Tú le pones [cebolla] a la tortilla?",
+            "ca": "Tu hi poses [ceba] a la truita?",
+            "it": "Tu ci metti la [cipolla] nella frittata?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Chop the onion very small and fry it slowly.",
+            "fr": "Coupe l'oignon très finement et fais-le revenir doucement.",
+            "ar": "قطّع البصل صغيرا جدا واقلِه ببطء.",
+            "es": "Pica la [cebolla] muy fina y sofríela despacio.",
+            "ca": "Pica la [ceba] ben petita i sofregeix-la a poc a poc.",
+            "it": "Trita la [cipolla] finissima e falla soffriggere piano."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.garlic",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🧄",
+      "gloss_en": "garlic",
+      "note": "Allioli / alioli (garlic + oil, all i oli) is the Catalan garlic sauce you'll see with grilled meat and rice dishes. In Italy, garlic is used more sparingly than many foreigners think.",
+      "forms": {
+        "en": {
+          "lemma": "garlic"
+        },
+        "fr": {
+          "lemma": "ail",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "ثوم",
+          "gender": "m",
+          "vocalized": "ثُوم"
+        },
+        "es": {
+          "lemma": "ajo",
+          "gender": "m",
+          "article": "el",
+          "plural": "ajos",
+          "ipa": "ˈaxo",
+          "note": "A head of garlic: una cabeza de ajos; a clove: un diente de ajo."
+        },
+        "ca": {
+          "lemma": "all",
+          "gender": "m",
+          "article": "l'",
+          "plural": "alls",
+          "ipa": "ˈaʎ",
+          "note": "A clove: un gra d'all."
+        },
+        "it": {
+          "lemma": "aglio",
+          "gender": "m",
+          "article": "l'",
+          "ipa": "ˈaʎʎo",
+          "note": "A clove: uno spicchio d'aglio."
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "allium",
+          "gloss": "garlic",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "all ~ ail"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "ajo ~ aglio: Latin -lli- → Spanish j, Italian gli."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This sauce has too much garlic for me.",
+            "fr": "Cette sauce a trop d'ail pour moi.",
+            "ar": "هذه الصلصة فيها ثوم أكثر من اللازم بالنسبة لي.",
+            "es": "Esta salsa lleva demasiado [ajo] para mí.",
+            "ca": "Aquesta salsa porta massa [all] per a mi.",
+            "it": "Questa salsa ha troppo [aglio] per me."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Add two cloves of garlic and a bit of parsley.",
+            "fr": "Ajoute deux gousses d'ail et un peu de persil.",
+            "ar": "أضف فصّين من الثوم وقليلا من البقدونس.",
+            "es": "Añade dos dientes de [ajo] y un poco de perejil.",
+            "ca": "Afegeix dos grans d'[all] i una mica de julivert.",
+            "it": "Aggiungi due spicchi d'[aglio] e un po' di prezzemolo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.orange",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍊",
+      "gloss_en": "orange (fruit)",
+      "note": "'Zumo' is Spain's word for juice (jugo in Latin America); ca 'suc', it 'succo', but freshly squeezed orange juice in Italy is 'una spremuta'.",
+      "forms": {
+        "en": {
+          "lemma": "orange"
+        },
+        "fr": {
+          "lemma": "orange",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "برتقال",
+          "gender": "m",
+          "vocalized": "بُرْتُقَال",
+          "note": "One orange: برتقالة. نارنج is the bitter orange."
+        },
+        "es": {
+          "lemma": "naranja",
+          "gender": "f",
+          "article": "la",
+          "plural": "naranjas",
+          "ipa": "naˈɾaŋxa"
+        },
+        "ca": {
+          "lemma": "taronja",
+          "gender": "f",
+          "article": "la",
+          "plural": "taronges",
+          "ipa": "təˈɾɔnʒə"
+        },
+        "it": {
+          "lemma": "arancia",
+          "gender": "f",
+          "article": "l'",
+          "plural": "arance",
+          "ipa": "aˈrantʃa"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "it"
+          ],
+          "source_lang": "ar",
+          "form": "nāranj",
+          "form_native": "نارنج",
+          "gloss": "bitter orange",
+          "note": "Arabic took it from Persian nārang (ultimately Sanskrit). Italian arancia lost the n: 'una narancia' was heard as 'un'arancia'.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca"
+          ],
+          "source_lang": "ar",
+          "form": "turunja",
+          "form_native": "ترنجة",
+          "gloss": "citron",
+          "note": "Catalan taronja is usually traced to the Arabic word for citron, a different citrus.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "naranja ← nāranj (نارنج), which in Arabic now means the bitter orange."
+        },
+        {
+          "a": "it",
+          "b": "ar",
+          "type": "loan"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "naranja vs taronja: both Arabic, but from different words."
+        },
+        {
+          "a": "ar",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Fun reverse trip: Arabic برتقال comes from 'Portugal', after the sweet oranges Portuguese traders brought."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A freshly squeezed orange juice, please.",
+            "fr": "Un jus d'orange pressée, s'il vous plaît.",
+            "ar": "عصير برتقال طازج من فضلك.",
+            "es": "Un zumo de [naranja] natural, por favor.",
+            "ca": "Un suc de [taronja] natural, si us plau.",
+            "it": "Una spremuta d'[arancia], per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Valencian oranges are really sweet in winter.",
+            "fr": "Les oranges de Valence sont très sucrées en hiver.",
+            "ar": "البرتقال الفالنسي حلو جدا في الشتاء.",
+            "es": "Las [naranjas] valencianas son muy dulces en invierno.",
+            "ca": "Les [taronges] valencianes són molt dolces a l'hivern.",
+            "it": "Le [arance] di Valencia sono dolcissime d'inverno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.lemon",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🍋",
+      "gloss_en": "lemon",
+      "note": "Italian 'il limoncello' is lemon liqueur from the Amalfi coast. In Spain 'una clara con limón' is beer with lemon soda.",
+      "forms": {
+        "en": {
+          "lemma": "lemon"
+        },
+        "fr": {
+          "lemma": "citron",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ليمون",
+          "gender": "m",
+          "vocalized": "لَيْمُون",
+          "note": "One lemon: ليمونة."
+        },
+        "es": {
+          "lemma": "limón",
+          "gender": "m",
+          "article": "el",
+          "plural": "limones",
+          "ipa": "liˈmon"
+        },
+        "ca": {
+          "lemma": "llimona",
+          "gender": "f",
+          "article": "la",
+          "plural": "llimones",
+          "ipa": "ʎiˈmonə"
+        },
+        "it": {
+          "lemma": "limone",
+          "gender": "m",
+          "article": "il",
+          "plural": "limoni",
+          "ipa": "liˈmoːne"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "en"
+          ],
+          "source_lang": "ar",
+          "form": "laymūn",
+          "form_native": "ليمون",
+          "gloss": "lemon",
+          "note": "Arabic, from Persian līmū. French went another way: citron is from Latin citrus.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "limón ← laymūn: the Arabic word you already know."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Gender flip: el limón (m) but la llimona (f) — and Catalan starts with ll-."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "French citron = lemon; Spanish 'cidra'/Italian 'cedro' are the citron fruit. Don't say 'citron' for lemon."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Squeeze a bit of lemon on the fish.",
+            "fr": "Presse un peu de citron sur le poisson.",
+            "ar": "اعصر قليلا من الليمون على السمك.",
+            "es": "Échale un poco de [limón] al pescado.",
+            "ca": "Tira-hi una mica de [llimona] al peix.",
+            "it": "Spremi un po' di [limone] sul pesce."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Are these lemons organic?",
+            "fr": "Ces citrons sont bio ?",
+            "ar": "هل هذا الليمون عضوي؟",
+            "es": "¿Estos [limones] son ecológicos?",
+            "ca": "Aquestes [llimones] són ecològiques?",
+            "it": "Questi [limoni] sono biologici?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.apple",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍏",
+      "gloss_en": "apple",
+      "note": "Each language picked its own Latin word here, so it's a pure memory item. Catalan 'poma' and French 'pomme' are the easy pair.",
+      "forms": {
+        "en": {
+          "lemma": "apple"
+        },
+        "fr": {
+          "lemma": "pomme",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "تفاح",
+          "gender": "m",
+          "vocalized": "تُفَّاح",
+          "note": "One apple: تفاحة."
+        },
+        "es": {
+          "lemma": "manzana",
+          "gender": "f",
+          "article": "la",
+          "plural": "manzanas",
+          "ipa": "manˈθana",
+          "note": "In Spain 'manzana' is also a city block."
+        },
+        "ca": {
+          "lemma": "poma",
+          "gender": "f",
+          "article": "la",
+          "plural": "pomes",
+          "ipa": "ˈpomə"
+        },
+        "it": {
+          "lemma": "mela",
+          "gender": "f",
+          "article": "la",
+          "plural": "mele",
+          "ipa": "ˈmeːla"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "la",
+          "form": "(mala) mattiana",
+          "gloss": "Matius' apples",
+          "note": "A Roman apple variety named after a certain Matius became the general Spanish word.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "pomum",
+          "gloss": "fruit (any)",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "malum / mela",
+          "gloss": "apple",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "poma ~ pomme: your French gives you the Catalan word."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Three siblings, three roots: manzana / poma / mela."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I always carry an apple in my bag for the break.",
+            "fr": "J'ai toujours une pomme dans mon sac pour la pause.",
+            "ar": "أحمل دائما تفاحة في حقيبتي للاستراحة.",
+            "es": "Siempre llevo una [manzana] en la mochila para el descanso.",
+            "ca": "Sempre porto una [poma] a la motxilla per a l'esbarjo.",
+            "it": "Porto sempre una [mela] nello zaino per la pausa."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "How much are the apples per kilo?",
+            "fr": "Combien coûtent les pommes au kilo ?",
+            "ar": "بكم كيلو التفاح؟",
+            "es": "¿A cuánto está el kilo de [manzanas]?",
+            "ca": "A quant va el quilo de [pomes]?",
+            "it": "Quanto vengono le [mele] al chilo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.banana",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍌",
+      "gloss_en": "banana",
+      "note": "In Latin America 'plátano' is often the cooking plantain; in Spain it's simply the banana.",
+      "forms": {
+        "en": {
+          "lemma": "banana"
+        },
+        "fr": {
+          "lemma": "banane",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "موز",
+          "gender": "m",
+          "vocalized": "مَوْز",
+          "note": "One banana: موزة."
+        },
+        "es": {
+          "lemma": "plátano",
+          "gender": "m",
+          "article": "el",
+          "plural": "plátanos",
+          "ipa": "ˈplatano",
+          "alt": [
+            "banana"
+          ],
+          "note": "In Spain 'plátano' is the normal word; 'banana' is understood and used for the larger imported kind."
+        },
+        "ca": {
+          "lemma": "plàtan",
+          "gender": "m",
+          "article": "el",
+          "plural": "plàtans",
+          "ipa": "ˈplatən"
+        },
+        "it": {
+          "lemma": "banana",
+          "gender": "f",
+          "article": "la",
+          "plural": "banane",
+          "ipa": "baˈnaːna"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "grc",
+          "form": "platanos",
+          "gloss": "plane tree",
+          "note": "The name of the plane tree was transferred to the banana plant, possibly because of the broad leaves.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spain says plátano; Italy says banana (feminine)."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Canary Island bananas are smaller but sweeter.",
+            "fr": "Les bananes des Canaries sont plus petites mais plus sucrées.",
+            "ar": "موز جزر الكناري أصغر لكنه أحلى.",
+            "es": "Los [plátanos] de Canarias son más pequeños pero más dulces.",
+            "ca": "Els [plàtans] de Canàries són més petits però més dolços.",
+            "it": "Le [banane] delle Canarie sono più piccole ma più dolci."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A bunch of bananas, not too ripe.",
+            "fr": "Un régime de bananes pas trop mûres.",
+            "ar": "عنقود موز غير ناضج كثيرا.",
+            "es": "Un racimo de [plátanos] que no estén muy maduros.",
+            "ca": "Un ram de [plàtans] que no siguin gaire madurs.",
+            "it": "Un casco di [banane] non troppo mature."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.strawberry",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🍓",
+      "gloss_en": "strawberry",
+      "note": "Arabic فراولة is itself a loan from Italian 'fragola' — so you have a bridge to the Italian word.",
+      "forms": {
+        "en": {
+          "lemma": "strawberry"
+        },
+        "fr": {
+          "lemma": "fraise",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "فراولة",
+          "gender": "f",
+          "vocalized": "فَرَاوِلَة"
+        },
+        "es": {
+          "lemma": "fresa",
+          "gender": "f",
+          "article": "la",
+          "plural": "fresas",
+          "ipa": "ˈfɾesa"
+        },
+        "ca": {
+          "lemma": "maduixa",
+          "gender": "f",
+          "article": "la",
+          "plural": "maduixes",
+          "ipa": "məˈðuʃə"
+        },
+        "it": {
+          "lemma": "fragola",
+          "gender": "f",
+          "article": "la",
+          "plural": "fragole",
+          "ipa": "ˈfraːɡola"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "fraga",
+          "gloss": "wild strawberry",
+          "note": "Spanish fresa likely came through French fraise.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "fresa ~ fraise"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan has its own word: maduixa. 'Fresa' in Catalan is wrong."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Strawberries from Huelva are in season now.",
+            "fr": "C'est la saison des fraises de Huelva.",
+            "ar": "إنه موسم فراولة ولبة الآن.",
+            "es": "Ahora es temporada de [fresas] de Huelva.",
+            "ca": "Ara és temporada de [maduixes] de Huelva.",
+            "it": "Adesso è stagione di [fragole]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A punnet of strawberries costs two euros.",
+            "fr": "Une barquette de fraises coûte deux euros.",
+            "ar": "علبة الفراولة بيورو اثنين.",
+            "es": "Una tarrina de [fresas] cuesta dos euros.",
+            "ca": "Una safata de [maduixes] costa dos euros.",
+            "it": "Una vaschetta di [fragole] costa due euro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.grapes",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🍇",
+      "gloss_en": "grapes",
+      "note": "Spain's New Year tradition: 'las doce uvas' at midnight, one per chime. Italian and Spanish use 'uva' as a mass noun (l'uva, la uva) more than English does.",
+      "forms": {
+        "en": {
+          "lemma": "grapes"
+        },
+        "fr": {
+          "lemma": "raisin",
+          "gender": "m",
+          "article": "le",
+          "note": "French 'raisin' = grapes; dried grapes are 'raisins secs'."
+        },
+        "ar": {
+          "lemma": "عنب",
+          "gender": "m",
+          "vocalized": "عِنَب"
+        },
+        "es": {
+          "lemma": "uva",
+          "gender": "f",
+          "article": "la",
+          "plural": "uvas",
+          "ipa": "ˈuβa"
+        },
+        "ca": {
+          "lemma": "raïm",
+          "gender": "m",
+          "article": "el",
+          "plural": "raïms",
+          "ipa": "rəˈim"
+        },
+        "it": {
+          "lemma": "uva",
+          "gender": "f",
+          "article": "l'",
+          "ipa": "ˈuːva",
+          "note": "Mass noun: 'l'uva' = grapes; one grape is 'un acino'."
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "ca",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "racemus",
+          "gloss": "bunch of grapes",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "es",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "uva",
+          "gloss": "grape",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "raïm ~ raisin, both from racemus."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "es/it uva vs ca raïm."
+        },
+        {
+          "a": "fr",
+          "b": "en",
+          "type": "false_friend",
+          "note": "English 'raisin' is a dried grape; Spanish 'pasa', Catalan 'pansa', Italian 'uvetta'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "On New Year's Eve in Spain you eat twelve grapes.",
+            "fr": "En Espagne, on mange douze grains de raisin au réveillon.",
+            "ar": "في إسبانيا يأكلون اثنتي عشرة حبة عنب ليلة رأس السنة.",
+            "es": "En Nochevieja se comen doce [uvas].",
+            "ca": "Per Cap d'Any ens mengem dotze grans de [raïm].",
+            "it": "In Spagna a Capodanno si mangiano dodici chicchi d'[uva]."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is this grape seedless?",
+            "fr": "Ce raisin est sans pépins ?",
+            "ar": "هل هذا العنب بلا بذور؟",
+            "es": "¿Estas [uvas] son sin pepitas?",
+            "ca": "Aquest [raïm] és sense pinyols?",
+            "it": "Quest'[uva] è senza semi?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.aubergine",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🍆",
+      "gloss_en": "aubergine, eggplant",
+      "note": "A beautiful chain: Persian → Arabic → Catalan → French → English. You hear بَاذِنْجَان in every one.",
+      "forms": {
+        "en": {
+          "lemma": "aubergine",
+          "alt": [
+            "eggplant"
+          ]
+        },
+        "fr": {
+          "lemma": "aubergine",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "باذنجان",
+          "gender": "m",
+          "vocalized": "بَاذِنْجَان"
+        },
+        "es": {
+          "lemma": "berenjena",
+          "gender": "f",
+          "article": "la",
+          "plural": "berenjenas",
+          "ipa": "beɾeŋˈxena"
+        },
+        "ca": {
+          "lemma": "albergínia",
+          "gender": "f",
+          "article": "l'",
+          "plural": "albergínies",
+          "ipa": "əlβəɾˈʒiniə"
+        },
+        "it": {
+          "lemma": "melanzana",
+          "gender": "f",
+          "article": "la",
+          "plural": "melanzane",
+          "ipa": "melanˈdzaːna"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "ar",
+          "form": "al-bādhinjān",
+          "form_native": "الباذنجان",
+          "gloss": "aubergine",
+          "note": "From Persian bādenjān. Catalan kept the article al- (albergínia); Italian reshaped it as 'mela' (apple).",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "fr",
+            "en"
+          ],
+          "source_lang": "ca",
+          "form": "albergínia",
+          "gloss": "aubergine",
+          "note": "French aubergine is usually traced to the Catalan word.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "berenjena ← bādhinjān"
+        },
+        {
+          "a": "ca",
+          "b": "ar",
+          "type": "loan",
+          "note": "albergínia ← al-bādhinjān, with the article."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "albergínia → aubergine: French borrowed it from Catalan."
+        },
+        {
+          "a": "it",
+          "b": "ar",
+          "type": "loan",
+          "note": "melanzana: the Arabic word bent by folk etymology into 'mela' (apple)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Grilled aubergines with honey are typical in Andalusia.",
+            "fr": "Les aubergines frites au miel sont typiques d'Andalousie.",
+            "ar": "الباذنجان المقلي بالعسل طبق نموذجي في الأندلس.",
+            "es": "Las [berenjenas] con miel son típicas de Andalucía.",
+            "ca": "Les [albergínies] amb mel són típiques d'Andalusia.",
+            "it": "Le [melanzane] al miele sono tipiche dell'Andalusia."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm making aubergine parmigiana for dinner.",
+            "fr": "Je fais des aubergines à la parmesane pour le dîner.",
+            "ar": "سأحضّر باذنجان بالبارميزان للعشاء.",
+            "es": "Hago [berenjenas] a la parmesana para cenar.",
+            "ca": "Faig [albergínies] a la parmesana per sopar.",
+            "it": "Per cena faccio la parmigiana di [melanzane]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.carrot",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🥕",
+      "gloss_en": "carrot",
+      "forms": {
+        "en": {
+          "lemma": "carrot"
+        },
+        "fr": {
+          "lemma": "carotte",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "جزر",
+          "gender": "m",
+          "vocalized": "جَزَر",
+          "note": "One carrot: جزرة."
+        },
+        "es": {
+          "lemma": "zanahoria",
+          "gender": "f",
+          "article": "la",
+          "plural": "zanahorias",
+          "ipa": "θanaˈoɾja"
+        },
+        "ca": {
+          "lemma": "pastanaga",
+          "gender": "f",
+          "article": "la",
+          "plural": "pastanagues",
+          "ipa": "pəstəˈnaɣə"
+        },
+        "it": {
+          "lemma": "carota",
+          "gender": "f",
+          "article": "la",
+          "plural": "carote",
+          "ipa": "kaˈrɔːta"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "isfannāriya",
+          "form_native": "إسفنارية",
+          "gloss": "carrot (Andalusi Arabic)",
+          "note": "Andalusi Arabic, itself from Greek staphylinos agrios 'wild carrot'.",
+          "confidence": "medium"
+        },
+        {
+          "langs": [
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "pastinaca",
+          "gloss": "parsnip",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "carota",
+          "gloss": "carrot (from Greek karōton)",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "zanahoria ← Andalusi Arabic isfannāriya — not the MSA word جزر."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "carota ~ carotte"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "zanahoria vs pastanaga: nothing in common."
+        },
+        {
+          "a": "ca",
+          "b": "en",
+          "type": "partial_cognate",
+          "note": "pastanaga ~ parsnip (via Latin pastinaca), a different root vegetable in English."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Grate a carrot for the salad.",
+            "fr": "Râpe une carotte pour la salade.",
+            "ar": "ابشر جزرة للسلطة.",
+            "es": "Ralla una [zanahoria] para la ensalada.",
+            "ca": "Ratlla una [pastanaga] per a l'amanida.",
+            "it": "Grattugia una [carota] per l'insalata."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Carrots are cheaper by the kilo than by the bag.",
+            "fr": "Les carottes sont moins chères au kilo qu'en sachet.",
+            "ar": "الجزر أرخص بالكيلو منه بالكيس.",
+            "es": "Las [zanahorias] salen más baratas a granel que en bolsa.",
+            "ca": "Les [pastanagues] surten més barates a granel que en bossa.",
+            "it": "Le [carote] sfuse costano meno di quelle in busta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.olive",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🫒",
+      "gloss_en": "olive",
+      "note": "Spanish mixes both roots: you eat 'aceitunas', but buy 'aceite de oliva' from an 'olivo' tree. 'Oliva' is also accepted in Spanish, but 'aceituna' is what you'll hear in bars.",
+      "forms": {
+        "en": {
+          "lemma": "olive"
+        },
+        "fr": {
+          "lemma": "olive",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "زيتون",
+          "gender": "m",
+          "vocalized": "زَيْتُون",
+          "note": "One olive: زيتونة."
+        },
+        "es": {
+          "lemma": "aceituna",
+          "gender": "f",
+          "article": "la",
+          "plural": "aceitunas",
+          "ipa": "aθejˈtuna",
+          "alt": [
+            "oliva"
+          ]
+        },
+        "ca": {
+          "lemma": "oliva",
+          "gender": "f",
+          "article": "l'",
+          "plural": "olives",
+          "ipa": "uˈliβə"
+        },
+        "it": {
+          "lemma": "oliva",
+          "gender": "f",
+          "article": "l'",
+          "plural": "olive",
+          "ipa": "oˈliːva"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "az-zaytūna",
+          "form_native": "الزيتونة",
+          "gloss": "the olive",
+          "note": "Like aceite: Arabic article fused into the word.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "oliva",
+          "gloss": "olive",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "aceituna ← az-zaytūna (الزيتونة)."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish uses the Arabic word for the fruit but Latin for the oil-grade name: aceite de oliva."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Shall we buy some olives for the aperitif?",
+            "fr": "On achète des olives pour l'apéro ?",
+            "ar": "هل نشتري بعض الزيتون للمقبلات؟",
+            "es": "¿Compramos unas [aceitunas] para el aperitivo?",
+            "ca": "Comprem unes [olives] per al vermut?",
+            "it": "Compriamo delle [olive] per l'aperitivo?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Are the olives pitted or with stones?",
+            "fr": "Les olives sont dénoyautées ou avec noyau ?",
+            "ar": "هل الزيتون منزوع النوى أم بنواه؟",
+            "es": "¿Las [aceitunas] son sin hueso o con hueso?",
+            "ca": "Les [olives] són sense pinyol o amb pinyol?",
+            "it": "Le [olive] sono denocciolate o con il nocciolo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.artichoke",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "gloss_en": "artichoke",
+      "note": "Roman Jewish 'carciofi alla giudia' and Catalan 'carxofes a la brasa' are classics. All the forms still echo Arabic خرشوف.",
+      "forms": {
+        "en": {
+          "lemma": "artichoke"
+        },
+        "fr": {
+          "lemma": "artichaut",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "خرشوف",
+          "gender": "m",
+          "vocalized": "خُرْشُوف",
+          "note": "Also أرضي شوكي."
+        },
+        "es": {
+          "lemma": "alcachofa",
+          "gender": "f",
+          "article": "la",
+          "plural": "alcachofas",
+          "ipa": "alkaˈtʃofa"
+        },
+        "ca": {
+          "lemma": "carxofa",
+          "gender": "f",
+          "article": "la",
+          "plural": "carxofes",
+          "ipa": "kəɾˈʃɔfə"
+        },
+        "it": {
+          "lemma": "carciofo",
+          "gender": "m",
+          "article": "il",
+          "plural": "carciofi",
+          "ipa": "karˈtʃɔːfo"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "ar",
+          "form": "al-kharshūf",
+          "form_native": "الخرشوف",
+          "gloss": "artichoke",
+          "note": "Spanish kept the article (al-), Catalan and Italian dropped it.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "fr",
+            "en"
+          ],
+          "source_lang": "it",
+          "form": "articiocco",
+          "gloss": "artichoke (northern Italian)",
+          "note": "French and English came via a northern Italian form of the same Arabic word.",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "alcachofa ← al-kharshūf"
+        },
+        {
+          "a": "ca",
+          "b": "ar",
+          "type": "loan",
+          "note": "carxofa ← kharshūf"
+        },
+        {
+          "a": "it",
+          "b": "ar",
+          "type": "loan"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Gender flip: la alcachofa / la carxofa (f) vs il carciofo (m)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Artichokes are in season from November to April.",
+            "fr": "Les artichauts sont de saison de novembre à avril.",
+            "ar": "موسم الخرشوف من نوفمبر إلى أبريل.",
+            "es": "Las [alcachofas] están de temporada de noviembre a abril.",
+            "ca": "Les [carxofes] són de temporada de novembre a abril.",
+            "it": "I [carciofi] sono di stagione da novembre ad aprile."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "My flatmate makes amazing roasted artichokes.",
+            "fr": "Ma coloc fait des artichauts rôtis incroyables.",
+            "ar": "زميلتي في السكن تحضّر خرشوفا مشويا رائعا.",
+            "es": "Mi compañera de piso hace unas [alcachofas] al horno buenísimas.",
+            "ca": "La meva companya de pis fa unes [carxofes] al forn boníssimes.",
+            "it": "La mia coinquilina fa dei [carciofi] al forno buonissimi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.lettuce",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🥬",
+      "gloss_en": "lettuce",
+      "note": "In Italy 'insalata' covers both lettuce and salad. In Catalan, salad is 'amanida' and lettuce 'enciam' — two classic Catalan-only words.",
+      "forms": {
+        "en": {
+          "lemma": "lettuce"
+        },
+        "fr": {
+          "lemma": "laitue",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "salade"
+          ]
+        },
+        "ar": {
+          "lemma": "خس",
+          "gender": "m",
+          "vocalized": "خَسّ"
+        },
+        "es": {
+          "lemma": "lechuga",
+          "gender": "f",
+          "article": "la",
+          "plural": "lechugas",
+          "ipa": "leˈtʃuɣa"
+        },
+        "ca": {
+          "lemma": "enciam",
+          "gender": "m",
+          "article": "l'",
+          "plural": "enciams",
+          "ipa": "ənsiˈam"
+        },
+        "it": {
+          "lemma": "lattuga",
+          "gender": "f",
+          "article": "la",
+          "plural": "lattughe",
+          "ipa": "latˈtuːɡa",
+          "alt": [
+            "insalata"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "lactuca",
+          "gloss": "lettuce (from lac 'milk', for its milky sap)",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "lattuga ~ laitue"
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Catalan enciam is masculine and unrelated: l'enciam."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Salad in Catalan is 'amanida', not 'ensalada'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Wash the lettuce well before making the salad.",
+            "fr": "Lave bien la salade avant de la préparer.",
+            "ar": "اغسل الخس جيدا قبل تحضير السلطة.",
+            "es": "Lava bien la [lechuga] antes de hacer la ensalada.",
+            "ca": "Renta bé l'[enciam] abans de fer l'amanida.",
+            "it": "Lava bene la [lattuga] prima di fare l'insalata."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This lettuce is a bit wilted.",
+            "fr": "Cette laitue est un peu fanée.",
+            "ar": "هذا الخس ذابل قليلا.",
+            "es": "Esta [lechuga] está un poco mustia.",
+            "ca": "Aquest [enciam] està una mica pansit.",
+            "it": "Questa [lattuga] è un po' appassita."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.pepper_vegetable",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🫑",
+      "gloss_en": "pepper (bell pepper, capsicum)",
+      "note": "Catalan 'escalivada' is roasted pepper, aubergine and onion. Pimientos de Padrón: 'unos pican y otros no'.",
+      "forms": {
+        "en": {
+          "lemma": "pepper",
+          "alt": [
+            "bell pepper"
+          ]
+        },
+        "fr": {
+          "lemma": "poivron",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "فلفل حلو",
+          "gender": "m",
+          "vocalized": "فُلْفُل حُلْو"
+        },
+        "es": {
+          "lemma": "pimiento",
+          "gender": "m",
+          "article": "el",
+          "plural": "pimientos",
+          "ipa": "piˈmjento"
+        },
+        "ca": {
+          "lemma": "pebrot",
+          "gender": "m",
+          "article": "el",
+          "plural": "pebrots",
+          "ipa": "pəˈβɾɔt"
+        },
+        "it": {
+          "lemma": "peperone",
+          "gender": "m",
+          "article": "il",
+          "plural": "peperoni",
+          "ipa": "pepeˈroːne"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "ca",
+            "it",
+            "fr"
+          ],
+          "source_lang": "la",
+          "form": "piper",
+          "gloss": "(black) pepper",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "la",
+          "form": "pigmentum",
+          "gloss": "colouring, spice",
+          "note": "Via pimienta (black pepper).",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pebrot ~ poivron"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "false_friend",
+          "note": "Italian 'peperoni' = peppers (the vegetable). Pepperoni sausage doesn't exist in Italy; ask for 'salame piccante'."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Roasted red peppers go very well with tuna.",
+            "fr": "Les poivrons rouges rôtis vont très bien avec le thon.",
+            "ar": "الفلفل الأحمر المشوي يناسب التونة جدا.",
+            "es": "Los [pimientos] rojos asados van muy bien con atún.",
+            "ca": "Els [pebrots] vermells escalivats van molt bé amb tonyina.",
+            "it": "I [peperoni] rossi arrostiti stanno benissimo col tonno."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Get a green pepper and an onion for the sofrito.",
+            "fr": "Prends un poivron vert et un oignon pour la base.",
+            "ar": "اشترِ فلفلا أخضر وبصلة للصلصة.",
+            "es": "Coge un [pimiento] verde y una cebolla para el sofrito.",
+            "ca": "Agafa un [pebrot] verd i una ceba per al sofregit.",
+            "it": "Prendi un [peperone] verde e una cipolla per il soffritto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.watermelon",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🍉",
+      "gloss_en": "watermelon",
+      "note": "Two Arabic roads in one fruit: Spanish/Catalan from 'Sindh', French from بطيخ.",
+      "forms": {
+        "en": {
+          "lemma": "watermelon"
+        },
+        "fr": {
+          "lemma": "pastèque",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "بطيخ",
+          "gender": "m",
+          "vocalized": "بِطِّيخ",
+          "note": "One watermelon: بطيخة."
+        },
+        "es": {
+          "lemma": "sandía",
+          "gender": "f",
+          "article": "la",
+          "plural": "sandías",
+          "ipa": "sanˈdia"
+        },
+        "ca": {
+          "lemma": "síndria",
+          "gender": "f",
+          "article": "la",
+          "plural": "síndries",
+          "ipa": "ˈsindɾiə"
+        },
+        "it": {
+          "lemma": "anguria",
+          "gender": "f",
+          "article": "l'",
+          "plural": "angurie",
+          "ipa": "anˈɡuːrja",
+          "alt": [
+            "cocomero"
+          ],
+          "note": "Anguria in the north, cocomero in central Italy and Rome."
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "ar",
+          "form": "sindiyya",
+          "form_native": "سندية",
+          "gloss": "from Sindh",
+          "note": "Andalusi Arabic: the 'Sindhi' fruit, named after the region in today's Pakistan.",
+          "confidence": "medium"
+        },
+        {
+          "langs": [
+            "fr"
+          ],
+          "source_lang": "ar",
+          "form": "al-biṭṭīkha",
+          "form_native": "البطيخة",
+          "gloss": "the watermelon",
+          "note": "French pastèque came through Portuguese pateca from Arabic بطيخة.",
+          "confidence": "high"
+        },
+        {
+          "langs": [
+            "it"
+          ],
+          "source_lang": "grc",
+          "form": "angourion",
+          "gloss": "cucumber",
+          "confidence": "medium"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "sandía ← sindiyya (Andalusi Arabic)."
+        },
+        {
+          "a": "fr",
+          "b": "ar",
+          "type": "loan",
+          "note": "pastèque ← biṭṭīkha (بطيخة)! Your French and Arabic share this one."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent"
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Nothing beats cold watermelon in August.",
+            "fr": "Rien ne vaut une pastèque bien fraîche en août.",
+            "ar": "لا شيء أفضل من البطيخ البارد في أغسطس.",
+            "es": "No hay nada como una [sandía] fresquita en agosto.",
+            "ca": "No hi ha res com una [síndria] ben fresca a l'agost.",
+            "it": "Non c'è niente come l'[anguria] fresca ad agosto."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can I buy half a watermelon?",
+            "fr": "Je peux acheter une demi-pastèque ?",
+            "ar": "هل يمكنني شراء نصف بطيخة؟",
+            "es": "¿Puedo comprar media [sandía]?",
+            "ca": "Puc comprar mitja [síndria]?",
+            "it": "Posso comprare mezza [anguria]?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.spinach",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "gloss_en": "spinach",
+      "note": "Always plural in everyday use: las espinacas, els espinacs, gli spinaci, les épinards. Catalan's 'espinacs a la catalana' adds pine nuts and raisins — an Andalusi legacy.",
+      "forms": {
+        "en": {
+          "lemma": "spinach"
+        },
+        "fr": {
+          "lemma": "épinards",
+          "gender": "m",
+          "article": "les"
+        },
+        "ar": {
+          "lemma": "سبانخ",
+          "gender": "m",
+          "vocalized": "سَبَانِخ"
+        },
+        "es": {
+          "lemma": "espinacas",
+          "gender": "f",
+          "article": "las",
+          "ipa": "espiˈnakas",
+          "alt": [
+            "espinaca"
+          ]
+        },
+        "ca": {
+          "lemma": "espinacs",
+          "gender": "m",
+          "article": "els",
+          "ipa": "əspiˈnaks",
+          "alt": [
+            "espinac"
+          ]
+        },
+        "it": {
+          "lemma": "spinaci",
+          "gender": "m",
+          "article": "gli",
+          "ipa": "spiˈnaːtʃi"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "ar",
+          "form": "isbānākh",
+          "form_native": "إسباناخ",
+          "gloss": "spinach",
+          "note": "Arabic, from Persian aspanākh; spread to Europe through al-Andalus.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "espinaca ← isbānākh, close to سبانخ."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Gender flip: las espinacas (f) vs els espinacs (m), gli spinaci (m)."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Spinach with chickpeas is a typical dish from Seville.",
+            "fr": "Les épinards aux pois chiches sont un plat typique de Séville.",
+            "ar": "السبانخ بالحمص طبق نموذجي من إشبيلية.",
+            "es": "Las [espinacas] con garbanzos son un plato típico de Sevilla.",
+            "ca": "Els [espinacs] amb cigrons són un plat típic de Sevilla.",
+            "it": "Gli [spinaci] con i ceci sono un piatto tipico di Siviglia."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I buy frozen spinach because it lasts longer.",
+            "fr": "J'achète des épinards surgelés parce qu'ils se gardent plus longtemps.",
+            "ar": "أشتري السبانخ المجمدة لأنها تدوم أكثر.",
+            "es": "Compro [espinacas] congeladas porque duran más.",
+            "ca": "Compro [espinacs] congelats perquè duren més.",
+            "it": "Compro gli [spinaci] surgelati perché durano di più."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food.apricot",
+      "subtheme": "produce",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 1,
+      "gloss_en": "apricot",
+      "note": "A round trip: Latin 'praecoquum' went to Greek, then Arabic (al-barqūq), and came back to Europe with the Arabic article.",
+      "forms": {
+        "en": {
+          "lemma": "apricot"
+        },
+        "fr": {
+          "lemma": "abricot",
+          "gender": "m",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مشمش",
+          "gender": "m",
+          "vocalized": "مِشْمِش"
+        },
+        "es": {
+          "lemma": "albaricoque",
+          "gender": "m",
+          "article": "el",
+          "plural": "albaricoques",
+          "ipa": "alβaɾiˈkoke"
+        },
+        "ca": {
+          "lemma": "albercoc",
+          "gender": "m",
+          "article": "l'",
+          "plural": "albercocs",
+          "ipa": "əlβəɾˈkɔk"
+        },
+        "it": {
+          "lemma": "albicocca",
+          "gender": "f",
+          "article": "l'",
+          "plural": "albicocche",
+          "ipa": "albiˈkɔkka"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "ar",
+          "form": "al-barqūq",
+          "form_native": "البرقوق",
+          "gloss": "plum / apricot",
+          "note": "From Greek praikokion, Latin praecoquum 'early-ripening'. Latin → Greek → Arabic → back to Europe with the article al-.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "albaricoque ← al-barqūq. But careful: in modern Arabic برقوق means plum; apricot is مشمش."
+        },
+        {
+          "a": "ca",
+          "b": "fr",
+          "type": "cognate",
+          "note": "albercoc ~ abricot"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "Gender flip: el albaricoque (m) vs l'albicocca (f)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Apricots are only good in June and July.",
+            "fr": "Les abricots ne sont bons qu'en juin et juillet.",
+            "ar": "المشمش لا يكون جيدا إلا في يونيو ويوليو.",
+            "es": "Los [albaricoques] solo están buenos en junio y julio.",
+            "ca": "Els [albercocs] només són bons al juny i al juliol.",
+            "it": "Le [albicocche] sono buone solo a giugno e luglio."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Apricot jam is my favourite.",
+            "fr": "La confiture d'abricots, c'est ma préférée.",
+            "ar": "مربى المشمش هو المفضل لدي.",
+            "es": "La mermelada de [albaricoque] es mi favorita.",
+            "ca": "La melmelada d'[albercoc] és la meva preferida.",
+            "it": "La marmellata di [albicocche] è la mia preferita."
+          }
+        }
+      ]
+    }
+  ]
+}

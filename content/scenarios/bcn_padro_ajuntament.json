@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "bcn_padro_ajuntament",
+  "title_en": "Registering at the padró",
+  "emoji": "🏛️",
+  "context": "barcelona",
+  "langs": ["ca", "es"],
+  "theme": "admin",
+  "cefr": "A2",
+  "npc_role_en": "Civil servant at the Ajuntament's citizen service office (padró)",
+  "npc_voice": "female",
+  "setting_en": "Ten past nine, a numbered ticket in your hand. The office is calm and formal. The civil servant speaks with you as 'vostè' (usted), and expects the same back.",
+  "goal_en": "Register your address at the padró, with the correct documents and the formal 'vostè' register.",
+  "culture_note_en": "Registering on the 'padró municipal' (empadronament) is required for healthcare, schooling and many paperwork steps. Officials address adults with 'vostè', which is the Catalan equivalent of 'usted'. Using 'tu' feels rude here, even when you're used to Barcelona bars. Officials may start in Catalan and switch to Spanish if they see you struggle; both are fine, but the register is always formal.",
+  "key_phrases": [
+    {"text": {"ca": "Vinc a empadronar-me.", "es": "Vengo a empadronarme."}, "en": "I've come to register my address."},
+    {"text": {"ca": "Aquí tinc el passaport i el contracte de lloguer.", "es": "Aquí tengo el pasaporte y el contrato de alquiler."}, "en": "Here I have my passport and rental contract."},
+    {"text": {"ca": "Puc veure el formulari, si us plau?", "es": "¿Puedo ver el formulario, por favor?"}, "en": "Can I see the form, please?"},
+    {"text": {"ca": "Disculpi, no ho entenc.", "es": "Disculpe, no lo entiendo."}, "en": "Sorry, I don't understand."},
+    {"text": {"ca": "Haig de tornar amb el contracte?", "es": "¿Tengo que volver con el contrato?"}, "en": "Do I have to come back with the contract?"}
+  ],
+  "start": "greet",
+  "nodes": [
+    {"id": "greet", "speaker": "npc",
+     "text": {"ca": "Bon dia. En què li puc ajudar?", "es": "Buenos días. ¿En qué le puedo ayudar?"},
+     "en": "Good morning. How can I help you?",
+     "choices": [
+       {"text": {"ca": "Bon dia. Vinc a empadronar-me, si us plau.", "es": "Buenos días. Vengo a empadronarme, por favor."}, "en": "Good morning. I've come to register, please.", "next": "docs", "quality": "best", "feedback_en": "Correct and formal. 'Vinc' is 'je viens' (French 'je viens' too), and 'empadronar-me' is the reflexive verb you'll hear everywhere."},
+       {"text": {"ca": "Hola, vull empadronar-me. Tu què em dius?", "es": "Hola, quiero empadronarme. ¿Tú qué me dices?"}, "en": "Hi, I want to register. What do you tell me?", "next": "tu_repair", "quality": "wrong", "feedback_en": "Wrong register. 'Tu' is far too familiar with an official. Use 'vostè' and the polite forms."},
+       {"text": {"ca": "Hola, vinc per al padró.", "es": "Hola, vengo por el padrón."}, "en": "Hi, I'm here for the padró.", "next": "docs", "quality": "ok", "feedback_en": "Fine and clear, though 'vinc a empadronar-me' sounds more natural than 'per al'."}
+     ]},
+    {"id": "tu_repair", "speaker": "npc",
+     "text": {"ca": "Perdoni, pot repetir-ho? Parlem de vostè, si us plau.", "es": "Perdone, ¿puede repetirlo? Hablamos de usted, por favor."},
+     "en": "Sorry, could you repeat that? We use the formal 'vostè' here, please.",
+     "choices": [
+       {"text": {"ca": "Perdoni, tens raó. Vinc a empadronar-me.", "es": "Perdone, tiene razón. Vengo a empadronarme."}, "en": "Sorry, you're right. I've come to register.", "next": "docs", "quality": "best", "feedback_en": "Good repair. Apologising and switching to 'vostè' fixes the register. Note that 'tens' has to change to 'té' with vostè."}
+     ]},
+    {"id": "docs", "speaker": "npc",
+     "text": {"ca": "Perfecte. Té el passaport i el contracte de lloguer?", "es": "Perfecto. ¿Tiene el pasaporte y el contrato de alquiler?"},
+     "en": "Perfect. Do you have your passport and rental contract?",
+     "choices": [
+       {"text": {"ca": "Sí, aquí els tinc.", "es": "Sí, aquí los tengo."}, "en": "Yes, I have them here.", "next": "check", "quality": "best", "feedback_en": "Good. 'Tinc' is 'j'ai' and 'els' is 'les', which matters for plural objects in Catalan."},
+       {"text": {"ca": "Només tinc el passaport.", "es": "Solo tengo el pasaporte."}, "en": "I only have the passport.", "next": "no_contract", "quality": "wrong", "feedback_en": "Honest, but the office needs the contract too. Check your documents before you queue."}
+     ]},
+    {"id": "no_contract", "speaker": "npc",
+     "text": {"ca": "Aleshores haurà de tornar amb el contracte. Sense el contracte no puc fer el tràmit.", "es": "Entonces tendrá que volver con el contrato. Sin el contrato no puedo hacer el trámite."},
+     "en": "Then you'll have to come back with the contract. I can't process it without it.",
+     "choices": [
+       {"text": {"ca": "D'acord, gràcies. Torno demà.", "es": "De acuerdo, gracias. Vuelvo mañana."}, "en": "Okay, thanks. I'll come back tomorrow.", "next": "end_partial", "quality": "ok", "feedback_en": "Sensible. 'Demà' is 'demain', and you'll need the contract by then."}
+     ]},
+    {"id": "check", "speaker": "npc",
+     "text": {"ca": "Gràcies. Ha de signar aquí i aquí.", "es": "Gracias. Tiene que firmar aquí y aquí."},
+     "en": "Thank you. You have to sign here and here.",
+     "choices": [
+       {"text": {"ca": "Puc veure el formulari, si us plau?", "es": "¿Puedo ver el formulario, por favor?"}, "en": "Can I see the form, please?", "next": "sign", "quality": "best", "feedback_en": "Good. Asking to see documents is normal and polite."},
+       {"text": {"ca": "Sí, d'acord. Signo.", "es": "Vale. Firmo."}, "en": "Yes, okay. I'll sign.", "next": "sign", "quality": "ok", "feedback_en": "Fine. 'Vale' is Castilian, but the official will accept it. 'D'acord' is the Catalan word."}
+     ]},
+    {"id": "sign", "speaker": "npc",
+     "text": {"ca": "Aquí té el formulari. Revisi les dades, si us plau.", "es": "Aquí tiene el formulario. Revise los datos, por favor."},
+     "en": "Here's the form. Please check the details.",
+     "choices": [
+       {"text": {"ca": "Tot correcte. Ho signo ara mateix.", "es": "Todo correcto. Lo firmo ahora mismo."}, "en": "All correct. I'll sign it right now.", "next": "end_ok", "quality": "best", "feedback_en": "Careful reading pays off. 'Ara mateix' is 'tout de suite'."},
+       {"text": {"ca": "Disculpi, no ho entenc. És això?", "es": "Disculpe, no lo entiendo. ¿Es esto?"}, "en": "Sorry, I don't understand it. Is this it?", "next": "end_ok", "quality": "ok", "feedback_en": "A good question. Asking 'és això?' is clear, and the clerk will explain."}
+     ]},
+    {"id": "end_ok", "speaker": "npc",
+     "text": {"ca": "Perfecte. Ja està. Aviat rebrà la confirmació per correu.", "es": "Perfecto. Ya está. Pronto recibirá la confirmación por correo."},
+     "en": "Perfect. That's it. You'll receive the confirmation by email soon.",
+     "outcome": "success"},
+    {"id": "end_partial", "speaker": "npc",
+     "text": {"ca": "Fins demà, doncs.", "es": "Hasta mañana, pues."},
+     "en": "See you tomorrow, then.",
+     "outcome": "partial"}
+  ]
+}

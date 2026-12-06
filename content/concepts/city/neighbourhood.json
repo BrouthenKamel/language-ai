@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "theme": "city",
+  "concepts": [
+    {
+      "id": "city.neighbourhood",
+      "subtheme": "neighbourhood",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🏘️",
+      "gloss_en": "neighbourhood, district",
+      "packs": ["flat_hunt"],
+      "note": "Barcelona neighbourhoods (barris) have their own identity: Gràcia, El Born, Poble-sec. Ask 'Quin barri és?' to start a conversation.",
+      "forms": {
+        "en": {"lemma": "neighbourhood"},
+        "fr": {"lemma": "quartier", "gender": "m", "article": "le"},
+        "ar": {"lemma": "حي", "vocalized": "حَيّ", "gender": "m"},
+        "es": {"lemma": "barrio", "gender": "m", "article": "el", "plural": "barrios", "ipa": "ˈbaɾjo"},
+        "ca": {"lemma": "barri", "gender": "m", "article": "el", "plural": "barris", "ipa": "ˈbaɾi"},
+        "it": {"lemma": "quartiere", "gender": "m", "article": "il", "plural": "quartieri", "ipa": "kwarˈtjɛːre"}
+      },
+      "etymology": [
+        {"langs": ["es"], "source_lang": "ar", "form": "barrī", "form_native": "بَرِّيّ", "gloss": "outer, outskirts", "note": "Spanish barrio is thought to come from Arabic barrī, 'outside, outer part of the town'. Your Arabic word for neighbourhood is حي, a different root.", "confidence": "medium"}
+      ],
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "barrio / barri: same word, Catalan spelling."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'quartiere' comes from the Latin word for a quarter. Don't expect the Arabic root in Italian."},
+        {"a": "es", "b": "ar", "type": "divergent", "note": "Spanish 'barrio' comes from Arabic barrī (outskirts). Your Arabic حي is a different root, so the two words don't match."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I live in a quiet neighbourhood, near the park.",
+          "fr": "J'habite dans un quartier calme, près du parc.",
+          "ar": "أسكن في حيّ هادئ قريب من الحديقة.",
+          "es": "Vivo en un [barrio] tranquilo, cerca del parque.",
+          "ca": "Visc en un [barri] tranquil, a prop del parc.",
+          "it": "Abito in un [quartiere] tranquillo, vicino al parco."}},
+        {"register": "informal", "text": {
+          "en": "Which neighbourhood are you looking at for the flat?",
+          "fr": "Dans quel quartier tu cherches un appartement ?",
+          "ar": "في أي حيّ تبحث عن شقة؟",
+          "es": "¿En qué [barrio] estás buscando piso?",
+          "ca": "En quin [barri] estàs buscant pis?",
+          "it": "In quale [quartiere] stai cercando casa?"}}
+      ]
+    },
+    {
+      "id": "city.old_town",
+      "subtheme": "neighbourhood",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🏰",
+      "gloss_en": "old town",
+      "packs": [],
+      "note": "Trap: Spanish 'casco' also means a helmet (casco de moto) and a ship's hull. In Barcelona 'centre històric' is the Catalan term used on signs.",
+      "forms": {
+        "en": {"lemma": "old town"},
+        "fr": {"lemma": "vieille ville", "gender": "f", "article": "la"},
+        "ar": {"lemma": "المدينة القديمة", "vocalized": "اَلْمَدِينَة الْقَدِيمَة", "gender": "f"},
+        "es": {"lemma": "casco antiguo", "gender": "m", "article": "el", "plural": "cascos antiguos", "ipa": "ˈkasko anˈtiɣwo"},
+        "ca": {"lemma": "centre històric", "gender": "m", "article": "el", "plural": "centres històrics", "ipa": "ˈsɛntɾə isˈtɔɾik"},
+        "it": {"lemma": "centro storico", "gender": "m", "article": "il", "plural": "centri storici", "ipa": "ˈtʃɛntro ˈstɔːriko"}
+      },
+      "links": [
+        {"a": "ca", "b": "it", "type": "cognate", "note": "centre / centro: same Latin root (centrum)."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'casco antiguo' and Catalan 'centre històric' are different constructions. Don't translate 'casco' into Catalan."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I love walking around the old town.",
+          "fr": "J'adore me promener dans la vieille ville.",
+          "ar": "أحب التجول في المدينة القديمة.",
+          "es": "Me encanta pasear por el [casco antiguo] de la ciudad.",
+          "ca": "M'encanta passejar pel [centre històric] de la ciutat.",
+          "it": "Mi piace passeggiare nel [centro storico] della città."}},
+        {"register": "neutral", "text": {
+          "en": "Most of the bars are in the old town near the cathedral.",
+          "fr": "La plupart des bars sont dans la vieille ville, près de la cathédrale.",
+          "ar": "معظم الحانات في المدينة القديمة قرب الكاتدرائية.",
+          "es": "La mayoría de los bares están en el [casco antiguo], cerca de la catedral.",
+          "ca": "La majoria dels bars són al [centre històric], a prop de la catedral.",
+          "it": "La maggior parte dei bar si trova nel [centro storico], vicino alla cattedrale."}}
+      ]
+    },
+    {
+      "id": "city.neighbour",
+      "subtheme": "neighbourhood",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🤝",
+      "gloss_en": "neighbour",
+      "packs": ["flat_hunt"],
+      "note": "Greeting neighbours in the stairwell or on the street is normal in Spain and Italy. 'Buenos días' and 'buongiorno' are enough to start.",
+      "forms": {
+        "en": {"lemma": "neighbour"},
+        "fr": {"lemma": "voisin", "gender": "m", "article": "le"},
+        "ar": {"lemma": "جار", "vocalized": "جَار", "gender": "m"},
+        "es": {"lemma": "vecino", "gender": "m", "article": "el", "plural": "vecinos", "ipa": "beˈθino", "alt": ["vecina"]},
+        "ca": {"lemma": "veí", "gender": "m", "article": "el", "plural": "veïns", "ipa": "bəˈi"},
+        "it": {"lemma": "vicino", "gender": "m", "article": "il", "plural": "vicini", "ipa": "viˈtʃino"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "vecino / veí: both from Latin vicinus."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "vecino ~ voisin: both from Latin vicinus."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "My neighbour always says hello in the morning.",
+          "fr": "Mon voisin me salue toujours le matin.",
+          "ar": "جاري يحييني دائماً في الصباح.",
+          "es": "Mi [vecino] siempre me saluda por la mañana.",
+          "ca": "El meu [veí] sempre em saluda al matí.",
+          "it": "Il mio [vicino] mi saluda sempre la mattina."}},
+        {"register": "informal", "text": {
+          "en": "The neighbours downstairs are very friendly.",
+          "fr": "Les voisins du dessous sont très sympas.",
+          "ar": "الجيران في الطابق السفلي لطفاء جداً.",
+          "es": "Los [vecinos] de abajo son muy simpáticos.",
+          "ca": "Els [veïns] de sota són molt simpàtics.",
+          "it": "I [vicini] di sotto sono molto simpatici."}}
+      ]
+    },
+    {
+      "id": "city.area",
+      "subtheme": "neighbourhood",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🗺️",
+      "gloss_en": "area, zone",
+      "packs": ["flat_hunt"],
+      "note": "Use 'zona' for a general area. Use 'barrio' for a named district. 'Zona' is also used for a 'zona azul' (paid parking).",
+      "forms": {
+        "en": {"lemma": "area"},
+        "fr": {"lemma": "zone", "gender": "f", "article": "la"},
+        "ar": {"lemma": "منطقة", "vocalized": "مِنْطَقَة", "gender": "f"},
+        "es": {"lemma": "zona", "gender": "f", "article": "la", "plural": "zonas", "ipa": "ˈθona"},
+        "ca": {"lemma": "zona", "gender": "f", "article": "la", "plural": "zones", "ipa": "ˈzona"},
+        "it": {"lemma": "zona", "gender": "f", "article": "la", "plural": "zone", "ipa": "ˈdzona"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "zona is the same word in Spanish and Italian."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "zona ~ zone."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Which area do you live in, exactly?",
+          "fr": "Tu habites dans quelle zone, exactement ?",
+          "ar": "في أي منطقة تسكن بالضبط؟",
+          "es": "¿En qué [zona] vives, exactamente?",
+          "ca": "En quina [zona] vius, exactament?",
+          "it": "In quale [zona] abiti, esattamente?"}},
+        {"register": "neutral", "text": {
+          "en": "This area is cheaper than the centre, but well connected.",
+          "fr": "Cette zone est moins chère que le centre, mais bien desservie.",
+          "ar": "هذه المنطقة أرخص من وسط المدينة، لكنها متصلة جيداً بالمواصلات.",
+          "es": "Esta [zona] es más barata que el centro, pero está bien comunicada.",
+          "ca": "Aquesta [zona] és més barata que el centre, però està ben comunicada.",
+          "it": "Questa [zona] costa meno del centro, ma è ben collegata."}}
+      ]
+    },
+    {
+      "id": "city.noise",
+      "subtheme": "neighbourhood",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔊",
+      "gloss_en": "noise",
+      "packs": ["flat_hunt"],
+      "note": "Ask about noise before you sign a flat: 'Hay mucho ruido por la noche?' Noise complaints go to the building administrator.",
+      "forms": {
+        "en": {"lemma": "noise"},
+        "fr": {"lemma": "bruit", "gender": "m", "article": "le"},
+        "ar": {"lemma": "ضجيج", "vocalized": "ضَجِيج", "gender": "m"},
+        "es": {"lemma": "ruido", "gender": "m", "article": "el", "plural": "ruidos", "ipa": "ˈrwiðo"},
+        "ca": {"lemma": "soroll", "gender": "m", "article": "el", "plural": "sorolls", "ipa": "suˈɾoʎ"},
+        "it": {"lemma": "rumore", "gender": "m", "article": "il", "plural": "rumori", "ipa": "ruˈmore"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'ruido' and Italian 'rumore' are different words. 'Rumore' is also 'rumour'."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan 'soroll' and Spanish 'ruido' are different words. Use 'soroll' in Catalan."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The noise from the building work keeps me awake.",
+          "fr": "Le bruit des travaux m'empêche de dormir.",
+          "ar": "ضجيج أعمال البناء يمنعني من النوم.",
+          "es": "El [ruido] de la obra no me deja dormir.",
+          "ca": "El [soroll] de les obres no em deixa dormir.",
+          "it": "Il [rumore] dei lavori non mi fa dormire."}},
+        {"register": "neutral", "text": {
+          "en": "Is it noisy at night on this street?",
+          "fr": "Est-ce qu'il y a du bruit la nuit dans cette rue ?",
+          "ar": "هل يوجد ضجيج ليلاً في هذا الشارع؟",
+          "es": "¿Hay mucho [ruido] por la noche en esta calle?",
+          "ca": "Hi ha molt [soroll] a la nit en aquest carrer?",
+          "it": "C'è molto [rumore] di notte in questa via?"}}
+      ]
+    },
+    {
+      "id": "city.traffic",
+      "subtheme": "neighbourhood",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🚗",
+      "gloss_en": "traffic",
+      "packs": [],
+      "note": "Catalan 'trànsit' is the everyday word for traffic. Spanish 'tráfico' is the same as Italian 'traffico'.",
+      "forms": {
+        "en": {"lemma": "traffic"},
+        "fr": {"lemma": "circulation", "gender": "f", "article": "la"},
+        "ar": {"lemma": "حركة المرور", "vocalized": "حَرَكَة الْمُرُور", "gender": "f"},
+        "es": {"lemma": "tráfico", "gender": "m", "article": "el", "plural": "tráficos", "ipa": "ˈtɾafiko"},
+        "ca": {"lemma": "trànsit", "gender": "m", "article": "el", "plural": "trànsits", "ipa": "ˈtɾansit"},
+        "it": {"lemma": "traffico", "gender": "m", "article": "il", "plural": "traffici", "ipa": "ˈtraffiko"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "tráfico / traffico: same word."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Catalan 'trànsit' is a different word from Spanish 'tráfico'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There is a lot of traffic on this street at eight.",
+          "fr": "Il y a beaucoup de circulation dans cette rue à huit heures.",
+          "ar": "هناك حركة مرور كثيفة في هذا الشارع في الثامنة.",
+          "es": "Hay mucho [tráfico] en esta calle a las ocho.",
+          "ca": "Hi ha molt [trànsit] en aquest carrer a les vuit.",
+          "it": "C'è molto [traffico] in questa via alle otto."}},
+        {"register": "neutral", "text": {
+          "en": "The traffic is terrible near the station in the afternoon.",
+          "fr": "La circulation est terrible près de la gare l'après-midi.",
+          "ar": "حركة المرور سيئة جداً قرب المحطة بعد الظهر.",
+          "es": "El [tráfico] es horrible cerca de la estación por la tarde.",
+          "ca": "El [trànsit] és horrible a prop de l'estació a la tarda.",
+          "it": "Il [traffico] è terribile vicino alla stazione nel pomeriggio."}}
+      ]
+    },
+    {
+      "id": "city.bins",
+      "subtheme": "neighbourhood",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "♻️",
+      "gloss_en": "rubbish bins, recycling bins",
+      "packs": ["flat_hunt"],
+      "note": "In Spain and Italy many cities separate waste: yellow for plastic, blue for paper, green for glass. Check the labels before you throw things away.",
+      "forms": {
+        "en": {"lemma": "bin"},
+        "fr": {"lemma": "poubelle", "gender": "f", "article": "la"},
+        "ar": {"lemma": "حاوية", "vocalized": "حَاوِيَة", "gender": "f"},
+        "es": {"lemma": "contenedor", "gender": "m", "article": "el", "plural": "contenedores", "ipa": "kontenedoɾ"},
+        "ca": {"lemma": "contenidor", "gender": "m", "article": "el", "plural": "contenidors", "ipa": "kɔntənidɔ"},
+        "it": {"lemma": "cassonetto", "gender": "m", "article": "il", "plural": "cassonetti", "ipa": "kassoˈnetto"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "contenedor / contenidor: same word, Catalan spelling."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'cassonetto' is a different word from Spanish 'contenedor'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The recycling bins are at the end of the street.",
+          "fr": "Les poubelles de tri sont au bout de la rue.",
+          "ar": "حاويات إعادة التدوير في آخر الشارع.",
+          "es": "Los [contenedores] de reciclaje están al final de la calle.",
+          "ca": "Els [contenidors] de reciclatge són al final del carrer.",
+          "it": "I [cassonetti] per la raccolta differenziata sono in fondo alla via."}},
+        {"register": "informal", "text": {
+          "en": "Put the bag in the bin on the corner, not on the street.",
+          "fr": "Mets le sac dans la poubelle au coin, pas dans la rue.",
+          "ar": "ضع الكيس في الحاوية عند الزاوية، لا في الشارع.",
+          "es": "Deja la bolsa en el [contenedor] de la esquina, no en la calle.",
+          "ca": "Deixa la bossa al [contenidor] de la cantonada, no al carrer.",
+          "it": "Metti il sacco nel [cassonetto] all'angolo, non per strada."}}
+      ]
+    },
+    {
+      "id": "city.pavement",
+      "subtheme": "neighbourhood",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🚶‍♀️",
+      "gloss_en": "pavement, sidewalk",
+      "packs": ["first_72h"],
+      "note": "In Spain 'acera' is the pavement and 'aceras' are often narrow. Parking on the pavement is fined in most cities.",
+      "forms": {
+        "en": {"lemma": "pavement"},
+        "fr": {"lemma": "trottoir", "gender": "m", "article": "le"},
+        "ar": {"lemma": "رصيف", "vocalized": "رَصِيف", "gender": "m"},
+        "es": {"lemma": "acera", "gender": "f", "article": "la", "plural": "aceras", "ipa": "aˈθeɾa"},
+        "ca": {"lemma": "vorera", "gender": "f", "article": "la", "plural": "voreres", "ipa": "buˈɾeɾə"},
+        "it": {"lemma": "marciapiede", "gender": "m", "article": "il", "plural": "marciapiedi", "ipa": "maɾtʃaˈpjɛde"}
+      },
+      "etymology": [
+        {"langs": ["it"], "source_lang": "fr", "form": "marchepied", "gloss": "footboard, step", "note": "Italian marciapiede comes from French marchepied (a step or footboard).", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "it", "b": "fr", "type": "loan", "note": "marciapiede is borrowed from French. The French word trottoir is a different word, but the Italian one came from French marchepied."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'acera' and Catalan 'vorera' are different words. Use 'vorera' in Catalan."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Don't park on the pavement, you could get a fine.",
+          "fr": "Ne te gare pas sur le trottoir, tu peux avoir une amende.",
+          "ar": "لا تركن السيارة على الرصيف، فقد تُغَرَّم.",
+          "es": "No aparques el coche en la [acera], que te pueden multar.",
+          "ca": "No aparquis el cotxe a la [vorera], que et poden multar.",
+          "it": "Non parcheggiare sul [marciapiede], ti possono multare."}},
+        {"register": "neutral", "text": {
+          "en": "The pavement is too narrow for a pushchair here.",
+          "fr": "Le trottoir est trop étroit pour une poussette ici.",
+          "ar": "الرصيف ضيق جداً على عربة الأطفال هنا.",
+          "es": "La [acera] es demasiado estrecha para un carrito de bebé aquí.",
+          "ca": "La [vorera] és massa estreta per a un cotxet aquí.",
+          "it": "Il [marciapiede] è troppo stretto per un passeggino qui."}}
+      ]
+    }
+  ]
+}

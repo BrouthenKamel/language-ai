@@ -1,0 +1,925 @@
+{
+  "schema_version": 1,
+  "theme": "uni",
+  "concepts": [
+    {
+      "id": "uni.enrolment",
+      "subtheme": "enrolment",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "📝",
+      "gloss_en": "enrolment (signing up for the academic year)",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "You enrol again every academic year, so the word comes up in week one and every September. Italians say 'immatricolarsi' for your very first enrolment. In Spain 'matrícula' is also the number plate of a car, so context matters.",
+      "forms": {
+        "en": {
+          "lemma": "enrolment"
+        },
+        "fr": {
+          "lemma": "inscription",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "تسجيل",
+          "vocalized": "تَسْجِيل",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "matrícula",
+          "gender": "f",
+          "article": "la",
+          "plural": "matrículas",
+          "ipa": "maˈtɾikula"
+        },
+        "ca": {
+          "lemma": "matrícula",
+          "gender": "f",
+          "article": "la",
+          "plural": "matrícules",
+          "ipa": "məˈtɾikulə"
+        },
+        "it": {
+          "lemma": "iscrizione",
+          "gender": "f",
+          "article": "l'",
+          "plural": "iscrizioni",
+          "ipa": "iskriˈtsjone"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca"
+          ],
+          "source_lang": "la",
+          "form": "matricula",
+          "gloss": "register, roll (a list of enrolled members)",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es matrícula does not mean fr 'matricule' (a staff or ID number). Say 'inscription' in French, and 'matrícula' in Spanish."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish and Catalan use the Latin 'matrícula', Italian uses 'iscrizione'. Don't expect a match."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "iscrizione ~ inscription, both from Latin inscribere."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I already enrolled online, on the university website.",
+            "fr": "Je me suis déjà inscrit en ligne, sur le site de la fac.",
+            "ar": "لقد سجّلت بالفعل عبر الإنترنت على موقع الجامعة.",
+            "es": "Ya he hecho la [matrícula] por internet.",
+            "ca": "Ja he fet la [matrícula] per internet.",
+            "it": "Ho già fatto l'[iscrizione] online."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The enrolment deadline is this Friday.",
+            "fr": "La date limite d'inscription est vendredi.",
+            "ar": "آخر موعد للتسجيل هذا الجمعة.",
+            "es": "El plazo de [matrícula] termina este viernes.",
+            "ca": "El termini de [matrícula] acaba divendres.",
+            "it": "La scadenza per l'[iscrizione] è venerdì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.degree",
+      "subtheme": "enrolment",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🎓",
+      "gloss_en": "degree programme (the course of study you enrol on)",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Spanish 'carrera' means degree programme (never 'career'). Colloquially you'll also hear 'la carrera de Derecho'. Careful with the old-system 'licenciatura' (5 years) and the new 'grado' (4 years). The French 'licence' is a 3-year bachelor.",
+      "forms": {
+        "en": {
+          "lemma": "degree programme"
+        },
+        "fr": {
+          "lemma": "licence",
+          "gender": "f",
+          "article": "la",
+          "alt": [
+            "formation"
+          ]
+        },
+        "ar": {
+          "lemma": "برنامج دراسي",
+          "vocalized": "بَرْنَامَج دِرَاسِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "carrera",
+          "gender": "f",
+          "article": "la",
+          "plural": "carreras",
+          "ipa": "kaˈreɾa",
+          "alt": [
+            "grado"
+          ]
+        },
+        "ca": {
+          "lemma": "grau",
+          "gender": "m",
+          "article": "el",
+          "plural": "graus",
+          "ipa": "ˈɡɾau"
+        },
+        "it": {
+          "lemma": "corso di laurea",
+          "gender": "m",
+          "article": "il",
+          "plural": "corsi di laurea",
+          "ipa": "ˈkorso di lauˈrea"
+        }
+      },
+      "etymology": [],
+      "links": [
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "es 'carrera' = degree programme. en 'career' = carrera profesional, so 'mi carrera' means 'my degree' here, not 'my career'."
+        },
+        {
+          "a": "fr",
+          "b": "es",
+          "type": "false_friend",
+          "note": "fr 'licence' is a 3-year bachelor, es 'licencia' means permit or licence. Use 'grado' or 'carrera' in Spanish."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "it 'laurea' is a degree of any level, fr 'licence' is one level only."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "What degree programme are you doing?",
+            "fr": "Tu fais quelle licence ?",
+            "ar": "في أي برنامج دراسي أنت؟",
+            "es": "¿Qué [carrera] estás haciendo?",
+            "ca": "Quin [grau] estàs fent?",
+            "it": "Che [corso di laurea] stai facendo?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "My degree programme is three years long.",
+            "fr": "Ma licence dure trois ans.",
+            "ar": "مدة برنامجي الدراسي ثلاث سنوات.",
+            "es": "Mi [carrera] dura cuatro años.",
+            "ca": "El meu [grau] dura quatre anys.",
+            "it": "Il mio [corso di laurea] dura tre anni."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.credit",
+      "subtheme": "enrolment",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🔢",
+      "gloss_en": "credit (unit of study load, e.g. ECTS)",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Your degree is a number of credits. One ECTS is roughly 25–30 hours of work. Students talk about 'créditos' or 'crèdits' to mean how much they've passed, so a module 'vale seis créditos' is worth six. The Italian unit is the 'CFU' (crediti formativi universitari).",
+      "forms": {
+        "en": {
+          "lemma": "credit"
+        },
+        "fr": {
+          "lemma": "crédit",
+          "gender": "m",
+          "article": "le",
+          "plural": "crédits",
+          "alt": [
+            "ECTS"
+          ]
+        },
+        "ar": {
+          "lemma": "ساعة معتمدة",
+          "vocalized": "سَاعَة مُعْتَمَدَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "crédito",
+          "gender": "m",
+          "article": "el",
+          "plural": "créditos",
+          "ipa": "ˈkɾeðito",
+          "alt": [
+            "ECTS"
+          ]
+        },
+        "ca": {
+          "lemma": "crèdit",
+          "gender": "m",
+          "article": "el",
+          "plural": "crèdits",
+          "ipa": "ˈkɾɛdit",
+          "alt": [
+            "ECTS"
+          ]
+        },
+        "it": {
+          "lemma": "credito",
+          "gender": "m",
+          "article": "il",
+          "plural": "crediti",
+          "ipa": "ˈkrɛːdito",
+          "alt": [
+            "CFU"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "creditum",
+          "gloss": "a loan, something entrusted (on trust)",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "crédito ~ crédit; in French uni talk it means the ECTS unit."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "crédito ~ credito. In Italy the uni unit is 'crediti' (CFU), not 'credito'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I still need twelve credits to graduate.",
+            "fr": "Il me manque encore douze crédits pour finir.",
+            "ar": "ما زلت أحتاج إلى اثنتي عشرة ساعة معتمدة لأتخرج.",
+            "es": "Me faltan doce [créditos] para graduarme.",
+            "ca": "Em falten dotze [crèdits] per graduar-me.",
+            "it": "Mi mancano dodici [crediti] per laurearmi."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This module is worth six ECTS credits.",
+            "fr": "Ce cours vaut six crédits ECTS.",
+            "ar": "هذه المادة تساوي ست ساعات معتمدة.",
+            "es": "Esta asignatura vale seis [créditos] ECTS.",
+            "ca": "Aquesta assignatura val sis [crèdits] ECTS.",
+            "it": "Questo corso vale sei [crediti] formativi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.secretariat",
+      "subtheme": "enrolment",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🗂️",
+      "gloss_en": "student administration office (the secretariat)",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "The 'secretaría' handles enrolment, certificates and student paperwork. Many things can be requested online first, so check the website before you queue. Careful: in Spanish 'secretaria' (no accent) is a secretary, the person. The office is 'secretaría'.",
+      "forms": {
+        "en": {
+          "lemma": "student administration office"
+        },
+        "fr": {
+          "lemma": "secrétariat",
+          "gender": "m",
+          "article": "le",
+          "plural": "secrétariats"
+        },
+        "ar": {
+          "lemma": "قسم شؤون الطلاب",
+          "vocalized": "قِسْم شُؤُون الطُّلَّاب",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "secretaría",
+          "gender": "f",
+          "article": "la",
+          "plural": "secretarías",
+          "ipa": "sekɾetaˈɾia",
+          "alt": [
+            "oficina de alumnos"
+          ]
+        },
+        "ca": {
+          "lemma": "secretaria",
+          "gender": "f",
+          "article": "la",
+          "plural": "secretaries",
+          "ipa": "səkɾəˈtaɾiə"
+        },
+        "it": {
+          "lemma": "segreteria",
+          "gender": "f",
+          "article": "la",
+          "plural": "segreterie",
+          "ipa": "segreteˈria",
+          "alt": [
+            "segreteria studenti"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "la",
+          "form": "secretarium",
+          "gloss": "a private room, a secret place",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "secretaría ~ secrétariat, both from Latin secretarium."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "secretaría ~ segreteria. Italian 'segretaria' is the person, the office is 'segreteria'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I have to go to the office for a certificate.",
+            "fr": "Je dois aller au secrétariat chercher une attestation.",
+            "ar": "عليّ أن أذهب إلى القسم للحصول على شهادة.",
+            "es": "Tengo que ir a la [secretaría] a por un certificado.",
+            "ca": "He d'anar a la [secretaria] a buscar un certificat.",
+            "it": "Devo andare in [segreteria] a prendere un certificato."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The office opens from nine to one.",
+            "fr": "Le secrétariat ouvre de neuf heures à treize heures.",
+            "ar": "يفتح القسم من التاسعة إلى الواحدة.",
+            "es": "La [secretaría] abre de nueve a una.",
+            "ca": "La [secretaria] obre de nou a una.",
+            "it": "La [segreteria] apre dalle nove all'una."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.timetable",
+      "subtheme": "enrolment",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🗓️",
+      "gloss_en": "timetable (class schedule)",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Rooms often change in week one, so check the timetable again before you walk to a lecture. In French uni talk you'll hear 'emploi du temps', not 'horaire' (which is a train timetable). Italians say 'orario delle lezioni'.",
+      "forms": {
+        "en": {
+          "lemma": "timetable"
+        },
+        "fr": {
+          "lemma": "emploi du temps",
+          "gender": "m",
+          "article": "l'",
+          "plural": "emplois du temps"
+        },
+        "ar": {
+          "lemma": "جدول الدراسة",
+          "vocalized": "جَدْوَل اَلدِّرَاسَة",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "horario",
+          "gender": "m",
+          "article": "el",
+          "plural": "horarios",
+          "ipa": "oˈɾaɾjo"
+        },
+        "ca": {
+          "lemma": "horari",
+          "gender": "m",
+          "article": "l'",
+          "plural": "horaris",
+          "ipa": "uˈɾaɾi"
+        },
+        "it": {
+          "lemma": "orario",
+          "gender": "m",
+          "article": "l'",
+          "plural": "orari",
+          "ipa": "oˈrarjo",
+          "alt": [
+            "orario delle lezioni"
+          ]
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it"
+          ],
+          "source_lang": "la",
+          "form": "horarium",
+          "gloss": "relating to the hours",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "horario ~ orario, both from Latin horarium."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "fr 'horaire' is a timetable too, but usually for trains or work hours. For classes say 'emploi du temps'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Do you already have your timetable?",
+            "fr": "Tu as déjà ton emploi du temps ?",
+            "ar": "هل حصلت على جدول دراستك بعد؟",
+            "es": "¿Ya tienes el [horario] de clases?",
+            "ca": "Ja tens l'[horari] de classes?",
+            "it": "Hai già l'[orario] delle lezioni?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The timetable changes a lot in the first week.",
+            "fr": "L'emploi du temps change beaucoup la première semaine.",
+            "ar": "يتغيّر الجدول كثيرًا في الأسبوع الأول.",
+            "es": "El [horario] cambia mucho en la primera semana.",
+            "ca": "L'[horari] canvia molt la primera setmana.",
+            "it": "L'[orario] cambia molto nella prima settimana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.tuition_fees",
+      "subtheme": "enrolment",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "💶",
+      "gloss_en": "tuition fees (what you pay to enrol)",
+      "packs": [],
+      "note": "Public universities in Spain set fees each year by region, usually modest. In Italy the fees depend on your family income (ISEE), so bring your declaration. In both countries you pay before the enrolment is confirmed.",
+      "forms": {
+        "en": {
+          "lemma": "tuition fees"
+        },
+        "fr": {
+          "lemma": "frais d'inscription"
+        },
+        "ar": {
+          "lemma": "رسوم التسجيل",
+          "vocalized": "رُسُوم اَلتَّسْجِيل"
+        },
+        "es": {
+          "lemma": "tasas de matrícula",
+          "ipa": "ˈtasas ðe maˈtɾikula"
+        },
+        "ca": {
+          "lemma": "taxes de matrícula",
+          "ipa": "ˈtaksəs də məˈtɾikulə"
+        },
+        "it": {
+          "lemma": "tasse universitarie",
+          "ipa": "ˈtasse univeɾsiˈtarje"
+        }
+      },
+      "etymology": [],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "tasas ~ tasse, both from Latin taxa."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Have you already paid the tuition fees?",
+            "fr": "Tu as déjà payé les frais d'inscription ?",
+            "ar": "هل دفعت رسوم التسجيل بعد؟",
+            "es": "¿Ya has pagado las [tasas de matrícula]?",
+            "ca": "Ja has pagat les [taxes de matrícula]?",
+            "it": "Hai già pagato le [tasse universitarie]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Tuition fees are paid before the classes start.",
+            "fr": "Les frais d'inscription se paient avant le début des cours.",
+            "ar": "تُدْفَع رسوم التسجيل قبل بداية الدروس.",
+            "es": "Las [tasas de matrícula] se pagan antes de empezar las clases.",
+            "ca": "Les [taxes de matrícula] es paguen abans de començar les classes.",
+            "it": "Le [tasse universitarie] si pagano prima dell'inizio delle lezioni."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.enrol",
+      "subtheme": "enrolment",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "✍️",
+      "gloss_en": "to enrol (sign yourself up for a programme)",
+      "packs": [
+        "campus_week1"
+      ],
+      "note": "Spanish and Catalan use the reflexive form: 'me matriculé', 'm'he matriculat'. Italian uses 'iscriversi' the same way. Don't drop the pronoun.",
+      "forms": {
+        "en": {
+          "lemma": "to enrol"
+        },
+        "fr": {
+          "lemma": "s'inscrire"
+        },
+        "ar": {
+          "lemma": "تسجل",
+          "vocalized": "تَسَجَّلَ"
+        },
+        "es": {
+          "lemma": "matricularse",
+          "ipa": "matikuˈlaɾse"
+        },
+        "ca": {
+          "lemma": "matricular-se",
+          "ipa": "məkɾikuˈlaɾsə"
+        },
+        "it": {
+          "lemma": "iscriversi",
+          "ipa": "iskriˈvɛrsi"
+        }
+      },
+      "etymology": [],
+      "links": [
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "iscriversi ~ s'inscrire, both from Latin inscribere."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Spanish has the 'matrícula' root, French has 'inscrire'. Don't translate word for word."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I enrolled in a languages programme last week.",
+            "fr": "Je me suis inscrit dans un cursus de langues la semaine dernière.",
+            "ar": "سجّلت في برنامج للغات الأسبوع الماضي.",
+            "es": "Me he [matriculado] en Filología Inglesa.",
+            "ca": "M'he [matriculat] a Filologia Anglesa.",
+            "it": "Mi sono [iscritto] a Lingue e letterature straniere."
+          }
+        },
+        {
+          "register": "formal",
+          "text": {
+            "en": "You have to enrol before Friday.",
+            "fr": "Vous devez vous inscrire avant vendredi.",
+            "ar": "يجب أن تسجّل قبل يوم الجمعة.",
+            "es": "Tiene que [matricularse] antes del viernes.",
+            "ca": "Ha de [matricular-se] abans de divendres.",
+            "it": "Deve [iscriversi] entro venerdì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.drop_out",
+      "subtheme": "enrolment",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🚪",
+      "gloss_en": "to withdraw from a module or course",
+      "packs": [],
+      "note": "Dropping a module is often possible until a set date, usually in autumn or spring. After that you're stuck and it counts as a fail. Ask the secretaría before you decide, because the deadline is strict.",
+      "forms": {
+        "en": {
+          "lemma": "to withdraw from a module"
+        },
+        "fr": {
+          "lemma": "se désinscrire"
+        },
+        "ar": {
+          "lemma": "انسحب",
+          "vocalized": "اِنْسَحَبَ"
+        },
+        "es": {
+          "lemma": "darse de baja",
+          "ipa": "ˈdaɾse ðe ˈβaxa"
+        },
+        "ca": {
+          "lemma": "donar-se de baixa",
+          "ipa": "duˈnaɾsə ðə ˈbaʃə"
+        },
+        "it": {
+          "lemma": "ritirarsi",
+          "ipa": "ritiˈrarsi"
+        }
+      },
+      "etymology": [],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "darse de baja (literally 'give yourself a discharge') vs ritirarsi. Different roots, same idea."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I want to withdraw from one of the modules.",
+            "fr": "Je veux me désinscrire d'un cours.",
+            "ar": "أريد أن أنسحب من إحدى المواد.",
+            "es": "Quiero [darme de baja] de una asignatura.",
+            "ca": "Vull [donar-me de baixa] d'una assignatura.",
+            "it": "Voglio [ritirarmi] da un corso."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "You can withdraw until the thirtieth of November.",
+            "fr": "Tu peux te désinscrire jusqu'au trente novembre.",
+            "ar": "يمكنك الانسحاب حتى الثلاثين من نوفمبر.",
+            "es": "Puedes [darte de baja] hasta el treinta de noviembre.",
+            "ca": "Pots [donar-te de baixa] fins al trenta de novembre.",
+            "it": "Puoi [ritirarti] entro il trenta di novembre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.scholarship",
+      "subtheme": "enrolment",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🏅",
+      "gloss_en": "scholarship, grant for students",
+      "packs": [],
+      "note": "In Spain 'beca' covers almost any student grant. 'Becario' often means an intern or junior researcher, not a grant-holder. Italian grants come from the regional 'diritto allo studio' agency and depend on income and grades.",
+      "forms": {
+        "en": {
+          "lemma": "scholarship"
+        },
+        "fr": {
+          "lemma": "bourse",
+          "gender": "f",
+          "article": "la",
+          "plural": "bourses"
+        },
+        "ar": {
+          "lemma": "منحة دراسية",
+          "vocalized": "مِنْحَة دِرَاسِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "beca",
+          "gender": "f",
+          "article": "la",
+          "plural": "becas",
+          "ipa": "ˈbeka"
+        },
+        "ca": {
+          "lemma": "beca",
+          "gender": "f",
+          "article": "la",
+          "plural": "beques",
+          "ipa": "ˈbɛkə"
+        },
+        "it": {
+          "lemma": "borsa di studio",
+          "gender": "f",
+          "article": "la",
+          "plural": "borse di studio",
+          "ipa": "ˈborsa di ˈstudjo"
+        }
+      },
+      "etymology": [],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "beca vs borsa di studio: different roots. Don't translate 'beca' as 'borsa'."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "beca and bourse are different words for the same idea."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I got a scholarship for next year.",
+            "fr": "On m'a accordé une bourse pour l'année prochaine.",
+            "ar": "حصلت على منحة دراسية للعام القادم.",
+            "es": "Me han dado una [beca] para el próximo curso.",
+            "ca": "M'han donat una [beca] per al curs que ve.",
+            "it": "Mi hanno dato una [borsa di studio] per il prossimo anno."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The scholarship has to be renewed every year.",
+            "fr": "La bourse doit être renouvelée chaque année.",
+            "ar": "يجب تجديد المنحة كل عام.",
+            "es": "Tienes que renovar la [beca] cada año académico.",
+            "ca": "Has de renovar la [beca] cada curs.",
+            "it": "La [borsa di studio] va rinnovata ogni anno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uni.academic_year",
+      "subtheme": "enrolment",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "📅",
+      "gloss_en": "academic year",
+      "packs": [],
+      "note": "Spanish 'curso' means academic year, not course: 'un curso de italiano' is a course, 'el curso que viene' is next year. Don't translate 'course' with 'curso' when you mean a single subject. That's 'asignatura'.",
+      "forms": {
+        "en": {
+          "lemma": "academic year"
+        },
+        "fr": {
+          "lemma": "année universitaire",
+          "gender": "f",
+          "article": "l'",
+          "plural": "années universitaires"
+        },
+        "ar": {
+          "lemma": "العام الدراسي",
+          "vocalized": "اَلْعَام اَلدِّرَاسِيّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "curso académico",
+          "gender": "m",
+          "article": "el",
+          "plural": "cursos académicos",
+          "ipa": "ˈkuɾso akaˈðemiko"
+        },
+        "ca": {
+          "lemma": "curs acadèmic",
+          "gender": "m",
+          "article": "el",
+          "plural": "cursos acadèmics",
+          "ipa": "ˈkuɾs əkəˈðɛmik"
+        },
+        "it": {
+          "lemma": "anno accademico",
+          "gender": "m",
+          "article": "l'",
+          "plural": "anni accademici",
+          "ipa": "ˈanno akaˈdɛmiko"
+        }
+      },
+      "etymology": [],
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "curso ~ corso; but 'curso' in Spanish also means 'year of study'."
+        },
+        {
+          "a": "es",
+          "b": "en",
+          "type": "false_friend",
+          "note": "es 'curso' is a school year or a course. en 'course' is a subject or programme. Use 'asignatura' for a module."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "How is your academic year going?",
+            "fr": "Comment se passe ton année universitaire ?",
+            "ar": "كيف يسير عامك الدراسي؟",
+            "es": "¿Qué tal va el [curso] académico?",
+            "ca": "Com va el [curs] acadèmic?",
+            "it": "Come va l'[anno] accademico?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The academic year starts in September.",
+            "fr": "L'année universitaire commence en septembre.",
+            "ar": "يبدأ العام الدراسي في سبتمبر.",
+            "es": "El [curso] académico empieza en septiembre.",
+            "ca": "El [curs] acadèmic comença al setembre.",
+            "it": "L'[anno] accademico inizia a settembre."
+          }
+        }
+      ]
+    }
+  ]
+}

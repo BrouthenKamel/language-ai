@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "theme": "leisure",
+  "concepts": [
+    {
+      "id": "leisure.film",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🎬",
+      "gloss_en": "film, movie",
+      "packs": [],
+      "note": "Spanish 'película' is the film; 'cine' is the place. Catalan 'pel·lícula' keeps the l·l. Italians say 'film' (invariant) for both the work and the genre.",
+      "forms": {
+        "en": {"lemma": "film", "alt": ["movie"]},
+        "fr": {"lemma": "film", "gender": "m", "article": "le", "plural": "films"},
+        "ar": {"lemma": "فيلم", "vocalized": "فِيلْم", "gender": "m"},
+        "es": {"lemma": "película", "gender": "f", "article": "la", "plural": "películas", "ipa": "peˈlikula"},
+        "ca": {"lemma": "pel·lícula", "gender": "f", "article": "la", "plural": "pel·lícules", "ipa": "pəˈlikulə"},
+        "it": {"lemma": "film", "gender": "m", "article": "il", "plural": "film", "ipa": "film"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish and Catalan say 'película' / 'pel·lícula'. Italians say 'film'. Do not translate 'film' into Spanish as 'film'."},
+        {"a": "it", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Let's watch a film tonight.",
+          "fr": "On regarde un film ce soir ?",
+          "ar": "هيا نشاهد فيلماً الليلة.",
+          "es": "Vamos a ver una [película] esta noche.",
+          "ca": "Anem a veure una [pel·lícula] aquesta nit.",
+          "it": "Andiamo a vedere un [film] stasera."}},
+        {"register": "informal", "text": {
+          "en": "What film is showing at the cinema?",
+          "fr": "Quel film passe au cinéma ?",
+          "ar": "ما الفيلم الذي يُعرض في السينما؟",
+          "es": "¿Qué [película] echan en el cine?",
+          "ca": "Quina [pel·lícula] fan al cinema?",
+          "it": "Che [film] danno al cinema?"}}
+      ]
+    },
+    {
+      "id": "leisure.cinema",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🍿",
+      "gloss_en": "cinema (the place)",
+      "packs": [],
+      "note": "In Spain 'el cine' means the cinema building and the art. In Barcelona you hear 'cinema' in Catalan. Cinemas in Spain often have a 'día del espectador' with cheaper tickets on one day a week.",
+      "forms": {
+        "en": {"lemma": "cinema"},
+        "fr": {"lemma": "cinéma", "gender": "m", "article": "le", "plural": "cinémas"},
+        "ar": {"lemma": "سينما", "vocalized": "سِينِمَا", "gender": "f"},
+        "es": {"lemma": "cine", "gender": "m", "article": "el", "plural": "cines", "ipa": "ˈθine"},
+        "ca": {"lemma": "cinema", "gender": "m", "article": "el", "plural": "cinemes", "ipa": "siˈnɛmə"},
+        "it": {"lemma": "cinema", "gender": "m", "article": "il", "plural": "cinema", "ipa": "ˈtʃinema"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish shortens to 'cine'. Catalan keeps 'cinema'."},
+        {"a": "es", "b": "it", "type": "partial_cognate", "note": "Italian 'cinema' is the place and the art, and it is the same as English. Spanish 'cine' has a different shape."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I go to the cinema with friends on Fridays.",
+          "fr": "Je vais au cinéma avec des amis le vendredi.",
+          "ar": "أذهب إلى السينما مع الأصدقاء يوم الجمعة.",
+          "es": "Voy al [cine] con amigos los viernes.",
+          "ca": "Vaig al [cinema] amb amics els divendres.",
+          "it": "Vado al [cinema] il venerdì con gli amici."}},
+        {"register": "neutral", "text": {
+          "en": "Is there a cinema near the station?",
+          "fr": "Il y a un cinéma près de la gare ?",
+          "ar": "هل توجد سينما قرب المحطة؟",
+          "es": "¿Hay algún [cine] cerca de la estación?",
+          "ca": "Hi ha algun [cinema] a prop de l'estació?",
+          "it": "C'è un [cinema] vicino alla stazione?"}}
+      ]
+    },
+    {
+      "id": "leisure.concert",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🎤",
+      "gloss_en": "concert",
+      "packs": [],
+      "note": "Spanish 'concierto' also means a treaty or agreement, so context matters. Italian 'concerto' is the same word. Festival concerts in summer are often free.",
+      "forms": {
+        "en": {"lemma": "concert", "alt": ["gig"]},
+        "fr": {"lemma": "concert", "gender": "m", "article": "le", "plural": "concerts"},
+        "ar": {"lemma": "حفلة موسيقية", "vocalized": "حَفْلَة مُوسِيقِيَّة", "gender": "f"},
+        "es": {"lemma": "concierto", "gender": "m", "article": "el", "plural": "conciertos", "ipa": "konˈθjeɾto"},
+        "ca": {"lemma": "concert", "gender": "m", "article": "el", "plural": "concerts", "ipa": "kənˈsɛɾt"},
+        "it": {"lemma": "concerto", "gender": "m", "article": "il", "plural": "concerti", "ipa": "konˈtʃɛrto"}
+      },
+      "links": [
+        {"a": "es", "b": "en", "type": "cognate"},
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate", "note": "Same word in Italian; in Spain 'concierto' can also mean an agreement, which Italians say 'accordo'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There is a concert at the stadium on Saturday.",
+          "fr": "Il y a un concert au stade samedi.",
+          "ar": "هناك حفلة موسيقية في الملعب يوم السبت.",
+          "es": "Hay un [concierto] en el estadio el sábado.",
+          "ca": "Hi ha un [concert] a l'estadi dissabte.",
+          "it": "C'è un [concerto] allo stadio sabato."}},
+        {"register": "informal", "text": {
+          "en": "Have you ever been to a concert?",
+          "fr": "Tu es déjà allé à un concert ?",
+          "ar": "هل ذهبت يوماً إلى حفل موسيقي؟",
+          "es": "¿Has ido alguna vez a un [concierto]?",
+          "ca": "Has anat mai a un [concert]?",
+          "it": "Sei mai andato a un [concerto]?"}}
+      ]
+    },
+    {
+      "id": "leisure.exhibition",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🖼️",
+      "gloss_en": "exhibition",
+      "packs": [],
+      "note": "Italians say 'mostra' in everyday speech; 'esposizione' is more formal. Spanish 'exposición' is the same word as French 'exposition', but the English 'exposition' is a different thing (a large fair).",
+      "forms": {
+        "en": {"lemma": "exhibition", "alt": ["show"]},
+        "fr": {"lemma": "exposition", "gender": "f", "article": "l'", "plural": "expositions"},
+        "ar": {"lemma": "معرض", "vocalized": "مَعْرِض", "gender": "m"},
+        "es": {"lemma": "exposición", "gender": "f", "article": "la", "plural": "exposiciones", "ipa": "eksposiˈθjon"},
+        "ca": {"lemma": "exposició", "gender": "f", "article": "l'", "plural": "exposicions", "ipa": "əkspuziˈsio"},
+        "it": {"lemma": "mostra", "gender": "f", "article": "la", "plural": "mostre", "ipa": "ˈmɔstra"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate"},
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'mostra' is the everyday word for an exhibition. 'Esposizione' is formal and used for big shows."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We visited a photography exhibition downtown.",
+          "fr": "Nous avons visité une exposition de photos en centre-ville.",
+          "ar": "زرنا معرضاً للتصوير في وسط المدينة.",
+          "es": "Visitamos una [exposición] de fotografía en el centro.",
+          "ca": "Hem visitat una [exposició] de fotografia al centre.",
+          "it": "Abbiamo visitato una [mostra] di fotografia in centro."}},
+        {"register": "informal", "text": {
+          "en": "Until when is the exhibition on?",
+          "fr": "Jusqu'à quand dure l'exposition ?",
+          "ar": "حتى متى يستمر المعرض؟",
+          "es": "¿Hasta cuándo está la [exposición]?",
+          "ca": "Fins quan és l'[exposició]?",
+          "it": "Fino a quando c'è la [mostra]?"}}
+      ]
+    },
+    {
+      "id": "leisure.museum",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🏛️",
+      "gloss_en": "museum",
+      "packs": [],
+      "note": "Many state museums in Spain and Italy are free on certain days or hours; check the schedule before you pay. Barcelona's Catalan museums are often written 'museu' on the sign.",
+      "forms": {
+        "en": {"lemma": "museum"},
+        "fr": {"lemma": "musée", "gender": "m", "article": "le", "plural": "musées"},
+        "ar": {"lemma": "متحف", "vocalized": "مَتْحَف", "gender": "m"},
+        "es": {"lemma": "museo", "gender": "m", "article": "el", "plural": "museos", "ipa": "muˈseo"},
+        "ca": {"lemma": "museu", "gender": "m", "article": "el", "plural": "museus", "ipa": "muˈzɛu"},
+        "it": {"lemma": "museo", "gender": "m", "article": "il", "plural": "musei", "ipa": "muˈzɛːo"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate"},
+        {"a": "es", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We visit the art museum on Sundays.",
+          "fr": "Nous visitons le musée d'art le dimanche.",
+          "ar": "نزور المتحف الفني أيام الأحد.",
+          "es": "Visitamos el [museo] de arte los domingos.",
+          "ca": "Visitem el [museu] d'art els diumenges.",
+          "it": "Visitiamo il [museo] d'arte la domenica."}},
+        {"register": "informal", "text": {
+          "en": "How much is admission to the museum?",
+          "fr": "Combien coûte l'entrée au musée ?",
+          "ar": "كم سعر الدخول إلى المتحف؟",
+          "es": "¿Cuánto cuesta la entrada al [museo]?",
+          "ca": "Quant costa l'entrada al [museu]?",
+          "it": "Quanto costa il biglietto per il [museo]?"}}
+      ]
+    },
+    {
+      "id": "leisure.theatre",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🎭",
+      "gloss_en": "theatre",
+      "packs": [],
+      "note": "In Barcelona the Liceu is the big opera house on La Rambla; in Milan 'La Scala' is the famous one. A 'obra' in Spanish is a play, not a building work, unless it is 'obras' (roadworks).",
+      "forms": {
+        "en": {"lemma": "theatre", "alt": ["theater"]},
+        "fr": {"lemma": "théâtre", "gender": "m", "article": "le", "plural": "théâtres"},
+        "ar": {"lemma": "مسرح", "vocalized": "مَسْرَح", "gender": "m"},
+        "es": {"lemma": "teatro", "gender": "m", "article": "el", "plural": "teatros", "ipa": "teˈatɾo"},
+        "ca": {"lemma": "teatre", "gender": "m", "article": "el", "plural": "teatres", "ipa": "təˈatɾə"},
+        "it": {"lemma": "teatro", "gender": "m", "article": "il", "plural": "teatri", "ipa": "teˈatro"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate"},
+        {"a": "es", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We're going to the theatre this weekend.",
+          "fr": "On va au théâtre ce week-end.",
+          "ar": "سنذهب إلى المسرح في عطلة نهاية الأسبوع.",
+          "es": "Vamos al [teatro] este fin de semana.",
+          "ca": "Anem al [teatre] aquest cap de setmana.",
+          "it": "Andiamo al [teatro] questo fine settimana."}},
+        {"register": "informal", "text": {
+          "en": "Have you ever seen a play at the theatre?",
+          "fr": "Tu as déjà vu une pièce au théâtre ?",
+          "ar": "هل شاهدت مسرحية في المسرح؟",
+          "es": "¿Has visto alguna obra en el [teatro]?",
+          "ca": "Has vist alguna obra al [teatre]?",
+          "it": "Hai mai visto uno spettacolo al [teatro]?"}}
+      ]
+    },
+    {
+      "id": "leisure.music",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🎵",
+      "gloss_en": "music",
+      "packs": [],
+      "note": "Spanish, Catalan, Italian and French all use the same word. The shape is identical in all four, so use it with confidence. Use the question 'qué tipo de música' for 'what kind of music'.",
+      "forms": {
+        "en": {"lemma": "music"},
+        "fr": {"lemma": "musique", "gender": "f", "article": "la"},
+        "ar": {"lemma": "موسيقى", "vocalized": "مُوسِيقَى", "gender": "f"},
+        "es": {"lemma": "música", "gender": "f", "article": "la", "plural": "músicas", "ipa": "ˈmusika"},
+        "ca": {"lemma": "música", "gender": "f", "article": "la", "plural": "músiques", "ipa": "ˈmuzikə"},
+        "it": {"lemma": "musica", "gender": "f", "article": "la", "plural": "musiche", "ipa": "ˈmuzika"}
+      },
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate"},
+        {"a": "es", "b": "ca", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I love eighties music.",
+          "fr": "J'adore la musique des années quatre-vingt.",
+          "ar": "أحب موسيقى الثمانينيات.",
+          "es": "Me encanta la [música] de los años ochenta.",
+          "ca": "M'encanta la [música] dels anys vuitanta.",
+          "it": "Adoro la [musica] degli anni ottanta."}},
+        {"register": "informal", "text": {
+          "en": "What kind of music do you usually listen to?",
+          "fr": "Quel genre de musique tu écoutes d'habitude ?",
+          "ar": "ما نوع الموسيقى التي تستمع إليها عادةً؟",
+          "es": "¿Qué tipo de [música] escuchas normalmente?",
+          "ca": "Quin tipus de [música] escoltes normalment?",
+          "it": "Che tipo di [musica] ascolti di solito?"}}
+      ]
+    },
+    {
+      "id": "leisure.book",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "📖",
+      "gloss_en": "book",
+      "packs": [],
+      "note": "Catalan 'llibre' comes from the same Latin word as Spanish 'libro', but the spelling and sound changed. Do not write 'libro' in Catalan. On Sant Jordi (23 April) books are a traditional gift in Catalonia.",
+      "forms": {
+        "en": {"lemma": "book"},
+        "fr": {"lemma": "livre", "gender": "m", "article": "le", "plural": "livres"},
+        "ar": {"lemma": "كتاب", "vocalized": "كِتَاب", "gender": "m"},
+        "es": {"lemma": "libro", "gender": "m", "article": "el", "plural": "libros", "ipa": "ˈliβɾo"},
+        "ca": {"lemma": "llibre", "gender": "m", "article": "el", "plural": "llibres", "ipa": "ˈʎiβɾə"},
+        "it": {"lemma": "libro", "gender": "m", "article": "il", "plural": "libri", "ipa": "ˈlibro"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "Same Latin root (liber), but the Catalan spelling and sound changed. Do not write 'libro' in Catalan."},
+        {"a": "es", "b": "it", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I'm reading a very interesting book.",
+          "fr": "Je lis un livre très intéressant.",
+          "ar": "أقرأ كتاباً مثيراً جداً.",
+          "es": "Estoy leyendo un [libro] muy interesante.",
+          "ca": "Estic llegint un [llibre] molt interessant.",
+          "it": "Sto leggendo un [libro] molto interessante."}},
+        {"register": "informal", "text": {
+          "en": "Can you recommend a book?",
+          "fr": "Tu me conseilles un livre ?",
+          "ar": "هل تنصحني بكتاب؟",
+          "es": "¿Me recomiendas algún [libro]?",
+          "ca": "Em recomanes algun [llibre]?",
+          "it": "Mi consigli un [libro]?"}}
+      ]
+    },
+    {
+      "id": "leisure.painting",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🎨",
+      "gloss_en": "painting (a picture or the art)",
+      "packs": [],
+      "note": "In Spanish 'pintura' means both painting (the art or a picture) and paint (the liquid). Context tells you which one. Italian 'pittura' is the art. For a picture on a wall say 'un cuadro' in Spain.",
+      "forms": {
+        "en": {"lemma": "painting", "alt": ["picture"]},
+        "fr": {"lemma": "peinture", "gender": "f", "article": "la", "plural": "peintures"},
+        "ar": {"lemma": "لوحة", "vocalized": "لَوْحَة", "gender": "f"},
+        "es": {"lemma": "pintura", "gender": "f", "article": "la", "plural": "pinturas", "ipa": "pinˈtuɾa", "alt": ["cuadro"]},
+        "ca": {"lemma": "pintura", "gender": "f", "article": "la", "plural": "pintures", "ipa": "pinˈtuɾə"},
+        "it": {"lemma": "pittura", "gender": "f", "article": "la", "plural": "pitture", "ipa": "pitˈtura"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate"},
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "French 'peinture' is the same idea but a different root. It also means paint."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I'm very interested in modern painting.",
+          "fr": "Je m'intéresse beaucoup à la peinture moderne.",
+          "ar": "أهتم كثيراً بالرسم الحديث.",
+          "es": "Me interesa mucho la [pintura] moderna.",
+          "ca": "M'interessa molt la [pintura] moderna.",
+          "it": "Mi interessa molto la [pittura] moderna."}},
+        {"register": "informal", "text": {
+          "en": "Do you like paintings by local artists?",
+          "fr": "Tu aimes les peintures des artistes locaux ?",
+          "ar": "هل تحب لوحات الفنانين المحليين؟",
+          "es": "¿Te gusta la [pintura] de los artistas de aquí?",
+          "ca": "T'agrada la [pintura] dels artistes d'aquí?",
+          "it": "Ti piace la [pittura] degli artisti di qui?"}}
+      ]
+    },
+    {
+      "id": "leisure.listen",
+      "subtheme": "culture",
+      "pos": "verb",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🎧",
+      "gloss_en": "to listen",
+      "packs": [],
+      "note": "In Spanish 'escuchar' is to listen on purpose, and 'oír' is to hear without trying. In Catalan 'escoltar' follows the same logic. In Italian 'ascoltare' does the same job.",
+      "forms": {
+        "en": {"lemma": "listen"},
+        "fr": {"lemma": "écouter"},
+        "ar": {"lemma": "استمع", "vocalized": "اسْتَمَعَ"},
+        "es": {"lemma": "escuchar", "ipa": "eskuˈtʃaɾ"},
+        "ca": {"lemma": "escoltar", "ipa": "əskolˈtaɾ"},
+        "it": {"lemma": "ascoltare", "ipa": "askolˈtare"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "All from the Latin auscultare."},
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I listen to music while I cook.",
+          "fr": "J'écoute de la musique en cuisinant.",
+          "ar": "أستمع إلى الموسيقى وأنا أطبخ.",
+          "es": "[Escucho] música mientras cocino.",
+          "ca": "[Escolto] música mentre cuino.",
+          "it": "[Ascolto] musica mentre cucino."}},
+        {"register": "neutral", "text": {
+          "en": "We listen to records together on Sundays.",
+          "fr": "On écoute des disques ensemble le dimanche.",
+          "ar": "نستمع إلى الأسطوانات معاً يوم الأحد.",
+          "es": "[Escuchamos] discos juntos los domingos.",
+          "ca": "[Escoltem] discs junts els diumenges.",
+          "it": "[Ascoltiamo] dischi insieme la domenica."}}
+      ]
+    },
+    {
+      "id": "leisure.song",
+      "subtheme": "culture",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🎶",
+      "gloss_en": "song",
+      "packs": [],
+      "note": "Catalan 'cançó' has the ç that Spanish 'canción' writes as ción. Catalan singers often sing in Catalan at local festivals, so ask what the song is called before you sing along.",
+      "forms": {
+        "en": {"lemma": "song"},
+        "fr": {"lemma": "chanson", "gender": "f", "article": "la", "plural": "chansons"},
+        "ar": {"lemma": "أغنية", "vocalized": "أُغْنِيَة", "gender": "f"},
+        "es": {"lemma": "canción", "gender": "f", "article": "la", "plural": "canciones", "ipa": "kanˈθjon"},
+        "ca": {"lemma": "cançó", "gender": "f", "article": "la", "plural": "cançons", "ipa": "kənˈso"},
+        "it": {"lemma": "canzone", "gender": "f", "article": "la", "plural": "canzoni", "ipa": "kanˈtsone"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate"},
+        {"a": "es", "b": "it", "type": "cognate"},
+        {"a": "es", "b": "fr", "type": "cognate"}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I love this song, I listen to it every day.",
+          "fr": "J'adore cette chanson, je l'écoute chaque jour.",
+          "ar": "أعشق هذه الأغنية، أستمع إليها كل يوم.",
+          "es": "Esta [canción] me encanta, la escucho cada día.",
+          "ca": "Aquesta [cançó] m'encanta, l'escolto cada dia.",
+          "it": "Questa [canzone] mi piace tanto, la ascolto ogni giorno."}},
+        {"register": "informal", "text": {
+          "en": "What's your favourite song?",
+          "fr": "Quelle est ta chanson préférée ?",
+          "ar": "ما أغنيتك المفضلة؟",
+          "es": "¿Cuál es tu [canción] favorita?",
+          "ca": "Quina és la teva [cançó] preferida?",
+          "it": "Qual è la tua [canzone] preferita?"}}
+      ]
+    }
+  ]
+}

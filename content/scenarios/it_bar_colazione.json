@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "it_bar_colazione",
+  "title_en": "Breakfast at the bar, Italian style",
+  "emoji": "☕",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "eating_out",
+  "cefr": "A1",
+  "npc_role_en": "Cashier and barista at a busy bar near the station in Milan",
+  "npc_voice": "female",
+  "setting_en": "7:50 a.m. The bar is full of commuters standing at the counter. You pay at the cassa first, then take your receipt to the banco and order.",
+  "goal_en": "Order a coffee and a pastry at the counter, pay at the till, and hand over your receipt.",
+  "culture_note_en": "In many Italian bars you pay first at the cassa, get a scontrino (receipt), then give it to the barista at the banco. Standing at the counter is much cheaper than sitting down. Italians rarely order a cappuccino after about 11 a.m.; a caffè is the safe choice later in the day.",
+  "key_phrases": [
+    {"text": {"it": "Un cappuccino e un cornetto, per favore."}, "en": "A cappuccino and a croissant, please."},
+    {"text": {"it": "Vorrei un caffè al banco."}, "en": "I'd like a coffee at the counter."},
+    {"text": {"it": "Ecco lo scontrino."}, "en": "Here is the receipt."},
+    {"text": {"it": "Un panino col prosciutto"}, "en": "A ham sandwich"},
+    {"text": {"it": "Sono tre euro e venti."}, "en": "That's three euros and twenty."},
+    {"text": {"it": "Grazie, buona giornata!"}, "en": "Thanks, have a good day!"}
+  ],
+  "start": "order",
+  "nodes": [
+    {"id": "order", "speaker": "npc", "text": {"it": "Buongiorno! Cosa prende?"}, "en": "Good morning! What will you have?",
+     "choices": [
+       {"text": {"it": "Buongiorno. Un cappuccino e un cornetto, per favore."}, "en": "Good morning. A cappuccino and a croissant, please.", "next": "pay", "quality": "best", "feedback_en": "Perfect. 'Buongiorno' first, then the order with 'per favore'. In France you'd say 'un café et un croissant'; the Italian pattern is identical, just with 'e' for 'et'."},
+       {"text": {"it": "Vorrei un caffè, grazie."}, "en": "I'd like a coffee, thanks.", "next": "which", "quality": "ok", "feedback_en": "'Vorrei' is the right polite verb, and it works just like the French 'je voudrais'. But 'un caffè' alone means an espresso, so she'll ask which one."},
+       {"text": {"it": "Quiero un bocadillo, por favor."}, "en": "I want a sandwich, please.", "next": "repair_panino", "quality": "wrong", "feedback_en": "'Bocadillo' is Spanish. In Italy it's 'panino'. Watch out for 'quiero': 'vorrei' is the polite Italian form, and 'quiero' does not exist in Italian at all."}
+     ]},
+    {"id": "which", "speaker": "npc", "text": {"it": "Espresso o macchiato? Al banco o al tavolo?"}, "en": "Espresso or macchiato? At the counter or at a table?",
+     "choices": [
+       {"text": {"it": "Un espresso, al banco, grazie."}, "en": "An espresso, at the counter, thanks.", "next": "pay", "quality": "best", "feedback_en": "Exactly what a local says. 'Al banco' is the cheap option, the one you should pick every time."},
+       {"text": {"it": "Dame un café solo."}, "en": "Give me a black coffee.", "next": "repair_dame", "quality": "wrong", "feedback_en": "'Dame' is Spanish and sounds rude in Italy. Use 'mi dia' (Lei form) or 'vorrei' in shops and bars. Also: 'caffè solo' is not a thing; say 'espresso'."}
+     ]},
+    {"id": "repair_dame", "speaker": "npc", "text": {"it": "Come scusi? Ah, un espresso. Al banco o al tavolo?"}, "en": "Sorry? Ah, an espresso. At the counter or at a table?",
+     "choices": [
+       {"text": {"it": "Al banco, grazie. Mi scusi!"}, "en": "At the counter, thanks. Sorry!", "next": "pay", "quality": "best", "feedback_en": "Good repair. 'Mi scusi' fixes the tone and she moves on. Italian bars are fast, so one short apology is enough."},
+       {"text": {"it": "Sì, un espresso."}, "en": "Yes, an espresso.", "next": "pay", "quality": "ok", "feedback_en": "Understood. Adding the location ('al banco') saves time and money."}
+     ]},
+    {"id": "repair_panino", "speaker": "npc", "text": {"it": "Scusi, un bocadillo? Qui diciamo panino. Vuole un panino o un cornetto?"}, "en": "Sorry, a bocadillo? Here we say panino. Would you like a panino or a croissant?",
+     "choices": [
+       {"text": {"it": "Un panino col prosciutto, grazie."}, "en": "A ham panino, thanks.", "next": "pay", "quality": "best", "feedback_en": "'Panino' is the Italian word, and 'col' is 'con + il' contracted. Compare Spanish 'con el' and French 'avec le'."},
+       {"text": {"it": "Mi scusi, un cornetto, allora."}, "en": "Sorry, a croissant, then.", "next": "pay", "quality": "ok", "feedback_en": "Good recovery. 'Cornetto' is the bar pastry, the Italian cousin of the French croissant. It's usually filled with jam or cream."}
+     ]},
+    {"id": "pay", "speaker": "npc", "text": {"it": "Perfetto. Paga alla cassa, sono tre euro e venti."}, "en": "Perfect. Pay at the till, it's three euros and twenty.",
+     "choices": [
+       {"text": {"it": "Ecco, tre euro e venti. Grazie."}, "en": "Here, three twenty. Thanks.", "next": "receipt", "quality": "best", "feedback_en": "Great. Note that 'tre e venti' is the normal spoken form for prices, with no 'euro' needed twice."},
+       {"text": {"it": "Pago con la tarjeta, por favor."}, "en": "I'll pay with the card, please.", "next": "card_repair", "quality": "wrong", "feedback_en": "'Tarjeta' is Spanish. In Italian it's 'carta' for a bank card, and many bars also take 'bancomat'. Like French 'carte', 'carta' is the word you need."}
+     ]},
+    {"id": "card_repair", "speaker": "npc", "text": {"it": "Con la carta? Certo. Ecco lo scontrino, lo porti al banco."}, "en": "By card? Of course. Here's the receipt, take it to the counter.",
+     "choices": [
+       {"text": {"it": "Grazie mille. Vado al banco."}, "en": "Thanks very much. I'm going to the counter.", "next": "counter", "quality": "best", "feedback_en": "Smooth. 'Vado al banco' follows the same pattern as Spanish 'voy a la barra', so you already have the bridge."},
+       {"text": {"it": "Va bene, ecco."}, "en": "Fine, here you go.", "next": "counter", "quality": "ok", "feedback_en": "Short and correct. Italians often answer with just 'va bene' or 'ecco'."}
+     ]},
+    {"id": "receipt", "speaker": "npc", "text": {"it": "Ecco lo scontrino. Lo porti al banco, prego."}, "en": "Here's the receipt. Take it to the counter, please.",
+     "choices": [
+       {"text": {"it": "Grazie. Un cappuccino e un cornetto, per favore."}, "en": "Thanks. A cappuccino and a croissant, please.", "next": "counter", "quality": "best", "feedback_en": "This is the bar ritual. You hand over the receipt, then the barista prepares your order. The Spanish 'barra' system is similar, but in Italy the receipt is the key."},
+       {"text": {"it": "Un cornetto, un cappuccino, ecco il conto."}, "en": "A croissant, a cappuccino, here is the bill.", "next": "counter", "quality": "ok", "feedback_en": "Understandable, but 'il conto' is the bill you get at a restaurant table. At the bar you just hand over the receipt."}
+     ]},
+    {"id": "counter", "speaker": "npc", "text": {"it": "Ecco il cappuccino e il cornetto. Buona giornata!"}, "en": "Here's your cappuccino and croissant. Have a good day!", "outcome": "success"}
+  ]
+}

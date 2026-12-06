@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "theme": "travel",
+  "concepts": [
+    {
+      "id": "travel.suitcase",
+      "subtheme": "luggage_trip",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🧳",
+      "gloss_en": "suitcase",
+      "packs": [],
+      "note": "Divergent: Spain and Catalonia say 'maleta', Italy says 'valigia', France says 'valise'. Don't say 'maleta' in Italian. 'Il bagaglio' means luggage in general.",
+      "forms": {
+        "en": {"lemma": "suitcase"},
+        "fr": {"lemma": "valise", "gender": "f", "article": "la", "plural": "valises"},
+        "ar": {"lemma": "حقيبة سفر", "vocalized": "حَقِيبَة سَفَر", "gender": "f"},
+        "es": {"lemma": "maleta", "gender": "f", "article": "la", "plural": "maletas", "ipa": "maˈleta"},
+        "ca": {"lemma": "maleta", "gender": "f", "article": "la", "plural": "maletes", "ipa": "məˈlɛtə"},
+        "it": {"lemma": "valigia", "gender": "f", "article": "la", "plural": "valigie", "ipa": "vaˈliːdʒa"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "maleta ~ maleta: the same word in Spanish and Catalan."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "maleta vs valigia: different words. Italian has no 'maleta' for a suitcase."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "My suitcase is too heavy for the plane.",
+          "fr": "Ma valise est trop lourde pour l'avion.",
+          "ar": "حقيبتي ثقيلة جداً على الطائرة.",
+          "es": "Mi [maleta] pesa demasiado para el avión.",
+          "ca": "La meva [maleta] pesa massa per a l'avió.",
+          "it": "La mia [valigia] pesa troppo per l'aereo."}},
+        {"register": "informal", "text": {
+          "en": "Can you help me lift my suitcase?",
+          "fr": "Peux-tu m'aider à soulever ma valise ?",
+          "ar": "هل يمكنك مساعدتي في رفع حقيبتي؟",
+          "es": "¿Me ayudas a subir la [maleta]?",
+          "ca": "M'ajudes a pujar la [maleta]?",
+          "it": "Mi aiuti a sollevare la [valigia]?"}}
+      ]
+    },
+    {
+      "id": "travel.backpack",
+      "subtheme": "luggage_trip",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🎒",
+      "gloss_en": "backpack",
+      "packs": [],
+      "note": "Gender flip: Spanish 'la mochila' but Italian 'lo zaino'. In Catalan 'motxilla' is pronounced with the 'tx' sound. Italian 'zaino' also means a school bag.",
+      "forms": {
+        "en": {"lemma": "backpack"},
+        "fr": {"lemma": "sac à dos", "gender": "m", "article": "le", "plural": "sacs à dos"},
+        "ar": {"lemma": "حقيبة ظهر", "vocalized": "حَقِيبَة ظَهْر", "gender": "f"},
+        "es": {"lemma": "mochila", "gender": "f", "article": "la", "plural": "mochilas", "ipa": "moˈtʃila"},
+        "ca": {"lemma": "motxilla", "gender": "f", "article": "la", "plural": "motxilles", "ipa": "muˈtʃiʎə"},
+        "it": {"lemma": "zaino", "gender": "m", "article": "lo", "plural": "zaini", "ipa": "ˈdzaːino"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "mochila ~ motxilla: same word with Catalan spelling."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "mochila vs zaino: different words, and a gender flip (la mochila / lo zaino)."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "My backpack is full of books.",
+          "fr": "Mon sac à dos est plein de livres.",
+          "ar": "حقيبة ظهري مليئة بالكتب.",
+          "es": "Mi [mochila] está llena de libros.",
+          "ca": "La meva [motxilla] està plena de llibres.",
+          "it": "Il mio [zaino] è pieno di libri."}},
+        {"register": "informal", "text": {
+          "en": "Can I leave my backpack here?",
+          "fr": "Puis-je laisser mon sac à dos ici ?",
+          "ar": "هل يمكنني ترك حقيبة ظهري هنا؟",
+          "es": "¿Puedo dejar aquí la [mochila]?",
+          "ca": "Puc deixar aquí la [motxilla]?",
+          "it": "Posso lasciare qui lo [zaino]?"}}
+      ]
+    },
+    {
+      "id": "travel.luggage",
+      "subtheme": "luggage_trip",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "👜",
+      "gloss_en": "luggage (all your bags together)",
+      "packs": [],
+      "note": "Equipaje is all your luggage together. Don't confuse it with French 'équipage' (crew of a ship or plane).",
+      "forms": {
+        "en": {"lemma": "luggage"},
+        "fr": {"lemma": "bagage", "gender": "m", "article": "le", "plural": "bagages"},
+        "ar": {"lemma": "أمتعة", "vocalized": "أَمْتِعَة", "gender": "f"},
+        "es": {"lemma": "equipaje", "gender": "m", "article": "el", "plural": "equipajes", "ipa": "ekiˈpaxe"},
+        "ca": {"lemma": "equipatge", "gender": "m", "article": "l'", "plural": "equipatges", "ipa": "əkiˈpadʒə"},
+        "it": {"lemma": "bagaglio", "gender": "m", "article": "il", "plural": "bagagli", "ipa": "baˈɡaʎʎo"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "false_friend", "note": "equipaje (luggage) looks like French 'équipage' (crew). In French say 'bagage'."},
+        {"a": "fr", "b": "it", "type": "cognate", "note": "bagage ~ bagaglio: same root, same meaning."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "How much luggage can I take on the plane?",
+          "fr": "Combien de bagages puis-je emporter dans l'avion ?",
+          "ar": "كم من الأمتعة يمكنني أن أحمل على الطائرة؟",
+          "es": "¿Cuánto [equipaje] puedo llevar en el avión?",
+          "ca": "Quant [equipatge] puc portar a l'avió?",
+          "it": "Quanto [bagaglio] posso portare sull'aereo?"}},
+        {"register": "neutral", "text": {
+          "en": "All my luggage is still on the carousel.",
+          "fr": "Tous mes bagages sont encore sur le tapis.",
+          "ar": "ما تزال كل أمتعتي على الحزام المتحرك.",
+          "es": "Todo mi [equipaje] sigue en la cinta.",
+          "ca": "Tot el meu [equipatge] és encara a la cinta.",
+          "it": "Tutto il mio [bagaglio] è ancora sul nastro."}}
+      ]
+    },
+    {
+      "id": "travel.hand_luggage",
+      "subtheme": "luggage_trip",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "👝",
+      "gloss_en": "hand luggage (carry-on bag)",
+      "packs": [],
+      "note": "Airlines set size and weight limits for hand luggage, and budget airlines are strict. Check the rules before you travel.",
+      "forms": {
+        "en": {"lemma": "hand luggage"},
+        "fr": {"lemma": "bagage à main"},
+        "ar": {"lemma": "حقيبة اليد", "vocalized": "حَقِيبَة اليَد"},
+        "es": {"lemma": "equipaje de mano", "ipa": "ekiˈpaxe ðe ˈmano"},
+        "ca": {"lemma": "equipatge de mà", "ipa": "əkiˈpadʒə ðə ˈma"},
+        "it": {"lemma": "bagaglio a mano", "ipa": "baˈɡaʎʎo a ˈmano"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "equipaje de mano ~ bagaglio a mano: different words, but the same idea of 'luggage by hand'."},
+        {"a": "fr", "b": "it", "type": "cognate", "note": "bagage à main ~ bagaglio a mano: same structure in French and Italian."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "This bag counts as hand luggage.",
+          "fr": "Ce sac compte comme bagage à main.",
+          "ar": "تُحسب هذه الحقيبة ضمن أمتعة اليد.",
+          "es": "Esta bolsa cuenta como [equipaje de mano].",
+          "ca": "Aquesta bossa compta com a [equipatge de mà].",
+          "it": "Questa borsa conta come [bagaglio a mano]."}},
+        {"register": "informal", "text": {
+          "en": "Can I carry this suitcase as hand luggage?",
+          "fr": "Puis-je emporter cette valise comme bagage à main ?",
+          "ar": "هل يمكنني حمل هذه الحقيبة بوصفها حقيبة يد؟",
+          "es": "¿Puedo llevar esta maleta como [equipaje de mano]?",
+          "ca": "Puc portar aquesta maleta com a [equipatge de mà]?",
+          "it": "Posso portare questa valigia come [bagaglio a mano]?"}}
+      ]
+    },
+    {
+      "id": "travel.baggage_claim",
+      "subtheme": "luggage_trip",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🛄",
+      "gloss_en": "baggage claim (the carousel where bags come out)",
+      "packs": ["first_72h"],
+      "note": "Spain says 'la cinta' (the belt) for the carousel. Italy says 'il nastro'. Arrival signs often say 'recogida de equipajes'.",
+      "forms": {
+        "en": {"lemma": "baggage claim"},
+        "fr": {"lemma": "tapis à bagages"},
+        "ar": {"lemma": "حزام الأمتعة", "vocalized": "حِزَام الأَمْتِعَة"},
+        "es": {"lemma": "cinta de equipajes", "ipa": "ˈθinta ðe ekiˈpaxes"},
+        "ca": {"lemma": "cinta d'equipatges", "ipa": "ˈsinta dəkiˈpadʒəs"},
+        "it": {"lemma": "nastro bagagli", "ipa": "ˈnastro baˈɡaʎʎi"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "it", "type": "divergent", "note": "cinta (Spanish) vs nastro (Italian): both mean a belt or strip, but the words differ."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Where is the baggage claim?",
+          "fr": "Où est le tapis à bagages ?",
+          "ar": "أين حزام الأمتعة؟",
+          "es": "¿Dónde está la [cinta de equipajes]?",
+          "ca": "On és la [cinta d'equipatges]?",
+          "it": "Dov'è il [nastro bagagli]?"}},
+        {"register": "neutral", "text": {
+          "en": "Our bags came out on carousel number four.",
+          "fr": "Nos valises sont sorties au tapis numéro quatre.",
+          "ar": "خرجت حقائبنا من الحزام الرابع.",
+          "es": "Nuestras maletas salieron en la [cinta de equipajes] cuatro.",
+          "ca": "Les maletes van sortir a la [cinta d'equipatges] quatre.",
+          "it": "Le valigie sono uscite dal [nastro bagagli] quattro."}}
+      ]
+    },
+    {
+      "id": "travel.pack_bags",
+      "subtheme": "luggage_trip",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🧺",
+      "gloss_en": "pack your bags",
+      "packs": [],
+      "note": "Spanish 'hacer la maleta', Italian 'fare la valigia' and French 'faire sa valise' all use the verb 'make/do'. English 'pack' uses a different verb.",
+      "forms": {
+        "en": {"lemma": "pack your bags"},
+        "fr": {"lemma": "faire sa valise"},
+        "ar": {"lemma": "حزم الحقيبة", "vocalized": "حَزَمَ الحَقِيبَة"},
+        "es": {"lemma": "hacer la maleta", "ipa": "aˈθeɾ la maˈleta"},
+        "ca": {"lemma": "fer la maleta", "ipa": "fe la məˈlɛtə"},
+        "it": {"lemma": "fare la valigia", "ipa": "ˈfaːre la vaˈliːdʒa"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "hacer ~ fare: both from the Latin verb 'to make or do'."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I still have to pack my bags.",
+          "fr": "Je dois encore faire ma valise.",
+          "ar": "ما زال عليّ أن أحزم حقيبتي.",
+          "es": "Todavía tengo que [hacer la maleta].",
+          "ca": "Encara he de [fer la maleta].",
+          "it": "Devo ancora [fare la valigia]."}},
+        {"register": "neutral", "text": {
+          "en": "We always pack the night before the trip.",
+          "fr": "Je fais toujours ma valise la veille du départ.",
+          "ar": "أحزم حقيبتي دائماً ليلة السفر.",
+          "es": "Siempre [hago la maleta] la noche antes del viaje.",
+          "ca": "Sempre [faig la maleta] la nit abans del viatge.",
+          "it": "Di solito [faccio la valigia] la sera prima della partenza."}}
+      ]
+    },
+    {
+      "id": "travel.lost_property",
+      "subtheme": "luggage_trip",
+      "pos": "phrase",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔍",
+      "gloss_en": "lost property (lost and found office)",
+      "packs": ["emergency"],
+      "note": "Lost and found desks are at stations and airports. Ask 'Dónde está la oficina de objetos perdidos?' or 'Dov'è l'ufficio oggetti smarriti?'. Report the loss to the police for passports and bank cards.",
+      "forms": {
+        "en": {"lemma": "lost property"},
+        "fr": {"lemma": "objets trouvés"},
+        "ar": {"lemma": "الأشياء المفقودة", "vocalized": "الأَشْيَاء المَفْقُودَة"},
+        "es": {"lemma": "objetos perdidos", "ipa": "obˈxetos peɾˈðiðos"},
+        "ca": {"lemma": "objectes perduts", "ipa": "uβˈʒɛktəs pərˈðuts"},
+        "it": {"lemma": "oggetti smarriti", "ipa": "odˈdʒɛtti zmarˈriti"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "objetos ~ objets: same root. French uses 'objets trouvés' (found objects), so do not translate 'perdidos' literally."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Is there a lost property office here?",
+          "fr": "Y a-t-il un bureau des objets trouvés ici ?",
+          "ar": "هل يوجد مكتب للأشياء المفقودة هنا؟",
+          "es": "¿Hay una oficina de [objetos perdidos] aquí?",
+          "ca": "Hi ha una oficina d'[objectes perduts] aquí?",
+          "it": "C'è un ufficio degli [oggetti smarriti] qui?"}},
+        {"register": "neutral", "text": {
+          "en": "Someone found a black jacket in lost property.",
+          "fr": "Une veste noire est aux objets trouvés.",
+          "ar": "توجد سترة سوداء في الأشياء المفقودة.",
+          "es": "En [objetos perdidos] hay una chaqueta negra.",
+          "ca": "A [objectes perduts] hi ha una jaqueta negra.",
+          "it": "Negli [oggetti smarriti] c'è una giacca nera."}}
+      ]
+    },
+    {
+      "id": "travel.trip",
+      "subtheme": "luggage_trip",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🌍",
+      "gloss_en": "trip, journey",
+      "packs": [],
+      "note": "'Buen viaje' is what you say to someone leaving on a trip. In Catalan the same is 'bon viatge'. The French 'bon voyage' works as a farewell too.",
+      "forms": {
+        "en": {"lemma": "trip"},
+        "fr": {"lemma": "voyage", "gender": "m", "article": "le", "plural": "voyages"},
+        "ar": {"lemma": "رحلة", "vocalized": "رِحْلَة", "gender": "f"},
+        "es": {"lemma": "viaje", "gender": "m", "article": "el", "plural": "viajes", "ipa": "ˈbjaxe"},
+        "ca": {"lemma": "viatge", "gender": "m", "article": "el", "plural": "viatges", "ipa": "biˈadʒə"},
+        "it": {"lemma": "viaggio", "gender": "m", "article": "il", "plural": "viaggi", "ipa": "vjadˈdʒo"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "viaje ~ viatge: same root, with the Catalan spelling."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "viaje ~ voyage: same root in Spanish and French."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Did you have a good trip?",
+          "fr": "Avez-vous fait un bon voyage ?",
+          "ar": "هل كانت رحلتك جيدة؟",
+          "es": "¿Tuviste un buen [viaje]?",
+          "ca": "Ha tingut un bon [viatge]?",
+          "it": "Hai fatto un buon [viaggio]?"}},
+        {"register": "neutral", "text": {
+          "en": "Have a good trip!",
+          "fr": "Bon voyage !",
+          "ar": "رحلة سعيدة!",
+          "es": "¡Buen [viaje]!",
+          "ca": "Bon [viatge]!",
+          "it": "Buon [viaggio]!"}}
+      ]
+    },
+    {
+      "id": "travel.day_trip",
+      "subtheme": "luggage_trip",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🚌",
+      "gloss_en": "day trip, excursion",
+      "packs": [],
+      "note": "Divergent: Italian 'gita' is a day trip or outing, while 'escursione' means a hike. Spanish 'excursión' is the sightseeing trip.",
+      "forms": {
+        "en": {"lemma": "day trip"},
+        "fr": {"lemma": "excursion", "gender": "f", "article": "l'", "plural": "excursions"},
+        "ar": {"lemma": "نزهة", "vocalized": "نُزْهَة", "gender": "f"},
+        "es": {"lemma": "excursión", "gender": "f", "article": "la", "plural": "excursiones", "ipa": "ekskuɾˈsjon"},
+        "ca": {"lemma": "excursió", "gender": "f", "article": "l'", "plural": "excursions", "ipa": "əkskuɾˈsiɔ"},
+        "it": {"lemma": "gita", "gender": "f", "article": "la", "plural": "gite", "ipa": "ˈdʒiːta"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "excursión ~ excursion: same word, same meaning."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italians say 'gita' for a day trip, not 'escursione' (which means a hike)."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "We're going on a day trip to the mountains.",
+          "fr": "On part en excursion à la montagne.",
+          "ar": "سنذهب في نزهة إلى الجبل.",
+          "es": "Vamos de [excursión] a la montaña.",
+          "ca": "Anem d'[excursió] a la muntanya.",
+          "it": "Andiamo in [gita] in montagna."}},
+        {"register": "neutral", "text": {
+          "en": "Is the day trip to the lake included?",
+          "fr": "L'excursion au lac est-elle incluse ?",
+          "ar": "هل نزهة البحيرة مشمولة؟",
+          "es": "¿La [excursión] al lago está incluida?",
+          "ca": "La [excursió] al llac està inclosa?",
+          "it": "La [gita] al lago è inclusa?"}}
+      ]
+    },
+    {
+      "id": "travel.getaway",
+      "subtheme": "luggage_trip",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🚗",
+      "gloss_en": "weekend getaway (short trip away)",
+      "packs": [],
+      "note": "Italians say 'gita fuori porta' (a short trip out of town). In Spain 'escapada' usually means a weekend away.",
+      "forms": {
+        "en": {"lemma": "weekend getaway"},
+        "fr": {"lemma": "escapade", "gender": "f", "article": "l'", "plural": "escapades"},
+        "ar": {"lemma": "رحلة قصيرة", "vocalized": "رِحْلَة قَصِيرَة", "gender": "f"},
+        "es": {"lemma": "escapada", "gender": "f", "article": "la", "plural": "escapadas", "ipa": "eskaˈpaða"},
+        "ca": {"lemma": "escapada", "gender": "f", "article": "l'", "plural": "escapades", "ipa": "əskəˈpaðə"},
+        "it": {"lemma": "gita fuori porta", "gender": "f", "article": "la", "plural": "gite fuori porta", "ipa": "ˈdʒiːta fwɔri ˈpɔrta"}
+      },
+      "etymology": [],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "escapada ~ escapade: same root, both mean a short break or getaway."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian expresses the idea differently: 'gita fuori porta' (a trip just outside the city)."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "We're planning a weekend getaway to Valencia.",
+          "fr": "Nous préparons une escapade de week-end à Valence.",
+          "ar": "نخطط لرحلة قصيرة نهاية الأسبوع إلى بلنسية.",
+          "es": "Estamos planeando una [escapada] a Valencia.",
+          "ca": "Estem preparant una [escapada] a València.",
+          "it": "Stiamo organizzando una [gita fuori porta] a Valencia."}},
+        {"register": "informal", "text": {
+          "en": "A short getaway would do us good after the exams.",
+          "fr": "Une petite escapade nous ferait du bien après les examens.",
+          "ar": "رحلة قصيرة ستفيدنا بعد الامتحانات.",
+          "es": "Una [escapada] corta nos vendría bien después de los exámenes.",
+          "ca": "Una [escapada] curta ens aniria bé després dels exàmens.",
+          "it": "Una [gita fuori porta] ci farebbe bene dopo gli esami."}}
+      ]
+    }
+  ]
+}

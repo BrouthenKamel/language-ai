@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "id": "es_meeting_flatmates",
+  "title_en": "House meeting about the bills",
+  "emoji": "🧾",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "home",
+  "cefr": "B1",
+  "npc_role_en": "Marta, one of your flatmates, who chairs the monthly house meeting",
+  "npc_voice": "female",
+  "setting_en": "Sunday evening, the kitchen table of a shared flat in Madrid. Four flatmates, a bowl of crisps, and a printed sheet of bills. The electricity bill was higher this month, and nobody has turned off the lights in the corridor.",
+  "goal_en": "Discuss the electricity and internet bills, agree a rota for cleaning the bathroom, and suggest a fair split.",
+  "culture_note_en": "Flatshares (pisos compartidos) in Spain often share bills (gastos) equally, though some split by room size. Monthly house meetings are normal and friendly, but people can be direct. 'Pues' and 'a ver' are the usual openers for saying what you think. 'Ser un poco guarro' means being untidy, a common topic. Tú is the norm between flatmates of your age, even if you just met them.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "A ver, ¿cómo lo dividimos?"
+      },
+      "en": "Let's see, how shall we split it?"
+    },
+    {
+      "text": {
+        "es": "Pues a mí me parece bien."
+      },
+      "en": "Well, that seems fine to me."
+    },
+    {
+      "text": {
+        "es": "Yo creo que deberíamos apagar las luces."
+      },
+      "en": "I think we should turn off the lights."
+    },
+    {
+      "text": {
+        "es": "¿Te parece si lo hacemos por turnos?"
+      },
+      "en": "How about we do it in turns?"
+    },
+    {
+      "text": {
+        "es": "No pasa nada, lo arreglamos."
+      },
+      "en": "No problem, we'll sort it out."
+    },
+    {
+      "text": {
+        "es": "Perdona, no quería decir eso."
+      },
+      "en": "Sorry, I didn't mean that."
+    }
+  ],
+  "start": "open",
+  "nodes": [
+    {
+      "id": "open",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, a ver. Tenemos que hablar de la luz. Ha subido bastante este mes."
+      },
+      "en": "OK, let's see. We need to talk about the electricity. It went up quite a lot this month.",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, lo he visto. ¿Cómo lo dividimos? ¿A partes iguales?"
+          },
+          "en": "Yes, I saw it. How shall we split it? Equally?",
+          "next": "split",
+          "quality": "best",
+          "feedback_en": "Strong. 'A partes iguales' (equal shares) is the standard phrase for splitting bills. 'Ha subido' is the verb 'subir' (to go up), the opposite of 'bajar'."
+        },
+        {
+          "text": {
+            "es": "Pues es culpa de alguien, seguro. ¿Quién deja las luces encendidas?"
+          },
+          "en": "Well, it must be someone's fault. Who leaves the lights on?",
+          "next": "accuse",
+          "quality": "wrong",
+          "feedback_en": "Pointing fingers in the first sentence puts everyone on the defensive. Start with the shared problem, then propose a fix."
+        },
+        {
+          "text": {
+            "es": "Vale. ¿Qué proponéis?"
+          },
+          "en": "OK. What do you suggest?",
+          "next": "split",
+          "quality": "ok",
+          "feedback_en": "Good, and 'proponéis' is vosotros, which you'll hear in Spain. A flatmate uses tú with you, so 'propones' would be the tú form."
+        }
+      ]
+    },
+    {
+      "id": "accuse",
+      "speaker": "npc",
+      "text": {
+        "es": "Oye, no me eches la culpa a mí. Yo apago todo, ¿eh?"
+      },
+      "en": "Hey, don't blame me. I turn everything off, OK?",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdona, no quería decir eso. Lo que digo es que tenemos que hablarlo entre todos."
+          },
+          "en": "Sorry, I didn't mean that. What I mean is that we have to talk about it together.",
+          "next": "split",
+          "quality": "best",
+          "feedback_en": "A good repair: 'no quería decir eso' takes back the accusation, and 'lo que digo es que' reframes it as a group issue. Very useful in any shared living."
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "speaker": "npc",
+      "text": {
+        "es": "Pues yo creo que lo mejor es dividir la luz según el consumo. Pero Javi tiene el cuarto más grande."
+      },
+      "en": "Well, I think it's best to split the electricity by usage. But Javi has the biggest room.",
+      "choices": [
+        {
+          "text": {
+            "es": "Pues a mí me parece bien dividir por igual. Es más fácil."
+          },
+          "en": "Well, I think splitting it equally is fine. It's simpler.",
+          "next": "chores",
+          "quality": "best",
+          "feedback_en": "Good reasoning and a clear opinion. 'A mí me parece bien' is how Spanish speakers give their view politely, like French 'je trouve que'."
+        },
+        {
+          "text": {
+            "es": "Yo prefiero el consumo, porque no me parece justo pagar por el cuarto de Javi."
+          },
+          "en": "I'd rather go by usage, because it doesn't seem fair to pay for Javi's room.",
+          "next": "chores",
+          "quality": "ok",
+          "feedback_en": "Clear and fair in principle. Phrase disagreements with 'no me parece justo' rather than 'es injusto', which feels blunter."
+        }
+      ]
+    },
+    {
+      "id": "chores",
+      "speaker": "npc",
+      "text": {
+        "es": "Y el baño, que está fatal. ¿Hacemos turnos o cada uno limpia lo suyo?"
+      },
+      "en": "And the bathroom, which is in a terrible state. Shall we do shifts, or does everyone clean their own things?",
+      "choices": [
+        {
+          "text": {
+            "es": "¿Te parece si lo hacemos por turnos? Cada semana uno."
+          },
+          "en": "How about we do it in turns? One person each week.",
+          "next": "mf_ask",
+          "quality": "best",
+          "feedback_en": "Smart and practical. 'Te parece si...' is the friendly way to propose something, and 'cada semana uno' is a fair rota."
+        },
+        {
+          "text": {
+            "es": "Lo que sea, pero que alguien lo limpie de verdad."
+          },
+          "en": "Whatever, but someone has to clean it properly.",
+          "next": "end_partial",
+          "quality": "wrong",
+          "feedback_en": "The tone is a bit sharp, and 'de verdad' turns it into a complaint. Offer a concrete plan instead of a demand."
+        }
+      ]
+    },
+    {
+      "id": "end_partial",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, ya lo veremos. Hablamos la semana que viene."
+      },
+      "en": "OK, we'll see. Let's talk again next week.",
+      "outcome": "partial"
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, me parece genial. Lo apuntamos en el grupo y no pasa nada."
+      },
+      "en": "OK, sounds great to me. We'll write it in the group chat and it's fine.",
+      "outcome": "success"
+    },
+    {
+      "id": "mf_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Y qué hacemos con la compra común? ¿Cada uno compra lo suyo?"
+      },
+      "en": "And what about the shared shopping? Does everyone buy their own?",
+      "choices": [
+        {
+          "text": {
+            "es": "Yo propondría una lista compartida. ¿Os parece bien?"
+          },
+          "en": "I'd suggest a shared list. Does that sound OK to you?",
+          "next": "mf_close",
+          "quality": "best",
+          "feedback_en": "Good. 'Proponer' (to propose) and 'os parece' (vosotros) fit the Spanish house-meeting style."
+        },
+        {
+          "text": {
+            "es": "¡Pues que cada uno se apañe, que no somos niños!"
+          },
+          "en": "Well, everyone sorts their own out, we're not children!",
+          "next": "mf_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "mf_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdona, me he pasado. ¿Qué te parece una lista compartida?"
+          },
+          "en": "Sorry, I went too far. How about a shared list?",
+          "next": "mf_close",
+          "quality": "best",
+          "feedback_en": "Owning a sharp tone with 'me he pasado' (I went too far) repairs a flatmate relationship quickly."
+        }
+      ]
+    },
+    {
+      "id": "mf_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, me parece buena idea. Lo probamos y ya vemos."
+      },
+      "en": "OK, I think it's a good idea. Let's try it and see.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Lo probamos' (let's try it) is a friendly closer."
+        }
+      ]
+    }
+  ]
+}

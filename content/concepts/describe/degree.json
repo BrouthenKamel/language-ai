@@ -1,0 +1,880 @@
+{
+  "schema_version": 1,
+  "theme": "describe",
+  "concepts": [
+    {
+      "id": "describe.very",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "very",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'muy' goes before adjectives and adverbs only; 'mucho' goes before nouns and after verbs ('me gusta mucho'). Catalan 'molt' and Italian 'molto' cover both jobs.",
+      "forms": {
+        "en": {
+          "lemma": "very"
+        },
+        "fr": {
+          "lemma": "très"
+        },
+        "ar": {
+          "lemma": "جدًّا",
+          "vocalized": "جِدًّا"
+        },
+        "es": {
+          "lemma": "muy",
+          "ipa": "mˈuj"
+        },
+        "ca": {
+          "lemma": "molt",
+          "ipa": "mɔl"
+        },
+        "it": {
+          "lemma": "molto",
+          "ipa": "mˈɔlto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "muy ~ molto, both from Latin multum. Spanish 'mucho' is the same root but used differently."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "partial_cognate",
+          "note": "molt covers 'very' and 'a lot', so Catalan is one word where Spanish uses two."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The flat is very bright and quiet.",
+            "fr": "L'appartement est très lumineux et calme.",
+            "ar": "الشقة مشرقة وهادئة جدًّا.",
+            "es": "El piso es [muy] luminoso y tranquilo.",
+            "ca": "El pis és [molt] lluminós i tranquil.",
+            "it": "L'appartamento è [molto] luminoso e tranquillo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Thanks a lot, that's very kind of you.",
+            "fr": "Merci beaucoup, c'est très gentil de ta part.",
+            "ar": "شكرًا جزيلًا، هذا لطف كبير منك.",
+            "es": "Muchas gracias, eres [muy] amable.",
+            "ca": "Moltes gràcies, ets [molt] amable.",
+            "it": "Grazie mille, sei [molto] gentile."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.too_much",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "too (much), too many",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Spanish 'demasiado' agrees with nouns (demasiada gente). Catalan 'massa' means 'too' but is also 'a lot'; Italian 'troppo' is the same idea, and also 'too many'.",
+      "forms": {
+        "en": {
+          "lemma": "too much"
+        },
+        "fr": {
+          "lemma": "trop"
+        },
+        "ar": {
+          "lemma": "أكثر من اللازم",
+          "vocalized": "أَكْثَرُ مِنَ اللَّازِم"
+        },
+        "es": {
+          "lemma": "demasiado",
+          "ipa": "demasjˈaðo",
+          "alt": [
+            "demasiada",
+            "demasiados"
+          ]
+        },
+        "ca": {
+          "lemma": "massa",
+          "ipa": "ˈmasə",
+          "alt": [
+            "massa"
+          ]
+        },
+        "it": {
+          "lemma": "troppo",
+          "ipa": "trˈoppo",
+          "alt": [
+            "troppa",
+            "troppi"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "demasiado vs massa: Catalan uses 'massa' where Spanish uses 'demasiado'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "demasiado vs troppo: different roots. 'Troppo' is also used for 'too much' in many everyday uses."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This coffee is too hot to drink right now.",
+            "fr": "Ce café est trop chaud pour le boire maintenant.",
+            "ar": "هذه القهوة ساخنة أكثر من اللازم لشربها الآن.",
+            "es": "Este café está [demasiado] caliente para beberlo ahora.",
+            "ca": "Aquest cafè està [massa] calent per beure'l ara.",
+            "it": "Questo caffè è [troppo] caldo per berlo adesso."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There are too many people on the metro at this hour.",
+            "fr": "Il y a trop de monde dans le métro à cette heure.",
+            "ar": "هناك أشخاص كثيرون جدًّا في المترو في هذه الساعة.",
+            "es": "Hay [demasiada] gente en el metro a estas horas.",
+            "ca": "Hi ha [massa] gent al metro a aquestes hores.",
+            "it": "C'è [troppa] gente in metro a quest'ora."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.enough",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "enough; quite",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "TRAP: Spanish 'bastante' also means 'quite' or 'pretty' ('bastante bien' = fairly well). Context decides. Catalan 'prou' is 'enough' only; for 'quite', Catalan says 'força'.",
+      "forms": {
+        "en": {
+          "lemma": "enough"
+        },
+        "fr": {
+          "lemma": "assez"
+        },
+        "ar": {
+          "lemma": "كافٍ",
+          "vocalized": "كَافٍ"
+        },
+        "es": {
+          "lemma": "bastante",
+          "ipa": "bastˈante",
+          "alt": [
+            "suficiente"
+          ]
+        },
+        "ca": {
+          "lemma": "prou",
+          "ipa": "prˈɔu",
+          "alt": [
+            "suficient"
+          ]
+        },
+        "it": {
+          "lemma": "abbastanza",
+          "ipa": "abbastˈantsa",
+          "alt": [
+            "sufficiente"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "bastante ~ abbastanza, both from the same Romance root bastar (to suffice)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "bastante vs prou. Catalan 'prou' is 'enough', 'força' is 'quite'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'm hungry, is it enough for now?",
+            "fr": "J'ai faim, est-ce que c'est assez pour l'instant ?",
+            "ar": "أنا جائع، هل يكفي هذا الآن؟",
+            "es": "Tengo [bastante] hambre, ¿comemos ya?",
+            "ca": "Tinc [prou] fam, mengem ja?",
+            "it": "Ho [abbastanza] fame, mangiamo adesso?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Have you had enough? I can give you more.",
+            "fr": "Tu en as eu assez ? Je peux t'en redonner.",
+            "ar": "هل شبعت؟ يمكنني أن أعطيك المزيد.",
+            "es": "¿Ya has comido [bastante]? Te sirvo más.",
+            "ca": "Ja n'has menjat [prou]? T'hi serveixo més.",
+            "it": "Hai mangiato [abbastanza]? Te ne servo ancora."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.a_bit",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "a bit, a little",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Un poco' in Spain, 'una mica' in Catalonia, 'un po'' in Italian (with the apostrophe). Catalan 'un poc' is less common in speech.",
+      "forms": {
+        "en": {
+          "lemma": "a bit"
+        },
+        "fr": {
+          "lemma": "un peu"
+        },
+        "ar": {
+          "lemma": "قليلًا",
+          "vocalized": "قَلِيلًا"
+        },
+        "es": {
+          "lemma": "un poco",
+          "ipa": "un pˈoko",
+          "alt": [
+            "poquito"
+          ]
+        },
+        "ca": {
+          "lemma": "una mica",
+          "ipa": "ˈuna ˈmika",
+          "alt": [
+            "un poc"
+          ]
+        },
+        "it": {
+          "lemma": "un po'",
+          "ipa": "un pˈɔ",
+          "alt": [
+            "un poco"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "un poco vs una mica: Catalan uses 'mica' where Spanish uses 'poco'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "un poco ~ un po': same words, the Italian one is shortened."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can you speak a bit more slowly, please?",
+            "fr": "Tu peux parler un peu plus lentement, s'il te plaît ?",
+            "ar": "هل يمكنك أن تتحدث أبطأ قليلًا، من فضلك؟",
+            "es": "¿Puedes hablar [un poco] más despacio, por favor?",
+            "ca": "Pots parlar [una mica] més a poc a poc, si us plau?",
+            "it": "Puoi parlare [un po'] più piano, per favore?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I like spicy food, but only a bit.",
+            "fr": "J'aime bien le piquant, mais juste un peu.",
+            "ar": "أحب الطعام الحار، لكن قليلًا فقط.",
+            "es": "Me gusta el picante, pero [un poco].",
+            "ca": "M'agrada el picant, però [una mica].",
+            "it": "Mi piace il piccante, ma [un po']."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.little",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "little, not much",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Poco' is 'little' (not much), while 'un poco' is 'a bit'. The difference matters: 'hablo poco español' means you hardly speak it.",
+      "forms": {
+        "en": {
+          "lemma": "little"
+        },
+        "fr": {
+          "lemma": "peu"
+        },
+        "ar": {
+          "lemma": "قليل",
+          "vocalized": "قَلِيل"
+        },
+        "es": {
+          "lemma": "poco",
+          "ipa": "pˈoko",
+          "alt": [
+            "poca",
+            "pocos",
+            "pocas"
+          ]
+        },
+        "ca": {
+          "lemma": "poc",
+          "ipa": "pɔk",
+          "alt": [
+            "poca",
+            "pocs",
+            "poques"
+          ]
+        },
+        "it": {
+          "lemma": "poco",
+          "ipa": "pˈɔko",
+          "alt": [
+            "poca",
+            "pochi",
+            "poche"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "poco ~ poco, the same word and meaning."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "poco vs peu: same idea, different root. 'Peu' also means 'not very'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I have little money left until the end of the month.",
+            "fr": "Il me reste peu d'argent jusqu'à la fin du mois.",
+            "ar": "لم يبقَ لدي مال كثير حتى نهاية الشهر.",
+            "es": "Me queda [poco] dinero hasta final de mes.",
+            "ca": "Em queden [pocs] diners fins a final de mes.",
+            "it": "Mi restano [pochi] soldi fino a fine mese."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I speak little Spanish, but I'm learning it.",
+            "fr": "Je parle peu l'espagnol, mais je l'apprends.",
+            "ar": "أتكلم القليل من الإسبانية، لكنني أتعلمها.",
+            "es": "Hablo [poco] castellano, pero lo estoy aprendiendo.",
+            "ca": "Parlo [poc] castellà, però l'estic aprenent.",
+            "it": "Parlo [poco] spagnolo, ma lo sto imparando."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.more",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 5,
+      "gloss_en": "more",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'más' and Catalan 'més' share the Latin root. Italian 'più' comes from another. 'Más' is also 'plus' in sums, and 'más o menos' means 'more or less'.",
+      "forms": {
+        "en": {
+          "lemma": "more"
+        },
+        "fr": {
+          "lemma": "plus"
+        },
+        "ar": {
+          "lemma": "أكثر",
+          "vocalized": "أَكْثَر"
+        },
+        "es": {
+          "lemma": "más",
+          "ipa": "mˈas"
+        },
+        "ca": {
+          "lemma": "més",
+          "ipa": "mˈɛs"
+        },
+        "it": {
+          "lemma": "più",
+          "ipa": "pjˈu"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "más ~ més, both from Latin magis."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "más vs più: Spanish and Italian use different roots for 'more'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I want more bread, please, and a little water.",
+            "fr": "Je veux plus de pain, s'il te plaît, et un peu d'eau.",
+            "ar": "أريد المزيد من الخبز، من فضلك، وقليلًا من الماء.",
+            "es": "Quiero [más] pan, por favor, y un poco de agua.",
+            "ca": "Vull [més] pa, si us plau, i una mica d'aigua.",
+            "it": "Vorrei [più] pane, per favore, e un po' d'acqua."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "There are more supermarkets near my home.",
+            "fr": "Il y a plus de supermarchés près de chez moi.",
+            "ar": "هناك متاجر أكثر قرب بيتي.",
+            "es": "Hay [más] supermercados cerca de mi casa.",
+            "ca": "Hi ha [més] supermercats a prop de casa meva.",
+            "it": "Ci sono [più] supermercati vicino a casa mia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.less",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "less, fewer",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "'Menos mal' in Spain means 'thank goodness'. 'Meno male' is the Italian equivalent. Catalan 'menys' is the same root as 'menos'.",
+      "forms": {
+        "en": {
+          "lemma": "less"
+        },
+        "fr": {
+          "lemma": "moins"
+        },
+        "ar": {
+          "lemma": "أقل",
+          "vocalized": "أَقَلّ"
+        },
+        "es": {
+          "lemma": "menos",
+          "ipa": "mˈenos"
+        },
+        "ca": {
+          "lemma": "menys",
+          "ipa": "mˈɛns"
+        },
+        "it": {
+          "lemma": "meno",
+          "ipa": "mˈeno"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "menos ~ menys, both from Latin minus."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "menos ~ meno, same Latin root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This neighbourhood is less expensive than the centre.",
+            "fr": "Ce quartier est moins cher que le centre.",
+            "ar": "هذا الحي أقل تكلفة من المركز.",
+            "es": "Este barrio es [menos] caro que el centro.",
+            "ca": "Aquest barri és [menys] car que el centre.",
+            "it": "Questo quartiere è [meno] caro del centro."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'd like less sugar in my coffee, thanks.",
+            "fr": "Je voudrais moins de sucre dans mon café, merci.",
+            "ar": "أريد سكرًا أقل في قهوتي، شكرًا.",
+            "es": "Quiero [menos] azúcar en el café, gracias.",
+            "ca": "Vull [menys] sucre al cafè, gràcies.",
+            "it": "Vorrei [meno] zucchero nel caffè, grazie."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.almost",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 3,
+      "gloss_en": "almost, nearly",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'casi' and Italian 'quasi' come from the same Latin word. Catalan 'gairebé' is a different word, so don't use 'quasi' or 'casi' in Catalan.",
+      "forms": {
+        "en": {
+          "lemma": "almost"
+        },
+        "fr": {
+          "lemma": "presque"
+        },
+        "ar": {
+          "lemma": "تقريبًا",
+          "vocalized": "تَقْرِيبًا"
+        },
+        "es": {
+          "lemma": "casi",
+          "ipa": "kˈasi"
+        },
+        "ca": {
+          "lemma": "gairebé",
+          "ipa": "ɡɜjɾəˈbe"
+        },
+        "it": {
+          "lemma": "quasi",
+          "ipa": "kwˈazi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "casi ~ quasi, both from Latin quasi."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "casi vs gairebé: Catalan does not use the Latin root for 'almost'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I've almost finished the work, give me five minutes.",
+            "fr": "J'ai presque fini le travail, donne-moi cinq minutes.",
+            "ar": "لقد انتهيت من العمل تقريبًا، أعطني خمس دقائق.",
+            "es": "Ya [casi] he terminado el trabajo, dame cinco minutos.",
+            "ca": "Ja [gairebé] he acabat la feina, dona'm cinc minuts.",
+            "it": "Ho [quasi] finito il lavoro, dammi cinque minuti."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's almost ten, we're going to be late for the appointment.",
+            "fr": "Il est presque dix heures, on va être en retard au rendez-vous.",
+            "ar": "إنها تقريبًا العاشرة، سنتأخر عن الموعد.",
+            "es": "Son [casi] las diez, llegamos tarde a la cita.",
+            "ca": "Són [gairebé] les deu, arribem tard a la cita.",
+            "it": "Sono [quasi] le dieci, arriviamo in ritardo all'appuntamento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.only",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "only, just",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Spanish 'solo' (only) is not the same as 'solo' (alone); context decides. In Catalan 'només' is 'only', and 'sol' is 'alone'. Don't mix 'només' with the Spanish 'pero' or 'solo'.",
+      "forms": {
+        "en": {
+          "lemma": "only"
+        },
+        "fr": {
+          "lemma": "seulement"
+        },
+        "ar": {
+          "lemma": "فقط",
+          "vocalized": "فَقَط"
+        },
+        "es": {
+          "lemma": "solo",
+          "ipa": "sˈolo",
+          "alt": [
+            "solamente",
+            "sólo"
+          ]
+        },
+        "ca": {
+          "lemma": "només",
+          "ipa": "nˈomɛs",
+          "alt": [
+            "solament"
+          ]
+        },
+        "it": {
+          "lemma": "solo",
+          "ipa": "sˈolo",
+          "alt": [
+            "soltanto",
+            "solamente"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "solo ~ solo, the same word and meaning (but 'solo' also means alone in both)."
+        },
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "solo vs només. Catalan 'només' is the word for 'only'; 'sol' is 'alone'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I only want a coffee, thanks, nothing else.",
+            "fr": "Je veux seulement un café, merci, rien d'autre.",
+            "ar": "أريد قهوة فقط، شكرًا، ولا شيء آخر.",
+            "es": "[Solo] quiero un café, gracias, nada más.",
+            "ca": "[Només] vull un cafè, gràcies, res més.",
+            "it": "[Solo] voglio un caffè, grazie, niente altro."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I only have five minutes, then I have to leave.",
+            "fr": "Je n'ai que cinq minutes, ensuite je dois partir.",
+            "ar": "ليس لدي إلا خمس دقائق، ثم يجب أن أغادر.",
+            "es": "[Solo] tengo cinco minutos, luego me tengo que ir.",
+            "ca": "[Només] tinc cinc minuts, després me n'he d'anar.",
+            "it": "[Ho solo] cinque minuti, poi devo andare."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.same",
+      "subtheme": "degree",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 4,
+      "gloss_en": "the same, equal",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "'Da igual' in Spain means 'it doesn't matter', and 'és igual' in Catalan works the same way. Italian 'fa lo stesso' or 'non importa' do the job. 'Igual' can also mean 'maybe' in Spain ('igual viene').",
+      "forms": {
+        "en": {
+          "lemma": "same"
+        },
+        "fr": {
+          "lemma": "même"
+        },
+        "ar": {
+          "lemma": "نفس",
+          "vocalized": "نَفْس"
+        },
+        "es": {
+          "lemma": "igual",
+          "ipa": "iɡwˈal",
+          "alt": [
+            "iguales"
+          ]
+        },
+        "ca": {
+          "lemma": "igual",
+          "ipa": "iɡwˈal",
+          "alt": [
+            "iguals"
+          ]
+        },
+        "it": {
+          "lemma": "uguale",
+          "ipa": "uɡwˈaːle",
+          "alt": [
+            "uguali"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "igual ~ igual: the same word, the same meaning."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "igual ~ uguale, both from Latin aequalis."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "It's all the same to me, you choose the restaurant.",
+            "fr": "Pour moi c'est pareil, choisis le restaurant.",
+            "ar": "الأمر سيان بالنسبة لي، اختر أنت المطعم.",
+            "es": "Para mí es [igual], elige tú el restaurante.",
+            "ca": "Per a mi és [igual], tria tu el restaurant.",
+            "it": "Per me è [uguale], scegli tu il ristorante."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "It doesn't matter, I don't mind either way.",
+            "fr": "Ça ne fait rien, ça m'est égal.",
+            "ar": "لا يهم، لا يعنيني الأمر في الحالتين.",
+            "es": "Da [igual], no tengo prisa.",
+            "ca": "És [igual], no tinc pressa.",
+            "it": "È [uguale], non ho fretta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe.completely",
+      "subtheme": "degree",
+      "pos": "adv",
+      "cefr": "A2",
+      "freq": 2,
+      "gloss_en": "completely, totally",
+      "packs": [],
+      "note": "Spanish 'del todo' and Italian 'del tutto' are often more natural in speech than the long adverb. Catalan 'del tot' works the same way, so prefer 'del tot' to 'completament' in everyday talk.",
+      "forms": {
+        "en": {
+          "lemma": "completely"
+        },
+        "fr": {
+          "lemma": "complètement"
+        },
+        "ar": {
+          "lemma": "تمامًا",
+          "vocalized": "تَمَامًا"
+        },
+        "es": {
+          "lemma": "completamente",
+          "ipa": "komplˌetamˈente",
+          "alt": [
+            "del todo"
+          ]
+        },
+        "ca": {
+          "lemma": "completament",
+          "ipa": "kompletəmˈen",
+          "alt": [
+            "del tot"
+          ]
+        },
+        "it": {
+          "lemma": "completamente",
+          "ipa": "kompletamˈente",
+          "alt": [
+            "del tutto"
+          ]
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "completamente ~ completamente: same word, same meaning."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "completamente ~ complètement, both from Latin completus."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'm completely tired after the exam, let's rest.",
+            "fr": "Je suis complètement fatigué après l'examen, reposons-nous.",
+            "ar": "أنا متعب تمامًا بعد الامتحان، لنرتح.",
+            "es": "Estoy [completamente] agotado después del examen, descansemos.",
+            "ca": "Estic [completament] esgotat després de l'examen, descansem.",
+            "it": "Sono [completamente] stanco dopo l'esame, riposiamoci."
+          }
+        }
+      ]
+    }
+  ]
+}

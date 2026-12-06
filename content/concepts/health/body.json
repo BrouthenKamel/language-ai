@@ -1,0 +1,705 @@
+{
+  "schema_version": 1,
+  "theme": "health",
+  "concepts": [
+    {
+      "id": "health.head",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🗣️",
+      "gloss_en": "head",
+      "packs": ["doctor_pharmacy"],
+      "note": "Three roots for one body part. Catalan 'cap' also means 'none/any' (cap problema) and 'towards' (cap a casa); 'mal de cap' is the everyday headache.",
+      "forms": {
+        "en": {"lemma": "head"},
+        "fr": {"lemma": "tête", "gender": "f", "article": "la"},
+        "ar": {"lemma": "رأس", "vocalized": "رَأْس", "gender": "m"},
+        "es": {"lemma": "cabeza", "gender": "f", "article": "la", "plural": "cabezas", "ipa": "kaˈβeθa"},
+        "ca": {"lemma": "cap", "gender": "m", "article": "el", "plural": "caps", "ipa": "ˈkap"},
+        "it": {"lemma": "testa", "gender": "f", "article": "la", "plural": "teste", "ipa": "ˈtɛsta", "alt": ["capo"], "note": "'Capo' is literary or means 'boss'; for your actual head say 'testa'."}
+      },
+      "etymology": [
+        {"langs": ["ca", "es"], "source_lang": "la", "form": "caput / capitia", "gloss": "head", "note": "ca cap < caput; es cabeza < Late Latin capitia. Same family as English capital, chief, cap.", "confidence": "high"},
+        {"langs": ["it", "fr"], "source_lang": "la", "form": "testa", "gloss": "pot, shell", "note": "Latin slang 'pot' became 'head' in Italian testa and French tête (the circumflex marks the lost s).", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "it", "b": "fr", "type": "cognate", "note": "testa = tête: the French ê hides an s (fête/festa, forêt/foresta)."},
+        {"a": "ca", "b": "en", "type": "partial_cognate", "note": "cap ~ capital, cape: same Latin caput."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "es cabeza, ca cap, it testa: three different words. Spanish 'cabo' is a cape/end, not a head."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I banged my head on the shelf.",
+          "fr": "Je me suis cogné la tête contre l'étagère.",
+          "ar": "ضربت رأسي بالرف.",
+          "es": "Me he dado un golpe en la [cabeza] con la estantería.",
+          "ca": "M'he donat un cop al [cap] amb el prestatge.",
+          "it": "Ho sbattuto la [testa] contro la mensola."}},
+        {"register": "formal", "text": {
+          "en": "Does your head hurt when you stand up?",
+          "fr": "Vous avez mal à la tête quand vous vous levez ?",
+          "ar": "هل يؤلمك رأسك عندما تقف؟",
+          "es": "¿Le duele la [cabeza] cuando se levanta?",
+          "ca": "Li fa mal el [cap] quan s'aixeca?",
+          "it": "Le fa male la [testa] quando si alza?"}}
+      ]
+    },
+    {
+      "id": "health.eye",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👁️",
+      "gloss_en": "eye",
+      "packs": [],
+      "forms": {
+        "en": {"lemma": "eye"},
+        "fr": {"lemma": "œil", "gender": "m", "article": "l'", "plural": "yeux"},
+        "ar": {"lemma": "عين", "vocalized": "عَيْن", "gender": "f"},
+        "es": {"lemma": "ojo", "gender": "m", "article": "el", "plural": "ojos", "ipa": "ˈoxo"},
+        "ca": {"lemma": "ull", "gender": "m", "article": "l'", "plural": "ulls", "ipa": "ˈuʎ"},
+        "it": {"lemma": "occhio", "gender": "m", "article": "l'", "plural": "occhi", "ipa": "ˈɔkkjo"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "oculus", "gloss": "eye", "note": "Latin -cul- became Spanish j, Catalan ll, Italian cchi: ojo / ull / occhio (also oreja / orella / orecchio).", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "it", "b": "en", "type": "partial_cognate", "note": "occhio ~ ocular, oculist."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "Learn the pattern: Latin -cul- gives es -j-, ca -ll, it -cchi-: ojo/ull/occhio, oreja/orella/orecchio."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "My eyes are red and they itch.",
+          "fr": "J'ai les yeux rouges et ça me gratte.",
+          "ar": "عيناي حمراوان وتحكّانني.",
+          "es": "Tengo los [ojos] rojos y me pican.",
+          "ca": "Tinc els [ulls] vermells i em piquen.",
+          "it": "Ho gli [occhi] rossi e mi prudono."}},
+        {"register": "informal", "text": {
+          "en": "Watch out! There are pickpockets on the metro.",
+          "fr": "Fais gaffe ! Il y a des pickpockets dans le métro.",
+          "ar": "انتبه! هناك نشالون في المترو.",
+          "es": "¡[Ojo]! Hay carteristas en el metro.",
+          "ca": "[Ull] viu! Hi ha carteristes al metro.",
+          "it": "[Occhio]! Ci sono borseggiatori in metro."}}
+      ]
+    },
+    {
+      "id": "health.ear",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👂",
+      "gloss_en": "ear",
+      "packs": ["doctor_pharmacy"],
+      "note": "Spanish splits the outer ear ('oreja') from the inner ear and hearing ('oído'): an earache is 'dolor de oído'. Italian 'orecchio' has an irregular feminine plural: le orecchie.",
+      "forms": {
+        "en": {"lemma": "ear"},
+        "fr": {"lemma": "oreille", "gender": "f", "article": "l'"},
+        "ar": {"lemma": "أذن", "vocalized": "أُذُن", "gender": "f"},
+        "es": {"lemma": "oreja", "gender": "f", "article": "la", "plural": "orejas", "ipa": "oˈɾexa", "alt": ["oído"]},
+        "ca": {"lemma": "orella", "gender": "f", "article": "l'", "plural": "orelles", "ipa": "uˈɾeʎə"},
+        "it": {"lemma": "orecchio", "gender": "m", "article": "l'", "plural": "orecchie", "ipa": "oˈrekkjo"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "auricula", "gloss": "little ear", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "orella ~ oreille."},
+        {"a": "it", "b": "fr", "type": "cognate", "note": "Gender flip: l'orecchio (m) but l'oreille (f); Italian plural goes feminine again: le orecchie."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I have an earache since I went swimming.",
+          "fr": "J'ai mal à l'oreille depuis que je suis allé nager.",
+          "ar": "أشعر بألم في أذني منذ أن ذهبت للسباحة.",
+          "es": "Me duele el [oído] desde que fui a nadar.",
+          "ca": "Em fa mal l'[orella] des que vaig anar a nedar.",
+          "it": "Mi fa male l'[orecchio] da quando sono andato a nuotare."}},
+        {"register": "informal", "text": {
+          "en": "She has her ears pierced.",
+          "fr": "Elle a les oreilles percées.",
+          "ar": "أذناها مثقوبتان.",
+          "es": "Tiene las [orejas] perforadas.",
+          "ca": "Té les [orelles] foradades.",
+          "it": "Ha le [orecchie] bucate."}}
+      ]
+    },
+    {
+      "id": "health.nose",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👃",
+      "gloss_en": "nose",
+      "packs": [],
+      "forms": {
+        "en": {"lemma": "nose"},
+        "fr": {"lemma": "nez", "gender": "m", "article": "le"},
+        "ar": {"lemma": "أنف", "vocalized": "أَنْف", "gender": "m"},
+        "es": {"lemma": "nariz", "gender": "f", "article": "la", "plural": "narices", "ipa": "naˈɾiθ"},
+        "ca": {"lemma": "nas", "gender": "m", "article": "el", "plural": "nassos", "ipa": "ˈnas"},
+        "it": {"lemma": "naso", "gender": "m", "article": "il", "plural": "nasi", "ipa": "ˈnaːso"}
+      },
+      "etymology": [
+        {"langs": ["ca", "it", "fr", "es"], "source_lang": "la", "form": "nasus / naris", "gloss": "nose / nostril", "note": "ca nas, it naso, fr nez < nasus; es nariz < naris (nostril).", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "Gender flip: la nariz (f) vs le nez (m)."},
+        {"a": "ca", "b": "it", "type": "cognate", "note": "nas / naso ~ English nasal."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I have a blocked nose and I can't sleep.",
+          "fr": "J'ai le nez bouché et je n'arrive pas à dormir.",
+          "ar": "أنفي مسدود ولا أستطيع النوم.",
+          "es": "Tengo la [nariz] tapada y no puedo dormir.",
+          "ca": "Tinc el [nas] tapat i no puc dormir.",
+          "it": "Ho il [naso] chiuso e non riesco a dormire."}},
+        {"register": "informal", "text": {
+          "en": "My nose is bleeding.",
+          "fr": "Je saigne du nez.",
+          "ar": "أنفي ينزف.",
+          "es": "Me sangra la [nariz].",
+          "ca": "Em sagna el [nas].",
+          "it": "Mi sanguina il [naso]."}}
+      ]
+    },
+    {
+      "id": "health.mouth",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "👄",
+      "gloss_en": "mouth",
+      "packs": [],
+      "forms": {
+        "en": {"lemma": "mouth"},
+        "fr": {"lemma": "bouche", "gender": "f", "article": "la"},
+        "ar": {"lemma": "فم", "vocalized": "فَم", "gender": "m"},
+        "es": {"lemma": "boca", "gender": "f", "article": "la", "plural": "bocas", "ipa": "ˈboka"},
+        "ca": {"lemma": "boca", "gender": "f", "article": "la", "plural": "boques", "ipa": "ˈbokə"},
+        "it": {"lemma": "bocca", "gender": "f", "article": "la", "plural": "bocche", "ipa": "ˈbokka"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "bucca", "gloss": "cheek, mouth", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "es", "b": "fr", "type": "cognate", "note": "boca ~ bouche; Spanish 'bocadillo' (sandwich) is literally 'little mouthful'."},
+        {"a": "es", "b": "it", "type": "cognate", "note": "Italian doubles the consonant: bocca."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Open your mouth and say 'ah'.",
+          "fr": "Ouvrez la bouche et dites « ah ».",
+          "ar": "افتح فمك وقل «آه».",
+          "es": "Abra la [boca] y diga «a».",
+          "ca": "Obri la [boca] i digui «a».",
+          "it": "Apra la [bocca] e dica «a»."}},
+        {"register": "neutral", "text": {
+          "en": "Take the pill by mouth with water.",
+          "fr": "Prenez le comprimé par voie orale avec de l'eau.",
+          "ar": "تناول الحبة عن طريق الفم مع الماء.",
+          "es": "Tómese la pastilla por [boca] con agua.",
+          "ca": "Prengui's la pastilla per [boca] amb aigua.",
+          "it": "Prenda la pastiglia per [bocca] con acqua."}}
+      ]
+    },
+    {
+      "id": "health.tooth",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🦷",
+      "gloss_en": "tooth",
+      "packs": ["doctor_pharmacy"],
+      "note": "A toothache in Spain is usually 'dolor de muelas' (molars), in Catalan 'mal de queixal'. Dentists are mostly private in Spain and Italy; public health covers extractions and little else.",
+      "forms": {
+        "en": {"lemma": "tooth", "plural": "teeth"},
+        "fr": {"lemma": "dent", "gender": "f", "article": "la"},
+        "ar": {"lemma": "سن", "vocalized": "سِنّ", "gender": "f", "plural": "أسنان"},
+        "es": {"lemma": "diente", "gender": "m", "article": "el", "plural": "dientes", "ipa": "ˈdjente", "alt": ["muela"]},
+        "ca": {"lemma": "dent", "gender": "f", "article": "la", "plural": "dents", "ipa": "ˈden", "alt": ["queixal"]},
+        "it": {"lemma": "dente", "gender": "m", "article": "il", "plural": "denti", "ipa": "ˈdɛnte"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "dens, dentis", "gloss": "tooth", "note": "Same root as English dentist, dental.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "la dent = la dent: identical word and gender."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "Gender flip between siblings: el diente (m), il dente (m) but la dent (f) in Catalan and French."},
+        {"a": "it", "b": "en", "type": "partial_cognate", "note": "dente ~ dental, dentist (and 'al dente' pasta, firm to the tooth)."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I broke a tooth eating nougat.",
+          "fr": "Je me suis cassé une dent en mangeant du nougat.",
+          "ar": "انكسر سني وأنا آكل النوغا.",
+          "es": "Me he roto un [diente] comiendo turrón.",
+          "ca": "M'he trencat una [dent] menjant torró.",
+          "it": "Mi sono rotto un [dente] mangiando il torrone."}},
+        {"register": "neutral", "text": {
+          "en": "Brush your teeth after every meal.",
+          "fr": "Brossez-vous les dents après chaque repas.",
+          "ar": "نظّف أسنانك بعد كل وجبة.",
+          "es": "Lávate los [dientes] después de cada comida.",
+          "ca": "Renta't les [dents] després de cada àpat.",
+          "it": "Lavati i [denti] dopo ogni pasto."}}
+      ]
+    },
+    {
+      "id": "health.throat",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "🗣️",
+      "gloss_en": "throat",
+      "packs": ["doctor_pharmacy"],
+      "note": "Catalan speakers often say 'mal de coll' (coll = neck) for a sore throat; 'gola' is the throat itself.",
+      "forms": {
+        "en": {"lemma": "throat"},
+        "fr": {"lemma": "gorge", "gender": "f", "article": "la"},
+        "ar": {"lemma": "حلق", "vocalized": "حَلْق", "gender": "m"},
+        "es": {"lemma": "garganta", "gender": "f", "article": "la", "plural": "gargantas", "ipa": "ɡaɾˈɣanta"},
+        "ca": {"lemma": "gola", "gender": "f", "article": "la", "plural": "goles", "ipa": "ˈɡolə", "alt": ["coll"]},
+        "it": {"lemma": "gola", "gender": "f", "article": "la", "plural": "gole", "ipa": "ˈɡoːla"}
+      },
+      "etymology": [
+        {"langs": ["ca", "it"], "source_lang": "la", "form": "gula", "gloss": "throat, gullet", "note": "Also the source of English gullet and 'gluttony' (gula).", "confidence": "high"},
+        {"langs": ["es", "fr"], "source_lang": "other", "form": "garg-", "gloss": "imitative root of gurgling", "note": "Shared imitative root with gargle, gargouille; French gorge is related.", "confidence": "medium"}
+      ],
+      "links": [
+        {"a": "ca", "b": "it", "type": "cognate", "note": "gola = gola."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "es garganta vs ca/it gola. Spanish 'gula' means gluttony."},
+        {"a": "es", "b": "en", "type": "partial_cognate", "note": "garganta ~ gargle: same gurgling root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "My throat hurts when I swallow.",
+          "fr": "J'ai mal à la gorge quand j'avale.",
+          "ar": "يؤلمني حلقي عندما أبلع.",
+          "es": "Me duele la [garganta] al tragar.",
+          "ca": "Em fa mal la [gola] quan empasso.",
+          "it": "Mi fa male la [gola] quando deglutisco."}},
+        {"register": "formal", "text": {
+          "en": "Let me look at your throat.",
+          "fr": "Je vais regarder votre gorge.",
+          "ar": "دعني أفحص حلقك.",
+          "es": "Déjeme ver la [garganta].",
+          "ca": "Deixi'm veure la [gola].",
+          "it": "Mi faccia vedere la [gola]."}}
+      ]
+    },
+    {
+      "id": "health.neck",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🦒",
+      "gloss_en": "neck",
+      "packs": [],
+      "forms": {
+        "en": {"lemma": "neck"},
+        "fr": {"lemma": "cou", "gender": "m", "article": "le"},
+        "ar": {"lemma": "رقبة", "vocalized": "رَقَبَة", "gender": "f"},
+        "es": {"lemma": "cuello", "gender": "m", "article": "el", "plural": "cuellos", "ipa": "ˈkweʝo"},
+        "ca": {"lemma": "coll", "gender": "m", "article": "el", "plural": "colls", "ipa": "ˈkɔʎ"},
+        "it": {"lemma": "collo", "gender": "m", "article": "il", "plural": "colli", "ipa": "ˈkɔllo"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "collum", "gloss": "neck", "note": "Also English collar.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "it", "type": "cognate", "note": "coll / collo ~ English collar. In Catalan 'mal de coll' usually means a sore throat."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "cuello ~ cou (French lost the l, kept it in col / collier)."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I slept badly and now I have a stiff neck.",
+          "fr": "J'ai mal dormi et maintenant j'ai un torticolis.",
+          "ar": "نمت بشكل سيئ والآن رقبتي متيبسة.",
+          "es": "He dormido mal y ahora tengo el [cuello] rígido.",
+          "ca": "He dormit malament i ara tinc el [coll] encarcarat.",
+          "it": "Ho dormito male e ora ho il [collo] bloccato."}}
+      ]
+    },
+    {
+      "id": "health.back",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧍",
+      "gloss_en": "back (of the body)",
+      "packs": ["doctor_pharmacy"],
+      "note": "Back pain is one of the most common reasons to see the GP: 'Me duele la espalda' / 'Em fa mal l'esquena' / 'Ho mal di schiena'.",
+      "forms": {
+        "en": {"lemma": "back"},
+        "fr": {"lemma": "dos", "gender": "m", "article": "le"},
+        "ar": {"lemma": "ظهر", "vocalized": "ظَهْر", "gender": "m"},
+        "es": {"lemma": "espalda", "gender": "f", "article": "la", "plural": "espaldas", "ipa": "esˈpalda"},
+        "ca": {"lemma": "esquena", "gender": "f", "article": "l'", "plural": "esquenes", "ipa": "əsˈkɛnə"},
+        "it": {"lemma": "schiena", "gender": "f", "article": "la", "plural": "schiene", "ipa": "ˈskjɛːna"}
+      },
+      "etymology": [
+        {"langs": ["ca", "it"], "source_lang": "germ", "form": "*skina", "gloss": "shin, thin bone", "note": "A Germanic word adopted in Late Latin; English shin is related.", "confidence": "medium"},
+        {"langs": ["es"], "source_lang": "la", "form": "spatula", "gloss": "shoulder blade", "note": "Same word as French épaule (shoulder) and English spatula.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "it", "type": "cognate", "note": "esquena = schiena."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "es espalda vs ca esquena / it schiena. Careful: es espalda looks like fr épaule, which means shoulder."},
+        {"a": "es", "b": "fr", "type": "false_friend", "note": "espalda (back) and épaule (shoulder) share a root but not a meaning. Shoulder in Spanish is 'hombro'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I've had back pain for a week.",
+          "fr": "J'ai mal au dos depuis une semaine.",
+          "ar": "أعاني من ألم في الظهر منذ أسبوع.",
+          "es": "Me duele la [espalda] desde hace una semana.",
+          "ca": "Fa una setmana que em fa mal l'[esquena].",
+          "it": "Ho mal di [schiena] da una settimana."}},
+        {"register": "formal", "text": {
+          "en": "Lie on your back, please.",
+          "fr": "Allongez-vous sur le dos, s'il vous plaît.",
+          "ar": "استلقِ على ظهرك من فضلك.",
+          "es": "Túmbese de [espaldas], por favor.",
+          "ca": "Estiri's d'[esquena], si us plau.",
+          "it": "Si sdrai sulla [schiena], per favore."}}
+      ]
+    },
+    {
+      "id": "health.chest",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🫁",
+      "gloss_en": "chest",
+      "packs": ["emergency"],
+      "note": "Chest pain ('dolor en el pecho' / 'dolor al pit' / 'dolore al petto') is a reason to call 112, not to wait for the GP.",
+      "forms": {
+        "en": {"lemma": "chest"},
+        "fr": {"lemma": "poitrine", "gender": "f", "article": "la"},
+        "ar": {"lemma": "صدر", "vocalized": "صَدْر", "gender": "m"},
+        "es": {"lemma": "pecho", "gender": "m", "article": "el", "plural": "pechos", "ipa": "ˈpetʃo"},
+        "ca": {"lemma": "pit", "gender": "m", "article": "el", "plural": "pits", "ipa": "ˈpit"},
+        "it": {"lemma": "petto", "gender": "m", "article": "il", "plural": "petti", "ipa": "ˈpɛtto"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it"], "source_lang": "la", "form": "pectus", "gloss": "chest, breast", "note": "Same root as English pectoral; French poitrine comes from a derivative.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "it", "b": "en", "type": "partial_cognate", "note": "petto ~ pectoral."},
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "pecho ~ poitrine (both from pectus, very different shapes)."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "He has chest pain and can't breathe well.",
+          "fr": "Il a mal à la poitrine et respire mal.",
+          "ar": "يشعر بألم في صدره ولا يتنفس جيدًا.",
+          "es": "Tiene dolor en el [pecho] y le cuesta respirar.",
+          "ca": "Té dolor al [pit] i li costa respirar.",
+          "it": "Ha un dolore al [petto] e fa fatica a respirare."}},
+        {"register": "informal", "text": {
+          "en": "I feel a weight on my chest when I cough.",
+          "fr": "Je sens un poids sur la poitrine quand je tousse.",
+          "ar": "أشعر بثقل في صدري عندما أسعل.",
+          "es": "Noto un peso en el [pecho] cuando toso.",
+          "ca": "Noto un pes al [pit] quan tusso.",
+          "it": "Sento un peso sul [petto] quando tossisco."}}
+      ]
+    },
+    {
+      "id": "health.belly",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🤰",
+      "gloss_en": "belly, tummy, stomach",
+      "packs": ["doctor_pharmacy"],
+      "note": "The everyday word for stomach ache: 'dolor de barriga / de tripa' (es), 'mal de panxa' (ca), 'mal di pancia' (it). 'Estómago / estómac / stomaco' is the more medical term.",
+      "forms": {
+        "en": {"lemma": "belly", "alt": ["stomach", "tummy"]},
+        "fr": {"lemma": "ventre", "gender": "m", "article": "le"},
+        "ar": {"lemma": "بطن", "vocalized": "بَطْن", "gender": "m"},
+        "es": {"lemma": "barriga", "gender": "f", "article": "la", "plural": "barrigas", "ipa": "baˈriɣa", "alt": ["tripa", "estómago"]},
+        "ca": {"lemma": "panxa", "gender": "f", "article": "la", "plural": "panxes", "ipa": "ˈpanʃə", "alt": ["estómac"]},
+        "it": {"lemma": "pancia", "gender": "f", "article": "la", "plural": "pance", "ipa": "ˈpantʃa", "alt": ["stomaco"]}
+      },
+      "etymology": [
+        {"langs": ["ca", "it"], "source_lang": "la", "form": "pantex", "gloss": "belly, paunch", "note": "Same root as English paunch and Spanish 'panza'.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "it", "type": "cognate", "note": "panxa = pancia (~ English paunch)."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "es barriga / tripa vs ca panxa. Spanish 'panza' exists but sounds like 'paunch'."},
+        {"a": "es", "b": "en", "type": "partial_cognate", "note": "The alternate estómago / estómac / stomaco are Greek-Latin cognates of stomach / estomac."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I have a stomach ache since last night.",
+          "fr": "J'ai mal au ventre depuis hier soir.",
+          "ar": "عندي ألم في البطن منذ الليلة الماضية.",
+          "es": "Me duele la [barriga] desde anoche.",
+          "ca": "Em fa mal la [panxa] des d'ahir a la nit.",
+          "it": "Ho mal di [pancia] da ieri sera."}},
+        {"register": "formal", "text": {
+          "en": "Does it hurt if I press on your stomach?",
+          "fr": "Ça vous fait mal si j'appuie sur le ventre ?",
+          "ar": "هل يؤلمك إذا ضغطت على بطنك؟",
+          "es": "¿Le duele si le aprieto la [barriga]?",
+          "ca": "Li fa mal si li premo la [panxa]?",
+          "it": "Le fa male se premo sulla [pancia]?"}}
+      ]
+    },
+    {
+      "id": "health.arm",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "💪",
+      "gloss_en": "arm",
+      "packs": [],
+      "forms": {
+        "en": {"lemma": "arm"},
+        "fr": {"lemma": "bras", "gender": "m", "article": "le"},
+        "ar": {"lemma": "ذراع", "vocalized": "ذِرَاع", "gender": "f"},
+        "es": {"lemma": "brazo", "gender": "m", "article": "el", "plural": "brazos", "ipa": "ˈbɾaθo"},
+        "ca": {"lemma": "braç", "gender": "m", "article": "el", "plural": "braços", "ipa": "ˈbɾas"},
+        "it": {"lemma": "braccio", "gender": "m", "article": "il", "plural": "braccia", "ipa": "ˈbrattʃo", "note": "Irregular plural: le braccia (feminine)."}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "bracchium", "gloss": "arm", "note": "English bracelet and brace share the root.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "braç ~ bras."},
+        {"a": "it", "b": "en", "type": "partial_cognate", "note": "braccio ~ bracelet. Italian plural trap: il braccio, le braccia."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Roll up your sleeve, I'm going to take your blood pressure in this arm.",
+          "fr": "Remontez votre manche, je vais prendre votre tension à ce bras.",
+          "ar": "ارفع كمّك، سأقيس ضغطك من هذا الذراع.",
+          "es": "Súbase la manga, le tomo la tensión en este [brazo].",
+          "ca": "Pugi's la màniga, li prenc la pressió en aquest [braç].",
+          "it": "Si tiri su la manica, le misuro la pressione su questo [braccio]."}},
+        {"register": "informal", "text": {
+          "en": "She fell off her bike and broke her arm.",
+          "fr": "Elle est tombée de vélo et s'est cassé le bras.",
+          "ar": "سقطت من الدراجة وكسرت ذراعها.",
+          "es": "Se cayó de la bici y se rompió el [brazo].",
+          "ca": "Va caure de la bici i es va trencar el [braç].",
+          "it": "È caduta dalla bici e si è rotta il [braccio]."}}
+      ]
+    },
+    {
+      "id": "health.hand",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "✋",
+      "gloss_en": "hand",
+      "packs": [],
+      "note": "Feminine despite the -o in Spanish and Italian: la mano, la mano. Catalan plural: les mans.",
+      "forms": {
+        "en": {"lemma": "hand"},
+        "fr": {"lemma": "main", "gender": "f", "article": "la"},
+        "ar": {"lemma": "يد", "vocalized": "يَد", "gender": "f"},
+        "es": {"lemma": "mano", "gender": "f", "article": "la", "plural": "manos", "ipa": "ˈmano"},
+        "ca": {"lemma": "mà", "gender": "f", "article": "la", "plural": "mans", "ipa": "ˈma"},
+        "it": {"lemma": "mano", "gender": "f", "article": "la", "plural": "mani", "ipa": "ˈmaːno"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "manus", "gloss": "hand (feminine in Latin)", "note": "Latin manus was feminine, which is why la mano keeps its -o. English manual, manicure.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "mà ~ main, both feminine."},
+        {"a": "it", "b": "en", "type": "partial_cognate", "note": "mano ~ manual, manicure."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Wash your hands before eating.",
+          "fr": "Lave-toi les mains avant de manger.",
+          "ar": "اغسل يديك قبل الأكل.",
+          "es": "Lávate las [manos] antes de comer.",
+          "ca": "Renta't les [mans] abans de menjar.",
+          "it": "Lavati le [mani] prima di mangiare."}},
+        {"register": "informal", "text": {
+          "en": "I cut my hand chopping onions.",
+          "fr": "Je me suis coupé la main en coupant des oignons.",
+          "ar": "جرحت يدي وأنا أقطع البصل.",
+          "es": "Me he cortado la [mano] cortando cebolla.",
+          "ca": "M'he tallat la [mà] tallant ceba.",
+          "it": "Mi sono tagliato la [mano] tagliando la cipolla."}}
+      ]
+    },
+    {
+      "id": "health.leg",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🦵",
+      "gloss_en": "leg",
+      "packs": [],
+      "note": "Sibling trap: Italian 'gamba' is a leg, Spanish 'gamba' is a prawn. Catalan 'cama' looks like Spanish 'cama' (bed).",
+      "forms": {
+        "en": {"lemma": "leg"},
+        "fr": {"lemma": "jambe", "gender": "f", "article": "la"},
+        "ar": {"lemma": "رجل", "vocalized": "رِجْل", "gender": "f"},
+        "es": {"lemma": "pierna", "gender": "f", "article": "la", "plural": "piernas", "ipa": "ˈpjeɾna"},
+        "ca": {"lemma": "cama", "gender": "f", "article": "la", "plural": "cames", "ipa": "ˈkamə"},
+        "it": {"lemma": "gamba", "gender": "f", "article": "la", "plural": "gambe", "ipa": "ˈɡamba"}
+      },
+      "etymology": [
+        {"langs": ["ca", "it", "fr"], "source_lang": "la", "form": "camba / gamba", "gloss": "hock, leg", "note": "Late Latin, from Greek kampē (bend, joint).", "confidence": "high"},
+        {"langs": ["es"], "source_lang": "la", "form": "perna", "gloss": "ham, thigh", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "it", "b": "fr", "type": "cognate", "note": "gamba ~ jambe: your French gets you the Italian."},
+        {"a": "ca", "b": "it", "type": "cognate", "note": "cama ~ gamba (same Late Latin camba)."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "es pierna vs ca cama / it gamba. Spanish 'cama' = bed, 'gamba' = prawn: don't mix them up."},
+        {"a": "it", "b": "es", "type": "false_friend", "note": "it gamba = leg; es gamba = prawn."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "My legs ache after the hike.",
+          "fr": "J'ai mal aux jambes après la randonnée.",
+          "ar": "تؤلمني ساقاي بعد المشي الطويل.",
+          "es": "Me duelen las [piernas] después de la excursión.",
+          "ca": "Em fan mal les [cames] després de l'excursió.",
+          "it": "Mi fanno male le [gambe] dopo l'escursione."}},
+        {"register": "neutral", "text": {
+          "en": "He broke his leg skiing.",
+          "fr": "Il s'est cassé la jambe au ski.",
+          "ar": "كسر ساقه أثناء التزلج.",
+          "es": "Se rompió la [pierna] esquiando.",
+          "ca": "Es va trencar la [cama] esquiant.",
+          "it": "Si è rotto una [gamba] sciando."}}
+      ]
+    },
+    {
+      "id": "health.knee",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🦵",
+      "gloss_en": "knee",
+      "packs": [],
+      "forms": {
+        "en": {"lemma": "knee"},
+        "fr": {"lemma": "genou", "gender": "m", "article": "le"},
+        "ar": {"lemma": "ركبة", "vocalized": "رُكْبَة", "gender": "f"},
+        "es": {"lemma": "rodilla", "gender": "f", "article": "la", "plural": "rodillas", "ipa": "roˈðiʝa"},
+        "ca": {"lemma": "genoll", "gender": "m", "article": "el", "plural": "genolls", "ipa": "ʒəˈnoʎ"},
+        "it": {"lemma": "ginocchio", "gender": "m", "article": "il", "plural": "ginocchia", "ipa": "dʒiˈnɔkkjo", "note": "Plural usually le ginocchia (also i ginocchi)."}
+      },
+      "etymology": [
+        {"langs": ["ca", "it", "fr"], "source_lang": "la", "form": "genuculum", "gloss": "little knee", "confidence": "high"},
+        {"langs": ["es"], "source_lang": "la", "form": "rotella", "gloss": "little wheel", "note": "Spanish named the knee after the kneecap's shape.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "genoll ~ genou."},
+        {"a": "it", "b": "fr", "type": "cognate", "note": "ginocchio ~ genou."},
+        {"a": "es", "b": "ca", "type": "divergent", "note": "es rodilla ('little wheel') vs ca genoll / it ginocchio. Gender flip too: la rodilla vs el genoll."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I twisted my knee playing football.",
+          "fr": "Je me suis tordu le genou en jouant au foot.",
+          "ar": "التوت ركبتي وأنا ألعب كرة القدم.",
+          "es": "Me torcí la [rodilla] jugando al fútbol.",
+          "ca": "Em vaig torçar el [genoll] jugant a futbol.",
+          "it": "Mi sono storto il [ginocchio] giocando a calcio."}}
+      ]
+    },
+    {
+      "id": "health.foot",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🦶",
+      "gloss_en": "foot",
+      "packs": [],
+      "forms": {
+        "en": {"lemma": "foot", "plural": "feet"},
+        "fr": {"lemma": "pied", "gender": "m", "article": "le"},
+        "ar": {"lemma": "قدم", "vocalized": "قَدَم", "gender": "f"},
+        "es": {"lemma": "pie", "gender": "m", "article": "el", "plural": "pies", "ipa": "ˈpje"},
+        "ca": {"lemma": "peu", "gender": "m", "article": "el", "plural": "peus", "ipa": "ˈpɛw"},
+        "it": {"lemma": "piede", "gender": "m", "article": "il", "plural": "piedi", "ipa": "ˈpjɛːde"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "pes, pedis", "gloss": "foot", "note": "English pedal, pedestrian.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "it", "b": "fr", "type": "cognate", "note": "piede ~ pied."},
+        {"a": "es", "b": "en", "type": "partial_cognate", "note": "pie ~ pedal, pedestrian. 'A pie' = on foot."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "I've got blisters on my feet from the new shoes.",
+          "fr": "J'ai des ampoules aux pieds à cause des chaussures neuves.",
+          "ar": "عندي فقاعات في قدميّ بسبب الحذاء الجديد.",
+          "es": "Tengo ampollas en los [pies] por los zapatos nuevos.",
+          "ca": "Tinc butllofes als [peus] per les sabates noves.",
+          "it": "Ho le vesciche ai [piedi] per le scarpe nuove."}},
+        {"register": "neutral", "text": {
+          "en": "The health centre is ten minutes away on foot.",
+          "fr": "Le centre de santé est à dix minutes à pied.",
+          "ar": "المركز الصحي على بعد عشر دقائق سيرًا على الأقدام.",
+          "es": "El centro de salud está a diez minutos a [pie].",
+          "ca": "El CAP és a deu minuts a [peu].",
+          "it": "L'ambulatorio è a dieci minuti a [piedi]."}}
+      ]
+    },
+    {
+      "id": "health.skin",
+      "subtheme": "body",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🧴",
+      "gloss_en": "skin",
+      "packs": [],
+      "note": "Mediterranean sun is strong from April: pharmacists will recommend 'crema solar' / 'crema solar' / 'crema solare'. Sunburn = 'quemadura solar' / 'cremada solar' / 'scottatura'.",
+      "forms": {
+        "en": {"lemma": "skin"},
+        "fr": {"lemma": "peau", "gender": "f", "article": "la"},
+        "ar": {"lemma": "جلد", "vocalized": "جِلْد", "gender": "m"},
+        "es": {"lemma": "piel", "gender": "f", "article": "la", "plural": "pieles", "ipa": "ˈpjel"},
+        "ca": {"lemma": "pell", "gender": "f", "article": "la", "plural": "pells", "ipa": "ˈpeʎ"},
+        "it": {"lemma": "pelle", "gender": "f", "article": "la", "plural": "pelli", "ipa": "ˈpɛlle"}
+      },
+      "etymology": [
+        {"langs": ["es", "ca", "it", "fr"], "source_lang": "la", "form": "pellis", "gloss": "skin, hide", "note": "English pelt; leather jackets are 'de piel / de pell / di pelle'.", "confidence": "high"}
+      ],
+      "links": [
+        {"a": "ca", "b": "it", "type": "cognate", "note": "pell = pelle, all feminine like fr la peau."},
+        {"a": "es", "b": "fr", "type": "cognate", "note": "piel ~ peau (French vocalised the l)."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "I have very sensitive skin, I need a strong sunscreen.",
+          "fr": "J'ai la peau très sensible, il me faut une crème solaire forte.",
+          "ar": "بشرتي حساسة جدًا، أحتاج إلى واقٍ شمسي قوي.",
+          "es": "Tengo la [piel] muy sensible, necesito una crema solar alta.",
+          "ca": "Tinc la [pell] molt sensible, necessito una crema solar alta.",
+          "it": "Ho la [pelle] molto sensibile, mi serve una crema solare alta."}}
+      ]
+    }
+  ]
+}

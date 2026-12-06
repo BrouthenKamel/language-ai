@@ -1,0 +1,845 @@
+{
+ "schema_version": 1,
+ "theme": "people",
+ "concepts": [
+  {
+   "id": "people.kind",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 4,
+   "emoji": "🤗",
+   "gloss_en": "kind, nice, helpful",
+   "packs": [],
+   "note": "'Amable' is the everyday Spanish word for kind or helpful. Italian 'gentile' is polite and kind, a bit more formal.",
+   "forms": {
+    "en": {
+     "lemma": "kind"
+    },
+    "fr": {
+     "lemma": "gentil"
+    },
+    "ar": {
+     "lemma": "لطيف",
+     "vocalized": "لَطِيف"
+    },
+    "es": {
+     "lemma": "amable",
+     "ipa": "aˈmable"
+    },
+    "ca": {
+     "lemma": "amable",
+     "ipa": "əˈmablə"
+    },
+    "it": {
+     "lemma": "gentile",
+     "ipa": "dʒenˈtile"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "amable ~ aimable, both from Latin amabilis. French 'aimable' is the closer match."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Thank you, that was really kind of you.",
+      "fr": "Merci, tu as été très gentil.",
+      "ar": "شكرًا، كنت لطيفًا جدًا.",
+      "es": "Gracias, has sido muy [amable].",
+      "ca": "Gràcies, ets molt [amable].",
+      "it": "Grazie, sei stato molto [gentile]."
+     }
+    },
+    {
+     "register": "formal",
+     "text": {
+      "en": "The receptionist was very kind to us.",
+      "fr": "La réceptionniste a été très aimable avec nous.",
+      "ar": "كانت موظفة الاستقبال لطيفة جدًا معنا.",
+      "es": "La recepcionista fue muy [amable] con nosotros.",
+      "ca": "La recepcionista va ser molt [amable] amb nosaltres.",
+      "it": "La receptionist è stata molto [gentile] con noi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.shy",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🙈",
+   "gloss_en": "shy",
+   "packs": [],
+   "note": "Shy people can take a while to warm up. In Spain people often say 'es un poco tímido' as a kind description.",
+   "forms": {
+    "en": {
+     "lemma": "shy"
+    },
+    "fr": {
+     "lemma": "timide"
+    },
+    "ar": {
+     "lemma": "خجول",
+     "vocalized": "خَجُول"
+    },
+    "es": {
+     "lemma": "tímido",
+     "ipa": "ˈtimido"
+    },
+    "ca": {
+     "lemma": "tímid",
+     "ipa": "ˈtimit"
+    },
+    "it": {
+     "lemma": "timido",
+     "ipa": "ˈtiːmido"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "tímido ~ timide, same Latin root."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "At first he is very shy, but then he talks a lot.",
+      "fr": "Au début il est très timide, mais ensuite il parle beaucoup.",
+      "ar": "في البداية يكون خجولًا جدًا، لكنه يتكلم كثيرًا بعد ذلك.",
+      "es": "Al principio es muy [tímido], pero luego habla mucho.",
+      "ca": "Al principi és molt [tímid], però després parla molt.",
+      "it": "All'inizio è molto [timido], ma poi parla moltissimo."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Don't be shy, come and say hello.",
+      "fr": "Ne sois pas timide, viens dire bonjour.",
+      "ar": "لا تكن خجولًا، تعال وألقِ التحية.",
+      "es": "No seas [tímido], ven a saludar.",
+      "ca": "No siguis [tímid], vine a saludar.",
+      "it": "Non essere [timido], vieni a salutare."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.funny",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "😂",
+   "gloss_en": "funny",
+   "packs": [],
+   "note": "Spanish 'gracioso' means funny or witty and can also mean cheeky. Italian 'divertente' means fun or entertaining, the right word for 'funny' in most cases.",
+   "forms": {
+    "en": {
+     "lemma": "funny"
+    },
+    "fr": {
+     "lemma": "drôle"
+    },
+    "ar": {
+     "lemma": "مضحك",
+     "vocalized": "مُضْحِك"
+    },
+    "es": {
+     "lemma": "gracioso",
+     "ipa": "ɡɾaˈθjoso"
+    },
+    "ca": {
+     "lemma": "graciós",
+     "ipa": "ɡɾəˈsjos"
+    },
+    "it": {
+     "lemma": "divertente",
+     "ipa": "divertˈente"
+    }
+   },
+   "links": [
+    {
+     "a": "it",
+     "b": "es",
+     "type": "false_friend",
+     "note": "Italian 'grazioso' means pretty, charming or graceful, not funny. Don't say 'grazioso' for 'gracioso'."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "He is so funny, he makes everyone laugh.",
+      "fr": "Il est très drôle, il fait rire tout le monde.",
+      "ar": "إنه مضحك جدًا، يُضحك الجميع.",
+      "es": "Es muy [gracioso], hace reír a todos.",
+      "ca": "És molt [graciós], fa riure tothom.",
+      "it": "È molto [divertente], fa ridere tutti."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The film was funny, but a bit silly.",
+      "fr": "Le film était drôle, mais un peu bête.",
+      "ar": "كان الفيلم مضحكًا لكنه ساذج قليلًا.",
+      "es": "La película era [graciosa], pero un poco tonta.",
+      "ca": "La pel·lícula era [graciosa], però una mica tonta.",
+      "it": "Il film era [divertente], ma un po' sciocco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.serious",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🧐",
+   "gloss_en": "serious",
+   "packs": [],
+   "note": "'En serio' in Spanish means 'seriously' or 'really?'. Careful: 'serio' is not 'sad', it is about being earnest or formal.",
+   "forms": {
+    "en": {
+     "lemma": "serious"
+    },
+    "fr": {
+     "lemma": "sérieux"
+    },
+    "ar": {
+     "lemma": "جدّي",
+     "vocalized": "جَدِّيّ"
+    },
+    "es": {
+     "lemma": "serio",
+     "ipa": "ˈseɾjo"
+    },
+    "ca": {
+     "lemma": "seriós",
+     "ipa": "səɾiˈos"
+    },
+    "it": {
+     "lemma": "serio",
+     "ipa": "ˈsɛːrjo"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "serio ~ sérieux, same Latin root serius."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "He is very serious about his studies.",
+      "fr": "Il est très sérieux dans ses études.",
+      "ar": "هو جاد جدًا في دراسته.",
+      "es": "Es muy [serio] con sus estudios.",
+      "ca": "És molt [seriós] amb els estudis.",
+      "it": "È molto [serio] con gli studi."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "This is a serious problem, we must act now.",
+      "fr": "C'est un problème sérieux, il faut agir maintenant.",
+      "ar": "هذه مشكلة جدية، يجب أن نتصرف الآن.",
+      "es": "Esto es un problema [serio], hay que actuar ya.",
+      "ca": "Això és un problema [seriós], cal actuar ara.",
+      "it": "Questo è un problema [serio], dobbiamo agire ora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.lazy",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🦥",
+   "gloss_en": "lazy",
+   "packs": [],
+   "note": "In Spain 'vago' is a common casual word for lazy. 'Perezoso' is the neutral choice. Catalan 'mandrós' is the local word.",
+   "forms": {
+    "en": {
+     "lemma": "lazy"
+    },
+    "fr": {
+     "lemma": "paresseux"
+    },
+    "ar": {
+     "lemma": "كسول",
+     "vocalized": "كَسُول"
+    },
+    "es": {
+     "lemma": "perezoso",
+     "ipa": "peɾeˈθoso",
+     "alt": [
+      "vago"
+     ]
+    },
+    "ca": {
+     "lemma": "mandrós",
+     "ipa": "mənˈdɾos"
+    },
+    "it": {
+     "lemma": "pigro",
+     "ipa": "ˈpiɡro"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "divergent",
+     "note": "Spanish 'perezoso' is not used in Catalan. Say 'mandrós'."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Don't be lazy, help me with the dishes.",
+      "fr": "Ne sois pas paresseux, aide-moi avec la vaisselle.",
+      "ar": "لا تكن كسولًا، ساعدني في غسل الصحون.",
+      "es": "No seas [perezoso], ayúdame con los platos.",
+      "ca": "No siguis [mandrós], ajuda'm amb els plats.",
+      "it": "Non essere [pigro], aiutami con i piatti."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.generous",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🎁",
+   "gloss_en": "generous",
+   "packs": [],
+   "note": "In Spain and Italy it is normal to leave a small tip; a generous person often pays for a round. Note that 'generoso' is also used about generous portions of food.",
+   "forms": {
+    "en": {
+     "lemma": "generous"
+    },
+    "fr": {
+     "lemma": "généreux"
+    },
+    "ar": {
+     "lemma": "كريم",
+     "vocalized": "كَرِيم"
+    },
+    "es": {
+     "lemma": "generoso",
+     "ipa": "xeneˈɾoso"
+    },
+    "ca": {
+     "lemma": "generós",
+     "ipa": "ʒənəˈɾos"
+    },
+    "it": {
+     "lemma": "generoso",
+     "ipa": "dʒeneˈroːso"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "generoso ~ généreux, same Latin root generosus."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "He was very generous with the tip.",
+      "fr": "Il a été très généreux avec le pourboire.",
+      "ar": "كان كريمًا جدًا في الإكرامية.",
+      "es": "Fue muy [generoso] con la propina.",
+      "ca": "Va ser molt [generós] amb la propina.",
+      "it": "È stato molto [generoso] con la mancia."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Thanks, you are very generous with your time.",
+      "fr": "Merci, tu es très généreuse de ton temps.",
+      "ar": "شكرًا، أنت كريمة جدًا بوقتك.",
+      "es": "Gracias, eres muy [generosa] con tu tiempo.",
+      "ca": "Gràcies, ets molt [generosa] amb el teu temps.",
+      "it": "Grazie, sei molto [generosa] con il tuo tempo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.honest",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🫡",
+   "gloss_en": "honest",
+   "packs": [],
+   "note": "'Honesto' in Spanish is also used for decent or upright people. Italian 'onesto' is a praise word for someone trustworthy.",
+   "forms": {
+    "en": {
+     "lemma": "honest"
+    },
+    "fr": {
+     "lemma": "honnête"
+    },
+    "ar": {
+     "lemma": "صادق",
+     "vocalized": "صَادِق"
+    },
+    "es": {
+     "lemma": "honesto",
+     "ipa": "oˈnesto"
+    },
+    "ca": {
+     "lemma": "honest",
+     "ipa": "uˈnɛst"
+    },
+    "it": {
+     "lemma": "onesto",
+     "ipa": "oˈnɛsto"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "honesto ~ honnête, from Latin honestus."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "She was honest with me about the price.",
+      "fr": "Elle a été très honnête avec moi sur le prix.",
+      "ar": "كانت صادقة معي بشأن السعر.",
+      "es": "Fue muy [honesta] conmigo sobre el precio.",
+      "ca": "Va ser molt [honesta] amb mi sobre el preu.",
+      "it": "È stata molto [onesta] con me sul prezzo."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Be honest, do you like my new haircut?",
+      "fr": "Sois honnête, tu aimes ma nouvelle coupe ?",
+      "ar": "كن صادقًا، هل يعجبك قصّة شعري الجديدة؟",
+      "es": "Sé [honesto], ¿te gusta mi nuevo corte?",
+      "ca": "Sigues [honest], t'agrada el meu nou tall?",
+      "it": "Sii [onesto], ti piace il mio nuovo taglio?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.rude",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "😤",
+   "gloss_en": "rude",
+   "packs": [],
+   "note": "Spanish 'maleducado' (badly brought up) is the everyday word for rude in Spain. In Latin America 'grosero' is used instead.",
+   "forms": {
+    "en": {
+     "lemma": "rude"
+    },
+    "fr": {
+     "lemma": "impoli"
+    },
+    "ar": {
+     "lemma": "وقح",
+     "vocalized": "وَقِح"
+    },
+    "es": {
+     "lemma": "maleducado",
+     "ipa": "maleðuˈkaðo"
+    },
+    "ca": {
+     "lemma": "maleducat",
+     "ipa": "mələðuˈkat"
+    },
+    "it": {
+     "lemma": "maleducato",
+     "ipa": "maleduˈkato"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "ca",
+     "type": "cognate",
+     "note": "maleducado ~ maleducat, the same word."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Don't be rude to the waiter, he's working.",
+      "fr": "Ne sois pas impoli avec le serveur, il travaille.",
+      "ar": "لا تكن وقحًا مع النادل، إنه يعمل.",
+      "es": "No seas [maleducado] con el camarero, está trabajando.",
+      "ca": "No siguis [maleducat] amb el cambrer, està treballant.",
+      "it": "Non essere [maleducato] con il cameriere, sta lavorando."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.calm",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "😌",
+   "gloss_en": "calm, relaxed",
+   "packs": [],
+   "note": "Use 'sereno' for a calm, steady person. In Spain '¡Tranquilo!' means 'don't worry', but that is a different word from this concept.",
+   "forms": {
+    "en": {
+     "lemma": "calm"
+    },
+    "fr": {
+     "lemma": "serein"
+    },
+    "ar": {
+     "lemma": "هادئ",
+     "vocalized": "هَادِئ"
+    },
+    "es": {
+     "lemma": "sereno",
+     "ipa": "seˈɾeno"
+    },
+    "ca": {
+     "lemma": "serè",
+     "ipa": "səˈɾɛ"
+    },
+    "it": {
+     "lemma": "sereno",
+     "ipa": "seˈreːno"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "it",
+     "type": "cognate",
+     "note": "sereno, same word in Spanish and Italian, from Latin serenus."
+    }
+   ],
+   "examples": [
+    {
+     "register": "informal",
+     "text": {
+      "en": "Stay calm, the doctor is coming.",
+      "fr": "Reste calme, le médecin arrive.",
+      "ar": "ابقَ هادئًا، الطبيب قادم.",
+      "es": "Mantente [sereno], el médico ya viene.",
+      "ca": "Mantén-te [serè], el metge ja ve.",
+      "it": "Stai [sereno], il dottore sta arrivando."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "She is always calm under pressure.",
+      "fr": "Elle reste toujours calme sous pression.",
+      "ar": "تبقى هادئة دائمًا تحت الضغط.",
+      "es": "Siempre está [serena] bajo presión.",
+      "ca": "Sempre està [serena] sota pressió.",
+      "it": "È sempre [serena] sotto pressione."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.stubborn",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "B1",
+   "freq": 2,
+   "emoji": "🫏",
+   "gloss_en": "stubborn",
+   "packs": [],
+   "note": "Spanish 'terco' and 'tozudo' are both common; 'cabezota' is the affectionate version. In Italy 'testardo' is the everyday word.",
+   "forms": {
+    "en": {
+     "lemma": "stubborn"
+    },
+    "fr": {
+     "lemma": "têtu"
+    },
+    "ar": {
+     "lemma": "عنيد",
+     "vocalized": "عَنِيد"
+    },
+    "es": {
+     "lemma": "terco",
+     "ipa": "ˈteɾko",
+     "alt": [
+      "tozudo"
+     ]
+    },
+    "ca": {
+     "lemma": "obstinat",
+     "ipa": "opstiˈnat"
+    },
+    "it": {
+     "lemma": "testardo",
+     "ipa": "tesˈtardo"
+    }
+   },
+   "links": [
+    {
+     "a": "fr",
+     "b": "it",
+     "type": "divergent",
+     "note": "French 'têtu' (from tête, head) and Italian 'testardo' (from testa, head) have the same idea, but different roots."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "My son is very stubborn, he never listens.",
+      "fr": "Mon fils est très têtu, il n'écoute jamais.",
+      "ar": "ابني عنيد جدًا، لا يستمع أبدًا.",
+      "es": "Mi hijo es muy [terco], nunca escucha.",
+      "ca": "El meu fill és molt [obstinat], mai no escolta.",
+      "it": "Mio figlio è molto [testardo], non ascolta mai."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.clever",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🧠",
+   "gloss_en": "clever, smart",
+   "packs": [],
+   "note": "'Listo' in Spain is clever but also 'ready'; for a plain 'clever' person 'inteligente' is safe. In Italy 'furbo' often means cunning, not just smart.",
+   "forms": {
+    "en": {
+     "lemma": "clever"
+    },
+    "fr": {
+     "lemma": "intelligent"
+    },
+    "ar": {
+     "lemma": "ذكي",
+     "vocalized": "ذَكِيّ"
+    },
+    "es": {
+     "lemma": "inteligente",
+     "ipa": "intelixˈente"
+    },
+    "ca": {
+     "lemma": "intel·ligent",
+     "ipa": "intəliʒˈʒen"
+    },
+    "it": {
+     "lemma": "intelligente",
+     "ipa": "intelliˈdʒɛnte"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "cognate",
+     "note": "inteligente ~ intelligent, same Latin root."
+    },
+    {
+     "a": "it",
+     "b": "es",
+     "type": "divergent",
+     "note": "Italian 'furbo' means cunning, a different sense. Use 'intelligente' for intelligence."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "She is clever, she solved it in two minutes.",
+      "fr": "Elle est très intelligente, elle l'a résolu en deux minutes.",
+      "ar": "إنها ذكية جدًا، حلّته في دقيقتين.",
+      "es": "Es muy [inteligente], lo resolvió en dos minutos.",
+      "ca": "És molt [intel·ligent], ho va resoldre en dos minuts.",
+      "it": "È molto [intelligente], l'ha risolto in due minuti."
+     }
+    },
+    {
+     "register": "neutral",
+     "text": {
+      "en": "Ask a clever friend for advice before you sign.",
+      "fr": "Demande conseil à un ami intelligent avant de signer.",
+      "ar": "اسأل صديقًا ذكيًا قبل أن توقّع.",
+      "es": "Pregunta a un amigo [inteligente] antes de firmar.",
+      "ca": "Pregunta a un amic [intel·ligent] abans de signar.",
+      "it": "Chiedi a un amico [intelligente] prima di firmare."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.brave",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A2",
+   "freq": 2,
+   "emoji": "🦁",
+   "gloss_en": "brave",
+   "packs": [],
+   "note": "Spanish 'coraje' means courage but also anger, so 'tener coraje' sounds angry. Use 'valiente' for brave.",
+   "forms": {
+    "en": {
+     "lemma": "brave"
+    },
+    "fr": {
+     "lemma": "courageux"
+    },
+    "ar": {
+     "lemma": "شجاع",
+     "vocalized": "شُجَاع"
+    },
+    "es": {
+     "lemma": "valiente",
+     "ipa": "baˈljente"
+    },
+    "ca": {
+     "lemma": "valent",
+     "ipa": "vəˈlen"
+    },
+    "it": {
+     "lemma": "coraggioso",
+     "ipa": "koradˈdʒoso"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "fr",
+     "type": "partial_cognate",
+     "note": "Spanish 'coraje' and French 'courage' share a root but differ in meaning in Spanish (anger)."
+    }
+   ],
+   "examples": [
+    {
+     "register": "neutral",
+     "text": {
+      "en": "The firefighters were very brave last night.",
+      "fr": "Les pompiers ont été très courageux cette nuit.",
+      "ar": "كان رجال الإطفاء شجعانًا جدًا الليلة الماضية.",
+      "es": "Los bomberos fueron muy [valientes] anoche.",
+      "ca": "Els bombers van ser molt [valents] anit.",
+      "it": "I vigili del fuoco sono stati molto [coraggiosi] ieri sera."
+     }
+    }
+   ]
+  },
+  {
+   "id": "people.polite",
+   "subtheme": "personality",
+   "pos": "adj",
+   "cefr": "A1",
+   "freq": 3,
+   "emoji": "🎩",
+   "gloss_en": "polite, well-mannered",
+   "packs": [],
+   "note": "Spanish 'educado' means polite. It does NOT mean 'educated': for that say 'culto' or 'instruido'. Italian 'educato' is the same as Spanish.",
+   "forms": {
+    "en": {
+     "lemma": "polite"
+    },
+    "fr": {
+     "lemma": "poli"
+    },
+    "ar": {
+     "lemma": "مهذّب",
+     "vocalized": "مُهَذَّب"
+    },
+    "es": {
+     "lemma": "educado",
+     "ipa": "eðuˈkaðo"
+    },
+    "ca": {
+     "lemma": "educat",
+     "ipa": "əðuˈkat"
+    },
+    "it": {
+     "lemma": "educato",
+     "ipa": "eduˈkato"
+    }
+   },
+   "links": [
+    {
+     "a": "es",
+     "b": "en",
+     "type": "false_friend",
+     "note": "Spanish 'educado' means polite, not 'educated' (es 'culto' or 'instruido')."
+    }
+   ],
+   "examples": [
+    {
+     "register": "formal",
+     "text": {
+      "en": "He was very polite with the old lady.",
+      "fr": "Il a été très poli avec la dame âgée.",
+      "ar": "كان مهذبًا جدًا مع السيدة المسنة.",
+      "es": "Fue muy [educado] con la señora mayor.",
+      "ca": "Va ser molt [educat] amb la senyora gran.",
+      "it": "È stato molto [educato] con la signora anziana."
+     }
+    },
+    {
+     "register": "informal",
+     "text": {
+      "en": "Be polite, say please and thank you.",
+      "fr": "Sois poli, dis s'il te plaît et merci.",
+      "ar": "كن مهذبًا، قل من فضلك وشكرًا.",
+      "es": "Sé [educado], di por favor y gracias.",
+      "ca": "Sigues [educat], digues si us plau i gràcies.",
+      "it": "Sii [educato], di' per favore e grazie."
+     }
+    }
+   ]
+  }
+ ]
+}

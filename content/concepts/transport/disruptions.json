@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "theme": "transport",
+  "concepts": [
+    {
+      "id": "transport.strike",
+      "subtheme": "disruptions",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 5,
+      "emoji": "✊",
+      "gloss_en": "strike (work stoppage)",
+      "packs": ["first_72h"],
+      "note": "Three languages, three roots. Spanish 'huelga' (from 'holgar', to rest), Catalan 'vaga', Italian 'sciopero'. Don't translate one into another: 'huelga' is not a Catalan word, and 'vaga' is not Italian.",
+      "forms": {
+        "en": {"lemma": "strike"},
+        "fr": {"lemma": "grève", "gender": "f", "article": "la"},
+        "ar": {"lemma": "إضراب", "vocalized": "إِضْرَاب", "gender": "m"},
+        "es": {"lemma": "huelga", "gender": "f", "article": "la", "plural": "huelgas", "ipa": "ˈwelɣa"},
+        "ca": {"lemma": "vaga", "gender": "f", "article": "la", "plural": "vagues", "ipa": "ˈbaɣə"},
+        "it": {"lemma": "sciopero", "gender": "m", "article": "lo", "plural": "scioperi", "ipa": "ʃoˈpɛro"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "divergent", "note": "huelga vs vaga: two different words for the same thing. Catalan speakers never say 'huelga'."},
+        {"a": "ca", "b": "it", "type": "divergent", "note": "vaga vs sciopero: no shared root. Italian news says 'sciopero' even in Catalan contexts."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "huelga vs sciopero: no shared root. Don't look for a cognate."},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'grève' is from the Paris square where workers gathered. Spanish 'huelga' is from 'holgar'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There's a metro strike tomorrow, be careful.",
+          "fr": "Il y a une grève de métro demain, attention.",
+          "ar": "هناك إضراب في المترو غدًا، احذر.",
+          "es": "Mañana hay [huelga] de metro, cuidado.",
+          "ca": "Demà hi ha [vaga] de metro, compte.",
+          "it": "Domani c'è [sciopero] della metro, attenzione."}},
+        {"register": "neutral", "text": {
+          "en": "The bus strike affects the whole city.",
+          "fr": "La grève des bus touche toute la ville.",
+          "ar": "إضراب الحافلات يؤثر على المدينة بأكملها.",
+          "es": "La [huelga] de autobuses afecta a toda la ciudad.",
+          "ca": "La [vaga] d'autobusos afecta tota la ciutat.",
+          "it": "Lo [sciopero] degli autobus colpisce tutta la città."}}
+      ]
+    },
+    {
+      "id": "transport.delay",
+      "subtheme": "disruptions",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "⏳",
+      "gloss_en": "delay",
+      "packs": ["first_72h"],
+      "note": "Spanish 'retraso' and Italian 'ritardo' are different roots for the same idea. Catalan 'retard' is closer to French. Say 'llegar tarde' for 'to be late' yourself.",
+      "forms": {
+        "en": {"lemma": "delay"},
+        "fr": {"lemma": "retard", "gender": "m", "article": "le"},
+        "ar": {"lemma": "تأخير", "vocalized": "تَأْخِير", "gender": "m"},
+        "es": {"lemma": "retraso", "gender": "m", "article": "el", "plural": "retrasos", "ipa": "reˈtɾaso"},
+        "ca": {"lemma": "retard", "gender": "m", "article": "el", "plural": "retards", "ipa": "rəˈtaɾt"},
+        "it": {"lemma": "ritardo", "gender": "m", "article": "il", "plural": "ritardi", "ipa": "riˈtardo"}
+      },
+      "links": [
+        {"a": "ca", "b": "fr", "type": "cognate", "note": "retard, identical in French and Catalan."},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'retraso' and French 'retard' mean the same, with different roots. Use 'retraso' in Spain."},
+        {"a": "ca", "b": "it", "type": "cognate", "note": "retard / ritardo, from the same Latin 'retardare'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The train is running ten minutes late.",
+          "fr": "Le train a dix minutes de retard.",
+          "ar": "القطار متأخر عشر دقائق.",
+          "es": "El tren lleva un [retraso] de diez minutos.",
+          "ca": "El tren porta un [retard] de deu minuts.",
+          "it": "Il treno ha un [ritardo] di dieci minuti."}},
+        {"register": "formal", "text": {
+          "en": "Sorry for the delay, there's a lot of traffic today.",
+          "fr": "Désolé pour le retard, il y a beaucoup de trafic aujourd'hui.",
+          "ar": "آسف على التأخير، هناك ازدحام كبير اليوم.",
+          "es": "Perdone por el [retraso], hoy hay mucho tráfico.",
+          "ca": "Perdoni pel [retard], avui hi ha molt trànsit.",
+          "it": "Mi scusi per il [ritardo], oggi c'è molto traffico."}}
+      ]
+    },
+    {
+      "id": "transport.minimum_services",
+      "subtheme": "disruptions",
+      "pos": "phrase",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "📋",
+      "gloss_en": "minimum services (during a strike)",
+      "packs": [],
+      "note": "During a strike, the law requires a set share of trains or buses to run. Ask 'hay servicios mínimos?' to know how many will run.",
+      "forms": {
+        "en": {"lemma": "minimum services", "alt": ["minimum service"]},
+        "fr": {"lemma": "service minimum"},
+        "ar": {"lemma": "الحد الأدنى من الخدمة", "vocalized": "الْحَدُّ الْأَدْنَى مِنَ الْخِدْمَة"},
+        "es": {"lemma": "servicios mínimos", "ipa": "seɾˈβiθjos ˈminimos"},
+        "ca": {"lemma": "serveis mínims", "ipa": "səɾˈβeis ˈminims"},
+        "it": {"lemma": "servizi minimi", "ipa": "serˈvittsi ˈminimi"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "servicios / servizi: same Latin root 'servitium'."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "servicios / serveis, same root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There are minimum services of fifty percent on the metro.",
+          "fr": "Il y a un service minimum de cinquante pour cent dans le métro.",
+          "ar": "هناك حد أدنى من الخدمة بنسبة خمسين بالمئة في المترو.",
+          "es": "Hay [servicios mínimos] del cincuenta por ciento en el metro.",
+          "ca": "Hi ha [serveis mínims] del cinquanta per cent al metro.",
+          "it": "Ci sono [servizi minimi] del cinquanta per cento in metro."}},
+        {"register": "neutral", "text": {
+          "en": "With minimum services, only a few trains run today.",
+          "fr": "Avec le service minimum, peu de trains circulent aujourd'hui.",
+          "ar": "مع الحد الأدنى من الخدمة، تعمل قطارات قليلة اليوم.",
+          "es": "Con [servicios mínimos], hoy circulan pocos trenes.",
+          "ca": "Amb [serveis mínims], avui circulen pocs trens.",
+          "it": "Con [servizi minimi], oggi circolano pochi treni."}}
+      ]
+    },
+    {
+      "id": "transport.works",
+      "subtheme": "disruptions",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🚧",
+      "gloss_en": "roadworks, engineering works",
+      "packs": [],
+      "note": "Spanish 'obras' is nearly always plural, and it is how you hear about closures. Italian 'lavori' is also plural in this sense.",
+      "forms": {
+        "en": {"lemma": "roadworks", "alt": ["works"]},
+        "fr": {"lemma": "travaux", "gender": "m", "article": "les"},
+        "ar": {"lemma": "أشغال", "vocalized": "أَشْغَال", "gender": "f"},
+        "es": {"lemma": "obras", "gender": "f", "article": "las", "ipa": "ˈobɾas"},
+        "ca": {"lemma": "obres", "gender": "f", "article": "les", "ipa": "ˈɔbɾəs"},
+        "it": {"lemma": "lavori", "gender": "m", "article": "i", "ipa": "laˈvoɾi"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "obras / obres: same word, same root."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'obras' (works) vs Italian 'lavori' (labours). Different roots for the same roadworks."},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'travaux' from 'travail', different word."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There are roadworks on the street, use another route.",
+          "fr": "Il y a des travaux dans la rue, prends un autre chemin.",
+          "ar": "هناك أشغال في الشارع، استخدم طريقًا آخر.",
+          "es": "Hay [obras] en la calle, usa otra ruta.",
+          "ca": "Hi ha [obres] al carrer, fes servir una altra ruta.",
+          "it": "Ci sono [lavori] in strada, usa un altro percorso."}},
+        {"register": "neutral", "text": {
+          "en": "Because of the works, the metro doesn't stop at this station.",
+          "fr": "À cause des travaux, le métro ne s'arrête pas à cette station.",
+          "ar": "بسبب الأشغال، لا يتوقف المترو في هذه المحطة.",
+          "es": "Por las [obras], el metro no para en esta estación.",
+          "ca": "Per les [obres], el metro no para en aquesta estació.",
+          "it": "Per i [lavori], il metro non ferma a questa stazione."}}
+      ]
+    },
+    {
+      "id": "transport.cancelled",
+      "subtheme": "disruptions",
+      "pos": "adj",
+      "cefr": "A2",
+      "freq": 4,
+      "emoji": "❌",
+      "gloss_en": "cancelled",
+      "packs": ["first_72h"],
+      "note": "In Catalan the verb is 'cancel·lar' with a middle dot (l·l). Spanish 'cancelado' and Italian 'cancellato' look very close, which helps.",
+      "forms": {
+        "en": {"lemma": "cancelled"},
+        "fr": {"lemma": "annulé"},
+        "ar": {"lemma": "ملغى", "vocalized": "مُلْغَى"},
+        "es": {"lemma": "cancelado", "ipa": "kanθeˈlaðo"},
+        "ca": {"lemma": "cancel·lat", "ipa": "kənsəˈʎat"},
+        "it": {"lemma": "cancellato", "ipa": "kantʃelˈlato"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "cancelado / cancellato, the same root."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "cancelado / cancel·lat: same word with Catalan spelling."},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "French 'annulé' is from 'annuler'. Spanish 'cancelar' is the verb from Latin 'cancellare'."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The eight o'clock train is cancelled.",
+          "fr": "Le train de huit heures est annulé.",
+          "ar": "قطار الثامنة ملغى.",
+          "es": "El tren de las ocho está [cancelado].",
+          "ca": "El tren de les vuit està [cancel·lat].",
+          "it": "Il treno delle otto è [cancellato]."}},
+        {"register": "neutral", "text": {
+          "en": "They cancelled the afternoon bus.",
+          "fr": "Ils ont annulé le bus de l'après-midi.",
+          "ar": "ألغوا حافلة بعد الظهر.",
+          "es": "Han [cancelado] el autobús de la tarde.",
+          "ca": "Han [cancel·lat] l'autobús de la tarda.",
+          "it": "Hanno [cancellato] l'autobus del pomeriggio."}}
+      ]
+    },
+    {
+      "id": "transport.replacement_bus",
+      "subtheme": "disruptions",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 3,
+      "emoji": "🚐",
+      "gloss_en": "replacement bus (instead of the train)",
+      "packs": [],
+      "note": "When the train is out of service, look for signs saying 'autobús de sustitución' (es), 'autobús substitutiu' (ca) or 'bus sostitutivo' (it). The stop is often across the road.",
+      "forms": {
+        "en": {"lemma": "replacement bus"},
+        "fr": {"lemma": "bus de remplacement", "gender": "m", "article": "le"},
+        "ar": {"lemma": "حافلة بديلة", "vocalized": "حَافِلَة بَدِيلَة", "gender": "f"},
+        "es": {"lemma": "autobús de sustitución", "gender": "m", "article": "el", "plural": "autobuses de sustitución", "ipa": "awtoˈβus ðe sustituˈθjon"},
+        "ca": {"lemma": "autobús substitutiu", "gender": "m", "article": "l'", "plural": "autobusos substitutius", "ipa": "awtoˈβus substiˈtutiw"},
+        "it": {"lemma": "bus sostitutivo", "gender": "m", "article": "il", "plural": "bus sostitutivi", "ipa": "bus sostitiˈtivo"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "sustitución / substitutiu: same root with the Catalan spelling."},
+        {"a": "es", "b": "it", "type": "cognate", "note": "sustitutivo / sostitutivo: the same word."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There's a replacement bus to the city centre because of the works.",
+          "fr": "Il y a un bus de remplacement vers le centre à cause des travaux.",
+          "ar": "هناك حافلة بديلة إلى وسط المدينة بسبب الأشغال.",
+          "es": "Hay un [autobús de sustitución] hasta el centro por las obras.",
+          "ca": "Per obres, hi ha un [autobús substitutiu] fins al centre.",
+          "it": "Per lavori, c'è un [bus sostitutivo] fino alla stazione."}},
+        {"register": "neutral", "text": {
+          "en": "Wait for the replacement bus at the stop across the street.",
+          "fr": "Attends le bus de remplacement à l'arrêt d'en face.",
+          "ar": "انتظر الحافلة البديلة في الموقف المقابل للشارع.",
+          "es": "Espera el [autobús de sustitución] en la parada de enfrente.",
+          "ca": "Espera l'[autobús substitutiu] a la parada d'enfront.",
+          "it": "Aspetta il [bus sostitutivo] alla fermata di fronte."}}
+      ]
+    },
+    {
+      "id": "transport.is_there_a_strike",
+      "subtheme": "disruptions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🤔",
+      "gloss_en": "Is there a strike today?",
+      "packs": ["first_72h"],
+      "note": "Check the news or the operator's app before you travel on a day when there is talk of a strike. 'Hay' (es), 'hi ha' (ca), 'c'è' (it) all mean 'there is'.",
+      "forms": {
+        "en": {"lemma": "Is there a strike today?"},
+        "fr": {"lemma": "Il y a grève aujourd'hui ?"},
+        "ar": {"lemma": "هل هناك إضراب اليوم؟", "vocalized": "هَلْ هُنَاكَ إِضْرَابٌ الْيَوْمَ؟"},
+        "es": {"lemma": "¿Hay huelga hoy?", "ipa": "aj ˈwelɣa ˈoi"},
+        "ca": {"lemma": "Hi ha vaga avui?", "ipa": "i a ˈbaɣə əˈbui"},
+        "it": {"lemma": "C'è sciopero oggi?", "ipa": "tʃɛ ʃoˈpɛro ˈɔdʒi"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'huelga' and Catalan 'vaga' are different words. Use 'vaga' in Barcelona."}
+      ],
+      "examples": [
+        {"register": "informal", "text": {
+          "en": "Excuse me, is there a strike today?",
+          "fr": "Pardon, il y a grève aujourd'hui ?",
+          "ar": "عفوًا، هل هناك إضراب اليوم؟",
+          "es": "Perdona, [¿hay huelga hoy?]",
+          "ca": "Perdona, [hi ha vaga avui?]",
+          "it": "Scusa, [c'è sciopero oggi?]"}},
+        {"register": "neutral", "text": {
+          "en": "Before I leave, I check whether there's a strike today.",
+          "fr": "Avant de partir, je regarde s'il y a grève aujourd'hui.",
+          "ar": "قبل أن أخرج أتحقق إن كان هناك إضراب اليوم.",
+          "es": "Antes de salir, miro si [hay huelga hoy].",
+          "ca": "Abans de sortir, miro si [hi ha vaga avui].",
+          "it": "Prima di uscire, guardo se [c'è sciopero oggi]."}}
+      ]
+    },
+    {
+      "id": "transport.why_delay",
+      "subtheme": "disruptions",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "❔",
+      "gloss_en": "Why is there a delay?",
+      "packs": [],
+      "note": "Staff are usually happy to say why. The answer often starts with 'por' (es), 'per' (ca) or 'per' (it): 'por una avería' (a breakdown).",
+      "forms": {
+        "en": {"lemma": "Why is there a delay?"},
+        "fr": {"lemma": "Pourquoi il y a du retard ?"},
+        "ar": {"lemma": "لماذا هناك تأخير؟", "vocalized": "لِمَاذَا هُنَاكَ تَأْخِيرٌ؟"},
+        "es": {"lemma": "¿Por qué hay retraso?", "ipa": "poɾ ˈke aj reˈtɾaso"},
+        "ca": {"lemma": "Per què hi ha retard?", "ipa": "pəɾ ˈkwe i a rəˈtaɾt"},
+        "it": {"lemma": "Perché c'è ritardo?", "ipa": "perˈke tʃɛ riˈtardo"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "Por qué / per què: same structure, same question."},
+        {"a": "es", "b": "it", "type": "partial_cognate", "note": "'Por qué' and 'perché' both ask 'why'. Same Latin root, different spelling."}
+      ],
+      "examples": [
+        {"register": "formal", "text": {
+          "en": "Excuse me, why is there a delay?",
+          "fr": "Pardon, pourquoi il y a du retard ?",
+          "ar": "عفوًا، لماذا هناك تأخير؟",
+          "es": "Perdone, [¿por qué hay retraso]?",
+          "ca": "Perdoni, [per què hi ha retard]?",
+          "it": "Scusi, [perché c'è ritardo]?"}},
+        {"register": "neutral", "text": {
+          "en": "Nobody knows why there's a delay, it's strange.",
+          "fr": "Personne ne sait pourquoi il y a du retard, c'est bizarre.",
+          "ar": "لا أحد يعرف لماذا هناك تأخير، الأمر غريب.",
+          "es": "Nadie sabe [por qué hay retraso], es raro.",
+          "ca": "Ningú no sap [per què hi ha retard], és estrany.",
+          "it": "Nessuno sa [perché c'è ritardo], è strano."}}
+      ]
+    },
+    {
+      "id": "transport.traffic_jam",
+      "subtheme": "disruptions",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🚦",
+      "gloss_en": "traffic jam",
+      "packs": [],
+      "note": "In Barcelona 'embús' is the everyday word for a traffic jam. Spanish 'atasco' and Italian 'ingorgo' are the standard words elsewhere.",
+      "forms": {
+        "en": {"lemma": "traffic jam", "alt": ["jam"]},
+        "fr": {"lemma": "embouteillage", "gender": "m", "article": "l'"},
+        "ar": {"lemma": "ازدحام مروري", "vocalized": "ازْدِحَام مُرُورِيّ", "gender": "m"},
+        "es": {"lemma": "atasco", "gender": "m", "article": "el", "plural": "atascos", "ipa": "aˈtasko", "alt": ["embotellamiento"]},
+        "ca": {"lemma": "embús", "gender": "m", "article": "l'", "plural": "embussos", "ipa": "emˈbus"},
+        "it": {"lemma": "ingorgo", "gender": "m", "article": "l'", "plural": "ingorghi", "ipa": "inˈgorɡo"}
+      },
+      "links": [
+        {"a": "ca", "b": "fr", "type": "partial_cognate", "note": "embús / embouteillage: same idea of a bottle-neck, different roots."},
+        {"a": "es", "b": "fr", "type": "divergent", "note": "Spanish 'atasco' (blockage) vs French 'embouteillage' (bottle). Different images."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Spanish 'atasco' vs Italian 'ingorgo' (congestion). Italians also say 'traffico' for heavy traffic."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There's a huge traffic jam on the motorway.",
+          "fr": "Il y a un énorme embouteillage sur l'autoroute.",
+          "ar": "هناك ازدحام مروري هائل على الطريق السريع.",
+          "es": "Hay un [atasco] enorme en la autopista.",
+          "ca": "Hi ha un [embús] enorme a l'autopista.",
+          "it": "C'è un [ingorgo] enorme in autostrada."}},
+        {"register": "neutral", "text": {
+          "en": "Because of the jam, we arrived late to the appointment.",
+          "fr": "À cause des embouteillages, nous sommes arrivés en retard.",
+          "ar": "بسبب الازدحام وصلنا متأخرين إلى الموعد.",
+          "es": "Por el [atasco] llegamos tarde a la cita.",
+          "ca": "Pel [embús] hem arribat tard a la cita.",
+          "it": "Per l'[ingorgo] siamo arrivati in ritardo all'appuntamento."}}
+      ]
+    },
+    {
+      "id": "transport.lost_property",
+      "subtheme": "disruptions",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🎒",
+      "gloss_en": "lost property office",
+      "packs": ["emergency"],
+      "note": "If you lost something on a train or bus, go to the lost property office at the main station or call the operator. Keep the ticket number.",
+      "forms": {
+        "en": {"lemma": "lost property", "alt": ["lost and found"]},
+        "fr": {"lemma": "objets trouvés", "gender": "m", "article": "les"},
+        "ar": {"lemma": "المفقودات", "vocalized": "المَفْقُودَات", "gender": "f"},
+        "es": {"lemma": "objetos perdidos", "gender": "m", "article": "los", "ipa": "obˈxetos peɾˈðiðos"},
+        "ca": {"lemma": "objectes perduts", "gender": "m", "article": "els", "ipa": "uβˈʒɛktəs pəɾˈduts"},
+        "it": {"lemma": "oggetti smarriti", "gender": "m", "article": "gli", "ipa": "odˈdʒɛtti zmarˈriti"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "cognate", "note": "objetos perdidos / objectes perduts: same words, Catalan spelling."},
+        {"a": "es", "b": "it", "type": "divergent", "note": "Italian 'smarriti' (lost) is a different verb from Spanish 'perdidos'. Same meaning."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "Ask at lost property, they will probably have it.",
+          "fr": "Demande aux objets trouvés, ils l'ont sûrement.",
+          "ar": "اسأل في المفقودات، فمن المرجح أنها هناك.",
+          "es": "Pregunte en [objetos perdidos], seguro que está.",
+          "ca": "Pregunta a [objectes perduts], segur que hi és.",
+          "it": "Chieda agli [oggetti smarriti], sicuramente c'è."}},
+        {"register": "informal", "text": {
+          "en": "I called lost property, but they didn't have my bag.",
+          "fr": "J'ai appelé les objets trouvés, mais ils n'avaient pas mon sac.",
+          "ar": "اتصلت بالمفقودات، لكنهم لم يجدوا حقيبتي.",
+          "es": "Llamé a [objetos perdidos] y no tenían mi mochila.",
+          "ca": "Vaig trucar a [objectes perduts] i no tenien la meva motxilla.",
+          "it": "Ho chiamato gli [oggetti smarriti], ma non avevano il mio zaino."}}
+      ]
+    },
+    {
+      "id": "transport.detour",
+      "subtheme": "disruptions",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "↪️",
+      "gloss_en": "detour, diversion",
+      "packs": [],
+      "note": "Look for the 'desvío' or 'desviament' sign, often in orange, when roads are closed. Follow the signs, not your phone's old map.",
+      "forms": {
+        "en": {"lemma": "detour", "alt": ["diversion"]},
+        "fr": {"lemma": "déviation", "gender": "f", "article": "la"},
+        "ar": {"lemma": "تحويلة", "vocalized": "تَحْوِيلَة", "gender": "f"},
+        "es": {"lemma": "desvío", "gender": "m", "article": "el", "plural": "desvíos", "ipa": "desˈβio"},
+        "ca": {"lemma": "desviament", "gender": "m", "article": "el", "plural": "desviaments", "ipa": "dəzbiəˈment"},
+        "it": {"lemma": "deviazione", "gender": "f", "article": "la", "plural": "deviazioni", "ipa": "deviaˈtsjone"}
+      },
+      "links": [
+        {"a": "es", "b": "it", "type": "cognate", "note": "desvío / deviazione: the same idea, from Latin 'via' (road)."},
+        {"a": "es", "b": "ca", "type": "cognate", "note": "desvío / desviament: same root."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "There's a detour along the avenue, follow the signs.",
+          "fr": "Il y a une déviation par l'avenue, suis les panneaux.",
+          "ar": "هناك تحويلة عبر الشارع الرئيسي، اتبع اللافتات.",
+          "es": "Hay un [desvío] por la avenida, sigue las señales.",
+          "ca": "Hi ha un [desviament] per l'avinguda, segueix els senyals.",
+          "it": "C'è una [deviazione] per il viale, segui i cartelli."}},
+        {"register": "neutral", "text": {
+          "en": "The detour is long, it's better to go by the bridge.",
+          "fr": "La déviation est longue, mieux vaut passer par le pont.",
+          "ar": "التحويلة طويلة، والأفضل أن نمرّ من الجسر.",
+          "es": "El [desvío] es largo, mejor vamos por el puente.",
+          "ca": "El [desviament] és llarg, millor anem pel pont.",
+          "it": "La [deviazione] è lunga, meglio passare dal ponte."}}
+      ]
+    },
+    {
+      "id": "transport.closed",
+      "subtheme": "disruptions",
+      "pos": "adj",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "⛔",
+      "gloss_en": "closed",
+      "packs": [],
+      "note": "Stations and lines are often closed for works at night or on weekends. Check before you travel. Catalan 'tancat' (not 'cerrat') is the everyday word.",
+      "forms": {
+        "en": {"lemma": "closed", "alt": ["shut"]},
+        "fr": {"lemma": "fermé"},
+        "ar": {"lemma": "مغلق", "vocalized": "مُغْلَق"},
+        "es": {"lemma": "cerrado", "ipa": "θeˈraðo"},
+        "ca": {"lemma": "tancat", "ipa": "təŋˈkat"},
+        "it": {"lemma": "chiuso", "ipa": "ˈkjuzo"}
+      },
+      "links": [
+        {"a": "es", "b": "ca", "type": "divergent", "note": "Spanish 'cerrado' and Catalan 'tancat' are different words. Don't say 'cerrat' in Catalan."},
+        {"a": "es", "b": "it", "type": "partial_cognate", "note": "cerrado / chiuso: both mean closed, from different Latin roots (claudere vs clausus)."},
+        {"a": "es", "b": "fr", "type": "partial_cognate", "note": "cerrado / fermé: same meaning, different roots."}
+      ],
+      "examples": [
+        {"register": "neutral", "text": {
+          "en": "The station is closed this weekend for works.",
+          "fr": "La station est fermée ce week-end pour travaux.",
+          "ar": "المحطة مغلقة هذا الأسبوع للأشغال.",
+          "es": "La estación está [cerrada] este fin de semana por obras.",
+          "ca": "L'estació està [tancada] aquest cap de setmana per obres.",
+          "it": "La stazione è [chiusa] questo fine settimana per lavori."}},
+        {"register": "neutral", "text": {
+          "en": "The lift is closed, use the stairs.",
+          "fr": "L'ascenseur est fermé, prends les escaliers.",
+          "ar": "المصعد مغلق، استخدم الدرج.",
+          "es": "El ascensor está [cerrado], usa las escaleras.",
+          "ca": "L'ascensor està [tancat], fes servir les escales.",
+          "it": "L'ascensore è [chiuso], usa le scale."}}
+      ]
+    }
+  ]
+}

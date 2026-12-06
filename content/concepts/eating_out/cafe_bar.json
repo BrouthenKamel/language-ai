@@ -1,0 +1,1129 @@
+{
+  "schema_version": 1,
+  "theme": "eating_out",
+  "concepts": [
+    {
+      "id": "eating_out.bar",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "🍺",
+      "gloss_en": "bar (counter for drinks and snacks)",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "In Spain and Barcelona a bar serves coffee, beer, wine and tapas, often from early morning. In Italy 'il bar' is also where people have breakfast.",
+      "forms": {
+        "en": {
+          "lemma": "bar"
+        },
+        "fr": {
+          "lemma": "bar",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "حانة",
+          "vocalized": "حَانَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "bar",
+          "gender": "m",
+          "article": "el",
+          "plural": "bares",
+          "ipa": "baɾ"
+        },
+        "ca": {
+          "lemma": "bar",
+          "gender": "m",
+          "article": "el",
+          "plural": "bars",
+          "ipa": "baɾ"
+        },
+        "it": {
+          "lemma": "bar",
+          "gender": "m",
+          "article": "il",
+          "plural": "bar",
+          "ipa": "bar"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Let's go to the bar on the corner.",
+            "fr": "Allons au bar du coin.",
+            "ar": "لنذهب إلى الحانة على الزاوية.",
+            "es": "Vamos al [bar] de la esquina.",
+            "ca": "Anem al [bar] de la cantonada.",
+            "it": "Andiamo al [bar] all'angolo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "We have breakfast at the bar every morning.",
+            "fr": "On prend le petit-déjeuner au bar tous les matins.",
+            "ar": "نتناول الفطور في الحانة كل صباح.",
+            "es": "Desayunamos en el [bar] todas las mañanas.",
+            "ca": "Esmorzem al [bar] cada matí.",
+            "it": "Facciamo colazione al [bar] ogni mattina."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.coffee",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 5,
+      "emoji": "☕",
+      "gloss_en": "coffee (the drink; also a cup of it)",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "In Italy 'un caffè' is an espresso. In Spain and Barcelona 'un café' is also a short black coffee, so always specify milk.",
+      "forms": {
+        "en": {
+          "lemma": "coffee"
+        },
+        "fr": {
+          "lemma": "café",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "قهوة",
+          "vocalized": "قَهْوَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "café",
+          "gender": "m",
+          "article": "el",
+          "plural": "cafés",
+          "ipa": "kaˈfe"
+        },
+        "ca": {
+          "lemma": "cafè",
+          "gender": "m",
+          "article": "el",
+          "plural": "cafès",
+          "ipa": "kəˈfɛ"
+        },
+        "it": {
+          "lemma": "caffè",
+          "gender": "m",
+          "article": "il",
+          "plural": "caffè",
+          "ipa": "kafˈfɛ"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es",
+            "ca",
+            "it",
+            "fr",
+            "en"
+          ],
+          "source_lang": "ar",
+          "form": "qahwa",
+          "form_native": "قهوة",
+          "gloss": "coffee",
+          "note": "Arabic qahwa reached Europe through Turkish kahve and then Italian caffè; the other languages took the word from there.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "café is the same word in both."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "partial_cognate",
+          "note": "Italian caffè has two f's; Spanish café has an accent and one f. Italian 'un caffè' means espresso."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A coffee at the counter is cheaper than at a table.",
+            "fr": "Un café au comptoir coûte moins cher qu'à table.",
+            "ar": "القهوة عند المنضدة أرخص من الجلوس إلى الطاولة.",
+            "es": "Un [café] en la barra es más barato que en la mesa.",
+            "ca": "Un [cafè] a la barra és més barat que a taula.",
+            "it": "Un [caffè] al banco costa meno che al tavolo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I need a coffee before my first class.",
+            "fr": "J'ai besoin d'un café avant mon premier cours.",
+            "ar": "أحتاج إلى قهوة قبل محاضرتي الأولى.",
+            "es": "Necesito un [café] antes de la primera clase.",
+            "ca": "Necessito un [cafè] abans de la primera classe.",
+            "it": "Ho bisogno di un [caffè] prima della prima lezione."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.cafe_solo",
+      "subtheme": "cafe_bar",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "☕",
+      "gloss_en": "espresso, black (café solo)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Italy you just say 'un caffè'. In Spain and Barcelona 'café solo' is the default black coffee; 'cafè sol' is the Catalan form.",
+      "forms": {
+        "en": {
+          "lemma": "black espresso"
+        },
+        "fr": {
+          "lemma": "express"
+        },
+        "ar": {
+          "lemma": "قهوة سوداء",
+          "vocalized": "قَهْوَة سَوْدَاء"
+        },
+        "es": {
+          "lemma": "café solo",
+          "ipa": "kaˈfe ˈsolo"
+        },
+        "ca": {
+          "lemma": "cafè sol",
+          "ipa": "kəˈfɛ ˈsɔl"
+        },
+        "it": {
+          "lemma": "caffè",
+          "ipa": "kafˈfɛ"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "Same phrase in both; Catalan drops the accent and uses 'sol' for 'solo'."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish needs 'solo' to say 'black'. In Italy the default is already black, so you ask for 'un caffè'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A black espresso, please.",
+            "fr": "Un express, s'il vous plaît.",
+            "ar": "قهوة سوداء من فضلك.",
+            "es": "Un [café solo], por favor.",
+            "ca": "Un [cafè sol], si us plau.",
+            "it": "Un [caffè], per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two black espressos one after the other is too much.",
+            "fr": "Deux express noirs l'un après l'autre, c'est trop.",
+            "ar": "قهوتان سوداوان واحدة تلو الأخرى كثير.",
+            "es": "Dos [cafés solos] seguidos son demasiado, aunque sea de madrugada.",
+            "ca": "Dos [cafès sols] seguits són massa, encara que sigui de matinada.",
+            "it": "Due [caffè] di seguito sono troppi, anche di mattina."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.cortado",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "☕",
+      "gloss_en": "espresso 'cut' with a dash of milk",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "A small glass of espresso with a splash of warm milk. In Barcelona you say 'tallat'. Italy calls the same idea 'macchiato' (stained).",
+      "forms": {
+        "en": {
+          "lemma": "espresso with a dash of milk"
+        },
+        "fr": {
+          "lemma": "noisette",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "قهوة بقليل من الحليب",
+          "vocalized": "قَهْوَة بِقَلِيل مِنَ الحَلِيب"
+        },
+        "es": {
+          "lemma": "cortado",
+          "gender": "m",
+          "article": "el",
+          "plural": "cortados",
+          "ipa": "korˈtado"
+        },
+        "ca": {
+          "lemma": "tallat",
+          "gender": "m",
+          "article": "el",
+          "plural": "tallats",
+          "ipa": "təˈʎat"
+        },
+        "it": {
+          "lemma": "macchiato",
+          "gender": "m",
+          "article": "il",
+          "plural": "macchiati",
+          "ipa": "makˈkjato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'cortado' and Catalan 'tallat' both mean 'cut'. Ask for 'tallat' in Barcelona; 'cortado' is understood but less local."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Italian 'macchiato' is a different word. Don't expect 'macchiato' to mean the Spanish drink; Italians say 'caffè macchiato'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll have a cortado, with very little milk.",
+            "fr": "Je prends une noisette, avec très peu de lait.",
+            "ar": "سأطلب قهوة بقليل من الحليب جدًا.",
+            "es": "Me pone un [cortado], con poca leche.",
+            "ca": "Em poses un [tallat], amb poca llet.",
+            "it": "Vorrei un [macchiato], con pochissimo latte."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Two tallats and a sandwich, please.",
+            "fr": "Deux noisettes et un sandwich, s'il vous plaît.",
+            "ar": "قهوتان بقليل من الحليب وشطيرة من فضلك.",
+            "es": "Dos [cortados] y un bocadillo, por favor.",
+            "ca": "Dos [tallats] i un entrepà, si us plau.",
+            "it": "Due [macchiati] e un panino, per favore."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.cafe_con_leche",
+      "subtheme": "cafe_bar",
+      "pos": "phrase",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥛",
+      "gloss_en": "coffee with milk",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Italy has no 'café con leche'. Ask for 'caffelatte' (milky, mostly for breakfast) or a 'cappuccino'. Plain 'latte' means milk.",
+      "forms": {
+        "en": {
+          "lemma": "coffee with milk"
+        },
+        "fr": {
+          "lemma": "café au lait"
+        },
+        "ar": {
+          "lemma": "قهوة بالحليب",
+          "vocalized": "قَهْوَة بِالحَلِيب"
+        },
+        "es": {
+          "lemma": "café con leche",
+          "ipa": "kaˈfe kon ˈleʧe"
+        },
+        "ca": {
+          "lemma": "cafè amb llet",
+          "ipa": "kəˈfɛ əm ˈʎet"
+        },
+        "it": {
+          "lemma": "caffelatte",
+          "ipa": "kaffeˈlatte"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "partial_cognate",
+          "note": "Same structure. French 'au lait' is usually more milky than Spanish 'con leche'."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "Italian merges coffee and milk into one word, 'caffelatte', which has no 'con' in it."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A café con leche with a croissant, please.",
+            "fr": "Un café au lait avec un croissant, s'il vous plaît.",
+            "ar": "قهوة بالحليب مع كرواسون من فضلك.",
+            "es": "Un [café con leche] y una tostada, por favor.",
+            "ca": "Un [cafè amb llet] i un croissant, si us plau.",
+            "it": "Un [caffelatte] e un cornetto, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "A caffelatte is what most Italians order at breakfast.",
+            "fr": "Le caffelatte est ce que la plupart des Italiens prennent au petit-déjeuner.",
+            "ar": "الكافيلات هو ما يطلبه معظم الإيطاليين على الفطور.",
+            "es": "Un [café con leche] es lo que suelen pedir muchos españoles por la mañana.",
+            "ca": "Un [cafè amb llet] és el que sol demanar la gent al matí.",
+            "it": "Il [caffelatte] è quello che si ordina di solito a colazione."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.cappuccino",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "☕",
+      "gloss_en": "cappuccino (espresso with steamed milk and foam)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Italy the cappuccino is a morning drink; after around 11 a.m. locals usually order an espresso. Ordering one after a big meal raises eyebrows.",
+      "forms": {
+        "en": {
+          "lemma": "cappuccino"
+        },
+        "fr": {
+          "lemma": "cappuccino",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "كابتشينو",
+          "vocalized": "كَابُتْشِينُو",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "capuchino",
+          "gender": "m",
+          "article": "el",
+          "plural": "capuchinos",
+          "ipa": "kapuˈʧino"
+        },
+        "ca": {
+          "lemma": "cappuccino",
+          "gender": "m",
+          "article": "el",
+          "plural": "cappuccinos",
+          "ipa": "kapuˈʧino"
+        },
+        "it": {
+          "lemma": "cappuccino",
+          "gender": "m",
+          "article": "il",
+          "plural": "cappuccini",
+          "ipa": "kapputˈʧino"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "Spain adapted the spelling to 'capuchino'. Same drink, same root."
+        },
+        {
+          "a": "ca",
+          "b": "it",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I'll have a cappuccino, but not too much foam.",
+            "fr": "Je prendrai un cappuccino, mais pas trop de mousse.",
+            "ar": "سأطلب كابتشينو، لكن بدون رغوة كثيرة.",
+            "es": "Me pone un [capuchino], pero sin mucha espuma.",
+            "ca": "Em poses un [cappuccino], però sense massa escuma.",
+            "it": "Vorrei un [cappuccino], ma non troppo schiumato."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "A cappuccino at breakfast is totally normal.",
+            "fr": "Un cappuccino au petit-déjeuner, c'est tout à fait normal.",
+            "ar": "طلب الكابتشينو على الفطور أمر عادي تمامًا.",
+            "es": "Un [capuchino] para desayunar es lo más normal.",
+            "ca": "Un [cappuccino] per esmorzar és perfectament normal.",
+            "it": "Un [cappuccino] a colazione è del tutto normale."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.decaf",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "☕",
+      "gloss_en": "decaf coffee",
+      "packs": [
+        "bar_cafe"
+      ],
+      "forms": {
+        "en": {
+          "lemma": "decaf"
+        },
+        "fr": {
+          "lemma": "décaféiné",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "منزوع الكافيين",
+          "vocalized": "مَنْزُوعُ الكَافِيِين",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "descafeinado",
+          "gender": "m",
+          "article": "el",
+          "plural": "descafeinados",
+          "ipa": "deskafeiˈnado"
+        },
+        "ca": {
+          "lemma": "descafeïnat",
+          "gender": "m",
+          "article": "el",
+          "plural": "descafeïnats",
+          "ipa": "dəskəfəiˈnat"
+        },
+        "it": {
+          "lemma": "decaffeinato",
+          "gender": "m",
+          "article": "il",
+          "plural": "decaffeinati",
+          "ipa": "dekaffejiˈnato"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate"
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have decaf? I can't sleep after coffee.",
+            "fr": "Vous avez du déca ? Je ne dors pas après un café.",
+            "ar": "هل لديكم قهوة منزوعة الكافيين؟ لا أستطيع النوم بعد القهوة.",
+            "es": "¿Tienen [descafeinado]? No puedo dormir después del café.",
+            "ca": "Teniu [descafeïnat]? No puc dormir després del cafè.",
+            "it": "Avete il [decaffeinato]? Non riesco a dormire dopo il caffè."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll have a decaf later, I'm trying to sleep better.",
+            "fr": "Je prendrai un déca plus tard, j'essaie de mieux dormir.",
+            "ar": "سأطلب قهوة منزوعة الكافيين لاحقًا، أحاول النوم بشكل أفضل.",
+            "es": "Luego tomaré un [descafeinado], quiero dormir mejor.",
+            "ca": "Més tard prendré un [descafeïnat], vull dormir millor.",
+            "it": "Più tardi prenderò un [decaffeinato], voglio dormire meglio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.cornetto",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥐",
+      "gloss_en": "croissant (Italian style, often sweet)",
+      "packs": [
+        "bar_cafe",
+        "italy_paperwork"
+      ],
+      "note": "Italians say 'cornetto', not 'croissant'. It is usually sweet and sold at the bar in the morning, often with a coffee. Ask 'un cornetto con crema' or 'alla marmellata'.",
+      "forms": {
+        "en": {
+          "lemma": "croissant"
+        },
+        "fr": {
+          "lemma": "croissant",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "كرواسون",
+          "vocalized": "كُرْوَاسُون",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cruasán",
+          "gender": "m",
+          "article": "el",
+          "plural": "cruasanes",
+          "alt": [
+            "croissant"
+          ],
+          "ipa": "kɾwaˈsan"
+        },
+        "ca": {
+          "lemma": "croissant",
+          "gender": "m",
+          "article": "el",
+          "plural": "croissants",
+          "ipa": "kɾwaˈsɑ̃"
+        },
+        "it": {
+          "lemma": "cornetto",
+          "gender": "m",
+          "article": "il",
+          "plural": "cornetti",
+          "ipa": "korˈnetto"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Same pastry, different names. Italians know 'croissant' but the local word is 'cornetto'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "I'll take a cornetto with jam and a cappuccino.",
+            "fr": "Je prends un cornetto à la confiture et un cappuccino.",
+            "ar": "سآخذ كورنيتو بالمربى وكابتشينو.",
+            "es": "Voy a tomar un [cruasán] con mermelada y un café.",
+            "ca": "Em prendré un [croissant] amb melmelada i un cafè.",
+            "it": "Prendo un [cornetto] alla marmellata e un cappuccino."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "This cornetto is still warm, it's perfect.",
+            "fr": "Ce cornetto est encore tiède, c'est parfait.",
+            "ar": "هذا الكورنيتو ما زال دافئًا، إنه مثالي.",
+            "es": "Este [cruasán] todavía está caliente, es perfecto.",
+            "ca": "Aquest [croissant] encara és calent, és perfecte.",
+            "it": "Questo [cornetto] è ancora caldo, è perfetto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.counter",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🍸",
+      "gloss_en": "bar counter (standing service)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "Standing at the counter is the cheapest way to drink and eat in Spain and Italy. Italians say 'al banco'; Spaniards say 'en la barra'.",
+      "forms": {
+        "en": {
+          "lemma": "counter"
+        },
+        "fr": {
+          "lemma": "comptoir",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "منضدة",
+          "vocalized": "مِنْضَدَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "barra",
+          "gender": "f",
+          "article": "la",
+          "plural": "barras",
+          "ipa": "ˈbaraˈ"
+        },
+        "ca": {
+          "lemma": "barra",
+          "gender": "f",
+          "article": "la",
+          "plural": "barres",
+          "ipa": "ˈbarə"
+        },
+        "it": {
+          "lemma": "banco",
+          "gender": "m",
+          "article": "il",
+          "plural": "banchi",
+          "ipa": "ˈbaŋko"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "Spanish 'barra' is the counter; Italian 'banco' is the same place. Don't say 'la barra' in Italy."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Standing at the counter is cheaper than sitting down.",
+            "fr": "Rester debout au comptoir est moins cher que s'asseoir.",
+            "ar": "الوقوف عند المنضدة أرخص من الجلوس.",
+            "es": "Es más barato tomar algo en la [barra] que sentarse.",
+            "ca": "És més barat prendre alguna cosa a la [barra] que asseure's.",
+            "it": "Al [banco] costa meno che sedersi al tavolo."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Let's grab a quick one at the counter before the train.",
+            "fr": "On prend un petit verre au comptoir avant le train.",
+            "ar": "لنشرب شيئًا سريعًا عند المنضدة قبل القطار.",
+            "es": "Nos tomamos algo rápido en la [barra] antes del tren.",
+            "ca": "Ens fem una cosa ràpida a la [barra] abans del tren.",
+            "it": "Prendiamo qualcosa al [banco] prima del treno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.terrace",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🌤️",
+      "gloss_en": "terrace (outdoor seating)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Italy 'terrazza' is a roof terrace; for outdoor seating say 'dehors' or 'tavolo all'aperto'. Spanish 'terraza' is outdoor seating.",
+      "forms": {
+        "en": {
+          "lemma": "terrace"
+        },
+        "fr": {
+          "lemma": "terrasse",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "شرفة",
+          "vocalized": "شُرْفَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "terraza",
+          "gender": "f",
+          "article": "la",
+          "plural": "terrazas",
+          "ipa": "teˈɾaθa"
+        },
+        "ca": {
+          "lemma": "terrassa",
+          "gender": "f",
+          "article": "la",
+          "plural": "terrasses",
+          "ipa": "təˈɾasə"
+        },
+        "it": {
+          "lemma": "dehors",
+          "gender": "m",
+          "article": "il",
+          "plural": "dehors",
+          "ipa": "dəˈɔr"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "false_friend",
+          "note": "Italian 'terrazza' is a roof terrace, not outdoor seating. Ask for 'un tavolo all'aperto' or 'il dehors'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Can we sit on the terrace, in the sun?",
+            "fr": "Peut-on s'installer sur la terrasse, au soleil ?",
+            "ar": "هل يمكننا الجلوس في الشرفة تحت الشمس؟",
+            "es": "¿Podemos sentarnos en la [terraza], al sol?",
+            "ca": "Podem seure a la [terrassa], al sol?",
+            "it": "Possiamo sederci al [dehors], al sole?"
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "The terrace is full, shall we wait or go inside?",
+            "fr": "La terrasse est pleine, on attend ou on rentre ?",
+            "ar": "الشرفة ممتلئة، هل ننتظر أم ندخل؟",
+            "es": "La [terraza] está llena, ¿esperamos o entramos?",
+            "ca": "La [terrassa] és plena, esperem o entrem?",
+            "it": "Il [dehors] è pieno, aspettiamo o entriamo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.breakfast",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 4,
+      "emoji": "🥐",
+      "gloss_en": "breakfast",
+      "packs": [
+        "bar_cafe",
+        "first_72h"
+      ],
+      "note": "Spaniards and Catalans often have a light breakfast at the bar, sometimes a second snack around 11. In Barcelona 'esmorzar' is breakfast or mid-morning; 'dinar' is lunch.",
+      "forms": {
+        "en": {
+          "lemma": "breakfast"
+        },
+        "fr": {
+          "lemma": "petit-déjeuner",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "فطور",
+          "vocalized": "فُطُور",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "desayuno",
+          "gender": "m",
+          "article": "el",
+          "plural": "desayunos",
+          "ipa": "desaˈʝuno"
+        },
+        "ca": {
+          "lemma": "esmorzar",
+          "gender": "m",
+          "article": "l'",
+          "plural": "esmorzars",
+          "ipa": "əzmorˈdza"
+        },
+        "it": {
+          "lemma": "colazione",
+          "gender": "f",
+          "article": "la",
+          "plural": "colazioni",
+          "ipa": "kolatˈtsjone"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "Spanish 'desayuno' and Catalan 'esmorzar' are different roots. 'Esmorzar' is also a mid-morning snack, so use 'desayuno' carefully in Barcelona."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "Italian 'colazione' is a different root from French 'petit-déjeuner'. Italians have breakfast at the bar standing up."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "Where do you usually have breakfast?",
+            "fr": "Où est-ce que tu prends ton petit-déjeuner d'habitude ?",
+            "ar": "أين تتناول الفطور عادةً؟",
+            "es": "¿Dónde sueles tomar el [desayuno]?",
+            "ca": "On [esmorzes] normalment?",
+            "it": "Dove fai di solito la [colazione]?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Breakfast at the bar costs less than a sandwich at a café.",
+            "fr": "Le petit-déjeuner au bar coûte moins cher qu'un sandwich au café.",
+            "ar": "الفطور في الحانة أرخص من شطيرة في المقهى.",
+            "es": "El [desayuno] en el bar cuesta menos que un bocadillo en una cafetería.",
+            "ca": "L'[esmorzar] al bar costa menys que un entrepà a una cafeteria.",
+            "it": "La [colazione] al bar costa meno di un panino in una caffetteria."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.toast",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🍞",
+      "gloss_en": "toast (toasted bread with butter, jam or tomato)",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Spain a 'tostada' is toast with butter and jam, or with tomato. Italian 'toast' is a toasted sandwich, so ask for 'fetta biscottata' for plain toast.",
+      "forms": {
+        "en": {
+          "lemma": "toast"
+        },
+        "fr": {
+          "lemma": "tartine",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "توست",
+          "vocalized": "تُوسْت",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "tostada",
+          "gender": "f",
+          "article": "la",
+          "plural": "tostadas",
+          "ipa": "tosˈtaða"
+        },
+        "ca": {
+          "lemma": "torrada",
+          "gender": "f",
+          "article": "la",
+          "plural": "torrades",
+          "ipa": "tuˈraðə"
+        },
+        "it": {
+          "lemma": "fetta biscottata",
+          "gender": "f",
+          "article": "la",
+          "plural": "fette biscottate",
+          "ipa": "ˈfetta biskotˈtata"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "partial_cognate",
+          "note": "Both are toasted bread, but Catalan 'torrada' comes from 'torrar' (to toast). Spanish 'tostar' is the verb."
+        },
+        {
+          "a": "it",
+          "b": "en",
+          "type": "false_friend",
+          "note": "English 'toast' is a sliced loaf item; Italian 'toast' is a toasted sandwich. Use 'fetta biscottata' for plain toast."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "A toast with olive oil and tomato, please.",
+            "fr": "Une tartine à l'huile d'olive et tomate, s'il vous plaît.",
+            "ar": "توست بزيت الزيتون والطماطم من فضلك.",
+            "es": "Una [tostada] con aceite y tomate, por favor.",
+            "ca": "Una [torrada] amb oli i tomàquet, si us plau.",
+            "it": "Una [fetta biscottata] con olio e pomodoro, per favore."
+          }
+        },
+        {
+          "register": "informal",
+          "text": {
+            "en": "Can I have toast with butter and jam, please?",
+            "fr": "Je peux avoir une tartine au beurre et à la confiture ?",
+            "ar": "هل يمكنني الحصول على توست بالزبدة والمربى؟",
+            "es": "¿Me pone una [tostada] con mantequilla y mermelada?",
+            "ca": "Em poses una [torrada] amb mantega i melmelada?",
+            "it": "Mi porta una [fetta biscottata] con burro e marmellata?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating_out.barman",
+      "subtheme": "cafe_bar",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🧑‍🍳",
+      "gloss_en": "bartender, barman, barista",
+      "packs": [
+        "bar_cafe"
+      ],
+      "note": "In Italy the person making coffee behind the bar is 'il barista' (either gender). In Spain and Barcelona 'el barman' is the bartender, while 'el camarero' or 'el cambrer' is the waiter.",
+      "forms": {
+        "en": {
+          "lemma": "bartender"
+        },
+        "fr": {
+          "lemma": "barman",
+          "gender": "m",
+          "article": "le"
+        },
+        "ar": {
+          "lemma": "ساقي",
+          "vocalized": "سَاقٍ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "barman",
+          "gender": "m",
+          "article": "el",
+          "plural": "barmans",
+          "alt": [
+            "barista"
+          ],
+          "ipa": "ˈbaɾman"
+        },
+        "ca": {
+          "lemma": "barman",
+          "gender": "m",
+          "article": "el",
+          "plural": "barmans",
+          "ipa": "ˈbaɾman"
+        },
+        "it": {
+          "lemma": "barista",
+          "gender": "mf",
+          "article": "il",
+          "plural": "baristi",
+          "ipa": "baˈrista"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate"
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "false_friend",
+          "note": "Italian 'barista' is the person making coffee. In Spain 'barista' is less common; say 'el barman' or 'el camarero'."
+        }
+      ],
+      "examples": [
+        {
+          "register": "informal",
+          "text": {
+            "en": "The barman knows exactly how I like my coffee.",
+            "fr": "Le barman sait exactement comment je prends mon café.",
+            "ar": "الساقي يعرف تمامًا كيف أحب قهوتي.",
+            "es": "El [barman] ya sabe cómo me gusta el café.",
+            "ca": "El [barman] ja sap com m'agrada el cafè.",
+            "it": "Il [barista] sa già come mi piace il caffè."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Ask the barman for a glass of tap water.",
+            "fr": "Demande au barman un verre d'eau du robinet.",
+            "ar": "اطلب من الساقي كأسًا من ماء الصنبور.",
+            "es": "Pide al [barman] un vaso de agua del grifo.",
+            "ca": "Demana al [barman] un got d'aigua de l'aixeta.",
+            "it": "Chiedi al [barista] un bicchiere d'acqua del rubinetto."
+          }
+        }
+      ]
+    }
+  ]
+}

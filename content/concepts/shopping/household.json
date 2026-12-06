@@ -1,0 +1,828 @@
+{
+  "schema_version": 1,
+  "theme": "shopping",
+  "concepts": [
+    {
+      "id": "shopping.towel",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🧺",
+      "gloss_en": "towel",
+      "packs": [
+        "first_72h"
+      ],
+      "note": "Spanish 'toalla' and Catalan 'tovalla' are cognates. Careful: French 'serviette' is a napkin or a bath towel; for a bath towel say 'serviette de bain'. Italian 'asciugamano' is a towel.",
+      "forms": {
+        "en": {
+          "lemma": "towel"
+        },
+        "fr": {
+          "lemma": "serviette de bain",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "منشفة",
+          "vocalized": "مِنْشَفَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "toalla",
+          "gender": "f",
+          "article": "la",
+          "plural": "toallas",
+          "ipa": "toˈaʎa"
+        },
+        "ca": {
+          "lemma": "tovalla",
+          "gender": "f",
+          "article": "la",
+          "plural": "tovalles",
+          "ipa": "tuˈβaʎə"
+        },
+        "it": {
+          "lemma": "asciugamano",
+          "gender": "m",
+          "article": "l'",
+          "plural": "asciugamani",
+          "ipa": "aʃʃuɡaˈmano"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "toalla ~ tovalla: same word, Catalan spelling."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "fr 'serviette' is a napkin or bath towel, not the Spanish 'servilleta' (napkin)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Could I have a clean towel, please?",
+            "fr": "Je pourrais avoir une serviette propre, s'il vous plaît ?",
+            "ar": "هل يمكنني الحصول على منشفة نظيفة، من فضلك؟",
+            "es": "¿Me trae una [toalla] limpia, por favor?",
+            "ca": "Em porta una [tovalla] neta, si us plau?",
+            "it": "Mi porta un [asciugamano] pulito, per favore?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I forgot my towel at the gym.",
+            "fr": "J'ai oublié ma serviette de bain à la salle de sport.",
+            "ar": "نسيت منشفتي في النادي الرياضي.",
+            "es": "Me olvidé la [toalla] en el gimnasio.",
+            "ca": "M'he oblidat la [tovalla] al gimnàs.",
+            "it": "Ho dimenticato l'[asciugamano] in palestra."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.soap",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "A1",
+      "freq": 3,
+      "emoji": "🧼",
+      "gloss_en": "soap",
+      "packs": [],
+      "note": "Spanish 'jabón' comes from Arabic. Italian 'sapone' and French 'savon' come from Latin. Catalan 'sabó' is close to the Spanish form.",
+      "forms": {
+        "en": {
+          "lemma": "soap"
+        },
+        "fr": {
+          "lemma": "savon",
+          "gender": "m",
+          "article": "le",
+          "plural": "savons"
+        },
+        "ar": {
+          "lemma": "صابون",
+          "vocalized": "صَابُون",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "jabón",
+          "gender": "m",
+          "article": "el",
+          "plural": "jabones",
+          "ipa": "xaˈβon"
+        },
+        "ca": {
+          "lemma": "sabó",
+          "gender": "m",
+          "article": "el",
+          "plural": "sabons",
+          "ipa": "səˈβo"
+        },
+        "it": {
+          "lemma": "sapone",
+          "gender": "m",
+          "article": "il",
+          "plural": "saponi",
+          "ipa": "saˈpone"
+        }
+      },
+      "etymology": [
+        {
+          "langs": [
+            "es"
+          ],
+          "source_lang": "ar",
+          "form": "ṣābūn",
+          "form_native": "صابون",
+          "gloss": "soap",
+          "note": "Spanish jabón is an Arabic loan.",
+          "confidence": "high"
+        }
+      ],
+      "links": [
+        {
+          "a": "es",
+          "b": "ar",
+          "type": "loan",
+          "note": "jabón from Arabic ṣābūn. You already have the word in Arabic."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "sapone ~ savon: both from Latin sapo (soap)."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "jabón and sapone have different roots, even though the meaning is the same."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have any hand soap?",
+            "fr": "Vous avez du savon pour les mains ?",
+            "ar": "هل لديكم صابون لليدين؟",
+            "es": "¿Tiene [jabón] de manos?",
+            "ca": "Té [sabó] de mans?",
+            "it": "Avete del [sapone] per le mani?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We're out of soap, can you buy some?",
+            "fr": "Il n'y a plus de savon, tu peux en acheter ?",
+            "ar": "نفد الصابون، هل يمكنك شراء بعضه؟",
+            "es": "Se nos ha acabado el [jabón], ¿puedes comprar?",
+            "ca": "Ens ha acabat el [sabó], pots comprar-ne?",
+            "it": "Ci è finito il [sapone], puoi comprarne?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.detergent",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🧴",
+      "gloss_en": "washing detergent",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spanish 'detergente' is the washing powder or liquid. In French the word for it is 'lessive'. Italian uses 'detersivo'. Catalan 'detergent' is used for washing.",
+      "forms": {
+        "en": {
+          "lemma": "washing detergent"
+        },
+        "fr": {
+          "lemma": "lessive",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "منظف",
+          "vocalized": "مُنَظِّف",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "detergente",
+          "gender": "m",
+          "article": "el",
+          "plural": "detergentes",
+          "ipa": "deteɾˈxente"
+        },
+        "ca": {
+          "lemma": "detergent",
+          "gender": "m",
+          "article": "el",
+          "plural": "detergents",
+          "ipa": "dətərˈdʒent"
+        },
+        "it": {
+          "lemma": "detersivo",
+          "gender": "m",
+          "article": "il",
+          "plural": "detersivi",
+          "ipa": "detɛrˈsivo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "detergente ~ detergent: same word."
+        },
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "detergente / lessive: French says 'lessive'. Don't say 'détergent' for washing powder in France."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Is this washing powder good for dark clothes?",
+            "fr": "Cette lessive convient pour les vêtements foncés ?",
+            "ar": "هل هذا المنظف مناسب للملابس الداكنة؟",
+            "es": "¿Este [detergente] sirve para la ropa oscura?",
+            "ca": "Aquest [detergent] serveix per a la roba fosca?",
+            "it": "Questo [detersivo] va bene per i capi scuri?"
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "I need to buy detergent for the washing machine.",
+            "fr": "Il faut acheter de la lessive pour la machine.",
+            "ar": "أحتاج إلى شراء منظف للغسالة.",
+            "es": "Hay que comprar [detergente] para la lavadora.",
+            "ca": "Cal comprar [detergent] per a la rentadora.",
+            "it": "Devo comprare del [detersivo] per la lavatrice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.sponge",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 2,
+      "emoji": "🧽",
+      "gloss_en": "sponge",
+      "packs": [],
+      "note": "Spanish 'esponja' and Catalan 'esponja' are the same. Italian 'spugna' and French 'éponge' come from the same Latin word.",
+      "forms": {
+        "en": {
+          "lemma": "sponge"
+        },
+        "fr": {
+          "lemma": "éponge",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "إسفنجة",
+          "vocalized": "إِسْفِنْجَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "esponja",
+          "gender": "f",
+          "article": "la",
+          "plural": "esponjas",
+          "ipa": "esˈpoŋxa"
+        },
+        "ca": {
+          "lemma": "esponja",
+          "gender": "f",
+          "article": "l'",
+          "plural": "esponges",
+          "ipa": "əsˈpoɲʒə"
+        },
+        "it": {
+          "lemma": "spugna",
+          "gender": "f",
+          "article": "la",
+          "plural": "spugne",
+          "ipa": "ˈspuɲɲa"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "cognate",
+          "note": "esponja ~ esponja: same word."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "partial_cognate",
+          "note": "esponja ~ spugna: both from Latin spongia."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Use a sponge and warm water on the sink.",
+            "fr": "Utilise une éponge et de l'eau tiède sur l'évier.",
+            "ar": "استعمل إسفنجة وماءً دافئًا على المغسلة.",
+            "es": "Limpia el fregadero con una [esponja] y agua tibia.",
+            "ca": "Neteja el aigüera amb una [esponja] i aigua tèbia.",
+            "it": "Pulisci il lavandino con una [spugna] e acqua tiepida."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.bucket",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🪣",
+      "gloss_en": "bucket",
+      "packs": [],
+      "note": "Trap: Spanish 'cubo' is a bucket, French 'cube' is a cube (ice cube, sugar cube). Catalan 'galleda' and Italian 'secchio' are the usual words for a bucket.",
+      "forms": {
+        "en": {
+          "lemma": "bucket"
+        },
+        "fr": {
+          "lemma": "seau",
+          "gender": "m",
+          "article": "le",
+          "plural": "seaux"
+        },
+        "ar": {
+          "lemma": "دلو",
+          "vocalized": "دَلْو",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "cubo",
+          "gender": "m",
+          "article": "el",
+          "plural": "cubos",
+          "ipa": "ˈkuβo"
+        },
+        "ca": {
+          "lemma": "galleda",
+          "gender": "f",
+          "article": "la",
+          "plural": "galledes",
+          "ipa": "ɡəˈʎɛðə"
+        },
+        "it": {
+          "lemma": "secchio",
+          "gender": "m",
+          "article": "il",
+          "plural": "secchi",
+          "ipa": "ˈsɛkkjo"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "false_friend",
+          "note": "es 'cubo' is a bucket; fr 'cube' is a cube. Don't ask for a 'cube' at the shop for a bucket."
+        },
+        {
+          "a": "ca",
+          "b": "es",
+          "type": "divergent",
+          "note": "galleda / cubo: Catalan uses 'galleda' for a bucket."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Where can I find a bucket for cleaning the floor?",
+            "fr": "Où puis-je trouver un seau pour nettoyer le sol ?",
+            "ar": "أين أجد دلوًا لتنظيف الأرضية؟",
+            "es": "¿Dónde hay un [cubo] para fregar el suelo?",
+            "ca": "On hi ha una [galleda] per fregar el terra?",
+            "it": "Dove c'è un [secchio] per lavare il pavimento?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.light_bulb",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "💡",
+      "gloss_en": "light bulb",
+      "packs": [
+        "flat_hunt"
+      ],
+      "note": "Spanish 'bombilla' is a light bulb, but also a drinking straw in parts of Latin America. Italian 'lampadina' and French 'ampoule' are the bulb. Catalan 'bombeta' is the same as the Spanish.",
+      "forms": {
+        "en": {
+          "lemma": "light bulb"
+        },
+        "fr": {
+          "lemma": "ampoule",
+          "gender": "f",
+          "article": "l'"
+        },
+        "ar": {
+          "lemma": "مصباح",
+          "vocalized": "مِصْبَاح",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "bombilla",
+          "gender": "f",
+          "article": "la",
+          "plural": "bombillas",
+          "ipa": "bomˈbiʎa"
+        },
+        "ca": {
+          "lemma": "bombeta",
+          "gender": "f",
+          "article": "la",
+          "plural": "bombetes",
+          "ipa": "bomˈbetə"
+        },
+        "it": {
+          "lemma": "lampadina",
+          "gender": "f",
+          "article": "la",
+          "plural": "lampadine",
+          "ipa": "lampaˈdina"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "bombilla / ampoule: different roots. Use 'bombilla' in Spain."
+        },
+        {
+          "a": "it",
+          "b": "es",
+          "type": "divergent",
+          "note": "lampadina and bombilla: no shared root."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The light in the hall has gone, the bulb must be broken.",
+            "fr": "La lumière du couloir ne marche plus, l'ampoule doit être grillée.",
+            "ar": "انطفأ ضوء الممر، لا بد أن المصباح تالف.",
+            "es": "Se ha fundido la [bombilla] del pasillo.",
+            "ca": "S'ha fos la [bombeta] del passadís.",
+            "it": "Si è fulminata la [lampadina] del corridoio."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have LED bulbs in the E27 size?",
+            "fr": "Vous avez des ampoules LED en culot E27 ?",
+            "ar": "هل لديكم مصابيح LED بقاعدة E27؟",
+            "es": "¿Tiene [bombillas] LED de rosca E27?",
+            "ca": "Té [bombetes] LED de rosca E27?",
+            "it": "Avete [lampadine] LED con attacco E27?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.battery",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "A2",
+      "freq": 3,
+      "emoji": "🔋",
+      "gloss_en": "battery (small, AA/AAA)",
+      "packs": [],
+      "note": "Spanish 'pila' is a small battery; 'batería' is a larger one (car, phone). Catalan and Italian 'pila' are the same word. French 'pile' is the same too.",
+      "forms": {
+        "en": {
+          "lemma": "battery"
+        },
+        "fr": {
+          "lemma": "pile",
+          "gender": "f",
+          "article": "la",
+          "plural": "piles"
+        },
+        "ar": {
+          "lemma": "بطارية",
+          "vocalized": "بَطَّارِيَّة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "pila",
+          "gender": "f",
+          "article": "la",
+          "plural": "pilas",
+          "ipa": "ˈpila"
+        },
+        "ca": {
+          "lemma": "pila",
+          "gender": "f",
+          "article": "la",
+          "plural": "piles",
+          "ipa": "ˈpilə"
+        },
+        "it": {
+          "lemma": "pila",
+          "gender": "f",
+          "article": "la",
+          "plural": "pile",
+          "ipa": "ˈpila"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "cognate",
+          "note": "pila ~ pile: same word, French spelling."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "cognate",
+          "note": "pila ~ pila: identical."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "The remote needs two new batteries.",
+            "fr": "La télécommande a besoin de deux nouvelles piles.",
+            "ar": "يحتاج جهاز التحكم إلى بطاريتين جديدتين.",
+            "es": "El mando necesita dos [pilas] nuevas.",
+            "ca": "El comandament necessita dues [piles] noves.",
+            "it": "Il telecomando ha bisogno di due [pile] nuove."
+          }
+        },
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you sell AA batteries here?",
+            "fr": "Vous vendez des piles AA ici ?",
+            "ar": "هل تبيعون بطاريات AA هنا؟",
+            "es": "¿Venden [pilas] AA aquí?",
+            "ca": "Veneu [piles] AA aquí?",
+            "it": "Vendete [pile] AA qui?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.candle",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🕯️",
+      "gloss_en": "candle",
+      "packs": [],
+      "note": "Spanish 'vela' is a candle (also a sail); Catalan 'espelma' is the usual word for candle. Italian 'candela' is a candle. French 'bougie' also means spark plug.",
+      "forms": {
+        "en": {
+          "lemma": "candle"
+        },
+        "fr": {
+          "lemma": "bougie",
+          "gender": "f",
+          "article": "la",
+          "plural": "bougies"
+        },
+        "ar": {
+          "lemma": "شمعة",
+          "vocalized": "شَمْعَة",
+          "gender": "f"
+        },
+        "es": {
+          "lemma": "vela",
+          "gender": "f",
+          "article": "la",
+          "plural": "velas",
+          "ipa": "ˈβela"
+        },
+        "ca": {
+          "lemma": "espelma",
+          "gender": "f",
+          "article": "l'",
+          "plural": "espelmes",
+          "ipa": "əsˈpɛlmə"
+        },
+        "it": {
+          "lemma": "candela",
+          "gender": "f",
+          "article": "la",
+          "plural": "candele",
+          "ipa": "kanˈdɛːla"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "divergent",
+          "note": "vela / espelma: Catalan uses 'espelma' for a candle; 'vela' is a sail or a candle in Spanish."
+        },
+        {
+          "a": "es",
+          "b": "it",
+          "type": "divergent",
+          "note": "vela and candela have different roots, even though 'candela' is also a candle."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "We need candles in case the power goes out.",
+            "fr": "Il nous faut des bougies au cas où il y aurait une coupure.",
+            "ar": "نحتاج إلى شموع في حال انقطع التيار.",
+            "es": "Necesitamos [velas] por si se va la luz.",
+            "ca": "Necessitem [espelmes] per si se'n va la llum.",
+            "it": "Ci servono [candele] nel caso manchi la luce."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.scissors",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "✂️",
+      "gloss_en": "scissors",
+      "packs": [],
+      "note": "Spanish 'tijeras' is plural, like the other languages' plural words: 'las tijeras', 'les tisores', 'le forbici', 'les ciseaux'. Use the plural form.",
+      "forms": {
+        "en": {
+          "lemma": "scissors"
+        },
+        "fr": {
+          "lemma": "ciseaux",
+          "gender": "m",
+          "article": "les",
+          "plural": "ciseaux"
+        },
+        "ar": {
+          "lemma": "مقص",
+          "vocalized": "مِقَصّ",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "tijeras",
+          "gender": "f",
+          "article": "las",
+          "ipa": "tiˈxeɾas"
+        },
+        "ca": {
+          "lemma": "tisores",
+          "gender": "f",
+          "article": "les",
+          "ipa": "tiˈzɔɾəs"
+        },
+        "it": {
+          "lemma": "forbici",
+          "gender": "f",
+          "article": "le",
+          "ipa": "ˈfɔrbitʃi"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "fr",
+          "type": "divergent",
+          "note": "tijeras / ciseaux: no shared root."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "divergent",
+          "note": "forbici and ciseaux: different roots. Italians say 'le forbici' in the plural."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a pair of scissors I can borrow?",
+            "fr": "Vous avez une paire de ciseaux que je peux emprunter ?",
+            "ar": "هل لديك مقص أستعيره؟",
+            "es": "¿Tienes unas [tijeras] que me prestes?",
+            "ca": "Tens unes [tisores] que em deixis?",
+            "it": "Hai delle [forbici] che mi presti?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping.glue",
+      "subtheme": "household",
+      "pos": "noun",
+      "cefr": "B1",
+      "freq": 2,
+      "emoji": "🧴",
+      "gloss_en": "glue",
+      "packs": [],
+      "note": "Trap: Catalan 'cola' is glue, but Spanish 'cola' is a queue. Spanish 'pegamento' is glue. Italian 'colla' is glue; French 'colle' is glue.",
+      "forms": {
+        "en": {
+          "lemma": "glue"
+        },
+        "fr": {
+          "lemma": "colle",
+          "gender": "f",
+          "article": "la"
+        },
+        "ar": {
+          "lemma": "غراء",
+          "vocalized": "غِرَاء",
+          "gender": "m"
+        },
+        "es": {
+          "lemma": "pegamento",
+          "gender": "m",
+          "article": "el",
+          "plural": "pegamentos",
+          "ipa": "peɣaˈmento"
+        },
+        "ca": {
+          "lemma": "cola",
+          "gender": "f",
+          "article": "la",
+          "plural": "coles",
+          "ipa": "ˈkɔlə"
+        },
+        "it": {
+          "lemma": "colla",
+          "gender": "f",
+          "article": "la",
+          "plural": "colle",
+          "ipa": "ˈkɔlla"
+        }
+      },
+      "links": [
+        {
+          "a": "es",
+          "b": "ca",
+          "type": "false_friend",
+          "note": "es 'cola' is a queue; ca 'cola' is glue. Ask for 'pegamento' in Spain, 'cola' in Catalonia."
+        },
+        {
+          "a": "it",
+          "b": "fr",
+          "type": "cognate",
+          "note": "colla ~ colle: both from the Greek word for glue (kolla)."
+        }
+      ],
+      "examples": [
+        {
+          "register": "neutral",
+          "text": {
+            "en": "Do you have a strong glue for wood?",
+            "fr": "Vous avez une colle forte pour le bois ?",
+            "ar": "هل لديكم غراء قوي للخشب؟",
+            "es": "¿Tiene un [pegamento] fuerte para madera?",
+            "ca": "Té una [cola] forta per a la fusta?",
+            "it": "Avete una [colla] forte per il legno?"
+          }
+        }
+      ]
+    }
+  ]
+}

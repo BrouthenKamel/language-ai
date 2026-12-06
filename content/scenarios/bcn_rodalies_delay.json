@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "id": "bcn_rodalies_delay",
+  "title_en": "A delayed Rodalies train",
+  "emoji": "🚆",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "transport",
+  "cefr": "A2",
+  "npc_role_en": "Rodalies station staff member on the platform at Sants",
+  "npc_voice": "male",
+  "setting_en": "The departure board flashes 'retard' next to your R3 train. A station worker in a high-vis vest is helping passengers. Announcements are in Catalan first, then Spanish, then English.",
+  "goal_en": "Find out the new time, the platform and whether you should wait or take another route.",
+  "culture_note_en": "Rodalies is the regional commuter rail run by Renfe for the Generalitat. Announcements in Catalonia always come in Catalan first; staff answer in Catalan, switching to Spanish with visitors. 'Retard' (delay) and 'cancel·lat' (cancelled) are on every board. The platform is 'l'andana', not 'andén', and the ticket is 'el bitllet' not 'billete'.",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "Quin és el retard?",
+        "es": "¿Cuál es el retraso?"
+      },
+      "en": "What's the delay?"
+    },
+    {
+      "text": {
+        "ca": "De quina andana surt?",
+        "es": "¿De qué andén sale?"
+      },
+      "en": "Which platform does it leave from?"
+    },
+    {
+      "text": {
+        "ca": "Quan arriba el proper tren?",
+        "es": "¿Cuándo llega el próximo tren?"
+      },
+      "en": "When does the next train arrive?"
+    },
+    {
+      "text": {
+        "ca": "Hi ha alguna altra opció?",
+        "es": "¿Hay alguna otra opción?"
+      },
+      "en": "Is there another option?"
+    },
+    {
+      "text": {
+        "ca": "Gràcies per la informació.",
+        "es": "Gracias por la información."
+      },
+      "en": "Thanks for the information."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Bon dia. El R3 té un retard de quinze minuts. Hi puc ajudar?",
+        "es": "Buenos días. El R3 tiene un retraso de quince minutos. ¿Le puedo ayudar?"
+      },
+      "en": "Good morning. The R3 is running fifteen minutes late. Can I help?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, quin és el retard exacte? De quina andana surt?",
+            "es": "Sí, ¿cuál es el retraso exacto? ¿De qué andén sale?"
+          },
+          "en": "Yes, what's the exact delay? Which platform does it leave from?",
+          "next": "board",
+          "quality": "best",
+          "feedback_en": "Two precise questions in one go. 'Andana' is the platform, the French 'quai' rather than 'voie'."
+        },
+        {
+          "text": {
+            "ca": "Quan surt el tren?",
+            "es": "¿Cuándo sale el tren?"
+          },
+          "en": "When does the train leave?",
+          "next": "board",
+          "quality": "ok",
+          "feedback_en": "Good. Keep it short, but the platform question is the second thing to ask."
+        },
+        {
+          "text": {
+            "ca": "Cuándo surt el tren, per favor?",
+            "es": "¿Cuándo sale el tren, por favor?"
+          },
+          "en": "When does the train leave, please?",
+          "next": "spanish_repair",
+          "quality": "wrong",
+          "feedback_en": "A mixed line: 'cuándo' is Spanish and 'per favor' is Castilian. Catalan staff will answer you, but the local form is 'quan surt' and 'si us plau'."
+        }
+      ]
+    },
+    {
+      "id": "board",
+      "speaker": "narrator",
+      "text": {
+        "ca": "Al panell, el R3 apareix en groc amb la paraula 'retard'.",
+        "es": "En el panel, el R3 aparece en amarillo con la palabra 'retraso'."
+      },
+      "en": "On the board, the R3 shows in yellow with the word 'retard'.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Gràcies, ja ho veig.",
+            "es": "Gracias, ya lo veo."
+          },
+          "en": "Thanks, I can see it now.",
+          "next": "platform",
+          "quality": "best",
+          "feedback_en": "'Ja ho veig' is a short, natural closer: 'ja' means 'already' or 'now'."
+        }
+      ]
+    },
+    {
+      "id": "spanish_repair",
+      "speaker": "npc",
+      "text": {
+        "ca": "Sí, pot parlar en català, si vol. El tren surt de l'andana 2, en quinze minuts.",
+        "es": "Sí, puede hablar en catalán, si quiere. El tren sale del andén 2, en quince minutos."
+      },
+      "en": "Yes, you can speak Catalan if you like. The train leaves from platform 2 in fifteen minutes.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Perdoni, quina andana? I quan arriba el proper tren?",
+            "es": "Perdone, ¿qué andén? ¿Y cuándo llega el próximo tren?"
+          },
+          "en": "Sorry, which platform? And when does the next train arrive?",
+          "next": "platform",
+          "quality": "best",
+          "feedback_en": "Good repair: you switched to Catalan on your own, which staff notice and appreciate."
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "speaker": "npc",
+      "text": {
+        "ca": "Surt de l'andana 2. Ara hi ha un tren de Terrassa en aquesta via, que arriba en deu minuts.",
+        "es": "Sale del andén 2. Ahora hay un tren de Terrassa en esta vía, que llega en diez minutos."
+      },
+      "en": "It leaves from platform 2. There's a train to Terrassa on this line, arriving in ten minutes.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Hi ha alguna altra opció? Vull anar a Sants-Estació.",
+            "es": "¿Hay alguna otra opción? Quiero ir a Sants."
+          },
+          "en": "Is there another option? I want to go to Sants station.",
+          "next": "alternative",
+          "quality": "best",
+          "feedback_en": "Excellent: you asked for alternatives, which is what the 'retard' board is for. 'Alguna altra' is 'quelque autre'."
+        },
+        {
+          "text": {
+            "ca": "Esperaré aquí, gràcies.",
+            "es": "Esperaré aquí, gracias."
+          },
+          "en": "I'll wait here, thanks.",
+          "next": "wait",
+          "quality": "ok",
+          "feedback_en": "Fine. In French you'd say 'j'attendrai ici', and the Catalan 'esperar' is the same idea."
+        }
+      ]
+    },
+    {
+      "id": "alternative",
+      "speaker": "npc",
+      "text": {
+        "ca": "Pot agafar el metro, la línia 3, a la parada del carrer.",
+        "es": "Puede coger el metro, la línea 3, en la parada de la calle."
+      },
+      "en": "You can take the metro, line 3, from the street stop.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord, gràcies per la informació.",
+            "es": "De acuerdo, gracias por la información."
+          },
+          "en": "Okay, thanks for the information.",
+          "next": "map",
+          "quality": "best",
+          "feedback_en": "Good closing. 'D'acord' is the word locals use; 'vale' would be Spanish."
+        },
+        {
+          "text": {
+            "ca": "Gràcies, però el metro és molt lent.",
+            "es": "Gracias, pero el metro es muy lento."
+          },
+          "en": "Thanks, but the metro is very slow.",
+          "next": "map",
+          "quality": "ok",
+          "feedback_en": "Good. 'Però' is the Catalan 'mais'."
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "speaker": "npc",
+      "text": {
+        "ca": "Si vol, li dibuixo la ruta al mapa de la paret.",
+        "es": "Si quiere, le dibujo la ruta en el mapa de la pared."
+      },
+      "en": "If you like, I'll draw the route on the wall map.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, si us plau. Gràcies.",
+            "es": "Sí, por favor. Gracias."
+          },
+          "en": "Yes, please. Thanks.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Accepting with 'si us plau' is the right tone for station staff."
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "speaker": "npc",
+      "text": {
+        "ca": "Molt bé. Però si el tren es cancel·la, pugi a l'altre.",
+        "es": "Muy bien. Pero si el tren se cancela, suba al otro."
+      },
+      "en": "Very good. But if the train is cancelled, get on the other one.",
+      "choices": [
+        {
+          "text": {
+            "ca": "D'acord. Ho aniré mirant al panell.",
+            "es": "De acuerdo. Lo iré mirando en el panel."
+          },
+          "en": "Okay. I'll keep checking the board.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Nice: 'mirant' is the gerund, and 'panell' is the French 'panneau'."
+        },
+        {
+          "text": {
+            "ca": "Vale, moltes gràcies.",
+            "es": "Vale, muchas gracias."
+          },
+          "en": "Okay, many thanks.",
+          "next": "end_ok",
+          "quality": "wrong",
+          "feedback_en": "'Vale' and 'muchas gracias' are Castilian. Use 'd'acord' and 'moltes gràcies'."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Bon viatge! Que tingui un bon dia.",
+        "es": "¡Buen viaje! Que tenga un buen día."
+      },
+      "en": "Have a good journey! Have a good day.",
+      "outcome": "success"
+    }
+  ]
+}

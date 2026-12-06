@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "id": "bcn_sant_jordi",
+  "title_en": "Sant Jordi: roses and books",
+  "emoji": "🌹",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "leisure",
+  "cefr": "A1",
+  "npc_role_en": "Street seller of roses on Rambla de Catalunya on Sant Jordi",
+  "npc_voice": "female",
+  "setting_en": "23 April, Sant Jordi, the city's day of books and roses. Stalls line the Rambla, the air is full of petals and people, and the seller is cheerful, using a lot of 'bon Sant Jordi!'",
+  "goal_en": "Buy a rose for a friend, learn the tradition, and wish someone a happy Sant Jordi.",
+  "culture_note_en": "On Sant Jordi (23 April) it is traditional to give a rose and a book, and the custom is so Catalan that you will hear 'Bon Sant Jordi!' everywhere. Roses are sold on the street for a few euros, and bookstalls sell books at a discount. The greeting is in Catalan, but the stalls are bilingual: you'll hear 'una rosa' in Spanish from tourists. Say 'Feliç Sant Jordi' or 'Bon Sant Jordi' to join in.",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "Bon Sant Jordi!",
+        "es": "¡Feliz Sant Jordi!"
+      },
+      "en": "Happy Sant Jordi!"
+    },
+    {
+      "text": {
+        "ca": "Una rosa, si us plau.",
+        "es": "Una rosa, por favor."
+      },
+      "en": "A rose, please."
+    },
+    {
+      "text": {
+        "ca": "Quant és?",
+        "es": "¿Cuánto es?"
+      },
+      "en": "How much is it?"
+    },
+    {
+      "text": {
+        "ca": "És per a una amiga.",
+        "es": "Es para una amiga."
+      },
+      "en": "It's for a friend."
+    },
+    {
+      "text": {
+        "ca": "Gràcies, i feliç dia del llibre!",
+        "es": "¡Gracias, y feliz día del libro!"
+      },
+      "en": "Thanks, and happy book day!"
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Bon Sant Jordi! Vols una rosa?",
+        "es": "¡Feliz Sant Jordi! ¿Quieres una rosa?"
+      },
+      "en": "Happy Sant Jordi! Would you like a rose?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Bon Sant Jordi! Sí, una rosa, si us plau.",
+            "es": "¡Feliz Sant Jordi! Sí, una rosa, por favor."
+          },
+          "en": "Happy Sant Jordi! Yes, a rose, please.",
+          "next": "petals",
+          "quality": "best",
+          "feedback_en": "Joining in with the greeting is exactly what locals do. 'Bon Sant Jordi' is the phrase to use all day."
+        },
+        {
+          "text": {
+            "ca": "Sí, quiero una rosa.",
+            "es": "Sí, quiero una rosa."
+          },
+          "en": "Yes, I want a rose.",
+          "next": "greet_repair",
+          "quality": "wrong",
+          "feedback_en": "'Quiero' is Spanish. In Catalan you say 'vull' ('je veux'), and the seller will notice."
+        },
+        {
+          "text": {
+            "ca": "Una rosa, gràcies.",
+            "es": "Una rosa, gracias."
+          },
+          "en": "A rose, thanks.",
+          "next": "petals",
+          "quality": "ok",
+          "feedback_en": "Correct and short. Adding 'bon Sant Jordi' would be warmer."
+        }
+      ]
+    },
+    {
+      "id": "petals",
+      "speaker": "narrator",
+      "text": {
+        "ca": "Un pètal de rosa li cau a la mà. Fa olor de primavera.",
+        "es": "Un pétalo de rosa le cae en la mano. Huele a primavera."
+      },
+      "en": "A rose petal lands in your hand. It smells like spring.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Ja la veig, és preciosa!",
+            "es": "¡Ya la veo, es preciosa!"
+          },
+          "en": "I can see it, it's lovely!",
+          "next": "price",
+          "quality": "best",
+          "feedback_en": "'Preciosa' is the same word in Catalan and Spanish, so it's a free cognate."
+        }
+      ]
+    },
+    {
+      "id": "greet_repair",
+      "speaker": "npc",
+      "text": {
+        "ca": "Vols dir: una rosa? Doncs, aquí en tens!",
+        "es": "¿Quieres decir una rosa? ¡Pues aquí tienes!"
+      },
+      "en": "You mean a rose? Well, here you go!",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, això! Una rosa, gràcies. Bon Sant Jordi!",
+            "es": "¡Sí, eso! Una rosa, gracias. ¡Feliz Sant Jordi!"
+          },
+          "en": "Yes, that! A rose, thanks. Happy Sant Jordi!",
+          "next": "price",
+          "quality": "best",
+          "feedback_en": "Good repair and a nice greeting. 'Això' is 'ça', as in the French 'ça'."
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "speaker": "npc",
+      "text": {
+        "ca": "Són tres euros. Per a qui és?",
+        "es": "Son tres euros. ¿Para quién es?"
+      },
+      "en": "That's three euros. Who's it for?",
+      "choices": [
+        {
+          "text": {
+            "ca": "És per a una amiga. Quant és el llibre?",
+            "es": "Es para una amiga. ¿Cuánto cuesta el libro?"
+          },
+          "en": "It's for a friend. How much is the book?",
+          "next": "stall",
+          "quality": "best",
+          "feedback_en": "Good: you add the book too. 'Per a' is 'pour' and 'quant és' is the local price question."
+        },
+        {
+          "text": {
+            "ca": "Per a la meva amiga, gràcies.",
+            "es": "Para mi amiga, gracias."
+          },
+          "en": "For my friend, thanks.",
+          "next": "stall",
+          "quality": "ok",
+          "feedback_en": "Fine. 'La meva' is the Catalan 'ma' with the article, the way locals say it."
+        }
+      ]
+    },
+    {
+      "id": "stall",
+      "speaker": "narrator",
+      "text": {
+        "ca": "Al costat hi ha una parada de llibres amb una cua llarga.",
+        "es": "Al lado hay un puesto de libros con una cola larga."
+      },
+      "en": "Next to it there's a book stall with a long queue.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Ah, sí? Llavors, vaig a mirar.",
+            "es": "¿Ah, sí? Entonces, voy a mirar."
+          },
+          "en": "Oh really? Then I'll go and look.",
+          "next": "book",
+          "quality": "best",
+          "feedback_en": "'Llavors' is 'alors', and 'vaig a mirar' is the Catalan near future."
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "speaker": "npc",
+      "text": {
+        "ca": "Aquest llibre és vint euros, però al mercat de la Rambla el tens a quinze.",
+        "es": "Este libro cuesta veinte euros, pero en el mercado de la Rambla lo tienes a quince."
+      },
+      "en": "This book is twenty euros, but at the Rambla stall you can have it for fifteen.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Perfecte, me'l quedo, gràcies.",
+            "es": "Perfecto, me lo quedo, gracias."
+          },
+          "en": "Perfect, I'll take it, thanks.",
+          "next": "dedication",
+          "quality": "best",
+          "feedback_en": "'Me'l quedo' is the Catalan clitic pattern (like the French 'je le prends'). The weak pronoun 'me'l' is worth remembering."
+        },
+        {
+          "text": {
+            "ca": "Vale, no passa res.",
+            "es": "Vale, no pasa nada."
+          },
+          "en": "Okay, never mind.",
+          "next": "dedication",
+          "quality": "wrong",
+          "feedback_en": "A Castilian expression. In Catalan say 'd'acord, no passa res' or 'no hi ha problema'."
+        }
+      ]
+    },
+    {
+      "id": "dedication",
+      "speaker": "npc",
+      "text": {
+        "ca": "Vol que li dediqui el llibre?",
+        "es": "¿Quiere que le dedique el libro?"
+      },
+      "en": "Would you like me to dedicate the book?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, si us plau. Per a la Marta.",
+            "es": "Sí, por favor. Para Marta."
+          },
+          "en": "Yes, please. For Marta.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "'Per a' is 'pour': 'per a la Marta' means 'for Marta'."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Gràcies, i feliç dia del llibre! Que tingui un bon Sant Jordi.",
+        "es": "¡Gracias, y feliz día del libro! Que tenga un buen Sant Jordi."
+      },
+      "en": "Thanks, and happy book day! Have a good Sant Jordi.",
+      "outcome": "success"
+    }
+  ]
+}

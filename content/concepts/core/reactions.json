@@ -1,0 +1,208 @@
+{"schema_version":1,"theme":"core","concepts":[
+{"id":"core.yes","subtheme":"reactions","pos":"interj","cefr":"A1","freq":5,"emoji":"✅","gloss_en":"yes","packs":["first_72h"],
+"note":"Write 'sí' with an accent for yes; 'si' without accent means 'if'. Catalan 'sí' works the same way.",
+"forms":{
+"en":{"lemma":"yes"},
+"fr":{"lemma":"oui"},
+"ar":{"lemma":"نعم","vocalized":"نَعَمْ"},
+"es":{"lemma":"sí","ipa":"si"},
+"ca":{"lemma":"sí","ipa":"si"},
+"it":{"lemma":"sì","ipa":"si"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate"},
+{"a":"es","b":"it","type":"cognate"},
+{"a":"fr","b":"es","type":"divergent","note":"French 'oui' and Spanish 'sí' are different words. 'Sí' is one syllable and needs the accent."}],
+"examples":[
+{"register":"neutral","text":{"en":"Yes, that's fine.","fr":"Oui, c'est bon.","ar":"نعم، هذا جيد.","es":"[Sí], perfecto.","ca":"[Sí], perfecte.","it":"[Sì], perfetto."}},
+{"register":"neutral","text":{"en":"Do you have a room? Yes, one left.","fr":"Vous avez une chambre ? Oui, il en reste une.","ar":"هل لديكم غرفة؟ نعم، بقيت واحدة.","es":"¿Tienen habitación? [Sí], queda una.","ca":"Tenen habitació? [Sí], n'hi queda una.","it":"Avete una camera? [Sì], ne è rimasta una."}}]},
+{"id":"core.no","subtheme":"reactions","pos":"interj","cefr":"A1","freq":5,"emoji":"❌","gloss_en":"no","packs":["first_72h"],
+"note":"'No' is the same in Spanish, Catalan and Italian. Catalan uses it in negations too: 'no sé' (I don't know).",
+"forms":{
+"en":{"lemma":"no"},
+"fr":{"lemma":"non"},
+"ar":{"lemma":"لا","vocalized":"لَا"},
+"es":{"lemma":"no","ipa":"no"},
+"ca":{"lemma":"no","ipa":"no"},
+"it":{"lemma":"no","ipa":"no"}},
+"links":[
+{"a":"fr","b":"es","type":"partial_cognate","note":"Non and no, both from Latin non."},
+{"a":"es","b":"it","type":"cognate"}],
+"examples":[
+{"register":"neutral","text":{"en":"No, thanks, I'm full.","fr":"Non, merci, je suis rassasié.","ar":"لا، شكرا، أنا شبعان.","es":"[No], gracias, ya estoy lleno.","ca":"[No], gràcies, ja estic ple.","it":"[No], grazie, sono sazio."}},
+{"register":"neutral","text":{"en":"Is it far? No, just five minutes.","fr":"C'est loin ? Non, cinq minutes.","ar":"هل هو بعيد؟ لا، خمس دقائق فقط.","es":"¿Está lejos? [No], cinco minutos.","ca":"Està lluny? [No], cinc minuts.","it":"È lontano? [No], cinque minuti."}}]},
+{"id":"core.okay","subtheme":"reactions","pos":"interj","cefr":"A1","freq":5,"emoji":"👍","gloss_en":"okay, all right","packs":["first_72h"],
+"note":"Spain says 'vale' for almost everything. Barcelona says 'd'acord' (also in French). Italians say 'va bene' or 'ok'. Don't say 'vale' in Catalan.",
+"forms":{
+"en":{"lemma":"okay","alt":["OK"]},
+"fr":{"lemma":"d'accord","alt":["ok"]},
+"ar":{"lemma":"حسنا","vocalized":"حَسَنًا"},
+"es":{"lemma":"vale","ipa":"ˈbale","alt":["de acuerdo","ok"]},
+"ca":{"lemma":"d'acord","ipa":"dəˈkɔɾ","alt":["ok"]},
+"it":{"lemma":"va bene","ipa":"va ˈbɛːne","alt":["ok"]}},
+"links":[
+{"a":"fr","b":"ca","type":"cognate","note":"D'accord in both."},
+{"a":"es","b":"ca","type":"divergent","note":"'Vale' is Spanish. Catalan speakers say 'd'acord', and 'vale' sounds Castilian in Barcelona."}],
+"examples":[
+{"register":"informal","text":{"en":"Okay, see you at six.","fr":"D'accord, à six heures.","ar":"حسنا، أراك في السادسة.","es":"[Vale], nos vemos a las seis.","ca":"[D'acord], ens veiem a les sis.","it":"[Va bene], ci vediamo alle sei."}},
+{"register":"neutral","text":{"en":"Is that okay with you?","fr":"Ça te va ?","ar":"هل يناسبك ذلك؟","es":"¿[Te vale]?","ca":"[T'està bé]?","it":"[Ti va bene]?"}}]},
+{"id":"core.of_course","subtheme":"reactions","pos":"phrase","cefr":"A1","freq":5,"emoji":"😄","gloss_en":"of course, sure","packs":[],
+"note":"'Claro' is the everyday Spanish yes-of-course. 'Clar que sí' is the Catalan equivalent. Italian 'certo' sounds a bit formal; 'figurati' is warmer.",
+"forms":{
+"en":{"lemma":"of course"},
+"fr":{"lemma":"bien sûr","alt":["évidemment"]},
+"ar":{"lemma":"بالطبع","vocalized":"بِالطَّبْعِ"},
+"es":{"lemma":"claro","ipa":"ˈklaɾo","alt":["por supuesto"]},
+"ca":{"lemma":"clar","ipa":"klaɾ","alt":["clar que sí"]},
+"it":{"lemma":"certo","ipa":"ˈtʃɛrto","alt":["certamente"]}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Claro and clar."},
+{"a":"fr","b":"es","type":"divergent","note":"French 'bien sûr' is a different phrase; 'claro' also means 'light' or 'clear' in Spanish."}],
+"examples":[
+{"register":"informal","text":{"en":"Of course you can stay the night.","fr":"Bien sûr que tu peux rester la nuit.","ar":"بالطبع يمكنك أن تبقى الليلة.","es":"[Claro], puedes quedarte esta noche.","ca":"[Clar], pots quedar-te aquesta nit.","it":"[Certo], puoi restare stanotte."}},
+{"register":"informal","text":{"en":"Can I borrow your pen? Of course.","fr":"Je peux prendre ton stylo ? Bien sûr.","ar":"هل يمكنني استعارة قلمك؟ بالطبع.","es":"¿Me dejas tu bolígrafo? [Claro].","ca":"Em deixes el teu bolígraf? [Clar].","it":"Mi presti la tua penna? [Certo]."}}]},
+{"id":"core.really","subtheme":"reactions","pos":"phrase","cefr":"A1","freq":5,"emoji":"😮","gloss_en":"really?","packs":[],
+"note":"Use '¿de verdad?' to check surprising news. In Italy 'davvero?' is the same. A neutral 'ah, sí?' is safer for everyday small talk.",
+"forms":{
+"en":{"lemma":"really?"},
+"fr":{"lemma":"vraiment ?"},
+"ar":{"lemma":"حقا؟","vocalized":"حَقًّا؟"},
+"es":{"lemma":"¿de verdad?","ipa":"de βeɾˈðað"},
+"ca":{"lemma":"de veritat?","ipa":"ðə βəɾiˈtat"},
+"it":{"lemma":"davvero?","ipa":"davˈveːro"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Verdad and veritat, from Latin veritas."},
+{"a":"es","b":"it","type":"divergent"}],
+"examples":[
+{"register":"informal","text":{"en":"Really? The flat is that cheap?","fr":"Vraiment ? L'appartement est si bon marché ?","ar":"حقا؟ الشقة رخيصة إلى هذا الحد؟","es":"¿[De verdad]? ¿El piso es tan barato?","ca":"[De veritat]? El pis és tan barat?","it":"[Davvero]? L'appartamento è così economico?"}},
+{"register":"informal","text":{"en":"He's leaving? Really?","fr":"Il part ? Vraiment ?","ar":"هل سيغادر؟ حقا؟","es":"¿Se va? ¿[De verdad]?","ca":"Se'n va? [De veritat]?","it":"Se ne va? [Davvero]?"}}]},
+{"id":"core.no_way","subtheme":"reactions","pos":"phrase","cefr":"A2","freq":3,"emoji":"😱","gloss_en":"no way! (disbelief)","packs":[],
+"note":"Shock and disbelief, usually good news or gossip. 'Ni de broma' is Spanish for 'no way, no joke'. In Barcelona 'ni de conya' is slang; use it only with friends.",
+"forms":{
+"en":{"lemma":"no way"},
+"fr":{"lemma":"pas possible"},
+"ar":{"lemma":"مستحيل","vocalized":"مُسْتَحِيلٌ"},
+"es":{"lemma":"ni de broma","ipa":"ni de ˈbɾoma"},
+"ca":{"lemma":"ni de conya","ipa":"ni də ˈkoɲə","register":"slang"},
+"it":{"lemma":"impossibile","ipa":"impossiˈbile","alt":["non ci credo"]}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"'Ni de broma' is Spanish. The Catalan slang is 'ni de conya', a Barcelona expression."}],
+"examples":[
+{"register":"informal","text":{"en":"No way! You got the flat?!","fr":"Pas possible ! Tu as eu l'appartement ?","ar":"مستحيل! حصلت على الشقة؟","es":"¡[Ni de broma]! ¿Os han dado el piso?","ca":"[Ni de conya]! T'han donat el pis?","it":"[Impossibile]! Hai avuto l'appartamento?"}}]},
+{"id":"core.maybe","subtheme":"reactions","pos":"adv","cefr":"A1","freq":4,"emoji":"🤞","gloss_en":"maybe, perhaps","packs":[],
+"note":"Spanish 'quizás' and 'a lo mejor' are the softest maybe. Catalan 'potser' is used all the time. Italian 'forse' is the same as 'maybe'.",
+"forms":{
+"en":{"lemma":"maybe","alt":["perhaps"]},
+"fr":{"lemma":"peut-être"},
+"ar":{"lemma":"ربما","vocalized":"رُبَّمَا"},
+"es":{"lemma":"quizás","ipa":"kiˈθas","alt":["quizá","a lo mejor"]},
+"ca":{"lemma":"potser","ipa":"puˈtse"},
+"it":{"lemma":"forse","ipa":"ˈforse"}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"Quizás and potser come from different roots (quizá is from 'quien sabe')."},
+{"a":"es","b":"it","type":"divergent"}],
+"examples":[
+{"register":"neutral","text":{"en":"Maybe we can meet on Friday.","fr":"Peut-être qu'on peut se voir vendredi.","ar":"ربما يمكننا أن نلتقي يوم الجمعة.","es":"[Quizás] nos veamos el viernes.","ca":"[Potser] ens veiem divendres.","it":"[Forse] ci vediamo venerdì."}},
+{"register":"informal","text":{"en":"Maybe, I'll think about it.","fr":"Peut-être, je vais y réfléchir.","ar":"ربما، سأفكر في الأمر.","es":"[A lo mejor], lo pienso.","ca":"[Potser], ho penso.","it":"[Forse], ci penso."}}]},
+{"id":"core.i_think_so","subtheme":"reactions","pos":"phrase","cefr":"A1","freq":3,"emoji":"🤔","gloss_en":"I think so","packs":[],
+"note":"Answer a yes/no question with a soft yes. Italians say 'credo di sì'; the Spanish 'creo que sí' has the same structure.",
+"forms":{
+"en":{"lemma":"I think so"},
+"fr":{"lemma":"je pense que oui"},
+"ar":{"lemma":"أظن ذلك","vocalized":"أَظُنُّ ذَلِكَ"},
+"es":{"lemma":"creo que sí","ipa":"ˈkɾeo ke ˈsi"},
+"ca":{"lemma":"crec que sí","ipa":"kɾɛk kə ˈsi"},
+"it":{"lemma":"credo di sì","ipa":"ˈkrɛːdo di ˈsi"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"Creo and credo, from Latin credere."},
+{"a":"es","b":"ca","type":"cognate"}],
+"examples":[
+{"register":"neutral","text":{"en":"Do you think it'll rain? I think so.","fr":"Tu crois qu'il va pleuvoir ? Je pense que oui.","ar":"هل تظن أنها ستمطر؟ أظن ذلك.","es":"¿Crees que lloverá? [Creo que sí].","ca":"Creus que plourà? [Crec que sí].","it":"Credi che pioverà? [Credo di sì]."}},
+{"register":"neutral","text":{"en":"Will the landlord accept us? I think so.","fr":"Le propriétaire va nous accepter ? Je pense que oui.","ar":"هل سيقبلنا المالك؟ أظن ذلك.","es":"¿Nos aceptará el propietario? [Creo que sí].","ca":"Ens acceptarà el propietari? [Crec que sí].","it":"Ci accetterà il proprietario? [Credo di sì]."}}]},
+{"id":"core.exactly","subtheme":"reactions","pos":"interj","cefr":"A2","freq":4,"emoji":"🎯","gloss_en":"exactly, precisely","packs":[],
+"note":"Use it to confirm you understood. Spanish 'exacto' is common; 'eso' alone also works.",
+"forms":{
+"en":{"lemma":"exactly"},
+"fr":{"lemma":"exactement","alt":["tout à fait"]},
+"ar":{"lemma":"بالضبط","vocalized":"بِالضَّبْطِ"},
+"es":{"lemma":"exacto","ipa":"eɣˈsakto"},
+"ca":{"lemma":"exacte","ipa":"əɣˈzaktə"},
+"it":{"lemma":"esatto","ipa":"eˈzatto"}},
+"links":[
+{"a":"es","b":"it","type":"cognate"},
+{"a":"es","b":"ca","type":"cognate"}],
+"examples":[
+{"register":"informal","text":{"en":"Exactly! That's what I said.","fr":"Exactement ! C'est ce que j'ai dit.","ar":"بالضبط! هذا ما قلته.","es":"¡[Exacto]! Eso es lo que dije.","ca":"[Exacte]! Això és el que he dit.","it":"[Esatto]! È quello che ho detto."}},
+{"register":"neutral","text":{"en":"So the deposit is one month? Exactly.","fr":"Donc la caution est d'un mois ? Exactement.","ar":"إذن التأمين شهر واحد؟ بالضبط.","es":"¿Entonces la fianza es un mes? [Exacto].","ca":"Llavors la fiança és un mes? [Exacte].","it":"Quindi la cauzione è un mese? [Esatto]."}}]},
+{"id":"core.great","subtheme":"reactions","pos":"interj","cefr":"A1","freq":4,"emoji":"🙌","gloss_en":"great, brilliant","packs":[],
+"note":"Trap: Spanish 'genial' means great or brilliant (good news, nice idea). Italian 'geniale' means clever or ingenious, not great. Use 'ottimo' or 'bello' in Italian.",
+"forms":{
+"en":{"lemma":"great"},
+"fr":{"lemma":"super","alt":["génial"]},
+"ar":{"lemma":"رائع","vocalized":"رَائِع"},
+"es":{"lemma":"genial","ipa":"xeˈnjal","alt":["estupendo"]},
+"ca":{"lemma":"genial","ipa":"ʒənial","alt":["fantàstic"]},
+"it":{"lemma":"ottimo","ipa":"ˈɔttimo","alt":["bello"]}},
+"links":[
+{"a":"es","b":"it","type":"false_friend","note":"Spanish 'genial' means great. Italian 'geniale' means clever or ingenious, so don't say it for 'great'."},
+{"a":"es","b":"ca","type":"cognate"}],
+"examples":[
+{"register":"informal","text":{"en":"Great, the flat has a balcony!","fr":"Super, l'appartement a un balcon !","ar":"رائع، الشقة فيها شرفة!","es":"¡[Genial]! El piso tiene terraza.","ca":"[Genial]! El pis té terrassa.","it":"[Ottimo]! L'appartamento ha un balcone."}},
+{"register":"informal","text":{"en":"Great, see you on Monday then.","fr":"Super, à lundi alors.","ar":"رائع، إذن أراك يوم الاثنين.","es":"[Genial], nos vemos el lunes entonces.","ca":"[Genial], ens veiem dilluns, doncs.","it":"[Ottimo], ci vediamo lunedì allora."}}]},
+{"id":"core.perfect","subtheme":"reactions","pos":"interj","cefr":"A1","freq":4,"emoji":"💯","gloss_en":"perfect","packs":[],
+"note":"A quick yes to a suggestion: 'perfecto', 'perfecte', 'perfetto' and French 'parfait' all work the same way.",
+"forms":{
+"en":{"lemma":"perfect"},
+"fr":{"lemma":"parfait"},
+"ar":{"lemma":"مثالي","vocalized":"مِثَالِيّ"},
+"es":{"lemma":"perfecto","ipa":"peɾˈfekto"},
+"ca":{"lemma":"perfecte","ipa":"pərˈfɛktə"},
+"it":{"lemma":"perfetto","ipa":"perˈfetto"}},
+"links":[
+{"a":"es","b":"it","type":"cognate"},
+{"a":"es","b":"ca","type":"cognate"}],
+"examples":[
+{"register":"neutral","text":{"en":"Perfect, I'll take it.","fr":"Parfait, je le prends.","ar":"مثالي، سآخذه.","es":"[Perfecto], me lo quedo.","ca":"[Perfecte], me'l quedo.","it":"[Perfetto], lo prendo."}},
+{"register":"neutral","text":{"en":"Two o'clock is perfect for me.","fr":"Deux heures, c'est parfait pour moi.","ar":"الساعة الثانية مثالية بالنسبة لي.","es":"Las dos me viene [perfecto].","ca":"Les dues em va [perfecte].","it":"Alle due va [perfetto] per me."}}]},
+{"id":"core.wow","subtheme":"reactions","pos":"interj","cefr":"A2","freq":3,"emoji":"🤩","gloss_en":"wow!","packs":[],
+"note":"In Catalan 'ostres!' is the Barcelona wow; it is informal. Spanish 'madre mía' is the everyday wow, and Italians say 'accidenti!' or 'wow'.",
+"forms":{
+"en":{"lemma":"wow"},
+"fr":{"lemma":"ouah"},
+"ar":{"lemma":"واو","vocalized":"وَاوْ"},
+"es":{"lemma":"madre mía","ipa":"ˈmaðɾe ˈmia","alt":["¡vaya!"]},
+"ca":{"lemma":"ostres","ipa":"ˈɔstɾəs","register":"informal"},
+"it":{"lemma":"accidenti","ipa":"attʃiˈdɛnti","alt":["wow"]}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"Madre mía and ostres: different ways to express surprise."}],
+"examples":[
+{"register":"informal","text":{"en":"Wow, what a view!","fr":"Ouah, quelle vue !","ar":"واو، يا لها من إطلالة!","es":"¡[Madre mía]!, ¡qué vista!","ca":"[Ostres], quina vista!","it":"[Accidenti], che vista!"}},
+{"register":"informal","text":{"en":"Wow, you cooked all this?","fr":"Ouah, tu as tout cuisiné ?","ar":"واو، هل طبخت كل هذا؟","es":"¡[Madre mía]!, ¿lo has hecho tú?","ca":"[Ostres]!, ho has fet tu?","it":"[Accidenti], l'hai fatto tu?"}}]},
+{"id":"core.i_see","subtheme":"reactions","pos":"interj","cefr":"A1","freq":4,"emoji":"💡","gloss_en":"I see, ah, got it","packs":[],
+"note":"Shows you have understood. In Spain 'ya' is the everyday 'ah, I see'. Catalan 'ah, ja' is the same.",
+"forms":{
+"en":{"lemma":"I see","alt":["got it"]},
+"fr":{"lemma":"ah, d'accord","alt":["ah, je vois"]},
+"ar":{"lemma":"آه، فهمت","vocalized":"آهْ، فَهِمْتُ"},
+"es":{"lemma":"ya","ipa":"ʝa","alt":["ah, vale"]},
+"ca":{"lemma":"ah, ja","ipa":"a ˈʒa"},
+"it":{"lemma":"ah, capisco","ipa":"a kaˈpisko","alt":["ah, ho capito"]}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Ya and ja, from Latin iam (already)."}],
+"examples":[
+{"register":"neutral","text":{"en":"Ah, I see. So it's the other door.","fr":"Ah, je vois. C'est l'autre porte alors.","ar":"آه، أفهم. إذن هو الباب الآخر.","es":"[Ya], entiendo. Es la otra puerta.","ca":"[Ah, ja], ho entenc. És l'altra porta.","it":"[Ah], capisco. È l'altra porta."}},
+{"register":"informal","text":{"en":"I see, that makes sense now.","fr":"Ah, ça a du sens maintenant.","ar":"آه، الآن فهمت.","es":"[Ya], ahora tiene sentido.","ca":"[Ah, ja], ara té sentit.","it":"[Ah], ora capisco."}}]},
+{"id":"core.oh_no","subtheme":"reactions","pos":"interj","cefr":"A1","freq":3,"emoji":"😩","gloss_en":"oh no","packs":[],
+"note":"Use for small disasters: a cancelled train, a lost key. 'Ay' is the Spanish sigh; Catalan 'ai' is the same.",
+"forms":{
+"en":{"lemma":"oh no"},
+"fr":{"lemma":"oh non"},
+"ar":{"lemma":"يا للأسف","vocalized":"يَا لِلْأَسَفِ"},
+"es":{"lemma":"¡ay, no!","ipa":"ai no"},
+"ca":{"lemma":"ai, no!","ipa":"aj nɔ"},
+"it":{"lemma":"oh no","ipa":"o ˈno"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"Ay and ai, the same sigh."}],
+"examples":[
+{"register":"informal","text":{"en":"Oh no, the train is cancelled!","fr":"Oh non, le train est annulé !","ar":"يا للأسف، أُلغي القطار!","es":"[¡Ay, no]!, han cancelado el tren.","ca":"[Ai, no]!, han cancel·lat el tren.","it":"[Oh no]!, il treno è cancellato."}},
+{"register":"informal","text":{"en":"Oh no, I forgot my keys.","fr":"Oh non, j'ai oublié mes clés !","ar":"يا للأسف، نسيت مفاتيحي!","es":"[¡Ay, no]!, me he olvidado las llaves.","ca":"[Ai, no]!, m'he oblidat les claus.","it":"[Oh no]!, ho dimenticato le chiavi."}}]}
+]}

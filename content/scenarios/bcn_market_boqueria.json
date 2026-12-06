@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "id": "bcn_market_boqueria",
+  "title_en": "Fruit at La Boqueria",
+  "emoji": "🍑",
+  "context": "barcelona",
+  "langs": [
+    "ca",
+    "es"
+  ],
+  "theme": "food",
+  "cefr": "A1",
+  "npc_role_en": "Fruit stall vendor at La Boqueria market, Las Ramblas",
+  "npc_voice": "male",
+  "setting_en": "11 a.m., Boqueria is loud and crowded. Tourists photograph the jamon stalls; the fruit vendor is busy but happy to chat with someone who tries Catalan.",
+  "goal_en": "Buy a kilo of peaches and a melon, and pay, using Catalan fruit words.",
+  "culture_note_en": "Fruit and vegetables in Catalan have their own words: 'préssec' (not melocotón), 'albercoc' (not albaricoque), 'meló' (melon). Vendors in Boqueria switch between Catalan and Spanish all day, often mid-sentence, depending on who they're talking to. Answering in Catalan is welcome, and a friendly 'mira' or 'escolta' will get you attention.",
+  "key_phrases": [
+    {
+      "text": {
+        "ca": "Vull un quilo de préssecs.",
+        "es": "Quiero un kilo de melocotones."
+      },
+      "en": "I want a kilo of peaches."
+    },
+    {
+      "text": {
+        "ca": "Quants euros són?",
+        "es": "¿Cuántos euros son?"
+      },
+      "en": "How many euros is it?"
+    },
+    {
+      "text": {
+        "ca": "Està molt madur?",
+        "es": "¿Está muy maduro?"
+      },
+      "en": "Is it very ripe?"
+    },
+    {
+      "text": {
+        "ca": "Tens meló?",
+        "es": "¿Tienes melón?"
+      },
+      "en": "Do you have melon?"
+    },
+    {
+      "text": {
+        "ca": "Mira, perfecte, gràcies.",
+        "es": "Mira, perfecto, gracias."
+      },
+      "en": "Look, perfect, thanks."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "ca": "Bon dia! Què et poso?",
+        "es": "¡Buenos días! ¿Qué te pongo?"
+      },
+      "en": "Good morning! What can I get you?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Vull un quilo de préssecs, si us plau.",
+            "es": "Quiero un kilo de melocotones, por favor."
+          },
+          "en": "I want a kilo of peaches, please.",
+          "next": "ripe",
+          "quality": "best",
+          "feedback_en": "Perfect. 'Préssec' is the Catalan word and it's close to the French 'pêche' (they're cousins). Use 'préssecs' for the plural."
+        },
+        {
+          "text": {
+            "ca": "Vull un kilo de melocotons.",
+            "es": "Quiero un kilo de melocotones."
+          },
+          "en": "I want a kilo of melocotons.",
+          "next": "wrong_fruit",
+          "quality": "wrong",
+          "feedback_en": "'Melocotó' is Spanish. The vendor will guess, but in Catalan the peach is 'préssec' (French 'pêche')."
+        },
+        {
+          "text": {
+            "ca": "Tens fruita bona?",
+            "es": "¿Tienes fruta buena?"
+          },
+          "en": "Do you have good fruit?",
+          "next": "ripe",
+          "quality": "ok",
+          "feedback_en": "Friendly and natural, but it doesn't say what you want. Vendors like a specific request."
+        }
+      ]
+    },
+    {
+      "id": "wrong_fruit",
+      "speaker": "npc",
+      "text": {
+        "ca": "Melocotons? Ah, préssecs! Quants en vols?",
+        "es": "¿Melocotones? ¡Ah, préssecs! ¿Cuántos quieres?"
+      },
+      "en": "Melocotons? Ah, peaches! How many do you want?",
+      "choices": [
+        {
+          "text": {
+            "ca": "Un quilo, si us plau. Són préssecs?",
+            "es": "Un kilo, por favor. ¿Son préssecs?"
+          },
+          "en": "One kilo, please. Are they peaches?",
+          "next": "ripe",
+          "quality": "best",
+          "feedback_en": "Good repair: you asked a question, which makes the vendor happy and lets you learn the word."
+        }
+      ]
+    },
+    {
+      "id": "ripe",
+      "speaker": "npc",
+      "text": {
+        "ca": "Aquests estan molt bons. Estan molt madurs.",
+        "es": "Estos están muy buenos. Están muy maduros."
+      },
+      "en": "These are very good. They're very ripe.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Està molt madur? Vull per avui.",
+            "es": "¿Está muy maduro? Lo quiero para hoy."
+          },
+          "en": "Is it very ripe? I want it for today.",
+          "next": "melon",
+          "quality": "best",
+          "feedback_en": "Smart. 'Avui' is 'aujourd'hui' and it's the word you need when you're buying for today."
+        },
+        {
+          "text": {
+            "ca": "D'acord, els agafo.",
+            "es": "Vale, me los llevo."
+          },
+          "en": "Okay, I'll take them.",
+          "next": "melon",
+          "quality": "ok",
+          "feedback_en": "Good, though 'agafar' is more natural in Catalan than 'llevar'. Both are understood here."
+        }
+      ]
+    },
+    {
+      "id": "melon",
+      "speaker": "npc",
+      "text": {
+        "ca": "Vols alguna cosa més? Tinc meló molt dolç.",
+        "es": "¿Quieres algo más? Tengo melón muy dulce."
+      },
+      "en": "Anything else? I've got very sweet melon.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Sí, també un meló petit, si us plau.",
+            "es": "Sí, también un melón pequeño, por favor."
+          },
+          "en": "Yes, also a small melon, please.",
+          "next": "weigh",
+          "quality": "best",
+          "feedback_en": "'També' is the Catalan 'aussi', as in French 'aussi'. Good use."
+        },
+        {
+          "text": {
+            "ca": "No, només els préssecs.",
+            "es": "No, solo los melocotones."
+          },
+          "en": "No, just the peaches.",
+          "next": "weigh",
+          "quality": "ok",
+          "feedback_en": "Clear. 'Només' means 'only', like the French 'seulement'."
+        }
+      ]
+    },
+    {
+      "id": "weigh",
+      "speaker": "narrator",
+      "text": {
+        "ca": "El venedor pesa els préssecs i els posa en una bossa.",
+        "es": "El vendedor pesa los melocotones y los mete en una bolsa."
+      },
+      "en": "The vendor weighs the peaches and puts them in a bag.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Gràcies, molt amable.",
+            "es": "Gracias, muy amable."
+          },
+          "en": "Thanks, very kind.",
+          "next": "switch",
+          "quality": "best",
+          "feedback_en": "'Molt amable' is the Catalan 'très aimable', the friendly sign-off at any stall."
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "speaker": "npc",
+      "text": {
+        "ca": "Perfecte, mira. Són sis euros. Pago en efectiu o amb targeta?",
+        "es": "Perfecto, mira. Son seis euros. ¿Pagas en efectivo o con tarjeta?"
+      },
+      "en": "Perfect, look. That's six euros. Cash or card? (He switches to Spanish in the middle of the sentence.)",
+      "choices": [
+        {
+          "text": {
+            "ca": "En efectiu, si us plau.",
+            "es": "En efectivo, por favor."
+          },
+          "en": "In cash, please.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "'Efectiu' is the Catalan word for cash. Watch the false bridge: the French 'effectif' means 'staff', not money, so don't map it across."
+        },
+        {
+          "text": {
+            "ca": "Amb targeta, per favor.",
+            "es": "Con tarjeta, por favor."
+          },
+          "en": "By card, please.",
+          "next": "repair_card",
+          "quality": "wrong",
+          "feedback_en": "Mixed again. In Catalan it's 'targeta' (no 'j'), and 'per favor' is Castilian. Keep the register and words local."
+        }
+      ]
+    },
+    {
+      "id": "repair_card",
+      "speaker": "npc",
+      "text": {
+        "ca": "Sí, targeta? Perfecte, aquí tens el datàfon.",
+        "es": "¿Sí, tarjeta? Perfecto, aquí tienes el datáfono."
+      },
+      "en": "Yes, card? Perfect, here's the card machine.",
+      "choices": [
+        {
+          "text": {
+            "ca": "Gràcies. Ja està.",
+            "es": "Gracias. Ya está."
+          },
+          "en": "Thanks. Done.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "'Ja està' is the natural 'ça y est'. Good repair."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "ca": "Gràcies, que vagi bé! Fins aviat.",
+        "es": "¡Gracias, que vaya bien! Hasta pronto."
+      },
+      "en": "Thanks, have a good one! See you soon.",
+      "outcome": "success"
+    }
+  ]
+}

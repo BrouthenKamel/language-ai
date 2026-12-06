@@ -1,0 +1,239 @@
+{"schema_version":1,"theme":"home","concepts":[
+{"id":"home.flat","subtheme":"flat_hunting","pos":"noun","cefr":"A1","freq":5,"emoji":"🏢","gloss_en":"flat / apartment","packs":["flat_hunt","first_72h"],
+"note":"In Spain 'piso' is the everyday word for a flat; 'apartamento' suggests a small or holiday flat. Barcelona says 'pis' too. In Italy ask for 'appartamento'.",
+"forms":{
+"en":{"lemma":"flat"},
+"fr":{"lemma":"appartement","gender":"m","article":"l'"},
+"ar":{"lemma":"شقة","vocalized":"شَقَّة","gender":"f"},
+"es":{"lemma":"piso","gender":"m","article":"el","plural":"pisos","ipa":"ˈpiso","alt":["apartamento"]},
+"ca":{"lemma":"pis","gender":"m","article":"el","plural":"pisos","ipa":"pis"},
+"it":{"lemma":"appartamento","gender":"m","article":"l'","plural":"appartamenti","ipa":"appartaˈmento"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"piso ~ pis: same word, Catalan spelling"},
+{"a":"it","b":"fr","type":"cognate","note":"appartamento ~ appartement"},
+{"a":"es","b":"it","type":"divergent","note":"Spanish 'piso' does not work in Italy. Say 'appartamento'."}],
+"examples":[
+{"register":"informal","text":{"en":"We're looking for a flat near the university.","fr":"On cherche un appartement près de l'université.","ar":"نحن نبحث عن شقة قريبة من الجامعة.","es":"Estamos buscando un [piso] cerca de la universidad.","ca":"Busquem un [pis] a prop de la universitat.","it":"Stiamo cercando un [appartamento] vicino all'università."}},
+{"register":"neutral","text":{"en":"The flat has two bedrooms and a balcony.","fr":"L'appartement a deux chambres et un balcon.","ar":"الشقة فيها غرفتان وشرفة.","es":"El [piso] tiene dos habitaciones y un balcón.","ca":"El [pis] té dues habitacions i un balcó.","it":"L'[appartamento] ha due camere da letto e un balcone."}}]},
+
+{"id":"home.tenant","subtheme":"flat_hunting","pos":"noun","cefr":"A2","freq":4,"emoji":"🧳","gloss_en":"tenant","packs":["flat_hunt"],
+"note":"Spanish and Italian 'inquilino' are the same word and both mean tenant. The landlord is the 'casero' in Spain and the 'padrone di casa' in Italy.",
+"forms":{
+"en":{"lemma":"tenant"},
+"fr":{"lemma":"locataire","gender":"m","article":"le"},
+"ar":{"lemma":"مستأجر","vocalized":"مُسْتَأْجِر","gender":"m"},
+"es":{"lemma":"inquilino","gender":"m","article":"el","plural":"inquilinos","ipa":"iŋkiˈlino"},
+"ca":{"lemma":"llogater","gender":"m","article":"el","plural":"llogaters","ipa":"ʎuɣəˈte"},
+"it":{"lemma":"inquilino","gender":"m","article":"l'","plural":"inquilini","ipa":"iŋkwiˈliːno"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"same word, same meaning: tenant"},
+{"a":"ca","b":"fr","type":"cognate","note":"llogater ~ locataire, both from Latin locare (to let)"},
+{"a":"es","b":"ca","type":"divergent","note":"Catalan has its own word here. Don't say 'inquilino' in Barcelona."}],
+"examples":[
+{"register":"formal","text":{"en":"As a tenant, can I paint the walls?","fr":"En tant que locataire, puis-je peindre les murs ?","ar":"هل يحق لي دهان الجدران كمستأجر؟","es":"¿Puedo pintar las paredes como [inquilino]?","ca":"Puc pintar les parets com a [llogater]?","it":"Posso dipingere le pareti come [inquilino]?"}},
+{"register":"neutral","text":{"en":"The tenant must pay the bills on time.","fr":"Le locataire doit payer les charges à temps.","ar":"يجب على المستأجر دفع الفواتير في موعدها.","es":"El [inquilino] debe pagar las facturas a tiempo.","ca":"El [llogater] ha de pagar les factures a temps.","it":"L'[inquilino] deve pagare le bollette in tempo."}}]},
+
+{"id":"home.landlord","subtheme":"flat_hunting","pos":"noun","cefr":"A2","freq":4,"emoji":"🔑","gloss_en":"landlord","packs":["flat_hunt"],
+"note":"'Casero' comes from 'casa' and is informal. Formal contracts say 'arrendador'. 'Padrone' literally means master or boss, but in Italy 'padrone di casa' is just the landlord.",
+"forms":{
+"en":{"lemma":"landlord"},
+"fr":{"lemma":"propriétaire","gender":"m","article":"le"},
+"ar":{"lemma":"مالك","vocalized":"مَالِك","gender":"m"},
+"es":{"lemma":"casero","gender":"m","article":"el","plural":"caseros","ipa":"kaˈseɾo","alt":["arrendador"]},
+"ca":{"lemma":"propietari","gender":"m","article":"el","plural":"propietaris","ipa":"pɾopiəˈtaɾi"},
+"it":{"lemma":"padrone di casa","gender":"m","article":"il","plural":"padroni di casa","ipa":"paˈdrone di ˈkaːza"}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"Spanish 'casero' (the one who rents you the flat) vs Catalan 'propietari' (owner). Use 'propietari' in Catalan."},
+{"a":"es","b":"it","type":"divergent","note":"Different roots: 'casero' vs 'padrone di casa'."}],
+"examples":[
+{"register":"neutral","text":{"en":"Our landlord lives in the flat downstairs.","fr":"Notre propriétaire habite l'appartement du dessous.","ar":"مالكنا يسكن في الشقة التي تحتنا.","es":"Nuestro [casero] vive en el piso de abajo.","ca":"El nostre [propietari] viu al pis de sota.","it":"Il nostro [padrone di casa] vive nell'appartamento di sotto."}},
+{"register":"formal","text":{"en":"Write to the landlord before you move out.","fr":"Écrivez au propriétaire avant de partir.","ar":"اكتب لصاحب البيت قبل أن تنتقل.","es":"Escribe al [casero] antes de mudarte.","ca":"Escriu al [propietari] abans de marxar.","it":"Scrivi al [padrone di casa] prima di traslocare."}}]},
+
+{"id":"home.agency","subtheme":"flat_hunting","pos":"noun","cefr":"A2","freq":3,"emoji":"🏘️","gloss_en":"estate agency","packs":["flat_hunt"],
+"note":"Ask what the agency charges and who pays it before you agree to a viewing or sign anything.",
+"forms":{
+"en":{"lemma":"estate agency"},
+"fr":{"lemma":"agence immobilière","gender":"f","article":"l'"},
+"ar":{"lemma":"وكالة عقارية","vocalized":"وَكَالَة عَقَارِيَّة","gender":"f"},
+"es":{"lemma":"inmobiliaria","gender":"f","article":"la","plural":"inmobiliarias","ipa":"inmoβiˈljaɾja","alt":["agencia inmobiliaria"]},
+"ca":{"lemma":"immobiliària","gender":"f","article":"l'","plural":"immobiliàries","ipa":"imuβiliˈaɾiə"},
+"it":{"lemma":"agenzia immobiliare","gender":"f","article":"l'","plural":"agenzie immobiliari","ipa":"adʒenˈtsiːa immobilˈjaːre"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"inmobiliaria ~ immobiliària"},
+{"a":"it","b":"fr","type":"cognate","note":"agenzia immobiliare ~ agence immobilière"}],
+"examples":[
+{"register":"neutral","text":{"en":"The estate agency sent us three flats to see.","fr":"L'agence immobilière nous a envoyé trois appartements à visiter.","ar":"أرسلت لنا الوكالة العقارية ثلاث شقق لزيارتها.","es":"La [inmobiliaria] nos envió tres pisos para ver.","ca":"La [immobiliària] ens va enviar tres pisos per veure.","it":"L'[agenzia immobiliare] ci ha mandato tre appartamenti da vedere."}},
+{"register":"informal","text":{"en":"Do you know what the agency charges?","fr":"Tu sais combien l'agence prend ?","ar":"هل تعرف كم تأخذ الوكالة؟","es":"¿Sabes cuánto cobra la [inmobiliaria]?","ca":"Saps quant cobra la [immobiliària]?","it":"Sai quanto chiede l'[agenzia immobiliare]?"}}]},
+
+{"id":"home.listing","subtheme":"flat_hunting","pos":"noun","cefr":"A1","freq":4,"emoji":"📄","gloss_en":"listing / advert","packs":["flat_hunt"],
+"note":"Flats are posted on portals: Idealista and Fotocasa in Spain, Immobiliare.it or Subito in Italy. Good listings give m² and say if bills are included.",
+"forms":{
+"en":{"lemma":"listing"},
+"fr":{"lemma":"annonce","gender":"f","article":"l'"},
+"ar":{"lemma":"إعلان","vocalized":"إِعْلَان","gender":"m"},
+"es":{"lemma":"anuncio","gender":"m","article":"el","plural":"anuncios","ipa":"anˈunθjo","alt":["oferta"]},
+"ca":{"lemma":"anunci","gender":"m","article":"l'","plural":"anuncis","ipa":"əˈnunsi"},
+"it":{"lemma":"annuncio","gender":"m","article":"l'","plural":"annunci","ipa":"anˈnuntʃo"}},
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"anuncio ~ annonce"},
+{"a":"it","b":"fr","type":"cognate","note":"annuncio ~ annonce"}],
+"examples":[
+{"register":"informal","text":{"en":"I saw your ad for the room.","fr":"J'ai vu ton annonce pour la chambre.","ar":"رأيت إعلانك عن الغرفة.","es":"Vi tu [anuncio] de la habitación.","ca":"He vist el teu [anunci] de l'habitació.","it":"Ho visto il tuo [annuncio] per la stanza."}},
+{"register":"neutral","text":{"en":"The listing says bills are included.","fr":"L'annonce indique que les charges sont comprises.","ar":"يقول الإعلان إن الفواتير مشمولة.","es":"El [anuncio] dice que los gastos están incluidos.","ca":"El [anunci] diu que les despeses estan incloses.","it":"L'[annuncio] dice che le spese sono incluse."}}]},
+
+{"id":"home.viewing","subtheme":"flat_hunting","pos":"noun","cefr":"A2","freq":4,"emoji":"👀","gloss_en":"viewing (visit to see a flat)","packs":["flat_hunt"],
+"note":"Viewings are quick. Check water pressure, mobile signal, noise from the street, light, and ask about bills. 'Visita' is the word for both a visit and a viewing.",
+"forms":{
+"en":{"lemma":"viewing"},
+"fr":{"lemma":"visite","gender":"f","article":"la"},
+"ar":{"lemma":"زيارة","vocalized":"زِيَارَة","gender":"f"},
+"es":{"lemma":"visita","gender":"f","article":"la","plural":"visitas","ipa":"biˈsita"},
+"ca":{"lemma":"visita","gender":"f","article":"la","plural":"visites","ipa":"biˈzitə"},
+"it":{"lemma":"visita","gender":"f","article":"la","plural":"visite","ipa":"ˈviːzita"}},
+"links":[
+{"a":"es","b":"fr","type":"cognate","note":"visita ~ visite"}],
+"examples":[
+{"register":"neutral","text":{"en":"Can we book a viewing for tomorrow evening?","fr":"Peut-on prendre rendez-vous pour une visite demain soir ?","ar":"هل يمكننا حجز زيارة للشقة غدا مساء؟","es":"¿Podemos concertar una [visita] para mañana por la tarde?","ca":"Podem concertar una [visita] per demà a la tarda?","it":"Possiamo fissare una [visita] per domani sera?"}},
+{"register":"informal","text":{"en":"The viewing was short, but the flat was bright.","fr":"La visite a été courte, mais l'appartement était lumineux.","ar":"كانت الزيارة قصيرة، لكن الشقة مضيئة.","es":"La [visita] fue corta, pero el piso era luminoso.","ca":"La [visita] va ser curta, però el pis era lluminós.","it":"La [visita] è stata breve, ma l'appartamento era luminoso."}}]},
+
+{"id":"home.rent","subtheme":"flat_hunting","pos":"noun","cefr":"A1","freq":5,"emoji":"💶","gloss_en":"rent (monthly payment for a flat)","packs":["flat_hunt","first_72h"],
+"note":"'Alquiler' in Spain is the monthly rent for a home. 'Renta' is the Latin American word. Careful: 'alquilar' also means to hire a car or bike.",
+"etymology":[{"langs":["es"],"source_lang":"ar","form":"al-kirāʼ","form_native":"الكراء","gloss":"hire, rent","note":"Arabic loan: the article al- fused with kirāʼ (hire). You already know this pattern from aceite and azúcar.","confidence":"high"}],
+"forms":{
+"en":{"lemma":"rent"},
+"fr":{"lemma":"loyer","gender":"m","article":"le"},
+"ar":{"lemma":"إيجار","vocalized":"إِيجَار","gender":"m"},
+"es":{"lemma":"alquiler","gender":"m","article":"el","plural":"alquileres","ipa":"alkiˈleɾ","alt":["renta"]},
+"ca":{"lemma":"lloguer","gender":"m","article":"el","plural":"lloguers","ipa":"ʎuˈɣe"},
+"it":{"lemma":"affitto","gender":"m","article":"l'","plural":"affitti","ipa":"afˈfitto"}},
+"links":[
+{"a":"es","b":"ar","type":"loan","note":"alquiler = al-kirāʼ. Your Arabic gives you this one for free."},
+{"a":"es","b":"ca","type":"divergent","note":"Spanish took the Arabic word, Catalan kept the Latin one: 'lloguer'. Don't say 'alquiler' in Barcelona."},
+{"a":"ca","b":"fr","type":"cognate","note":"lloguer ~ loyer, both from Latin locare"}],
+"examples":[
+{"register":"neutral","text":{"en":"The rent is 900 euros a month, plus bills.","fr":"Le loyer est de 900 euros par mois, plus les charges.","ar":"الإيجار تسعمائة يورو في الشهر، زائد الفواتير.","es":"El [alquiler] es de 900 euros al mes, más gastos.","ca":"El [lloguer] és de 900 euros al mes, més despeses.","it":"L'[affitto] è di 900 euro al mese, più le spese."}},
+{"register":"informal","text":{"en":"Is the rent negotiable?","fr":"Le loyer est négociable ?","ar":"هل الإيجار قابل للتفاوض؟","es":"¿El [alquiler] se puede negociar?","ca":"El [lloguer] es pot negociar?","it":"Si può trattare sull'[affitto]?"}}]},
+
+{"id":"home.to_rent","subtheme":"flat_hunting","pos":"verb","cefr":"A2","freq":4,"emoji":"✍️","gloss_en":"to rent (a flat, take on a lease)","packs":["flat_hunt"],
+"note":"'Se alquila' on a sign means 'for rent'. Alquilar works for renting out and renting in, so context decides.",
+"forms":{
+"en":{"lemma":"to rent"},
+"fr":{"lemma":"louer"},
+"ar":{"lemma":"استأجر","vocalized":"اِسْتَأْجَرَ"},
+"es":{"lemma":"alquilar","ipa":"alkiˈlaɾ"},
+"ca":{"lemma":"llogar","ipa":"ʎuˈɣa"},
+"it":{"lemma":"affittare","ipa":"affitˈtaːre"}},
+"links":[
+{"a":"es","b":"ca","type":"divergent","note":"alquilar vs llogar. Use 'llogar' in Catalan."}],
+"examples":[
+{"register":"neutral","text":{"en":"We want to rent a flat near the centre.","fr":"Nous voulons louer un appartement près du centre.","ar":"نريد أن نستأجر شقة قرب وسط المدينة.","es":"Queremos [alquilar] un piso cerca del centro.","ca":"Volem [llogar] un pis a prop del centre.","it":"Vogliamo [affittare] un appartamento vicino al centro."}},
+{"register":"informal","text":{"en":"For rent: flat, call the number below.","fr":"À louer : appartement, appelez le numéro ci-dessous.","ar":"للإيجار: شقة، اتصل بالرقم أدناه.","es":"Se [alquila] piso, llama al número de abajo.","ca":"Es [lloga] pis, truca al número de baix.","it":"[Affittasi] appartamento, chiamare il numero sotto."}}]},
+
+{"id":"home.share_flat","subtheme":"flat_hunting","pos":"phrase","cefr":"A2","freq":4,"emoji":"👥","gloss_en":"to share a flat","packs":["flat_hunt"],
+"note":"'Piso compartido' is the usual listing term for a flat with several tenants. In Italy 'condivisione' is the common word for shared living.",
+"forms":{
+"en":{"lemma":"to share a flat"},
+"fr":{"lemma":"colocation","gender":"f","article":"la"},
+"ar":{"lemma":"السكن المشترك","vocalized":"السَّكَن المُشْتَرَك"},
+"es":{"lemma":"compartir piso","ipa":"kompaɾˈtiɾ ˈpiso"},
+"ca":{"lemma":"compartir pis","ipa":"kəmpərˈti pis"},
+"it":{"lemma":"vivere in condivisione","ipa":"ˈvivere in kondiviˈzjone"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"compartir is the same verb in both"}],
+"examples":[
+{"register":"informal","text":{"en":"I'd rather share a flat than live alone.","fr":"Je préfère partager un appartement que vivre seul.","ar":"أفضل السكن المشترك على العيش وحدي.","es":"Prefiero [compartir piso] que vivir solo.","ca":"Prefereixo [compartir pis] que viure sol.","it":"Preferisco [vivere in condivisione] che stare da solo."}},
+{"register":"neutral","text":{"en":"Many students share a flat to save money.","fr":"Beaucoup d'étudiants partagent un appartement pour économiser.","ar":"كثير من الطلاب يتشاركون شقة ليوفروا المال.","es":"Muchos estudiantes [comparten piso] para ahorrar.","ca":"Molts estudiants [comparteixen pis] per estalviar.","it":"Molti studenti [vivono in condivisione] per risparmiare."}}]},
+
+{"id":"home.room_for_rent","subtheme":"flat_hunting","pos":"phrase","cefr":"A2","freq":4,"emoji":"🛏️","gloss_en":"room for rent","packs":["flat_hunt"],
+"note":"Shared flats often list 'habitación en piso compartido'. Italian listings use 'stanza'. Catalan listings say 'habitació'.",
+"forms":{
+"en":{"lemma":"room for rent"},
+"fr":{"lemma":"chambre à louer","gender":"f","article":"la"},
+"ar":{"lemma":"غرفة للإيجار","vocalized":"غُرْفَة لِلْإِيجَار"},
+"es":{"lemma":"habitación en alquiler","ipa":"aβitaˈθjon en alkiˈleɾ"},
+"ca":{"lemma":"habitació de lloguer","ipa":"abitəˈsio ðə ʎuˈɣe"},
+"it":{"lemma":"stanza in affitto","ipa":"ˈstantsa in afˈfitto"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"habitación ~ habitació, from Latin habitatio"}],
+"examples":[
+{"register":"neutral","text":{"en":"There's a room for rent in a flat with two students.","fr":"Il y a une chambre à louer dans un appartement avec deux étudiants.","ar":"توجد غرفة للإيجار في شقة مع طالبين.","es":"Hay una [habitación en alquiler] en un piso con dos estudiantes.","ca":"Hi ha una [habitació de lloguer] en un pis amb dos estudiants.","it":"C'è una [stanza in affitto] in un appartamento con due studenti."}},
+{"register":"informal","text":{"en":"The room for rent is big and has its own bathroom.","fr":"La chambre à louer est grande et a sa propre salle de bain.","ar":"الغرفة للإيجار كبيرة ولها حمام خاص.","es":"La [habitación en alquiler] es grande y tiene baño propio.","ca":"La [habitació de lloguer] és gran i té bany propi.","it":"La [stanza in affitto] è grande e ha il bagno privato."}}]},
+
+{"id":"home.furnished","subtheme":"flat_hunting","pos":"adj","cefr":"A1","freq":4,"emoji":"🛋️","gloss_en":"furnished","packs":["flat_hunt"],
+"note":"Listings say 'amueblado' or 'sin amueblar' in Spain, 'arredato' or 'non arredato' in Italy. Furnished usually means beds and a sofa are included.",
+"forms":{
+"en":{"lemma":"furnished"},
+"fr":{"lemma":"meublé"},
+"ar":{"lemma":"مفروش","vocalized":"مَفْرُوش"},
+"es":{"lemma":"amueblado","ipa":"amweˈblaðo"},
+"ca":{"lemma":"moblat","ipa":"muˈβlat"},
+"it":{"lemma":"arredato","ipa":"arreˈdato"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"amueblado ~ moblat, both from mueble / moble"},
+{"a":"it","b":"fr","type":"divergent","note":"Italian 'arredato' is from 'arredare' (to furnish). French 'meublé' is a different root."}],
+"examples":[
+{"register":"informal","text":{"en":"Is the flat furnished or empty?","fr":"L'appartement est meublé ou vide ?","ar":"هل الشقة مفروشة أم فارغة؟","es":"¿El piso está [amueblado] o vacío?","ca":"El pis està [moblat] o buit?","it":"L'appartamento è [arredato] o vuoto?"}},
+{"register":"neutral","text":{"en":"The flat is furnished, so you only bring clothes.","fr":"L'appartement est meublé, il suffit d'apporter ses vêtements.","ar":"الشقة مفروشة، يكفي أن تحضر ملابسك.","es":"El piso viene [amueblado], solo traes la ropa.","ca":"El pis ve [moblat], només portes la roba.","it":"L'appartamento è [arredato], porti solo i vestiti."}}]},
+
+{"id":"home.unfurnished","subtheme":"flat_hunting","pos":"phrase","cefr":"A2","freq":3,"emoji":"📦","gloss_en":"unfurnished","packs":["flat_hunt"],
+"note":"Unfurnished flats are often cheaper but you must buy a bed, a fridge and a cooker yourself. Check whether a fridge or cooker is included.",
+"forms":{
+"en":{"lemma":"unfurnished"},
+"fr":{"lemma":"non meublé"},
+"ar":{"lemma":"غير مفروش","vocalized":"غَيْرُ مَفْرُوش"},
+"es":{"lemma":"sin amueblar","ipa":"sin amweˈblaɾ"},
+"ca":{"lemma":"sense moblar","ipa":"ˈsensə muˈβlaɾ"},
+"it":{"lemma":"non arredato","ipa":"non arreˈdato"}},
+"links":[
+{"a":"es","b":"ca","type":"cognate","note":"sin amueblar ~ sense moblar"}],
+"examples":[
+{"register":"neutral","text":{"en":"This flat is unfurnished, so we need a bed.","fr":"Cet appartement est non meublé, il faut acheter un lit.","ar":"هذه الشقة غير مفروشة، نحتاج إلى شراء سرير.","es":"Este piso está [sin amueblar], necesitamos comprar una cama.","ca":"Aquest pis està [sense moblar], cal comprar un llit.","it":"Questo appartamento è [non arredato], serve comprare il letto."}},
+{"register":"informal","text":{"en":"Unfurnished flats are usually cheaper.","fr":"Les appartements non meublés sont souvent moins chers.","ar":"الشقق غير المفروشة عادة أرخص.","es":"Los pisos [sin amueblar] suelen ser más baratos.","ca":"Els pisos [sense moblar] solen ser més barats.","it":"Gli appartamenti [non arredati] costano di solito meno."}}]},
+
+{"id":"home.square_metres","subtheme":"flat_hunting","pos":"phrase","cefr":"A1","freq":4,"emoji":"📐","gloss_en":"square metres (size of a flat)","packs":["flat_hunt"],
+"note":"Listings give size in m². '80 m²' is a comfortable flat for two people. Ask if the size is 'útil' (usable) or 'construido' (built) — they differ a lot in Spain.",
+"forms":{
+"en":{"lemma":"square metres"},
+"fr":{"lemma":"mètres carrés"},
+"ar":{"lemma":"أمتار مربعة","vocalized":"أَمْتَار مُرَبَّعَة"},
+"es":{"lemma":"metros cuadrados","ipa":"ˈmetɾos kwaˈðɾaðos"},
+"ca":{"lemma":"metres quadrats","ipa":"ˈmetɾəs kwəˈðɾats"},
+"it":{"lemma":"metri quadrati","ipa":"ˈmɛːtri kwaˈdraːti"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"cuadrados ~ quadrati, both from Latin quadratus"}],
+"examples":[
+{"register":"neutral","text":{"en":"This flat has eighty square metres.","fr":"L'appartement fait quatre-vingts mètres carrés.","ar":"مساحة الشقة ثمانون متراً مربعاً.","es":"El piso tiene ochenta [metros cuadrados].","ca":"El pis té vuitanta [metres quadrats].","it":"L'appartamento ha ottanta [metri quadrati]."}},
+{"register":"informal","text":{"en":"Is it eighty square metres or less?","fr":"Ça fait quatre-vingts mètres carrés ou moins ?","ar":"هل هي ثمانون متراً مربعاً أو أقل؟","es":"¿Son [ochenta metros cuadrados] o menos?","ca":"Són [vuitanta metres quadrats] o menys?","it":"Sono [ottanta metri quadrati] o meno?"}}]},
+
+{"id":"home.balcony","subtheme":"flat_hunting","pos":"noun","cefr":"A1","freq":3,"emoji":"🌇","gloss_en":"balcony","packs":["flat_hunt"],
+"note":"Many Spanish and Italian flats have a small balcony where laundry is hung out to dry.",
+"forms":{
+"en":{"lemma":"balcony"},
+"fr":{"lemma":"balcon","gender":"m","article":"le"},
+"ar":{"lemma":"شرفة","vocalized":"شُرْفَة","gender":"f"},
+"es":{"lemma":"balcón","gender":"m","article":"el","plural":"balcones","ipa":"balˈkon"},
+"ca":{"lemma":"balcó","gender":"m","article":"el","plural":"balcons","ipa":"bəlˈkɔ"},
+"it":{"lemma":"balcone","gender":"m","article":"il","plural":"balconi","ipa":"balˈkoːne"}},
+"links":[
+{"a":"es","b":"it","type":"cognate","note":"balcón ~ balcone"}],
+"examples":[
+{"register":"neutral","text":{"en":"The balcony has a view of the park.","fr":"Le balcon donne sur le parc.","ar":"الشرفة تطل على الحديقة.","es":"El [balcón] tiene vistas al parque.","ca":"El [balcó] té vistes al parc.","it":"Il [balcone] ha vista sul parco."}},
+{"register":"informal","text":{"en":"We hang the laundry on the balcony.","fr":"On étend le linge sur le balcon.","ar":"ننشر الغسيل على الشرفة.","es":"Tendemos la ropa en el [balcón].","ca":"Estenem la roba al [balcó].","it":"Stendiamo i panni sul [balcone]."}}]},
+
+{"id":"home.terrace","subtheme":"flat_hunting","pos":"noun","cefr":"A2","freq":3,"emoji":"🌆","gloss_en":"flat roof terrace (azotea)","packs":["flat_hunt"],
+"note":"'Azotea' is a flat roof, often shared by the building. 'Terraza' in Spain can also mean a bar's outdoor seating, so say 'azotea' when you mean the roof of your building.",
+"etymology":[{"langs":["es"],"source_lang":"ar","form":"as-sutayḥa","form_native":"السطيحة","gloss":"small flat roof","note":"Arabic loan from saṭḥ (roof). Same al-/as- article pattern as almohada and azotea.","confidence":"medium"}],
+"forms":{
+"en":{"lemma":"roof terrace"},
+"fr":{"lemma":"terrasse","gender":"f","article":"la"},
+"ar":{"lemma":"سطح","vocalized":"سَطْح","gender":"m"},
+"es":{"lemma":"azotea","gender":"f","article":"la","plural":"azoteas","ipa":"aθoˈtea","alt":["terraza"]},
+"ca":{"lemma":"terrat","gender":"m","article":"el","plural":"terrats","ipa":"təˈrat"},
+"it":{"lemma":"terrazza","gender":"f","article":"la","plural":"terrazze","ipa":"terˈrattsa"}},
+"links":[
+{"a":"es","b":"ar","type":"loan","note":"azotea comes from an Arabic word for roof. Your Arabic helps here."},
+{"a":"es","b":"it","type":"divergent","note":"'Azotea' is a flat roof, 'terrazza' is any terrace. Don't assume they match."}],
+"examples":[
+{"register":"neutral","text":{"en":"The building has a roof terrace we can use.","fr":"L'immeuble a une terrasse sur le toit qu'on peut utiliser.","ar":"للمبنى سطح يمكننا استعماله.","es":"El edificio tiene una [azotea] que podemos usar.","ca":"L'edifici té un [terrat] que podem fer servir.","it":"Il palazzo ha una [terrazza] sul tetto che possiamo usare."}},
+{"register":"informal","text":{"en":"In summer we have dinner on the roof.","fr":"En été, on dîne sur le toit.","ar":"في الصيف نتعشى على السطح.","es":"En verano cenamos en la [azotea].","ca":"A l'estiu sopem al [terrat].","it":"In estate ceniamo sulla [terrazza]."}}]}
+]}

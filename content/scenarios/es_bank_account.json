@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "id": "es_bank_account",
+  "title_en": "Opening a bank account",
+  "emoji": "🏦",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "money",
+  "cefr": "A2",
+  "npc_role_en": "Bank adviser at a branch in Barcelona",
+  "npc_voice": "female",
+  "setting_en": "Monday, 4:15 p.m., a bank branch on a busy street in Barcelona. A friendly adviser sits at a desk with a laptop and a pile of forms. You want a current account (cuenta corriente) for your studies.",
+  "goal_en": "Open a current account, ask about the card and the cuenta's fees, and confirm the documents you need to bring.",
+  "culture_note_en": "Many banks in Spain ask for your NIE or passport, proof of address (empadronamiento or a lease) and proof of income or a student letter. The cuenta is often called 'cuenta corriente' or 'cuenta nómina' if your salary goes in. Ask about 'comisiones' (fees) before you sign anything, since some accounts charge monthly fees unless you meet conditions. 'Tarjeta de débito' is the everyday card for shopping and cash.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "Quiero abrir una cuenta corriente."
+      },
+      "en": "I'd like to open a current account."
+    },
+    {
+      "text": {
+        "es": "¿Qué comisiones tiene?"
+      },
+      "en": "What fees does it have?"
+    },
+    {
+      "text": {
+        "es": "¿Me puede explicar eso, por favor?"
+      },
+      "en": "Could you explain that to me, please?"
+    },
+    {
+      "text": {
+        "es": "Necesito la tarjeta de débito."
+      },
+      "en": "I need the debit card."
+    },
+    {
+      "text": {
+        "es": "¿Cuánto tarda la tarjeta?"
+      },
+      "en": "How long does the card take?"
+    },
+    {
+      "text": {
+        "es": "Vale, lo pienso y vuelvo."
+      },
+      "en": "OK, I'll think about it and come back."
+    }
+  ],
+  "start": "greet",
+  "nodes": [
+    {
+      "id": "greet",
+      "speaker": "npc",
+      "text": {
+        "es": "Buenas tardes. ¿Qué le trae por el banco?"
+      },
+      "en": "Good afternoon. What brings you to the bank?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenas tardes. Quiero abrir una cuenta corriente, para la universidad."
+          },
+          "en": "Good afternoon. I'd like to open a current account, for university.",
+          "next": "docs",
+          "quality": "best",
+          "feedback_en": "Clear and polite. 'Le trae por' is the bank's way of asking why you're here. Note the usted and the idiom 'qué le trae', which has no direct French match."
+        },
+        {
+          "text": {
+            "es": "Quiero una cuenta. ¿Cuánto cuesta?"
+          },
+          "en": "I want an account. How much is it?",
+          "next": "fees",
+          "quality": "ok",
+          "feedback_en": "Direct, and it's the question people ask. But in Spain, ask about 'comisiones' as well, since 'cuesta' might only mean the opening."
+        },
+        {
+          "text": {
+            "es": "Oye, quiero abrir una cuenta, ¿qué hay que hacer?"
+          },
+          "en": "Hey, I want to open an account, what do I have to do?",
+          "next": "tu_slip",
+          "quality": "wrong",
+          "feedback_en": "Tú with a bank adviser you've just met is too informal. Use usted in banks and offices, even if you feel the person is young."
+        }
+      ]
+    },
+    {
+      "id": "tu_slip",
+      "speaker": "npc",
+      "text": {
+        "es": "Jaja, vale. Bueno, ¿busca una cuenta para usted?"
+      },
+      "en": "Ha, OK. Well, are you looking for an account for yourself?",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, le hablo de usted. Sí, una cuenta corriente, para mí."
+          },
+          "en": "Sorry, I should use usted. Yes, a current account, for me.",
+          "next": "docs",
+          "quality": "best",
+          "feedback_en": "Good repair. Apologising with 'perdone' and switching to usted is quick and natural."
+        }
+      ]
+    },
+    {
+      "id": "fees",
+      "speaker": "npc",
+      "text": {
+        "es": "Tenemos varias. ¿Le interesa una con tarjeta incluida o una cuenta para estudiantes?"
+      },
+      "en": "We have several. Are you interested in one with a card included, or a student account?",
+      "choices": [
+        {
+          "text": {
+            "es": "Una para estudiantes, por favor. ¿Qué comisiones tiene?"
+          },
+          "en": "A student one, please. What fees does it have?",
+          "next": "docs",
+          "quality": "best",
+          "feedback_en": "Smart. 'Comisiones' is the word for fees, and it's not the same as English 'commission' in the sales sense. Spanish banks charge many small comisiones."
+        },
+        {
+          "text": {
+            "es": "Lo que sea más barato, la verdad."
+          },
+          "en": "Whatever's cheapest, honestly.",
+          "next": "docs",
+          "quality": "ok",
+          "feedback_en": "Fine, but 'lo que sea más barato' is vague. Ask for the comisiones explicitly and compare them."
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale. Para abrirla necesito el pasaporte o el NIE, un justificante de domicilio y la carta de la universidad."
+      },
+      "en": "OK. To open it, I need your passport or NIE, proof of address and the letter from the university.",
+      "choices": [
+        {
+          "text": {
+            "es": "Tengo el pasaporte, el contrato de alquiler y la carta de matrícula. ¿Me puede explicar eso, por favor?"
+          },
+          "en": "I have my passport, the lease and the enrolment letter. Could you explain that to me, please?",
+          "next": "card",
+          "quality": "best",
+          "feedback_en": "Complete and clear. 'Matrícula' is your enrolment at university, and it's a cognate of English 'matriculation'. Ask for 'carta de matrícula' when the bank wants proof you're a student."
+        },
+        {
+          "text": {
+            "es": "¿Y el NIE sirve también? Es que no tengo el pasaporte aquí."
+          },
+          "en": "And does the NIE work too? I haven't got my passport here.",
+          "next": "card",
+          "quality": "ok",
+          "feedback_en": "A good question. Many banks accept the NIE, but check first, as some want the original passport."
+        }
+      ]
+    },
+    {
+      "id": "card",
+      "speaker": "npc",
+      "text": {
+        "es": "Perfecto. ¿Quiere la tarjeta de débito con la cuenta? Se la mandamos a casa."
+      },
+      "en": "Perfect. Do you want the debit card with the account? We'll send it to your home.",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, la tarjeta de débito, por favor. ¿Cuánto tarda?"
+          },
+          "en": "Yes, the debit card, please. How long does it take?",
+          "next": "ba_ask",
+          "quality": "best",
+          "feedback_en": "Good. 'Tardar' (to take time) is used for how long something takes: 'tarda una semana'. It's a neat verb to learn."
+        },
+        {
+          "text": {
+            "es": "No, la tarjeta no hace falta por ahora."
+          },
+          "en": "No, I don't need the card for now.",
+          "next": "ba_ask",
+          "quality": "ok",
+          "feedback_en": "Fine, though a debit card is useful for paying in shops. Ask later if you change your mind."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Muy bien. Firme aquí, por favor. Ya tiene su cuenta. ¡Que tenga un buen día!"
+      },
+      "en": "Very good. Sign here, please. You now have your account. Have a good day!",
+      "outcome": "success"
+    },
+    {
+      "id": "ba_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Quiere que le active también la banca online?"
+      },
+      "en": "Shall I activate online banking for you too?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, por favor. ¿Cómo entro en la aplicación?"
+          },
+          "en": "Yes, please. How do I log into the app?",
+          "next": "ba_close",
+          "quality": "best",
+          "feedback_en": "Clear. 'Entrar en' (to log into) is the verb for apps and accounts."
+        },
+        {
+          "text": {
+            "es": "No, que yo quiero todo por la ventanilla."
+          },
+          "en": "No, I want everything at the counter.",
+          "next": "ba_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "ba_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Prefiero hacerlo aquí, si es posible."
+          },
+          "en": "I'd rather do it here, if possible.",
+          "next": "ba_close",
+          "quality": "best",
+          "feedback_en": "A polite preference. 'Si es posible' softens a request in any office, and it's worth learning as a chunk."
+        }
+      ]
+    },
+    {
+      "id": "ba_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Sin problema. Le dejo las instrucciones. Que tenga buen día."
+      },
+      "en": "No problem. I'll leave you the instructions. Have a good day.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. 'Sin problema' is the everyday answer for 'no problem'."
+        }
+      ]
+    }
+  ]
+}

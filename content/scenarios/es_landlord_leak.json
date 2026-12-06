@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "id": "es_landlord_leak",
+  "title_en": "The leak in the bathroom ceiling",
+  "emoji": "💧",
+  "context": "spain",
+  "langs": [
+    "es"
+  ],
+  "theme": "home",
+  "cefr": "A2",
+  "npc_role_en": "Mr Fernández, the landlord, on the phone",
+  "npc_voice": "male",
+  "setting_en": "Wednesday evening, you are standing in the bathroom of your flat in Valencia. Water is dripping from the ceiling into a bucket. You call the landlord, who is older, polite but a little impatient.",
+  "goal_en": "Report the leak, agree a visit from a plumber, and ask what to do in the meantime.",
+  "culture_note_en": "Spanish landlords are often older and expect usted at first. Switch to tú only if they offer it. Problems inside the flat (fugas, goteras) are usually the owner's responsibility, but it helps to send photos right away (fotos por WhatsApp) and to keep messages polite. Confrontational tone rarely gets faster results than a friendly, specific request.",
+  "key_phrases": [
+    {
+      "text": {
+        "es": "Tengo una gotera en el baño."
+      },
+      "en": "I have a drip coming through the bathroom ceiling."
+    },
+    {
+      "text": {
+        "es": "¿Puede venir a verlo?"
+      },
+      "en": "Could you come and have a look?"
+    },
+    {
+      "text": {
+        "es": "¿Le viene bien el jueves?"
+      },
+      "en": "Is Thursday good for you?"
+    },
+    {
+      "text": {
+        "es": "Le mando fotos ahora mismo."
+      },
+      "en": "I'll send you photos right now."
+    },
+    {
+      "text": {
+        "es": "Perdone, tiene razón."
+      },
+      "en": "Sorry, you're right."
+    },
+    {
+      "text": {
+        "es": "Mientras tanto, pongo un cubo."
+      },
+      "en": "In the meantime, I'll put a bucket down."
+    }
+  ],
+  "start": "ring",
+  "nodes": [
+    {
+      "id": "ring",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Diga? Dígame, ¿quién es?"
+      },
+      "en": "Hello? Go ahead, who's this?",
+      "choices": [
+        {
+          "text": {
+            "es": "Buenos días, le llamo por el piso de la calle Mayor. Tengo una gotera en el baño."
+          },
+          "en": "Good morning, I'm calling about the flat on Calle Mayor. I have a drip in the bathroom.",
+          "next": "ask_visit",
+          "quality": "best",
+          "feedback_en": "Excellent. 'Le llamo' with usted is the right register for a landlord you've just met. 'Gotera' is a drip from a ceiling. French 'goutte' is the root, and Spanish 'gota' is the drop."
+        },
+        {
+          "text": {
+            "es": "Oye, tienes una gotera en el baño y hay que arreglarla ya."
+          },
+          "en": "Hey, you've got a leak in the bathroom and it needs fixing now.",
+          "next": "tu_slip",
+          "quality": "wrong",
+          "feedback_en": "Tú with a landlord you've never met, plus 'ya' as a demand, sounds like an order. Spanish softens requests with usted, questions and conditionals."
+        },
+        {
+          "text": {
+            "es": "Hola, es sobre el baño. Hay agua en el techo."
+          },
+          "en": "Hi, it's about the bathroom. There's water on the ceiling.",
+          "next": "ask_visit",
+          "quality": "ok",
+          "feedback_en": "Clear and understandable. Adding 'buenos días' and 'le llamo' would make it sound more polished."
+        }
+      ]
+    },
+    {
+      "id": "tu_slip",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Cómo? ¿Me tuteas? Bueno, no pasa nada. ¿Qué pasa con el baño?"
+      },
+      "en": "Excuse me? You're using tú with me? Well, no problem. What's happening with the bathroom?",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, tiene razón. Hay una gotera en el techo del baño."
+          },
+          "en": "Sorry, you're right. There's a drip from the bathroom ceiling.",
+          "next": "ask_visit",
+          "quality": "best",
+          "feedback_en": "Good repair. Apologising and switching to usted fixes the tone at once. 'Tener razón' (to be right) is literally 'to have reason', like French 'avoir raison'."
+        }
+      ]
+    },
+    {
+      "id": "ask_visit",
+      "speaker": "npc",
+      "text": {
+        "es": "Vaya, qué faena. ¿Desde cuándo pasa? ¿Y cae mucha agua?"
+      },
+      "en": "Oh, what a nuisance. Since when? Is a lot of water coming through?",
+      "choices": [
+        {
+          "text": {
+            "es": "Desde el lunes. Cuando me ducho cae bastante agua. ¿Puede venir a verlo esta semana?"
+          },
+          "en": "Since Monday. When I shower quite a lot of water comes through. Could you come and see it this week?",
+          "next": "plumber",
+          "quality": "best",
+          "feedback_en": "Specific facts and a clear request. 'Desde el lunes' uses 'desde' for a start point, like French 'depuis'. Note the reflexive 'me ducho' (I shower)."
+        },
+        {
+          "text": {
+            "es": "¡Esto es un desastre! ¡Arréglelo ya!"
+          },
+          "en": "This is a disaster! Fix it now!",
+          "next": "angry_tone",
+          "quality": "wrong",
+          "feedback_en": "The grammar is right, but a command plus '¡ya!' is a demand. Compare 'Arréglelo' (command) with '¿Puede venir a verlo?' (a request). The second gets results."
+        },
+        {
+          "text": {
+            "es": "Pues desde ayer. ¿Qué hacemos?"
+          },
+          "en": "Since yesterday. What do we do?",
+          "next": "plumber",
+          "quality": "ok",
+          "feedback_en": "Fine, and 'qué hacemos' (what do we do) invites teamwork. Adding a visit request would make it stronger."
+        }
+      ]
+    },
+    {
+      "id": "angry_tone",
+      "speaker": "npc",
+      "text": {
+        "es": "Oiga, no se ponga así, que yo también tengo mis cosas. Vamos a ver qué se puede hacer."
+      },
+      "en": "Listen, don't get like that, I have my own things going on too. Let's see what we can do.",
+      "choices": [
+        {
+          "text": {
+            "es": "Perdone, me he puesto nervioso. ¿Puede venir a verlo el jueves?"
+          },
+          "en": "Sorry, I got worked up. Could you come and have a look on Thursday?",
+          "next": "plumber",
+          "quality": "best",
+          "feedback_en": "A real apology: 'ponerse nervioso' describes your own state, and then you return to the request. In Spanish, a simple 'perdone' repairs much more than an argument."
+        }
+      ]
+    },
+    {
+      "id": "plumber",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, mire. Tengo un fontanero conocido. ¿Le viene bien el jueves por la mañana?"
+      },
+      "en": "OK, look. I have a plumber I know. Is Thursday morning good for you?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, perfecto. ¿Y mientras tanto, qué hago?"
+          },
+          "en": "Yes, perfect. And in the meantime, what should I do?",
+          "next": "meantime",
+          "quality": "best",
+          "feedback_en": "Good. 'Mientras tanto' (in the meantime) is the same as French 'en attendant', and it's a very useful connector."
+        },
+        {
+          "text": {
+            "es": "Vale, el jueves perfecto. Muchas gracias."
+          },
+          "en": "OK, Thursday's perfect. Many thanks.",
+          "next": "ll_ask",
+          "quality": "best",
+          "feedback_en": "Warm and clear. 'Muchas gracias' is the Spanish equivalent of 'merci beaucoup', and it's always welcome."
+        }
+      ]
+    },
+    {
+      "id": "meantime",
+      "speaker": "npc",
+      "text": {
+        "es": "Ponga un cubo y una toalla debajo. Y mándeme fotos por WhatsApp, que así lo veo bien."
+      },
+      "en": "Put a bucket and a towel underneath. And send me photos on WhatsApp so I can see it properly.",
+      "choices": [
+        {
+          "text": {
+            "es": "Vale, le mando fotos ahora mismo. Muchas gracias."
+          },
+          "en": "OK, I'll send you photos right now. Many thanks.",
+          "next": "ll_ask",
+          "quality": "best",
+          "feedback_en": "Very natural. 'Mandar' is the everyday verb for 'send' in Spain. Don't reach for 'enviar' (closer to French 'envoyer') in speech; it sounds like formal writing."
+        },
+        {
+          "text": {
+            "es": "¿Y quién paga el fontanero?"
+          },
+          "en": "And who pays for the plumber?",
+          "next": "ll_ask",
+          "quality": "ok",
+          "feedback_en": "A fair question, but better to ask it calmly once you know the cause. Otherwise it can sound like you're bargaining before the work is done."
+        }
+      ]
+    },
+    {
+      "id": "end_ok",
+      "speaker": "npc",
+      "text": {
+        "es": "Perfecto. Hasta el jueves. ¡Que tenga buen día!"
+      },
+      "en": "Perfect. See you Thursday. Have a good day!",
+      "outcome": "success"
+    },
+    {
+      "id": "ll_ask",
+      "speaker": "npc",
+      "text": {
+        "es": "¿Hay algo que tengamos que mover del baño antes del jueves?"
+      },
+      "en": "Is there anything we need to move out of the bathroom before Thursday?",
+      "choices": [
+        {
+          "text": {
+            "es": "Sí, ¿me dice qué tengo que mover, por favor?"
+          },
+          "en": "Yes, could you tell me what I need to move, please?",
+          "next": "ll_close",
+          "quality": "best",
+          "feedback_en": "Practical and polite. 'Mover' is the same root as French 'mouvoir' and works for moving objects here."
+        },
+        {
+          "text": {
+            "es": "¡Pues ya podría haberlo visto antes, ¿no?!"
+          },
+          "en": "Well, you could have checked this earlier, couldn't you?!",
+          "next": "ll_react",
+          "quality": "wrong",
+          "feedback_en": "Too blunt or dismissive for this moment. Repair it with a short, reasonable line."
+        }
+      ]
+    },
+    {
+      "id": "ll_react",
+      "speaker": "npc",
+      "text": {
+        "es": "Perdone, ¿cómo dice? Ah, vale. Dígame."
+      },
+      "en": "Sorry, how's that? Ah, OK. Go on.",
+      "choices": [
+        {
+          "text": {
+            "es": "Oiga, perdone. Le pido disculpas. ¿Qué tengo que mover?"
+          },
+          "en": "Listen, sorry. I apologise. What do I need to move?",
+          "next": "ll_close",
+          "quality": "best",
+          "feedback_en": "'Pedir disculpas' is the formal way to apologise to a landlord or an office. It's more polite than a quick 'lo siento'."
+        }
+      ]
+    },
+    {
+      "id": "ll_close",
+      "speaker": "npc",
+      "text": {
+        "es": "Vale, pues mueva la alfombra y los productos. Hasta el jueves."
+      },
+      "en": "OK, move the rug and the bottles. See you Thursday.",
+      "choices": [
+        {
+          "text": {
+            "es": "Muchas gracias, hasta luego."
+          },
+          "en": "Many thanks, see you.",
+          "next": "end_ok",
+          "quality": "best",
+          "feedback_en": "Good. You've now handled the whole call, from the leak to the next steps."
+        }
+      ]
+    }
+  ]
+}

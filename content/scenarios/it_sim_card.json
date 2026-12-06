@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "it_sim_card",
+  "title_en": "Buying an Italian SIM card",
+  "emoji": "📱",
+  "context": "italy",
+  "langs": ["it"],
+  "theme": "tech",
+  "cefr": "A2",
+  "npc_role_en": "Sales assistant at a phone shop on a busy street in Turin",
+  "npc_voice": "female",
+  "setting_en": "A bright phone shop with a wall of plans and a display of SIM packs. A sales assistant with a tablet, a queue of two people behind you, and a small chair next to the counter.",
+  "goal_en": "Ask for an Italian SIM with data, explain what you need, give your codice fiscale and ID, and find out how to activate it.",
+  "culture_note_en": "In Italy you can buy a prepaid SIM (SIM prepagata) that you top up with a ricarica, or sign a contract (contratto) for a monthly plan. Shops ask for a codice fiscale and an ID for contracts. Italians say 'cellulare' or 'telefonino' rather than 'móvil'; 'il numero di telefono' is the number. 'SIM' is pronounced the English way and is feminine: la SIM. Spanish 'tarjeta SIM' has no everyday Italian equivalent; just say 'la SIM'.",
+  "key_phrases": [
+    {"text": {"it": "Vorrei una SIM con un piano dati."}, "en": "I'd like a SIM with a data plan."},
+    {"text": {"it": "Quale mi consiglia?"}, "en": "Which do you recommend?"},
+    {"text": {"it": "Ho il codice fiscale."}, "en": "I have my tax code."},
+    {"text": {"it": "Devo fare una ricarica."}, "en": "I need to top up."},
+    {"text": {"it": "Come si attiva la SIM?"}, "en": "How do I activate the SIM?"},
+    {"text": {"it": "Il mio cellulare è sbloccato."}, "en": "My phone is unlocked."}
+  ],
+  "start": "greet",
+  "nodes": [
+    {"id": "greet", "speaker": "npc", "text": {"it": "Buongiorno! Cosa le serve oggi?"}, "en": "Good morning! What do you need today?",
+     "choices": [
+       {"text": {"it": "Buongiorno. Vorrei una SIM con un piano dati, per favore."}, "en": "Good morning. I'd like a SIM with a data plan, please.", "next": "plan", "quality": "best", "feedback_en": "Clear and specific. 'Piano dati' is the Italian for a data plan. Compare French 'forfait data'."},
+       {"text": {"it": "Buongiorno, cerco una SIM."}, "en": "Good morning, I'm looking for a SIM.", "next": "plan", "quality": "ok", "feedback_en": "Good. 'Cerco' means 'I'm looking for', and it's a handy verb for shopping."},
+       {"text": {"it": "Quiero una tarjeta SIM para el móvil."}, "en": "I want a SIM card for the mobile.", "next": "repair_sim", "quality": "wrong", "feedback_en": "'Tarjeta' is Spanish and 'móvil' is not Italian. Use 'vorrei una SIM' and 'cellulare'. Italians rarely say 'tarjeta SIM'."}
+     ]},
+    {"id": "repair_sim", "speaker": "npc", "text": {"it": "Una SIM? Per il cellulare? Il telefono è sbloccato?"}, "en": "A SIM? For the phone? Is your phone unlocked?",
+     "choices": [
+       {"text": {"it": "Sì, il cellulare è sbloccato. Ecco."}, "en": "Yes, my phone is unlocked. Here it is.", "next": "plan", "quality": "best", "feedback_en": "Good. 'Sbloccato' means unlocked, close to Spanish 'desbloqueado'. Showing the phone is the best answer."},
+       {"text": {"it": "Sì, il telefono è libero."}, "en": "Yes, the phone is free.", "next": "plan", "quality": "ok", "feedback_en": "Understood. 'Libero' is used for unlocked phones in everyday speech."}
+     ]},
+    {"id": "plan", "speaker": "npc", "text": {"it": "Abbiamo piani con tanti giga, o con meno. Quanti dati le servono?"}, "en": "We have plans with lots of gigabytes, or fewer. How much data do you need?",
+     "choices": [
+       {"text": {"it": "Mi servono tanti dati, uso molto il telefono. Quale mi consiglia?"}, "en": "I need a lot of data, I use my phone a lot. Which do you recommend?", "next": "contract", "quality": "best", "feedback_en": "Excellent. 'Quale mi consiglia?' is the phrase you'll use with any shop assistant. 'Mi servono' is the plural of 'mi serve', matching 'dati'."},
+       {"text": {"it": "Non so, quelli base vanno bene."}, "en": "I don't know, the basic ones are fine.", "next": "contract", "quality": "ok", "feedback_en": "Reasonable. 'Vanno bene' is 'are fine', and it's a relaxed way to choose."},
+       {"text": {"it": "Quiero recarga para el móvil."}, "en": "I want a top-up for the mobile.", "next": "repair_ricarica", "quality": "wrong", "feedback_en": "'Recarga' is Spanish. The Italian for topping up a SIM is 'ricarica', and 'quiero' should be 'vorrei'. 'Cargar' is not used for this."}
+     ]},
+    {"id": "repair_ricarica", "speaker": "npc", "text": {"it": "Una ricarica? Quella si fa dopo. Vuole una SIM prepagata o un contratto?"}, "en": "A top-up? You do that afterwards. Do you want a prepaid SIM or a contract?",
+     "choices": [
+       {"text": {"it": "Una SIM prepagata, va bene. Grazie."}, "en": "A prepaid SIM, that's fine. Thanks.", "next": "contract", "quality": "best", "feedback_en": "Good. 'Prepagata' is the prepaid version, and it's the simplest choice for a short stay."},
+       {"text": {"it": "Un contratto, forse."}, "en": "A contract, maybe.", "next": "contract", "quality": "ok", "feedback_en": "Honest. You can still change your mind; the assistant will explain both."}
+     ]},
+    {"id": "contract", "speaker": "npc", "text": {"it": "Per la SIM mi serve il codice fiscale e un documento. Ce l'ha?"}, "en": "For the SIM I need the tax code and an ID document. Do you have them?",
+     "choices": [
+       {"text": {"it": "Sì, ho il codice fiscale ed ecco il passaporto."}, "en": "Yes, I have the tax code, and here's my passport.", "next": "sim_number", "quality": "best", "feedback_en": "Complete and clear. 'Ed' is used before a vowel, as in 'ed ecco'. Keep it in mind when you join two items."},
+       {"text": {"it": "Sì, ce l'ho."}, "en": "Yes, I have them.", "next": "sim_number", "quality": "ok", "feedback_en": "Good. 'Ce l'ho' covers almost any document."},
+       {"text": {"it": "Tengo el código fiscal."}, "en": "I have the tax code.", "next": "repair_cf", "quality": "wrong", "feedback_en": "'Tengo' is Spanish. The Italian is 'ho' from 'avere', and 'codice' is spelled with an 'i' not 'o', so write 'codice fiscale'."}
+     ]},
+    {"id": "repair_cf", "speaker": "npc", "text": {"it": "Scusi? Il codice fiscale? Lo scriva qui, lettera per lettera, per favore."}, "en": "Sorry? The tax code? Please write it here, letter by letter.",
+     "choices": [
+       {"text": {"it": "Certo, lo scrivo subito. Ecco il foglio."}, "en": "Of course, I'll write it straight away. Here's the sheet.", "next": "sim_number", "quality": "best", "feedback_en": "Good. 'Lettera per lettera' is the phrase for spelling things out, and 'subito' keeps it moving."},
+       {"text": {"it": "Ecco, ce l'ho sul telefono."}, "en": "Here, I have it on my phone.", "next": "sim_number", "quality": "ok", "feedback_en": "A quick workaround. Staff are usually happy to read it off the screen."}
+     ]},
+    {"id": "sim_number", "speaker": "narrator", "text": {"it": "La commessa inserisce la SIM nel telefono e legge il numero sullo schermo."}, "en": "The assistant puts the SIM into the phone and reads the number on the screen.",
+     "choices": [
+       {"text": {"it": "Grazie. Come si attiva la SIM?"}, "en": "Thanks. How do I activate the SIM?", "next": "activate", "quality": "best", "feedback_en": "The right question. 'Come si attiva' uses the impersonal 'si', which Italians use for instructions."},
+       {"text": {"it": "Perfetto, grazie."}, "en": "Perfect, thanks.", "next": "activate", "quality": "ok", "feedback_en": "Polite, but asking how to activate it now saves you a problem later."}
+     ]},
+    {"id": "activate", "speaker": "npc", "text": {"it": "Dopo qualche minuto arriva un messaggio di benvenuto. Se non arriva, riavvii il telefono."}, "en": "After a few minutes a welcome message arrives. If it doesn't, restart the phone.",
+     "choices": [
+       {"text": {"it": "Ho capito, grazie. Riavvio il telefono se serve."}, "en": "I understand, thanks. I'll restart the phone if needed.", "next": "end_ok", "quality": "best", "feedback_en": "Good. 'Riavvio' is the Lei form of the imperative. 'Ho capito' is a useful phrase to confirm understanding."},
+       {"text": {"it": "Va bene, grazie."}, "en": "Alright, thanks.", "next": "end_ok", "quality": "ok", "feedback_en": "Fine. You can always ask again if the message doesn't arrive."}
+     ]},
+    {"id": "end_ok", "speaker": "npc", "text": {"it": "Buona giornata e buon proseguimento!"}, "en": "Have a good day, and enjoy using it!", "outcome": "success"}
+  ]
+}

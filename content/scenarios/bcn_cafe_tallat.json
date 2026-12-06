@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "bcn_cafe_tallat",
+  "title_en": "A tallat at the bar on Carrer de Balmes",
+  "emoji": "☕",
+  "context": "barcelona",
+  "langs": ["ca", "es"],
+  "theme": "eating_out",
+  "cefr": "A1",
+  "npc_role_en": "Waiter at a busy neighbourhood bar in Barcelona's Eixample",
+  "npc_voice": "male",
+  "setting_en": "8:30 a.m., a packed bar near the metro. Commuters stand at the counter with their cafès; the waiter is quick, friendly and switches language as he pleases.",
+  "goal_en": "Order a tallat and a sandwich in Catalan, then ask for the bill.",
+  "culture_note_en": "In Barcelona a 'tallat' is an espresso with a small splash of milk, and 'cafè amb llet' is a milky coffee. Ordering in Catalan is appreciated, but waiters often answer in Spanish, sometimes in the middle of a sentence. Locals usually start in Catalan and drop into Spanish when the other person seems more comfortable. Note that 'per favor' and 'vale' sound Castilian here: 'si us plau' and 'd'acord' are the local choices.",
+  "key_phrases": [
+    {"text": {"ca": "Un tallat, si us plau.", "es": "Un tallat, por favor."}, "en": "A tallat, please."},
+    {"text": {"ca": "Un entrepà de tomàquet i pernil.", "es": "Un bocadillo de tomate y jamón."}, "en": "A sandwich with tomato and cured ham."},
+    {"text": {"ca": "Em cobres, si us plau?", "es": "¿Me cobras, por favor?"}, "en": "Could you charge me, please?"},
+    {"text": {"ca": "Quant és?", "es": "¿Cuánto es?"}, "en": "How much is it?"},
+    {"text": {"ca": "Per menjar aquí.", "es": "Para comer aquí."}, "en": "To eat here."}
+  ],
+  "start": "greet",
+  "nodes": [
+    {"id": "greet", "speaker": "npc",
+     "text": {"ca": "Bon dia! Què vols?", "es": "¡Buenos días! ¿Qué quieres?"},
+     "en": "Good morning! What would you like?",
+     "choices": [
+       {"text": {"ca": "Un tallat, si us plau.", "es": "Un tallat, por favor."}, "en": "A tallat, please.", "next": "food", "quality": "best", "feedback_en": "Exactly the local order. 'Tallat' is the Barcelona word; it's like the French 'noisette', with milk only as a stain."},
+       {"text": {"ca": "Em poses un cafè amb llet?", "es": "¿Me pones un café con leche?"}, "en": "Can you give me a milky coffee?", "next": "size", "quality": "ok", "feedback_en": "Correct Catalan, and it works. But you'll get asked how much milk, and locals just say 'tallat'."},
+       {"text": {"ca": "Vull un cortado, per favor.", "es": "Quiero un cortado, por favor."}, "en": "I want a cortado, please.", "next": "confused", "quality": "wrong", "feedback_en": "Mixed on purpose: 'cortado' and 'per favor' are Castilian. In Catalan say 'tallat' and 'si us plau'."}
+     ]},
+    {"id": "size", "speaker": "npc",
+     "text": {"ca": "Amb llet o sol?", "es": "¿Con leche o solo?"},
+     "en": "With milk or black?",
+     "choices": [
+       {"text": {"ca": "Amb llet, si us plau.", "es": "Con leche, por favor."}, "en": "With milk, please.", "next": "food", "quality": "best", "feedback_en": "Clear and polite. 'Amb' is 'avec' and 'sol' is 'seul', so 'amb llet' is 'avec lait'."}
+     ]},
+    {"id": "confused", "speaker": "npc",
+     "text": {"ca": "Perdona? Què vols dir?", "es": "¿Perdona? ¿Qué quieres decir?"},
+     "en": "Sorry? What do you mean?",
+     "choices": [
+       {"text": {"ca": "Perdoni, vull dir: un tallat, si us plau.", "es": "Perdona, quiero decir: un tallat, por favor."}, "en": "Sorry, I mean: a tallat, please.", "next": "food", "quality": "best", "feedback_en": "Good repair. Saying 'perdona' and restating the order in Catalan puts you back on track."},
+       {"text": {"ca": "Un cortado, doncs.", "es": "Un cortado, pues."}, "en": "A cortado, then.", "next": "food", "quality": "ok", "feedback_en": "He'll understand, but 'doncs' is the Catalan word and 'pues' slipped in."}
+     ]},
+    {"id": "food", "speaker": "npc",
+     "text": {"ca": "D'acord. Vols alguna cosa per menjar?", "es": "Vale. ¿Quieres algo para comer?"},
+     "en": "Okay. Do you want anything to eat?",
+     "choices": [
+       {"text": {"ca": "Sí, un entrepà de tomàquet i pernil, si us plau.", "es": "Sí, un bocadillo de tomate y jamón, por favor."}, "en": "Yes, a tomato and ham sandwich, please.", "next": "switch", "quality": "best", "feedback_en": "The Barcelona classic. Note that 'entrepà' is the Catalan word, not 'bocadillo'. It's close to the French 'casse-croûte' idea but simpler: bread plus filling."},
+       {"text": {"ca": "No, res més, gràcies.", "es": "No, nada más, gracias."}, "en": "No, nothing else, thanks.", "next": "pay", "quality": "ok", "feedback_en": "Fine. 'Res més' means 'nothing else'; 'res' is the Catalan 'rien' and 'nada' is Spanish."}
+     ]},
+    {"id": "switch", "speaker": "npc",
+     "text": {"ca": "Perfecte. Algo más para llevar?", "es": "Perfecto. ¿Algo más para llevar?"},
+     "en": "Perfect. Anything else to take away? (He switches to Spanish mid-sentence.)",
+     "choices": [
+       {"text": {"ca": "No, això és tot. Per menjar aquí.", "es": "No, eso es todo. Para comer aquí."}, "en": "No, that's all. To eat here.", "next": "pay", "quality": "best", "feedback_en": "You can stay in Catalan even when he switches. 'Això és tot' is 'c'est tout'; he can keep speaking Spanish, you keep the Catalan."},
+       {"text": {"ca": "Sí, un altre tallat, si us plau.", "es": "Sí, otro tallat, por favor."}, "en": "Yes, another tallat, please.", "next": "pay", "quality": "ok", "feedback_en": "Good. A second tallat is very normal at the bar."}
+     ]},
+    {"id": "pay", "speaker": "narrator",
+     "text": {"ca": "Al cap d'una estona, vols pagar.", "es": "Al cabo de un rato, quieres pagar."},
+     "en": "A little while later, you want to pay.",
+     "choices": [
+       {"text": {"ca": "Em cobres, si us plau?", "es": "¿Me cobras, por favor?"}, "en": "Could you charge me, please?", "next": "end_ok", "quality": "best", "feedback_en": "Natural and friendly. 'Cobrar' is the verb for charging; the bar is 'el bar' in both languages."},
+       {"text": {"ca": "La compte, si us plau.", "es": "La cuenta, por favor."}, "en": "The bill, please.", "next": "pay_repair", "quality": "wrong", "feedback_en": "Castilianism. In Catalan the bill is 'el compte' (masculine), and 'la compte' is wrong. Waiters will still understand you, but it's a Spanish-speaker give-away."}
+     ]},
+    {"id": "pay_repair", "speaker": "npc",
+     "text": {"ca": "Sí, sí. El compte? Són 4,50 €.", "es": "Sí, sí. ¿La cuenta? Son 4,50 €."},
+     "en": "Yes, yes. The bill? It's 4.50 euros.",
+     "choices": [
+       {"text": {"ca": "Gràcies. Aquí tens, quedi't el canvi.", "es": "Gracias. Toma, quédate el cambio."}, "en": "Thanks. Here you are, keep the change.", "next": "end_ok", "quality": "best", "feedback_en": "Good recovery: you accepted the price and paid. 'Quedi't el canvi' is the Barcelona way of leaving a tip."}
+     ]},
+    {"id": "end_ok", "speaker": "npc",
+     "text": {"ca": "Gràcies, que vagi bé!", "es": "¡Gracias, que vaya bien!"},
+     "en": "Thank you, have a good day!",
+     "outcome": "success"}
+  ]
+}
