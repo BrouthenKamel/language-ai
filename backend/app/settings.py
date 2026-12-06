@@ -5,7 +5,7 @@ from __future__ import annotations
 from functools import lru_cache
 from pathlib import Path
 
-from pydantic import Field
+from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -23,6 +23,17 @@ class AppSettings(BaseSettings):
     timezone: str = "Europe/Madrid"  # defines "today" for streaks, daily new limit, forecast
     cors_origins: list[str] = ["http://localhost:5173", "http://localhost:8080"]
     serve_media: bool = True  # FastAPI StaticFiles on /media (dev); nginx does it in prod
+    # Built SPA to serve from the API itself (single-service deploys, e.g. Railway). Unset = off.
+    static_dir: Path | None = None
+
+    @field_validator("database_url")
+    @classmethod
+    def _asyncpg_scheme(cls, v: str) -> str:
+        """Hosted Postgres (Railway, Render, Heroku) hands out postgres:// or postgresql:// URLs."""
+        for prefix in ("postgres://", "postgresql://"):
+            if v.startswith(prefix):
+                return "postgresql+asyncpg://" + v[len(prefix) :]
+        return v
 
     @property
     def tts_available(self) -> bool:
