@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { Link, useNavigate, useParams } from "react-router";
 import { ChevronLeft, ChevronRight, Ellipsis, GitFork, TriangleAlert } from "lucide-react";
-import { useConcept, useConceptScenarios, useFlag, useMeta, useSettingsQuery, useTriage } from "@/api/hooks";
+import { useConcept, useConceptScenarios, useMeta, useSettingsQuery, useTriage } from "@/api/hooks";
 import type { ConceptDetail, FalseFriend, Target } from "@/api/types";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { Button } from "@/components/ui/Button";
@@ -18,6 +18,7 @@ import { useParallelPrefs } from "@/hooks/useParallelPrefs";
 import { LangDot } from "@/components/ui/LangDot";
 import { Overline, Page } from "@/components/ui/Page";
 import { Sheet } from "@/components/ui/Sheet";
+import { FlagSheet } from "@/components/FlagSheet";
 import { Skeleton } from "@/components/ui/Skeleton";
 import { TransferBadge } from "@/components/ui/TransferBadge";
 import { Word } from "@/components/ui/Word";
@@ -83,18 +84,6 @@ function Strip({ c, focus, targets, traps }: { c: ConceptDetail; focus: Target; 
         })}
       </div>
     </>
-  );
-}
-
-function FlagSheet({ open, onClose, id }: { open: boolean; onClose: () => void; id: string }) {
-  const [msg, setMsg] = useState("");
-  const flag = useFlag();
-  const toast = useToast();
-  return (
-    <Sheet open={open} onClose={onClose} title="Report an issue">
-      <textarea value={msg} onChange={(e) => setMsg(e.target.value)} rows={4} placeholder="What's wrong with this word?" className="w-full rounded-md border border-border-strong bg-surface-2 p-3 text-base outline-none focus:border-sea" />
-      <Button className="mt-3 w-full" loading={flag.isPending} disabled={!msg.trim()} onClick={() => flag.mutate({ targetType: "concept", targetId: id, message: msg }, { onSuccess: () => { toast("Thanks. Flag sent.", "success"); setMsg(""); onClose(); }, onError: () => toast("Couldn't send. Try again.", "error") })}>Send</Button>
-    </Sheet>
   );
 }
 
@@ -282,7 +271,7 @@ export default function Concept() {
           <button className="w-full py-3 text-left" onClick={() => { void navigator.clipboard?.writeText(window.location.href); toast("Link copied", "success"); setMenu(false); }}>Copy link</button>
         </div>
       </Sheet>
-      <FlagSheet open={flag} onClose={() => setFlag(false)} id={c.id} />
+      <FlagSheet open={flag} onClose={() => setFlag(false)} targetType="concept" targetId={c.id} />
     </Page>
   );
 }

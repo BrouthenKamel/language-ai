@@ -15,6 +15,8 @@ import { Skeleton } from "@/components/ui/Skeleton";
 import { useFocus } from "@/hooks/useFocus";
 import type { Target } from "@/api/types";
 
+const CEFR: Record<string, string> = { A1: "beginner", A2: "elementary", B1: "intermediate", B2: "upper intermediate" };
+
 const name: Record<string, string> = { spain: "Spain", barcelona: "Barcelona", italy: "Italy" };
 
 function Briefing({ id }: { id: string }) {
@@ -29,7 +31,7 @@ function Briefing({ id }: { id: string }) {
   return (
     <Page className="pb-32 lg:pb-0">
       <div className="mb-3 text-4xl">{s.emoji}</div>
-      <PageHead overline={`Scenario · ${s.cefr}`} title={s.titleEn} />
+      <PageHead overline={`Scenario · ${s.cefr}`} title={s.titleEn} sub={`${s.cefr} is ${CEFR[s.cefr] ?? "a level"} on the CEFR scale, the common European measure of language level.`} />
       <div className="-mt-2 mb-6 hidden gap-2 lg:flex">
         <Button size="lg" onClick={go}>Start</Button>
         <Button size="lg" variant="secondary" onClick={toPhrases}>Study key phrases</Button>

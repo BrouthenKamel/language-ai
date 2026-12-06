@@ -13,6 +13,7 @@ import { Page, PageHead } from "@/components/ui/Page";
 import { Skeleton } from "@/components/ui/Skeleton";
 import { ContrastWord } from "@/features/parallel/ContrastWord";
 import { useParallelPrefs } from "@/hooks/useParallelPrefs";
+import { useLangOrder } from "@/hooks/useLangOrder";
 import { useSettings } from "@/hooks/useSettings";
 import { cn } from "@/lib/cn";
 import { isTargetLang, sortLangs } from "@/lib/parallel";
@@ -30,20 +31,20 @@ function Row({ r, langs, anchor, vocalized }: { r: ParallelRow; langs: ReturnTyp
   const af = anchor ? r.forms[anchor] : undefined;
   return (
     <tr onClick={() => nav(`/concept/${r.id}`)} className="group cursor-pointer border-b border-border last:border-b-0 hover:bg-surface-2">
-      <th scope="row" className="sticky left-0 z-[1] w-[150px] min-w-[150px] border-r border-border bg-surface px-3 py-2.5 text-left align-top font-normal group-hover:bg-surface-2 lg:w-[190px] lg:min-w-[190px]">
-        <Link to={`/concept/${r.id}`} onClick={(e) => e.stopPropagation()} className="flex items-start gap-2 text-[14px] leading-5 text-ink-2 hover:text-ink">
-          <span aria-hidden className="text-lg leading-5">{r.emoji}</span>
+      <th scope="row" className="sticky left-0 z-[1] w-[96px] min-w-[96px] border-r border-border bg-surface px-2 py-2.5 text-left align-top font-normal lg:px-3 group-hover:bg-surface-2 lg:w-[190px] lg:min-w-[190px]">
+        <Link to={`/concept/${r.id}`} onClick={(e) => e.stopPropagation()} className="flex items-start gap-1.5 text-[13px] leading-[18px] lg:gap-2 lg:text-[14px] lg:leading-5 text-ink-2 hover:text-ink">
+          <span aria-hidden className="hidden text-lg leading-5 sm:inline">{r.emoji}</span>
           <span className="min-w-0">{r.glossEn}</span>
         </Link>
         {(r.arabicLoan || r.falseFriendLangs.length > 0) && (
-          <div className="mt-1 flex flex-wrap gap-1 pl-7">
+          <div className="mt-1 flex flex-wrap gap-1 sm:pl-7">
             {r.falseFriendLangs.length > 0 && <InfoChip tone="danger" className="h-5 text-[11px]"><TriangleAlert size={11} aria-hidden />trap</InfoChip>}
             {r.arabicLoan && <InfoChip tone="sea" className="h-5 text-[11px]">from Arabic</InfoChip>}
           </div>
         )}
       </th>
       {langs.map((l) => (
-        <td key={l} className={cn("min-w-[124px] px-3 py-2.5 align-top", l === "ar" && "text-right")}>
+        <td key={l} className={cn("min-w-[112px] px-3 py-2.5 lg:min-w-[124px] align-top", l === "ar" && "text-right")}>
           <ContrastWord lang={l} form={r.forms[l]} anchorLang={anchor} anchorForm={af} vocalized={vocalized} compact className="text-[18px] leading-6" />
           {isTargetLang(l) && r.falseFriendLangs.includes(l as Target) && (
             <span className="mt-0.5 inline-flex items-center gap-1 text-[11px] text-danger"><TriangleAlert size={11} aria-hidden />trap</span>
@@ -87,6 +88,7 @@ export default function Parallel() {
   const themes = meta.data?.themes ?? [];
   const subs = themes.find((t) => t.id === theme)?.subthemes ?? [];
   const langs = sortLangs(par.langs);
+  const cols = useLangOrder(par.langs);
   const vocalized = settings.showArabicVocalized;
   const items = data.data?.items ?? [];
 
@@ -147,14 +149,14 @@ export default function Parallel() {
               <table className="w-full border-collapse text-left">
                 <thead>
                   <tr className="border-b border-border bg-surface-2">
-                    <th scope="col" className="sticky left-0 z-[2] border-r border-border bg-surface-2 px-3 py-2 text-xs font-semibold tracking-[0.06em] text-muted uppercase">Meaning</th>
-                    {langs.map((l) => (
+                    <th scope="col" className="sticky left-0 z-[2] border-r border-border bg-surface-2 px-2 py-2 text-xs lg:px-3 font-semibold tracking-[0.06em] text-muted uppercase">Meaning</th>
+                    {cols.map((l) => (
                       <th key={l} scope="col" className={cn("px-3 py-2", l === "ar" && "text-right")}><LangDot variant="flag" lang={l} /></th>
                     ))}
                   </tr>
                 </thead>
                 <tbody>
-                  {items.map((r) => <Row key={r.id} r={r} langs={langs} anchor={par.anchor} vocalized={vocalized} />)}
+                  {items.map((r) => <Row key={r.id} r={r} langs={cols} anchor={par.anchor} vocalized={vocalized} />)}
                 </tbody>
               </table>
             </div>

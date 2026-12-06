@@ -13,15 +13,16 @@ Method: read the code, ran `pnpm dev:mock`, screenshotted Today, Explore, Study,
 6. **Drill cards** described game names, not outcomes. Pitches now say what you do ("Hear a word and say whether it is Spanish, Catalan or Italian") and why the Contrast drill is locked.
 7. **More** blurbs now say what each tool is for.
 
-## P2 (recommended, not done)
-- **Streak tile on Progress** conflicts with the "no streak guilt" principle. Replace with "Words known" or "Reviews this week".
-- **Study intro for brand-new queues:** a one-time tooltip explaining recognize/listen/type card kinds.
-- **Focus-route close** (X) always returns to Today from Study and Triage. Returning to the previous page would be better for entries from Theme or Pack (needs `Pack.tsx`/`Theme.tsx`, owned elsewhere, to pass state).
-- **Entry points to triage** are numerous (Today tile, Today empty state, Study empty state, Pack, Theme). Consider merging into one Today "Check new words" action. Theme.tsx and Pack.tsx still say "Triage first", "Triage these" and "Triage Free Words →"; they should adopt "Word check" wording.
-- **Command palette and shortcut sheet** still use some old terms in places (ShortcutSheet "Triage & concepts"); check after nav rename.
-- **Scenario CEFR chips (A1)** are only explained in the list subtitle; a hover or info text on the briefing would help.
-- **Report an issue** in More is a bare `mailto:`; use the in-app flag used on concept pages.
-- Native-language glosses of "readable" vs "free" words differ between Today ("readable"), Triage ("free") and Progress; unify.
+## P2
+- **Streak tile on Progress:** done earlier (replaced).
+- **Study intro for brand-new queues:** done. A one-time, dismissible note above the first card explains recognize, listen and type it; shown only when the whole queue is new; dismissal stored in `localStorage` (`pont.studyIntroSeen`).
+- **Focus-route close:** done earlier (returns to the previous page).
+- **Entry points to Word check:** reduced. Removed the "Word check first" buttons from Pack (they opened the global check, not a pack-scoped one) and the per-subtheme "Check these words" buttons from Theme. Remaining entries: Today, Study empty state, and the single link in the Theme sidebar. Today was not touched here (owned elsewhere), so merging its tile and empty state is still open.
+- **Command palette and shortcut sheet wording:** done earlier.
+- **Scenario CEFR chips:** the briefing now says what the level means (for example "A1 is beginner on the CEFR scale"); the list subtitle still explains A1.
+- **Report an issue:** More now opens the shared in-app `FlagSheet` (`components/FlagSheet.tsx`, also used on concept pages). The backend accepts a new `general` flag target type (`schemas/misc.py`, covered in `test_flags`); no migration needed since the column is a free string.
+- **"Readable" vs "free" wording:** unified earlier.
+- **Parallel on mobile (added):** below 1024px the table, concept matrix and sentence stack list the learning languages first in phase order, then known languages (`hooks/useLangOrder.ts`); desktop stays known then targets. The Meaning column is narrower on mobile (emoji hidden) so two target columns show at 390px.
 
 ## Verification
 `pnpm typecheck`, `pnpm lint`, `pnpm test`, `pnpm build` pass. E2E selectors in `e2e/learn.spec.ts` were updated for the new triage button labels; e2e needs the backend and was not run.

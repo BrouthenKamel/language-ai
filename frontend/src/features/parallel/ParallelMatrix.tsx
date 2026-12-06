@@ -4,7 +4,8 @@ import { AudioButton } from "@/components/ui/AudioButton";
 import { LangDot } from "@/components/ui/LangDot";
 import { cn } from "@/lib/cn";
 import { similarity } from "@/lib/diff";
-import { isRomance, isTargetLang, linkBetween, otherPairs, sortLangs } from "@/lib/parallel";
+import { useLangOrder } from "@/hooks/useLangOrder";
+import { isRomance, isTargetLang, linkBetween, otherPairs } from "@/lib/parallel";
 import { ContrastWord, LinkBadge } from "./ContrastWord";
 import { InfoChip } from "@/components/ui/Chip";
 
@@ -17,7 +18,7 @@ const GENDER: Record<string, string> = { m: "masc.", f: "fem.", mf: "m/f" };
 export function ParallelMatrix({
   c, langs, anchor, vocalized, showIpa,
 }: { c: ConceptDetail; langs: Lang[]; anchor: Lang | null; vocalized: boolean; showIpa: boolean }) {
-  const shown = sortLangs(langs);
+  const shown = useLangOrder(langs);
   const anchorForm = anchor ? c.forms[anchor] : undefined;
   const pairs = otherPairs(c.links, shown, anchor);
   return (

@@ -97,7 +97,7 @@ class TriageIn(CamelModel):
 
 
 class FlagIn(CamelModel):
-    target_type: Literal["concept", "example", "scenario", "false_friend", "rule"]
+    target_type: Literal["concept", "example", "scenario", "false_friend", "rule", "general"]
     target_id: str
     message: str
 

@@ -436,7 +436,7 @@ export interface ParallelList {
 }
 
 export interface FlagBody {
-  targetType: "concept" | "example" | "scenario" | "false_friend" | "rule";
+  targetType: "concept" | "example" | "scenario" | "false_friend" | "rule" | "general";
   targetId: string;
   message: string;
 }

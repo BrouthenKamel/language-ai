@@ -31,6 +31,20 @@ const ACCENTS: Record<Target, string[]> = {
   ca: ["à", "è", "é", "í", "ï", "ò", "ó", "ú", "ü", "ç", "l·l"],
   it: ["à", "è", "é", "ì", "ò", "ù"],
 };
+const HINT_KEY = "pont.studyIntroSeen";
+const hintSeen = () => { try { return localStorage.getItem(HINT_KEY) === "1"; } catch { return true; } };
+
+function IntroHint({ onDismiss }: { onDismiss: () => void }) {
+  return (
+    <div role="note" className="mx-auto mt-3 w-full max-w-[560px] px-5">
+      <div className="flex items-start gap-3 rounded-lg bg-surface-2 p-3 text-sm text-ink-2">
+        <p className="flex-1">Your first cards come in three kinds: <b className="font-semibold text-ink">recognize</b> (see a word, think of its meaning), <b className="font-semibold text-ink">listen</b> (hear it, then check) and <b className="font-semibold text-ink">type it</b> (write the word from its meaning). Rate how it felt each time.</p>
+        <button onClick={onDismiss} className="min-h-11 shrink-0 px-2 font-medium text-ink hover:underline">Got it</button>
+      </div>
+    </div>
+  );
+}
+
 const NAME: Record<Target, string> = { es: "Spanish", ca: "Catalan", it: "Italian" };
 
 function MiniBridge({ c, lang }: { c: ConceptDetail; lang: Target }) {
@@ -182,6 +196,8 @@ export default function Study() {
   const t0 = useRef(Date.now());
   const started = useRef(loadSession().startedAt);
   const audio = useAudio();
+  const [hint, setHint] = useState(() => !hintSeen());
+  const dismissHint = () => { try { localStorage.setItem(HINT_KEY, "1"); } catch { /* ignore */ } setHint(false); };
 
   useEffect(() => {
     if (q.data && items === null) { setItems(q.data.items); t0.current = Date.now(); }
@@ -219,6 +235,7 @@ export default function Study() {
   return (
     <div className="flex min-h-dvh flex-col">
       {header}
+      {hint && idx === 0 && items.every((i) => i.state === "new") && <IntroHint onDismiss={dismissHint} />}
       <AnimatePresence mode="wait">
         <motion.div key={item.cardId} initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }} className="flex flex-1 flex-col">
           <Card item={item} onRate={rate} autoplay={settings.autoplayAudio} />
