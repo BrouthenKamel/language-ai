@@ -34,7 +34,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,woff2}"],
-        globIgnores: ["**/mockServiceWorker.js"],
+        // The tour video is large: mp4/webm are not in globPatterns, and the onboarding folder is ignored entirely.
+        globIgnores: ["**/mockServiceWorker.js", "onboarding/**"],
         navigateFallback: "/index.html",
         navigateFallbackDenylist: [/^\/api\//, /^\/media\//],
         runtimeCaching: [

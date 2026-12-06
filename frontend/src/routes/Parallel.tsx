@@ -45,7 +45,7 @@ function Row({ r, langs, anchor, vocalized }: { r: ParallelRow; langs: ReturnTyp
       </th>
       {langs.map((l) => (
         <td key={l} className={cn("min-w-[112px] px-3 py-2.5 lg:min-w-[124px] align-top", l === "ar" && "text-right")}>
-          <ContrastWord lang={l} form={r.forms[l]} anchorLang={anchor} anchorForm={af} vocalized={vocalized} compact className="text-[18px] leading-6" />
+          <ContrastWord lang={l} form={r.forms[l]} anchorLang={anchor} anchorForm={af} vocalized={vocalized} compact className="text-[18px] leading-6 whitespace-nowrap" />
           {isTargetLang(l) && r.falseFriendLangs.includes(l as Target) && (
             <span className="mt-0.5 inline-flex items-center gap-1 text-[11px] text-danger"><TriangleAlert size={11} aria-hidden />trap</span>
           )}

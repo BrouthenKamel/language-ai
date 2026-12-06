@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { TourSheet } from "@/features/onboarding/TourVideo";
 import { ArrowDown, ArrowUp, Minus, Plus } from "lucide-react";
 import { useMeta } from "@/api/hooks";
 import type { Known, Target } from "@/api/types";
@@ -55,6 +57,7 @@ export default function Settings() {
     update({ visibleTargets: on ? s.visibleTargets.filter((x) => x !== t) : [...s.visibleTargets, t] });
   };
   const setPhase = usePhaseSwitch();
+  const [tour, setTour] = useState(false);
   return (
     <Page>
       <PageHead title="Settings" />
@@ -108,9 +111,11 @@ export default function Settings() {
         <Row label="Show Arabic vowels" hint="Preview"><div className="flex items-center gap-3"><span lang="ar" dir="rtl" className="font-arabic text-2xl">{s.showArabicVocalized ? "زَيْت" : "زيت"}</span><Toggle on={s.showArabicVocalized} onChange={(v) => update({ showArabicVocalized: v })} label="Show Arabic vowels" /></div></Row>
       </Group>
       <Group title="About">
+        <Row label="Tour" hint="How Pont works, in about a minute"><button onClick={() => setTour(true)} className="rounded-md bg-surface-2 px-3 py-1.5 text-sm font-medium hover:bg-surface-3">Watch the 1-minute tour</button></Row>
         <Row label="Content">{meta.data ? <span className="tnum text-sm text-muted">{meta.data.counts.concepts} words · {meta.data.counts.scenarios} scenarios · {meta.data.counts.rules} rules</span> : null}</Row>
         <Row label="Version"><span className="font-mono text-sm text-muted">0.1.0</span></Row>
       </Group>
+      <TourSheet open={tour} onClose={() => setTour(false)} />
     </Page>
   );
 }
