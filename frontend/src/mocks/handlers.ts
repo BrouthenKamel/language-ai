@@ -46,6 +46,11 @@ function check(cardId: number, answer: string): CheckResult | null {
   return { ...base, verdict: "wrong", suggestedRating: 1 };
 }
 
+/** Mock-only: localStorage "pont-mock-firstrun"="1" makes the mock look like a brand-new account (used by `pnpm walkthrough`). */
+const firstRun = () => {
+  try { return globalThis.localStorage?.getItem("pont-mock-firstrun") === "1"; } catch { return false; }
+};
+
 export const handlers = [
   http.get(`${B}/health`, () => j({ status: "ok", db: true, content: { concepts: allSummaries().length, scenarios: SCENARIOS.length } })),
   http.get(`${B}/meta`, () =>
@@ -161,6 +166,7 @@ export const handlers = [
   http.get(`${B}/srs/queue`, ({ request }) => {
     const u = new URL(request.url);
     const l = u.searchParams.get("lang") as Target | null;
+    if (firstRun()) return j({ items: [], dueCount: 0, newCount: 0 });
     return j(queue(l ?? undefined, Number(u.searchParams.get("limit") ?? 50)));
   }),
   http.post(`${B}/srs/check`, async ({ request }) => {
@@ -178,8 +184,15 @@ export const handlers = [
     state.reviewsToday++;
     return j({ cardId: c.id, due: c.due, intervalDays: days, state: c.state });
   }),
-  http.get(`${B}/srs/stats`, () => j(stats())),
-  http.get(`${B}/progress`, () => j(progress())),
+  http.get(`${B}/srs/stats`, () => {
+    const st = stats();
+    return j(firstRun() ? { ...st, dueToday: 0, newToday: 0, reviewsToday: 0, streakDays: 0 } : st);
+  }),
+  http.get(`${B}/progress`, () => {
+    const pr = progress();
+    if (!firstRun()) return j(pr);
+    return j({ ...pr, interference: [], byLang: Object.fromEntries(Object.entries(pr.byLang).map(([k, v]) => [k, { ...v, knownCount: 0, studiedCount: 0, matureCount: 0 }])) });
+  }),
   http.get(`${B}/drills/decoder`, () => {
     const items = rules().flatMap((r) =>
       r.examples.filter((e) => !e.exception).map((e) => ({

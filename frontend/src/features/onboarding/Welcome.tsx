@@ -1,6 +1,7 @@
 import { usePhaseSwitch } from "@/hooks/usePhaseSwitch";
 import { useSettings } from "@/hooks/useSettings";
 import { Segmented } from "@/components/ui/Segmented";
+import { TourVideo } from "./TourVideo";
 
 const STEPS: { n: number; title: string; body: string }[] = [
   { n: 1, title: "See what you already know", body: "Most Spanish, Catalan and Italian words look like French, English or Arabic. Pont shows you which ones." },
@@ -14,7 +15,14 @@ export function Welcome() {
   const setPhase = usePhaseSwitch();
   return (
     <section className="mb-3 rounded-xl border border-border bg-surface p-5 lg:p-6" aria-labelledby="welcome-h">
-      <h2 id="welcome-h" className="word text-[22px] leading-7 font-[550]">Welcome to Pont</h2>
+      <div className="mb-5 lg:grid lg:grid-cols-[1fr_170px] lg:items-center lg:gap-6">
+        <div>
+          <h2 id="welcome-h" className="word text-[26px] leading-8 font-[550]">Learn three languages through the ones you know</h2>
+          <p className="mt-2 text-ink-2">A one-minute look at how Pont works.</p>
+        </div>
+        <TourVideo className="mx-auto mt-4 w-full max-w-[170px] lg:mt-0" />
+      </div>
+      <h3 className="word text-[18px] leading-6 font-[550]">Welcome to Pont</h3>
       <p className="mt-1 text-ink-2">You already know French, English and Arabic. Pont builds a bridge from them to your new languages.</p>
       <ol className="mt-4 space-y-3">
         {STEPS.map((s) => (

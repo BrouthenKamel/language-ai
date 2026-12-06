@@ -1,5 +1,9 @@
 # Pont: a language-transfer lab
 
+[![Pont on mobile: a concept page showing what you already know](docs/walkthrough/04-concept.png)](docs/WALKTHROUGH.md)
+
+**New here?** Read the [illustrated walkthrough](docs/WALKTHROUGH.md) or watch the [1-minute tour](frontend/public/onboarding/tour.mp4). Regenerate the screenshots and video with `cd frontend && pnpm walkthrough`.
+
 **Pont** ("bridge" in French and Catalan) is for adults who already speak several languages. It teaches **Castilian Spanish, Catalan and Italian** by building on what you already know: **French, English and Modern Standard Arabic**.
 
 Pont is not a flashcard app with a mascot. Every target word is shown as a *bridge*:
