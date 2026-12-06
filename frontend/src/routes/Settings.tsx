@@ -93,7 +93,7 @@ export default function Settings() {
         <Row label="Theme"><Segmented label="Theme" value={s.theme} onChange={(v) => update({ theme: v })} options={[{ value: "system", label: "System" }, { value: "light", label: "Light" }, { value: "dark", label: "Dark" }]} /></Row>
       </Group>
       <Group title="Audio">
-        <Row label="Autoplay" hint="Autoplay only uses cached audio. It never spends budget."><Toggle on={s.autoplayAudio} onChange={(v) => update({ autoplayAudio: v })} label="Autoplay" /></Row>
+        <Row label="Autoplay" hint="Words play in the native voice (small budget use). Sentences autoplay only with premium audio. Never a wrong-accent device voice."><Toggle on={s.autoplayAudio} onChange={(v) => update({ autoplayAudio: v })} label="Autoplay" /></Row>
         <Row label="Premium audio for sentences" hint="Otherwise sentences use your device voice"><Toggle on={s.premiumAudioForSentences} onChange={(v) => update({ premiumAudioForSentences: v })} label="Premium audio for sentences" /></Row>
         <div className="px-4 py-3">
           <div className="mb-2 flex items-baseline justify-between"><span className="font-medium">Premium voice budget</span><span className="tnum text-sm text-muted">{tts ? `${tts.usedThisMonth.toLocaleString("en")} / ${tts.monthlyBudget.toLocaleString("en")} characters` : "…"}</span></div>

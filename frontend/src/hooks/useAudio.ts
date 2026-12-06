@@ -69,7 +69,11 @@ export interface PlayOpts {
   lang: Lang;
   /** "word" taps may spend budget; "sentence" only if premiumAudioForSentences. */
   kind?: "word" | "sentence";
-  /** Autoplay: never generate (never spends budget). */
+  /**
+   * Autoplay. Words still use premium audio (cheap, within the server budget guard);
+   * sentences only if premiumAudioForSentences. Autoplay never falls back to the
+   * device voice: a wrong-accent voice is worse than silence.
+   */
   auto?: boolean;
   /** Text used by the browser voice if the server doesn't return any. */
   text?: string;
@@ -86,7 +90,7 @@ export function useAudio() {
       const my = ++token;
       el?.pause();
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-      const generate = !o.auto && (o.kind === "sentence" ? premium : true);
+      const generate = o.kind === "sentence" ? premium : true;
       set({ loading: ref, playing: null });
       let res;
       try {
@@ -107,9 +111,11 @@ export function useAudio() {
         el.src = res.url;
         el.playbackRate = store.speed;
         el.onended = finish;
-        el.onerror = () => speak(res.text, o.lang, store.speed, ref, finish);
+        el.onerror = () => (o.auto ? finish() : speak(res.text, o.lang, store.speed, ref, finish));
         set({ playing: ref, loading: null, fallback: null });
         el.play().catch(finish);
+      } else if (o.auto) {
+        finish();
       } else {
         set({ loading: null });
         const text = res?.text || o.text;

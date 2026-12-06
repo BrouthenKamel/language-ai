@@ -94,7 +94,7 @@ interface Settings {
   registerDefault: "formal" | "informal";
   dailyNewLimit: number;             // default 15
   theme: "system" | "light" | "dark";
-  autoplayAudio: boolean;            // default true: autoplay uses only cached audio, it never spends budget
+  autoplayAudio: boolean;            // default true: words autoplay in premium voice (within budget); sentences only if premiumAudioForSentences; autoplay never uses the device voice
   showIpa: boolean;                  // default true
   showArabicVocalized: boolean;      // default true
   premiumAudioForSentences: boolean; // default false: example sentences use the browser voice unless cached
