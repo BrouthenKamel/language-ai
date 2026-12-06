@@ -95,3 +95,20 @@ docs/             API_CONTRACT.md · DESIGN_SPEC.md · CONTENT_GUIDE.md · DECIS
 | `docs/DESIGN_SPEC.md` | Design system, screens, signature moments |
 | `docs/DECISIONS.md` | Decision log |
 | `docs/MORNING_REPORT.md` | Build report: what was built and verified, known gaps |
+
+## Deploying (Railway or any Docker PaaS)
+
+The root `Dockerfile` builds one image: the API also serves the built frontend and the audio cache.
+`docker-compose.yml` stays the local setup.
+
+1. Create a project from this repo. Railway picks up `railway.json`; leave Root Directory empty.
+2. Add a **PostgreSQL** service. On the app service, set `DATABASE_URL=${{Postgres.DATABASE_URL}}`.
+   Both `postgres://` and `postgresql://` URLs work.
+3. Set `ELEVENLABS_API_KEY`, plus `TTS_MONTHLY_CHAR_BUDGET` if you want a different cap.
+4. Attach a **volume** mounted at `/data/media`, so generated audio survives redeploys and isn't paid for twice.
+   Railway mounts volumes as root, so also set `RAILWAY_RUN_UID=0`.
+5. Generate a domain. Migrations and the content seed run automatically on every boot; the healthcheck is `/api/v1/health`.
+
+> The app has no authentication yet: anyone with the URL shares your progress and your TTS budget.
+> The monthly budget guard caps the spend.
+
