@@ -69,7 +69,7 @@ export default function Theme() {
                   <div className="mb-1 flex items-baseline gap-2">
                     <h2 className="text-xl leading-7 font-semibold">{s.title}</h2>
                     <span className="tnum text-sm text-muted">{rows.length}</span>
-                    {untriaged(s.id) && <Button variant="ghost" size="sm" className="ml-auto" onClick={() => nav("/triage")}>Triage these</Button>}
+                    {untriaged(s.id) && <Button variant="ghost" size="sm" className="ml-auto" onClick={() => nav("/triage")}>Check these words</Button>}
                   </div>
                   <ConceptRows items={rows} focus={focus} targets={targets} headerTop={si === 0 ? "top-[104px]" : false} />
                 </section>
@@ -102,7 +102,7 @@ export default function Theme() {
               {LABELS.map((l) => (<li key={l.v} className="flex justify-between"><span className="flex items-center gap-2"><span className="size-2 rounded-full" style={{ background: COLORS[l.v] }} />{l.t}</span><span className="tnum text-muted">{dist[l.v]}</span></li>))}
             </ul>
           </div>
-          <Link to="/triage" className="block text-sm text-accent-text hover:underline">Triage Free Words →</Link>
+          <Link to="/triage" className="block text-sm text-accent-text hover:underline">Check which words you already know →</Link>
         </aside>
       </div>
     </Page>

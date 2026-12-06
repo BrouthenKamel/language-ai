@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link } from "react-router";
 import { AnimatePresence, animate, motion, useMotionValue, useTransform } from "motion/react";
 import { useTriage, useTriageNext } from "@/api/hooks";
 import type { ConceptSummary } from "@/api/types";
@@ -18,6 +18,7 @@ import { useToast } from "@/features/shell/Toasts";
 import { useAudio } from "@/hooks/useAudio";
 import { useFocus } from "@/hooks/useFocus";
 import { useHotkeys } from "@/hooks/useHotkeys";
+import { useLeave } from "@/hooks/useLeave";
 
 const THRESH = 96;
 const NAME = { es: "Spanish", ca: "Catalan", it: "Italian", fr: "French", en: "English", ar: "Arabic" } as const;
@@ -73,7 +74,7 @@ export default function Triage() {
   const { focus } = useFocus();
   const q = useTriageNext(focus, 30);
   const triage = useTriage();
-  const nav = useNavigate();
+  const leave = useLeave();
   const toast = useToast();
   const audio = useAudio();
   const { settings } = useFocus();
@@ -119,9 +120,9 @@ export default function Triage() {
   }, [current, settings.autoplayAudio, audio, focus]);
 
   const fire = (d: 1 | -1) => window.dispatchEvent(new CustomEvent("triage-fling", { detail: d }));
-  useHotkeys({ ArrowRight: () => fire(1), k: () => fire(1), ArrowLeft: () => fire(-1), j: () => fire(-1), " ": () => (revealed ? undefined : reveal()), u: undo, z: undo, Escape: () => nav("/") });
+  useHotkeys({ ArrowRight: () => fire(1), k: () => fire(1), ArrowLeft: () => fire(-1), j: () => fire(-1), " ": () => (revealed ? undefined : reveal()), u: undo, z: undo, Escape: () => leave("/") });
 
-  const header = <FocusHeader onClose={() => nav("/")} title={`Word check · ${NAME[focus]}`} right={<span className="tnum ml-auto text-sm text-muted">{stack ? stack.length : "…"} left</span>} />;
+  const header = <FocusHeader onClose={() => leave("/")} title={`Word check · ${NAME[focus]}`} right={<span className="tnum ml-auto text-sm text-muted">{stack ? stack.length : "…"} left</span>} />;
   if (q.isError) return <div className="min-h-dvh">{header}<ErrorState onRetry={() => void q.refetch()} /></div>;
   if (!stack) return <div className="min-h-dvh">{header}<div className="mx-auto max-w-[420px] px-5 pt-6"><Skeleton className="h-[340px] w-full" /></div></div>;
   if (!current) {
@@ -134,7 +135,7 @@ export default function Triage() {
     const more = () => { setHist([]); void q.refetch().then((r) => setStack(r.data?.items ?? [])); };
     return (
       <div className="min-h-dvh">
-        <FocusHeader onClose={() => nav("/")} />
+        <FocusHeader onClose={() => leave("/")} />
         <div className="mx-auto max-w-[560px] px-5 pt-2 pb-10">
           <h1 className="word mb-2 text-[28px] leading-[34px] font-[550]">{remaining === 0 ? "Inbox zero." : "Batch done."}</h1>
           <p className="mb-1 text-ink-2">{k.length} you already had · {l} to learn.</p>
@@ -163,7 +164,7 @@ export default function Triage() {
           <Button size="lg" onClick={() => fire(1)}>I knew it →</Button>
         </div>
         <button onClick={undo} disabled={!hist.length} className="mx-auto mb-1 text-sm text-muted hover:text-ink disabled:opacity-0">Undo <Kbd>U</Kbd></button>
-        <p className="mx-auto mb-4 max-w-[34ch] text-center text-xs text-muted">The badge shows how much the word looks like French, English or Arabic. Words you knew count as free; the rest are saved for you to learn.</p>
+        <p className="mx-auto mb-4 max-w-[34ch] text-center text-xs text-muted">The badge shows how much the word looks like French, English or Arabic. Words you knew count as readable; the rest are saved for you to learn.</p>
       </div>
     </div>
   );

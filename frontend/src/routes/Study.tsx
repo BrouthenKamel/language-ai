@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useNavigate } from "react-router";
 import { AnimatePresence, motion } from "motion/react";
 import { useCheckAnswer, useQueue, useReview } from "@/api/hooks";
 import type { CheckResult, ConceptDetail, QueueItem, Rating, Target } from "@/api/types";
@@ -25,6 +24,7 @@ import { useHotkeys } from "@/hooks/useHotkeys";
 import { EmptyQueue } from "@/features/study/EmptyQueue";
 import { Summary } from "@/features/study/Summary";
 import { clearSession, loadSession, saveSession, type Result } from "@/features/study/session";
+import { useLeave } from "@/hooks/useLeave";
 
 const ACCENTS: Record<Target, string[]> = {
   es: ["á", "é", "í", "ó", "ú", "ñ", "ü", "¿", "¡"],
@@ -173,7 +173,7 @@ export default function Study() {
   const { focus } = useFocus();
   const q = useQueue(focus, 50);
   const review = useReview();
-  const nav = useNavigate();
+  const exit = useLeave();
   const { settings } = useFocus();
   const [items, setItems] = useState<QueueItem[] | null>(null);
   const [idx, setIdx] = useState(0);
@@ -205,12 +205,12 @@ export default function Study() {
   }, [items, idx, review, audio]);
 
   const total = items?.length ?? 0;
-  useHotkeys({ Escape: () => (total - idx > 3 ? setLeave(true) : nav("/")) }, true);
-  const header = <FocusHeader onClose={() => (total - idx > 3 ? setLeave(true) : nav("/"))} pct={total ? (idx / total) * 100 : 0} right={<span className="tnum text-sm text-muted">{Math.min(idx + 1, total)} / {total}</span>} />;
+  useHotkeys({ Escape: () => (total - idx > 3 ? setLeave(true) : exit("/")) }, true);
+  const header = <FocusHeader onClose={() => (total - idx > 3 ? setLeave(true) : exit("/"))} pct={total ? (idx / total) * 100 : 0} right={<span className="tnum text-sm text-muted">{Math.min(idx + 1, total)} / {total}</span>} />;
 
   if (q.isError) return <div className="min-h-dvh">{header}<ErrorState onRetry={() => void q.refetch()} /></div>;
   if (!items) return <div className="min-h-dvh">{header}<div className="mx-auto max-w-[560px] space-y-4 px-5 pt-16"><Skeleton className="mx-auto h-14 w-3/5" /><Skeleton className="mx-auto h-14 w-14 rounded-full" /></div></div>;
-  if (items.length === 0) return <div className="min-h-dvh"><FocusHeader onClose={() => nav("/")} /><EmptyQueue focus={focus} onStarted={() => { setItems(null); setIdx(0); void q.refetch(); }} /></div>;
+  if (items.length === 0) return <div className="min-h-dvh"><FocusHeader onClose={() => exit("/")} /><EmptyQueue focus={focus} onStarted={() => { setItems(null); setIdx(0); void q.refetch(); }} /></div>;
 
   if (idx >= items.length) {
     return <Summary results={results} startedAt={started.current} focus={focus} onMore={() => { clearSession(); setResults([]); started.current = Date.now(); setItems(null); setIdx(0); void q.refetch(); }} />;
@@ -226,7 +226,7 @@ export default function Study() {
       </AnimatePresence>
       <Sheet open={leave} onClose={() => setLeave(false)} title="Leave this session?">
         <p className="text-ink-2">Progress so far is saved.</p>
-        <div className="mt-4 flex gap-2"><Button variant="secondary" className="flex-1" onClick={() => setLeave(false)}>Keep going</Button><Button className="flex-1" onClick={() => nav("/")}>Leave</Button></div>
+        <div className="mt-4 flex gap-2"><Button variant="secondary" className="flex-1" onClick={() => setLeave(false)}>Keep going</Button><Button className="flex-1" onClick={() => exit("/")}>Leave</Button></div>
       </Sheet>
     </div>
   );

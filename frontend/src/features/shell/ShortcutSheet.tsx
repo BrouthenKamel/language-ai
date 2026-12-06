@@ -23,10 +23,10 @@ const GROUPS: { title: string; rows: [string[], string][] }[] = [
     ],
   },
   {
-    title: "Triage & concepts",
+    title: "Word check & concepts",
     rows: [
-      [["→", "K"], "Obvious (known)"],
-      [["←", "J"], "Surprised me (learn)"],
+      [["→", "K"], "I knew it"],
+      [["←", "J"], "New to me"],
       [["U"], "Undo"],
       [["L"], "Learn this concept"],
       [["K"], "I know it (concept)"],
