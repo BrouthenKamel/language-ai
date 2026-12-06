@@ -21,6 +21,7 @@ const Scenarios = L(() => import("@/routes/Scenarios"));
 const ScenarioPlay = L(() => import("@/routes/ScenarioPlayer"));
 const Drills = L(() => import("@/routes/Drills"));
 const Drill = L(() => import("@/routes/Drill"));
+const Parallel = L(() => import("@/routes/Parallel"));
 const Lab = L(() => import("@/routes/Lab"));
 const Progress = L(() => import("@/routes/Progress"));
 const Settings = L(() => import("@/routes/Settings"));
@@ -50,6 +51,7 @@ export function App() {
                 <Route path="lab" element={<Lab />} />
                 <Route path="lab/:section" element={<Lab />} />
                 <Route path="lab/rules/:id" element={<Lab />} />
+                <Route path="parallel" element={<Parallel />} />
                 <Route path="progress" element={<Progress />} />
                 <Route path="settings" element={<Settings />} />
                 <Route path="more" element={<More />} />

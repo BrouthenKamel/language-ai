@@ -412,6 +412,29 @@ export interface AudioResult {
   reason: null | "budget" | "quota" | "disabled" | "error" | "not_cached";
 }
 
+export interface ParallelForm extends FormLite {
+  ipa: string | null;
+  vocalized: string | null;
+}
+export interface ParallelRow {
+  id: string;
+  theme: string;
+  subtheme: string;
+  pos: string;
+  emoji: string | null;
+  glossEn: string;
+  forms: Record<Lang, ParallelForm>;
+  links: { a: Lang; b: Lang; type: LinkType }[];
+  falseFriendLangs: Target[];
+  arabicLoan: boolean;
+  targetsDiverge: boolean;
+}
+export type ParallelContrast = "all" | "diverge" | "false_friend" | "arabic_loan";
+export interface ParallelList {
+  items: ParallelRow[];
+  total: number;
+}
+
 export interface FlagBody {
   targetType: "concept" | "example" | "scenario" | "false_friend" | "rule";
   targetId: string;

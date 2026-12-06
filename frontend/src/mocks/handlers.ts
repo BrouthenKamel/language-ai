@@ -1,5 +1,5 @@
 import { http, HttpResponse, delay } from "msw";
-import type { CheckResult, ConceptSummary, Lang, Target, Rating } from "@/api/types";
+import type { CheckResult, ConceptSummary, Lang, ParallelRow, Target, Rating } from "@/api/types";
 import { ALL_LANGS, TARGETS } from "@/api/types";
 import {
   FALSE_FRIENDS, SCENARIOS, addCards, allSummaries, getDetail, packs, progress, queue, ruleDetail, rules, scenarioList,
@@ -79,6 +79,32 @@ export const handlers = [
     const off = Number(g("offset") ?? 0);
     const lim = Number(g("limit") ?? 50);
     return j({ items: items.slice(off, off + lim), total: items.length });
+  }),
+  http.get(`${B}/parallel`, ({ request }) => {
+    const u = new URL(request.url);
+    const g = (k: string) => u.searchParams.get(k);
+    const contrast = g("contrast") ?? "all";
+    const q = fold(g("q") ?? "");
+    const rows: ParallelRow[] = allSummaries()
+      .filter((s) => (!g("theme") || s.theme === g("theme")) && (!g("subtheme") || s.subtheme === g("subtheme")))
+      .map((s) => getDetail(s.id)!)
+      .filter((d) => !q || fold(d.glossEn).includes(q) || ALL_LANGS.some((l) => fold(d.forms[l].lemma).includes(q)))
+      .map((d) => {
+        const ff = new Set<Target>(d.falseFriends.map((f) => f.lang));
+        d.links.filter((l) => l.type === "false_friend").forEach((l) => [l.a, l.b].forEach((x) => TARGETS.includes(x as Target) && ff.add(x as Target)));
+        return {
+          id: d.id, theme: d.theme, subtheme: d.subtheme, pos: d.pos, emoji: d.emoji, glossEn: d.glossEn,
+          forms: Object.fromEntries(ALL_LANGS.map((l) => { const f = d.forms[l]; return [l, { lemma: f.lemma, gender: f.gender, article: f.article, ipa: f.ipa, vocalized: f.vocalized }]; })) as ParallelRow["forms"],
+          links: d.links.map((l) => ({ a: l.a, b: l.b, type: l.type })),
+          falseFriendLangs: [...ff],
+          arabicLoan: d.etymology.some((e) => e.sourceLang === "ar" && e.confidence !== "low") || d.links.some((l) => l.type === "loan" && (l.a === "ar" || l.b === "ar")),
+          targetsDiverge: new Set(TARGETS.map((t) => fold(d.forms[t].lemma))).size > 1,
+        };
+      })
+      .filter((r) => contrast === "all" || (contrast === "diverge" && r.targetsDiverge) || (contrast === "false_friend" && r.falseFriendLangs.length > 0) || (contrast === "arabic_loan" && r.arabicLoan));
+    const off = Number(g("offset") ?? 0);
+    const lim = Number(g("limit") ?? 100);
+    return j({ items: rows.slice(off, off + lim), total: rows.length });
   }),
   http.get(`${B}/concepts/:id`, async ({ params }) => {
     await delay(120);

@@ -10,6 +10,11 @@ import { DiffWord } from "@/components/ui/DiffWord";
 import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
 import { Flip } from "@/components/ui/Flip";
 import { Kbd } from "@/components/ui/Kbd";
+import { LangSelector } from "@/components/ui/LangSelector";
+import { Segmented } from "@/components/ui/Segmented";
+import { ParallelMatrix } from "@/features/parallel/ParallelMatrix";
+import { ParallelSentences } from "@/features/parallel/ParallelSentences";
+import { useParallelPrefs } from "@/hooks/useParallelPrefs";
 import { LangDot } from "@/components/ui/LangDot";
 import { Overline, Page } from "@/components/ui/Page";
 import { Sheet } from "@/components/ui/Sheet";
@@ -117,6 +122,7 @@ export default function Concept() {
   const { id } = useParams();
   const { data: c, isLoading, isError, error, refetch } = useConcept(id);
   const { focus, targets, settings } = useFocus();
+  const par = useParallelPrefs();
   const nav = useNavigate();
   const toast = useToast();
   const triage = useTriage();
@@ -218,7 +224,18 @@ export default function Concept() {
           </header>
           {heroFF.map((ff) => <FalseFriendCallout key={ff.id} ff={ff} focus={focus} />)}
           <section>
-            <Strip c={c} focus={focus} targets={targets} traps={sibFF} />
+            <div className="mb-3 flex items-center justify-between gap-3">
+              <h2 className="text-xs font-semibold tracking-[0.06em] text-muted uppercase">Siblings</h2>
+              <Segmented label="Layout" value={par.view} onChange={par.setView} options={[{ value: "layout", label: "Layout" }, { value: "parallel", label: "Parallel" }]} />
+            </div>
+            {par.view === "parallel" ? (
+              <div className="space-y-4">
+                <LangSelector value={par.langs} onChange={par.setLangs} anchor={par.anchor} onAnchor={par.setAnchor} />
+                <ParallelMatrix c={c} langs={par.langs} anchor={par.anchor} vocalized={vocal} showIpa={settings.showIpa} />
+              </div>
+            ) : (
+              <Strip c={c} focus={focus} targets={targets} traps={sibFF} />
+            )}
             {div && (
               <p className="mt-2 flex items-start gap-2 text-sm text-sea-text"><GitFork size={15} className="mt-0.5 shrink-0" />{div.note}</p>
             )}
@@ -229,9 +246,9 @@ export default function Concept() {
           </div>
           <section>
             <Overline>In use</Overline>
-            <div className="space-y-3">
+            {par.view === "parallel" ? <ParallelSentences examples={examples} langs={par.langs} /> : <div className="space-y-3">
               {examples.slice(0, 3).map((ex, i) => <ExampleCard key={ex.id} ex={ex} focus={focus} targets={targets} known={settings.knownOrder} defaultOpen={openAll && i === 0} />)}
-            </div>
+            </div>}
           </section>
           {c.note && (
             <section className="lg:hidden"><Overline>Note</Overline><p className="max-w-[680px] text-ink-2">{c.note}</p></section>
